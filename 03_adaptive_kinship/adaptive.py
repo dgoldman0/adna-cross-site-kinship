@@ -35,6 +35,7 @@ class Result:
     branches: list
     consensus: dict
     flat_trigger: np.ndarray
+    variance: np.ndarray
 
 
 def agreement(trees):
@@ -114,7 +115,7 @@ def cross_fit(sums):
     np.fill_diagonal(reason, 1)
     branches, weights = consensus(trees)
     return Result(ov, adjustment, ratio, z, reason, predictions, members, nodes, history, quality,
-                  agreement(trees), branches, weights, passes(flat_z, flat_ratio))
+                  agreement(trees), branches, weights, passes(flat_z, flat_ratio), variance)
 
 
 REASONS = ("scored", "low_overlap", "few_peers", "iteration_limit", "unstable_prediction", "damage")
@@ -187,6 +188,22 @@ def profile(panel, result, i, j):
     return values
 
 
+def chromosome_multiplier(values):
+    """Upper percentile of usable chromosome ratios on the original scale."""
+    return float(np.clip(np.percentile(values, 85), .95, 1.15)) if len(values) >= 8 else 1.
+
+
+def segment_disposition(h, values, ratio_tv):
+    """Classify downstream evidence only. The screen controls entry to this step."""
+    duplicate = (len(values) == 22 and max(abs(r-.50) for r in values) < .12) or (
+        round(float(ratio_tv), 6) < .62 and h["min_chr_post1"] > .75 and h["n_chr_lo_post1"] == 0)
+    if duplicate:
+        return "check_identity"
+    if not all(h[f"k1_{a}_gw_{m}"] > 0 for a in ("alt", "ref") for m in ("all", "tv")):
+        return "asymmetric"
+    return "segment" if segment_support(h) else "genome"
+
+
 def segments(panel, result, pilot, work):
     selected = list(zip(*np.where(np.triu(screen_mask(result), 1))))
     print("Pairs reaching segment checks", len(selected), flush=True)
@@ -210,16 +227,12 @@ def inspect_pairs(panel, result, pilot, work, selected):
             ratios = profile(panel, result, i, j)
             values = [r for r in ratios if r is not None]
             # Use the pilot's upper-chromosome guard relative to the learned scale.
-            multiplier = np.clip(np.percentile(values, 85), .95, 1.15) if len(values) >= 8 else 1.
+            multiplier = chromosome_multiplier(values)
             scale = result.adjustment[:, i, j] * multiplier
             h, chunks = api["run_pair_hmm"](lib, panel.g[i], panel.g[j], slices,
                 panel.cm, panel.freq, hs, panel.tv,
                 float(scale[0]), float(scale[1]), metrics["tv"])
-            symmetry = all(h[f"k1_{a}_gw_{m}"] > 0 for a in ("alt", "ref") for m in ("all", "tv"))
-            duplicate = (len(values) == 22 and max(abs(r-.50) for r in values) < .12) or (
-                metrics["adjusted_tv"] < .62 and h["min_chr_post1"] > .75 and h["n_chr_lo_post1"] == 0)
-            call = ("check_identity" if duplicate else "asymmetric" if not symmetry else
-                    "segment" if segment_support(h) else "genome")
+            call = segment_disposition(h, values, metrics["adjusted_tv"])
             calls.append(dict(**metrics, **h, call=call))
             ids = dict(id1=metrics["id1"], id2=metrics["id2"])
             profiles.append(dict(**ids, **{f"chr{k+1}": v if v is not None else "NA"

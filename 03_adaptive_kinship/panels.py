@@ -48,6 +48,7 @@ class Panel:
     hs: np.ndarray
     floor: int
     sources: list
+    bp: np.ndarray | None = None
 
     @property
     def slices(self):
@@ -86,7 +87,7 @@ def load_panel(roster, archive, snp):
         if packed.ndim != 2 or packed.shape[0] != len(z["genetic_id"]) or packed.dtype != np.uint8:
             raise ValueError("Expected a uint8 packed matrix with one row per ID")
     floor = max(8, min(50, math.ceil(len(keep) / 4)))
-    marker, chrom, cm, tv = [], [], [], []
+    marker, chrom, cm, tv, positions = [], [], [], [], []
     total = 0
     with Path(snp).open() as f:
         for total, line in enumerate(f, 1):
@@ -97,6 +98,7 @@ def load_panel(roster, archive, snp):
             if a not in ("A", "C", "G", "T") or b not in ("A", "C", "G", "T") or a == b:
                 continue
             marker.append(total - 1)
+            positions.append(bp)
             chrom.append(c)
             cm.append(100 * float(morgans))
             tv.append(a + b not in ("AG", "GA", "CT", "TC"))
@@ -123,7 +125,8 @@ def load_panel(roster, archive, snp):
     if set(chrom[use]) != set(range(1, 23)):
         raise ValueError("Insufficient data on one or more autosomes")
     return Panel(rows, np.ascontiguousarray(g[:, use]), chrom[use], cm[use],
-                 np.array(tv)[use], freq[use], hs[use], floor, sources)
+                 np.array(tv)[use], freq[use], hs[use], floor, sources,
+                 np.array(positions, dtype=np.int32)[use])
 
 
 def moments(panel, cache=None):

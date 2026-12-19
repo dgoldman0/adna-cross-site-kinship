@@ -43,6 +43,8 @@ The replay strips roster fields except the two identifiers, role and damage rest
 
 The [period follow-up](PERIODS.md#reproduction) provides separate commands to reproduce the early and later fits, compare them using pooled marker frequencies, and inspect exclusions at each step. The replay above covers the three original adaptive panels.
 
+The [regional comparison](REGIONAL.md#reproduction-and-records) reuses those three panels and the two independent period fits. It tests interval-specific expectations and the segment model's chromosome percentile adjustment separately. These experiments leave the default screen unchanged.
+
 ## How a pair receives a score
 
 1. **Count differences.** Include at least twelve primary individuals. The marker call floor is one quarter of the panel rounded up, bounded below by eight and above by 50. Require heterozygosity of at least 0.02. Exclude chromosome 6 positions 25–35 million and chromosome 8 positions 7–13 million, inclusive. For allele dosages divided by two, the expected mismatch of the observed calls is `x + y − 2xy`. Sum across jointly observed markers. The unadjusted expectation sums `2p(1 − p)` from the primary sample. Repeat for transversions alone. That subset reduces sensitivity to transition-specific errors and overlaps the full set.

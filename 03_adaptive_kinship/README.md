@@ -6,6 +6,8 @@ This is a development test on public data. The [registered design](DESIGN.md) pr
 
 **The Pacific fit below pooled both periods.** The [independent refits and analysis of missed relatives](PERIODS.md) recovered 86 of the same 128 testable controls, compared with 93 when pooled. All seven additional losses occurred in the later sample. Assigning each person to their highest-weight group placed people from both periods together in four of the five pooled groups. Only four localities spanned both periods, each with just one person in the less represented period. This sample cannot establish whether the model can recover time differences independently of geography.
 
+The [regional experiment](REGIONAL.md) adjusted ordinary sharing in 10-centimorgan intervals. It left pooled recovery at 93 of 128 and reduced later recovery from 72 to 68 of 114. When tested separately, removing the segment model's upper chromosome percentile adjustment reduced segment support between Guam and Saipan from 907 pairs to 19, and combining both changes left seven. The full screen flagged none of those pairs. The segment test still supported all nine pooled Fiji comparisons classified as unrelated.
+
 ## Which divisions recur?
 
 Each of three rotations uses different chromosomes to propose divisions, test them and score pairs. The three Pacific fits ended with 17, 14 and 13 groups. Their broadest division agreed closely. Correlations between rotations in the weight given to placing each pair together ranged from 0.994 to 0.995 at the first split and 0.532 to 0.864 at the final branches. The finer structure depends on the chromosomes used.
