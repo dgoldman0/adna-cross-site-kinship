@@ -1,0 +1,4 @@
+study	columns	tables	same_tables	same_pairs	pairs_sha256
+pacific	genetic_id,master_id,role,damage	11	yes	yes	744e75e8794a30ee79ca4c02fd40ebc5b7e7f9bbb30656510c7a878975f35bdc
+medieval	genetic_id,master_id,role,damage	11	yes	yes	40cff36168096e9c25b982a72245c3f7ddda9c6d8e1552e5e55dc78dd0415300
+viking	genetic_id,master_id,role,damage	11	yes	yes	f6d00484b8013b5e30a60c6876fdaca9a36bb3a948e288aba415e339741e807f

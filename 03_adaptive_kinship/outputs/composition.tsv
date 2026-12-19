@@ -1,0 +1,79 @@
+study	path	region	mass
+pacific	R00	Federated States of Micronesia	1.399439
+pacific	R00	Fiji	2.82915
+pacific	R00	French Polynesia	0.301472
+pacific	R00	Guam	15.265817
+pacific	R00	Indonesia	0.951383
+pacific	R00	Malaysia	0.588074
+pacific	R00	Palau	0.389976
+pacific	R00	Papua New Guinea	0.009245
+pacific	R00	Philippines	0.299175
+pacific	R00	Saipan	39.029587
+pacific	R00	Taiwan	8.830187
+pacific	R00	Tonga	0.504669
+pacific	R01	Federated States of Micronesia	0.393193
+pacific	R01	Fiji	0.596757
+pacific	R01	French Polynesia	0.079601
+pacific	R01	Guam	60.329544
+pacific	R01	Indonesia	0.325196
+pacific	R01	Malaysia	0.116228
+pacific	R01	Palau	0.09761
+pacific	R01	Papua New Guinea	0.003508
+pacific	R01	Philippines	0.071233
+pacific	R01	Saipan	4.924531
+pacific	R01	Taiwan	3.423657
+pacific	R01	Tonga	0.100289
+pacific	R10	Federated States of Micronesia	2.528421
+pacific	R10	Fiji	30.043856
+pacific	R10	French Polynesia	0.366547
+pacific	R10	Indonesia	1.789782
+pacific	R10	Palau	7.591397
+pacific	R10	Papua New Guinea	28.77338
+pacific	R10	Solomon Islands	2.786622
+pacific	R10	Tonga	1.10782
+pacific	R10	Vanuatu	19.76488
+pacific	R110	Federated States of Micronesia	6.678947
+pacific	R110	Fiji	13.315897
+pacific	R110	French Polynesia	1.217155
+pacific	R110	Guam	0.211853
+pacific	R110	Indonesia	2.348019
+pacific	R110	Malaysia	0.231171
+pacific	R110	Palau	5.424988
+pacific	R110	Papua New Guinea	6.951634
+pacific	R110	Philippines	0.096439
+pacific	R110	Saipan	0.597307
+pacific	R110	Solomon Islands	0.210056
+pacific	R110	Taiwan	0.390833
+pacific	R110	Tonga	2.222499
+pacific	R110	Vanuatu	0.224113
+pacific	R111	Fiji	0.214341
+pacific	R111	French Polynesia	0.035226
+pacific	R111	Guam	0.192787
+pacific	R111	Indonesia	2.585621
+pacific	R111	Malaysia	1.064528
+pacific	R111	Palau	1.496029
+pacific	R111	Papua New Guinea	0.262233
+pacific	R111	Philippines	0.533153
+pacific	R111	Saipan	0.448575
+pacific	R111	Solomon Islands	0.003322
+pacific	R111	Taiwan	19.355323
+pacific	R111	Tonga	0.064722
+pacific	R111	Vanuatu	0.011007
+medieval	R	Germany	31.0
+medieval	R	United Kingdom	5.0
+viking	R	Denmark	161.0
+viking	R	Estonia	37.0
+viking	R	Faroe Islands	1.0
+viking	R	Germany	56.0
+viking	R	Greenland	17.0
+viking	R	Iceland	39.0
+viking	R	Ireland	38.0
+viking	R	Italy	5.0
+viking	R	Lithuania	1.0
+viking	R	Netherlands	27.0
+viking	R	Norway	54.0
+viking	R	Poland	178.0
+viking	R	Russia	41.0
+viking	R	Sweden	157.0
+viking	R	Ukraine	4.0
+viking	R	United Kingdom	274.0

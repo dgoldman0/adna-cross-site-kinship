@@ -1,0 +1,4 @@
+held	path	n	effective	left	right	gain	decision
+0	R	1090	1037.0	771	319	0.0006173	no_validation_gain
+1	R	1090	1035.0	401	689	-0.0012708	no_validation_gain
+2	R	1090	1038.0	700	390	0.0003273	no_validation_gain

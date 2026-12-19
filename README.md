@@ -13,6 +13,8 @@ Routine paleogenomic pipelines run kinship detection within single excavations a
 
 - [`02_pacific/`](02_pacific/README.md) — **Pacific and Island Southeast Asia, 1–650 CE and 1242–1881 CE**. Independent screens of 79 early and 223 later people. Site review placed all three stronger later pairs below the 10 km threshold. Three weaker pairs remain unconfirmed. A [pooled calibration check](02_pacific/POOLED.md) flagged all 3,375 later Guam–Saipan comparisons.
 
+- [`03_adaptive_kinship/`](03_adaptive_kinship/README.md) — **Learning nested population structure from ancient genotypes.** An optional [screen for new panels](03_adaptive_kinship/METHOD.md) learns a hierarchy on separate chromosome sets and estimates the expected sharing for each pair. It retained five [recurring Pacific groups](03_adaptive_kinship/figures/pacific.svg) and flagged none of the 3,375 later Guam–Saipan pairs. It recovered 93 of 128 testable Pacific controls and missed some independently supported Viking kin. The original screens remain available for comparison.
+
 ## Data Policy & Reproducibility
 
 All analyses use public ancient DNA archives (`AADR v66.p1`, ENA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 digests in each study's `outputs/inputs.tsv` and ENA provenance manifests. Large genotype matrices and raw sequencing intermediates remain outside Git inside `work/`; every study ships a standalone `verify.py` regression suite.

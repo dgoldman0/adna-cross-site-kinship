@@ -1,0 +1,8 @@
+# Follow-up diagnostics for the first evaluation
+
+The initial Pacific fit recovered a similar first split in all three chromosome rotations and different numbers of leaves. All 35 missed, scorable Pacific controls carried the archive's 2.5d designation. These observations prompted two reporting additions. The original three fits and kinship rules remain frozen.
+
+1. For a descriptive consensus, start at the root. At each node align the two children across rotations by maximizing their minimum weighted Jaccard similarity. Compare each pair of rotations for each child using the sum of smaller weights divided by the sum of larger weights. Keep a split only when all three propose one and the smallest of the six similarities reaches 0.75. Keep the mean of the three fractional assignments at the last shared branch. Show the similarities and where alignment stopped. This display threshold is a reporting choice. The rotations share development data and provide no independent replication of historical populations.
+2. Separate the archive's 1.0d, 2.0d and 2.5d annotations and the Pacific source paper's controls. Count failures of each score rule, allowing overlap. Compare the most similar populations and the control sets on the same three rotations. Use the frozen single-population fit with the same masked families as a diagnostic comparator. Compare how many pairs pass the initial score conditions before the segment and identity checks. The extra comparison isolates the fitted group effects and their residual scaling conditional on the masks. It cannot reproduce the older screen, which uses its own marker, centering and scoring rules.
+
+These diagnostics use the same inputs. They do not change a score, a call or a prior study.

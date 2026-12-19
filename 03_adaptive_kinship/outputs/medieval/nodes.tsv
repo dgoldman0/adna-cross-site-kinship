@@ -1,0 +1,8 @@
+held	path	n	effective	left	right	gain	decision
+0	R	36	29.0	16	20	0.0839538	split
+0	R0	16	13.733	9	7	-0.0986893	no_validation_gain
+0	R1	20	15.267	16	4	0.0	small_branch
+1	R	36	29.0	23	13	-0.0074189	no_validation_gain
+2	R	36	29.0	16	20	0.1223177	split
+2	R0	16	11.333	0	0	0.0	insufficient_support
+2	R1	20	17.667	10	10	-0.0144441	no_validation_gain
