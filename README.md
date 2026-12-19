@@ -17,6 +17,8 @@ Routine paleogenomic pipelines run kinship detection within single excavations a
 
 The [automatic marker stability workflow](03_adaptive_kinship/METHOD.md#automatic-marker-stability) fits a public panel and tests whether the same stretch recurs under 20 marker selections. The [benchmark and control results](03_adaptive_kinship/STABILITY.md) show how to interpret this measure alongside genome-wide evidence.
 
+The [segment background experiment](03_adaptive_kinship/BACKGROUND.md) measures how often similar sharing occurs among other families. The wider search found stable segments in 20 of 35 pairs of known Pacific relatives missed by the combined regional screen. Four of the 20 had enough comparable pairs to resolve a top 5% rank.
+
 ## Data Policy & Reproducibility
 
 All analyses use public ancient DNA archives (`AADR v66.p1`, ENA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 digests in each study's `outputs/inputs.tsv` and ENA provenance manifests. Large genotype matrices and raw sequencing intermediates remain outside Git inside `work/`; every study ships a standalone `verify.py` regression suite.

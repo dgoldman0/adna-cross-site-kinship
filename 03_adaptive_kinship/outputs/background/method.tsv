@@ -1,0 +1,2 @@
+version	sample_limit	pcg64_seed	max_peers	min_overlap	min_ratio	route_all	route_tv	draws	min_votes	min_peers	tail_peers	tail	match_sha256	selection_sha256
+1	50000	20261219	64	0.5	0.5	1.5	0.5	20	11	6	19	0.05	115df010cebfb44494b260a016bd079c316e0cabb2f27824488bf5aece8eb9b4	bae1c89be4aea3f7f934d6bc1d784ecb08bac1e6b196d73f66092a05cbbd9c33

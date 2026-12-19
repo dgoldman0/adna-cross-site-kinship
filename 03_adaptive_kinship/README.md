@@ -16,6 +16,8 @@ The [Epi capture reads](EPI_READS.md) show lower average mismatch in both sets o
 
 The [automatic stability check](METHOD.md#automatic-marker-stability) tests every qualifying pair under 20 reproducible marker selections. In the [five-panel benchmark](STABILITY.md), 88 of 89 known pooled Pacific pairs with screened segment evidence retained the same 12-centimorgan stretch in at least 11 selections. Neither cross-period comparison met that requirement in direct testing. One independently supported Viking comparison also fell short, while two Fiji comparisons classified as unrelated remained stable. The toolkit reports this sensitivity alongside the original genome-wide flags.
 
+The [segment background experiment](BACKGROUND.md) matched each pair to other families with similar coverage and genetic backgrounds. For 157 stable pooled Pacific pairs with at least six comparisons under both methods, apparent stretches occurred in 19.8% of genetically matched comparisons on average, against 7.1% under coverage matching alone. The [wider automatic search](METHOD.md#learning-the-background-of-segment-sharing) found stable sharing in 20 of 35 known pairs the combined screen missed. Only four of those 20 had enough comparisons to resolve the top 5%. The rank remains a supplementary measure.
+
 ## Which divisions recur?
 
 Each of three rotations uses different chromosomes to propose divisions, test them and score pairs. The three Pacific fits ended with 17, 14 and 13 groups. Their broadest division agreed closely. Correlations between rotations in the weight given to placing each pair together ranged from 0.994 to 0.995 at the first split and 0.532 to 0.864 at the final branches. The finer structure depends on the chromosomes used.

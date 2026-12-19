@@ -1,6 +1,7 @@
 """Run a fixed marker selection experiment on a new public panel or the frozen benchmark."""
 import argparse
 from collections import defaultdict
+from contextlib import contextmanager
 import ctypes as ct
 import multiprocessing as mp
 from pathlib import Path
@@ -90,7 +91,20 @@ class Selection:
                 for m in ("all", "tv")}
 
 
-def inspect(k):
+def recurrent_ticks(anchor, repeats):
+    """Sum retained hundredths of a cM across draws, counting full-length overlaps."""
+    total = 0
+    for spans in repeats:
+        for c, a, b in anchor:
+            for d, x, y in spans:
+                if c == d:
+                    length = min(b, y)-max(a, x)
+                    if length >= WIDTH:
+                        total += length
+    return total
+
+
+def inspect(k, *, background=False):
     name, p, result, data, lib, hmm, select, hs, slices = _CONTEXT
     i, j = int(data["i"][k]), int(data["j"][k])
     if not i < j or result.reason[i, j]:
@@ -115,9 +129,25 @@ def inspect(k):
         if a and a["joint"]:
             spans = [(c, x, y) for c, x, y in coincident(tracts) if y-x >= WIDTH]
         record = dict(original=call, joint=int(bool(spans)), **sampler.counts())
+        if background and draw == 0:
+            lengths = [y-x for _, x, y in coincident(tracts) if y-x >= WIDTH]
+            record.update(total=sum(lengths), longest=max(lengths, default=0))
         return record, spans, h, a
 
     record, anchor, _, baseline = run("forward", 0)
+    if background:
+        # The density control diagnoses the sampler. Only priority draws vote.
+        repeats = []
+        if anchor:
+            for draw in range(1, DRAWS+1):
+                _, spans, _, _ = run("priority", draw)
+                repeats.append(spans)
+                sampler.controls.clear()
+        tally = frequencies(anchor, repeats)[0] if anchor else dict(passes=0, votes=0)
+        return dict(index=k, original=record["original"], total=record["total"],
+                    longest=record["longest"], joint=record["joint"], passes=tally["passes"],
+                    votes=tally["votes"], retained=recurrent_ticks(anchor, repeats),
+                    intervals=encode(anchor))
     row = dict(**ids, trigger=int(data["trigger"][k]), ratio=round(float(data["ratio"][0, k]), 7),
                z=round(float(data["z"][0, k]), 6), z_tv=round(float(data["z"][1, k]), 6),
                **record, baseline=encode(anchor))
@@ -145,14 +175,12 @@ def inspect(k):
     return row, records, profiles, baseline
 
 
-def execute(name, panel, result, data, selected, pilot, workers, reverse=False):
-    """Share read-only arrays across workers and put results back in input order."""
+@contextmanager
+def worker_pool(name, panel, result, data, pilot, workers):
+    """Share read-only arrays and the checked segment engine across workers."""
     global _CONTEXT
     if WIDTH != MINIMUM:
         raise ValueError("The frozen minimum interval has changed")
-    if not selected:
-        return []
-    print(name, "baseline comparisons", len(selected), flush=True)
     with tempfile.TemporaryDirectory() as tmp:
         lib, hmm = engine(pilot, tmp, thinning=True)
         select = compile_priority(tmp)
@@ -160,9 +188,17 @@ def execute(name, panel, result, data, selected, pilot, workers, reverse=False):
                     panel.hs.astype(np.float32, copy=False), panel.slices)
         try:
             with mp.get_context("fork").Pool(workers) as pool:
-                batch = pool.map(inspect, selected[::-1] if reverse else selected, chunksize=1)
+                yield pool
         finally:
             _CONTEXT = None
+
+
+def execute(name, panel, result, data, selected, pilot, workers, reverse=False):
+    if not selected:
+        return []
+    print(name, "baseline comparisons", len(selected), flush=True)
+    with worker_pool(name, panel, result, data, pilot, workers) as pool:
+        batch = pool.map(inspect, selected[::-1] if reverse else selected, chunksize=1)
     return batch[::-1] if reverse else batch
 
 

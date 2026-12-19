@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="524" viewBox="0 0 1160 524" role="img" aria-labelledby="title description">
+<title id="title">Availability of comparable pairs for known relatives</title>
+<desc id="description">A rank in the top five percent requires at least nineteen reference pairs. Each bar represents all known relatives with stable segments in one fit. The numbers count pairs of relatives.</desc>
+<rect width="1160" height="524" fill="white"/>
+<g font-family="DejaVu Sans,sans-serif">
+<text x="32" y="42" text-anchor="start" font-size="28" font-weight="700" fill="#142f41">How many stable pairs have enough comparisons for a 5% rank?</text>
+<text x="32" y="77" text-anchor="start" font-size="18" font-weight="400" fill="#435c6c">Each bar shows the known relatives with stable segment evidence in one fit. Numbers count pairs of relatives.</text>
+<rect x="226.000" y="106" width="20.000" height="20" fill="#f0bb80"/>
+<text x="255" y="122" text-anchor="start" font-size="17" font-weight="400" fill="#142f41">0–5 comparisons</text>
+<rect x="456.000" y="106" width="20.000" height="20" fill="#b8d3e3"/>
+<text x="485" y="122" text-anchor="start" font-size="17" font-weight="400" fill="#142f41">6–18 comparisons</text>
+<rect x="693.000" y="106" width="20.000" height="20" fill="#106461"/>
+<text x="722" y="122" text-anchor="start" font-size="17" font-weight="400" fill="#142f41">19 or more comparisons</text>
+<text x="32" y="162" text-anchor="start" font-size="16" font-weight="700" fill="#435c6c">Study panel</text>
+<text x="226" y="162" text-anchor="start" font-size="16" font-weight="700" fill="#435c6c">Available reference pairs per comparison</text>
+<text x="1042" y="162" text-anchor="middle" font-size="16" font-weight="700" fill="#435c6c">Enough / stable</text>
+<text x="32" y="204" text-anchor="start" font-size="19" font-weight="400" fill="#142f41">Pacific, pooled</text>
+<rect x="226.000" y="179" width="59.000" height="38" fill="#f0bb80"/>
+<text x="255.5" y="204" text-anchor="middle" font-size="18" font-weight="700" fill="#142f41">9</text>
+<rect x="285.000" y="179" width="399.889" height="38" fill="#b8d3e3"/>
+<text x="484.94" y="204" text-anchor="middle" font-size="18" font-weight="700" fill="#142f41">61</text>
+<rect x="684.889" y="179" width="249.111" height="38" fill="#106461"/>
+<text x="809.44" y="204" text-anchor="middle" font-size="18" font-weight="700" fill="white">38</text>
+<text x="1042" y="204" text-anchor="middle" font-size="20" font-weight="700" fill="#142f41">38 / 108</text>
+<text x="32" y="258" text-anchor="start" font-size="19" font-weight="400" fill="#142f41">Pacific, early</text>
+<rect x="226.000" y="233" width="472.000" height="38" fill="#f0bb80"/>
+<text x="462.0" y="258" text-anchor="middle" font-size="18" font-weight="700" fill="#142f41">8</text>
+<rect x="698.000" y="233" width="236.000" height="38" fill="#b8d3e3"/>
+<text x="816.0" y="258" text-anchor="middle" font-size="18" font-weight="700" fill="#142f41">4</text>
+<text x="1042" y="258" text-anchor="middle" font-size="20" font-weight="700" fill="#142f41">0 / 12</text>
+<text x="32" y="312" text-anchor="start" font-size="19" font-weight="400" fill="#142f41">Pacific, later</text>
+<rect x="226.000" y="287" width="52.168" height="38" fill="#f0bb80"/>
+<text x="252.08" y="312" text-anchor="middle" font-size="18" font-weight="700" fill="#142f41">7</text>
+<rect x="278.168" y="287" width="544.042" height="38" fill="#b8d3e3"/>
+<text x="550.19" y="312" text-anchor="middle" font-size="18" font-weight="700" fill="#142f41">73</text>
+<rect x="822.211" y="287" width="111.789" height="38" fill="#106461"/>
+<text x="878.11" y="312" text-anchor="middle" font-size="18" font-weight="700" fill="white">15</text>
+<text x="1042" y="312" text-anchor="middle" font-size="20" font-weight="700" fill="#142f41">15 / 95</text>
+<text x="32" y="366" text-anchor="start" font-size="19" font-weight="400" fill="#142f41">Medieval</text>
+<rect x="226.000" y="341" width="354.000" height="38" fill="#f0bb80"/>
+<text x="403.0" y="366" text-anchor="middle" font-size="18" font-weight="700" fill="#142f41">2</text>
+<rect x="580.000" y="341" width="354.000" height="38" fill="#b8d3e3"/>
+<text x="757.0" y="366" text-anchor="middle" font-size="18" font-weight="700" fill="#142f41">2</text>
+<text x="1042" y="366" text-anchor="middle" font-size="20" font-weight="700" fill="#142f41">0 / 4</text>
+<text x="32" y="420" text-anchor="start" font-size="19" font-weight="400" fill="#142f41">Viking Age</text>
+<rect x="226.000" y="395" width="708.000" height="38" fill="#106461"/>
+<text x="580.0" y="420" text-anchor="middle" font-size="18" font-weight="700" fill="white">49</text>
+<text x="1042" y="420" text-anchor="middle" font-size="20" font-weight="700" fill="#142f41">49 / 49</text>
+<rect x="32.000" y="453" width="1096.000" height="1" fill="#cad9de"/>
+<text x="32" y="481" text-anchor="start" font-size="17" font-weight="400" fill="#435c6c">Each reference pair uses two distinct inferred families. Neither family can appear again for that comparison.</text>
+<text x="32" y="507" text-anchor="start" font-size="17" font-weight="400" fill="#435c6c">The pooled Pacific fit reuses people from the two period fits. A small reference group leaves the rank unresolved.</text>
+</g></svg>
