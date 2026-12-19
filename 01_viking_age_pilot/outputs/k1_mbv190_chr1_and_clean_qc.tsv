@@ -1,0 +1,5 @@
+check	n_sites	raw_R_vs_VK20	n_hom_vs_VK20	raw_ibs0_vs_VK20	raw_ibs0_vs_wes056	clean_chrX_tv_contam_pct
+mbv190_chr1_175.4-193.4Mb_INSIDE	4836	0.6862	2446	0.00123	0.00083	0.67
+mbv190_chr1_flank_OUTSIDE	6304	0.8943	3338	0.14649	0.0	0.67
+mbv190_clean_chrX_60-85Mb_MAPQ30_BQ30	8331	NA	0	NA	NA	0.67
+mbv250_clean_chrX_60-85Mb_MAPQ30_BQ30	8588	NA	0	NA	NA	0.633

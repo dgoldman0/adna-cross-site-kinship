@@ -1,0 +1,4 @@
+sample_id	scope	inferred_sex	cov_chr14	cov_chr22	cov_chrX	x_to_aut_ratio	mean_read_len	ct_5p_pos1_pct	ga_3p_pos1_pct	trim_bp_applied	male_chrX_tv_sites_2x	male_chrX_contam_est_pct
+mbv111	full_23chr	F	0.875	0.764	0.836	1.02	80.6	9.05	9.07	5	0	
+mbv190	anchor_slices_chr14_22_X_3d	M	16.399	15.129	8.114	0.515	81.5	6.04	6.19	5	8331	0.67
+mbv250	anchor_slices_chr14_22_X_3d	M	21.638	19.32	10.855	0.53	85.7	3.93	4.05	5	8588	0.633

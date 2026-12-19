@@ -1,0 +1,26 @@
+# Large intermediates, genotype matrices, BAMs/VCFs, and build artifacts
+**/work/
+work/
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.bam
+*.bam.bai
+*.cram
+*.crai
+*.bcf
+*.bcf.csi
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+*.geno
+*.geno.zst
+*.bed
+*.bim
+*.fam
+*.so
+*.o
+__pycache__/
+*.pyc
+.DS_Store

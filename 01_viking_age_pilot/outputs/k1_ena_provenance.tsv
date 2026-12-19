@@ -1,0 +1,5 @@
+sample_id	study_accession	run_accession	file_name	genome_build	scope	size_bytes_full	ena_md5_verified	publication
+mbv111	PRJEB87513	ERR16680370	mbv111_merged.6files.040822.hs37d5.fa.cons.90perc.bam	GRCh37_hs37d5	full_23chr	2125328552	96b763f90b97d25790bf8e252c98ed1c	Krzewinska et al. (2026) Science Advances (PMC13353417)
+mbv111	PRJEB87513	ERR16680370	mbv111_merged.6files.040822.hs37d5.fa.cons.90perc.bam.bai	GRCh37_hs37d5	index	7436672	d1c31211468e557516a5af06968c2f33	Krzewinska et al. (2026) Science Advances (PMC13353417)
+mbv190	PRJEB87513	ERR16680394	mbv190_merged.6files.040822.hs37d5.fa.cons.90perc.bam.bai	GRCh37_hs37d5	remote_bai_slices_chr14_22_X_3d	8983184	0544ac73a9764200ae49adc716bfa01d	Krzewinska et al. (2026) Science Advances (PMC13353417)
+mbv250	PRJEB87513	ERR16680404	mbv250_merged.6files.080822.hs37d5.fa.cons.90perc.bam.bai	GRCh37_hs37d5	remote_bai_slices_chr14_22_X_3d	9067664	8ddaa13422eef155855dab4eef1357da	Krzewinska et al. (2026) Science Advances (PMC13353417)

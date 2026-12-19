@@ -1,0 +1,6 @@
+input_id	public_source_accession	size_bytes	sha256
+AADR_v66p1_2M_geno_zst	AADR v66.p1 2M public ancient/modern genotype archive (selected 1,102 public Viking-horizon rows streamed)	3798700047	298918b354106031b568d552e5655219a7e919c05c7f15060c5c7eb447c1bd92
+AADR_v66p1_2M_ind	AADR v66.p1 2M individual metadata (v66.p1_2M_compatibility.aadr.patch.PUB.ind)	1017856	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b
+AADR_v66p1_2M_snp_manifest	AADR v66.p1 2M SNP manifest & GRCh37 genetic map (v66.p1_2M_compatibility.aadr.patch.PUB.snp)	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+AADR_v66p1_1240K_anno	AADR v66.p1 sample QC, locality, uniparental, and radiocarbon/contextual date annotations (.anno)	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+UCSC_hg19ToHg38_chain	UCSC Genome Browser hg19ToHg38.over.chain.gz (1240K + chrX GRCh37->GRCh38 liftover)	227698	5c0598e500ceb5a78c73086929e8ef993aec309bcafb595139b53d440b125a1d

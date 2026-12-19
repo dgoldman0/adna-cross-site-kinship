@@ -1,0 +1,3 @@
+region	n_gp99_snps	imp_ibs0_mism_count	imp_ibs0_mism_rate	unimputed_wes_hom_snps	unimputed_wes_hom_mism_count	unimputed_wes_hom_mism_rate	note
+chrX_INSIDE_71.5-123.5Mb	14603	1	6.8e-05	3256	10	0.003071	target-unimputed wes056 raw PL vs GP>=0.99 VK20
+chrX_OUTSIDE_tract	25240	2662	0.105468	5167	750	0.145152	target-unimputed wes056 raw PL vs GP>=0.99 VK20

@@ -1,0 +1,16 @@
+# Ancient DNA Cross-Site Kinship & Haplotype Discovery (`adna-cross-site-kinship`)
+
+A standalone public paleogenomic research repository evaluating scalable, ascertainment-invariant cross-site kinship and identity-by-descent (IBD) screening across published ancient DNA cohorts.
+
+Routine paleogenomic pipelines run kinship detection within single excavations and restrict imputed IBD (`ancIBD`) to genomes carrying at least 600,000 targeted SNPs, leaving cross-study genealogies and lower-coverage genomes under-screened. This repository pairs:
+
+1. **Stage 1–2 (`AADR v66.p1` `2M` genotype screen, zero sequencing downloads):** Double-centered heterozygosity-normalized pairwise mismatch ($R_{\mathrm{dc}}$) and calibrated $Z$-scores ($Z_{\mathrm{all}}$, $Z_{\mathrm{tv}}$) across all cross-site pairs, followed by an exact $0.75\,e_0$ two-state pseudo-haploid IBD1 hidden Markov model (all SNPs and strict transversions) with derived-versus-reference allele-sharing symmetry checks.
+2. **Stage 3 (Targeted raw-BAM validation):** Full diploid `GLIMPSE2` imputation, phased `ancIBD v0.8`, `1000G EUR`-AF calibrated unphased GP-Cotterman IBD1/IBD2 calling, imputation-free two-BAM raw pileup verification, Mendelian family nesting, `hapROH`, and full-plus-half collateral pedigree simulation on candidate pairs.
+
+## Studies
+
+- [`01_viking_age_pilot/`](01_viking_age_pilot/README.md) — **Pilot 1: Viking-Age North Sea, Baltic & North Atlantic Horizon (`600–1250 CE`)**. Cross-site and cross-study kinship screen across `1,090` primary ancient genomes (`535,547` cross-site pairs; `13` publications; `16` countries; `624` sub-`600k`-SNP genomes). Manuscript: [`01_viking_age_pilot/paper/paper.pdf`](01_viking_age_pilot/paper/paper.pdf).
+
+## Data Policy & Reproducibility
+
+All analyses use strictly public ancient DNA archives (`AADR v66.p1`, ENA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 digests in each study's `outputs/inputs.tsv` and ENA provenance manifests. Large genotype matrices and raw sequencing intermediates remain outside Git inside `work/`; every study ships a standalone `verify.py` regression suite.

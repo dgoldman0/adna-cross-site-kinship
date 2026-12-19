@@ -1,0 +1,4 @@
+sample_id	study_accession	run_accession	file_name	genome_build	size_bytes_approx	ena_md5_verified	publication
+VK20	PRJEB37976	ERR4059487	VK20.final.bam	GRCh37	1846835937	49db012cf8c80edb23ac86a55dd6e5e8	Margaryan et al. (2020) Nature
+wes056	PRJEB57364	ERR10643317	wes056.bam	GRCh38	8138962698	9a0bed2e0c524effdebd113e937aafd2	Rodriguez-Varela et al. (2023) Cell
+wes056	PRJEB57364	ERR10643317	wes056.bam.bai	GRCh38	9122611	7b1e42f88e9be0d7e65c57f647154b8c	Rodriguez-Varela et al. (2023) Cell

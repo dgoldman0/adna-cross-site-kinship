@@ -1,0 +1,8 @@
+pair	category	ancibd_sum_ge8_cm	ancibd_sum_ge12_cm	ancibd_n_ge8	ancibd_max_cm	ancibd_ibd2_cm	ancibd_chrX_ge8_cm	uhmm_ibd1_ge6_cm	uhmm_ibd2_ge6_cm	uhmm_sum_ge8_cm	uhmm_sum_ge12_cm	uhmm_n_ge8	uhmm_max_cm	uhmm_llr_ge8
+PCA0238 x PCA0244	Cluster2_cross_site	40.57	14.02	4	14.02	0	0.0	284.73	0.0	278.54	250.4	15	41.05	671.62
+PCA0238 x PCA0246	Cluster2_cross_site	22.24	14.03	2	14.03	0	0.0	575.59	0.0	553.83	495.53	24	69.84	1267.3
+PCA0244 x PCA0246	Cluster2_within_Rumin_ctrl	2087.33	1865.22	87	85.14	0	64.19	2320.45	643.59	2964.05	2955.76	46	189.04	12143.95
+PCA0333 x PCA0386	Cluster3_audit_cross_site	135.76	49.98	12	21.63	0	0.0	2751.98	0.0	2745.35	2685.39	58	171.52	6842.25
+PCA0238 x PCA0333	NegCtrl_cross_cluster	12.33	12.33	1	12.33	0	0.0	356.46	0.0	328.89	242.21	22	32.03	967.37
+PCA0244 x PCA0333	NegCtrl_cross_cluster	0.0	0.0	0	6.96	0	0.0	126.39	0.0	102.98	53.59	9	13.94	337.83
+PCA0246 x PCA0333	NegCtrl_cross_cluster	9.03	0.0	1	9.03	0	0.0	157.0	0.0	128.24	89.32	9	29.46	385.35

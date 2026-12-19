@@ -1,0 +1,4 @@
+pair	category	eur_uhmm_ibd1_ge8	eur_uhmm_ibd2_ge8	eur_uhmm_sum_ge8	eur_uhmm_sum_ge12	eur_uhmm_n_ge8	eur_uhmm_max_cm	eur_uhmm_llr
+VK20 x wes056	Cluster1_cross_study	218.16	0.0	218.16	176.71	10	64.28	1060.39
+VK20 x mbv111	Cluster1_mother	329.95	0.0	329.95	285.84	16	65.05	1458.33
+wes056 x mbv111	PosCtrl_mother_daughter	3520.18	0.0	3520.18	3520.18	22	284.22	16626.83

@@ -1,0 +1,6 @@
+sample_id	cluster	site	study_accession	run_accession	file_name	genome_build	size_bytes	ena_md5_verified	publication
+PCA0238	Cluster2	Poznan-Srodka	PRJEB48333	ERR7179707	PCA0238_merged.bam	GRCh37_hg19	462912054	42dc207ebcaaf848d9bb12d1f8d18719	Stolarek et al. (2023) Genome Biology
+PCA0244	Cluster2	Rumin	PRJEB48333	ERR7179711	PCA0244_merged.bam	GRCh37_hg19	888985672	2e11628cdbaf80a4d531c56a27fa177d	Stolarek et al. (2023) Genome Biology
+PCA0246	Cluster2	Rumin	PRJEB48333	ERR7179713	PCA0246_merged.bam	GRCh37_hg19	1059498617	011a43cd82e9090b5cd8f908aede4aca	Stolarek et al. (2023) Genome Biology
+PCA0333	Cluster3	Ostrow_Lednicki	PRJEB48333	ERR7179742	PCA0333_merged.bam	GRCh37_hg19	2726092938	9a4614f400197c2537703b6b30e26066	Stolarek et al. (2023) Genome Biology
+PCA0386	Cluster3	Santok	PRJEB48333	ERR7179770	PCA0386_merged.bam	GRCh37_hg19	649426343	0c6bbc897eb1ff0c8a3306d966a77de6	Stolarek et al. (2023) Genome Biology

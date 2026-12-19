@@ -1,0 +1,3 @@
+sample_id	sex	build	cov_chr22	cov_chrX	x_to_aut_ratio	mean_read_len	ct_5p_pos1_pct	ga_3p_pos1_pct	trim_bp	male_chrX_tv_sites_2x	male_chrX_contam_est_pct	note
+VK20	M	GRCh37	0.5718	0.2566	0.449	65.7	12.98	10.9	5	1492	0.7	native GRCh37, 5bp end-masked
+wes056	F	GRCh38	4.3429	5.0368	1.16	119.1	rescaled_rsc	rescaled_rsc	0	0	NA	GRCh38 MapDamage-rescaled; lifted to b37 via UCSC hg19ToHg38 for GLIMPSE2 --input-gl

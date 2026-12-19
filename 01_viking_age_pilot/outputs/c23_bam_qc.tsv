@@ -1,0 +1,6 @@
+sample_id	cluster	site	inferred_sex	cov_chr22	cov_chrX	x_to_aut_ratio	mean_rlen_all	mean_rlen_damaged	mean_rlen_undamaged	ct_5p_pos1_pct	ga_3p_pos1_pct	pub_angsd_x_contam_pct	pub_schmutzi_mt_contam_pct
+PCA0238	Cluster2	Poznan-Srodka	M	0.0938	0.0509	0.543	81.6	83.7	82.1	1.79	2.07	0.38	1.0
+PCA0244	Cluster2	Rumin	M	0.1939	0.1057	0.545	74.9	75.6	75.0	3.91	4.18	0.64	2.0
+PCA0246	Cluster2	Rumin	M	0.1637	0.0917	0.56	68.0	67.7	68.2	5.45	5.66	0.93	2.0
+PCA0333	Cluster3	Ostrow_Lednicki	M	0.3924	0.1995	0.508	105.5	105.8	105.5	2.08	2.07	0.37	25.0
+PCA0386	Cluster3	Santok	M	0.0591	0.0399	0.675	129.5	119.9	129.8	3.19	3.07	3.83	1.0

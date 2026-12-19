@@ -1,0 +1,8 @@
+pair	category	eur_uhmm_ibd1_ge8	eur_uhmm_ibd2_ge8	eur_uhmm_sum_ge8	eur_uhmm_sum_ge12	eur_uhmm_n_ge8	eur_uhmm_max_cm	eur_uhmm_llr
+PCA0238 x PCA0244	Cluster2_cross_site	10.97	0.0	10.97	0.0	1	10.97	29.2
+PCA0238 x PCA0246	Cluster2_cross_site	75.64	0.0	75.64	35.56	6	21.73	186.4
+PCA0244 x PCA0246	Cluster2_within_Rumin_full_brothers	2176.18	600.56	2776.74	2776.74	44	185.12	10534.0
+PCA0333 x PCA0386	Cluster3_audit_cross_site	1322.96	0.0	1322.96	1262.35	45	127.84	2982.31
+PCA0238 x PCA0333	NegCtrl_cross_cluster	34.17	0.0	34.17	25.93	2	25.93	110.54
+PCA0244 x PCA0333	NegCtrl_cross_cluster	0.0	0.0	0.0	0.0	0	0.0	0.0
+PCA0246 x PCA0333	NegCtrl_cross_cluster	0.0	0.0	0.0	0.0	0	0.0	0.0

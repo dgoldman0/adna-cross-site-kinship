@@ -1,0 +1,7 @@
+gate	metric	detail	status
+Gate1_self_duplicates	n=12	med_Rdc_all=0.5053, med_Rdc_tv=0.4971	PASS
+Gate2_aadr_known_kin_recall	68/68	all=100.0%; ov>=10k: 59/59 (100.0%)	PASS
+Gate3a_neg_ctrl_hi_fpr	0/200	FPR=0.00%, max_Z_all=2.84, max_llr_all=9.49	PASS
+Gate3b_neg_ctrl_lowcov_fpr	0/200	FPR=0.00%, max_Z_all=3.06, max_llr_all=8.65	PASS
+Gate3c_neg_ctrl_same_country_fpr	0/200	FPR=0.00%, max_Z_all=2.82, max_llr_all=9.68	PASS
+Stage2_bonferroni_xsite_hits	n=13	tier1_hmm=5, tier2_kin=8, sub600k=11, cross_study=3, dup_flag=0	INFO

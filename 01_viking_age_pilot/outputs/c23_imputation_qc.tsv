@@ -1,0 +1,6 @@
+sample_id	cluster	site	n_1240k_snps	chr3_gp99_frac	aut_gp99_frac	aut_gp90_frac	passes_ancibd_chr3_70pct
+PCA0238	Cluster2	Poznan-Srodka	1101011	0.4643	0.4453	0.6798	False
+PCA0244	Cluster2	Rumin	1101011	0.6659	0.6493	0.8231	False
+PCA0246	Cluster2	Rumin	1101011	0.6484	0.6241	0.8091	False
+PCA0333	Cluster3	Ostrow_Lednicki	1101011	0.8892	0.8782	0.9501	True
+PCA0386	Cluster3	Santok	1101011	0.3701	0.3481	0.5916	False
