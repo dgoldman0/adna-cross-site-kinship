@@ -8,6 +8,8 @@ This is a development test on public data. The [registered design](DESIGN.md) pr
 
 The [regional experiment](REGIONAL.md) adjusted ordinary sharing in 10-centimorgan intervals. It left pooled recovery at 93 of 128 and reduced later recovery from 72 to 68 of 114. When tested separately, removing the segment model's upper chromosome percentile adjustment reduced segment support between Guam and Saipan from 907 pairs to 19, and combining both changes left seven. The full screen flagged none of those pairs. The segment test still supported all nine pooled Fiji comparisons classified as unrelated.
 
+The [Epi Island case](EPI.md) shows how a pair separated by at least 960 years could pass the segment test despite failing the full screen. The two marker panels initially agreed on 67.01 centimorgans. Removing both chromosomes where they agreed left enough evidence in different locations for the segment test to pass.
+
 ## Which divisions recur?
 
 Each of three rotations uses different chromosomes to propose divisions, test them and score pairs. The three Pacific fits ended with 17, 14 and 13 groups. Their broadest division agreed closely. Correlations between rotations in the weight given to placing each pair together ranged from 0.994 to 0.995 at the first split and 0.532 to 0.864 at the final branches. The finer structure depends on the chromosomes used.

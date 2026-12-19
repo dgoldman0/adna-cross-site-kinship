@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="642" viewBox="0 0 1200 642" role="img" aria-labelledby="title desc">
+<title id="title">Epi Island, I4096 and I4106</title>
+<desc id="desc">Selecting markers from low to high map positions yielded shared intervals on chromosomes 9 and 13. Selecting from high to low moved them to chromosomes 4 and 11. The larger marker panel still reported segments on chromosomes 9 and 13.</desc>
+<rect width="100%" height="100%" fill="#FCFCF9"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="40.00" y="45" fill="#126A6C" font-size="17" font-weight="700" text-anchor="start">Epi Island  /  I4096 and I4106</text>
+<text x="40.00" y="89" fill="#152F40" font-size="32" font-weight="700" text-anchor="start">Changing marker selection moved the shared intervals</text>
+<rect x="42.00" y="116" width="24.00" height="13" rx="2" fill="#126A6C"/>
+<text x="76.00" y="129" fill="#152F40" font-size="16" font-weight="400" text-anchor="start">All markers</text>
+<rect x="235.00" y="116" width="24.00" height="13" rx="2" fill="#6A599E"/>
+<text x="269.00" y="129" fill="#152F40" font-size="16" font-weight="400" text-anchor="start">Transversions</text>
+<rect x="448.00" y="116" width="24.00" height="13" rx="2" fill="#F4BD56"/>
+<text x="482.00" y="129" fill="#152F40" font-size="16" font-weight="400" text-anchor="start">Overlap</text>
+<text x="1159.00" y="129" fill="#405B6C" font-size="16" font-weight="400" text-anchor="end">Map position in centimorgans (cM)</text>
+<text x="40.00" y="184" fill="#405B6C" font-size="16" font-weight="700" text-anchor="start">Chromosome</text>
+<rect x="27.00" y="229" width="1146.00" height="78" rx="4" fill="#EDF2F1"/>
+<text x="96.00" y="276" fill="#152F40" font-size="23" font-weight="700" text-anchor="middle">9</text>
+<text x="96.00" y="355" fill="#152F40" font-size="23" font-weight="700" text-anchor="middle">13</text>
+<rect x="27.00" y="387" width="1146.00" height="78" rx="4" fill="#EDF2F1"/>
+<text x="96.00" y="434" fill="#152F40" font-size="23" font-weight="700" text-anchor="middle">4</text>
+<text x="96.00" y="513" fill="#152F40" font-size="23" font-weight="700" text-anchor="middle">11</text>
+<text x="194.00" y="184" fill="#152F40" font-size="19" font-weight="700" text-anchor="start">Lower positions first</text>
+<text x="648.00" y="184" fill="#126A6C" font-size="19" font-weight="700" text-anchor="end">67.01 cM</text>
+<text x="194.00" y="215" fill="#405B6C" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="194.00" y="229" width="1.00" height="314" rx="0" fill="#CFDAD9"/>
+<text x="262.18" y="215" fill="#405B6C" font-size="14" font-weight="400" text-anchor="middle">30</text>
+<rect x="262.18" y="229" width="1.00" height="314" rx="0" fill="#CFDAD9"/>
+<text x="330.36" y="215" fill="#405B6C" font-size="14" font-weight="400" text-anchor="middle">60</text>
+<rect x="330.36" y="229" width="1.00" height="314" rx="0" fill="#CFDAD9"/>
+<text x="398.55" y="215" fill="#405B6C" font-size="14" font-weight="400" text-anchor="middle">90</text>
+<rect x="398.55" y="229" width="1.00" height="314" rx="0" fill="#CFDAD9"/>
+<text x="466.73" y="215" fill="#405B6C" font-size="14" font-weight="400" text-anchor="middle">120</text>
+<rect x="466.73" y="229" width="1.00" height="314" rx="0" fill="#CFDAD9"/>
+<text x="534.91" y="215" fill="#405B6C" font-size="14" font-weight="400" text-anchor="middle">150</text>
+<rect x="534.91" y="229" width="1.00" height="314" rx="0" fill="#CFDAD9"/>
+<rect x="280.34" y="249" width="72.05" height="16" rx="2" fill="#126A6C"/>
+<rect x="308.39" y="271" width="95.89" height="16" rx="2" fill="#6A599E"/>
+<rect x="308.39" y="249" width="44.00" height="38" rx="1" fill="#F4BD56"/>
+<text x="648.00" y="274" fill="#152F40" font-size="17" font-weight="700" text-anchor="end">19.36</text>
+<rect x="194.75" y="328" width="145.45" height="16" rx="2" fill="#126A6C"/>
+<rect x="195.43" y="350" width="108.30" height="16" rx="2" fill="#6A599E"/>
+<rect x="195.43" y="328" width="108.30" height="38" rx="1" fill="#F4BD56"/>
+<text x="648.00" y="353" fill="#152F40" font-size="17" font-weight="700" text-anchor="end">47.65</text>
+<text x="648.00" y="432" fill="#405B6C" font-size="17" font-weight="700" text-anchor="end">0</text>
+<text x="648.00" y="511" fill="#405B6C" font-size="17" font-weight="700" text-anchor="end">0</text>
+<text x="699.00" y="184" fill="#152F40" font-size="19" font-weight="700" text-anchor="start">Higher positions first</text>
+<text x="1153.00" y="184" fill="#126A6C" font-size="19" font-weight="700" text-anchor="end">72.52 cM</text>
+<text x="699.00" y="215" fill="#405B6C" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<rect x="699.00" y="229" width="1.00" height="314" rx="0" fill="#CFDAD9"/>
+<text x="767.18" y="215" fill="#405B6C" font-size="14" font-weight="400" text-anchor="middle">30</text>
+<rect x="767.18" y="229" width="1.00" height="314" rx="0" fill="#CFDAD9"/>
+<text x="835.36" y="215" fill="#405B6C" font-size="14" font-weight="400" text-anchor="middle">60</text>
+<rect x="835.36" y="229" width="1.00" height="314" rx="0" fill="#CFDAD9"/>
+<text x="903.55" y="215" fill="#405B6C" font-size="14" font-weight="400" text-anchor="middle">90</text>
+<rect x="903.55" y="229" width="1.00" height="314" rx="0" fill="#CFDAD9"/>
+<text x="971.73" y="215" fill="#405B6C" font-size="14" font-weight="400" text-anchor="middle">120</text>
+<rect x="971.73" y="229" width="1.00" height="314" rx="0" fill="#CFDAD9"/>
+<text x="1039.91" y="215" fill="#405B6C" font-size="14" font-weight="400" text-anchor="middle">150</text>
+<rect x="1039.91" y="229" width="1.00" height="314" rx="0" fill="#CFDAD9"/>
+<rect x="773.82" y="249" width="73.00" height="16" rx="2" fill="#126A6C"/>
+<text x="1153.00" y="274" fill="#405B6C" font-size="17" font-weight="700" text-anchor="end">0</text>
+<rect x="706.00" y="328" width="105.20" height="16" rx="2" fill="#126A6C"/>
+<text x="1153.00" y="353" fill="#405B6C" font-size="17" font-weight="700" text-anchor="end">0</text>
+<rect x="814.82" y="407" width="186.80" height="16" rx="2" fill="#126A6C"/>
+<rect x="727.73" y="429" width="162.86" height="16" rx="2" fill="#6A599E"/>
+<rect x="814.82" y="407" width="75.77" height="38" rx="1" fill="#F4BD56"/>
+<text x="1153.00" y="432" fill="#152F40" font-size="17" font-weight="700" text-anchor="end">33.34</text>
+<rect x="909.43" y="486" width="130.82" height="16" rx="2" fill="#126A6C"/>
+<rect x="951.20" y="508" width="110.36" height="16" rx="2" fill="#6A599E"/>
+<rect x="951.20" y="486" width="89.05" height="38" rx="1" fill="#F4BD56"/>
+<text x="1153.00" y="511" fill="#152F40" font-size="17" font-weight="700" text-anchor="end">39.18</text>
+<rect x="40.00" y="557" width="1120.00" height="1" rx="0" fill="#ADBFBD"/>
+<text x="40.00" y="588" fill="#152F40" font-size="16" font-weight="400" text-anchor="start">Each row shows the two marker panels on the same genetic map. The numbers at right give their overlap in cM.</text>
+<text x="40.00" y="616" fill="#405B6C" font-size="16" font-weight="400" text-anchor="start">Only chromosomes with overlap in either run appear here. Both runs met the segment criteria and failed the full screen.</text>
+</g></svg>

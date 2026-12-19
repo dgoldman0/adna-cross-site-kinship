@@ -1,0 +1,7 @@
+region	group	pairs	half_span	comparable	as_similar
+chr13_0.63	I4096.AG	10	0	10	0
+chr13_0.63	I4106.AG	10	0	10	4
+chr13_0.63	neither	45	0	45	7
+chr9_50.33	I4096.AG	10	0	10	3
+chr9_50.33	I4106.AG	10	0	10	0
+chr9_50.33	neither	45	0	45	1

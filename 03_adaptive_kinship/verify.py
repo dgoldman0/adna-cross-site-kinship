@@ -400,6 +400,126 @@ def verify_regional():
     print("Regional predictions, matched calls, diagnostic segments and Viking intervals verified.")
 
 
+def verify_epi():
+    from epi_figure import OUTPUT as epi_svg, draw as epi_draw
+
+    def rows(name):
+        return get("epi/"+name)
+
+    sources = rows("inputs")
+    assert sources[:3] == get("pacific/sources") and len(sources) == 8
+    for entry, path in zip(sources[3:7], [OUT/"pacific/memberships.tsv", OUT/"regional/pooled/checks.tsv",
+                                         P/"pooled/controls.tsv", P/"pooled/flag_comparison.tsv"]):
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == entry["sha256"]
+    assert sources[-1]["sha256"] == "b10a8747538d22e7943730a2867d74466f26f1307fea8842ad7191d83f4190ab"
+    roster = {r["genetic_id"]: r for r in table(P/"pooled/roster.tsv") if r["role"] == "PRIMARY"}
+    ids = ("I4096.AG", "I4106.AG")
+    assert tuple(r["genetic_id"] for r in rows("people")) == ids
+    for r in rows("people"):
+        assert all(roster[r["genetic_id"]][name] == value for name, value in r.items())
+    assert {r["skeletal_code"] for r in rows("people")} == {"BURU5B", "WAMB2"}
+    date, = [r for r in table(P/"pooled/flag_comparison.tsv") if key(r) == ids]
+    assert float(date["gap_years"]) == 1165 and int(date["interval_gap"]) == 960
+    saved = {key(r): r for r in get("regional/pooled/checks")}
+    assert numbers(saved[ids], "base_pass", "new_pass") == (0, 0)
+    selected = [k for k, r in saved.items() if "prior_across" in r["groups"].split(",")
+                and r["plain_regional"] == "segment"]
+    assert len(selected) == 6 and max(selected, key=lambda k: float(saved[k]["plain_regional_overlap_cm"])) == ids
+    chrom = rows("chromosomes")
+    assert [int(r["chrom"]) for r in chrom] == list(range(1, 23))
+    assert all(.89 < float(r["ratio"]) < 1.02 and not int(r["shared_component"]) for r in chrom)
+    tests = {r["test"]: r for r in rows("tests")}
+    assert len(tests) == len(rows("tests")) == 30
+    assert all(tests[f"omit_{c}"]["disposition"] == "segment" for c in range(1, 23))
+    assert tests["omit_shared"]["disposition"] == "segment" and float(tests["omit_shared"]["overlap_cm"]) == 0
+    assert tests["only_shared"]["disposition"] == "genome" and tests["only_shared"]["routes"] == "none"
+    for v in VARIANTS:
+        assert tests[v]["disposition"] == saved[ids][v]
+        assert tests[v]["overlap_cm"] == saved[ids][v+"_overlap_cm"]
+    for k in ("ibd_cm_all", "ibd_cm_tv", "llr_all", "llr_tv", "overlap_cm"):
+        assert abs(float(tests["plain_regional"][k]) - sum(float(tests[t][k])
+                   for t in ("only_shared", "omit_shared"))) < .011
+    # Reconstruct intersections on an integer grid in hundredths of a centimorgan.
+    tracks = defaultdict(set)
+    counts = Counter()
+    for t in rows("tracts"):
+        c, a, b, n = numbers(t, "chrom", "start_bp", "end_bp", "n_snps")
+        lo, hi = (round(100*float(t[f])) for f in ("start_cm", "end_cm"))
+        assert 1 <= c <= 22 and a < b and n >= 14 and abs(hi-lo-100*float(t["len_cm"])) < 1.01
+        k = t["test"], t["mode"]
+        cells = set(range(c*100000+lo, c*100000+hi))
+        assert tracks[k].isdisjoint(cells)
+        tracks[k].update(cells)
+        counts[k] += 1
+    joint = {}
+    for v in (*VARIANTS, "disjoint", "reverse"):
+        for m in ("all", "tv"):
+            assert counts[v, m] == int(tests[v]["n_tracts_"+m])
+        joint[v] = tracks[v, "all"] & tracks[v, "tv"]
+        assert len(joint[v]) == round(100*float(tests[v]["overlap_cm"]))
+    assert tracks["disjoint", "tv"] == tracks["plain_regional", "tv"]
+    assert {x//100000 for x in joint["reverse"]} == {4, 11}
+    focus = {r["region"]: r for r in rows("intersections")}
+    assert len(focus) == 2 and {int(r["chrom"]) for r in focus.values()} == {9, 13}
+    for r in focus.values():
+        c = int(r["chrom"])
+        part = {x for x in joint["plain_regional"] if x//100000 == c}
+        assert part == set(range(*[c*100000+round(100*float(r[k])) for k in ("start_cm", "end_cm")]))
+        for v, sites in joint.items():
+            assert len(part & sites) == round(100*float(r[v+"_cm"]))
+        assert len(part.intersection(*(joint[v] for v in VARIANTS))) == round(100*float(r["stable_cm"]))
+    windows = rows("window_support")
+    assert len(windows) == 14 and sum(int(r["supported"]) for r in windows) == 1
+    for r in windows:
+        assert (int(r["eligible"]) >= 6) == bool(int(r["supported"]))
+        if not int(r["supported"]):
+            assert float(r["multiplier"]) == 1
+        else:
+            assert numbers(r, "chrom", "start_cm") == (9, 50) and r["markers"] == "all"
+    markers = {(r["region"], r["markers"]): r for r in rows("markers")}
+    assert len(markers) == len(rows("markers")) == 40
+    for (tag, mode), r in markers.items():
+        assert abs(100*(1-float(r["observed"])/float(r["expected"]))-float(r["deficit_pct"])) < .00003
+        if tag in ("genome", "joint"):
+            parts = ("joint", "remainder") if tag == "genome" else tuple(focus)
+            for col in ("n", "observed", "expected", "corrected_markers"):
+                assert abs(sum(float(markers[t, mode][col]) for t in parts)-float(r[col])) < .00002
+    for tag, r in focus.items():
+        count = sum(int(markers[tag, m]["n"]) for m in ("thinned_all", "thinned_tv", "unused"))
+        assert count-int(r["shared_markers"]) == int(markers[tag, "called"]["n"])
+    assert int(markers["genome", "called"]["n"]) == int(saved[ids]["overlap"])
+    assert int(markers["joint", "unused"]["n"]) == 5535
+    eligible = rows("eligibility")
+    people = sorted(x for x, r in roster.items() if r["country"] == "Vanuatu")
+    assert {key(r) for r in eligible} == set(combinations(people, 2))
+    assert Counter(r["status"] for r in eligible) == {"scored": 66, "low_overlap": 19, "damage": 105}
+    peers = rows("peers")
+    assert len(peers) == len({(key(r), r["region"]) for r in peers}) == 130
+    for r in peers:
+        assert key(r) != ids and int(r["included"]) and int(r["common_markers"]) >= 30
+        assert (float(r["other_mismatch"]) <= float(r["focal_mismatch"])) == int(r["as_similar"])
+        assert 2*float(r["common_cm"]) < float(focus[r["region"]]["length_cm"]) and int(r["half_span"]) == 0
+    for r in rows("peer_summary"):
+        group = [x for x in peers if (x["group"], x["region"]) == (r["group"], r["region"])]
+        assert numbers(r, "pairs", "comparable", "half_span", "as_similar") == (
+            len(group), len(group), 0, sum(int(x["as_similar"]) for x in group))
+    controls = rows("controls")
+    assert {key(r) for r in controls} == {key(r) for r in table(P/"pooled/controls.tsv") if r["control"] != "self"}
+    usable = [r for r in controls if r["status"] == "scored"]
+    assert len(usable) == 128 and len(controls) == 129
+    for r in usable:
+        prior = saved[key(r)]
+        assert r["combined"] == prior["plain_regional"] and r["screen"] == prior["new_pass"]
+        assert r["combined_cm"] == prior["plain_regional_overlap_cm"]
+        for v in ("reverse", "disjoint"):
+            assert 0 <= float(r[v+"_retained_cm"]) <= min(float(r["combined_cm"]), float(r[v+"_cm"]))
+    positive = [r for r in usable if r["combined"] == "segment" and float(r["combined_cm"]) > 0]
+    assert len(positive) == 123 and sum(float(r["reverse_retained_cm"]) == 0 for r in positive) == 7
+    ET.parse(epi_svg)
+    assert epi_svg.read_text(encoding="utf-8") == epi_draw()
+    print("Epi pair, chromosome omissions, interval positions, local support, controls and figure verified.")
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run verify.py with assertions enabled")
@@ -432,6 +552,7 @@ def main():
     assert not any(expected.values())
     verify_periods()
     verify_regional()
+    verify_epi()
     ET.parse(OUTPUT)
     assert OUTPUT.read_text(encoding="utf-8") == draw()
     print("Public inputs, rotations, consensus, controls, replay record and figure verified.")

@@ -1,0 +1,3 @@
+genetic_id	master_id	skeletal_code	sex	y_haplo	mt_haplo	locality	date_ce	full_date	aadr_family_rel	doi
+I4096.AG	I4096	BURU5B	M	M	B4a1a1k	Burumbe (Epi Island)	645.0	580-710 calCE [R_combine: 570-680 calCE (1490±15 BP, PSUAMS-2460), 600-770 calCE (1464±30 BP, Wk-25769)]	..	https://doi.org/10.1016/j.cub.2018.02.051
+I4106.AG	I4106	WAMB2	M	O-FT36387	B4a1a1a11	Wam Bay (Epi Island)	1810.0	1670-1950 calCE (225±20 BP, PSUAMS-1923)	..	https://doi.org/10.1016/j.cub.2018.02.051

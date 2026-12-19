@@ -47,6 +47,8 @@ With both changes, the two marker sets identified overlapping stretches in 33 of
 
 There are concrete limits to using segments alone. Even with both changes, seven of the nine [Fiji comparisons classified as unrelated in Feldman Table S1Q](../02_pacific/outputs/pooled/fiji_review.tsv) showed overlapping stretches in the pooled fit. All nine involve SIG052. Six comparisons involving the early Vanuatu individual I4096 still passed the segment test across a gap of hundreds of years, with overlapping stretches in five. These six persist after setting aside [the disputed Guam date](../02_pacific/outputs/pooled/date_review.tsv). Removing the multiplier also moved the one previously flagged Norwich sibling pair into identity review. The two marker sets share data because transversions are a subset of all markers.
 
+The [Epi Island follow-up](EPI.md) traced the largest overlap among those six time-gap cases. Only one of seven windows had enough comparison pairs for a regional adjustment on all markers. None qualified on transversions. Changing the order of marker selection moved the overlap to different chromosomes while the pair continued to pass the diagnostic.
+
 ## Did the Viking segments match previous evidence?
 
 The [Viking pair VK20 and wes056](../01_viking_age_pilot/README.md) met the segment criteria in all four versions. The all-marker shortfall fell from 3.00% to 2.93% with regional adjustment, and its standardized score fell from 4.37 to 4.27. Both values remained below the screen's cutoffs.
