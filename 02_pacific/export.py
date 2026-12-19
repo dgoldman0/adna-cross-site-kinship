@@ -18,7 +18,7 @@ def pairkey(x):
     return (x["id1"], x["id2"])
 
 
-def export(label, panel, outputs):
+def export(label, panel, outputs, floor):
     path = WORK / label / "outputs"
     with np.load(path / "pairs.npz") as archive:
         a = dict(archive)
@@ -27,8 +27,9 @@ def export(label, panel, outputs):
     scores = {k: n for n, k in enumerate(z["index"])}
     hmm = {pairkey(x): x for x in load_rows(path / "scored.tsv")}
     family = {tuple(line.split()) for line in (path / "aadr_pairs.tsv").read_text().splitlines()}
+    periods = {r["period"] for r in panel}
     s1q = {(r["master1"], r["master2"]) for r in read("published_controls.tsv")
-           if r["period"] == RUNS[label][0]}
+           if r["period"] in periods}
     eligible, clean, passing = [], [], []
     regions = defaultdict(list)
     overlaps, controls = [], []
@@ -112,13 +113,13 @@ def export(label, panel, outputs):
             outputs["checks"].append(dict(run=label, sample=kind, min_overlap=min_n, listed=len(full),
                                           tested=len(obs), recovered=sum(c["recovered"] == "True" for c in obs),
                                           screen_pass=sum(c["tier"] in ("1", "2") for c in obs)))
-    for tag, floor in (("GATE3A", 10000), ("GATE3B", 3000), ("GATE3C", 10000)):
+    for tag, minimum in (("GATE3A", 10000), ("GATE3B", 3000), ("GATE3C", 10000)):
         rows = [r for r in hmm.values() if tag in r["tags"]]
-        outputs["checks"].append(dict(run=label, sample=tag, min_overlap=floor, listed=len(rows),
+        outputs["checks"].append(dict(run=label, sample=tag, min_overlap=minimum, listed=len(rows),
                                       tested=len(rows), recovered="",
                                       screen_pass=sum(r["pass_discovery"] == "True" for r in rows)))
     bg = [p["Z_all"] for p in eligible if p["background"]]
-    summary = dict(run=label, people=sum(r["role"] == "PRIMARY" for r in panel), marker_min=RUNS[label][1],
+    summary = dict(run=label, people=sum(r["role"] == "PRIMARY" for r in panel), marker_min=floor,
                    markers=int(a["markers"]), transversions=int(a["transversions"]), cross_site=len(overlaps),
                    overlap=len(eligible), clean=len(clean), background=len(bg), background_z_sd=round(pstdev(bg), 4),
                    cross_study=sum(panel[p["i"]]["pub"] != panel[p["j"]]["pub"] for p in eligible),
@@ -131,8 +132,8 @@ def export(label, panel, outputs):
 def main():
     roster = read("roster.tsv")
     outputs = defaultdict(list)
-    for label, (period, _) in RUNS.items():
-        export(label, [r for r in roster if r["period"] == period], outputs)
+    for label, (period, floor) in RUNS.items():
+        export(label, [r for r in roster if r["period"] == period], outputs, floor)
     for key, rows in outputs.items():
         write(key + ".tsv", rows)
 

@@ -1,0 +1,8 @@
+run	sample	min_overlap	listed	tested	recovered	screen_pass
+pooled	AADR	3000	118	117	117	117
+pooled	AADR	10000	118	117	117	117
+pooled	S1Q	3000	11	11	11	11
+pooled	S1Q	10000	11	10	10	10
+pooled	GATE3A	10000	200	200		0
+pooled	GATE3B	3000	200	200		0
+pooled	GATE3C	10000	200	200		5

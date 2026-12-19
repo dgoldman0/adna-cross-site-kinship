@@ -1,0 +1,10 @@
+group	run	possible	overlap	min_mean_gap	min_interval_gap	median_z	sd_z	n	both_scores	tier1	tier2
+across	pooled	17512	17092	592.0	200	0.0823	1.5149	16109	485	50	1
+across_local	pooled	105	105	725.0	547	8.15	2.4799	103	84	69	6
+early	separate	2220	1508	0.0	0	0.0349	1.0009	1462	1	0	0
+early	pooled	2220	2059	0.0	0	-0.6348	1.3217	1946	26	0	0
+late	separate	20433	20290	0.0	0	0.0359	6.2474	18436	3806	0	3
+late	pooled	20433	20292	0.0	0	-0.0071	3.6614	18436	4663	3167	242
+luzon_across	pooled	223	189	1075.0	765	0.1389	0.7194	188	0	0	0
+luzon_early	separate	78	0	17.0	0	NA	NA	0	0	0	0
+luzon_early	pooled	78	38	17.0	0	0.16	0.9158	38	0	0	0

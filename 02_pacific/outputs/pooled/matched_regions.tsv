@@ -1,0 +1,287 @@
+group	region1	region2	run	median_z	sd_z	n	both_scores	tier1	tier2
+across	Federated States of Micronesia	Fiji	pooled	0.6277	0.4417	286	0	0	0
+across	Federated States of Micronesia	Guam	pooled	-0.0126	0.1842	11	0	0	0
+across	Federated States of Micronesia	Indonesia	pooled	0.2276	0.4897	33	0	0	0
+across	Federated States of Micronesia	Palau	pooled	0.4537	0.2861	132	0	0	0
+across	Federated States of Micronesia	Papua New Guinea	pooled	1.1251	0.1852	11	0	0	0
+across	Federated States of Micronesia	Philippines	pooled	-0.5875	0.5531	11	0	0	0
+across	Federated States of Micronesia	Taiwan	pooled	-1.2464	0.4204	352	0	0	0
+across	Federated States of Micronesia	Vanuatu	pooled	3.1132	0.2569	11	0	0	0
+across	Fiji	Fiji	pooled	1.7814	1.6562	520	88	0	0
+across	Fiji	French Polynesia	pooled	0.6568	0.5099	40	0	0	0
+across	Fiji	Guam	pooled	-0.0357	0.4863	1962	0	0	0
+across	Fiji	Indonesia	pooled	0.2983	1.2149	192	0	0	0
+across	Fiji	Malaysia	pooled	-0.9154	0.488	51	0	0	0
+across	Fiji	Palau	pooled	3.1518	0.862	252	1	0	0
+across	Fiji	Papua New Guinea	pooled	1.2785	1.5641	904	73	0	0
+across	Fiji	Philippines	pooled	-0.0752	0.5888	20	0	0	0
+across	Fiji	Saipan	pooled	0.0038	0.4652	1170	0	0	0
+across	Fiji	Solomon Islands	pooled	1.6627	1.3286	78	3	0	0
+across	Fiji	Taiwan	pooled	-0.9045	0.4694	671	0	0	0
+across	Fiji	Tonga	pooled	0.8116	0.4964	103	0	0	0
+across	Fiji	Vanuatu	pooled	2.6173	2.7579	306	99	1	0
+across	French Polynesia	Guam	pooled	0.4346	0.552	2	0	0	0
+across	French Polynesia	Indonesia	pooled	0.4346	0.2992	4	0	0	0
+across	French Polynesia	Palau	pooled	-0.0484	0.5174	20	0	0	0
+across	French Polynesia	Papua New Guinea	pooled	1.6127	0.0029	2	0	0	0
+across	French Polynesia	Philippines	pooled	NA	NA	0	0	0	0
+across	French Polynesia	Taiwan	pooled	-1.0681	0.7468	43	0	0	0
+across	French Polynesia	Vanuatu	pooled	2.8806	0.002	2	0	0	0
+across	Guam	Indonesia	pooled	0.1507	0.3551	226	0	0	0
+across	Guam	Malaysia	pooled	0.5937	0.0251	2	0	0	0
+across	Guam	Palau	pooled	-0.1588	0.2846	894	0	0	0
+across	Guam	Papua New Guinea	pooled	-0.5811	0.3508	110	0	0	0
+across	Guam	Philippines	pooled	0.3437	0.5912	68	0	0	0
+across	Guam	Saipan	pooled	8.2917	0.46	45	45	44	1
+across	Guam	Solomon Islands	pooled	-0.5323	0.0645	3	0	0	0
+across	Guam	Taiwan	pooled	0.1678	0.3817	2357	0	0	0
+across	Guam	Tonga	pooled	0.1501	0.07	4	0	0	0
+across	Guam	Vanuatu	pooled	-0.8125	0.2265	86	0	0	0
+across	Indonesia	Indonesia	pooled	1.034	0.5965	14	0	0	0
+across	Indonesia	Malaysia	pooled	0.1511	0.8015	6	0	0	0
+across	Indonesia	Palau	pooled	0.9715	0.8651	59	0	0	0
+across	Indonesia	Papua New Guinea	pooled	1.2887	1.2268	105	0	0	0
+across	Indonesia	Philippines	pooled	-0.4222	0.626	3	0	0	0
+across	Indonesia	Saipan	pooled	0.1378	0.3379	135	0	0	0
+across	Indonesia	Solomon Islands	pooled	1.695	0.6624	9	0	0	0
+across	Indonesia	Taiwan	pooled	0.2097	0.5414	153	0	0	0
+across	Indonesia	Tonga	pooled	0.1409	0.2736	11	0	0	0
+across	Indonesia	Vanuatu	pooled	2.7971	1.4333	37	4	0	0
+across	Malaysia	Palau	pooled	-0.2199	0.3806	23	0	0	0
+across	Malaysia	Papua New Guinea	pooled	-0.7315	0.3476	2	0	0	0
+across	Malaysia	Philippines	pooled	0.2709	0.0	1	0	0	0
+across	Malaysia	Taiwan	pooled	0.4926	0.5362	58	0	0	0
+across	Malaysia	Vanuatu	pooled	0.4727	0.2058	2	0	0	0
+across	Palau	Palau	pooled	NA	NA	0	0	0	0
+across	Palau	Papua New Guinea	pooled	1.9439	1.2533	412	45	0	0
+across	Palau	Philippines	pooled	NA	NA	0	0	0	0
+across	Palau	Saipan	pooled	-0.1647	0.2315	540	0	0	0
+across	Palau	Solomon Islands	pooled	2.354	0.3356	36	0	0	0
+across	Palau	Taiwan	pooled	NA	NA	0	0	0	0
+across	Palau	Tonga	pooled	0.1073	0.3859	47	0	0	0
+across	Palau	Vanuatu	pooled	4.3007	0.916	131	59	0	0
+across	Papua New Guinea	Papua New Guinea	pooled	2.9356	1.4062	33	8	0	0
+across	Papua New Guinea	Philippines	pooled	-0.105	0.6602	25	0	0	0
+across	Papua New Guinea	Saipan	pooled	-0.6918	0.2456	45	0	0	0
+across	Papua New Guinea	Solomon Islands	pooled	4.3651	0.1922	3	1	0	0
+across	Papua New Guinea	Taiwan	pooled	-0.9726	0.5376	1062	0	0	0
+across	Papua New Guinea	Tonga	pooled	1.5199	0.6473	4	0	0	0
+across	Papua New Guinea	Vanuatu	pooled	6.424	2.3717	46	45	0	0
+across	Philippines	Saipan	pooled	0.3821	0.6778	45	0	0	0
+across	Philippines	Solomon Islands	pooled	-0.6214	0.1288	3	0	0	0
+across	Philippines	Tonga	pooled	0.0132	0.4277	2	0	0	0
+across	Philippines	Vanuatu	pooled	-0.0475	0.6828	10	0	0	0
+across	Saipan	Taiwan	pooled	0.1482	0.3742	1440	0	0	0
+across	Saipan	Vanuatu	pooled	-0.7985	0.18	45	0	0	0
+across	Solomon Islands	Taiwan	pooled	-1.1252	0.4307	96	0	0	0
+across	Solomon Islands	Vanuatu	pooled	8.4816	0.52	3	3	0	0
+across	Taiwan	Tonga	pooled	-1.2167	0.5911	123	0	0	0
+across	Taiwan	Vanuatu	pooled	-0.6066	0.481	341	0	0	0
+across	Tonga	Vanuatu	pooled	3.3639	0.7015	4	0	0	0
+across	Vanuatu	Vanuatu	pooled	12.1632	1.7797	11	11	5	0
+early	Fiji	Guam	separate	0.3266	1.0072	26	0	0	0
+early	Fiji	Guam	pooled	-0.0177	0.4634	26	0	0	0
+early	Fiji	Indonesia	separate	0.4334	0.5549	52	0	0	0
+early	Fiji	Indonesia	pooled	0.0971	0.7853	52	0	0	0
+early	Fiji	Palau	separate	0.5795	0.5672	276	0	0	0
+early	Fiji	Palau	pooled	0.1977	1.0069	276	0	0	0
+early	Fiji	Papua New Guinea	separate	1.3524	0.6771	26	0	0	0
+early	Fiji	Papua New Guinea	pooled	1.4024	1.1993	26	1	0	0
+early	Fiji	Philippines	separate	NA	NA	0	0	0	0
+early	Fiji	Philippines	pooled	NA	NA	0	0	0	0
+early	Fiji	Taiwan	separate	-0.2531	0.7591	565	0	0	0
+early	Fiji	Taiwan	pooled	-1.2381	0.4299	565	0	0	0
+early	Fiji	Vanuatu	separate	1.3337	1.5796	26	1	0	0
+early	Fiji	Vanuatu	pooled	3.1958	2.3297	26	10	0	0
+early	Guam	Indonesia	separate	0.568	0.1433	2	0	0	0
+early	Guam	Indonesia	pooled	0.6287	0.2493	2	0	0	0
+early	Guam	Palau	separate	0.0104	0.5821	11	0	0	0
+early	Guam	Palau	pooled	-0.2129	0.2327	11	0	0	0
+early	Guam	Papua New Guinea	separate	-1.1729	0.0	1	0	0	0
+early	Guam	Papua New Guinea	pooled	-0.3146	0.0	1	0	0	0
+early	Guam	Philippines	separate	NA	NA	0	0	0	0
+early	Guam	Philippines	pooled	NA	NA	0	0	0	0
+early	Guam	Taiwan	separate	0.9686	0.5779	25	0	0	0
+early	Guam	Taiwan	pooled	0.1585	0.3312	25	0	0	0
+early	Guam	Vanuatu	separate	-2.4235	0.0	1	0	0	0
+early	Guam	Vanuatu	pooled	-0.7519	0.0	1	0	0	0
+early	Indonesia	Indonesia	separate	1.1942	0.0	1	0	0	0
+early	Indonesia	Indonesia	pooled	1.5454	0.0	1	0	0	0
+early	Indonesia	Palau	separate	0.9307	0.357	22	0	0	0
+early	Indonesia	Palau	pooled	1.4425	0.2456	22	0	0	0
+early	Indonesia	Papua New Guinea	separate	0.6817	0.2584	2	0	0	0
+early	Indonesia	Papua New Guinea	pooled	1.6536	0.0097	2	0	0	0
+early	Indonesia	Philippines	separate	NA	NA	0	0	0	0
+early	Indonesia	Philippines	pooled	NA	NA	0	0	0	0
+early	Indonesia	Taiwan	separate	0.3131	0.5111	51	0	0	0
+early	Indonesia	Taiwan	pooled	-0.2275	0.3295	51	0	0	0
+early	Indonesia	Vanuatu	separate	1.1412	0.2974	2	0	0	0
+early	Indonesia	Vanuatu	pooled	4.4827	0.1687	2	1	0	0
+early	Palau	Palau	separate	2.0237	0.6963	36	0	0	0
+early	Palau	Palau	pooled	2.9373	0.6384	36	1	0	0
+early	Palau	Papua New Guinea	separate	1.2667	0.511	11	0	0	0
+early	Palau	Papua New Guinea	pooled	2.2435	0.222	11	0	0	0
+early	Palau	Philippines	separate	NA	NA	0	0	0	0
+early	Palau	Philippines	pooled	NA	NA	0	0	0	0
+early	Palau	Taiwan	separate	-0.5277	0.5537	263	0	0	0
+early	Palau	Taiwan	pooled	-0.8702	0.4241	263	0	0	0
+early	Palau	Vanuatu	separate	2.2765	0.5489	11	0	0	0
+early	Palau	Vanuatu	pooled	5.3008	0.3315	11	11	0	0
+early	Papua New Guinea	Philippines	separate	NA	NA	0	0	0	0
+early	Papua New Guinea	Philippines	pooled	NA	NA	0	0	0	0
+early	Papua New Guinea	Taiwan	separate	-1.1535	0.6492	25	0	0	0
+early	Papua New Guinea	Taiwan	pooled	-1.0683	0.3686	25	0	0	0
+early	Papua New Guinea	Vanuatu	separate	3.9315	0.0	1	0	0	0
+early	Papua New Guinea	Vanuatu	pooled	8.1854	0.0	1	1	0	0
+early	Philippines	Taiwan	separate	NA	NA	0	0	0	0
+early	Philippines	Taiwan	pooled	NA	NA	0	0	0	0
+early	Philippines	Vanuatu	separate	NA	NA	0	0	0	0
+early	Philippines	Vanuatu	pooled	NA	NA	0	0	0	0
+early	Taiwan	Vanuatu	separate	-2.1837	0.6754	26	0	0	0
+early	Taiwan	Vanuatu	pooled	-0.1684	0.255	26	0	0	0
+late	Federated States of Micronesia	Fiji	separate	13.0032	0.5456	231	231	0	0
+late	Federated States of Micronesia	Fiji	pooled	1.8661	0.3895	231	0	0	0
+late	Federated States of Micronesia	French Polynesia	separate	9.5098	1.5913	22	22	0	0
+late	Federated States of Micronesia	French Polynesia	pooled	0.5973	0.6382	22	0	0	0
+late	Federated States of Micronesia	Guam	separate	-0.0542	0.4002	825	0	0	0
+late	Federated States of Micronesia	Guam	pooled	0.1632	0.2441	825	0	0	0
+late	Federated States of Micronesia	Indonesia	separate	10.0716	0.8934	55	55	0	0
+late	Federated States of Micronesia	Indonesia	pooled	0.0319	0.5409	55	0	0	0
+late	Federated States of Micronesia	Malaysia	separate	8.9447	0.4748	22	22	0	0
+late	Federated States of Micronesia	Malaysia	pooled	-1.0467	0.2897	22	0	0	0
+late	Federated States of Micronesia	Palau	separate	NA	NA	0	0	0	0
+late	Federated States of Micronesia	Palau	pooled	NA	NA	0	0	0	0
+late	Federated States of Micronesia	Papua New Guinea	separate	11.9498	1.5468	385	385	0	0
+late	Federated States of Micronesia	Papua New Guinea	pooled	1.1453	0.7299	385	0	0	0
+late	Federated States of Micronesia	Saipan	separate	0.1342	0.756	495	0	0	0
+late	Federated States of Micronesia	Saipan	pooled	0.1856	0.2338	495	0	0	0
+late	Federated States of Micronesia	Solomon Islands	separate	12.5627	0.2651	33	33	0	0
+late	Federated States of Micronesia	Solomon Islands	pooled	1.4384	0.2216	33	0	0	0
+late	Federated States of Micronesia	Tonga	separate	11.1395	0.6349	44	44	0	0
+late	Federated States of Micronesia	Tonga	pooled	0.581	0.3006	44	0	0	0
+late	Federated States of Micronesia	Vanuatu	separate	13.6791	0.9942	121	121	0	0
+late	Federated States of Micronesia	Vanuatu	pooled	2.3855	0.4813	121	0	0	0
+late	Fiji	Fiji	separate	18.7343	3.4648	74	74	0	1
+late	Fiji	Fiji	pooled	6.6227	2.7657	74	53	9	0
+late	Fiji	French Polynesia	separate	10.3554	2.3047	41	41	0	0
+late	Fiji	French Polynesia	pooled	1.3387	0.5782	41	0	0	0
+late	Fiji	Guam	separate	-0.6591	0.4244	1575	0	0	0
+late	Fiji	Guam	pooled	-0.671	0.2773	1575	0	0	0
+late	Fiji	Indonesia	separate	11.9959	2.1211	105	105	0	0
+late	Fiji	Indonesia	pooled	1.5911	1.4945	105	17	0	0
+late	Fiji	Malaysia	separate	9.4648	0.6374	42	42	0	0
+late	Fiji	Malaysia	pooled	-0.4678	0.3491	42	0	0	0
+late	Fiji	Palau	separate	NA	NA	0	0	0	0
+late	Fiji	Palau	pooled	NA	NA	0	0	0	0
+late	Fiji	Papua New Guinea	separate	15.6291	3.2109	734	732	0	0
+late	Fiji	Papua New Guinea	pooled	4.1444	2.1181	734	288	0	0
+late	Fiji	Saipan	separate	-0.4382	0.7362	945	0	0	0
+late	Fiji	Saipan	pooled	-0.6203	0.271	945	0	0	0
+late	Fiji	Solomon Islands	separate	17.7099	1.4138	63	63	0	0
+late	Fiji	Solomon Islands	pooled	5.6572	1.1244	63	57	0	0
+late	Fiji	Tonga	separate	13.3332	1.2185	84	84	0	0
+late	Fiji	Tonga	pooled	2.0875	0.567	84	0	0	0
+late	Fiji	Vanuatu	separate	20.9374	2.7013	231	231	0	0
+late	Fiji	Vanuatu	pooled	8.6022	1.965	231	218	2	0
+late	French Polynesia	Guam	separate	0.0816	0.6418	142	0	0	0
+late	French Polynesia	Guam	pooled	0.113	0.5452	142	0	0	0
+late	French Polynesia	Indonesia	separate	7.8632	1.4104	8	8	0	0
+late	French Polynesia	Indonesia	pooled	0.0456	0.643	8	0	0	0
+late	French Polynesia	Malaysia	separate	6.0874	1.056	3	2	0	0
+late	French Polynesia	Malaysia	pooled	-0.8703	0.4681	3	0	0	0
+late	French Polynesia	Palau	separate	NA	NA	0	0	0	0
+late	French Polynesia	Palau	pooled	NA	NA	0	0	0	0
+late	French Polynesia	Papua New Guinea	separate	7.8099	2.2092	62	61	0	0
+late	French Polynesia	Papua New Guinea	pooled	0.727	0.6139	62	0	0	0
+late	French Polynesia	Saipan	separate	0.3095	0.7109	90	0	0	0
+late	French Polynesia	Saipan	pooled	0.1318	0.4891	90	0	0	0
+late	French Polynesia	Solomon Islands	separate	9.3888	1.9643	6	6	0	0
+late	French Polynesia	Solomon Islands	pooled	1.1489	0.2643	6	0	0	0
+late	French Polynesia	Tonga	separate	9.0561	2.0791	7	7	0	0
+late	French Polynesia	Tonga	pooled	1.8038	0.3292	7	0	0	0
+late	French Polynesia	Vanuatu	separate	9.5589	2.2039	21	21	0	0
+late	French Polynesia	Vanuatu	pooled	1.8672	0.5779	21	0	0	0
+late	Guam	Indonesia	separate	-0.0357	0.5092	374	0	0	0
+late	Guam	Indonesia	pooled	0.0745	0.4877	374	0	0	0
+late	Guam	Malaysia	separate	0.2008	0.432	149	0	0	0
+late	Guam	Malaysia	pooled	0.3301	0.32	149	0	0	0
+late	Guam	Palau	separate	NA	NA	0	0	0	0
+late	Guam	Palau	pooled	NA	NA	0	0	0	0
+late	Guam	Papua New Guinea	separate	-0.591	0.467	2608	0	0	0
+late	Guam	Papua New Guinea	pooled	-0.5812	0.3352	2608	0	0	0
+late	Guam	Saipan	separate	0.5283	0.4738	3375	0	0	0
+late	Guam	Saipan	pooled	8.3614	0.5824	3375	3375	3135	240
+late	Guam	Solomon Islands	separate	-0.6498	0.3655	225	0	0	0
+late	Guam	Solomon Islands	pooled	-0.6383	0.215	225	0	0	0
+late	Guam	Tonga	separate	-0.0045	0.4346	299	0	0	0
+late	Guam	Tonga	pooled	0.0053	0.2795	299	0	0	0
+late	Guam	Vanuatu	separate	-0.7122	0.4094	823	0	0	0
+late	Guam	Vanuatu	pooled	-0.789	0.2808	823	0	0	0
+late	Indonesia	Indonesia	separate	11.9864	1.4492	9	9	0	0
+late	Indonesia	Indonesia	pooled	1.2767	0.6094	9	0	0	0
+late	Indonesia	Malaysia	separate	10.0428	1.3089	10	10	0	0
+late	Indonesia	Malaysia	pooled	0.4135	0.398	10	0	0	0
+late	Indonesia	Palau	separate	NA	NA	0	0	0	0
+late	Indonesia	Palau	pooled	NA	NA	0	0	0	0
+late	Indonesia	Papua New Guinea	separate	11.3984	2.5409	172	171	0	0
+late	Indonesia	Papua New Guinea	pooled	1.2388	1.5687	172	10	0	0
+late	Indonesia	Saipan	separate	0.1839	0.7001	225	0	0	0
+late	Indonesia	Saipan	pooled	0.1193	0.4527	225	0	0	0
+late	Indonesia	Solomon Islands	separate	11.6266	1.7297	15	15	0	0
+late	Indonesia	Solomon Islands	pooled	1.0836	1.1959	15	0	0	0
+late	Indonesia	Tonga	separate	9.4411	1.4573	20	20	0	0
+late	Indonesia	Tonga	pooled	-0.2753	0.5232	20	0	0	0
+late	Indonesia	Vanuatu	separate	13.3715	2.7912	55	55	0	0
+late	Indonesia	Vanuatu	pooled	2.2041	1.8754	55	11	0	0
+late	Malaysia	Malaysia	separate	11.4797	0.0	1	1	0	0
+late	Malaysia	Malaysia	pooled	2.3541	0.0	1	0	0	0
+late	Malaysia	Palau	separate	NA	NA	0	0	0	0
+late	Malaysia	Palau	pooled	NA	NA	0	0	0	0
+late	Malaysia	Papua New Guinea	separate	9.188	1.1278	68	68	0	0
+late	Malaysia	Papua New Guinea	pooled	-0.4763	0.4686	68	0	0	0
+late	Malaysia	Saipan	separate	0.3828	0.6038	90	0	0	0
+late	Malaysia	Saipan	pooled	0.3139	0.305	90	0	0	0
+late	Malaysia	Solomon Islands	separate	9.5629	0.6279	6	6	0	0
+late	Malaysia	Solomon Islands	pooled	-0.6832	0.3943	6	0	0	0
+late	Malaysia	Tonga	separate	8.5274	1.2412	8	8	0	0
+late	Malaysia	Tonga	pooled	-1.0217	0.4409	8	0	0	0
+late	Malaysia	Vanuatu	separate	10.2423	1.4098	22	22	0	0
+late	Malaysia	Vanuatu	pooled	0.0068	0.4003	22	0	0	0
+late	Palau	Papua New Guinea	separate	NA	NA	0	0	0	0
+late	Palau	Papua New Guinea	pooled	NA	NA	0	0	0	0
+late	Palau	Saipan	separate	NA	NA	0	0	0	0
+late	Palau	Saipan	pooled	NA	NA	0	0	0	0
+late	Palau	Solomon Islands	separate	NA	NA	0	0	0	0
+late	Palau	Solomon Islands	pooled	NA	NA	0	0	0	0
+late	Palau	Tonga	separate	NA	NA	0	0	0	0
+late	Palau	Tonga	pooled	NA	NA	0	0	0	0
+late	Palau	Vanuatu	separate	NA	NA	0	0	0	0
+late	Palau	Vanuatu	pooled	NA	NA	0	0	0	0
+late	Papua New Guinea	Papua New Guinea	separate	17.1152	2.5737	266	266	0	0
+late	Papua New Guinea	Papua New Guinea	pooled	5.5052	1.2982	266	234	0	0
+late	Papua New Guinea	Saipan	separate	-0.3959	0.7166	1575	0	0	0
+late	Papua New Guinea	Saipan	pooled	-0.5549	0.3004	1575	0	0	0
+late	Papua New Guinea	Solomon Islands	separate	14.8233	2.6533	105	105	0	0
+late	Papua New Guinea	Solomon Islands	pooled	3.3812	1.6811	105	30	0	0
+late	Papua New Guinea	Tonga	separate	11.5316	1.8633	137	137	0	0
+late	Papua New Guinea	Tonga	pooled	1.0533	0.7707	137	0	0	0
+late	Papua New Guinea	Vanuatu	separate	17.3761	3.8397	382	382	0	0
+late	Papua New Guinea	Vanuatu	pooled	5.5825	2.6052	382	288	4	1
+late	Saipan	Solomon Islands	separate	-0.3891	0.7277	135	0	0	0
+late	Saipan	Solomon Islands	pooled	-0.5698	0.1898	135	0	0	0
+late	Saipan	Tonga	separate	0.1976	0.7217	180	0	0	0
+late	Saipan	Tonga	pooled	0.0478	0.2843	180	0	0	0
+late	Saipan	Vanuatu	separate	-0.4897	0.7578	495	0	0	0
+late	Saipan	Vanuatu	pooled	-0.7271	0.2519	495	0	0	0
+late	Solomon Islands	Solomon Islands	separate	17.5981	0.056	2	2	0	0
+late	Solomon Islands	Solomon Islands	pooled	5.4991	0.061	2	2	0	0
+late	Solomon Islands	Tonga	separate	12.6279	1.0539	12	12	0	0
+late	Solomon Islands	Tonga	pooled	1.5218	0.5063	12	0	0	0
+late	Solomon Islands	Vanuatu	separate	19.378	1.6604	33	33	0	0
+late	Solomon Islands	Vanuatu	pooled	7.0659	1.1062	33	33	0	0
+late	Tonga	Tonga	separate	9.7367	0.6809	3	3	0	0
+late	Tonga	Tonga	pooled	0.988	0.4061	3	0	0	0
+late	Tonga	Vanuatu	separate	13.8452	1.7115	44	44	0	0
+late	Tonga	Vanuatu	pooled	2.6782	0.6949	44	0	0	0
+late	Vanuatu	Vanuatu	separate	23.5929	2.7903	47	47	0	2
+late	Vanuatu	Vanuatu	pooled	11.541	1.8293	47	47	17	1

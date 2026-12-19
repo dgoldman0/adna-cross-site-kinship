@@ -1,0 +1,7 @@
+run	group	markers	comparisons	median_shared	median_observed	median_expected	median_ratio	median_divisor	median_adjusted	max_error_all_scored
+late	late_Guam_late_Saipan	all	3375	315382	0.2314392	0.26223529	0.8830051	0.88451975	0.99842773	5.33e-06
+late	late_Guam_late_Saipan	tv	3375	57156	0.24431376	0.2765511	0.88329246	0.88634046	0.99664748	5.47e-06
+pooled	late_Guam_late_Saipan	all	3375	324057	0.22589535	0.262072	0.86238361	1.00169353	0.86117031	5.6e-06
+pooled	early_Guam_late_Saipan	all	45	264185	0.22586186	0.26147557	0.86380346	1.00204262	0.86244317	5.6e-06
+pooled	late_Guam_late_Saipan	tv	3375	58996	0.23766785	0.27530031	0.86306491	0.99588794	0.86703619	5.48e-06
+pooled	early_Guam_late_Saipan	tv	45	47150	0.23546029	0.27471438	0.85715162	0.98699008	0.86838049	5.48e-06

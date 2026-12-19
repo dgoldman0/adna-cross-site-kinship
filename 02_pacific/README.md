@@ -1,5 +1,7 @@
 # Two independent Pacific cross-site screens
 
+The [pooled follow-up](POOLED.md) tested both periods under a shared calibration. It flagged every later Guam–Saipan pair. The independent screens below remain the primary results.
+
 **Neither period produced a pair with strong segment evidence at sites at least 10 km apart.** The screen flagged six later pairs. The three with the strongest evidence connect two nearby burial locations in Pohnpei. The remaining three cleared the genome-wide screen, but the same scores were common across their populations. These data support no new close-kin assignment.
 
 ## What the screen could test

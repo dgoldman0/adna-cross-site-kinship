@@ -1,0 +1,101 @@
+run	region1	region2	pairs	overlap	clean	median_z	median_z_tv	tier1	tier2
+pooled	Federated States of Micronesia	Federated States of Micronesia	24	24	24	3.711	3.034	1	0
+pooled	Federated States of Micronesia	Fiji	517	517	517	1.204	1.024	0	0
+pooled	Federated States of Micronesia	French Polynesia	22	22	22	0.597	0.68	0	0
+pooled	Federated States of Micronesia	Guam	836	836	836	0.16	0.023	0	0
+pooled	Federated States of Micronesia	Indonesia	88	88	88	0.144	0.187	0	0
+pooled	Federated States of Micronesia	Malaysia	22	22	22	-1.047	-0.426	0	0
+pooled	Federated States of Micronesia	Palau	165	165	132	0.459	0.51	0	0
+pooled	Federated States of Micronesia	Papua New Guinea	396	396	396	1.144	0.977	0	0
+pooled	Federated States of Micronesia	Philippines	11	11	11	-0.588	0.087	0	0
+pooled	Federated States of Micronesia	Saipan	495	495	495	0.186	0.04	0	0
+pooled	Federated States of Micronesia	Solomon Islands	33	33	33	1.438	1.107	0	0
+pooled	Federated States of Micronesia	Taiwan	352	352	352	-1.246	-0.552	0	0
+pooled	Federated States of Micronesia	Tonga	44	44	44	0.581	0.65	0	0
+pooled	Federated States of Micronesia	Vanuatu	220	220	132	2.012	1.523	0	0
+pooled	Fiji	Fiji	594	594	594	2.14	1.564	9	0
+pooled	Fiji	French Polynesia	94	81	81	1.002	0.631	0	0
+pooled	Fiji	Guam	3572	3563	3563	-0.437	-0.495	0	0
+pooled	Fiji	Indonesia	376	371	371	0.74	0.622	0	0
+pooled	Fiji	Malaysia	94	93	93	-0.619	-0.144	0	0
+pooled	Fiji	Palau	705	695	558	1.549	1.092	0	0
+pooled	Fiji	Papua New Guinea	1692	1664	1664	2.751	1.81	0	0
+pooled	Fiji	Philippines	47	28	28	-0.162	-0.082	0	0
+pooled	Fiji	Saipan	2115	2115	2115	-0.386	-0.377	0	0
+pooled	Fiji	Solomon Islands	141	141	141	3.666	2.546	0	0
+pooled	Fiji	Taiwan	1504	1456	1456	-1.022	-0.601	0	0
+pooled	Fiji	Tonga	188	187	187	1.25	1.088	0	0
+pooled	Fiji	Vanuatu	940	908	563	4.507	3.011	3	0
+pooled	French Polynesia	Guam	152	144	144	0.113	0.222	0	0
+pooled	French Polynesia	Indonesia	16	12	12	0.049	0.383	0	0
+pooled	French Polynesia	Malaysia	4	3	3	-0.87	-0.348	0	0
+pooled	French Polynesia	Palau	30	23	20	-0.064	0.049	0	0
+pooled	French Polynesia	Papua New Guinea	72	64	64	0.763	0.433	0	0
+pooled	French Polynesia	Philippines	2	0	0			0	0
+pooled	French Polynesia	Saipan	90	90	90	0.132	0.271	0	0
+pooled	French Polynesia	Solomon Islands	6	6	6	1.149	0.452	0	0
+pooled	French Polynesia	Taiwan	64	43	43	-1.068	-0.336	0	0
+pooled	French Polynesia	Tonga	8	7	7	1.804	1.367	0	0
+pooled	French Polynesia	Vanuatu	40	31	23	1.715	1.17	0	0
+pooled	Guam	Indonesia	608	603	603	0.116	-0.037	0	0
+pooled	Guam	Malaysia	152	151	151	0.332	0.192	0	0
+pooled	Guam	Palau	1140	1130	906	-0.151	-0.183	0	0
+pooled	Guam	Papua New Guinea	2736	2719	2719	-0.581	-0.595	0	0
+pooled	Guam	Philippines	76	69	69	0.347	0.304	0	0
+pooled	Guam	Saipan	3420	3420	3420	8.36	5.885	3179	241
+pooled	Guam	Solomon Islands	228	228	228	-0.638	-0.692	0	0
+pooled	Guam	Taiwan	2432	2389	2389	0.169	0.158	0	0
+pooled	Guam	Tonga	304	303	303	0.008	-0.02	0	0
+pooled	Guam	Vanuatu	1520	1497	910	-0.773	-0.861	0	0
+pooled	Indonesia	Indonesia	27	26	26	1.097	1.106	0	0
+pooled	Indonesia	Malaysia	16	16	16	0.282	0.435	0	0
+pooled	Indonesia	Palau	120	115	93	1.052	0.91	0	0
+pooled	Indonesia	Papua New Guinea	288	280	280	1.28	0.941	0	0
+pooled	Indonesia	Philippines	8	5	5	-0.308	-0.08	0	0
+pooled	Indonesia	Saipan	360	360	360	0.129	0.002	0	0
+pooled	Indonesia	Solomon Islands	24	24	24	1.253	1.099	0	0
+pooled	Indonesia	Taiwan	256	234	234	0.153	0.28	0	0
+pooled	Indonesia	Tonga	32	31	31	-0.11	0.245	0	0
+pooled	Indonesia	Vanuatu	160	150	95	1.974	1.472	0	0
+pooled	Malaysia	Malaysia	1	1	1	2.354	2.261	0	0
+pooled	Malaysia	Palau	30	29	23	-0.22	0.197	0	0
+pooled	Malaysia	Papua New Guinea	72	70	70	-0.476	-0.202	0	0
+pooled	Malaysia	Philippines	2	1	1	0.271	0.679	0	0
+pooled	Malaysia	Saipan	90	90	90	0.314	0.188	0	0
+pooled	Malaysia	Solomon Islands	6	6	6	-0.683	-0.372	0	0
+pooled	Malaysia	Taiwan	64	58	58	0.493	0.784	0	0
+pooled	Malaysia	Tonga	8	8	8	-1.022	-0.555	0	0
+pooled	Malaysia	Vanuatu	40	37	24	-0.007	0.086	0	0
+pooled	Palau	Palau	63	63	41	2.848	2.203	0	0
+pooled	Palau	Papua New Guinea	540	524	424	1.944	1.483	0	0
+pooled	Palau	Philippines	15	9	9	-0.049	0.542	0	0
+pooled	Palau	Saipan	675	675	540	-0.16	-0.209	0	0
+pooled	Palau	Solomon Islands	45	45	36	2.338	1.658	0	0
+pooled	Palau	Taiwan	480	435	362	-0.81	-0.258	0	0
+pooled	Palau	Tonga	60	58	47	0.101	0.324	0	0
+pooled	Palau	Vanuatu	300	278	143	3.679	2.547	0	0
+pooled	Papua New Guinea	Papua New Guinea	299	299	299	5.392	3.702	0	0
+pooled	Papua New Guinea	Philippines	36	26	26	-0.069	0.023	0	0
+pooled	Papua New Guinea	Saipan	1620	1620	1620	-0.561	-0.583	0	0
+pooled	Papua New Guinea	Solomon Islands	108	108	108	3.413	2.433	0	0
+pooled	Papua New Guinea	Taiwan	1152	1094	1094	-0.973	-0.572	0	0
+pooled	Papua New Guinea	Tonga	144	141	141	1.076	0.843	0	0
+pooled	Papua New Guinea	Vanuatu	720	685	429	5.06	3.565	4	1
+pooled	Philippines	Saipan	45	45	45	0.382	0.186	0	0
+pooled	Philippines	Solomon Islands	3	3	3	-0.621	0.284	0	0
+pooled	Philippines	Taiwan	32	16	16	0.807	0.821	0	0
+pooled	Philippines	Tonga	4	2	2	0.013	0.128	0	0
+pooled	Philippines	Vanuatu	20	12	11	-0.048	-0.059	0	0
+pooled	Saipan	Solomon Islands	135	135	135	-0.57	-0.558	0	0
+pooled	Saipan	Taiwan	1440	1440	1440	0.148	0.158	0	0
+pooled	Saipan	Tonga	180	180	180	0.048	0.089	0	0
+pooled	Saipan	Vanuatu	900	900	540	-0.745	-0.831	0	0
+pooled	Solomon Islands	Solomon Islands	2	2	2	5.499	4.256	0	0
+pooled	Solomon Islands	Taiwan	96	96	96	-1.125	-0.797	0	0
+pooled	Solomon Islands	Tonga	12	12	12	1.522	1.432	0	0
+pooled	Solomon Islands	Vanuatu	60	60	36	6.49	4.397	0	0
+pooled	Taiwan	Tonga	128	123	123	-1.217	-0.625	0	0
+pooled	Taiwan	Vanuatu	640	555	373	-0.677	-0.455	0	0
+pooled	Tonga	Tonga	3	3	3	0.988	0.881	0	0
+pooled	Tonga	Vanuatu	80	77	48	2.459	1.775	0	0
+pooled	Vanuatu	Vanuatu	161	152	58	8.707	5.946	22	1

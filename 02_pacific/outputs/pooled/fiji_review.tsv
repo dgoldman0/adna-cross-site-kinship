@@ -1,0 +1,10 @@
+id1	id2	interval_gap	pooled_tier	kin_best	kin_second	log_likelihood_ratio
+BOU001.A0101.TF1.1	SIG052.A0101.TF1.1	352	1	Unrelated	Third Degree	8.975
+BOU002.A0101.TF1.1	SIG052.A0101.TF1.1	90	1	Unrelated	Third Degree	8.563
+BOU003.A0101.TF1.1	SIG052.A0101.TF1.1	240	1	Unrelated	Third Degree	6.102
+BOU006.A0101.TF1.1	SIG052.A0101.TF1.1	40	1	Unrelated	Third Degree	5.193
+BOU008.A0101.TF1.1	SIG052.A0101.TF1.1	90	1	Unrelated	Third Degree	7.381
+BOU010.A0101.TF1.1	SIG052.A0101.TF1.1	90	1	Unrelated	Third Degree	7.682
+BOU016.A0101.TF1.1	SIG052.A0101.TF1.1	160	1	Unrelated	Third Degree	9.767
+SIG052.A0101.TF1.1	BOU007.A0101	90	1	Unrelated	Third Degree	6.695
+SIG052.A0101.TF1.1	BOU014.A0101	179	1	Unrelated	Third Degree	9.418

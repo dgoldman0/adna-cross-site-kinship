@@ -1,0 +1,9 @@
+period	run	subset	median_z	sd_z	n	both_scores	tier1	tier2
+early	separate	eligible	0.0349	1.0009	1462	1	0	0
+early	separate	distant	-0.0	1.052	798	1	0	0
+early	pooled	eligible	-0.745	1.4272	1462	25	0	0
+early	pooled	distant	-0.7872	1.5322	798	20	0	0
+late	separate	eligible	0.0359	6.2474	18436	3806	0	3
+late	separate	distant	-0.002	6.0483	17370	3271	0	0
+late	pooled	eligible	-0.0071	3.6614	18436	4663	3167	242
+late	pooled	distant	-0.0536	3.6769	17370	4349	3141	196

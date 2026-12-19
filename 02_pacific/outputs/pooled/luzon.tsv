@@ -1,0 +1,302 @@
+id1	id2	loc1	loc2	run	i	j	cross	gap_years	overlap	tv	background	Rdc_all	Rdc_tv	Z_all	Z_tv	tier	damage
+I3611.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	0	22	1	68.0	6061	1229	0	0.98349	0.9484	0.80629	1.20891	0	0
+I3612.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	1	22	1	17.0	5838	1177	0	0.98717	0.97083	0.6566	0.72539	0	0
+I3614.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	2	22	1	233.0	7730	1541	0	0.99323	0.96092	0.45671	1.03271	0	0
+I3615.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	3	22	1	50.0	7458	1499	0	0.99214	0.94015	0.4972	1.4899	0	0
+I3616.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	4	22	1	142.0	6395	1247	0	0.95917	0.95164	1.78211	1.15166	0	0
+I3617.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	5	22	1	139.0	7564	1531	0	0.96665	0.95206	1.55496	1.23226	0	0
+I3618.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	6	22	1	233.0	7418	1503	0	0.98422	0.98118	0.82273	0.56137	0	0
+I3620.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	7	22	1	74.0	7477	1494	0	0.98322	0.99062	0.86636	0.34498	0	0
+I3727.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	8	22	1	233.0	7545	1514	0	0.99299	0.91586	0.46383	2.05231	0	0
+I3728.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	9	22	1	287.0	6722	1352	0	0.97898	0.98978	1.01113	0.35035	0	0
+I3731.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	10	22	1	233.0	7645	1528	0	0.97954	0.96585	1.02399	0.91598	0	0
+I3734.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	11	22	1	208.0	7463	1506	0	1.04003	1.04747	-1.47814	-0.9488	0	0
+I3735.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	12	22	1	251.0	7506	1502	0	0.97752	1.04298	1.10222	-0.84726	0	0
+I3736.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	13	22	1	233.0	6671	1314	0	1.00167	0.99797	0.101	0.16998	0	0
+I4096.AG	Phl534.WGC	Burumbe (Epi Island)	Nagsabaran (Luzon, Northern Cagayan)	pooled	14	22	1	478.0	7838	1586	0	1.01214	0.99819	-0.33175	0.17746	0	0
+I8074.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	15	22	1	233.0	878	187	0						0
+I8075.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	16	22	1	324.0	5815	1143	0	0.98314	0.95307	0.80808	1.07654	0	0
+I8076.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	17	22	1	233.0	359	62	0						0
+I8078.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	18	22	1	208.0	1236	226	0						0
+I8080.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	19	22	1	233.0	599	124	0						0
+I8081.AG	Phl534.WGC	Blihun site (Eastern Taiwan, Hanben)	Nagsabaran (Luzon, Northern Cagayan)	pooled	20	22	1	374.0	896	168	0						0
+In661.WGC	Phl534.WGC	Loyang Ujung Cave (Sumatra, Northwest Aceh)	Nagsabaran (Luzon, Northern Cagayan)	pooled	21	22	1	44.0	581	130	0						0
+Phl534.WGC	AMA004.AG	Nagsabaran (Luzon, Northern Cagayan)	Aru Manara (North Moluccas, Morotai)	pooled	22	23	1	163.0	7207	1416	0	1.01172	1.00942	-0.30766	-0.08035	0	0
+Phl534.WGC	Uattamdi1.AG	Nagsabaran (Luzon, Northern Cagayan)	Gua Uattamdi (North Moluccas, Kayoa)	pooled	22	24	1	41.0	5497	1335	0	1.00094	0.93216	0.12345	1.6035	0	0
+Phl534.WGC	I13692.AG	Nagsabaran (Luzon, Northern Cagayan)	Blihun site (Eastern Taiwan, Hanben)	pooled	22	25	1	233.0	4573	880	0	1.00452	0.99444	-0.0115	0.21058	0	0
+Phl534.WGC	I13695.AG	Nagsabaran (Luzon, Northern Cagayan)	Blihun site (Eastern Taiwan, Hanben)	pooled	22	26	1	324.0	263	44	0						0
+Phl534.WGC	I14925.AG	Nagsabaran (Luzon, Northern Cagayan)	Blihun site (Eastern Taiwan, Hanben)	pooled	22	27	1	233.0	284	59	0						0
+Phl534.WGC	I14929.AG	Nagsabaran (Luzon, Northern Cagayan)	Blihun site (Eastern Taiwan, Hanben)	pooled	22	28	1	233.0	730	134	0						0
+Phl534.WGC	I14931.AG	Nagsabaran (Luzon, Northern Cagayan)	Blihun site (Eastern Taiwan, Hanben)	pooled	22	29	1	233.0	666	152	0						0
+Phl534.WGC	I14933.AG	Nagsabaran (Luzon, Northern Cagayan)	Blihun site (Eastern Taiwan, Hanben)	pooled	22	30	1	233.0	504	117	0						0
+Phl534.WGC	I14934.AG	Nagsabaran (Luzon, Northern Cagayan)	Blihun site (Eastern Taiwan, Hanben)	pooled	22	31	1	233.0	441	78	0						0
+Phl534.WGC	I14937.AG	Nagsabaran (Luzon, Northern Cagayan)	Blihun site (Eastern Taiwan, Hanben)	pooled	22	32	1	233.0	176	38	0						0
+Phl534.WGC	I15156.AG	Nagsabaran (Luzon, Northern Cagayan)	Blihun site (Eastern Taiwan, Hanben)	pooled	22	33	1	233.0	354	76	0						0
+Phl534.WGC	I15158.AG	Nagsabaran (Luzon, Northern Cagayan)	Blihun site (Eastern Taiwan, Hanben)	pooled	22	34	1	233.0	1770	316	0						0
+Phl534.WGC	I15159.AG	Nagsabaran (Luzon, Northern Cagayan)	Blihun site (Eastern Taiwan, Hanben)	pooled	22	35	1	233.0	248	52	0						0
+Phl534.WGC	I8072.AG	Nagsabaran (Luzon, Northern Cagayan)	Blihun site (Eastern Taiwan, Hanben)	pooled	22	36	1	233.0	680	133	0						0
+Phl534.WGC	I41056.TW	Nagsabaran (Luzon, Northern Cagayan)	Ucheliungs cave (Ucheliungs Island)	pooled	22	37	1	411.0	6561	1310	0	1.00543	1.00529	-0.04933	0.01132	0	0
+Phl534.WGC	I41042.TW	Nagsabaran (Luzon, Northern Cagayan)	Omedokel Cave (Omedokel Island)	pooled	22	38	1	320.0	7332	1453	0	1.00505	0.9482	-0.03491	1.29661	0	0
+Phl534.WGC	I41051.TW	Nagsabaran (Luzon, Northern Cagayan)	Ngkeklau (Babeldaob Island, Ngaraard)	pooled	22	39	1	445.0	8515	1724	0	1.01586	0.97682	-0.49765	0.69557	0	0
+Phl534.WGC	I41052.TW	Nagsabaran (Luzon, Northern Cagayan)	Ngkeklau (Babeldaob Island, Ngaraard)	pooled	22	40	1	320.0	8479	1713	0	1.01051	0.98314	-0.26909	0.54212	0	0
+Phl534.WGC	I42654.TW	Nagsabaran (Luzon, Northern Cagayan)	Koror Quarry (Koror Island)	pooled	22	41	1	230.0	8277	1656	0	1.0006	1.01761	0.15245	-0.27919	0	0
+Phl534.WGC	I42656.TW	Nagsabaran (Luzon, Northern Cagayan)	Koror Quarry (Koror Island)	pooled	22	42	1	319.0	7128	1395	0	0.98922	0.95331	0.61098	1.16462	0	0
+Phl534.WGC	I41043.TW	Nagsabaran (Luzon, Northern Cagayan)	Omedokel Cave (Omedokel Island)	pooled	22	43	1	428.0	8577	1742	0	1.03758	1.00772	-1.42705	-0.04587	0	0
+Phl534.WGC	I41054.TW	Nagsabaran (Luzon, Northern Cagayan)	Ngkeklau (Babeldaob Island, Ngaraard)	pooled	22	44	1	383.0	6948	1393	0	0.99876	0.96907	0.22051	0.81877	0	0
+Phl534.WGC	I43882.TW	Nagsabaran (Luzon, Northern Cagayan)	Koror Quarry (Koror Island)	pooled	22	45	1	233.0	5919	1165	0	1.01021	1.0061	-0.23305	-0.00594	0	0
+Phl534.WGC	I42650_d.TW	Nagsabaran (Luzon, Northern Cagayan)	Koror Quarry (Koror Island)	pooled	22	46	1	233.0	399	61	0						1
+Phl534.WGC	I42652_d.TW	Nagsabaran (Luzon, Northern Cagayan)	Koror Quarry (Koror Island)	pooled	22	47	1	233.0	1167	228	0						1
+Phl534.WGC	I42651.TW	Nagsabaran (Luzon, Northern Cagayan)	Koror Quarry (Koror Island)	pooled	22	48	1	263.0	343	68	0						0
+Phl534.WGC	WAT002.AG	Nagsabaran (Luzon, Northern Cagayan)	Reber-Rakival (East New Britain, Nonga)	pooled	22	49	1	47.0	4129	906	0	0.99937	0.9981	0.16751	0.14302	0	0
+Phl534.WGC	I43042.TW	Nagsabaran (Luzon, Northern Cagayan)	Koror Quarry (Koror Island)	pooled	22	50	1	233.0	2337	498	0						0
+Phl534.WGC	I43046.TW	Nagsabaran (Luzon, Northern Cagayan)	Koror Quarry (Koror Island)	pooled	22	51	1	233.0	1048	192	0						0
+Phl534.WGC	I24239.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	52	1	218.0	4556	873	0	0.95444	1.02219	1.77004	-0.29863	0	0
+Phl534.WGC	SIG008.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	53	1	263.0	1902	347	0						0
+Phl534.WGC	SIG009.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	54	1	483.0	1761	327	0						0
+Phl534.WGC	SIG015.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	55	1	43.0	2309	424	0						0
+Phl534.WGC	SIG022.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	56	1	303.0	2036	377	0						0
+Phl534.WGC	SIG051.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	57	1	101.0	1033	306	0						0
+Phl534.WGC	SIG053.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	58	1	333.0	1585	441	0						0
+Phl534.WGC	SIG003.A0101	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	59	1	483.0	4482	867	0	1.04702	1.01576	-1.54369	-0.18634	0	0
+Phl534.WGC	SIG004.A0101	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	60	1	483.0	3170	583	0						0
+Phl534.WGC	SIG007.A0101	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	61	1	483.0	4102	784	0	1.04755	1.1056	-1.51238	-1.7785	0	0
+Phl534.WGC	SIG010.A0101	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	62	1	183.0	2465	468	0						0
+Phl534.WGC	SIG011.A0101	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	63	1	413.0	3971	774	0	1.04464	0.9315	-1.39473	1.30731	0	0
+Phl534.WGC	SIG020.A0101	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	64	1	458.0	5954	1174	0	0.99354	0.98385	0.41758	0.46087	0	0
+Phl534.WGC	SIG023.A0101	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	65	1	463.0	3753	717	0	0.97071	0.9795	1.13816	0.45211	0	0
+Phl534.WGC	SIG025.A0101	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	66	1	173.0	4890	939	0	1.00192	1.04262	0.08413	-0.70899	0	0
+Phl534.WGC	SIG027.A0101	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	67	1	483.0	5802	1081	0	1.02535	0.95222	-0.82215	1.09476	0	0
+Phl534.WGC	SIG001.A_merged	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	68	1	483.0	304	55	0						0
+Phl534.WGC	SIG002.A_merged	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	69	1	428.0	1448	381	0						0
+Phl534.WGC	SIG012.A_merged	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	70	1	483.0	2485	571	0						0
+Phl534.WGC	SIG013.A_merged	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	71	1	178.0	3502	741	0	1.05321	1.05693	-1.6234	-0.88777	0	0
+Phl534.WGC	SIG014.A_merged	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	72	1	483.0	2358	541	0						0
+Phl534.WGC	SIG018.A_merged	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	73	1	483.0	1262	323	0						0
+Phl534.WGC	SIG026.A_merged	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	74	1	308.0	2320	508	0						0
+Phl534.WGC	SIG028.A_merged	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	75	1	483.0	706	132	0						0
+Phl534.WGC	SIG029.A_merged	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	76	1	323.0	1137	219	0						0
+Phl534.WGC	SIG017.A_merged	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	77	1	483.0	2446	599	0						0
+Phl534.WGC	SIG024.A_merged	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	78	1	483.0	2004	446	0						0
+Phl534.WGC	I4419.AG	Nagsabaran (Luzon, Northern Cagayan)	Banana Bay (Efate)	pooled	22	79	1	1643.0	5602	1128	0	1.00332	1.00092	0.03319	0.10007	0	0
+Phl534.WGC	I4424.AG	Nagsabaran (Luzon, Northern Cagayan)	Pango Village (Efate)	pooled	22	80	1	1643.0	5724	1152	0	0.99312	1.00787	0.42389	-0.0421	0	0
+Phl534.WGC	I4425.AG	Nagsabaran (Luzon, Northern Cagayan)	Ifira (Efate)	pooled	22	81	1	1648.0	5227	1044	0	0.98147	0.95029	0.84641	1.09816	0	0
+Phl534.WGC	I4105.AG	Nagsabaran (Luzon, Northern Cagayan)	Wam Bay (Epi Island)	pooled	22	82	1	1633.0	7906	1633	0	1.009	1.00894	-0.20087	-0.07331	0	0
+Phl534.WGC	I4106.AG	Nagsabaran (Luzon, Northern Cagayan)	Wam Bay (Epi Island)	pooled	22	83	1	1643.0	7940	1601	0	0.99958	1.01227	0.19353	-0.15023	0	0
+Phl534.WGC	I4450.AG	Nagsabaran (Luzon, Northern Cagayan)	Pangpang (Efate)	pooled	22	84	1	1568.0	6234	1269	0	1.03437	1.0079	-1.18443	-0.04468	0	0
+Phl534.WGC	I5259.AG	Nagsabaran (Luzon, Northern Cagayan)	Mangalitu (Efate)	pooled	22	85	1	1303.0	6464	1270	0	1.00743	1.02279	-0.12825	-0.36469	0	0
+Phl534.WGC	I7111.AG	Nagsabaran (Luzon, Northern Cagayan)	Pohnpei (Caroline Islands)	pooled	22	86	1	1400.0	6624	1288	0	0.99175	0.97911	0.4975	0.57176	0	0
+Phl534.WGC	I7112.AG	Nagsabaran (Luzon, Northern Cagayan)	Pohnpei (Caroline Islands)	pooled	22	87	1	1384.0	5366	1020	0	1.01459	0.98556	-0.39049	0.39619	0	0
+Phl534.WGC	I7113.AG	Nagsabaran (Luzon, Northern Cagayan)	Pohnpei (Caroline Islands)	pooled	22	88	1	1295.0	7093	1421	0	1.03858	1.05253	-1.39898	-1.0405	0	0
+Phl534.WGC	EFE005.AG	Nagsabaran (Luzon, Northern Cagayan)	Banana Bay (Efate)	pooled	22	89	1	1581.0	486	118	0						0
+Phl534.WGC	Ma554.WGC	Nagsabaran (Luzon, Northern Cagayan)	Supu Hujung 4 (Northeast Borneo, Sabah)	pooled	22	90	1	1351.0	1932	419	0						0
+Phl534.WGC	Ma555.SG	Nagsabaran (Luzon, Northern Cagayan)	Kinabatagan (Northeast Borneo, Sabah)	pooled	22	91	1	1405.0	3748	854	0	0.99611	0.96851	0.27087	0.67875	0	0
+Phl534.WGC	JAB001.AG	Nagsabaran (Luzon, Northern Cagayan)	Jareng Bori (East Nusa Tenggara, Pantar Timur)	pooled	22	92	1	1274.0	6571	1326	0	1.01479	0.99921	-0.42216	0.14332	0	0
+Phl534.WGC	KMO001.AG	Nagsabaran (Luzon, Northern Cagayan)	Komodo (East Nusa Tenggara)	pooled	22	93	1	1114.0	998	215	0						0
+Phl534.WGC	LIA001002.AG	Nagsabaran (Luzon, Northern Cagayan)	Liang Bua (East Nusa Tenggara, Flores)	pooled	22	94	1	1108.0	6892	1383	0	1.03601	1.02769	-1.28289	-0.48141	0	0
+Phl534.WGC	TOP002.AG	Nagsabaran (Luzon, Northern Cagayan)	Topogaro (Central Sulawesi, Morowali Regency)	pooled	22	95	1	1584.0	5207	1010	0	0.99759	1.01682	0.24642	-0.21524	0	0
+Phl534.WGC	TOP004.AG	Nagsabaran (Luzon, Northern Cagayan)	Topogaro (Central Sulawesi, Morowali Regency)	pooled	22	96	1	1397.0	1822	360	0						0
+Phl534.WGC	MAI002.AG	Nagsabaran (Luzon, Northern Cagayan)	Malaita	pooled	22	97	1	1316.0	6998	1397	0	1.01952	0.99294	-0.6214	0.28415	0	0
+Phl534.WGC	TAP003.AG	Nagsabaran (Luzon, Northern Cagayan)	Ra'iatea (Society Islands)	pooled	22	98	1	1417.0	1138	234	0						0
+Phl534.WGC	TAP004.AG	Nagsabaran (Luzon, Northern Cagayan)	Ra'iatea (Society Islands)	pooled	22	99	1	1555.0	157	96	0						0
+Phl534.WGC	I10966.AG	Nagsabaran (Luzon, Northern Cagayan)	Mangaasi (Efate)	pooled	22	100	1	1383.0	5004	969	0	1.01779	1.01439	-0.49971	-0.1635	0	0
+Phl534.WGC	I10967.AG	Nagsabaran (Luzon, Northern Cagayan)	Mangaasi (Efate)	pooled	22	101	1	1627.0	3515	667	0	0.97692	0.94136	0.89127	1.05086	0	0
+Phl534.WGC	I24230.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	102	1	1078.0	5281	1031	0	0.99041	0.96073	0.51603	0.88661	0	0
+Phl534.WGC	I24236.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	103	1	1308.0	5693	1127	0	0.99756	1.00776	0.25342	-0.03966	0	0
+Phl534.WGC	I24237.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	104	1	1333.0	5251	1026	0	0.96209	0.9843	1.57119	0.42286	0	0
+Phl534.WGC	I24241.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	105	1	1258.0	5590	1097	0	0.9732	0.99816	1.17554	0.15334	0	0
+Phl534.WGC	I24242.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	106	1	1183.0	5111	971	0	0.98894	1.01444	0.56488	-0.16544	0	0
+Phl534.WGC	I24243.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	107	1	1333.0	5239	1048	0	0.98643	1.02982	0.6609	-0.47442	0	0
+Phl534.WGC	I24244.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	108	1	1258.0	5583	1084	0	0.9975	1.01739	0.2538	-0.2299	0	0
+Phl534.WGC	I24246.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	109	1	1258.0	5570	1091	0	0.98576	1.00546	0.7008	0.00711	0	0
+Phl534.WGC	I24247.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	110	1	1233.0	4993	966	0	0.98735	1.0195	0.61945	-0.26092	0	0
+Phl534.WGC	I24249.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	111	1	1083.0	5270	1007	0	0.99121	1.08632	0.48384	-1.56524	0	0
+Phl534.WGC	I24253.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	112	1	1183.0	4682	901	0	0.97338	1.05322	1.10719	-0.87569	0	0
+Phl534.WGC	I24254.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	113	1	1258.0	5529	1088	0	1.01011	1.01396	-0.22378	-0.16333	0	0
+Phl534.WGC	I24255.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	114	1	1182.0	5323	1016	0	0.9752	0.99013	1.08628	0.30403	0	0
+Phl534.WGC	I24257.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	115	1	1333.0	5476	1058	0	1.02336	1.04904	-0.72226	-0.85435	0	0
+Phl534.WGC	I24258.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	116	1	1258.0	5175	1013	0	1.00195	1.0532	0.0833	-0.9222	0	0
+Phl534.WGC	I24259.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	117	1	1075.0	5536	1072	0	0.96614	0.98991	1.44276	0.31662	0	0
+Phl534.WGC	I24260.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	118	1	1308.0	5832	1133	0	0.97847	1.01474	0.98965	-0.18191	0	0
+Phl534.WGC	I24261.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	119	1	1283.0	5247	1021	0	0.97962	0.97267	0.91529	0.65134	0	0
+Phl534.WGC	I24264.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	120	1	1258.0	5367	1051	0	0.96168	0.89167	1.59767	2.25918	0	0
+Phl534.WGC	I24265.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	121	1	1336.0	5445	1063	0	0.97338	0.99022	1.16248	0.3109	0	0
+Phl534.WGC	I24297.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	122	1	1283.0	5818	1110	0	1.03175	1.05495	-1.05942	-0.99562	0	0
+Phl534.WGC	I24298.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	123	1	1383.0	6559	1291	0	0.98831	1.00571	0.63218	0.00221	0	0
+Phl534.WGC	I24299.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	124	1	1397.0	6809	1346	0	0.98305	0.94502	0.85021	1.32711	0	0
+Phl534.WGC	I24339.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	125	1	1408.0	6184	1226	0	1.0351	1.0129	-1.20892	-0.14906	0	0
+Phl534.WGC	I24340.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	126	1	1383.0	5970	1137	0	1.00098	0.96835	0.12459	0.76399	0	0
+Phl534.WGC	I24341.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	127	1	1383.0	5400	1051	0	1.01788	0.99643	-0.51512	0.18578	0	0
+Phl534.WGC	I24346.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	128	1	1408.0	6413	1251	0	0.98977	0.94631	0.56997	1.25487	0	0
+Phl534.WGC	I24347.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	129	1	1383.0	6453	1270	0	0.96542	0.96952	1.53578	0.7736	0	0
+Phl534.WGC	I24348.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	130	1	1283.0	6316	1244	0	1.00469	1.026	-0.01925	-0.42662	0	0
+Phl534.WGC	I24496.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	131	1	1181.0	6485	1263	0	0.9946	1.04048	0.38064	-0.73865	0	0
+Phl534.WGC	I24497.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	132	1	1273.0	6394	1266	0	0.97484	0.98633	1.16007	0.4154	0	0
+Phl534.WGC	I24498.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	133	1	1383.0	6121	1199	0	1.00061	1.00627	0.13995	-0.00941	0	0
+Phl534.WGC	I24499.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	134	1	1284.0	6530	1274	0	1.01454	1.02305	-0.4111	-0.36696	0	0
+Phl534.WGC	I24500.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	135	1	1233.0	6628	1304	0	1.01448	1.03267	-0.41011	-0.57889	0	0
+Phl534.WGC	I24501.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	136	1	1465.0	6189	1196	0	0.98471	1.06079	0.76231	-1.14395	0	0
+Phl534.WGC	I24502.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	137	1	1401.0	6834	1340	0	0.99125	0.93482	0.52105	1.54057	0	0
+Phl534.WGC	I24503.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	138	1	1283.0	6414	1255	0	0.99505	1.00363	0.36146	0.04629	0	0
+Phl534.WGC	I24504.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	139	1	1243.0	6769	1332	0	0.99755	1.03924	0.26682	-0.72736	0	0
+Phl534.WGC	I24505.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	140	1	1383.0	6010	1189	0	0.95795	0.99959	1.79488	0.12993	0	0
+Phl534.WGC	I24506.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	141	1	1383.0	6566	1284	0	0.96627	0.92698	1.5097	1.68403	0	0
+Phl534.WGC	I24507.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	142	1	1283.0	6098	1204	0	0.97825	0.96964	1.01185	0.75379	0	0
+Phl534.WGC	I24508.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	143	1	1360.0	6647	1322	0	0.99287	1.00336	0.45256	0.05319	0	0
+Phl534.WGC	I24509.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	144	1	1383.0	6529	1280	0	0.99315	0.95177	0.43891	1.1546	0	0
+Phl534.WGC	I24510.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	145	1	1316.0	6703	1296	0	0.9958	0.96742	0.33629	0.82779	0	0
+Phl534.WGC	I24511.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	146	1	1383.0	6814	1347	0	1.00878	0.9497	-0.18437	1.22231	0	0
+Phl534.WGC	I24512.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	147	1	1179.0	6450	1258	0	0.97466	0.96693	1.17069	0.82466	0	0
+Phl534.WGC	I24513.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	148	1	1383.0	6829	1334	0	0.9995	0.99031	0.18932	0.33932	0	0
+Phl534.WGC	I24515.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	149	1	1183.0	6304	1246	0	0.99329	1.02603	0.42856	-0.42736	0	0
+Phl534.WGC	I24517.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	150	1	1305.0	5730	1118	0	1.01398	1.04576	-0.37429	-0.81015	0	0
+Phl534.WGC	I24518.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	151	1	1263.0	6671	1310	0	0.97653	0.97893	1.10644	0.58071	0	0
+Phl534.WGC	I24519.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	152	1	1258.0	6480	1273	0	1.01473	1.01414	-0.41807	-0.17803	0	0
+Phl534.WGC	I24520.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	153	1	1283.0	6232	1219	0	0.98364	0.92971	0.80704	1.60173	0	0
+Phl534.WGC	I24522.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	154	1	1258.0	6513	1268	0	0.9832	0.95188	0.83405	1.15157	0	0
+Phl534.WGC	I24523.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	155	1	1258.0	6601	1310	0	1.01239	1.00832	-0.32655	-0.05389	0	0
+Phl534.WGC	I24524.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	156	1	1258.0	6762	1367	0	0.99282	0.99888	0.45665	0.15228	0	0
+Phl534.WGC	I24525.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	157	1	1181.0	6336	1245	0	0.98911	0.88703	0.59493	2.52005	0	0
+Phl534.WGC	I24526.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	158	1	1127.0	6616	1323	0	0.95218	0.91522	2.07756	1.96887	0	0
+Phl534.WGC	I24527.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	159	1	1252.0	7020	1387	0	0.99429	0.98731	0.40182	0.4072	0	0
+Phl534.WGC	I24528.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	160	1	1308.0	6605	1295	0	0.97946	1.01903	0.98811	-0.28402	0	0
+Phl534.WGC	I24529.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	161	1	1266.0	6508	1259	0	0.97106	0.96759	1.3144	0.80909	0	0
+Phl534.WGC	I24530.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	162	1	1127.0	6245	1215	0	0.99817	0.98787	0.23653	0.37688	0	0
+Phl534.WGC	I24531.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	163	1	1258.0	6626	1291	0	1.00688	1.03658	-0.10694	-0.65679	0	0
+Phl534.WGC	I24532.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	164	1	1333.0	6342	1246	0	0.99915	1.00301	0.19864	0.05923	0	0
+Phl534.WGC	I24567.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	165	1	1308.0	6147	1195	0	1.00438	0.97619	-0.007	0.61589	0	0
+Phl534.WGC	I24568.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	166	1	1183.0	6136	1190	0	1.00497	0.95516	-0.03028	1.05031	0	0
+Phl534.WGC	I24569.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	167	1	1258.0	6622	1310	0	0.99976	0.98783	0.17681	0.38787	0	0
+Phl534.WGC	I24570.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	168	1	1383.0	6526	1298	0	1.01296	1.00757	-0.34837	-0.03768	0	0
+Phl534.WGC	I24572.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	169	1	1258.0	1131	227	0						0
+Phl534.WGC	I24573.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	170	1	1258.0	6673	1317	0	1.01851	0.98659	-0.57303	0.41706	0	0
+Phl534.WGC	I24574.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	171	1	1183.0	6507	1273	0	1.00255	0.97199	0.06524	0.72183	0	0
+Phl534.WGC	I24575.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	172	1	1258.0	6171	1227	0	1.02611	1.02762	-0.85662	-0.45795	0	0
+Phl534.WGC	I24576.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	173	1	1275.0	6652	1315	0	0.99687	1.01759	0.29292	-0.25488	0	0
+Phl534.WGC	I24577.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	174	1	1183.0	6669	1310	0	1.00278	0.95891	0.05685	1.01118	0	0
+Phl534.WGC	I24578.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	175	1	1258.0	6211	1210	0	1.00208	0.96428	0.083	0.86679	0	0
+Phl534.WGC	I24579.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	176	1	1258.0	6456	1261	0	1.00017	1.04095	0.1593	-0.74746	0	0
+Phl534.WGC	I24580.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	177	1	1083.0	6514	1276	0	0.99588	1.00714	0.33006	-0.02825	0	0
+Phl534.WGC	I24581.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	178	1	1258.0	6348	1241	0	1.0065	1.04794	-0.09094	-0.88978	0	0
+Phl534.WGC	I24582.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	179	1	1308.0	6878	1344	0	1.00171	0.98526	0.10023	0.44761	0	0
+Phl534.WGC	I24583.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	180	1	1308.0	5998	1174	0	0.98036	0.96355	0.92544	0.87407	0	0
+Phl534.WGC	I24584.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	181	1	1258.0	3099	605	0	1.00108	1.03796	0.09739	-0.49903	0	0
+Phl534.WGC	I24585.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	182	1	1208.0	6427	1280	0	0.98551	0.95502	0.73888	1.08879	0	0
+Phl534.WGC	I24586.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	183	1	1258.0	6054	1169	0	0.99004	1.02407	0.55186	-0.37723	0	0
+Phl534.WGC	I24587.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	184	1	1308.0	5111	992	0	0.98881	0.97678	0.5697	0.5627	0	0
+Phl534.WGC	I24588.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	185	1	1383.0	6500	1285	0	1.02002	1.01686	-0.6276	-0.23675	0	0
+Phl534.WGC	I24589.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	186	1	1383.0	6494	1278	0	1.00683	1.03512	-0.10469	-0.6255	0	0
+Phl534.WGC	I24590.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	187	1	1189.0	6804	1354	0	0.96746	0.95345	1.4754	1.14276	0	0
+Phl534.WGC	I24591.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	188	1	1383.0	6771	1335	0	0.98892	0.97911	0.61421	0.58154	0	0
+Phl534.WGC	I24592.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	189	1	1383.0	6765	1319	0	0.98462	0.9838	0.78622	0.47688	0	0
+Phl534.WGC	I24593.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	190	1	1247.0	6827	1367	0	1.00109	0.99871	0.12524	0.1559	0	0
+Phl534.WGC	I24594.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	191	1	1183.0	5902	1170	0	1.01473	0.98107	-0.40657	0.50788	0	0
+Phl534.WGC	I24595.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	192	1	1079.0	6886	1367	0	0.97233	0.92653	1.28485	1.74157	0	0
+Phl534.WGC	I24596.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	193	1	1283.0	6529	1286	0	1.01298	1.01424	-0.34889	-0.1802	0	0
+Phl534.WGC	I24597.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	194	1	1383.0	6338	1244	0	0.98241	1.04828	0.85959	-0.89548	0	0
+Phl534.WGC	I24598.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	195	1	1383.0	6875	1361	0	0.98166	1.01659	0.90775	-0.23504	0	0
+Phl534.WGC	I24603.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	196	1	1383.0	6763	1339	0	0.99469	1.03948	0.38214	-0.73346	0	0
+Phl534.WGC	I24604.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	197	1	1383.0	6096	1201	0	1.00702	0.97568	-0.11004	0.62687	0	0
+Phl534.WGC	I24605.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	198	1	1283.0	6008	1159	0	0.96417	0.94901	1.55332	1.16746	0	0
+Phl534.WGC	I24606.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	199	1	1262.0	6344	1244	0	1.0111	0.99284	-0.27184	0.27441	0	0
+Phl534.WGC	I24607.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	200	1	1308.0	6133	1209	0	0.97292	0.96923	1.22093	0.76408	0	0
+Phl534.WGC	I24608.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	201	1	1183.0	5539	1083	0	0.98588	0.96993	0.69438	0.71681	0	0
+Phl534.WGC	I24609.AG	Nagsabaran (Luzon, Northern Cagayan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	pooled	22	202	1	1383.0	5934	1157	0	0.99657	1.05393	0.29473	-0.98812	0	0
+Phl534.WGC	I24610.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	203	1	1400.0	6504	1288	0	0.9838	0.95667	0.80838	1.04884	0	0
+Phl534.WGC	I24613.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	204	1	1183.0	6280	1223	0	0.99723	1.03455	0.27351	-0.59939	0	0
+Phl534.WGC	I24614.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	205	1	1283.0	5864	1148	0	1.00963	0.97335	-0.20962	0.66431	0	0
+Phl534.WGC	I24615.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	206	1	1258.0	5952	1169	0	0.99542	1.00166	0.34009	0.08586	0	0
+Phl534.WGC	I24617.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	207	1	1258.0	5991	1144	0	1.00774	0.98919	-0.13763	0.33932	0	0
+Phl534.WGC	I25082.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	208	1	1383.0	6573	1305	0	0.99548	0.95125	0.3473	1.1802	0	0
+Phl534.WGC	I25187.AG	Nagsabaran (Luzon, Northern Cagayan)	Haputo (Finegayan Station)	pooled	22	209	1	1183.0	1254	234	0						0
+Phl534.WGC	I25188.AG	Nagsabaran (Luzon, Northern Cagayan)	Haputo (Finegayan Station)	pooled	22	210	1	1183.0	625	119	0						0
+Phl534.WGC	I25190.AG	Nagsabaran (Luzon, Northern Cagayan)	Haputo (Finegayan Station)	pooled	22	211	1	1183.0	1297	229	0						0
+Phl534.WGC	I25191.AG	Nagsabaran (Luzon, Northern Cagayan)	Haputo (Finegayan Station)	pooled	22	212	1	1183.0	5860	1163	0	0.97914	0.91166	0.96713	1.93834	0	0
+Phl534.WGC	I30476.TW	Nagsabaran (Luzon, Northern Cagayan)	Man Nadol - Pohn Douwas (Caroline Islands, Pohnpei, Temwen Island)	pooled	22	213	1	1269.0	7816	1556	0	1.04115	0.99911	-1.54457	0.15494	0	0
+Phl534.WGC	I30477.TW	Nagsabaran (Luzon, Northern Cagayan)	Man Nadol - Pohn Douwas (Caroline Islands, Pohnpei, Temwen Island)	pooled	22	214	1	1537.0	7887	1587	0	1.01951	0.9556	-0.64076	1.16875	0	0
+Phl534.WGC	I30478.TW	Nagsabaran (Luzon, Northern Cagayan)	Man Nadol - Pohn Douwas (Caroline Islands, Pohnpei, Temwen Island)	pooled	22	215	1	1537.0	7726	1550	0	1.01338	1.00203	-0.38193	0.08722	0	0
+Phl534.WGC	I30479.TW	Nagsabaran (Luzon, Northern Cagayan)	Man Nadol - Lemenkau (Caroline Islands, Pohnpei, Temwen Island)	pooled	22	216	1	1495.0	6539	1283	0	1.01798	1.04356	-0.54837	-0.81031	0	0
+Phl534.WGC	I30480.TW	Nagsabaran (Luzon, Northern Cagayan)	Man Nadol - Peinioar (Caroline Islands, Pohnpei, Temwen Island)	pooled	22	217	1	1260.0	7726	1527	0	1.01272	1.02142	-0.35469	-0.3586	0	0
+Phl534.WGC	I30481.TW	Nagsabaran (Luzon, Northern Cagayan)	Man Nadol - Peinioar (Caroline Islands, Pohnpei, Temwen Island)	pooled	22	218	1	1283.0	7361	1452	0	1.03486	1.07947	-1.2614	-1.65623	0	0
+Phl534.WGC	I30482.TW	Nagsabaran (Luzon, Northern Cagayan)	Man Nadol - Peinioar (Caroline Islands, Pohnpei, Temwen Island)	pooled	22	219	1	1283.0	7757	1552	0	1.0183	1.03562	-0.58752	-0.68474	0	0
+Phl534.WGC	I30483.TW	Nagsabaran (Luzon, Northern Cagayan)	Man Nadol - Peinioar (Caroline Islands, Pohnpei, Temwen Island)	pooled	22	220	1	1279.0	7441	1491	0	1.02715	0.97364	-0.94689	0.72994	0	0
+Phl534.WGC	I10968.AG	Nagsabaran (Luzon, Northern Cagayan)	Retoka (Shefa Province)	pooled	22	221	1	1383.0	6574	1266	0	1.03262	1.04072	-1.13186	-0.74378	0	0
+Phl534.WGC	I24251.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	222	1	1418.0	7042	1393	0	1.0008	0.99972	0.13777	0.13471	0	0
+Phl534.WGC	I41045_d.TW	Nagsabaran (Luzon, Northern Cagayan)	Omedokel Cave (Omedokel Island)	pooled	22	223	1	1153.0	1474	279	0						1
+Phl534.WGC	ERI002.AG	Nagsabaran (Luzon, Northern Cagayan)	Eriama (Central Province, Kanobaba'a 1)	pooled	22	224	1	1493.0	4776	942	0	1.01652	0.95569	-0.44577	0.95397	0	0
+Phl534.WGC	ERI003.AG	Nagsabaran (Luzon, Northern Cagayan)	Eriama (Central Province, Kanobaba'a 1)	pooled	22	225	1	1393.0	3246	649	0	1.0033	0.97033	0.02834	0.57213	0	0
+Phl534.WGC	ERI004.AG	Nagsabaran (Luzon, Northern Cagayan)	Eriama (Central Province, Kanobaba'a 1)	pooled	22	226	1	1643.0	5316	1296	0	1.00233	0.99786	0.06981	0.17161	0	0
+Phl534.WGC	ERI005.AG	Nagsabaran (Luzon, Northern Cagayan)	Eriama (Central Province, Kanobaba'a 1)	pooled	22	227	1	1643.0	4301	833	0	0.98562	0.97661	0.65165	0.52784	0	0
+Phl534.WGC	ERI006.AG	Nagsabaran (Luzon, Northern Cagayan)	Eriama (Central Province, Kanobaba'a 1)	pooled	22	228	1	1393.0	5045	979	0	0.99242	0.90823	0.43311	1.86924	0	0
+Phl534.WGC	ERI007.AG	Nagsabaran (Luzon, Northern Cagayan)	Eriama (Central Province, Kanobaba'a 1)	pooled	22	229	1	1633.0	5117	1022	0	1.00827	1.04864	-0.15106	-0.84611	0	0
+Phl534.WGC	ERI008.AG	Nagsabaran (Luzon, Northern Cagayan)	Eriama (Central Province, Kanobaba'a 1)	pooled	22	230	1	1628.0	5073	1001	0	1.02807	1.04352	-0.88426	-0.73084	0	0
+Phl534.WGC	ERI009.AG	Nagsabaran (Luzon, Northern Cagayan)	Eriama (Central Province, Kanobaba'a 1)	pooled	22	231	1	1393.0	5928	1138	0	1.00465	1.03304	-0.01743	-0.55847	0	0
+Phl534.WGC	NBR001.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	232	1	1358.0	266	59	0						0
+Phl534.WGC	NBR002.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	233	1	1308.0	2460	497	0						0
+Phl534.WGC	NBR003.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	234	1	1378.0	4705	908	0	0.99573	0.94838	0.30543	1.06837	0	0
+Phl534.WGC	NBR004.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	235	1	1368.0	5078	974	0	1.03406	1.05579	-1.10346	-0.9575	0	0
+Phl534.WGC	NBR005.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	236	1	1338.0	1602	288	0						0
+Phl534.WGC	NBR006.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	237	1	1308.0	4335	853	0	1.05915	1.09938	-1.93333	-1.70383	0	0
+Phl534.WGC	NBR007.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	238	1	1573.0	3105	607	0	0.99188	1.01929	0.38584	-0.21046	0	0
+Phl534.WGC	NBR009.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	239	1	1373.0	2833	536	0						0
+Phl534.WGC	NBR010.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	240	1	1488.0	4275	815	0	1.00838	1.00312	-0.14627	0.04807	0	0
+Phl534.WGC	NBR011.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	241	1	1308.0	4068	814	0	0.97638	1.03259	0.95739	-0.48067	0	0
+Phl534.WGC	NBR012.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	242	1	1308.0	3625	695	0	0.97398	0.90463	1.00532	1.70872	0	0
+Phl534.WGC	NBR013.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	243	1	1338.0	4050	781	0	1.03244	1.09984	-0.97255	-1.64661	0	0
+Phl534.WGC	NBR014.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	244	1	1263.0	786	148	0						0
+Phl534.WGC	NBR015.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	245	1	1283.0	4066	811	0	1.01603	1.05399	-0.40715	-0.85168	0	0
+Phl534.WGC	NBR016.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	246	1	1308.0	4720	939	0	1.00143	1.0461	0.09978	-0.75662	0	0
+Phl534.WGC	NBR017.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	247	1	1373.0	2655	509	0						0
+Phl534.WGC	NBR018.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	248	1	1398.0	4743	957	0	1.00508	1.03427	-0.03202	-0.54059	0	0
+Phl534.WGC	NBR019.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	249	1	1398.0	5279	1037	0	1.03107	0.9839	-1.00604	0.43101	0	0
+Phl534.WGC	NBR020.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	250	1	1368.0	2712	529	0						0
+Phl534.WGC	NBR021.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	251	1	1493.0	3890	761	0	1.01998	0.93145	-0.53719	1.30068	0	0
+Phl534.WGC	NBR022.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	252	1	1308.0	144	28	0						0
+Phl534.WGC	NBR023.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	253	1	1308.0	3695	710	0	1.02502	0.96675	-0.69301	0.66076	0	0
+Phl534.WGC	NBR024.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	254	1	1308.0	514	110	0						0
+Phl534.WGC	NBR025.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	255	1	1308.0	4905	959	0	1.00706	0.95509	-0.10498	0.97454	0	0
+Phl534.WGC	NBR026.AG	Nagsabaran (Luzon, Northern Cagayan)	Nebira (South Coast, Lea Lea)	pooled	22	256	1	1308.0	1125	217	0						0
+Phl534.WGC	WAT001.AG	Nagsabaran (Luzon, Northern Cagayan)	Reber-Rakival (East New Britain, Nonga)	pooled	22	257	1	1173.0	4995	1011	0	1.00857	1.00592	-0.16054	-0.00208	0	0
+Phl534.WGC	WAT003.AG	Nagsabaran (Luzon, Northern Cagayan)	Reber-Rakival (East New Britain, Nonga)	pooled	22	258	1	1213.0	4885	936	0	1.00102	1.02926	0.1156	-0.44406	0	0
+Phl534.WGC	I24238.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	259	1	1287.0	5320	1054	0	0.99887	0.92229	0.19941	1.65155	0	0
+Phl534.WGC	I24240.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	260	1	1133.0	5287	1000	0	0.99133	0.9636	0.48089	0.81808	0	0
+Phl534.WGC	I24252.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	261	1	1133.0	5190	991	0	1.00208	1.00964	0.07871	-0.07355	0	0
+Phl534.WGC	I24256.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	262	1	1358.0	2068	387	0						0
+Phl534.WGC	I24262.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	263	1	1233.0	5330	1018	0	0.9734	0.96787	1.15398	0.74034	0	0
+Phl534.WGC	I24612.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	264	1	1308.0	6347	1231	0	0.99872	1.0176	0.21595	-0.24804	0	0
+Phl534.WGC	I24616.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	265	1	1258.0	930	183	0						0
+Phl534.WGC	I24250.AG	Nagsabaran (Luzon, Northern Cagayan)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	pooled	22	266	1	1258.0	275	52	0						0
+Phl534.WGC	APN001.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Mound J28 (Ha‘ateiho)	pooled	22	267	1	1566.0	4262	796	0	0.99173	0.98645	0.44091	0.34843	0	0
+Phl534.WGC	BOU001.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Bourewa	pooled	22	268	1	1714.0	4365	866	0	0.99438	1.01837	0.35011	-0.23228	0	0
+Phl534.WGC	BOU002.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Bourewa	pooled	22	269	1	1558.0	4768	917	0	1.01047	1.00709	-0.23083	-0.02439	0	0
+Phl534.WGC	BOU003.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Bourewa	pooled	22	270	1	1658.0	5536	1059	0	1.00506	1.01582	-0.03295	-0.20191	0	0
+Phl534.WGC	BOU004.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Bourewa	pooled	22	271	1	1593.0	4964	974	0	0.99307	0.98075	0.41321	0.48899	0	0
+Phl534.WGC	BOU005.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Bourewa	pooled	22	272	1	1608.0	5189	1022	0	0.97906	0.9874	0.94539	0.36404	0	0
+Phl534.WGC	BOU006.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Bourewa	pooled	22	273	1	1488.0	4458	871	0	0.99008	1.07914	0.50636	-1.3688	0	0
+Phl534.WGC	BOU008.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Bourewa	pooled	22	274	1	1558.0	5709	1113	0	1.00291	0.99664	0.0497	0.18783	0	0
+Phl534.WGC	BOU009.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Bourewa	pooled	22	275	1	1598.0	5726	1129	0	1.00693	0.97449	-0.10607	0.65016	0	0
+Phl534.WGC	BOU010.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Bourewa	pooled	22	276	1	1558.0	5114	989	0	1.00538	1.02423	-0.04432	-0.36063	0	0
+Phl534.WGC	BOU011.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Bourewa	pooled	22	277	1	1428.0	5005	992	0	1.02158	0.98662	-0.64895	0.37692	0	0
+Phl534.WGC	BOU012.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Bourewa	pooled	22	278	1	1588.0	5559	1081	0	1.03204	1.03718	-1.0683	-0.63503	0	0
+Phl534.WGC	BOU015.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Bourewa	pooled	22	279	1	1615.5	5208	1008	0	1.00309	1.0375	0.04166	-0.6283	0	0
+Phl534.WGC	BOU016.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Bourewa	pooled	22	280	1	1593.0	3940	767	0	1.03048	0.98083	-0.91415	0.446	0	0
+Phl534.WGC	BOU017.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Bourewa	pooled	22	281	1	1558.0	5119	1020	0	1.04292	1.01286	-1.44926	-0.13942	0	0
+Phl534.WGC	YNK001.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Yanuca	pooled	22	282	1	1643.0	4278	823	0	1.01803	1.05706	-0.48962	-0.92831	0	0
+Phl534.WGC	NGM001_002	Nagsabaran (Luzon, Northern Cagayan)	Mwanihuki, Pamua	pooled	22	283	1	1373.5	6745	1333	0	1.02126	1.06432	-0.69223	-1.29147	0	0
+Phl534.WGC	FUT023.A0101	Nagsabaran (Luzon, Northern Cagayan)	Futuna	pooled	22	284	1	1498.0	3226	869	0	0.99604	1.07465	0.26242	-1.28587	0	1
+Phl534.WGC	SIG052.A0101.TF1.1	Nagsabaran (Luzon, Northern Cagayan)	Sigatoka	pooled	22	285	1	1218.0	5156	1197	0	1.00343	1.00566	0.02874	0.00321	0	0
+Phl534.WGC	APN002.A0101	Nagsabaran (Luzon, Northern Cagayan)	Mound J28 (Ha‘ateiho)	pooled	22	286	1	1533.0	2943	577	0						0
+Phl534.WGC	APN005.A0101	Nagsabaran (Luzon, Northern Cagayan)	Mound J28 (Ha‘ateiho)	pooled	22	287	1	1484.0	6363	1223	0	1.01458	1.01009	-0.41455	-0.09196	0	0
+Phl534.WGC	BOU007.A0101	Nagsabaran (Luzon, Northern Cagayan)	Bourewa	pooled	22	288	1	1558.0	6559	1287	0	1.02981	1.03156	-1.03145	-0.56179	0	0
+Phl534.WGC	BOU013.A0101	Nagsabaran (Luzon, Northern Cagayan)	Bourewa	pooled	22	289	1	1598.0	4635	908	0	1.01022	0.95836	-0.21882	0.89755	0	0
+Phl534.WGC	BOU014.A0101	Nagsabaran (Luzon, Northern Cagayan)	Bourewa	pooled	22	290	1	1627.5	5389	1053	0	1.00529	0.98407	-0.04178	0.43609	0	0
+Phl534.WGC	LVU001.A0101	Nagsabaran (Luzon, Northern Cagayan)	Levuka	pooled	22	291	1	1433.0	2183	416	0						0
+Phl534.WGC	NGM003.A0101	Nagsabaran (Luzon, Northern Cagayan)	Mwanihuki, Pamua	pooled	22	292	1	1165.0	5799	1118	0	1.01425	0.97949	-0.39063	0.54205	0	0
+Phl534.WGC	WKA001.A0101	Nagsabaran (Luzon, Northern Cagayan)	Delaini	pooled	22	293	1	1623.0	4315	853	0	1.0279	1.04512	-0.84228	-0.72422	0	0
+Phl534.WGC	TAN005.A_pmd	Nagsabaran (Luzon, Northern Cagayan)	Tanna	pooled	22	294	1	1570.0	498	155	0						1
+Phl534.WGC	TOA005.A	Nagsabaran (Luzon, Northern Cagayan)	To-At-36	pooled	22	295	1	1359.5	984	273	0						0
+Phl534.WGC	FUT014.A0101.TF1.1_pmd	Nagsabaran (Luzon, Northern Cagayan)	Futuna	pooled	22	296	1	1638.5	2166	640	0						1
+Phl534.WGC	FUT017.A_pmd	Nagsabaran (Luzon, Northern Cagayan)	Futuna	pooled	22	297	1	1558.0	100	27	0						1
+Phl534.WGC	FUT019.A0101_pmd	Nagsabaran (Luzon, Northern Cagayan)	Futuna	pooled	22	298	1	1423.0	1007	287	0						1
+Phl534.WGC	FUT020.A0101_pmd	Nagsabaran (Luzon, Northern Cagayan)	Futuna	pooled	22	299	1	1558.0	475	151	0						1
+Phl534.WGC	FUT022.A0101_pmd	Nagsabaran (Luzon, Northern Cagayan)	Futuna	pooled	22	300	1	1498.0	171	58	0						1
+Phl534.WGC	FUT024.A_pmd	Nagsabaran (Luzon, Northern Cagayan)	Futuna	pooled	22	301	1	1393.0	455	137	0						1

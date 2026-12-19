@@ -1,0 +1,13 @@
+period	tag	run	original	median_z	sd_z	n	both_scores	tier1	tier2
+early	GATE3A	separate	200	-0.0486	1.0365	200	0	0	0
+early	GATE3B	separate	200	0.0556	0.8563	188	0	0	0
+early	GATE3C	separate	21	2.128	0.5507	21	0	0	0
+early	GATE3A	pooled	200	-0.8848	1.484	200	5	0	0
+early	GATE3B	pooled	200	-0.6018	1.0712	188	2	0	0
+early	GATE3C	pooled	21	3.0282	0.5073	21	1	0	0
+late	GATE3A	separate	200	-0.1838	5.2439	183	27	0	0
+late	GATE3B	separate	200	0.6869	4.0727	124	46	0	0
+late	GATE3C	separate	200	18.1653	4.2063	150	150	0	3
+late	GATE3A	pooled	200	-0.3739	1.5822	183	8	0	0
+late	GATE3B	pooled	200	0.1539	1.3131	124	0	0	0
+late	GATE3C	pooled	200	6.2764	3.3208	150	118	19	1

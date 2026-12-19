@@ -34,7 +34,7 @@ CONTROLS = """
 """
 
 
-def instrument(source, floor, published):
+def instrument(source, floor, published, followup=None):
     """Check each insertion against a fixed revision. Never edit the pilot on disk."""
     def replace(old, new):
         nonlocal source
@@ -46,7 +46,18 @@ def instrument(source, floor, published):
     replace('row["is_dmg_restricted"] = ', 'row["is_dmg_restricted"] = bool(int(row["damage"])) or ')
     replace("    rdc_med_a = ", AUDIT + "    rdc_med_a = ")
     replace("    both_dmg_xv = ", SCORES + "    both_dmg_xv = ")
-    replace("    # Trigger 0 ", f"    published = {published!r}\n" + CONTROLS + "    # Trigger 0 ")
+    checks = f"    published = {published!r}\n" + CONTROLS
+    if followup is not None:
+        checks += """
+    for i, j in followup:
+        if ov_all[i, j] >= 3000 and ov_tv[i, j] >= 600:
+            add_pair(i, j, "PAIRED_CHECK")
+    for k in np.flatnonzero(both_prim & is_within & valid_pair):
+        i, j = int(iu[k]), int(ju[k])
+        if roster[i]["period"] != roster[j]["period"]:
+            add_pair(i, j, "LOCAL_TIME_CHECK")
+""".replace("in followup:", f"in {followup!r}:")
+    replace("    # Trigger 0 ", checks + "    # Trigger 0 ")
     replace('    write_tsv(OUT / "qc_gates.tsv",',
             '    write_tsv(OUT / "scored.tsv", scored_rows)\n    write_tsv(OUT / "qc_gates.tsv",')
     replace("    aadr_fam_pairs = parse_aadr_rel_pairs(roster)",
@@ -62,6 +73,10 @@ def run(name, pilot, snp):
     roster = [r for r in read("roster.tsv") if r["period"] == period]
     published = [(r["master1"], r["master2"]) for r in read("published_controls.tsv")
                  if r["period"] == period]
+    execute(name, pilot, snp, roster, published, floor, WORK / f"{period}.npz")
+
+
+def execute(name, pilot, snp, roster, published, floor, panel, followup=None):
     folder = WORK / name
     folder.mkdir(parents=True, exist_ok=True)
     if digest(pilot) != PILOT_HASH:
@@ -70,10 +85,10 @@ def run(name, pilot, snp):
         w = csv.DictWriter(f, fieldnames=roster[0], delimiter="\t")
         w.writeheader()
         w.writerows(roster)
-    code = instrument(pilot.read_text(), floor, published)
+    code = instrument(pilot.read_text(), floor, published, followup)
     engine = folder / "engine.py"
     engine.write_text(code)
-    env = dict(os.environ, VIKING_NPZ=str(WORK / f"{period}.npz"),
+    env = dict(os.environ, VIKING_NPZ=str(panel),
                VIKING_ROSTER=str(folder / "roster.tsv"), AADR_2M_SNP=str(snp.resolve()),
                OPENBLAS_NUM_THREADS="1", MKL_NUM_THREADS="1", OMP_NUM_THREADS="1")
     print(f"{name} with {floor} calls per SNP", flush=True)
