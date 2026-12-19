@@ -10,6 +10,8 @@ The [regional experiment](REGIONAL.md) adjusted ordinary sharing in 10-centimorg
 
 The [Epi Island case](EPI.md) shows how a pair separated by at least 960 years could pass the segment test despite failing the full screen. The two marker panels initially agreed on 67.01 centimorgans. Removing both chromosomes where they agreed left enough evidence in different locations for the segment test to pass.
 
+The [location experiment](LOCATION.md) counted only lengths where the marker panels agreed. Under the combined regional settings, two of six cross-period segment positives remained, including the Epi pair. Of the 93 known relatives flagged in the pooled Pacific fit, 89 retained segment support, down from 90. The Epi result still moved to different chromosomes when the direction of marker selection changed.
+
 ## Which divisions recur?
 
 Each of three rotations uses different chromosomes to propose divisions, test them and score pairs. The three Pacific fits ended with 17, 14 and 13 groups. Their broadest division agreed closely. Correlations between rotations in the weight given to placing each pair together ranged from 0.994 to 0.995 at the first split and 0.532 to 0.864 at the final branches. The finer structure depends on the chromosomes used.

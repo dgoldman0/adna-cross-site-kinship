@@ -520,6 +520,79 @@ def verify_epi():
     print("Epi pair, chromosome omissions, interval positions, local support, controls and figure verified.")
 
 
+def verify_location():
+    """Reapply both criteria from the published intervals and archived calls."""
+    from decimal import Decimal
+    modes = ("original", "regional", "plain", "plain_regional")
+    positives = get("location/positives")
+    by_pair = {(r["study"], key(r), r["variant"]): r for r in positives}
+    assert len(by_pair) == len(positives)
+    summary = get("location/summary")
+    groups = {(r["study"], r["group"], r["variant"]): r for r in summary}
+    old = get("regional/calls")
+    assert len(groups) == len(summary) == 4*len(old)
+    for study in {r["study"] for r in old}:
+        rows = get(f"regional/{study}/checks")
+        counts = defaultdict(Counter)
+        for r in rows:
+            for mode in modes:
+                p = by_pair.pop((study, key(r), mode), None)
+                assert (p is not None) == (r[mode] == "segment")
+                trigger = int(r["new_pass" if mode.endswith("regional") else "base_pass"])
+                if p:
+                    assert int(p["trigger"]) == trigger
+                    prev = (0, 0)
+                    lengths = []
+                    for span in p["overlaps"].split(",") if p["overlaps"] != "none" else []:
+                        chrom, bounds = span.split(":")
+                        match = re.fullmatch(r"(-?\d+\.\d+)-(-?\d+\.\d+)", bounds)
+                        assert match
+                        lo, hi = map(Decimal, match.groups())
+                        assert 1 <= int(chrom) <= 22 and prev <= (int(chrom), lo) and lo < hi
+                        prev = int(chrom), hi
+                        lengths.append(hi-lo)
+                    assert sum(lengths) == Decimal(r[mode+"_overlap_cm"])
+                    support = [x for x in lengths if x >= 12]
+                    total, longest = sum(support), max(support, default=0)
+                    assert total == Decimal(p["total_cm"]) and longest == Decimal(p["longest_cm"])
+                    a, b = float(p["llr_all"]), float(p["llr_tv"])
+                    assert min(float(p["tract_k1_"+allele+"_all"]) for allele in ("alt", "ref")) >= .15
+                    passed = ((total >= 80 and a >= 10 and b >= 3.5) or
+                              (total >= 50 and longest >= 20 and a >= 8 and b >= 3.5) or
+                              (total >= 50 and a >= 5.5 and b >= 8))
+                    assert numbers(p, "any_12", "joint") == (bool(support), passed)
+                for tag in r["groups"].split(","):
+                    c = counts[tag, mode]
+                    c["inspected"] += 1
+                    c["flags"] += trigger and r[mode] in ("genome", "segment")
+                    if p:
+                        for field in ("before", "any_12", "joint"):
+                            n = 1 if field == "before" else int(p[field])
+                            c["direct_"+field] += n
+                            c["screen_"+field] += trigger*n
+        for archived in (a for a in old if a["study"] == study):
+            for mode in modes:
+                tag = archived["group"]
+                row = groups[study, tag, mode]
+                assert numbers(row, "possible", "scored") == numbers(archived, "possible", "scored")
+                assert int(row["possible"])-int(row["scored"]) == int(row["unscored"])
+                for f in list(row)[6:]:
+                    if f.startswith("direct_") and row["inspected"] != row["scored"]:
+                        assert row[f] == "NA"
+                    else:
+                        assert int(row[f]) == counts[tag, mode][f]
+    assert not by_pair
+    epi = {r["test"]: r for r in get("location/epi")}
+    assert len(epi) == len(get("epi/tests"))
+    for r in get("epi/tests"):
+        case = epi[r["test"]]
+        assert case["before"] == r["disposition"]
+        assert Decimal(case["total_cm"]) == Decimal(r["overlap_cm"])
+        assert (case["any_12"] == "segment") == (r["test"] not in ("omit_shared", "only_shared"))
+        assert (case["joint"] == "segment") == (r["test"] not in ("omit_9", "omit_13", "omit_shared", "only_shared"))
+    print("Location requirements, control denominators and Epi perturbations verified.")
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run verify.py with assertions enabled")
@@ -553,6 +626,7 @@ def main():
     verify_periods()
     verify_regional()
     verify_epi()
+    verify_location()
     ET.parse(OUTPUT)
     assert OUTPUT.read_text(encoding="utf-8") == draw()
     print("Public inputs, rotations, consensus, controls, replay record and figure verified.")

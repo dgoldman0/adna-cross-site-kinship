@@ -1,6 +1,7 @@
 """Pair the frozen segment engine with regional expectations on the same markers."""
 import argparse
 from collections import defaultdict
+from functools import partial
 import inspect
 import multiprocessing as mp
 from pathlib import Path
@@ -87,7 +88,7 @@ def compare_viking(tracts):
 _CONTEXT = None
 
 
-def inspect_one(k):
+def inspect_one(k, audit=None):
     panel, result, data, lib, hmm, hs, slices = _CONTEXT
     i, j = int(data["i"][k]), int(data["j"][k])
     a, b = panel.rows[i]["genetic_id"], panel.rows[j]["genetic_id"]
@@ -121,6 +122,8 @@ def inspect_one(k):
         row[variant+"_cm"] = h["ibd_cm_all"]
         row[variant+"_tv_cm"] = h["ibd_cm_tv"]
         row[variant+"_overlap_cm"] = overlap(tracts)
+        if audit is not None:
+            row[variant+"_audit"] = audit(h, tracts, row[variant])
         if viking:
             output.extend(physical(panel, coordinates, tracts, variant))
     return k, row, output
@@ -163,7 +166,8 @@ def select_pairs(name, panel, data, result):
     return sorted(selected)
 
 
-def evaluate(name, snp, pilot, workers):
+def replay(name, snp, pilot, workers, audit=None):
+    """Return the checked segment calls, optionally measuring each pair's tracts."""
     global _CONTEXT
     panel, sums = load_study(name, snp)
     result = frozen_fit(name, panel, sums)
@@ -188,7 +192,7 @@ def evaluate(name, snp, pilot, workers):
         try:
             with mp.get_context("fork").Pool(workers) as pool:
                 for done, (k, row, physical_rows) in enumerate(pool.imap_unordered(
-                        inspect_one, selected, chunksize=8), 1):
+                        partial(inspect_one, audit=audit), selected, chunksize=8), 1):
                     if row["base_pass"]:
                         saved = original_calls[key(row)]
                         if (saved["call"] != row["original"] or
@@ -201,6 +205,11 @@ def evaluate(name, snp, pilot, workers):
                         print(name, done, flush=True)
         finally:
             _CONTEXT = None
+    return records, coordinates
+
+
+def evaluate(name, snp, pilot, workers):
+    records, coordinates = replay(name, snp, pilot, workers)
     if name == "viking":
         write(REGIONS/name/"coordinates.tsv", coordinates)
         write(REGIONS/name/"intervals.tsv", compare_viking(coordinates))
