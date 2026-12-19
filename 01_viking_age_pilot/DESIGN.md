@@ -1,4 +1,6 @@
-# Pilot 1 Pre-Registered Design: Viking-Age North Sea, Baltic & North Atlantic Cross-Site Kinship Screen (`01_viking_age_pilot`)
+# Pilot 1 Initial Design & Calibration Specification: Viking-Age North Sea, Baltic & North Atlantic Cross-Site Kinship Screen (`01_viking_age_pilot`)
+
+> **Calibration provenance:** Sections 1–5 preserve the initial exploratory pilot design written before Stage 2 calibration; Section 6 documents every deviation introduced during iterative calibration on this cohort (so all final parameters are treated as calibrated in-sample rather than prospectively pre-registered).
 
 ## 1. Scientific Question & Motivation
 
@@ -38,3 +40,13 @@ Can a low-coverage-tolerant, ancestry-immune cross-site pairwise screen—combin
 ## 5. Stage 3 Follow-Up Criterion (Raw BAM Confirmation)
 
 Stage 3 (downloading raw ENA BAMs for full `GLIMPSE2` + unphased GP-Cotterman HMM + cross-site `READv2`/`KIN` + `chrX`) will be proposed to the user **only if** Stage 2 surfaces high-confidence `NOVEL_CANDIDATE` cross-site pairs (especially involving `< 600k`-SNP or cross-study genomes) whose raw BAM download volume and compute cost are verified upfront.
+
+## 6. Post-Design Calibration Deviations Implemented in the Final Stage 2 Engine
+
+During pilot calibration on the Viking-Age cohort, five elements of [`stage2_cross_site_p0_and_phmm_screen.py`](stage2_cross_site_p0_and_phmm_screen.py) were revised from Sections 2–4 above:
+
+1. **Polymorphic SNP filtering:** Filtered the `1,229,976` MHC/8p23-masked autosomal manifest SNPs to `n_call >= 50` and heterozygosity $H_s \ge 0.02$, retaining `756,691` SNPs (`158,179` transversions rather than `~220k`).
+2. **State-1 IBD1 emission:** Corrected the pseudo-haploid IBD1 mismatch emission from `0.5 * e0` (IBD2) to the theoretical single-read IBD1 value `0.75 * e0`, paired with per-pair greedy thinning (`>= 0.035 cM`) and `<= 2.0 cM` posterior stitching.
+3. **Overlap floor & screening threshold:** Lowered the pairwise overlap floor to `>= 3,000` shared SNPs and `>= 600` transversions (`535,547` tested cross-site pairs), applying screening cutoff $Z_{\mathrm{all}} \ge 4.43$ (one-sided $p = 4.7 \times 10^{-6}$; exact one-sided Bonferroni for `535,547` tests is $Z = 5.21$) with $Z_{\mathrm{tv}} \ge 2.0$, genome-wide allele-sharing sign checks, and exclusion of damage-restricted `_d` libraries.
+4. **Tier 1 / Tier 2 partitioning:** Replaced the fixed `120 cM / LLR_tv >= 15` gate with a three-branch HMM Tier 1 criterion (primary branch: `ibd_cm_all >= 80`, `ibd_cm_tv >= 25`, `llr_all >= 10.0`, `llr_tv >= 3.5`, tract-level alt/ref excess `>= 0.15`), leaving low-overlap pairs without sufficient transversion HMM power as unresolved in Tier 2.
+5. **Negative-control suite:** Expanded Gate 3 from `200` to `600` negative controls (`200` distant cross-country `>= 10k` overlap, `200` distant cross-country `3k–12k` overlap, and `200` same-country cross-site pairs).

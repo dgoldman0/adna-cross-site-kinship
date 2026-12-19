@@ -77,33 +77,35 @@ def make_fig1() -> None:
 
     # --- Panel A: Z_all vs Rdc_all ---
     axA.scatter(neg["Rdc_all"], neg["Z_all"], s=11, c="#cbd5e1", alpha=0.65, edgecolors="none",
-                label="Negative controls (n = 600, 0 false positives)", zorder=1)
+                label="Negative controls (n = 600, 0 flagged)", zorder=1)
     axA.scatter(bg_c["Rdc_all"], bg_c["Z_all"], s=12, c="#94a3b8", alpha=0.35, edgecolors="none",
-                label="Sub-Bonferroni cross-site triggers", zorder=2)
+                label="Other scored triggers (Z < 4.43 or symmetry-filtered)", zorder=2)
 
     b_t2 = bonf[bonf["cat"] == "tier2"]
     b_kn = bonf[bonf["cat"] == "known"]
     b_nv = bonf[bonf["cat"] == "novel"]
 
     axA.scatter(b_t2["Rdc_all"], b_t2["Z_all"], s=44, marker="s", c="#d97706", edgecolors="white", lw=0.6,
-                label="Tier 2: Bonferroni Z, failed TV HMM (n = 8)", zorder=4)
+                label="Tier 2: Screening Z, no Tier 1 TV HMM (n = 8)", zorder=4)
     axA.scatter(b_kn["Rdc_all"], b_kn["Z_all"], s=60, marker="D", c="#1d4ed8", edgecolors="white", lw=0.7,
-                label="Tier 1: Published controls blind (n = 4)", zorder=5)
+                label="Tier 1: Published cross-site controls (n = 4)", zorder=5)
     axA.scatter(b_nv["Rdc_all"], b_nv["Z_all"], s=115, marker="*", c="#dc2626", edgecolors="white", lw=0.5,
                 label="Tier 1: Novel cross-study kin (VK20 × wes056)", zorder=6)
 
     axA.axhline(4.43, color="#b91c1c", ls="--", lw=1.0, alpha=0.8, zorder=3)
-    axA.text(0.780, 4.72, "Bonferroni Z = 4.43", color="#991b1b", fontsize=7.2, fontweight="bold", ha="left", va="bottom")
+    axA.axhline(5.21, color="#475569", ls=":", lw=0.9, alpha=0.8, zorder=3)
+    axA.text(0.778, 4.55, "Screen Z = 4.43", color="#991b1b", fontsize=6.7, fontweight="bold", ha="left", va="bottom")
+    axA.text(1.042, 5.38, "Exact Bonf. Z = 5.21", color="#334155", fontsize=6.5, ha="right", va="bottom")
     axA.axvline(1.00, color="#64748b", ls=":", lw=0.8, alpha=0.6)
 
     ann_A = {
         frozenset(("VK144.SG", "VK279.SG")): ("VK144×VK279\nOxford–Denmark (868 km)", (0.888, 20.5), "#1e3a8a"),
         frozenset(("VK183.SG", "VK187.SG")): ("VK183×VK187\nGreenland (25 km)", (0.835, 16.5), "#1e3a8a"),
-        frozenset(("VK342.SG", "VK527.SG")): ("VK342×VK527\nÖland–Skomsta", (0.976, 16.4), "#1e3a8a"),
+        frozenset(("VK342.SG", "VK527.SG")): ("VK342×VK527\nÖland–Skämsta", (0.976, 16.4), "#1e3a8a"),
         frozenset(("VK342.SG", "VK517.SG")): ("VK342×VK517", (0.985, 12.2), "#1e3a8a"),
         frozenset(("VK20.SG", "wes056.SG")): ("VK20×wes056 (1,002 km)\nStaraya Ladoga–Västerhus", (0.858, 9.6), "#991b1b"),
-        frozenset(("PCA0333.SG", "PCA0386.SG")): ("PCA0333×PCA0386\n(contamination audit)", (0.782, 11.8), "#92400e"),
-        frozenset(("PCA0238.SG", "PCA0244.SG")): ("PCA0238×PCA0244/246\n(reference bias / low coverage)", (0.802, 6.2), "#92400e"),
+        frozenset(("PCA0333.SG", "PCA0386.SG")): ("PCA0333×PCA0386\n(library mixture)", (0.782, 11.8), "#92400e"),
+        frozenset(("PCA0238.SG", "PCA0244.SG")): ("PCA0238×PCA0244/246\n(low overlap, unresolved)", (0.802, 6.4), "#92400e"),
     }
     for _, r in bonf.iterrows():
         k = frozenset((r["id1"], r["id2"]))
@@ -127,7 +129,7 @@ def make_fig1() -> None:
     axB.scatter(neg["llr_all"], neg["llr_tv"], s=11, c="#cbd5e1", alpha=0.65, edgecolors="none",
                 label="Negative controls (n = 600)", zorder=1)
     axB.scatter(b_t2["llr_all"], b_t2["llr_tv"], s=46, marker="s", c="#d97706", edgecolors="white", lw=0.6,
-                label="Tier 2: Contamination / reference bias / drift (n = 8)", zorder=4)
+                label="Tier 2: Unresolved / mixture / low overlap (n = 8)", zorder=4)
     axB.scatter(b_kn["llr_all"], b_kn["llr_tv"], s=62, marker="D", c="#1d4ed8", edgecolors="white", lw=0.7,
                 label="Tier 1: Published controls (n = 4)", zorder=5)
     axB.scatter(b_nv["llr_all"], b_nv["llr_tv"], s=120, marker="*", c="#dc2626", edgecolors="white", lw=0.5,
@@ -227,7 +229,7 @@ def make_fig2() -> None:
         for _, r in sub_b.iterrows():
             axA.barh(idx - 0.23, r["len_cm"], left=r["start_cm"], height=0.20, color="#059669", edgecolor="none", zorder=5)
 
-    # Annotate key Mendelian anchor lengths cleanly on right side
+    # Annotate key Mendelian anchor lengths on right side
     anchor_notes = {
         "1": "chr1q: 15.1 cM paternal (mbv190)",
         "3": "52.4 cM (mbv111) → 42.9 cM (wes056)",
@@ -257,7 +259,7 @@ def make_fig2() -> None:
     axA.legend(handles=handles, loc="upper right", bbox_to_anchor=(0.998, 0.77), frameon=True,
                facecolor="white", framealpha=0.96, edgecolor="#e2e8f0", fontsize=6.6)
 
-    # --- Panel B: Imputation-Free Raw-BAM Verification & Brother Haploid chrX Collapse ---
+    # --- Panel B: Imputation-Free Raw-BAM Validation & Brother Haploid chrX Collapse ---
     axB = fig.add_subplot(gs[1, 0])
     b250_xin = float(k1_raw[(k1_raw["sample_id"] == "mbv250") & (k1_raw["region"] == "chrX_46cM_INSIDE")]["raw_ibs0_vs_VK20"].iloc[0])
     b250_xout = float(k1_raw[(k1_raw["sample_id"] == "mbv250") & (k1_raw["region"] == "chrX_46cM_OUTSIDE")]["raw_ibs0_vs_VK20"].iloc[0])
@@ -299,7 +301,7 @@ def make_fig2() -> None:
     axB.set_xticklabels(cats, fontsize=6.8)
     axB.set_ylim(0, 27.5)
     axB.set_ylabel("Raw Opposite-Allele Mismatch / IBS0 (%)")
-    axB.set_title(f"B. Raw-Read Verification (Autosomal TV Ratio = {r_in_tv / r_out_tv:.3f})", loc="left", fontweight="bold", pad=6)
+    axB.set_title(f"B. Raw-Read Validation (Autosomal TV Ratio = {r_in_tv / r_out_tv:.3f})", loc="left", fontweight="bold", pad=6)
     axB.legend(loc="upper left", frameon=True, facecolor="white", edgecolor="#e2e8f0", fontsize=7.0)
 
     # --- Panel C: Upgraded Full + Half Pedigree Degree Posterior ---
@@ -337,10 +339,10 @@ def make_fig2() -> None:
 
     axC.set_xticks(xd)
     axC.set_xticklabels(deg_labels, fontsize=7.8)
-    axC.set_ylim(0, 88)
+    axC.set_ylim(0, 96)
     axC.set_ylabel("Posterior Probability (%)")
-    axC.set_title("C. Clean Autosomal Pedigree Posterior (Full + Half)", loc="left", fontweight="bold", pad=6)
-    axC.legend(loc="upper right", frameon=True, facecolor="white", edgecolor="#e2e8f0", fontsize=6.7)
+    axC.set_title("C. Clean Autosomal Pedigree Posterior (Gene-Dropping)", loc="left", fontweight="bold", pad=6)
+    axC.legend(loc="upper right", frameon=True, facecolor="white", edgecolor="#e2e8f0", fontsize=6.2)
 
     fig.savefig(PFIG / "fig2_ladoga_vasterhus_mendelian_ibd.pdf", bbox_inches="tight")
     plt.close(fig)
@@ -356,10 +358,10 @@ def make_fig3() -> None:
     fig.text(0.06, 0.945, "A. 22-Chromosome EUR-Calibrated Dosage Profiles (GP ≥ 0.80)", fontsize=9.8, fontweight="bold")
 
     prof_specs = [
-        ("PCA0244_PCA0246", "Rumin full brothers: PCA0244 × PCA0246 (0.13× / 0.11×; sd = 0.070)", "#1d4ed8", "IBD0 (chr15/22) + IBD2 (chr13/14)"),
-        ("PCA0333_PCA0386", "Cluster 3 audit: PCA0333 × PCA0386 (135 km; sd = 0.024)", "#d97706", "Uniform depression (contamination)"),
-        ("PCA0238_PCA0244", "Cluster 2 cross-site: PCA0238 × PCA0244 (87 km; sd = 0.025)", "#64748b", "Flat baseline (unsupported)"),
-        ("PCA0244_PCA0333", "Unrelated Polish negative control: PCA0244 × PCA0333 (sd = 0.019)", "#475569", "Clean negative control (0.0 cM)"),
+        ("PCA0244_PCA0246", "Rumin full brothers: PCA0244 × PCA0246 (0.21× / 0.18×; sd = 0.070)", "#1d4ed8", "IBD0 (chr15/22) + IBD2 (chr13/14)"),
+        ("PCA0333_PCA0386", "Cluster 3 audit: PCA0333 × PCA0386 (135 km; sd = 0.024)", "#d97706", "Uniform depression (library mixture)"),
+        ("PCA0238_PCA0244", "Cluster 2 cross-site: PCA0238 × PCA0244 (87 km; sd = 0.025)", "#64748b", "Flat baseline (unresolved)"),
+        ("PCA0244_PCA0333", "Unrelated Polish negative control: PCA0244 × PCA0333 (sd = 0.019)", "#475569", "Negative control (0.0 cM)"),
     ]
     chrs = dos["chr"].values
     for r_idx, (col_k, title, col, badge) in enumerate(prof_specs):
@@ -386,10 +388,10 @@ def make_fig3() -> None:
     axB = fig.add_subplot(gs[:, 1])
     order = [
         ("PCA0244 x PCA0246", "PCA0244×PCA0246\n(Rumin full brothers)"),
-        ("PCA0333 x PCA0386", "PCA0333×PCA0386\n(Contamination artifact)"),
-        ("PCA0238 x PCA0246", "PCA0238×PCA0246\n(Cluster 2, 0.06×)"),
-        ("PCA0238 x PCA0244", "PCA0238×PCA0244\n(Cluster 2, 0.06×)"),
-        ("PCA0238 x PCA0333", "PCA0238×PCA0333\n(Negative control, 0.06×)"),
+        ("PCA0333 x PCA0386", "PCA0333×PCA0386\n(Library mixture)"),
+        ("PCA0238 x PCA0246", "PCA0238×PCA0246\n(Cluster 2, 0.09×)"),
+        ("PCA0238 x PCA0244", "PCA0238×PCA0244\n(Cluster 2, 0.09×)"),
+        ("PCA0238 x PCA0333", "PCA0238×PCA0333\n(Negative control, 0.09×)"),
         ("PCA0244 x PCA0333", "PCA0244×PCA0333\n(Negative control)"),
         ("PCA0246 x PCA0333", "PCA0246×PCA0333\n(Negative control)"),
     ]
@@ -416,8 +418,8 @@ def make_fig3() -> None:
     handles_b = [
         mpatches.Patch(color="#2563eb", label="Autosomal IBD1 (≥ 8 cM)"),
         mpatches.Patch(color="#dc2626", label="Autosomal IBD2 (full siblings)"),
-        mpatches.Patch(color="#d97706", label="Uniform contamination artifact"),
-        mpatches.Patch(color="#94a3b8", label="Unvalidated / negative control"),
+        mpatches.Patch(color="#d97706", label="Library mixture artifact"),
+        mpatches.Patch(color="#94a3b8", label="Unresolved / negative control"),
     ]
     axB.legend(handles=handles_b, loc="lower right", frameon=True, facecolor="white", edgecolor="#e2e8f0", fontsize=7.0)
 

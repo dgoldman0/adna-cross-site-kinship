@@ -1,0 +1,19 @@
+section	item	value	detail
+stage2_snps	autosomal_manifest_snps	1243531	AADR v66.p1 2M chrs 1-22
+stage2_snps	autosomal_masked_snps	1229976	MHC chr6:25-35Mb & chr8:7-13Mb removed
+stage2_snps	retained_polymorphic_snps	756691	n_call>=50 & H_s>=0.02 (TV=158179)
+stage2_funnel	cross_site_pairs_total	575594	1,090 primary genomes, distinct sites >=10 km
+stage2_funnel	cross_site_pairs_tested	535547	ov_all>=3,000 & ov_tv>=600
+stage2_funnel	baseline_distant_pairs	399364	distant Z_all SD=1.013
+stage2_funnel	left_tail_Z_le_neg4.43	3	expected ~2.5 under N(0,1)
+stage2_funnel	right_tail_Z_ge_4.43	52	one-sided p=4.7e-6 screening cutoff
+stage2_funnel	Z_ge_4.43_and_Ztv_ge_2.0	43	dual-_d=9, allele_sym_or_single_d_filtered=21, tiered=13
+stage2_funnel	exact_bonf_Z_ge_5.21_and_Ztv_ge_2.0	19	alpha=0.05/535547; tiered_clearing_5.21=8 (5/5 Tier1 + 3 Tier2)
+aadr_vk20_wes056	segment_ratio_all	0.7561 +/- 0.0138	n_in=16752, n_out=233233; Z_vs_VK20_null(864)=-10.25, Z_vs_wes056_null(991)=-12.16
+aadr_vk20_wes056	segment_ratio_tv	0.7575 +/- 0.0300	n_in=3454, n_out=47707
+rumin_within_site	PCA0244 x PCA0245	1.0065 +/- 0.0434	ov_all=2114, Rdc_tv=1.0049 (ov_tv=490)
+rumin_within_site	PCA0244 x PCA0246	0.7518 +/- 0.0131	ov_all=17228, Rdc_tv=0.7286 (ov_tv=3784)
+rumin_within_site	PCA0244 x PCA0247	0.8528 +/- 0.0335	ov_all=2994, Rdc_tv=0.8353 (ov_tv=663)
+rumin_within_site	PCA0245 x PCA0246	0.9823 +/- 0.0445	ov_all=1943, Rdc_tv=0.9937 (ov_tv=420)
+rumin_within_site	PCA0245 x PCA0247	0.9618 +/- 0.0864	ov_all=492, Rdc_tv=1.1448 (ov_tv=111)
+rumin_within_site	PCA0246 x PCA0247	0.7874 +/- 0.0333	ov_all=2740, Rdc_tv=0.7139 (ov_tv=611)

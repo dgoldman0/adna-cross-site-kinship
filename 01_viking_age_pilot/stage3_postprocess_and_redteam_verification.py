@@ -681,70 +681,122 @@ def run_upgraded_pedigree_posterior() -> None:
          float(w56["len_cm"].max())),
     ]
 
-    # Simulate exact full (n_anc=2, m=deg+1) and half (n_anc=1, m=deg) models across degrees 3..7 + Scandinavian background (0-3 tracts)
+    # Exact diploid Mendelian gene-dropping simulator across 22 autosomes (3,545 cM)
+    # Full collateral (degree d >= 3): two full siblings at generation 0, then (d-2) and 1.. meioses
+    #   e.g. d=3: full 1st cousins (gA=2, gB=2); d=4: 1C1R (gA=2, gB=3); d=5: 2nd cousins (gA=3, gB=3);
+    #        d=6: 2C1R (gA=3, gB=4); d=7: 3rd cousins (gA=4, gB=4)
+    # Half collateral (degree d >= 3): two half siblings at generation 0 (1 shared parent, 2 founder homologs)
+    #   e.g. d=3: half-avuncular (gA=1, gB=2); d=4: half-1st cousins (gA=2, gB=2);
+    #        d=5: half-1C1R (gA=2, gB=3); d=6: half-2nd cousins (gA=3, gB=3); d=7: half-2C1R (gA=3, gB=4)
     rng = np.random.default_rng(2026)
     n_sim = 10_000
     bw = np.array([28.0, 22.0, 1.3, 9.0])
+
+    def drop_meiosis(h0: list[tuple[float, float, int]], h1: list[tuple[float, float, int]], L: float) -> list[tuple[float, float, int]]:
+        k = int(rng.poisson(L))
+        cur = int(rng.integers(0, 2))
+        if k == 0:
+            return h0 if cur == 0 else h1
+        cuts = np.sort(rng.uniform(0.0, L, size=k))
+        out = []
+        a = 0.0
+        for b in list(cuts) + [L]:
+            src = h0 if cur == 0 else h1
+            for s, e, lab in src:
+                if e <= a:
+                    continue
+                if s >= b:
+                    break
+                ns, ne = max(a, s), min(b, e)
+                if out and out[-1][2] == lab and abs(out[-1][1] - ns) < 1e-12:
+                    out[-1] = (out[-1][0], ne, lab)
+                else:
+                    out.append((ns, ne, lab))
+            a = b
+            cur ^= 1
+        return out
+
+    def descend(hap: list[tuple[float, float, int]], steps: int, L: float, fresh_start: int) -> list[tuple[float, float, int]]:
+        h = hap
+        for s in range(steps):
+            h = drop_meiosis(h, [(0.0, L, fresh_start + s)], L)
+        return h
+
+    def ibd1_segments_cm(ha: list[tuple[float, float, int]], hb: list[tuple[float, float, int]]) -> list[float]:
+        i, j = 0, 0
+        segs = []
+        cur_s, cur_e = None, None
+        while i < len(ha) and j < len(hb):
+            sa, ea, la = ha[i]
+            sb, eb, lb = hb[j]
+            ov_s, ov_e = max(sa, sb), min(ea, eb)
+            if ov_e > ov_s and la == lb and la >= 0:
+                if cur_e is not None and abs(ov_s - cur_e) < 1e-12:
+                    cur_e = ov_e
+                else:
+                    if cur_s is not None:
+                        segs.append((cur_e - cur_s) * 100.0)
+                    cur_s, cur_e = ov_s, ov_e
+            if ea <= eb:
+                i += 1
+            else:
+                j += 1
+        if cur_s is not None:
+            segs.append((cur_e - cur_s) * 100.0)
+        return segs
+
+    # (model_name, degree, is_full, steps_A_below_sib, steps_B_below_sib)
     models = [
-        ("Degree_3_Full", 3, 2), ("Degree_3_Half", 3, 1),
-        ("Degree_4_Full", 4, 2), ("Degree_4_Half", 4, 1),
-        ("Degree_5_Full", 5, 2), ("Degree_5_Half", 5, 1),
-        ("Degree_6_Full", 6, 2), ("Degree_6_Half", 6, 1),
-        ("Degree_7_Full", 7, 2), ("Scand_Background_Unrel", 99, 0),
+        ("Degree_3_Full", 3, True, 1, 1),   # full 1st cousins (expected IBD1 = 3545 * 2^-2 = 886 cM)
+        ("Degree_3_Half", 3, False, 0, 1),  # half-avuncular (expected IBD1 = 886 cM)
+        ("Degree_4_Full", 4, True, 1, 2),   # full 1C1R (expected IBD1 = 443 cM)
+        ("Degree_4_Half", 4, False, 1, 1),  # half 1st cousins (expected IBD1 = 443 cM)
+        ("Degree_5_Full", 5, True, 2, 2),   # full 2nd cousins (expected IBD1 = 222 cM)
+        ("Degree_5_Half", 5, False, 1, 2),  # half 1C1R (expected IBD1 = 222 cM)
+        ("Degree_6_Full", 6, True, 2, 3),   # full 2C1R (expected IBD1 = 111 cM)
+        ("Degree_6_Half", 6, False, 2, 2),  # half 2nd cousins (expected IBD1 = 111 cM)
+        ("Degree_7_Full", 7, True, 3, 3),   # full 3rd cousins (expected IBD1 = 55 cM)
+        ("Degree_7_Half", 7, False, 2, 3),  # half 2C1R (expected IBD1 = 55 cM)
+        ("Assumed_Background_Unrel", 99, False, 0, 0),
     ]
     sim_cache = {}
-    for mname, deg, n_anc in models:
-        s8, s12, n12, mx = np.zeros(n_sim), np.zeros(n_sim), np.zeros(n_sim), np.zeros(n_sim)
+    for mname, deg, is_full, stA, stB in models:
+        s8, s12, n12, mx, stot = np.zeros(n_sim), np.zeros(n_sim), np.zeros(n_sim), np.zeros(n_sim), np.zeros(n_sim)
         if deg < 99:
-            # For n_anc=2 (full collateral): m = deg + 1, per-ancestor prob p = 2^(-(deg+1))
-            # For n_anc=1 (half collateral): m = deg, per-ancestor prob p = 2^(-deg)
-            m = float(deg + 1) if n_anc == 2 else float(deg)
-            p_lin = 2.0 ** (-m)
-            p_en = p_lin / max(1e-9, 1.0 - p_lin)
             for cl in AUT_CHR_MORGANS:
-                for _ in range(n_anc):
-                    # Draw per-ancestor haplotype sharing (2 haplotypes per ancestor -> 2*p_lin ~ 2^-(m-1) for 2-haplotype ancestor)
-                    # Wait: one diploid ancestor has 2 chromosomes; each of the 2 relatives picks one path through m meioses
-                    # Total IBD probability from 1 diploid ancestor = 2 * 2^(-m) = 2^(-(m-1))? Check:
-                    # Half-sib (deg=2, n_anc=1): m=2 meioses -> kinship = 1/8, IBD1 prob = 1/4 = 2^(-2)!
-                    # Full-1st-cousin (deg=3, n_anc=2): m=4 meioses -> kinship = 1/16, IBD1 prob = 1/8 = 2 * 2^(-4)!
-                    # So EACH diploid ancestor contributes IBD1 with probability 2^(-m) and rate m!
-                    # Let's verify: half-sib (deg=2, n_anc=1, m=2): 1 * 2^(-2) = 0.25 (exact!)
-                    # Full-1st-cousin (deg=3, n_anc=2, m=4): 2 * 2^(-4) = 0.125 (exact!)
-                    # Half-1st-cousin (deg=4, n_anc=1, m=4): 1 * 2^(-4) = 0.0625 (exact!)
-                    # Full-1C1R (deg=4, n_anc=2, m=5): 2 * 2^(-5) = 0.0625 (exact!)
-                    nxo = rng.poisson(m * cl, size=n_sim)
-                    for si in range(n_sim):
-                        k = int(nxo[si])
-                        if k == 0:
-                            if rng.random() < p_lin:
-                                seg = cl * 100.0
-                                if seg >= 8.0:
-                                    s8[si] += seg
-                                    if seg > mx[si]:
-                                        mx[si] = seg
-                                if seg >= 12.0:
-                                    s12[si] += seg
-                                    n12[si] += 1
-                        else:
-                            pts = np.sort(rng.uniform(0.0, cl, size=k))
-                            bnds = np.empty(k + 2)
-                            bnds[0], bnds[1:-1], bnds[-1] = 0.0, pts, cl
-                            in_i = rng.random() < p_lin
-                            for seg in np.diff(bnds) * 100.0:
-                                if in_i:
-                                    if seg >= 8.0:
-                                        s8[si] += seg
-                                        if seg > mx[si]:
-                                            mx[si] = seg
-                                    if seg >= 12.0:
-                                        s12[si] += seg
-                                        n12[si] += 1
-                                    in_i = False
-                                else:
-                                    in_i = rng.random() < p_en
+                f0, f1, m0, m1 = [(0.0, cl, 1)], [(0.0, cl, 2)], [(0.0, cl, 3)], [(0.0, cl, 4)]
+                for si in range(n_sim):
+                    if is_full:
+                        sibA_p = drop_meiosis(f0, f1, cl)
+                        sibA_m = drop_meiosis(m0, m1, cl)
+                        sibB_p = drop_meiosis(f0, f1, cl)
+                        sibB_m = drop_meiosis(m0, m1, cl)
+                        gA = drop_meiosis(sibA_p, sibA_m, cl)
+                        gB = drop_meiosis(sibB_p, sibB_m, cl)
+                        hA = descend(gA, stA - 1, cl, -100)
+                        hB = descend(gB, stB - 1, cl, -200)
+                    else:
+                        # Half-siblings share parent F (f0, f1); unrelated other parents (-10, -20)
+                        sibA_p = drop_meiosis(f0, f1, cl)
+                        sibB_p = drop_meiosis(f0, f1, cl)
+                        sibA_m = [(0.0, cl, -10)]
+                        sibB_m = [(0.0, cl, -20)]
+                        hA = sibA_p if stA == 0 else descend(drop_meiosis(sibA_p, sibA_m, cl), stA - 1, cl, -100)
+                        hB = sibB_p if stB == 0 else descend(drop_meiosis(sibB_p, sibB_m, cl), stB - 1, cl, -200)
+                    for seg in ibd1_segments_cm(hA, hB):
+                        stot[si] += seg
+                        if seg >= 8.0:
+                            s8[si] += seg
+                            if seg > mx[si]:
+                                mx[si] = seg
+                        if seg >= 12.0:
+                            s12[si] += seg
+                            n12[si] += 1
+            exp_cm = sum(AUT_CHR_MORGANS) * 100.0 * (2.0 ** (-(deg - 1)))
+            obs_mean = float(np.mean(stot))
+            assert abs(obs_mean - exp_cm) / exp_cm < 0.03, f"Gene-drop calibration mismatch for {mname}: {obs_mean:.1f} vs {exp_cm:.1f}"
         else:
-            # Conservative medieval Scandinavian unrelated background: Poisson(0.45) segments of Exp(4.5)+8 cM
+            # Assumed parametric unrelated background model: Poisson(0.45) segments of Exp(4.5)+8 cM
             k_bg = rng.poisson(0.45, size=n_sim)
             for si in range(n_sim):
                 if k_bg[si] > 0:
@@ -760,7 +812,7 @@ def run_upgraded_pedigree_posterior() -> None:
         obs_v = np.array([obs8, obs12, float(obsn12), obsmx])
         liks = []
         tmp = []
-        for mname, deg, n_anc in models:
+        for mname, deg, is_full, stA, stB in models:
             mat, s8, s12, mx = sim_cache[mname]
             diff = (mat - obs_v[None, :]) / bw[None, :]
             lk = float(np.mean(np.exp(-0.5 * np.sum(diff * diff, axis=1))))
