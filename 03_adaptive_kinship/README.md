@@ -12,6 +12,8 @@ The [Epi Island case](EPI.md) shows how a pair separated by at least 960 years c
 
 The [location experiment](LOCATION.md) counted only lengths where the marker panels agreed. Under the combined regional settings, two of six cross-period segment positives remained, including the Epi pair. Of the 93 known relatives flagged in the pooled Pacific fit, 89 retained segment support, down from 90. The Epi result still moved to different chromosomes when the direction of marker selection changed.
 
+The [Epi capture reads](EPI_READS.md) show lower average mismatch in both sets of stretches across all nine between-person library comparisons. Yet the two men carried opposite alleles at high depth at 57 positions in the original stretches and 79 in the reverse stretches. The conflicts span 28 of 29 intervals of up to five centimorgans. Uncommon alleles showed no clear excess of sharing. The evidence weighs against a continuously shared chromosome copy across any of these stretches.
+
 ## Which divisions recur?
 
 Each of three rotations uses different chromosomes to propose divisions, test them and score pairs. The three Pacific fits ended with 17, 14 and 13 groups. Their broadest division agreed closely. Correlations between rotations in the weight given to placing each pair together ranged from 0.994 to 0.995 at the first split and 0.532 to 0.864 at the final branches. The finer structure depends on the chromosomes used.

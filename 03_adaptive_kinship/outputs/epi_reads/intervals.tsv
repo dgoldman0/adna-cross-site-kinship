@@ -1,0 +1,5 @@
+direction	region	chrom	start_bp	end_bp	start_cm	end_cm
+forward	chr9	9	26081636	71033836	50.33	69.69
+forward	chr13	13	19451794	46703125	0.63	48.28
+reverse	chr4	4	33167632	72410953	50.96	84.3
+reverse	chr11	11	105046153	131101780	110.97	150.15

@@ -1,0 +1,5 @@
+project	run	input_id	size_bytes	md5	sha256	url
+PRJEB24938	ERR2307912	I4096_all.1240k.bam	1754000881	07dc5559b39b03961c85e995a4c3e87d	5e6d5a6b93fd995282cb379a38ab9a82bae170b66c0356303ddd79c4d9c1c16e	https://ftp.sra.ebi.ac.uk/vol1/run/ERR230/ERR2307912/I4096_all.1240k.bam
+PRJEB24938	ERR2307912	I4096_all.1240k.bam.bai	6442880	96dacda429bd95bdda5cabdd98ceee2e	fcbcbfde4bbb582698b0b7c80147125be6f65df9310cc800bbed7cb999ac605a	https://ftp.sra.ebi.ac.uk/vol1/run/ERR230/ERR2307912/I4096_all.1240k.bam.bai
+PRJEB24938	ERR2307917	I4106_all.1240k.bam	1958818752	722af15612defce72e8d9db0e133c7d9	751fa35ff566a8073ef536bc251a1414feba4d8cecfb230f07bd5372e2e5e1cf	https://ftp.sra.ebi.ac.uk/vol1/run/ERR230/ERR2307917/I4106_all.1240k.bam
+PRJEB24938	ERR2307917	I4106_all.1240k.bam.bai	6542744	849a18cb4219fa0a427133619a062ad6	da7e13be3b402639bf89a1b898c66b44a7ba63a4002c6e3194ee165bb4fcbe63	https://ftp.sra.ebi.ac.uk/vol1/run/ERR230/ERR2307917/I4106_all.1240k.bam.bai

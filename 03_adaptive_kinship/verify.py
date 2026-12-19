@@ -10,6 +10,7 @@ from statistics import median
 import xml.etree.ElementTree as ET
 
 from figure import draw, OUTPUT
+from verify_epi_reads import verify_reads
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "outputs"
@@ -627,6 +628,7 @@ def main():
     verify_regional()
     verify_epi()
     verify_location()
+    verify_reads(get)
     ET.parse(OUTPUT)
     assert OUTPUT.read_text(encoding="utf-8") == draw()
     print("Public inputs, rotations, consensus, controls, replay record and figure verified.")

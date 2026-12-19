@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1176" height="600" viewBox="0 0 1176 600" role="img" aria-labelledby="title desc">
+<title id="title">Epi Island. High-depth genetic conflicts in the four selected stretches</title>
+<desc id="desc">Counts of positions with opposite unanimous alleles in each successive five centimorgans. Chromosomes 9 and 13 were selected in the original direction, chromosomes 4 and 11 in the reverse direction. The final bin on each row is shorter.</desc>
+<rect width="1176" height="600" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" font-size="16">
+<text x="36" y="39" font-size="17" fill="#116461" font-weight="700" text-anchor="start">Epi Island  /  I4096 and I4106</text>
+<text x="36" y="83" font-size="31" fill="#122D3B" font-weight="700" text-anchor="start">Where the two men carry opposite alleles</text>
+<text x="36" y="118" font-size="16" fill="#415D6D" font-weight="400" text-anchor="start">Each box counts conflicts in the next 5 centimorgans of the selected stretch. The final box covers the remainder.</text>
+<rect x="36" y="143" width="20" height="20" rx="5" fill="#116461"/>
+<text x="66" y="159" font-size="15" fill="#122D3B" font-weight="400" text-anchor="start">Includes a transversion</text>
+<rect x="325" y="143" width="20" height="20" rx="5" fill="#F7CE9B"/>
+<text x="355" y="159" font-size="15" fill="#122D3B" font-weight="400" text-anchor="start">Transitions only</text>
+<rect x="554" y="143" width="20" height="20" rx="5" fill="#E8EEF1"/>
+<text x="584" y="159" font-size="15" fill="#122D3B" font-weight="400" text-anchor="start">No conflict</text>
+<text x="36" y="209" font-size="15" fill="#415D6D" font-weight="400" text-anchor="start">Selection</text>
+<text x="168" y="209" font-size="15" fill="#415D6D" font-weight="400" text-anchor="start">Chromosome</text>
+<text x="314" y="209" font-size="15" fill="#415D6D" font-weight="400" text-anchor="start">Successive intervals from the start of the stretch</text>
+<text x="962" y="209" font-size="15" fill="#415D6D" font-weight="400" text-anchor="middle">Conflicts / tested</text>
+<text x="1094" y="209" font-size="14" fill="#415D6D" font-weight="400" text-anchor="middle">Of which</text>
+<text x="1094" y="227" font-size="14" fill="#415D6D" font-weight="400" text-anchor="middle">transversions</text>
+<text x="36" y="267" font-size="16" fill="#415D6D" font-weight="400" text-anchor="start">Forward</text>
+<text x="216" y="257" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">9</text>
+<text x="216" y="279" font-size="13" fill="#415D6D" font-weight="400" text-anchor="middle">50.33–69.69 cM</text>
+<rect x="314" y="238" width="49" height="46" rx="5" fill="#116461"/>
+<text x="338.5" y="268" font-size="19" fill="white" font-weight="700" text-anchor="middle">5</text>
+<rect x="368" y="238" width="49" height="46" rx="5" fill="#116461"/>
+<text x="392.5" y="268" font-size="19" fill="white" font-weight="700" text-anchor="middle">7</text>
+<rect x="422" y="238" width="49" height="46" rx="5" fill="#F7CE9B"/>
+<text x="446.5" y="268" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">6</text>
+<rect x="476" y="238" width="49" height="46" rx="5" fill="#E8EEF1"/>
+<text x="500.5" y="268" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">0</text>
+<text x="962" y="268" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">18 / 1,179</text>
+<text x="1094" y="268" font-size="19" fill="#116461" font-weight="700" text-anchor="middle">3</text>
+<text x="36" y="334" font-size="16" fill="#415D6D" font-weight="400" text-anchor="start">Forward</text>
+<text x="216" y="324" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">13</text>
+<text x="216" y="346" font-size="13" fill="#415D6D" font-weight="400" text-anchor="middle">0.63–48.28 cM</text>
+<rect x="314" y="305" width="49" height="46" rx="5" fill="#116461"/>
+<text x="338.5" y="335" font-size="19" fill="white" font-weight="700" text-anchor="middle">1</text>
+<rect x="368" y="305" width="49" height="46" rx="5" fill="#F7CE9B"/>
+<text x="392.5" y="335" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">2</text>
+<rect x="422" y="305" width="49" height="46" rx="5" fill="#116461"/>
+<text x="446.5" y="335" font-size="19" fill="white" font-weight="700" text-anchor="middle">8</text>
+<rect x="476" y="305" width="49" height="46" rx="5" fill="#116461"/>
+<text x="500.5" y="335" font-size="19" fill="white" font-weight="700" text-anchor="middle">6</text>
+<rect x="530" y="305" width="49" height="46" rx="5" fill="#116461"/>
+<text x="554.5" y="335" font-size="19" fill="white" font-weight="700" text-anchor="middle">3</text>
+<rect x="584" y="305" width="49" height="46" rx="5" fill="#116461"/>
+<text x="608.5" y="335" font-size="19" fill="white" font-weight="700" text-anchor="middle">2</text>
+<rect x="638" y="305" width="49" height="46" rx="5" fill="#F7CE9B"/>
+<text x="662.5" y="335" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">6</text>
+<rect x="692" y="305" width="49" height="46" rx="5" fill="#F7CE9B"/>
+<text x="716.5" y="335" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">4</text>
+<rect x="746" y="305" width="49" height="46" rx="5" fill="#F7CE9B"/>
+<text x="770.5" y="335" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">2</text>
+<rect x="800" y="305" width="49" height="46" rx="5" fill="#116461"/>
+<text x="824.5" y="335" font-size="19" fill="white" font-weight="700" text-anchor="middle">5</text>
+<text x="962" y="335" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">39 / 2,675</text>
+<text x="1094" y="335" font-size="19" fill="#116461" font-weight="700" text-anchor="middle">6</text>
+<path d="M36 362 H1140" stroke="#C7D3DB"/>
+<text x="36" y="401" font-size="16" fill="#415D6D" font-weight="400" text-anchor="start">Reverse</text>
+<text x="216" y="391" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">4</text>
+<text x="216" y="413" font-size="13" fill="#415D6D" font-weight="400" text-anchor="middle">50.96–84.30 cM</text>
+<rect x="314" y="372" width="49" height="46" rx="5" fill="#116461"/>
+<text x="338.5" y="402" font-size="19" fill="white" font-weight="700" text-anchor="middle">5</text>
+<rect x="368" y="372" width="49" height="46" rx="5" fill="#F7CE9B"/>
+<text x="392.5" y="402" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">5</text>
+<rect x="422" y="372" width="49" height="46" rx="5" fill="#116461"/>
+<text x="446.5" y="402" font-size="19" fill="white" font-weight="700" text-anchor="middle">4</text>
+<rect x="476" y="372" width="49" height="46" rx="5" fill="#F7CE9B"/>
+<text x="500.5" y="402" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">5</text>
+<rect x="530" y="372" width="49" height="46" rx="5" fill="#F7CE9B"/>
+<text x="554.5" y="402" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">2</text>
+<rect x="584" y="372" width="49" height="46" rx="5" fill="#116461"/>
+<text x="608.5" y="402" font-size="19" fill="white" font-weight="700" text-anchor="middle">3</text>
+<rect x="638" y="372" width="49" height="46" rx="5" fill="#F7CE9B"/>
+<text x="662.5" y="402" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">3</text>
+<text x="962" y="402" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">27 / 1,888</text>
+<text x="1094" y="402" font-size="19" fill="#116461" font-weight="700" text-anchor="middle">4</text>
+<text x="36" y="468" font-size="16" fill="#415D6D" font-weight="400" text-anchor="start">Reverse</text>
+<text x="216" y="458" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">11</text>
+<text x="216" y="480" font-size="13" fill="#415D6D" font-weight="400" text-anchor="middle">110.97–150.15 cM</text>
+<rect x="314" y="439" width="49" height="46" rx="5" fill="#116461"/>
+<text x="338.5" y="469" font-size="19" fill="white" font-weight="700" text-anchor="middle">4</text>
+<rect x="368" y="439" width="49" height="46" rx="5" fill="#116461"/>
+<text x="392.5" y="469" font-size="19" fill="white" font-weight="700" text-anchor="middle">3</text>
+<rect x="422" y="439" width="49" height="46" rx="5" fill="#116461"/>
+<text x="446.5" y="469" font-size="19" fill="white" font-weight="700" text-anchor="middle">18</text>
+<rect x="476" y="439" width="49" height="46" rx="5" fill="#116461"/>
+<text x="500.5" y="469" font-size="19" fill="white" font-weight="700" text-anchor="middle">5</text>
+<rect x="530" y="439" width="49" height="46" rx="5" fill="#116461"/>
+<text x="554.5" y="469" font-size="19" fill="white" font-weight="700" text-anchor="middle">9</text>
+<rect x="584" y="439" width="49" height="46" rx="5" fill="#F7CE9B"/>
+<text x="608.5" y="469" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">5</text>
+<rect x="638" y="439" width="49" height="46" rx="5" fill="#116461"/>
+<text x="662.5" y="469" font-size="19" fill="white" font-weight="700" text-anchor="middle">5</text>
+<rect x="692" y="439" width="49" height="46" rx="5" fill="#F7CE9B"/>
+<text x="716.5" y="469" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">3</text>
+<text x="962" y="469" font-size="19" fill="#122D3B" font-weight="700" text-anchor="middle">52 / 3,145</text>
+<text x="1094" y="469" font-size="19" fill="#116461" font-weight="700" text-anchor="middle">14</text>
+<rect x="30" y="511" width="1116" height="70" rx="5" fill="#F3F6F8"/>
+<text x="48" y="539" font-size="15" fill="#122D3B" font-weight="400" text-anchor="start">Each man had at least 10 reads, with at least 2 reads from each of at least 2 libraries, and a confident genotype.</text>
+<text x="48" y="563" font-size="15" fill="#122D3B" font-weight="400" text-anchor="start">At a conflict, all reads for one man supported one allele and all reads for the other man supported the other allele.</text>
+</g>
+</svg>

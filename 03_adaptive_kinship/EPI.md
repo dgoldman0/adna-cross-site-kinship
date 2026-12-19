@@ -2,6 +2,8 @@
 
 **The segment test adds up evidence across chromosomes separately for each marker panel. It can pass even when the panels agree on no locations.** The pair from Burumbe and Wam Bay met all three alternative segment criteria after removing the two chromosomes where the panels agreed. Those two chromosomes alone met none. The full adaptive screen excluded the pair before the segment test.
 
+Two follow-up tests separate the model's behavior from the evidence in the samples. [Requiring support in the same places](LOCATION.md) prevented a pass after either shared chromosome was removed. With both chromosomes present the pair still passed the segment test. [Direct sequencing reads](EPI_READS.md) show repeated high-depth conflicts in all four stretches chosen by the two marker selections.
+
 ## Why this case stood out
 
 [Two men buried on Epi Island](outputs/epi/people.tsv) in Vanuatu, I4096 at Burumbe and I4106 at Wam Bay, came from sites 26.7 km apart. The [archive](../02_pacific/outputs/pooled/roster.tsv) places them in 580–710 and 1670–1950 CE. Their closest date bounds are 960 years apart. The earlier record includes two radiocarbon measurements. The specimens have distinct skeletal and master identifiers and different recorded maternal and paternal lineages. Neither has an archive family link to the other. Their [22 chromosome mismatch ratios](outputs/epi/chromosomes.tsv) range from 0.897 to 1.017, far from the near-uniform 0.50 that would prompt review for a repeated assay.

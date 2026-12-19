@@ -74,3 +74,7 @@ Analyze the two preselected men independently of the change to segment decisions
 ### Marker comparison within the read audit
 
 Before examining the alignment results, further divide markers retained for the genome-wide comparison according to whether either panel used them for segment inference. Recover the exact saved forward selection for chromosomes 9 and 13 and the reverse selection for 4 and 11. Compare the same classes outside the stretches. Use the same frequency and depth contrasts as for the other summaries. Keep both original selections and model parameters fixed.
+
+### Descriptive follow-up after the read comparison
+
+The first results showed lower mismatch across libraries from the same person as well as between people on chromosomes 9 and 13. To interpret that difference, partition the existing matched contrasts on the same sites. Report within-person variation and the remaining difference between allele fractions. Cross-check against the diploid genotype categories of one heterozygote, two heterozygotes and opposite homozygotes. This is a post hoc arithmetic explanation of the fitted comparison. No new selection, scoring or decision rule follows from it.
