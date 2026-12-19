@@ -137,7 +137,7 @@ def make_fig1() -> None:
     axB.axvspan(10.0, 68.0, ymin=(3.5 - (-6.0)) / (32.0 - (-6.0)), ymax=1.0, color="#dcfce7", alpha=0.38, zorder=0)
     axB.axvline(10.0, color="#15803d", ls="--", lw=0.9, alpha=0.8)
     axB.axhline(3.5, color="#15803d", ls="--", lw=0.9, alpha=0.8)
-    axB.text(66.2, 30.8, "Tier 1 HMM Quadrant\n(5 / 5 True Positives,\n0 / 600 Null False Positives)", color="#166534",
+    axB.text(66.2, 30.8, "Tier 1 HMM Quadrant\n(In-sample: 5 / 5 Tier 1,\n0 / 600 Controls Flagged)", color="#166534",
              fontsize=6.9, fontweight="bold", ha="right", va="top",
              bbox=dict(boxstyle="round,pad=0.2", fc="white", ec="#86efac", lw=0.6, alpha=0.92))
 
@@ -164,7 +164,7 @@ def make_fig1() -> None:
     axB.set_xlim(-6.0, 68.0)
     axB.set_ylim(-6.0, 32.0)
     axB.set_xlabel("Pseudo-Haploid IBD1 HMM Log-Likelihood Ratio ($\\mathrm{LLR}_{\\mathrm{all}}$)")
-    axB.set_ylabel("Strict Transversion HMM $\\mathrm{LLR}_{\\mathrm{tv}}$")
+    axB.set_ylabel("Transversion-Only HMM $\\mathrm{LLR}_{\\mathrm{tv}}$")
     axB.set_title("B. $0.75\\,e_0$ IBD1 HMM Separation (All SNPs vs. Transversions)", loc="left", fontweight="bold", pad=6)
     axB.legend(loc="lower right", frameon=True, facecolor="white", framealpha=0.92, edgecolor="#e2e8f0")
 
@@ -414,8 +414,8 @@ def make_fig3() -> None:
     axB.set_xlabel("Total Unphased EUR-AF GP-Cotterman IBD (cM)")
     axB.set_title("B. Polish Benchmark: EUR-AF GP-Cotterman IBD1 & IBD2", loc="left", fontweight="bold", pad=6)
     handles_b = [
-        mpatches.Patch(color="#2563eb", label="Verified IBD1 (≥ 8 cM)"),
-        mpatches.Patch(color="#dc2626", label="Verified IBD2 (full siblings)"),
+        mpatches.Patch(color="#2563eb", label="Autosomal IBD1 (≥ 8 cM)"),
+        mpatches.Patch(color="#dc2626", label="Autosomal IBD2 (full siblings)"),
         mpatches.Patch(color="#d97706", label="Uniform contamination artifact"),
         mpatches.Patch(color="#94a3b8", label="Unvalidated / negative control"),
     ]
