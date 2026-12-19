@@ -15,6 +15,8 @@ Routine paleogenomic pipelines run kinship detection within single excavations a
 
 - [`03_adaptive_kinship/`](03_adaptive_kinship/README.md) — **Learning nested population structure from ancient genotypes.** An optional [screen for new panels](03_adaptive_kinship/METHOD.md) learns a hierarchy on separate chromosome sets and estimates the expected sharing for each pair. It retained five [recurring Pacific groups](03_adaptive_kinship/figures/pacific.svg) and flagged none of the 3,375 later Guam–Saipan pairs. It recovered 93 of 128 testable Pacific controls and missed some independently supported Viking kin. The original screens remain available for comparison.
 
+The [automatic marker stability workflow](03_adaptive_kinship/METHOD.md#automatic-marker-stability) fits a public panel and tests whether the same stretch recurs under 20 marker selections. The [benchmark and control results](03_adaptive_kinship/STABILITY.md) show how to interpret this measure alongside genome-wide evidence.
+
 ## Data Policy & Reproducibility
 
 All analyses use public ancient DNA archives (`AADR v66.p1`, ENA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 digests in each study's `outputs/inputs.tsv` and ENA provenance manifests. Large genotype matrices and raw sequencing intermediates remain outside Git inside `work/`; every study ships a standalone `verify.py` regression suite.

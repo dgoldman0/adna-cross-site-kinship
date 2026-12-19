@@ -21,6 +21,43 @@ nice -n 15 python3 -B adaptive.py --roster panel.tsv --archive panel.npz \
 
 Use a separate output directory for each panel. The optional cache stores overlap, mismatch and expectation matrices by chromosome set and marker type. The cache key includes all three input hashes, marker floor and calculation version. The optional pair file records every unordered primary pair, including the reason for any withheld score. Interpret the numerical columns only for rows marked `scored`. The compact output includes every threshold crossing in `screen.tsv`, with the final disposition in `call`. Join by both identifiers. No location, published family links, dates, ancestry labels or target number of groups are needed.
 
+## Automatic marker stability
+
+The [stability experiment](STABILITY.md) runs as a separate end-to-end screen. It fits the same population hierarchy and uses the combined regional settings from the benchmark. These add a regional adjustment to expected differences and set the segment model's chromosome multiplier to one. The program checks coincident lengths on all markers and transversions, then tests the stability of every qualifying pair. The original `adaptive.py` command and its decisions are unchanged.
+
+Use the three public inputs described above, a chromosome map with nondecreasing genetic positions and a fresh output directory. The computation uses Linux process workers and requires GCC. Set the numerical library variables as above. No precomputed list of pairs, region boundaries, reference relationships or case inspection is required.
+
+```sh
+nice -n 15 python3 -B stability.py --roster panel.tsv --archive panel.npz \
+    --snp markers.snp --out outputs/example-stability --workers 8
+```
+
+The program fits the background from the whole panel and runs the segment model for every initial threshold crossing. For each joint-length positive it runs 20 randomized selections and 20 paired controls. A larger panel with many triggers can take substantially longer than the [benchmark](STABILITY.md#reproduce-the-experiment). Use `--cache work/example.moments.npz` to save or reuse the initial chromosome summaries. To check an existing run, repeat the command with `--replay` and a different worker count. Replay reverses pair scheduling and compares all six tables byte for byte without replacing them.
+
+### Reading the automatic result
+
+Use `pairs.tsv` for downstream processing. Its `evidence` column records one of the following outcomes for every threshold crossing.
+
+| Value | Meaning |
+|---|---|
+| `stable` | The pair retained a genome-wide flag. At least 11 of 20 selections supported the same full 12 cM interval within an original joint stretch. |
+| `unstable` | The pair retained a genome-wide flag and met the initial joint-length criteria. No original 12 cM interval reached 11 votes. |
+| `genome` | A genome-wide flag survived the identity and allele checks. The segment or joint-length requirement failed. |
+| `asymmetric` | The genome-wide allele check failed. |
+| `check_identity` | The identity guard withheld a flag for a possible repeated assay. |
+
+The first three values all preserve a genome-wide flag. Stability measures reproducibility under marker selection. It cannot establish a family connection. The benchmark also includes forced comparisons for diagnosis. In those tables `trigger=0` always means the pair failed the initial screen, whatever its segment evidence.
+
+* `pairs.tsv` records the forward result in `original`, the joint-length decision in `joint` and its eligible intervals in `baseline`. Each interval uses chromosome, start and end separated by colons, with positions in centimorgans. `priority_passes` counts selections passing anywhere. `priority_votes` counts selections covering the best original 12 cM window, identified by `priority_window`. A zero has no supported window. `NA` denotes an untested pair. The corresponding `density` fields use the count-matched controls.
+* `draws.tsv` gives each selection's marker counts, original segment decision, joint decision, log likelihood ratios and voting intervals. Counts include markers after thinning on chromosomes entering the selection step. `tracks.tsv` gives piecewise constant votes for each chromosome and selection method, including votes outside the original stretches. Each comma-separated entry gives start, end and votes, separated by colons. The end is exclusive. Divide votes by 20 for the empirical frequency. Omitted positions for evaluated pairs have zero votes.
+* `summary.tsv` records eligibility and outcomes at each required vote count. The `screen` columns require entry through the initial screen. The benchmark's `direct` totals are available only when all scorable comparisons in a group went through the segment test. Input digests and fixed parameters appear in `inputs.tsv` and `method.tsv`.
+
+### Deterministic selection
+
+For each draw, chromosome and marker panel the program shuffles the ordered indices of jointly called markers by Fisher–Yates. The initial 64-bit state is the bitwise union of `0x41444e4100000000`, the draw number (1–20) shifted left eight bits, a transversion indicator shifted left six bits and the autosome number (1–22). [The C routine](marker_priority.c) uses SplitMix64 with rejection sampling for each bounded integer. The same rule applies to every pair, independent of names, labels, worker and processing order. Accept each index in priority order unless an accepted marker lies less than 0.035 cM away. Supply the selected markers to the segment model in chromosome order. The density control toggles the high bit of the initial state and draws the same number of indices from the original forward selection without replacement.
+
+The [interval calculations](stability_rules.py) use integer hundredths of a centimorgan. For each draw that passes the joint test, an overlap from start to end permits a complete 12 cM window to begin anywhere from start through end minus 12 cM, inclusive. Restrict these starts to original qualifying intervals and count distinct supporting draws. This gives a single automatic decision even if the strongest location varies between selections.
+
 ## Reproduce the three studies
 
 Put the [six public files](outputs/inputs.tsv) together under their listed basenames. These comprise four files from [the Allen Ancient DNA Resource](https://doi.org/10.7910/DVN/FFIDCW) release v66.p1, [Feldman supplementary tables](https://ars.els-cdn.com/content/image/1-s2.0-S0092867426008767-mmc4.xlsx) and [the matching Poseidon archive](https://server.poseidon-adna.org/zip_file/2026_Feldman_Oceania?archive=community-archive&package_version=1.0.0). The previous studies' published rosters and compact comparison files are part of this checkout. The extractor verifies all six digests, checks the Pacific marker alignment against the earlier record and rebuilds the matrices under `work/`. The medieval cohort follows the [registered eligibility rules](DESIGN.md). Raw genotypes and complete pair lists stay outside version control.

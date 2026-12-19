@@ -20,8 +20,8 @@ FLAGS = ("segment", "genome")
 VK = pair("VK20.SG", "wes056.SG")
 
 
-def engine(pilot, tmp):
-    """Adapt the pinned engine at its sole per-marker expectation lookup."""
+def engine(pilot, tmp, *, thinning=False):
+    """Expose the expectation lookup and optionally the thinning call in the pinned engine."""
     api = pinned_model(pilot, tmp)
     source = inspect.getsource(api["run_pair_hmm"])
     target = "np.ascontiguousarray(hs_arr[s:e][kidx], dtype=np.float32)"
@@ -29,6 +29,11 @@ def engine(pilot, tmp):
         raise ValueError("Unexpected marker lookup in pinned segment engine")
     # Both the emissions and the tract log likelihood consume this same vector.
     source = source.replace(target, "hs_arr(mode, c, s, e, kidx)")
+    if thinning:
+        target = "lib.greedy_thin_cm("
+        if source.count(target) != 1:
+            raise ValueError("Unexpected thinning call in pinned segment engine")
+        source = source.replace(target, "lib.thin(mode, c, ")
     namespace = dict(api)
     exec(compile(source, "<verified pilot with marker callback>", "exec"), namespace)
     return api["compile_hmm"](), namespace["run_pair_hmm"]
@@ -166,9 +171,8 @@ def select_pairs(name, panel, data, result):
     return sorted(selected)
 
 
-def replay(name, snp, pilot, workers, audit=None):
-    """Return the checked segment calls, optionally measuring each pair's tracts."""
-    global _CONTEXT
+def frozen_context(name, snp):
+    """Validate the fitted panel, marker map and pair order against the regional cache."""
     panel, sums = load_study(name, snp)
     result = frozen_fit(name, panel, sums)
     with np.load(SCRATCH/f"{name}.npz", allow_pickle=False) as f:
@@ -182,6 +186,13 @@ def replay(name, snp, pilot, workers, audit=None):
         raise ValueError("Changed scorable pairs")
     if not np.array_equal(data["original"], screen_mask(result)[i, j]):
         raise ValueError("Missing original scores")
+    return panel, result, data
+
+
+def replay(name, snp, pilot, workers, audit=None):
+    """Return the checked segment calls, optionally measuring each pair's tracts."""
+    global _CONTEXT
+    panel, result, data = frozen_context(name, snp)
     selected = select_pairs(name, panel, data, result)
     print(name, "segment comparisons", len(selected), "per variant", flush=True)
     original_calls = {key(r): r for r in read(previous(name)/"screen.tsv")}

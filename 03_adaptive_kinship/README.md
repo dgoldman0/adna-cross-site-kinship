@@ -14,6 +14,8 @@ The [location experiment](LOCATION.md) counted only lengths where the marker pan
 
 The [Epi capture reads](EPI_READS.md) show lower average mismatch in both sets of stretches across all nine between-person library comparisons. Yet the two men carried opposite alleles at high depth at 57 positions in the original stretches and 79 in the reverse stretches. The conflicts span 28 of 29 intervals of up to five centimorgans. Uncommon alleles showed no clear excess of sharing. The evidence weighs against a continuously shared chromosome copy across any of these stretches.
 
+The [automatic stability check](METHOD.md#automatic-marker-stability) tests every qualifying pair under 20 reproducible marker selections. In the [five-panel benchmark](STABILITY.md), 88 of 89 known pooled Pacific pairs with screened segment evidence retained the same 12-centimorgan stretch in at least 11 selections. Neither cross-period comparison met that requirement in direct testing. One independently supported Viking comparison also fell short, while two Fiji comparisons classified as unrelated remained stable. The toolkit reports this sensitivity alongside the original genome-wide flags.
+
 ## Which divisions recur?
 
 Each of three rotations uses different chromosomes to propose divisions, test them and score pairs. The three Pacific fits ended with 17, 14 and 13 groups. Their broadest division agreed closely. Correlations between rotations in the weight given to placing each pair together ranged from 0.994 to 0.995 at the first split and 0.532 to 0.864 at the final branches. The finer structure depends on the chromosomes used.
