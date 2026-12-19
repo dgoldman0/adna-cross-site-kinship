@@ -1,0 +1,4 @@
+run	people	marker_min	markers	transversions	cross_site	overlap	clean	background	background_z_sd	cross_study	model_pairs	z_both	tier1	tier2
+early	79	50	22735	5013	2220	1508	1462	798	1.052	1466	540	1	0	0
+late	223	50	470580	89553	20457	20314	18460	18719	6.2156	14868	5275	4618	3	3
+early20	79	20	434900	83427	2220	2058	1946	1456	1.0506	2006	669	6	0	0

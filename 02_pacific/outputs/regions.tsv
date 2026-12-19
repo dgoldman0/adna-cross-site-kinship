@@ -1,0 +1,135 @@
+run	region1	region2	pairs	overlap	clean	median_z	median_z_tv	tier1	tier2
+early	Fiji	Guam	26	26	26	0.327	0.716	0	0
+early	Fiji	Indonesia	78	52	52	0.433	0.568	0	0
+early	Fiji	Palau	364	296	276	0.57	0.389	0	0
+early	Fiji	Papua New Guinea	26	26	26	1.352	1.089	0	0
+early	Fiji	Philippines	26	0	0			0	0
+early	Fiji	Taiwan	832	565	565	-0.253	-0.237	0	0
+early	Fiji	Vanuatu	26	26	26	1.334	1.635	0	0
+early	Guam	Indonesia	3	2	2	0.568	0.429	0	0
+early	Guam	Palau	14	12	11	0.066	0.093	0	0
+early	Guam	Papua New Guinea	1	1	1	-1.173	0.089	0	0
+early	Guam	Philippines	1	0	0			0	0
+early	Guam	Taiwan	32	25	25	0.969	0.499	0	0
+early	Guam	Vanuatu	1	1	1	-2.424	-1.837	0	0
+early	Indonesia	Indonesia	3	1	1	1.194	0.485	0	0
+early	Indonesia	Palau	42	24	22	0.931	1.043	0	0
+early	Indonesia	Papua New Guinea	3	2	2	0.682	0.406	0	0
+early	Indonesia	Philippines	3	0	0			0	0
+early	Indonesia	Taiwan	96	51	51	0.313	0.174	0	0
+early	Indonesia	Vanuatu	3	2	2	1.141	1.275	0	0
+early	Palau	Palau	51	41	36	1.952	1.633	0	0
+early	Palau	Papua New Guinea	14	12	11	1.062	0.901	0	0
+early	Palau	Philippines	14	0	0			0	0
+early	Palau	Taiwan	448	279	263	-0.475	-0.333	0	0
+early	Palau	Vanuatu	14	12	11	2.068	2.425	0	0
+early	Papua New Guinea	Philippines	1	0	0			0	0
+early	Papua New Guinea	Taiwan	32	25	25	-1.154	-0.47	0	0
+early	Papua New Guinea	Vanuatu	1	1	1	3.931	4.91	0	0
+early	Philippines	Taiwan	32	0	0			0	0
+early	Philippines	Vanuatu	1	0	0			0	0
+early	Taiwan	Vanuatu	32	26	26	-2.184	-1.73	0	0
+late	Federated States of Micronesia	Federated States of Micronesia	24	24	24	14.891	10.404	3	0
+late	Federated States of Micronesia	Fiji	231	231	231	13.003	8.543	0	0
+late	Federated States of Micronesia	French Polynesia	22	22	22	9.51	5.976	0	0
+late	Federated States of Micronesia	Guam	825	825	825	-0.054	-0.036	0	0
+late	Federated States of Micronesia	Indonesia	55	55	55	10.072	6.789	0	0
+late	Federated States of Micronesia	Malaysia	22	22	22	8.945	5.989	0	0
+late	Federated States of Micronesia	Palau	11	11	0	10.538	6.507	0	0
+late	Federated States of Micronesia	Papua New Guinea	385	385	385	11.95	7.901	0	0
+late	Federated States of Micronesia	Saipan	495	495	495	0.134	0.099	0	0
+late	Federated States of Micronesia	Solomon Islands	33	33	33	12.563	8.405	0	0
+late	Federated States of Micronesia	Tonga	44	44	44	11.139	7.529	0	0
+late	Federated States of Micronesia	Vanuatu	209	209	121	12.823	8.605	0	0
+late	Fiji	Fiji	74	74	74	18.734	11.871	0	1
+late	Fiji	French Polynesia	42	41	41	10.355	5.786	0	0
+late	Fiji	Guam	1575	1575	1575	-0.659	-0.733	0	0
+late	Fiji	Indonesia	105	105	105	11.996	7.742	0	0
+late	Fiji	Malaysia	42	42	42	9.465	6.103	0	0
+late	Fiji	Palau	21	21	0	13.302	7.955	0	0
+late	Fiji	Papua New Guinea	735	734	734	15.629	9.901	0	0
+late	Fiji	Saipan	945	945	945	-0.438	-0.49	0	0
+late	Fiji	Solomon Islands	63	63	63	17.71	11.638	0	0
+late	Fiji	Tonga	84	84	84	13.333	8.441	0	0
+late	Fiji	Vanuatu	399	398	231	18.304	11.805	0	0
+late	French Polynesia	Guam	150	142	142	0.082	0.166	0	0
+late	French Polynesia	Indonesia	10	8	8	7.863	5.542	0	0
+late	French Polynesia	Malaysia	4	3	3	6.087	3.563	0	0
+late	French Polynesia	Palau	2	1	0	7.998	3.728	0	0
+late	French Polynesia	Papua New Guinea	70	62	62	7.81	5.064	0	0
+late	French Polynesia	Saipan	90	90	90	0.309	0.321	0	0
+late	French Polynesia	Solomon Islands	6	6	6	9.389	5.797	0	0
+late	French Polynesia	Tonga	8	7	7	9.056	5.975	0	0
+late	French Polynesia	Vanuatu	38	29	21	8.844	6.167	0	0
+late	Guam	Indonesia	375	374	374	-0.036	-0.025	0	0
+late	Guam	Malaysia	150	149	149	0.201	0.279	0	0
+late	Guam	Palau	75	75	0	0.08	0.14	0	0
+late	Guam	Papua New Guinea	2625	2608	2608	-0.591	-0.565	0	0
+late	Guam	Saipan	3375	3375	3375	0.528	0.44	0	0
+late	Guam	Solomon Islands	225	225	225	-0.65	-0.728	0	0
+late	Guam	Tonga	300	299	299	-0.005	0.001	0	0
+late	Guam	Vanuatu	1425	1402	823	-0.72	-0.731	0	0
+late	Indonesia	Indonesia	9	9	9	11.986	7.723	0	0
+late	Indonesia	Malaysia	10	10	10	10.043	6.427	0	0
+late	Indonesia	Palau	5	5	0	10.313	6.244	0	0
+late	Indonesia	Papua New Guinea	175	172	172	11.398	7.368	0	0
+late	Indonesia	Saipan	225	225	225	0.184	0.177	0	0
+late	Indonesia	Solomon Islands	15	15	15	11.627	7.426	0	0
+late	Indonesia	Tonga	20	20	20	9.441	6.327	0	0
+late	Indonesia	Vanuatu	95	92	55	12.427	7.979	0	0
+late	Malaysia	Malaysia	1	1	1	11.48	7.447	0	0
+late	Malaysia	Palau	2	2	0	7.356	4.132	0	0
+late	Malaysia	Papua New Guinea	70	68	68	9.188	5.512	0	0
+late	Malaysia	Saipan	90	90	90	0.383	0.443	0	0
+late	Malaysia	Solomon Islands	6	6	6	9.563	5.977	0	0
+late	Malaysia	Tonga	8	8	8	8.527	5.595	0	0
+late	Malaysia	Vanuatu	38	35	22	9.72	6.28	0	0
+late	Palau	Papua New Guinea	35	33	0	11.871	6.786	0	0
+late	Palau	Saipan	45	45	0	0.056	-0.062	0	0
+late	Palau	Solomon Islands	3	3	0	12.6	7.161	0	0
+late	Palau	Tonga	4	4	0	9.453	4.733	0	0
+late	Palau	Vanuatu	19	17	0	13.903	8.059	0	0
+late	Papua New Guinea	Papua New Guinea	266	266	266	17.115	10.861	0	0
+late	Papua New Guinea	Saipan	1575	1575	1575	-0.396	-0.399	0	0
+late	Papua New Guinea	Solomon Islands	105	105	105	14.823	9.493	0	0
+late	Papua New Guinea	Tonga	140	137	137	11.532	7.165	0	0
+late	Papua New Guinea	Vanuatu	665	628	382	15.752	9.906	0	0
+late	Saipan	Solomon Islands	135	135	135	-0.389	-0.458	0	0
+late	Saipan	Tonga	180	180	180	0.198	0.223	0	0
+late	Saipan	Vanuatu	855	855	495	-0.522	-0.589	0	0
+late	Solomon Islands	Solomon Islands	2	2	2	17.598	11.912	0	0
+late	Solomon Islands	Tonga	12	12	12	12.628	8.163	0	0
+late	Solomon Islands	Vanuatu	57	57	33	17.373	11.529	0	0
+late	Tonga	Tonga	3	3	3	9.737	6.426	0	0
+late	Tonga	Vanuatu	76	73	44	12.209	7.861	0	0
+late	Vanuatu	Vanuatu	142	133	47	19.385	12.142	0	2
+early20	Fiji	Guam	26	26	26	0.657	0.153	0	0
+early20	Fiji	Indonesia	78	74	74	0.731	0.718	0	0
+early20	Fiji	Palau	364	354	306	0.861	0.715	0	0
+early20	Fiji	Papua New Guinea	26	26	26	1.91	1.679	0	0
+early20	Fiji	Philippines	26	8	8	-0.158	0.066	0	0
+early20	Fiji	Taiwan	832	785	785	-0.121	-0.243	0	0
+early20	Fiji	Vanuatu	26	26	26	1.502	1.311	0	0
+early20	Guam	Indonesia	3	3	3	0.376	0.427	0	0
+early20	Guam	Palau	14	14	12	-0.347	-0.686	0	0
+early20	Guam	Papua New Guinea	1	1	1	-0.822	-0.842	0	0
+early20	Guam	Philippines	1	1	1	2.181	-0.211	0	0
+early20	Guam	Taiwan	32	32	32	0.472	0.484	0	0
+early20	Guam	Vanuatu	1	1	1	-3.602	-3.651	0	0
+early20	Indonesia	Indonesia	3	3	3	0.617	1.107	0	0
+early20	Indonesia	Palau	42	38	34	1.161	1.1	0	0
+early20	Indonesia	Papua New Guinea	3	3	3	1.171	0.715	0	0
+early20	Indonesia	Philippines	3	2	2	0.344	0.464	0	0
+early20	Indonesia	Taiwan	96	81	81	0.289	0.222	0	0
+early20	Indonesia	Vanuatu	3	3	3	1.688	1.879	0	0
+early20	Palau	Palau	51	51	41	2.556	2.645	0	0
+early20	Palau	Papua New Guinea	14	14	12	1.58	1.638	0	0
+early20	Palau	Philippines	14	9	9	0.051	-0.35	0	0
+early20	Palau	Taiwan	448	406	362	-0.584	-0.363	0	0
+early20	Palau	Vanuatu	14	14	12	2.507	2.787	0	0
+early20	Papua New Guinea	Philippines	1	1	1	0.255	0.305	0	0
+early20	Papua New Guinea	Taiwan	32	32	32	-1.08	-1.131	0	0
+early20	Papua New Guinea	Vanuatu	1	1	1	5.269	6.279	0	0
+early20	Philippines	Taiwan	32	16	16	1.493	0.718	0	0
+early20	Philippines	Vanuatu	1	1	1	-1.781	-1.559	0	0
+early20	Taiwan	Vanuatu	32	32	32	-2.586	-2.314	0	0

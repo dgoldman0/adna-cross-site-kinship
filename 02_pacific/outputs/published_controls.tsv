@@ -1,0 +1,12 @@
+period	master1	master2	relation	max_llr
+late	BOU014	BOU016	Parent-Child	30.806
+early	SIG001	SIG003	Parent-Child	25.782
+early	SIG001	SIG050_053	Parent-Child	15.319
+early	SIG002	SIG024	Parent-Child	31.77
+early	SIG003	SIG022	Parent-Child	30.789
+early	SIG003	SIG050_053	Parent-Child	33.099
+early	SIG007	SIG008	Parent-Child	28.576
+early	SIG009	SIG013	Parent-Child	33.15
+early	SIG013	SIG024	Parent-Child	33.073
+early	SIG015	SIG017	Siblings	31.662
+early	SIG017	SIG051	Parent-Child	23.238

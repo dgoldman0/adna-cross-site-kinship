@@ -1,0 +1,7 @@
+run	tier	id1	id2	loc1	loc2	date1_ce	date2_ce	gap_years	dist_km	cross_study	in_aadr_fam	dup_skeleton_flag	ov_all	ov_tv	Rdc_all	Rdc_tv	Z_all	Z_tv	llr_all	llr_tv	ibd_cm_all	ibd_cm_tv
+late	2	I4106.AG	I4450.AG	Wam Bay (Epi Island)	Pangpang (Efate)	1810.0	1735.0	75.0	91.2	False	False	False	354794	68001	0.6465	0.6469	28.34	19.25	579.26	324.66	2946.67	2724.17
+late	2	I5259.AG	EFE005.AG	Mangalitu (Efate)	Banana Bay (Efate)	1470.0	1748.0	278.0	38.2	True	False	False	24259	4790	0.6637	0.6521	21.46	12.66	135.76	25.32	2138.04	251.58
+late	1	I7112.AG	I30477.TW	Pohnpei (Caroline Islands)	Man Nadol - Pohn Douwas (Caroline Islands, Pohnpei, Temwen Island)	1551.0	1704.0	153.0	12.1	False	False	False	309667	55889	0.8004	0.7879	16.13	11.55	179.39	92.19	1195.27	1014.11
+late	1	I7112.AG	I30478.TW	Pohnpei (Caroline Islands)	Man Nadol - Pohn Douwas (Caroline Islands, Pohnpei, Temwen Island)	1551.0	1704.0	153.0	12.1	False	False	False	305920	55148	0.8058	0.7977	15.7	11.03	116.12	78.67	895.78	994.96
+late	1	I7113.AG	I30476.TW	Pohnpei (Caroline Islands)	Man Nadol - Pohn Douwas (Caroline Islands, Pohnpei, Temwen Island)	1462.0	1436.0	26.0	12.1	False	False	False	376687	69598	0.8087	0.8053	15.54	10.75	114.64	83.07	894.0	1096.01
+late	2	SIG052.A0101.TF1.1	BOU014.A0101	Sigatoka	Bourewa	1385.0	1794.5	409.5	23.3	False	False	False	203969	41415	0.7156	0.7144	22.59	15.22	279.15	142.79	1912.26	1795.01

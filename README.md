@@ -11,6 +11,8 @@ Routine paleogenomic pipelines run kinship detection within single excavations a
 
 - [`01_viking_age_pilot/`](01_viking_age_pilot/README.md) — **Pilot 1: Viking-Age North Sea, Baltic & North Atlantic Horizon (`600–1250 CE`)**. Cross-site and cross-study kinship screen across `1,090` primary ancient genomes (`535,547` tested cross-site pairs; `13` publications; `16` countries; `624` sub-`600k`-SNP genomes, of which `430` fall below typical capture/shotgun imputation floors). Manuscript: [`01_viking_age_pilot/paper/paper.pdf`](01_viking_age_pilot/paper/paper.pdf).
 
+- [`02_pacific/`](02_pacific/README.md) — **Pacific and Island Southeast Asia, 1–650 CE and 1242–1881 CE**. Independent screens of 79 early and 223 later people. Site review placed all three stronger later pairs below the 10 km threshold. Three weaker pairs remain unconfirmed.
+
 ## Data Policy & Reproducibility
 
 All analyses use public ancient DNA archives (`AADR v66.p1`, ENA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 digests in each study's `outputs/inputs.tsv` and ENA provenance manifests. Large genotype matrices and raw sequencing intermediates remain outside Git inside `work/`; every study ships a standalone `verify.py` regression suite.

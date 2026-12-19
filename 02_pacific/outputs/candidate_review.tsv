@@ -1,0 +1,7 @@
+id1	id2	nominal_tier	retained_cross_site	source_interval_gap_years	sex1	sex2	mt1	mt2	y1	y2	min_chr_ratio	max_chr_ratio	same_region_eligible	same_region_both_scores	evidence
+I4106.AG	I4450.AG	2	1	0.0	M	F	B4a1a1a11	P1d2	O-FT36387	n/a (female)	0.6117	0.6873	47	47	Lipson 2018 and 2020. Distinct burials. Pairwise kinship unverified.
+I5259.AG	EFE005.AG	2	1	37.0	F	M	P1f	..	n/a (female)	C-M208	0.5945	0.7538	47	47	Lipson 2018 and 2020. Distinct burials. Pairwise kinship unverified.
+I7112.AG	I30477.TW	1	0	12.0	F	M	B4b1a2i	B4a1a1a18	n/a (female)	C-F1370	0.6298	0.8456	24	24	Liu S2 and S33. Na Island to Nan Madol below 10 km. No listed pair.
+I7112.AG	I30478.TW	1	0	12.0	F	M	B4b1a2i	B4a1a1a18	n/a (female)	S	0.7441	0.8817	24	24	Liu S2 and S33. Na Island to Nan Madol below 10 km. No listed pair.
+I7113.AG	I30476.TW	1	0	0.0	F	F	..	B4b1a2i	n/a (female)	n/a (female)	0.7495	0.8648	24	24	Liu S2 and S33. Na Island to Nan Madol below 10 km. No listed pair.
+SIG052.A0101.TF1.1	BOU014.A0101	2	1	179.0	M	M	M28a2a	Q2a4	C1b2a~;C1b2a1;C1b2a;C1b2a1c	M1a1a2a1;M1a1a2a	0.6796	0.7796	74	74	Feldman S1Q. KIN favors unrelated over third degree by 9.418 log likelihood units.
