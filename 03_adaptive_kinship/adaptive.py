@@ -190,6 +190,11 @@ def profile(panel, result, i, j):
 def segments(panel, result, pilot, work):
     selected = list(zip(*np.where(np.triu(screen_mask(result), 1))))
     print("Pairs reaching segment checks", len(selected), flush=True)
+    return inspect_pairs(panel, result, pilot, work, selected)
+
+
+def inspect_pairs(panel, result, pilot, work, selected):
+    """Return evidence for explicit pairs. Diagnostic inspection confers no screen calls."""
     calls, profiles, tracts = [], [], []
     if not selected:
         return calls, profiles, tracts
@@ -199,6 +204,8 @@ def segments(panel, result, pilot, work):
         slices = panel.slices
         hs = panel.hs.astype(np.float32, copy=False)
         for i, j in selected:
+            if not 0 <= i < j < len(panel.rows) or result.reason[i, j]:
+                raise ValueError("Segment inspection requires a scorable unordered pair")
             metrics = pair_metrics(panel, result, i, j)
             ratios = profile(panel, result, i, j)
             values = [r for r in ratios if r is not None]

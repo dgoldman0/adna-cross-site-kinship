@@ -1,0 +1,5 @@
+run	group	missed	guam	saipan	failed_deficit	failed_all	failed_tv	only_deficit	prior_scores	prior_deficit_new_se	new_deficit_prior_se	new_scores	diagnostic_segments	median_new_deficit	median_prior_deficit_all	median_prior_se_all	median_new_se_all	median_sampling_se_all	median_residual_se_all	median_prior_z_all	median_z	median_ibd_cm_all	median_ibd_cm_tv
+pooled	known	35	32	3	35	30	3	5	35	35	0	5	35	0.033475	0.18981793	0.01698638	0.01004063	0.0032076	0.00951935	11.04829291	3.323976	381.82	225.96
+late	known	42	38	4	40	38	5	4	27	39	0	4	42	0.0339225	0.0600102	0.01263794	0.01111513	0.00319321	0.01062184	4.75326521	3.29694	416.82	234.02
+viking	known	2	0	0	2	0	0	2	2	2	2	2	2	0.041601	0.04153065	0.00297065	0.00663842	0.0028311	0.006	14.06604518	6.2690535	405.385	243.035
+viking	prior_segment	3	0	0	3	1	0	2	3	2	3	2	3	0.029973	0.03038055	0.00300434	0.00665229	0.0028728	0.006	10.11221799	4.494715	238.45	321.51

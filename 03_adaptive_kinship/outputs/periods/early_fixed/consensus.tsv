@@ -1,0 +1,6 @@
+path	rotation0	rotation1	rotation2	mass	min_overlap	decision
+R	R	R	R	79.0	0.8940506	split
+R0	R0	R0	R0	36.247373	NA	missing_split
+R1	R1	R1	R1	42.752627	0.7870903	split
+R10	R10	R10	R10	21.404057	NA	missing_split
+R11	R11	R11	R11	21.34857	NA	terminal

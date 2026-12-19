@@ -4,6 +4,8 @@ The adaptive screen learned a broad Pacific division and several smaller groups 
 
 This is a development test on public data. The [registered design](DESIGN.md) precedes scoring. The [consensus display and additional comparisons](DIAGNOSTICS.md) follow inspection of the results. Both earlier studies retain their original methods and findings.
 
+**The Pacific fit below pooled both periods.** The [independent refits and analysis of missed relatives](PERIODS.md) recovered 86 of the same 128 testable controls, compared with 93 when pooled. All seven additional losses occurred in the later sample. Assigning each person to their highest-weight group placed people from both periods together in four of the five pooled groups. Only four localities spanned both periods, each with just one person in the less represented period. This sample cannot establish whether the model can recover time differences independently of geography.
+
 ## Which divisions recur?
 
 Each of three rotations uses different chromosomes to propose divisions, test them and score pairs. The three Pacific fits ended with 17, 14 and 13 groups. Their broadest division agreed closely. Correlations between rotations in the weight given to placing each pair together ranged from 0.994 to 0.995 at the first split and 0.532 to 0.864 at the final branches. The finer structure depends on the chromosomes used.

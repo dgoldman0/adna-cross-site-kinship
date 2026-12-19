@@ -107,6 +107,8 @@ def verify_structure(study, people, expected, shared):
             assert abs(float(r["min_overlap"])-min(overlaps)) < 1e-6
         assert abs(sum(map(sum, vectors))/3-float(r["mass"])) < .0001
     assert abs(sum(totals.values())-len(people)) < .0001
+    if study.startswith("periods/"):
+        return
     saved = {(r["path"], r["region"]): float(r["mass"]) for r in get("composition") if r["study"] == study}
     assert all(abs(v-saved.get(k, 0)) < 1e-6 for k, v in totals.items())
 
@@ -162,6 +164,83 @@ def verify_panel(study, summary):
     return {key(r) for r in review if "known" in r["groups"].split(",")}
 
 
+def verify_periods():
+    def follow(name):
+        return get("periods/"+name)
+
+    roster = [r for r in table(P/"pooled/roster.tsv") if r["role"] == "PRIMARY"]
+    by_id = {r["genetic_id"]: r for r in roster}
+    stages = {(r["run"], r["group"]): r for r in follow("stages")}
+    trace = {(r["run"], key(r)): r for r in follow("trace")}
+    assert len(trace) == len(follow("trace"))
+    for name, leaves, count, markers in (("early", (3, 4, 5), 3, 434900),
+                                          ("late", (16, 12, 12), 5, 470580),
+                                          ("early_fixed", (3, 5, 4), 3, 517511),
+                                          ("late_fixed", (16, 10, 12), 6, 517511)):
+        people = [r for r in roster if r["period"] == name.split("_")[0]]
+        verify_structure("periods/"+name, people, leaves, count)
+        summary, = follow(name+"/summary")
+        assert numbers(summary, "people", "markers") == (len(people), markers)
+        assert numbers(summary, *STATUS, "triggers") == numbers(stages[name, "all"], *STATUS, "triggers")
+        assert follow(name+"/sources")[-1] == get("pacific/sources")[-1]
+        for r in follow(name+"/screen"):
+            a, b = key(r)
+            assert by_id[a]["period"] == by_id[b]["period"] == name.split("_")[0]
+            assert trace[name, (a, b)]["screen"] == r["call"]
+            assert float(r["z"]) >= 4.43 and float(r["z_tv"]) >= 2 and float(r["adjusted"]) <= .95
+    for (name, group), r in stages.items():
+        assert sum(numbers(r, *STATUS)) == int(r["possible"])
+        seq = numbers(r, "scored", "pass_all", "pass_both", "triggers", "flags", "segments")
+        assert seq == tuple(sorted(seq, reverse=True))
+        subset = [t for (run, k), t in trace.items() if name == run and group in t["groups"].split(",")]
+        assert sum(t["score_fail"] in ("none", "deficit") for t in subset) == int(r["pass_both"])
+        for column, label in (("screen", ""), ("no_floor", "without_floor_")):
+            assert sum(t[column] in ("genome", "segment") for t in subset) == int(r[label+"flags"])
+            assert sum(t[column] == "segment" for t in subset) == int(r[label+"segments"])
+    for name, total, flags in (("pooled", 128, 93), ("early", 14, 14), ("late", 114, 72),
+                               ("late_fixed", 114, 78), ("viking", 68, 66), ("medieval", 7, 5)):
+        assert numbers(stages[name, "known"], "scored", "flags") == (total, flags)
+    for name in ("pooled", "early", "late"):
+        assert numbers(stages[name, "cross"], "flags", "without_floor_flags") == (0, 0)
+    for r in follow("matched"):
+        assert int(r["left_scored"]) == sum(numbers(r, "matched", "scored_lost"))
+        assert int(r["right_scored"]) == sum(numbers(r, "matched", "scored_gained"))
+        if r["group"] == "known":
+            def hit(run):
+                return {k for (name, k), t in trace.items() if run == name and
+                        by_id[k[0]]["period"] == r["period"] and "known" in t["groups"].split(",")
+                        and t["screen"] in ("genome", "segment")}
+            a, b = hit(r["left"]), hit(r["right"])
+            assert numbers(r, "retained", "lost", "gained") == (len(a & b), len(a - b), len(b - a))
+    for r in follow("losses"):
+        sample = [t for (run, k), t in trace.items() if r["run"] == run and
+                  r["group"] in t["groups"].split(",") and t["screen"] == "none"]
+        assert len(sample) == int(r["missed"]) == int(r["diagnostic_segments"])
+        for t in sample:
+            assert t["diagnostic"] == "segment"
+            assert abs(float(t["new_se_all"])**2 - float(t["sampling_se_all"])**2
+                       - float(t["residual_se_all"])**2) < 1e-8
+            assert abs((1-float(t["adjusted"]))/float(t["new_se_all"])-float(t["z"])) < .001
+    for run, n, passes in (("pooled", 35, 5), ("late", 42, 12)):
+        held = [r for r in follow("withheld_pairs") if r["run"] == run]
+        assert len(held) == n and sum(int(r["passes_scores"]) for r in held) == passes
+        assert all(trace[run, key(r)]["screen"] == "none" for r in held)
+    previous = {r["group"]: r for r in follow("prior_flags")}
+    assert sum(int(r["pairs"]) for r in previous.values()) == 3536
+    assert numbers(previous["guam_saipan"], "pairs", "triggered", "diagnostic_segment") == (3375, 0, 907)
+    shared = [r for r in follow("temporal_overlap") if r["tree"] == "consensus" and r["scope"] == "locality"]
+    assert len(shared) == 4 and all(min(numbers(r, "early", "late")) == 1 for r in shared)
+    for r in follow("temporal_overlap"):
+        if r["scope"] != "panel":
+            continue
+        leaves = [b for b in follow("branch_periods") if b["tree"] == r["tree"]]
+        for p in ("early", "late"):
+            assert sum(int(b[p+"_top"]) for b in leaves) == int(r[p])
+        common = sum(min(float(b["early_mass"])/79, float(b["late_mass"])/223) for b in leaves)
+        assert abs(common - float(r["overlap"])) < 1e-6
+    print("Separate periods, matched pairs, temporal overlap and diagnostic exclusions verified.")
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run verify.py with assertions enabled")
@@ -192,6 +271,7 @@ def main():
         if value:
             assert numbers(r, "scored", "flags") == value
     assert not any(expected.values())
+    verify_periods()
     ET.parse(OUTPUT)
     assert OUTPUT.read_text(encoding="utf-8") == draw()
     print("Public inputs, rotations, consensus, controls, replay record and figure verified.")

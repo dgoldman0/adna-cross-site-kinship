@@ -1,0 +1,7 @@
+group	pairs	prior_segments	prior_ratio	new_ratio	prior_z	new_z	triggered	diagnostic_asymmetric	diagnostic_check_identity	diagnostic_genome	diagnostic_segment
+across_guam	45	44	0.8624431	0.998155	8.291846	0.248516	0	0	0	43	2
+across_local	75	69	0.8627559	0.99998	8.2280831	0.002629	0	0	0	68	7
+across_other	6	6	0.7589411	0.9669515	14.4073695	2.2672615	0	0	0	0	6
+guam_saipan	3375	3135	0.8611702	0.998768	8.3615554	0.171725	0	0	0	2468	907
+na_island	1	1	0.9243848	0.956805	4.6816151	4.418268	0	0	0	0	1
+other_late	34	32	0.7967853	0.9856545	11.8834971	1.0739185	0	0	0	4	30

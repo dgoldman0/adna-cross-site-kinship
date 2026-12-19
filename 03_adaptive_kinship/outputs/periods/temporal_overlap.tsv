@@ -1,0 +1,49 @@
+tree	scope	region	early	late	overlap	shared_top	early_in_shared	late_in_shared	singleton	distance_rank	tied
+consensus	panel	all	79	223	0.584791	4	79	154	NA	NA	NA
+consensus	omit_I24239	all	78	223	0.578325	3	78	103	NA	NA	NA
+consensus	country	Fiji	26	21	0.43903	2	26	21	NA	NA	NA
+consensus	country	Guam	1	75	0.413348	1	1	9	NA	NA	NA
+consensus	country	Indonesia	3	5	0.93597	2	3	4	NA	NA	NA
+consensus	country	Palau	14	1	0.947475	1	14	1	NA	NA	NA
+consensus	country	Papua New Guinea	1	35	0.936417	1	1	35	NA	NA	NA
+consensus	country	Vanuatu	1	19	0.987625	1	1	19	NA	NA	NA
+consensus	locality	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	1	71	0.411027	1	1	9	I24239.AG	6	1
+consensus	locality	Omedokel Cave (Omedokel Island)	2	1	0.958157	1	2	1	I41045_d.TW	2	1
+consensus	locality	Reber-Rakival (East New Britain, Nonga)	1	2	0.861077	1	1	2	WAT002.AG	1	1
+consensus	locality	Sigatoka	26	1	0.388585	1	10	1	SIG052.A0101.TF1.1	1	2
+rotation0	panel	all	79	223	0.432282	8	55	116	NA	NA	NA
+rotation0	omit_I24239	all	78	223	0.423823	7	54	59	NA	NA	NA
+rotation0	country	Fiji	26	21	0.265999	3	26	21	NA	NA	NA
+rotation0	country	Guam	1	75	0.389432	1	1	15	NA	NA	NA
+rotation0	country	Indonesia	3	5	0.878648	2	3	4	NA	NA	NA
+rotation0	country	Palau	14	1	0.899746	1	13	1	NA	NA	NA
+rotation0	country	Papua New Guinea	1	35	0.28324	0	0	0	NA	NA	NA
+rotation0	country	Vanuatu	1	19	0.46025	1	1	10	NA	NA	NA
+rotation0	locality	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	1	71	0.385819	1	1	14	I24239.AG	22	1
+rotation0	locality	Omedokel Cave (Omedokel Island)	2	1	0.914549	1	2	1	I41045_d.TW	1	1
+rotation0	locality	Reber-Rakival (East New Britain, Nonga)	1	2	0.08089	0	0	0	WAT002.AG	1	1
+rotation0	locality	Sigatoka	26	1	0.097713	1	2	1	SIG052.A0101.TF1.1	1	1
+rotation1	panel	all	79	223	0.44049	9	47	201	NA	NA	NA
+rotation1	omit_I24239	all	78	223	0.432002	9	46	201	NA	NA	NA
+rotation1	country	Fiji	26	21	0.246284	2	21	10	NA	NA	NA
+rotation1	country	Guam	1	75	0.360982	1	1	11	NA	NA	NA
+rotation1	country	Indonesia	3	5	0.720659	2	2	4	NA	NA	NA
+rotation1	country	Palau	14	1	0.922901	1	14	1	NA	NA	NA
+rotation1	country	Papua New Guinea	1	35	0.331482	0	0	0	NA	NA	NA
+rotation1	country	Vanuatu	1	19	0.754187	1	1	9	NA	NA	NA
+rotation1	locality	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	1	71	0.355431	1	1	10	I24239.AG	5	1
+rotation1	locality	Omedokel Cave (Omedokel Island)	2	1	0.895051	1	2	1	I41045_d.TW	2	1
+rotation1	locality	Reber-Rakival (East New Britain, Nonga)	1	2	0.43491	0	0	0	WAT002.AG	1	1
+rotation1	locality	Sigatoka	26	1	0.080392	0	0	0	SIG052.A0101.TF1.1	1	1
+rotation2	panel	all	79	223	0.464119	7	59	87	NA	NA	NA
+rotation2	omit_I24239	all	78	223	0.456371	7	58	87	NA	NA	NA
+rotation2	country	Fiji	26	21	0.245768	2	26	2	NA	NA	NA
+rotation2	country	Guam	1	75	0.459525	1	1	7	NA	NA	NA
+rotation2	country	Indonesia	3	5	0.900448	1	3	4	NA	NA	NA
+rotation2	country	Palau	14	1	0.856801	1	13	1	NA	NA	NA
+rotation2	country	Papua New Guinea	1	35	0.195702	0	0	0	NA	NA	NA
+rotation2	country	Vanuatu	1	19	0.686445	1	1	14	NA	NA	NA
+rotation2	locality	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	1	71	0.460123	1	1	7	I24239.AG	8	1
+rotation2	locality	Omedokel Cave (Omedokel Island)	2	1	0.88321	1	2	1	I41045_d.TW	2	1
+rotation2	locality	Reber-Rakival (East New Britain, Nonga)	1	2	0.17001	0	0	0	WAT002.AG	1	1
+rotation2	locality	Sigatoka	26	1	0.035243	0	0	0	SIG052.A0101.TF1.1	1	1

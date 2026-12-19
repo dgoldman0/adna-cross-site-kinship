@@ -41,6 +41,8 @@ With local copies of all six public files, one measured run took 12 seconds for 
 
 The replay strips roster fields except the two identifiers, role and damage restriction. It bypasses the moment caches, recomputes all fits and segment checks, and compares the bytes of each analysis table and the full pair file. The roster hash necessarily changes. The replay excludes the input manifest and any later comparison using study metadata. For a compact checkout, `python3 -B verify.py` uses only the standard library to check the saved panel summaries, public records, branch weights, threshold decisions, controls, replay record and figure. Run the unit tests separately to exercise the numerical routines on synthetic panels.
 
+The [period follow-up](PERIODS.md#reproduction) provides separate commands to reproduce the early and later fits, compare them using pooled marker frequencies, and inspect exclusions at each step. The replay above covers the three original adaptive panels.
+
 ## How a pair receives a score
 
 1. **Count differences.** Include at least twelve primary individuals. The marker call floor is one quarter of the panel rounded up, bounded below by eight and above by 50. Require heterozygosity of at least 0.02. Exclude chromosome 6 positions 25–35 million and chromosome 8 positions 7–13 million, inclusive. For allele dosages divided by two, the expected mismatch of the observed calls is `x + y − 2xy`. Sum across jointly observed markers. The unadjusted expectation sums `2p(1 − p)` from the primary sample. Repeat for transversions alone. That subset reduces sensitivity to transition-specific errors and overlaps the full set.
