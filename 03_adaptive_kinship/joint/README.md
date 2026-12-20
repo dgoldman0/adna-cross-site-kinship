@@ -38,6 +38,14 @@ python3 -B -m joint "$PANEL" --builder "$BUILDER" --evidence "$EVIDENCE" \
 
 The command hides the outer network link, checks the identities and reports the two arms, possible histories, marker counts and fit of each model. In `assessment.tsv`, compare the unrestricted winners with those possible under the recorded roles and birth ranges. A marker disagreement remains visible even if only one history fits the roles. The direct and joint views explicitly use outer observations. The masked view assigns each site to one arm only. A score tie describes histories the observations fail to separate. All results require review.
 
+## What the middle person can resolve
+
+Hiding the recorded A–C relationship tests whether the search can find B. The joint fit can still compare A and C at every position where both have a call. To test what the two relationships with B contribute on their own, use the masked view (`arms` in the tables). Check that `ac` is zero. Each retained site then contributes either A–B or B–C observations.
+
+In that view the model gave equal scores to two histories. In one, A was an ancestor of B and B an ancestor of C. In the other, A and C were ancestors of B through different parents. The tie held in all 832 simulated trios on [the Guam marker map](../../08_joint_pedigrees/outputs/recovery.tsv) and again in all 832 on [the Mödling map](../../08_joint_pedigrees/moedling/outputs/recovery.tsv). It concerns the tested single-allele model and mask. A weak direct comparison can still contain information that the mask removes.
+
+Report the tie even when the search ranks B first. If dates or recorded parental roles resolve the direction, state which constraint did so. A route alone establishes neither direct kinship between A and C nor transmission of the same chromosome copy.
+
 ## Model
 
 For each autosome the [forward calculation](forward.cpp) sums over the two parental chromosome copies available at every informative transmission. At a genetic distance of d centimorgans the chance of switching copies is (1 − exp(−2d/100))/2. Transmissions reset between chromosomes. The [observation calculation](model.py) averages the eight possible choices of a sampled copy for each trio. These reduce to five possible partitions of the three sampled alleles by founder identity. For each partition it integrates a common allele frequency against the local beta posterior, allows a 0.5% symmetric error and marginalizes missing calls. Each marker enters once. A separate simulator transmits explicit chromosomes using Poisson crossover positions.

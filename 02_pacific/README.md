@@ -8,6 +8,14 @@ The [pooled follow-up](POOLED.md) tested both periods under a shared calibration
 
 **Neither period produced a pair with strong segment evidence at sites at least 10 km apart.** The screen flagged six later pairs. The three with the strongest evidence connect two nearby burial locations in Pohnpei. The remaining three cleared the genome-wide screen, but the same scores were common across their populations. These data support no new close-kin assignment.
 
+## Population structure and family evidence
+
+The [pooled calibration](POOLED.md) flagged every one of the 3,375 later Guam–Saipan pairs. Once the [adaptive screen](adaptive/PERIODS.md) accounted for sharing common in the sampled groups, it flagged none of those pairs. Across the pooled Pacific panel it still flagged all 41 testable first- and second-degree archive pairs, but only 41 of 76 in the archive's more distant `2.5d` category. Even when a segment recurred, there were often too few comparable families to judge how unusual it was. Only 38 of 108 known pairs with stable segments had the 19 comparisons needed to resolve a [top 5% rank](../03_adaptive_kinship/BACKGROUND.md).
+
+The [network search](network/README.md) found three within-island pairs that the adaptive screens had passed over. Each shared a stretch with a mutual relative at the same location in all three marker scans. The precise relationships remain open.
+
+In a separate [pedigree test](../08_joint_pedigrees/README.md#what-the-pedigree-calculation-adds) on Saipan, both marker sets favored the documented family of two full brothers and their mother. On Guam the two marker sets favored different family trees. Even after [matching marker availability](../08_joint_pedigrees/moedling/README.md#testing-the-family-structure), the full-marker fit recovered the recorded three-generation structure in Austria and favored siblings on Guam. The contribution of founder history remains unresolved.
+
 ## What the screen could test
 
 The [registered design](DESIGN.md) assigns each person by mean year. The two periods have separate marker sets, allele frequencies, reference distributions and candidate lists. The closest means across periods differ by 592 years. No comparison crosses that gap. The screen imposes no further date restriction within a period.
