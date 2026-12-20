@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """
-Generate four publication-grade vector PDF figures directly from tracked TSVs:
+Generate five publication-grade vector PDF figures directly from tracked TSVs:
   - paper/figures/fig1_adaptive_screening_and_attrition.pdf
   - paper/figures/fig2_calendar_graphs_and_family_ranking.pdf
   - paper/figures/fig3_modern_placement_and_diploid_loci.pdf
   - paper/figures/fig4_trio_identifiability_and_copy_resolution.pdf
+  - paper/figures/fig5_forensic_qc_and_npu_acceleration.pdf
 """
 from __future__ import annotations
 
@@ -489,6 +490,179 @@ def make_fig4() -> None:
     plt.close(fig)
 
 
+def make_fig5(jg_root: Path) -> None:
+    atlas = read_tsv(jg_root / "medieval_jewish_kinship/outputs/stage2_atlas_ac_gt_bias_audit.tsv")
+    cal_t = read_tsv(REPO_ROOT / "06_kinship_benchmark/outputs/calibration_times.tsv")
+    plk_t = read_tsv(REPO_ROOT / "06_kinship_benchmark/outputs/plink_times.tsv")
+    cnt_s = read_tsv(jg_root / "acceleration/04_reuse/outputs/count_summary.tsv")
+    rep_s = read_tsv(jg_root / "acceleration/04_reuse/outputs/summary.tsv")
+
+    fig, axes = plt.subplots(
+        2, 2, figsize=(12.4, 7.7),
+        gridspec_kw={"wspace": 0.50, "hspace": 0.36},
+    )
+    axA, axB = axes[0, 0], axes[0, 1]
+    axC, axD = axes[1, 0], axes[1, 1]
+
+    # Panel A: AADR v66.p1 ATLAS G/C-over-A/T transversion skew
+    grp_style = {
+        "Norwich_ATLAS": ("#dc2626", "D", 46, "Norwich ATLAS .SG"),
+        "Belgium_SG_Hit": ("#d97706", "s", 42, "Belgium ATLAS .SG"),
+        "Erfurt_SG_Ctrl": ("#1d4ed8", "o", 34, "Erfurt .SG / capture"),
+        "Erfurt_Cap_Ctrl": ("#1d4ed8", "o", 34, None),
+        "Tarrega_Focal": ("#0f766e", "^", 38, "T\u00e0rrega & Roman .SG controls"),
+        "Historical_Ctrl": ("#0f766e", "^", 38, None),
+    }
+    seen_lbl = set()
+    for r in atlas:
+        g = r["panel"]
+        col, mk, sz, lbl = grp_style[g]
+        use_lbl = lbl if (lbl and lbl not in seen_lbl) else None
+        if use_lbl:
+            seen_lbl.add(use_lbl)
+        axA.scatter(float(r["P_C_at_AC"]) * 100, float(r["P_G_at_GT"]) * 100,
+                    c=col, marker=mk, s=sz, edgecolors="white", lw=0.6, label=use_lbl, zorder=4)
+
+    axA.axvline(50.0, color="#64748b", ls=":", lw=0.8)
+    axA.axhline(50.0, color="#64748b", ls=":", lw=0.8)
+    axA.plot([46, 72], [46, 72], color="#cbd5e1", ls="--", lw=0.9, zorder=1)
+    axA.axvline(54.5, color="#b91c1c", ls="--", lw=0.8, alpha=0.65)
+    axA.axhline(54.5, color="#b91c1c", ls="--", lw=0.8, alpha=0.65)
+
+    ann_a = {
+        "SB676.SG": (68.2, 69.67, (61.5, 70.3), "#991b1b"),
+        "SB605.SG": (63.7, 63.84, (64.4, 61.5), "#991b1b"),
+        "SB604.SG": (60.09, 60.55, (61.3, 58.0), "#991b1b"),
+        "SB696.SG": (57.9, 64.02, (51.0, 65.8), "#991b1b"),
+        "ST2814.SG": (57.12, 55.73, (59.2, 54.4), "#92400e"),
+    }
+    for gid, (px, py, (tx, ty), col) in ann_a.items():
+        axA.annotate(
+            gid, xy=(px, py), xytext=(tx, ty), fontsize=6.8, color=col, fontweight="bold",
+            arrowprops=dict(arrowstyle="-", color=col, lw=0.65, alpha=0.8),
+            bbox=dict(boxstyle="round,pad=0.14", fc="white", ec="none", alpha=0.85), zorder=6,
+        )
+    axA.text(46.6, 51.8, "Unbiased libraries\n(48.6\u201351.7%)", fontsize=6.7, color="#1e3a8a")
+    axA.set_xlabel("C allele share at mid-AF A/C transversions (%)")
+    axA.set_ylabel("G allele share at mid-AF G/T transversions (%)")
+    axA.set_xlim(46, 72)
+    axA.set_ylim(46, 72.5)
+    axA.grid(ls=":", alpha=0.35)
+    axA.legend(frameon=False, loc="lower right", fontsize=6.9)
+    axA.set_title("A. AADR v66.p1 ATLAS G/C-over-A/T transversion skew", loc="left", fontweight="bold", pad=8)
+
+    # Panel B: 256-person runtime and memory scaling (Study 6)
+    c256 = {r["stage"]: r for r in cal_t if r["people"] == "256"}
+    p256 = {r["stage"]: r for r in plk_t if r["people"] == "256"}
+    read_wall = float(c256["convert"]["wall_s"]) + float(c256["read"]["wall_s"])
+    read_gib = float(c256["read"]["peak_group_bytes"]) / (1024**3)
+    plink_seg_wall = (
+        float(p256["plink_convert"]["wall_s"])
+        + float(p256["plink_distance"]["wall_s"])
+        + float(p256["plink_top_stable"]["wall_s"])
+    )
+    plink_seg_gib = max(
+        float(p256[k]["peak_group_bytes"]) for k in ("plink_convert", "plink_distance", "plink_top_stable")
+    ) / (1024**3)
+    adap_top25_wall = float(p256["adaptive_top_stable"]["wall_s"])
+    adap_top25_gib = float(p256["adaptive_top_stable"]["peak_group_bytes"]) / (1024**3)
+
+    rows_b = [
+        ("Adaptive genome-wide flag", float(c256["native"]["wall_s"]), float(c256["native"]["peak_group_bytes"]) / (1024**3), "#1d4ed8"),
+        ("Adaptive top-25 + segments (20/25)", adap_top25_wall, adap_top25_gib, "#2563eb"),
+        ("PLINK top-25 + conversion (12/25)", plink_seg_wall, plink_seg_gib, "#64748b"),
+        ("Adaptive wider routing (1,385 pairs)", float(c256["wide"]["wall_s"]), float(c256["wide"]["peak_group_bytes"]) / (1024**3), "#0f766e"),
+        ("Adaptive exhaustive scan (30,406 pairs)", float(c256["sweep"]["wall_s"]), float(c256["sweep"]["peak_group_bytes"]) / (1024**3), "#d97706"),
+        ("READv2 v2.01 (with conversion)", read_wall, read_gib, "#dc2626"),
+    ]
+    yb = np.arange(len(rows_b))[::-1]
+    axB.barh(yb, [r[1] for r in rows_b], height=0.58, color=[r[3] for r in rows_b], edgecolor="white", lw=0.6)
+    axB.set_xscale("log")
+    for yi, (_, ws, gib, col) in zip(yb, rows_b):
+        axB.text(ws * 1.15, yi, f"{ws:.1f} s ({gib:.2f} GiB)", va="center", ha="left",
+                 fontsize=7.0, color="#0f172a", fontweight="bold" if ws > 200 or ws < 8 else "normal")
+    axB.set_yticks(yb)
+    axB.set_yticklabels([r[0] for r in rows_b], fontsize=7.3)
+    axB.set_xlabel("Elapsed wall time on 256-person panel (seconds, log scale)")
+    axB.set_xlim(1.0, 5500)
+    axB.grid(axis="x", ls=":", alpha=0.45)
+    axB.set_axisbelow(True)
+    axB.set_title("B. Screening runtime and peak memory (32,640 pairs)", loc="left", fontweight="bold", pad=8)
+
+    # Panel C: Non-LLM exact INT8->INT32 matrix counting (CPU vs Radeon vs NPU)
+    def get_ms(pairs, method):
+        return float(next(r for r in cnt_s if r["run"] == "fixed" and r["pairs"] == str(pairs) and r["method"] == method)["median_ms"])
+
+    pair_sizes = [128000, 512000]
+    cpu_ms = [get_ms(p, "cpu_fixed") for p in pair_sizes]
+    gpu_ms = [get_ms(p, "gpu_fixed") for p in pair_sizes]
+    npu_ms = [get_ms(p, "npu_fixed") for p in pair_sizes]
+
+    xc = np.arange(len(pair_sizes))
+    wc = 0.24
+    axC.bar(xc - wc, cpu_ms, width=wc, color="#94a3b8", edgecolor="white", lw=0.6, label="Single CPU worker (fixed ref)")
+    axC.bar(xc, gpu_ms, width=wc, color="#1d4ed8", edgecolor="white", lw=0.6, label="AMD Radeon 8060S GPU (hipBLAS)")
+    axC.bar(xc + wc, npu_ms, width=wc, color="#0f766e", edgecolor="white", lw=0.6, label="AMD RyzenAI-npu5 NPU (INT8\u2192INT32)")
+
+    for i in range(len(pair_sizes)):
+        axC.text(xc[i] - wc, cpu_ms[i] + 2.5, f"{cpu_ms[i]:.1f}\nms", ha="center", va="bottom", fontsize=6.8, color="#334155")
+        axC.text(xc[i], gpu_ms[i] + 2.5, f"{gpu_ms[i]:.2f} ms\n({cpu_ms[i]/gpu_ms[i]:.1f}\u00d7)", ha="center", va="bottom", fontsize=6.8, color="#1e3a8a", fontweight="bold")
+        axC.text(xc[i] + wc, npu_ms[i] + 2.5, f"{npu_ms[i]:.2f} ms\n({cpu_ms[i]/npu_ms[i]:.1f}\u00d7)", ha="center", va="bottom", fontsize=6.8, color="#0f766e", fontweight="bold")
+
+    axC.text(
+        0.03, 0.96,
+        "All-chromosome NPU audit (22 autosomes \u00d7 2 panels):\n"
+        "  130,658,000 pair-by-panel checks: 0 discrepancies vs. CPU",
+        transform=axC.transAxes, va="top", ha="left", fontsize=6.9, color="#1e293b",
+        bbox=dict(boxstyle="round,pad=0.32", fc="#f0fdfa", ec="#99f6e4", lw=0.7),
+    )
+    axC.set_xticks(xc)
+    axC.set_xticklabels(["128,000 pairs\n(256 \u00d7 500, chr 22)", "512,000 pairs\n(1,024 \u00d7 500, chr 22)"])
+    axC.set_ylabel("Six-run median elapsed time (ms)")
+    axC.set_ylim(0, 178)
+    axC.grid(axis="y", ls=":", alpha=0.45)
+    axC.set_axisbelow(True)
+    axC.legend(frameon=False, loc="upper left", bbox_to_anchor=(0.01, 0.78), fontsize=6.9)
+    axC.set_title("C. Exact integer genotype counting on CPU, GPU, and NPU", loc="left", fontweight="bold", pad=8)
+
+    # Panel D: Full 22-chromosome medieval replay breakdown (CPU, NPU, Radeon, Compact Cache)
+    by_m = {r["method"]: r for r in rep_s}
+    rows_d = [
+        ("CPU control (loaded host)", by_m["cpu_busy"]),
+        ("CPU + RyzenAI NPU (\u221225.1%)", by_m["npu"]),
+        ("CPU + Radeon 8060S (\u221232.7%)", by_m["radeon"]),
+        ("Compact cache +78 pairs (17.1\u00d7)", by_m["compact"]),
+        ("Compact cache repeat (23.0\u00d7)", by_m["compact_repeat"]),
+    ]
+    yd = np.arange(len(rows_d))[::-1]
+    cal_v = [float(r[1]["calibration_s"]) for r in rows_d]
+    pair_v = [float(r[1]["pairs_s"]) for r in rows_d]
+    rem_v = [float(r[1]["remaining_s"]) for r in rows_d]
+    tot_v = [float(r[1]["elapsed_s"]) for r in rows_d]
+
+    axD.barh(yd, cal_v, height=0.56, color="#0f766e", edgecolor="white", lw=0.5, label="22-chromosome calibration")
+    axD.barh(yd, pair_v, left=cal_v, height=0.56, color="#1d4ed8", edgecolor="white", lw=0.5, label="Window pair scoring")
+    axD.barh(yd, rem_v, left=[a + b for a, b in zip(cal_v, pair_v)], height=0.56, color="#94a3b8", edgecolor="white", lw=0.5, label="Audits & table output")
+
+    for yi, tv, cv in zip(yd, tot_v, cal_v):
+        extra = f" (cal {cv:.1f} s)" if cv > 1.0 else " (33/33 tables)"
+        axD.text(tv + 1.8, yi, f"{tv:.1f} s{extra}", va="center", ha="left",
+                 fontsize=7.0, color="#0f172a", fontweight="bold" if tv < 90 else "normal")
+
+    axD.set_yticks(yd)
+    axD.set_yticklabels([r[0] for r in rows_d], fontsize=7.4)
+    axD.set_xlabel("Complete 22-chromosome replay elapsed time (seconds)")
+    axD.set_xlim(0, 162)
+    axD.grid(axis="x", ls=":", alpha=0.45)
+    axD.set_axisbelow(True)
+    axD.legend(frameon=False, loc="lower right", fontsize=6.9)
+    axD.set_title("D. End-to-end replay: NPU, GPU, and incremental cache", loc="left", fontweight="bold", pad=8)
+
+    fig.subplots_adjust(left=0.07, right=0.98, top=0.94, bottom=0.08)
+    fig.savefig(FIG_DIR / "fig5_forensic_qc_and_npu_acceleration.pdf", bbox_inches="tight")
+    plt.close(fig)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -504,7 +678,8 @@ def main() -> None:
     make_fig2()
     make_fig3(args.jewish_genetics)
     make_fig4()
-    print(f"Wrote 4 vector PDF figures to {FIG_DIR}")
+    make_fig5(args.jewish_genetics)
+    print(f"Wrote 5 vector PDF figures to {FIG_DIR}")
 
 
 if __name__ == "__main__":
