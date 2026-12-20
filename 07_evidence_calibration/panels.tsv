@@ -1,0 +1,13 @@
+partition	scenario	pedigree	depth	replicate_first	replicate_last	eur_families	afr_families	eur_singletons	afr_singletons	low_depth_people
+pilot	balanced	family	mixed	0	0	4	4	24	24	28
+pilot	balanced	family	uniform	0	0	4	4	24	24	0
+training	balanced	family	mixed	1	100	4	4	24	24	28
+cutoff	balanced	family	mixed	1	199	4	4	24	24	28
+cutoff	balanced	unrelated	mixed	1	199	0	0	56	56	28
+evaluation	balanced	family	mixed	1	200	4	4	24	24	28
+evaluation	balanced	unrelated	mixed	1	200	0	0	56	56	28
+evaluation	balanced	family	uniform	1	20	4	4	24	24	0
+evaluation	single	family	mixed	1	20	8	0	48	0	28
+evaluation	single	family	uniform	1	20	8	0	48	0	0
+evaluation	minority	family	mixed	1	20	7	1	42	6	28
+evaluation	minority	family	uniform	1	20	7	1	42	6	0
