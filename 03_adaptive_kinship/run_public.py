@@ -5,6 +5,7 @@ import tempfile
 
 from adaptive import PILOT_FILE, run
 from benchmark import OUT, STUDIES, evaluate, roster_path
+from study_paths import panel_dir
 from panels import ROOT, digest, load_panel, read, write
 
 
@@ -19,7 +20,7 @@ def replay(study, archive, snp, pilot, work):
         pairs = tmp / "pairs.tsv"
         run(panel, tmp / "out", None, pilot, pairs)
         checked = []
-        for path in sorted((OUT / study).glob("*.tsv")):
+        for path in sorted((panel_dir(study)).glob("*.tsv")):
             if path.name != "sources.tsv":
                 if digest(path) != digest(tmp / "out" / path.name):
                     raise ValueError(f"{study} changed after redaction in {path.name}")
@@ -43,7 +44,7 @@ def main(snp, pilot, check):
             checks.append(replay(study, archive[study], snp, pilot, work))
             continue
         panel = load_panel(roster_path(study), archive[study], snp)
-        run(panel, OUT / study, work / f"{study}.moments.npz", pilot, work / f"{study}.tsv")
+        run(panel, panel_dir(study), work / f"{study}.moments.npz", pilot, work / f"{study}.tsv")
         del panel
     if check:
         write(OUT / "replay.tsv", checks)

@@ -15,7 +15,8 @@ from adaptive import (PILOT_FILE, PILOT_HASH, apply_quality, cross_fit, profile,
 from benchmark import OUT, key
 from location import DEST as LOCATION, MINIMUM, audit, coincident
 from panels import ROOT, digest, load_panel, moments, read, write
-from regional import REGIONS, STUDIES, compiler, regional_fit
+from regional import STUDIES, compiler, regional_fit
+from study_paths import regional_dir
 from regional_segments import engine, frozen_context
 from stability_rules import ARMS, DRAWS, MAJORITY, WIDTH, encode, frequencies, outcomes
 
@@ -220,7 +221,7 @@ def benchmark(name, args):
     panel, result, data = frozen_context(name, args.snp)
     baseline = {key(r): r for r in read(LOCATION/"positives.tsv") if r["study"] == name
                 and r["variant"] == "plain_regional" and r["joint"] == "1"}
-    frozen = {key(r): r for r in read(REGIONS/name/"checks.tsv")}
+    frozen = {key(r): r for r in read(regional_dir(name)/"checks.tsv")}
     ids = [r["genetic_id"] for r in panel.rows]
     lookup = {label: k for k, label in enumerate(ids)}
     selected = []

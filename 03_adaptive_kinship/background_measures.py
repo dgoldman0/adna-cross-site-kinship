@@ -11,7 +11,8 @@ import numpy as np
 
 from adaptive import PILOT_FILE, PILOT_HASH
 from panels import ROOT, digest, read, write
-from regional import STUDIES, REGIONS
+from regional import STUDIES
+from study_paths import regional_dir
 from regional_segments import frozen_context
 from stability import inspect, worker_pool
 
@@ -105,7 +106,7 @@ def measure(name, panel, result, data, masks, pilot, workers, cache):
 
 def benchmark_data(name, args):
     p, result, data = frozen_context(name, args.snp)
-    checks = read(REGIONS/name/"checks.tsv")
+    checks = read(regional_dir(name)/"checks.tsv")
     masks = plan(p, data, checks)
     records = measure(name, p, result, data, masks, args.pilot, args.workers, args.cache)
     return p, result, data, masks, records, checks

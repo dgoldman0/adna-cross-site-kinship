@@ -83,11 +83,13 @@ For each focal person and prospective comparison person, sum the minima of their
 
 ### Optional read evidence and replay
 
-Supply `--counts counts.npz` to tabulate within-person and between-person mismatch in `reads.tsv`. This file is independent of ranking. The archive contains the scalar marker file hash `snp_sha256`, unique Unicode `genetic_id` values, aligned one-dimensional `chrom` and `bp` integer arrays of unique, sorted, one-based autosomal positions, `cm` in centimorgans and Boolean `tv` for transversions. Supply nonnegative integer read counts `a` and `b`, each shaped people by positions, in the marker file's allele order. Use the same autosomal masks and read filters as the [public read analysis](EPI_READS.md). The caller supplies the mapping and allele alignment. The program checks the marker file hash, array shapes and coordinate order. It uses the existing genotype likelihood model at depth six or higher with at least 20-fold support over the second genotype in both people. For joint positives it partitions sites by the original coincident intervals using inclusive positions rounded to 0.01 cM. A missing profile gives `read_sites=NA`. The program never imputes within-person variation from the single calls.
+Supply `--counts counts.npz` to tabulate within-person and between-person mismatch in `reads.tsv`. This file is independent of ranking. The archive contains the scalar marker file hash `snp_sha256`, unique Unicode `genetic_id` values, aligned one-dimensional `chrom` and `bp` integer arrays of unique, sorted, one-based autosomal positions, `cm` in centimorgans and Boolean `tv` for transversions. Supply nonnegative integer read counts `a` and `b`, each shaped people by positions, in the marker file's allele order. Use the same autosomal masks and read filters as the [public read analysis](../02_pacific/adaptive/EPI_READS.md). The caller supplies the mapping and allele alignment. The program checks the marker file hash, array shapes and coordinate order. It uses the existing genotype likelihood model at depth six or higher with at least 20-fold support over the second genotype in both people. For joint positives it partitions sites by the original coincident intervals using inclusive positions rounded to 0.01 cM. A missing profile gives `read_sites=NA`. The program never imputes within-person variation from the single calls.
 
 The `--cache` argument names a directory, defaulting to `work/background`. Measured blocks of up to 1,000 pairs carry checksums. Resume with the same command after interruption. To compare against existing tables without replacing them, add `--replay`. Supply a fresh cache directory to recompute all segment measurements. The registered benchmark still uses its frozen regional fits. A new public panel fits the regional model from the supplied inputs.
 
 ## Reproduce the three studies
+
+The toolkit contains the shared methods, the Viking and medieval results, and comparisons across studies. The [Pacific directory](../02_pacific/adaptive/README.md) contains the pooled and separate Pacific results, regional tables, read studies and figures. Run the following commands here. Each script resolves its inputs and outputs from its own location.
 
 Put the [six public files](outputs/inputs.tsv) together under their listed basenames. These comprise four files from [the Allen Ancient DNA Resource](https://doi.org/10.7910/DVN/FFIDCW) release v66.p1, [Feldman supplementary tables](https://ars.els-cdn.com/content/image/1-s2.0-S0092867426008767-mmc4.xlsx) and [the matching Poseidon archive](https://server.poseidon-adna.org/zip_file/2026_Feldman_Oceania?archive=community-archive&package_version=1.0.0). The previous studies' published rosters and compact comparison files are part of this checkout. The extractor verifies all six digests, checks the Pacific marker alignment against the earlier record and rebuilds the matrices under `work/`. The medieval cohort follows the [registered eligibility rules](DESIGN.md). Raw genotypes and complete pair lists stay outside version control.
 
@@ -98,7 +100,7 @@ map="$public/v66.p1_2M_compatibility.aadr.patch.PUB.snp"
 nice -n 15 python3 -B prepare_public.py "$public"
 nice -n 15 python3 -B run_public.py --snp "$map"
 nice -n 15 python3 -B run_public.py --snp "$map" --replay
-python3 -B figure.py
+python3 -B ../02_pacific/adaptive/figure.py
 python3 -B -m unittest -v
 python3 -B verify.py
 ```
@@ -107,7 +109,7 @@ With local copies of all six public files, one measured run took 12 seconds for 
 
 The replay strips roster fields except the two identifiers, role and damage restriction. It bypasses the moment caches, recomputes all fits and segment checks, and compares the bytes of each analysis table and the full pair file. The roster hash necessarily changes. The replay excludes the input manifest and any later comparison using study metadata. For a compact checkout, `python3 -B verify.py` uses only the standard library to check the saved panel summaries, public records, branch weights, threshold decisions, controls, replay record and figure. Run the unit tests separately to exercise the numerical routines on synthetic panels.
 
-The [period follow-up](PERIODS.md#reproduction) provides separate commands to reproduce the early and later fits, compare them using pooled marker frequencies, and inspect exclusions at each step. The replay above covers the three original adaptive panels.
+The [period follow-up](../02_pacific/adaptive/PERIODS.md#reproduction) provides separate commands to reproduce the early and later fits, compare them using pooled marker frequencies, and inspect exclusions at each step. The replay above covers the three original adaptive panels.
 
 The [regional comparison](REGIONAL.md#reproduction-and-records) reuses those three panels and the two independent period fits. It tests interval-specific expectations and the segment model's chromosome percentile adjustment separately. These experiments leave the default screen unchanged.
 

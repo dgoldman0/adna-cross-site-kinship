@@ -13,8 +13,9 @@ from background_peers import LIMIT, compile_peers, select
 from background_reads import FIELDS, describe, load_counts
 from benchmark import OUT, P, cross_site, geography, key, roster_path
 from panels import ROOT, digest, load_panel, moments, read, write
-from periods import PERIODS, cache as period_cache
-from regional import REGIONS, STUDIES, compiler, regional_fit
+from benchmark_panels import PERIODS, cache as period_cache
+from regional import STUDIES, compiler, regional_fit
+from study_paths import regional_dir
 from stability_rules import DRAWS, MAJORITY
 
 DEST = OUT/"background"
@@ -227,7 +228,7 @@ def analyze(name, args, counts, func, tables):
     tables["families"].extend(dict(study=name, genetic_id=person, family=int(f))
                               for person, f in zip(ids, family, strict=True))
     tables["inputs"].extend(dict(study=name, **r) for r in p.sources)
-    for path in ([REGIONS/name/"checks.tsv"] if args.benchmark else [args.exclude] if args.exclude else []):
+    for path in ([regional_dir(name)/"checks.tsv"] if args.benchmark else [args.exclude] if args.exclude else []):
         tables["inputs"].append(dict(study=name, input_id=path.name, size_bytes=path.stat().st_size,
                                      sha256=digest(path)))
     retained = np.full(len(sample), -1, dtype=np.int64)

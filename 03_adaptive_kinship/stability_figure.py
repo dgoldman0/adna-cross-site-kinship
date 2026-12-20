@@ -2,9 +2,8 @@
 from collections import Counter
 import csv
 from html import escape
-from pathlib import Path
+from study_paths import ROOT, result_path
 
-ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT/"figures/stability.svg"
 ROWS = (
     ("pooled", "known_2.5d", "Pacific, more distant relatives"),
@@ -19,7 +18,7 @@ ROWS = (
 
 
 def rows(name):
-    with (ROOT/"outputs"/(name+".tsv")).open(encoding="utf-8", newline="") as f:
+    with result_path(name+".tsv").open(encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f, delimiter="\t"))
 
 

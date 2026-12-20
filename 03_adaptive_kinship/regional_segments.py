@@ -13,7 +13,8 @@ from adaptive import (PILOT_FILE, chromosome_multiplier, pinned_model, profile,
                       segment_disposition, screen_mask)
 from benchmark import P, V, key, pair, references, roster_path
 from panels import digest, read, write
-from regional import STUDIES, REGIONS, SCRATCH, frozen_fit, load_study, previous
+from regional import STUDIES, SCRATCH, frozen_fit, load_study, previous
+from study_paths import regional_dir
 
 MODES = ("original", "regional", "plain", "plain_regional")
 FLAGS = ("segment", "genome")
@@ -222,8 +223,8 @@ def replay(name, snp, pilot, workers, audit=None):
 def evaluate(name, snp, pilot, workers):
     records, coordinates = replay(name, snp, pilot, workers)
     if name == "viking":
-        write(REGIONS/name/"coordinates.tsv", coordinates)
-        write(REGIONS/name/"intervals.tsv", compare_viking(coordinates))
+        write(regional_dir(name)/"coordinates.tsv", coordinates)
+        write(regional_dir(name)/"intervals.tsv", compare_viking(coordinates))
     # Keep the full coefficient matrices in work. Publish only compact results.
     write(SCRATCH/f"{name}_checks.tsv", [dict(index=k, **records[k]) for k in sorted(records)])
     print(name, "completed", len(records), flush=True)

@@ -9,13 +9,14 @@ import numpy as np
 
 from benchmark import P, cross_site, geography, key, pair, roster_path
 from panels import read, write
-from periods import PERIODS
+from benchmark_panels import PERIODS
 from regional import REGIONS, SCRATCH, STUDIES, previous
+from study_paths import regional_dir
 from regional_segments import MODES, FLAGS, control_groups
 
 
 def predict(name):
-    rows = read(REGIONS/name/"windows.tsv")
+    rows = read(regional_dir(name)/"windows.tsv")
     for mode in ("all", "tv"):
         subset = [r for r in rows if r["markers"] == mode]
         def total(k):
@@ -112,7 +113,7 @@ def compare(name):
                 c["new_identity"] += new == "check_identity"
                 c["new_asymmetric"] += new == "asymmetric"
     assert len(details) == len(rows)
-    write(REGIONS/name/"checks.tsv", details)
+    write(regional_dir(name)/"checks.tsv", details)
     baseline, = read(previous(name)/"summary.tsv")
     for keyname in ("scored", "triggers", "segment"):
         field = {"scored": "scored", "triggers": "old_triggers", "segment": "old_segments"}[keyname]

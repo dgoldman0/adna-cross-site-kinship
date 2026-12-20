@@ -4,6 +4,7 @@ import hashlib
 from pathlib import Path
 from statistics import fmean
 
+from study_paths import regional_dir
 from background_figure import OUTPUT, draw
 from verify_stability import decode
 
@@ -72,7 +73,7 @@ def verify_background(get):
         for f in files:
             del f["study"]
         assert files[:3] == get(f"regional/{study}/inputs")
-        assert files[3]["sha256"] == hash_file(ROOT/"outputs"/"regional"/study/"checks.tsv")
+        assert files[3]["sha256"] == hash_file(regional_dir(study)/"checks.tsv")
         source = {"pooled": "pacific", "early": "periods/early", "late": "periods/late"}.get(study, study)
         families[study] = components(get(source+"/memberships"))
         assert families[study] == {r["genetic_id"]: int(r["family"]) for r in read("families")

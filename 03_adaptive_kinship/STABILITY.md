@@ -4,7 +4,7 @@
 
 ## What counts as stable?
 
-The [previous location test](LOCATION.md) required the all-marker and transversion panels to support enough length in the same places. Its original marker selection starts at one end of each chromosome and keeps the first available marker at least 0.035 centimorgans (cM) beyond the last one. On Epi, [starting at the opposite end](EPI.md) moved the overlapping stretches to different chromosomes.
+The [previous location test](LOCATION.md) required the all-marker and transversion panels to support enough length in the same places. Its original marker selection starts at one end of each chromosome and keeps the first available marker at least 0.035 centimorgans (cM) beyond the last one. On Epi, [starting at the opposite end](../02_pacific/adaptive/EPI.md) moved the overlapping stretches to different chromosomes.
 
 We [registered a test](DESIGN.md#reproducibility-under-alternative-marker-selections) that gives each eligible pair 20 new selections. Each uses a fixed shuffle to prioritize markers and preserves the 0.035 cM spacing. The segment model reads the retained sites in chromosome order. The regional correction, multiplier of one, genotype and identity checks, likelihoods used for the decision, and thresholds follow the combined regional method. Each draw recomputes its own segment evidence.
 
@@ -39,7 +39,7 @@ Of 405 comparisons, 380 passed the joint-length rule somewhere in at least 11 se
 
 For I4096 and I4106 on Epi, the original separate-panel segment criteria passed in all 20 selections. Seven passed the joint-length test, and six supported the same 12 cM on chromosome 13. The comparison between I4096 and I4419 had zero joint-length passes. Neither pair had cleared the initial screen.
 
-The [Viking comparison of VK20 and wes056](../01_viking_age_pilot/README.md) illustrates the cost of treating instability as evidence against relatedness. It has independent inheritance evidence, yet only seven selections supported the same stretch. Conversely, the two Fiji comparisons classified as unrelated received 18 and 20 votes. The earlier [Epi read analysis](EPI_READS.md) also showed how a real deficit in mismatches can coexist with genetic conflicts along a proposed shared stretch.
+The [Viking comparison of VK20 and wes056](../01_viking_age_pilot/README.md) illustrates the cost of treating instability as evidence against relatedness. It has independent inheritance evidence, yet only seven selections supported the same stretch. Conversely, the two Fiji comparisons classified as unrelated received 18 and 20 votes. The earlier [Epi read analysis](../02_pacific/adaptive/EPI_READS.md) also showed how a real deficit in mismatches can coexist with genetic conflicts along a proposed shared stretch.
 
 ### How much depends on the number of markers?
 
@@ -66,7 +66,7 @@ For an unlabelled public panel, use [the single-command workflow](METHOD.md#auto
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 map=../02_pacific/work/v66.p1_2M_compatibility.aadr.patch.PUB.snp
 nice -n 15 python3 -B stability.py --benchmark --snp "$map" --workers 5 --replay
-nice -n 15 python3 -B replay_stability.py --snp "$map" --workers 8
+nice -n 15 python3 -B ../02_pacific/adaptive/replay_stability.py --snp "$map" --workers 8
 python3 -B stability_figure.py
 python3 -B -m unittest -q
 python3 -B verify.py

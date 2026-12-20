@@ -1,6 +1,6 @@
 # How much evidence survives when the segments have to coincide?
 
-Requiring both marker panels to support the same lengths removed four of six cross-period positives in the [regional experiment](REGIONAL.md). **Both survivors involve the earlier man from Burumbe.** The [Epi pair](EPI.md) had 67.01 centimorgans of coincident support. The other comparison, I4096 with I4419 from Banana Bay on Efate, had 55.94. Neither cleared the initial screen.
+Requiring both marker panels to support the same lengths removed four of six cross-period positives in the [regional experiment](REGIONAL.md). **Both survivors involve the earlier man from Burumbe.** The [Epi pair](../02_pacific/adaptive/EPI.md) had 67.01 centimorgans of coincident support. The other comparison, I4096 with I4419 from Banana Bay on Efate, had 55.94. Neither cleared the initial screen.
 
 ## How the rule works
 
@@ -44,20 +44,17 @@ All ten losses among known pooled Pacific relatives occurred in the more distant
 
 The [complete results](outputs/location/summary.tsv) also show the cost of applying this check to the released adaptive model with its original percentile multiplier. Direct pooled Guam–Saipan positives fell from 907 to 173. Among known relatives already flagged, the segment count fell from 90 to 89 in the pooled Pacific panel, 47 to 46 in the Viking Age panel and five to four in the medieval panel. All retained their genome-wide flags. The location rule alone leaves substantial population sharing in that model.
 
-## What remains unresolved on Epi?
-
-The [chromosome tests](outputs/location/epi.tsv) now fail when chromosome 9 or 13 is removed. The other chromosome supplies only 47.65 or 19.36 cM respectively. Removing both leaves zero shared length. Those two chromosomes alone still fail the original likelihood requirements, so other chromosomes contribute to the positive result on the whole genome.
-
-Using disjoint marker sets leaves 51.03 cM and passes. Reversing the direction of marker selection leaves 72.52 cM and passes on chromosomes 4 and 11, entirely outside the original intersections. The location check addresses agreement between panels at a fixed selection of markers. It does not establish that the same stretch recurs across selections. Keep it as a diagnostic while assessing that sensitivity. The current evidence offers no basis for using it alone to recover relatives missed by the initial screen.
+The [Epi chromosome checks](../02_pacific/adaptive/EPI.md#what-remains-unresolved-on-epi) show why agreement between marker panels can depend on the particular markers selected.
 
 ## Reproduction
 
-Use the [regional caches](REGIONAL.md#reproduction-and-records) and the [saved Epi analysis](EPI.md). The replay took 104 seconds with eight workers. The optional `location_disposition` function in [location.py](location.py) accepts the original segment model output, tract list and disposition. The existing screen retains its defaults. The [positive records](outputs/location/positives.tsv) include the intersection coordinates before the 12 cM minimum. In the summary, `direct` is unavailable for groups with incomplete diagnostic testing. The `screen` columns include every trigger.
+Use the [regional caches](REGIONAL.md#reproduction-and-records) and the [saved Epi analysis](../02_pacific/adaptive/EPI.md). The replay took 104 seconds with eight workers. The optional `location_disposition` function in [location.py](location.py) accepts the original segment model output, tract list and disposition. The existing screen retains its defaults. The [positive records](outputs/location/positives.tsv) include the intersection coordinates before the 12 cM minimum. In the summary, `direct` is unavailable for groups with incomplete diagnostic testing. The `screen` columns include every trigger.
 
 ```sh
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 map=../02_pacific/work/v66.p1_2M_compatibility.aadr.patch.PUB.snp
 nice -n 15 python3 -B location.py --snp "$map" --workers 8
+python3 -B ../02_pacific/adaptive/epi_location.py
 python3 -B -m unittest -q
 python3 -B verify.py
 ```

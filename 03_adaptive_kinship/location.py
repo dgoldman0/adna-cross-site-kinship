@@ -7,6 +7,7 @@ from adaptive import PILOT_FILE, segment_support
 from benchmark import OUT, key
 from panels import read, write
 from regional import REGIONS, STUDIES
+from study_paths import regional_dir
 from regional_segments import MODES, FLAGS, replay
 
 DEST = OUT / "location"
@@ -57,7 +58,7 @@ def location_disposition(h, tracts, disposition):
 
 def compare(name, snp, pilot, workers):
     records, _ = replay(name, snp, pilot, workers, audit=audit)
-    baseline = {key(r): r for r in read(REGIONS/name/"checks.tsv")}
+    baseline = {key(r): r for r in read(regional_dir(name)/"checks.tsv")}
     if len(records) != len(baseline):
         raise ValueError("Changed number of comparisons")
     positives = []
@@ -104,36 +105,12 @@ def compare(name, snp, pilot, workers):
     return positives, summary
 
 
-def epi():
-    tracts = read(OUT/"epi/tracts.tsv")
-    shared = {r["chrom"] for r in read(OUT/"epi/intersections.tsv")}
-    rows = []
-    for r in read(OUT/"epi/tests.tsv"):
-        test = r["test"]
-        source = "plain_regional" if test.startswith(("omit_", "only_")) else test
-        selected = [t for t in tracts if t["test"] == source]
-        if test in ("omit_shared", "only_shared"):
-            selected = [t for t in selected if (t["chrom"] in shared) == (test == "only_shared")]
-        elif test.startswith("omit_"):
-            selected = [t for t in selected if t["chrom"] != test[5:]]
-        parts = coincident(selected)
-        if sum(b-a for _, a, b in parts)/100 != float(r["overlap_cm"]):
-            raise ValueError(test)
-        item = audit({k: float(r[k]) for k in FIELDS}, selected, r["disposition"])
-        rows.append(dict(test=test, before=r["disposition"], total_cm=sum(
-            b-a for _, a, b in parts if b-a >= MINIMUM)/100, **{
-                f: "segment" if item and item[f] else r["disposition"] if not item else "genome"
-                for f in ("any_12", "joint")}))
-    return rows
-
-
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--snp", type=Path, required=True)
     cli.add_argument("--pilot", type=Path, default=PILOT_FILE)
     cli.add_argument("--workers", type=int, choices=range(1, 17), default=6)
     args = cli.parse_args()
-    cases = epi()
     positives, summaries = [], []
     for name in STUDIES:
         rows, stats = compare(name, args.snp, args.pilot, args.workers)
@@ -141,4 +118,3 @@ if __name__ == "__main__":
         summaries.extend(stats)
     write(DEST/"summary.tsv", summaries)
     write(DEST/"positives.tsv", positives)
-    write(DEST/"epi.tsv", cases)

@@ -54,26 +54,16 @@ The [group totals](outputs/background/summary.tsv) distinguish comparisons force
 
 For the benchmark we withheld the exact known relationships and prior Viking positives from the comparison pool. We also repeated the calculation with inferred family exclusions alone. That removed the need for external relationship labels. The pooled count of stable, exceptional pairs changed from 48 to 44, including a change from 37 to 35 among known pairs. Both calculations recovered the same four missed known pairs. The unlabelled run added seven other local pairs of undetermined status. The other four panels had unchanged automatic counts.
 
-## Variation within each person
-
-The five screening matrices record one allele per observed site. The [pair table](outputs/background/pairs.tsv) gives differences between people and the corresponding background mean for each marker panel. Direct estimates of variation within people require additional observations. We had [public alignment data](outputs/epi_reads/inputs.tsv) for the Epi pair, I4096 and I4106. The ranking uses the archive calls alone. The read counts supply a separate check.
-
-| Positions with confident genotypes in both men | Sites | Between men | Within I4096 | Within I4106 | Between minus average within |
-|---|---:|---:|---:|---:|---:|
-| Autosomes | 380,303 | 12.87% | 6.87% | 6.68% | 6.10% |
-| Original two stretches | 5,834 | 10.96% | 6.11% | 5.46% | 5.17% |
-| Remaining positions | 374,469 | 12.90% | 6.88% | 6.70% | 6.11% |
-
-The [read table](outputs/background/reads.tsv) gives mismatch probabilities on the same sites, including transversion results. Between people, draw one read independently from each. Within a person, draw two different reads without replacement. The original stretches show less variation by both measures. These raw averages use every qualifying position. The [earlier read analysis](EPI_READS.md) compared matched positions and found repeated high-depth conflicts with an intact shared copy. Here the Epi pair had four matched comparisons, 11.60 cM of average recurrent length and six votes. The automatic procedure cannot assign a reliable background rank to this pair.
+The [Epi read comparison](../02_pacific/adaptive/EPI_READS.md#variation-within-each-person) estimates variation within and between the two people at the same positions. The benchmark ranks use the single-allele archive calls alone.
 
 ## Reproduction
 
-Prepare the [regional fits](REGIONAL.md#reproduction-and-records), [stability tables](STABILITY.md#reproduce-the-experiment) and [two public alignments](EPI_READS.md#reproduction) first. Use the [new-panel command](METHOD.md#learning-the-background-of-segment-sharing) for an unlabelled panel. From this directory, the following commands reproduce the benchmark including the separate read measurements. Use a fresh measurement cache to repeat every segment calculation.
+Prepare the [regional fits](REGIONAL.md#reproduction-and-records), [stability tables](STABILITY.md#reproduce-the-experiment) and [two public alignments](../02_pacific/adaptive/EPI_READS.md#reproduction) first. Use the [new-panel command](METHOD.md#learning-the-background-of-segment-sharing) for an unlabelled panel. From this directory, the following commands reproduce the benchmark including the separate read measurements. Use a fresh measurement cache to repeat every segment calculation.
 
 ```sh
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 map=../02_pacific/work/v66.p1_2M_compatibility.aadr.patch.PUB.snp
-nice -n 15 python3 -B background_reads.py --snp "$map" --out work/background/epi.npz
+nice -n 15 python3 -B ../02_pacific/adaptive/epi_background.py --snp "$map" --out work/background/epi.npz
 nice -n 15 python3 -B background.py --benchmark --snp "$map" --workers 11 \
     --counts work/background/epi.npz --cache work/background/independent --replay
 nice -n 15 python3 -B replay_background.py --study pooled --snp "$map" \

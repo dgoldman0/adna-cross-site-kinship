@@ -9,10 +9,10 @@ import re
 
 from panels import ROOT, PACIFIC, VIKING, read, write, digest
 from adaptive import REASONS
+from study_paths import OUT, panel_dir
 
 P = PACIFIC / "outputs"
 V = VIKING / "outputs"
-OUT = ROOT / "outputs"
 STUDIES = ("pacific", "medieval", "viking")
 
 
@@ -90,7 +90,7 @@ def cross_site(a, b):
 def compare(study, path):
     roster = roster_path(study)
     people = {r["genetic_id"]: r for r in read(roster) if r["role"] == "PRIMARY"}
-    folder = OUT / study
+    folder = panel_dir(study)
     if digest(roster) != read(folder / "sources.tsv")[0]["sha256"]:
         raise ValueError("Roster changed since scoring")
     groups, previous = references(study, people)
@@ -177,7 +177,7 @@ def evaluate(work):
         identities.extend(review)
         people = {r["genetic_id"]: r for r in read(roster_path(study))}
         mass = Counter()
-        for r in read(OUT / study / "consensus_memberships.tsv"):
+        for r in read(panel_dir(study) / "consensus_memberships.tsv"):
             person = people[r["genetic_id"]]
             area = person["country"]
             if study == "pacific" and area == "USA":

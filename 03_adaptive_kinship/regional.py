@@ -11,8 +11,9 @@ from scipy.spatial.distance import cdist
 
 from adaptive import apply_quality, cross_fit, passes, screen_mask
 from benchmark import OUT
+from study_paths import regional_dir, panel_dir
 from panels import ROOT, digest, moments, read, write
-from periods import PERIODS, REPORT, cache, original, separate
+from benchmark_panels import PERIODS, REPORT, cache, original, separate
 
 REGIONS = OUT / "regional"
 SCRATCH = ROOT / "work/regional"
@@ -51,7 +52,7 @@ def load_study(name, snp):
 def previous(name):
     if name in PERIODS:
         return REPORT/name
-    return OUT/("pacific" if name == "pooled" else name)
+    return panel_dir("pacific" if name == "pooled" else name)
 
 
 def read_sources(name):
@@ -216,7 +217,7 @@ def fit(name, snp, func):
     observed = {(ids[i], ids[j]) for i, j in zip(data["i"][data["original"]], data["j"][data["original"]])}
     if saved != observed:
         raise ValueError("Previous screen not reproduced")
-    folder = REGIONS/name
+    folder = regional_dir(name)
     write(folder/"windows.tsv", rows)
     write(folder/"inputs.tsv", panel.sources)
     np.savez(SCRATCH/f"{name}.npz", **data, fingerprint=panel.fingerprint(),

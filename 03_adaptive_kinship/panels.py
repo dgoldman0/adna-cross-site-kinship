@@ -7,9 +7,8 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parent
-VIKING = ROOT.parent / "01_viking_age_pilot"
-PACIFIC = ROOT.parent / "02_pacific"
+from study_paths import ROOT, PACIFIC, VIKING
+
 # The archived pilot stores the ID vector as an object array. No other archive
 # is allowed to deserialize Python objects.
 PILOT_NPZ = "c4d24191c41cb7f6b2ede3645ef0b02827386262f603be3f1bba876a65c28612"
