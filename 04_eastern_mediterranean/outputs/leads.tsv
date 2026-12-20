@@ -1,0 +1,39 @@
+a	b	site_a	site_b	km	date_a	date_b	total8_cm	longest_cm	regional_fits	background_votes	review_a	review_b	status
+I26747.AG	I35081.TW	Jagodnjak-Krčevine	Cepinski-Martinci	22.50	671-774 calCE (1280±20 BP, PSUAMS-11913)	650-900 CE	44.5	34.5	none	none	none	none	single_allele_lead
+I26745.AG	I28390.AG	Jagodnjak-Krčevine	Nuštar	45.33	670-775 calCE (1275±20 BP, PSUAMS-12035)	771-947 calCE (1175±15 BP, PSUAMS-12038)	38.5	38.5	none	none	none	warning	single_allele_lead
+I15462.AG	I26897.AG	Trogir	Gardun	37.53	677-824 calCE (1256±17 BP, MAMS-38379)	597-652 calCE (1435±20 BP, PSUAMS-13178)	36.5	36.5	none	none	mt_unknown,damage_unknown,warning	warning	single_allele_lead
+R3544.SG	R3660.SG	Gardun	Ščitarjevo	244.70	549-600 calCE (1505±15 BP, UCIAMS-237563)	433-560 calCE (1565±15 BP, UCIAMS-237588)	30.5	30.5	none	none	mt_unknown,damage_unknown	mt_unknown,damage_unknown	single_allele_lead
+R3545.SG	R3663.SG	Gardun	Sipar	327.67	431-542 calCE (1585±15 BP, UCIAMS-235959)	686-876 calCE (1240±15 BP, UCIAMS-235913)	27.0	27.0	none	wide/coverage/0	mt_unknown,damage_unknown	mt_unknown,damage_unknown	single_allele_lead
+I28390.AG	R3545.SG	Nuštar	Gardun	256.13	771-947 calCE (1175±15 BP, PSUAMS-12038)	431-542 calCE (1585±15 BP, UCIAMS-235959)	24.0	24.0	none	none	warning	mt_unknown,damage_unknown	single_allele_lead
+I26749.AG	I34294.TW	Glina	Hvar-Radošević	242.88	774-885 calCE (1200±20 BP, PSUAMS-12037)	300-500 CE	21.0	21.0	none	none	none	none	single_allele_lead
+I18721.AG	I26745.AG	Bezdanjača Cave	Jagodnjak-Krčevine	263.29	1655-1950 calCE (200±20 BP, UGAMS-71484)	670-775 calCE (1275±20 BP, PSUAMS-12035)	19.5	19.5	none	none	none	none	single_allele_lead
+I26766.AG	R3685.SG	Sipar	Velić	332.45	600-800 CE	434-565 calCE (1560±15 BP, UCIAMS-237594)	19.0	19.0	none	none	warning	mt_unknown,damage_unknown	single_allele_lead
+I28397.AG	R2051.SG	Nuštar	Mirine-Fulfinum	336.80	700-900 CE	400-550 CE	18.0	18.0	none	none	none	mt_unknown,damage_unknown	single_allele_lead
+I18719.AG	I34294.TW	Bezdanjača Cave	Hvar-Radošević	203.92	1000-2000 CE	300-500 CE	15.0	15.0	none	none	mt_unknown	none	single_allele_lead
+I18719.AG	I26747.AG	Bezdanjača Cave	Jagodnjak-Krčevine	263.29	1000-2000 CE	671-774 calCE (1280±20 BP, PSUAMS-11913)	14.5	14.5	none	none	mt_unknown	none	single_allele_lead
+I26709.AG	I26765.AG	Trogir	Sipar	300.75	300-600 CE	600-800 CE	14.5	14.5	none	none	none	none	single_allele_lead
+I28388.AG.TW	R3662.SG	Nuštar	Sipar	416.96	600-800 CE	558-639 calCE (1485±15 BP, UCIAMS-235952)	14.5	14.5	none	none	none	mt_unknown,damage_unknown	single_allele_lead
+I26767.AG	I28398.AG	Sipar	Nuštar	416.96	601-654 calCE (1425±20 BP, PSUAMS-13177)	700-900 CE	13.0	13.0	none	none	warning	none	single_allele_lead
+I26766.AG	I28388.AG.TW	Sipar	Nuštar	416.96	600-800 CE	600-800 CE	12.0	12.0	none	none	warning	none	single_allele_lead
+I18719.AG	I33889.TW	Bezdanjača Cave	Hvar-Radošević	203.92	1000-2000 CE	300-500 CE	11.5	11.5	none	none	mt_unknown	none	single_allele_lead
+I26749.AG	I26765.AG	Glina	Sipar	202.43	774-885 calCE (1200±20 BP, PSUAMS-12037)	600-800 CE	11.5	11.5	none	none	none	none	single_allele_lead
+I28398.AG	R2053.SG	Nuštar	Mirine-Fulfinum	336.80	700-900 CE	402-533 calCE (1640±15 BP, UCIAMS-235960)	11.0	11.0	none	none	none	mt_unknown,damage_unknown	single_allele_lead
+I34296.TW	R3662.SG	Hvar-Radošević	Sipar	345.91	300-500 CE	558-639 calCE (1485±15 BP, UCIAMS-235952)	11.0	11.0	none	none	none	mt_unknown,damage_unknown	single_allele_lead
+I26767.AG	I28393.AG	Sipar	Nuštar	416.96	601-654 calCE (1425±20 BP, PSUAMS-13177)	700-900 CE	10.0	10.0	none	none	warning	none	single_allele_lead
+I28397.AG	I33889.TW	Nuštar	Hvar-Radošević	307.61	700-900 CE	300-500 CE	9.5	9.5	none	none	none	none	single_allele_lead
+I15743.AG	I26749.AG	Trogir	Glina	201.82	774-979 calCE (1141±17 BP, MAMS-38381)	774-885 calCE (1200±20 BP, PSUAMS-12037)	9.0	9.0	none	none	none	none	single_allele_lead
+I26895.AG	I33885.TW	Gardun	Hvar-Radošević	52.71	350-600 CE	300-500 CE	9.0	9.0	none	none	warning	warning	single_allele_lead
+I18721.AG	I33889.TW	Bezdanjača Cave	Hvar-Radošević	203.92	1655-1950 calCE (200±20 BP, UGAMS-71484)	300-500 CE	8.5	8.5	none	none	none	none	single_allele_lead
+I35010.TW	I35095.TW	Sveta-Ana	Sveta-Ana	0.00	1000-1250 CE	1000-1250 CE	135.5	55.0	late,wide,nile	none	none	none	pedigree_compared
+I26895.AG	I26897.AG	Gardun	Gardun	0.00	350-600 CE	597-652 calCE (1435±20 BP, PSUAMS-13178)	52.5	33.5	none	none	warning	warning	single_allele_lead
+I34980.TW	I35010.TW	Sveta-Ana	Sveta-Ana	0.00	1053-1216 calCE (890±15 BP, PSUAMS-14733)	1000-1250 CE	28.5	28.5	late	none	none	none	single_allele_lead
+R3662.SG	R3663.SG	Sipar	Sipar	0.00	558-639 calCE (1485±15 BP, UCIAMS-235952)	686-876 calCE (1240±15 BP, UCIAMS-235913)	24.0	24.0	none	none	mt_unknown,damage_unknown	mt_unknown,damage_unknown	single_allele_lead
+I28388.AG.TW	I28398.AG	Nuštar	Nuštar	0.00	600-800 CE	700-900 CE	18.5	18.5	none	none	none	none	single_allele_lead
+I33885.TW	I34297.TW	Hvar-Radošević	Hvar-Radošević	0.00	300-500 CE	300-500 CE	18.5	18.5	none	none	warning	warning	single_allele_lead
+I34980.TW	I35008.TW	Sveta-Ana	Sveta-Ana	0.00	1053-1216 calCE (890±15 BP, PSUAMS-14733)	1000-1250 CE	18.0	18.0	late	late/coverage/0,wide/matched/0,wide/coverage/0,nile/matched/0,nile/coverage/0	none	warning	single_allele_lead
+I28392.AG	I28397.AG	Nuštar	Nuštar	0.00	700-900 CE	700-900 CE	16.5	16.5	none	none	none	none	single_allele_lead
+I18719.AG	I18721.AG	Bezdanjača Cave	Bezdanjača Cave	0.00	1000-2000 CE	1655-1950 calCE (200±20 BP, UGAMS-71484)	10.5	10.5	late	none	mt_unknown	none	single_allele_lead
+I28390.AG	I28394.AG.TW	Nuštar	Nuštar	0.00	771-947 calCE (1175±15 BP, PSUAMS-12038)	700-900 CE	10.5	10.5	none	none	warning	none	single_allele_lead
+I33891.TW	I34296.TW	Hvar-Radošević	Hvar-Radošević	0.00	300-500 CE	300-500 CE	8.0	8.0	none	none	none	none	single_allele_lead
+I13833.AG.TW	I13837.AG	Barç	Barç	0.00	1450-1800 CE	1481-1635 calCE (340±15 BP, PSUAMS-8301)	NA	NA	late,wide,nile	nile/coverage/6	warning	none	discordant_votes
+syr005.SG	syr013.SG	Tell Qarassa North	Tell Qarassa North	NA	666-768 calCE (1294±18cal BP, Wk-46474)	665-766 calCE (1302±15cal BP, Wk-46475)	NA	NA	wide,nile	none	mt_unknown,damage_unknown,warning	mt_unknown,damage_unknown	regional_reads_only
