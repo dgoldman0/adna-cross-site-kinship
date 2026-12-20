@@ -50,3 +50,7 @@ The [Austrian replication of Study 8](08_joint_pedigrees/moedling/README.md) rec
 ## Data Policy & Reproducibility
 
 All analyses use public ancient DNA archives (`AADR v66.p1`, ENA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 digests in each study's `outputs/inputs.tsv` and ENA provenance manifests. Large genotype matrices and raw sequencing intermediates remain outside Git inside `work/`; every study ships a standalone `verify.py` regression suite.
+
+## License
+
+Code in this repository is licensed under the [MIT License](LICENSE). Derived tables, portable panels, figures, manuscripts, and documentation are licensed under [CC BY 4.0](LICENSE-DATA). Upstream public genomic archives cited in each study's provenance manifest remain governed by their original terms and citation requirements.
