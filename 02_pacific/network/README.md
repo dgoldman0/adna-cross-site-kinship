@@ -4,6 +4,8 @@
 
 [Open the offline network explorer](outputs/explorer.html) in a browser. It includes all 120 people, their recorded relatives, the suggested comparisons and the chromosome maps. Choose a person and a pair to examine the three DNA comparisons. The example buttons open the two earlier cases and the most informative family comparisons for the two people buried on different islands.
 
+The [three-person follow-up](../../08_joint_pedigrees/README.md) withholds one relationship on each island and compares competing family trees. It tests how much the middle person contributes when the two endpoints have little or no directly comparable DNA.
+
 ## How a recorded relationship helps
 
 If two people each share a stretch with a third person, the intersection gives a place to look in their own comparison. The search ranks pairs by the number of contacts with overlapping stretches, the longest overlap and then the number of shared contacts. Only after ranking does the search compare the proposed intervals with the direct measurement. At least 4 centimorgans (cM) and overlapping physical coordinates must remain across the three comparisons. Two relatives can match different chromosome copies in the same person. Even a three-way overlap leaves that ambiguity.

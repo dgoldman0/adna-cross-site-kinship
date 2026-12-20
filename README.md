@@ -33,6 +33,8 @@ The [Mariana Islands family network](02_pacific/network/README.md) uses all 7,14
 
 - [`07_evidence_calibration/`](07_evidence_calibration/README.md) — **When should a missing DNA segment count against kinship?** Requiring a stable segment would have retained 4 of 64 flagged first-degree Vienna pairs with fewer than 20,000 shared markers and all 140 with at least 100,000. The [planned study](07_evidence_calibration/DESIGN.md) will measure how many false leads the requirement prevents and whether the decision should depend on how much information the pair provides.
 
+- [Study 8. Relationships through a third person](08_joint_pedigrees/README.md) connects the network search with a [joint pedigree model](03_adaptive_kinship/joint/README.md). Both withheld family controls recovered the recorded intermediary. When neither endpoint was visible at the same marker as the other, all 832 simulated trios left descent tied with separate parental lines. Joint observations sometimes helped, with conflicting results on the Guam control. The network keeps the possible histories separate from measured segments.
+
 ## Data Policy & Reproducibility
 
 All analyses use public ancient DNA archives (`AADR v66.p1`, ENA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 digests in each study's `outputs/inputs.tsv` and ENA provenance manifests. Large genotype matrices and raw sequencing intermediates remain outside Git inside `work/`; every study ships a standalone `verify.py` regression suite.

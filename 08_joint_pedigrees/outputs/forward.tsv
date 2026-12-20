@@ -1,0 +1,5 @@
+control	rank	a	b	c	ab	bc	measured	known	next	left	right	chrom	start_bp	end_bp	start_cm	end_cm
+Guam	1	I24576.AG	I24517.AG	I24596.AG	measured	measured	2	2	compare_models	segments.tsv/I24517.AG/I24576.AG/all/5	segments.tsv/I24517.AG/I24596.AG/all/6	3	7533647	193136476	19.5	215.5
+Guam	2	I24576.AG	I24517.AG	I24614.AG	measured	measured	2	2	compare_models	segments.tsv/I24517.AG/I24576.AG/all/20	segments.tsv/I24517.AG/I24614.AG/all/8	11	19205425	80994883	32.5	90.0
+Guam	2	I24596.AG	I24517.AG	I24614.AG	measured	measured	2	2	compare_models	segments.tsv/I24517.AG/I24596.AG/all/20	segments.tsv/I24517.AG/I24614.AG/all/8	11	19205425	80994883	32.5	90.0
+Saipan	1	I24499.AG	I24297.AG	I24503.AG	measured	measured	2	2	compare_models	segments.tsv/I24297.AG/I24499.AG/all/7	segments.tsv/I24297.AG/I24503.AG/all/7	3	1059654	194292288	1.5	219.0

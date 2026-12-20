@@ -113,6 +113,10 @@ The [period follow-up](../02_pacific/adaptive/PERIODS.md#reproduction) provides 
 
 The [regional comparison](REGIONAL.md#reproduction-and-records) reuses those three panels and the two independent period fits. It tests interval-specific expectations and the segment model's chromosome percentile adjustment separately. These experiments leave the default screen unchanged.
 
+## From two comparisons to a family
+
+The optional [three-person calculation](joint/README.md) uses a proposed intermediary and the actual single-allele observations at all three people. It tests several pedigrees jointly, reports ties and separates a genome-wide lead from a measured chromosome interval. This follow-up leaves the pair scanner and its thresholds unchanged.
+
 ## How a pair receives a score
 
 1. **Count differences.** Include at least twelve primary individuals. The marker call floor is one quarter of the panel rounded up, bounded below by eight and above by 50. Require heterozygosity of at least 0.02. Exclude chromosome 6 positions 25–35 million and chromosome 8 positions 7–13 million, inclusive. For allele dosages divided by two, the expected mismatch of the observed calls is `x + y − 2xy`. Sum across jointly observed markers. The unadjusted expectation sums `2p(1 − p)` from the primary sample. Repeat for transversions alone. That subset reduces sensitivity to transition-specific errors and overlaps the full set.
