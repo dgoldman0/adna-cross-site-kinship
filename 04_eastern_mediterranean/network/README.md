@@ -19,13 +19,17 @@ QED-2 and QED-7 were relatives. All three first choices pointing to Lebanon ther
 
 In the separate dated screen of 13,493 pairs, [ten](outputs/screen_review.tsv) met both score thresholds. All ten failed an allele check. The number of new genome-wide leads after those checks and the number with qualifying segment support were both zero. In the [direct follow-up](baseline/eastern_mediterranean/14_independent_search/outputs/alternative/family/audits.tsv), none of the eight comparisons of the four starts against the two Lebanese relatives passed. The known Lebanese pair passed again.
 
-### An open comparison with Erfurt
+### Coordinating the Erfurt comparison
 
 The woman QED-7 and the Erfurt burial I14741 have [two proposals](outputs/pending.tsv) on chromosome 3. They overlap from 61 to 69 centimorgans (cM). Each has only two usable comparison peers. The [earlier regional test](baseline/eastern_mediterranean/04_erfurt_connections/outputs/direct/pairs.tsv) failed the allele symmetry check, and the [separate scan](baseline/eastern_mediterranean/04_erfurt_connections/outputs/short.tsv) found no qualifying stretch for this pair. The original review register still listed both windows as pending at the handoff. Count this as one question about a pair. The separate chromosome 19 observation involved **I14740**.
+
+The Jewish network study subsequently opened `eastern_mediterranean/15_qed7_erfurt` to evaluate both windows together. Its [coverage audit plan](https://github.com/dgoldman0/jewish-genetics/blob/7b803ca4fb0a085818876c2068c8a9c86e71aec8/eastern_mediterranean/15_qed7_erfurt/DESIGN.md) identifies observations shared with the earlier searches. Consult that study for later decisions. The pending table here describes the handoff. The next Mediterranean comparison concerns other families and sites.
 
 ## What the portable panel contains
 
 The 12 profiles cover the four starts, their first choices and the seven distinct people shared between regions in the original top 1% lists. The only linked pair is QED-2 and QED-7. Its 17 intervals mark the portions of the chromosome scans that agreed between all markers and transversions. They describe one known relationship. The [shared rankings](outputs/contacts.tsv), the two pending windows, the short chromosome 18 resemblance and the Hvar technical controls remain separate. A profile or a high ranking establishes no religious affiliation.
+
+The separate `genetic-networks` collection copies the committed panel to `current/mediterranean.jsonl`. In `current/merged.jsonl`, the reviewed profiles shared with the Jewish study are Dobrić, Osijek, Venosa and QED-7. At the handoff none had a supported segment link in that study. A shared identifier gives the two studies a common comparison person.
 
 The historical date and mean year in the export reproduce the archive comparison. For interpretation use the reviewed [Venosa layer date](baseline/eastern_mediterranean/13_dobric_links/outputs/context.tsv) and [Lebanese dates](baseline/eastern_mediterranean/14_independent_search/outputs/lebanon.tsv). The [source register](outputs/inputs.tsv) pins the public material at revision `c6c98e61573c994ef32a46864ffa9e2212659e7d` of `dgoldman0/jewish-genetics`. The baseline stays fixed. New comparisons belong here in separately named studies. Review any later evidence from the other research project explicitly before incorporating it.
 
