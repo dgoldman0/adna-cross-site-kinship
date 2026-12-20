@@ -1,0 +1,13 @@
+group	value	planned	scored	genome	wider	joint	stable	automatic	graph
+all	target	3000	2992	0	8	0	0	0	0
+band	far	2491	2487	0	4	0	0	0	0
+band	hold	16	16	0	0	0	0	0	0
+band	near	442	441	0	4	0	0	0	0
+band	overlap	51	48	0	0	0	0	0	0
+kind	extension	537	536	0	1	0	0	0	0
+kind	groups	27	27	0	0	0	0	0	0
+kind	isolates	2436	2429	0	7	0	0	0	0
+prior	roster	1504	1498	0	5	0	0	0	0
+prior	screen	636	635	0	0	0	0	0	0
+prior	segments	176	175	0	1	0	0	0	0
+prior	unlocated	684	684	0	2	0	0	0	0

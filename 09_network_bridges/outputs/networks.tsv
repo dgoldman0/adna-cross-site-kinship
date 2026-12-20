@@ -1,0 +1,13 @@
+mode	scenario	additions	components	isolated	candidates	groups	extension	isolates	suggestions	trios	new_pairs	removed
+measured	main	0	420	403	3000	27	537	2436	251	385	0	0
+measured	main_test	0	420	403	3000	27	537	2436	251	385	0	0
+measured	short	4	416	398	3000	32	567	2401	268	402	17	0
+measured	short_test	4	416	398	3000	32	567	2401	268	402	0	0
+measured	control	1	419	401	3000	29	549	2422	251	385	0	0
+measured	recorded	2	418	400	3000	30	555	2415	252	386	1	0
+with_context	main	0	416	398	3000	27	537	2436	255	388	0	0
+with_context	main_test	0	416	398	3000	27	537	2436	255	388	0	0
+with_context	short	4	412	393	3000	32	567	2401	272	405	17	0
+with_context	short_test	4	412	393	3000	32	567	2401	272	405	0	0
+with_context	control	1	415	396	3000	29	549	2422	255	388	0	0
+with_context	recorded	2	414	395	3000	30	555	2415	256	389	1	0

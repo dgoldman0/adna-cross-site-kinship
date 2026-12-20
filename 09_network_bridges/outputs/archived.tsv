@@ -1,0 +1,6 @@
+a	b	source	trigger	joint	original	priority	density
+I13864.AG	I7833.AG	erfurt04	0	0	asymmetric	NA	NA
+I7833.AG	ROQ2	erfurt04	0	0	asymmetric	NA	NA
+I7833.AG	ROQ7	erfurt04	0	0	asymmetric	NA	NA
+I7833.AG	ROQ7	survey	0	0	asymmetric	0	NA
+I33810.TW	I33888.TW	survey	0	1	segment	5	14

@@ -45,6 +45,8 @@ The [Mariana Islands family network](02_pacific/network/README.md) uses all 7,14
 
 The [Austrian replication of Study 8](08_joint_pedigrees/moedling/README.md) recovered the recorded three-generation structure in Mödling on both marker sets. At 9,748 positions matched for available observations in Mödling and Guam, the all-marker fits still differed. The comparison leaves the role of population history open.
 
+- [Study 9. Connections between historical networks](09_network_bridges/README.md) tested 2,992 pairs between the Mediterranean and Erfurt–Tàrrega panels. None qualified to connect the panels. Only two pairs could join existing groups within 200 mean years, rising to five with the shorter exploratory links. All four known controls showed stable segments. One Hvar relationship had only 14 matched comparisons, too few to reach the top 5%. Supplying that recorded link restored a third-person comparison that the automatic search missed.
+
 ## Data Policy & Reproducibility
 
 All analyses use public ancient DNA archives (`AADR v66.p1`, ENA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 digests in each study's `outputs/inputs.tsv` and ENA provenance manifests. Large genotype matrices and raw sequencing intermediates remain outside Git inside `work/`; every study ships a standalone `verify.py` regression suite.
