@@ -46,28 +46,29 @@ def set_style() -> None:
     })
 
 
-def make_fig1() -> None:
+def make_fig1(jg_root: Path) -> None:
     pac_val = read_tsv(REPO_ROOT / "02_pacific/adaptive/outputs/pacific/validation.tsv")
     vik_val = read_tsv(REPO_ROOT / "03_adaptive_kinship/outputs/viking/validation.tsv")
     med_val = read_tsv(REPO_ROOT / "03_adaptive_kinship/outputs/medieval/validation.tsv")
     vienna_fd = read_tsv(REPO_ROOT / "07_evidence_calibration/outputs/first_degree.tsv")
     attr = read_tsv(REPO_ROOT / "07_evidence_calibration/outputs/attrition.tsv")
+    atlas = read_tsv(jg_root / "medieval_jewish_kinship/outputs/stage2_atlas_ac_gt_bias_audit.tsv")
 
     def avg_rmse(rows, markers):
         sub = [r for r in rows if r["markers"] == markers]
         return mean(float(r["flat_rmse"]) for r in sub), mean(float(r["adaptive_rmse"]) for r in sub)
 
     cats = [
-        ("Pacific\n(all SNPs)", *avg_rmse(pac_val, "all")),
-        ("Pacific\n(transversions)", *avg_rmse(pac_val, "tv")),
-        ("Viking\n(all SNPs)", *avg_rmse(vik_val, "all")),
-        ("Viking\n(transversions)", *avg_rmse(vik_val, "tv")),
-        ("Medieval\n(all SNPs)", *avg_rmse(med_val, "all")),
+        ("Pacific\n(all)", *avg_rmse(pac_val, "all")),
+        ("Pacific\n(TV)", *avg_rmse(pac_val, "tv")),
+        ("Viking\n(all)", *avg_rmse(vik_val, "all")),
+        ("Viking\n(TV)", *avg_rmse(vik_val, "tv")),
+        ("Medieval\n(all)", *avg_rmse(med_val, "all")),
     ]
 
-    fig, (axA, axB) = plt.subplots(
-        1, 2, figsize=(11.6, 4.55),
-        gridspec_kw={"width_ratios": [1.18, 1.0], "wspace": 0.26},
+    fig, (axA, axB, axC) = plt.subplots(
+        1, 3, figsize=(13.2, 4.35),
+        gridspec_kw={"width_ratios": [1.14, 0.94, 1.00], "wspace": 0.29},
     )
 
     # Panel A: Held-out RMSE comparison
@@ -77,79 +78,126 @@ def make_fig1() -> None:
     adap_vals = [c[2] for c in cats]
 
     axA.bar(x - w / 2, flat_vals, width=w, color="#94a3b8", edgecolor="white", lw=0.6,
-            label="Flat single-population baseline")
+            label="Flat baseline")
     axA.bar(x + w / 2, adap_vals, width=w, color="#1d4ed8", edgecolor="white", lw=0.6,
-            label="Label-blind adaptive hierarchy")
+            label="Adaptive hierarchy")
 
     for i, (_, fv, av) in enumerate(cats):
         pct = 100.0 * (fv - av) / fv
-        dx = 0.03 if abs(fv - av) < 0.002 else 0.0
-        axA.text(i - w / 2 - dx, fv + 0.0016, f"{fv:.3f}", ha="center", va="bottom", fontsize=6.9, color="#475569")
-        axA.text(i + w / 2 + dx, av + 0.0016, f"{av:.3f}", ha="center", va="bottom", fontsize=6.9, color="#1e3a8a", fontweight="bold")
+        dx = 0.035 if abs(fv - av) < 0.002 else 0.0
+        axA.text(i - w / 2 - dx, fv + 0.0015, f"{fv:.3f}", ha="center", va="bottom", fontsize=6.4, color="#475569")
+        axA.text(i + w / 2 + dx, av + 0.0015, f"{av:.3f}", ha="center", va="bottom", fontsize=6.4, color="#1e3a8a", fontweight="bold")
         if pct >= 10:
-            axA.text(i, max(fv, av) + 0.0085, f"\u2212{pct:.0f}%", ha="center", va="bottom",
-                     fontsize=7.3, fontweight="bold", color="#b91c1c",
-                     bbox=dict(boxstyle="round,pad=0.17", fc="#fef2f2", ec="#fecaca", lw=0.6))
+            axA.text(i, max(fv, av) + 0.0082, f"\u2212{pct:.0f}%", ha="center", va="bottom",
+                     fontsize=6.9, fontweight="bold", color="#b91c1c",
+                     bbox=dict(boxstyle="round,pad=0.14", fc="#fef2f2", ec="#fecaca", lw=0.6))
 
     axA.set_xticks(x)
-    axA.set_xticklabels([c[0] for c in cats])
-    axA.set_ylabel("Held-out chromosome RMSE (normalized mismatch)")
-    axA.set_ylim(0, 0.098)
+    axA.set_xticklabels([c[0] for c in cats], fontsize=7.3)
+    axA.set_ylabel("Held-out chromosome RMSE")
+    axA.set_ylim(0, 0.102)
     axA.grid(axis="y", ls=":", alpha=0.45)
     axA.set_axisbelow(True)
-    axA.legend(frameon=False, loc="upper right")
+    axA.legend(frameon=False, loc="upper right", fontsize=6.9)
     axA.text(
-        0.98, 0.78,
-        "Guam\u2013Saipan later pairs (n = 3,375):\n"
-        "  Pooled flat flags: 3,375 / 3,375\n"
-        "  Adaptive flags: 0 / 3,375 (93 / 128 controls)",
-        transform=axA.transAxes, va="top", ha="right", fontsize=7.0, color="#1e293b",
-        bbox=dict(boxstyle="round,pad=0.35", fc="#f8fafc", ec="#cbd5e1", lw=0.7),
+        0.98, 0.77,
+        "Guam\u2013Saipan (n = 3,375):\n"
+        "  Flat: 3,375 / 3,375 flagged\n"
+        "  Adaptive: 0 / 3,375 (93 / 128 kin)",
+        transform=axA.transAxes, va="top", ha="right", fontsize=6.5, color="#1e293b",
+        bbox=dict(boxstyle="round,pad=0.28", fc="#f8fafc", ec="#cbd5e1", lw=0.65),
     )
-    axA.set_title("A. Cross-fitted hierarchical background error", loc="left", fontweight="bold", pad=8)
+    axA.set_title("A. Hierarchical background error", loc="left", fontweight="bold", pad=8)
 
     # Panel B: Vienna Basin first-degree sparse-marker attrition
     v0 = [r for r in vienna_fd if r["panel"] == "V0"]
-    labels_b = ["3,000\u201319,999\nshared SNPs", "20,000\u201399,999\nshared SNPs", "\u2265 100,000\nshared SNPs"]
+    labels_b = ["3k\u201320k\nSNPs", "20k\u2013100k\nSNPs", "\u2265100k\nSNPs"]
     stable_c = [int(r["stable"]) for r in v0]
     removed_c = [int(r["removed"]) for r in v0]
     flags_c = [int(r["flags"]) for r in v0]
 
     xb = np.arange(len(labels_b))
     axB.bar(xb, stable_c, width=0.52, color="#1d4ed8", edgecolor="white", lw=0.7,
-            label="Retained by stability rule (\u2265 11 / 20 draws)")
+            label="Stable (\u2265 11 / 20 draws)")
     axB.bar(xb, removed_c, width=0.52, bottom=stable_c, color="#dc2626", alpha=0.86, edgecolor="white", lw=0.7,
-            label="Lost if stable segment is mandatory")
+            label="Lost if mandatory")
 
     for i, (st, rm, fl) in enumerate(zip(stable_c, removed_c, flags_c)):
-        axB.text(i, fl + 3.2, f"{st} / {fl} retained", ha="center", va="bottom",
-                 fontsize=7.6, fontweight="bold", color="#0f172a")
+        axB.text(i, fl + 3.0, f"{st}/{fl}", ha="center", va="bottom",
+                 fontsize=7.3, fontweight="bold", color="#0f172a")
         if st >= 18:
-            axB.text(i, st / 2, str(st), ha="center", va="center", fontsize=7.8, color="white", fontweight="bold")
+            axB.text(i, st / 2, str(st), ha="center", va="center", fontsize=7.4, color="white", fontweight="bold")
         if rm >= 14:
-            axB.text(i, st + rm / 2, f"\u2212{rm}", ha="center", va="center", fontsize=7.8, color="white", fontweight="bold")
+            axB.text(i, st + rm / 2, f"\u2212{rm}", ha="center", va="center", fontsize=7.4, color="white", fontweight="bold")
 
     v_all = next(r for r in attr if r["panel"] == "V0")
     s_all = next(r for r in attr if r["panel"] == "S0")
     axB.text(
         0.03, 0.96,
-        f"All Vienna flags: {int(v_all['stable']):,} / {int(v_all['flags']):,} stable\n"
-        f"  Removed: {v_all['removed']} ({v_all['combined_removed']} recorded kin, \u2264 16 unlisted)\n"
-        f"Falbygden: {s_all['stable']} / {s_all['flags']} stable ({s_all['combined_removed']} of {s_all['removed']} recorded)",
-        transform=axB.transAxes, va="top", ha="left", fontsize=7.0, color="#1e293b",
-        bbox=dict(boxstyle="round,pad=0.35", fc="#f8fafc", ec="#cbd5e1", lw=0.7),
+        f"Vienna all: {int(v_all['stable']):,}/{int(v_all['flags']):,} stable\n"
+        f"  ({v_all['combined_removed']}/{v_all['removed']} lost = recorded kin)\n"
+        f"Falbygden: {s_all['stable']}/{s_all['flags']} ({s_all['combined_removed']}/{s_all['removed']} kin)",
+        transform=axB.transAxes, va="top", ha="left", fontsize=6.5, color="#1e293b",
+        bbox=dict(boxstyle="round,pad=0.28", fc="#f8fafc", ec="#cbd5e1", lw=0.65),
     )
 
     axB.set_xticks(xb)
-    axB.set_xticklabels(labels_b)
-    axB.set_ylabel("Flagged archive first-degree pairs (Vienna Basin)")
-    axB.set_ylim(0, 178)
+    axB.set_xticklabels(labels_b, fontsize=7.4)
+    axB.set_ylabel("Flagged Vienna first-degree pairs")
+    axB.set_ylim(0, 182)
     axB.grid(axis="y", ls=":", alpha=0.45)
     axB.set_axisbelow(True)
-    axB.legend(frameon=False, loc="upper left", bbox_to_anchor=(0.0, 0.72))
-    axB.set_title("B. Sparse-marker segment attrition among first-degree kin", loc="left", fontweight="bold", pad=8)
+    axB.legend(frameon=False, loc="upper left", bbox_to_anchor=(0.0, 0.72), fontsize=6.8)
+    axB.set_title("B. Sparse-marker attrition", loc="left", fontweight="bold", pad=8)
 
-    fig.subplots_adjust(left=0.07, right=0.98, top=0.91, bottom=0.14)
+    # Panel C: AADR v66.p1 ATLAS G/C-over-A/T transversion skew
+    grp_style = {
+        "Norwich_ATLAS": ("#dc2626", "D", 42, "Norwich ATLAS .SG"),
+        "Belgium_SG_Hit": ("#d97706", "s", 38, "Belgium ATLAS .SG"),
+        "Erfurt_SG_Ctrl": ("#1d4ed8", "o", 30, "Erfurt .SG / capture"),
+        "Erfurt_Cap_Ctrl": ("#1d4ed8", "o", 30, None),
+        "Tarrega_Focal": ("#0f766e", "^", 34, "T\u00e0rrega & Roman .SG"),
+        "Historical_Ctrl": ("#0f766e", "^", 34, None),
+    }
+    seen_lbl = set()
+    for r in atlas:
+        g = r["panel"]
+        col, mk, sz, lbl = grp_style[g]
+        use_lbl = lbl if (lbl and lbl not in seen_lbl) else None
+        if use_lbl:
+            seen_lbl.add(use_lbl)
+        axC.scatter(float(r["P_C_at_AC"]) * 100, float(r["P_G_at_GT"]) * 100,
+                    c=col, marker=mk, s=sz, edgecolors="white", lw=0.6, label=use_lbl, zorder=4)
+
+    axC.axvline(50.0, color="#64748b", ls=":", lw=0.8)
+    axC.axhline(50.0, color="#64748b", ls=":", lw=0.8)
+    axC.plot([46, 72], [46, 72], color="#cbd5e1", ls="--", lw=0.85, zorder=1)
+    axC.axvline(54.5, color="#b91c1c", ls="--", lw=0.8, alpha=0.65)
+    axC.axhline(54.5, color="#b91c1c", ls="--", lw=0.8, alpha=0.65)
+
+    ann_c = {
+        "SB676.SG": (68.2, 69.67, (59.2, 70.1), "#991b1b"),
+        "SB605.SG": (63.7, 63.84, (64.2, 60.5), "#991b1b"),
+        "SB604.SG": (60.09, 60.55, (61.5, 57.3), "#991b1b"),
+        "SB696.SG": (57.9, 64.02, (48.0, 65.8), "#991b1b"),
+        "ST2814.SG": (57.12, 55.73, (59.2, 53.5), "#92400e"),
+    }
+    for gid, (px, py, (tx, ty), col) in ann_c.items():
+        axC.annotate(
+            gid, xy=(px, py), xytext=(tx, ty), fontsize=6.4, color=col, fontweight="bold",
+            arrowprops=dict(arrowstyle="-", color=col, lw=0.6, alpha=0.8),
+            bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.85), zorder=6,
+        )
+    axC.text(46.5, 51.8, "Unbiased\n(48.6\u201351.7%)", fontsize=6.2, color="#1e3a8a")
+    axC.set_xlabel("C share at A/C transversions (%)")
+    axC.set_ylabel("G share at G/T transversions (%)")
+    axC.set_xlim(46, 72)
+    axC.set_ylim(46, 72.5)
+    axC.grid(ls=":", alpha=0.35)
+    axC.legend(frameon=False, loc="lower right", fontsize=6.4)
+    axC.set_title("C. ATLAS G/C-over-A/T skew", loc="left", fontweight="bold", pad=8)
+
+    fig.subplots_adjust(left=0.06, right=0.98, top=0.91, bottom=0.15)
     fig.savefig(FIG_DIR / "fig1_adaptive_screening_and_attrition.pdf", bbox_inches="tight")
     plt.close(fig)
 
@@ -446,7 +494,7 @@ def make_fig4() -> None:
     axA.grid(axis="y", ls=":", alpha=0.45)
     axA.set_axisbelow(True)
     axA.legend(frameon=False, loc="lower left", bbox_to_anchor=(0.0, 0.36), fontsize=6.6)
-    axA.set_title("A. Three-person pedigree identifiability (Study 8)", loc="left", fontweight="bold", pad=8)
+    axA.set_title("A. Three-person pedigree identifiability", loc="left", fontweight="bold", pad=8)
 
     # Panel B: Abaco chr 7 opposite-copy vs single-copy log-likelihoods
     targets = [r for r in abaco if r["region"] == "target"]
@@ -483,7 +531,7 @@ def make_fig4() -> None:
     axB.grid(axis="x", ls=":", alpha=0.45)
     axB.set_axisbelow(True)
     axB.legend(frameon=False, loc="lower right", fontsize=6.8)
-    axB.set_title("B. Opposite-copy preference on Abaco chr 7 (Study 5)", loc="left", fontweight="bold", pad=8)
+    axB.set_title("B. Opposite-copy preference on Abaco chr 7", loc="left", fontweight="bold", pad=8)
 
     fig.subplots_adjust(left=0.07, right=0.98, top=0.91, bottom=0.14)
     fig.savefig(FIG_DIR / "fig4_trio_identifiability_and_copy_resolution.pdf", bbox_inches="tight")
@@ -491,67 +539,19 @@ def make_fig4() -> None:
 
 
 def make_fig5(jg_root: Path) -> None:
-    atlas = read_tsv(jg_root / "medieval_jewish_kinship/outputs/stage2_atlas_ac_gt_bias_audit.tsv")
     cal_t = read_tsv(REPO_ROOT / "06_kinship_benchmark/outputs/calibration_times.tsv")
     plk_t = read_tsv(REPO_ROOT / "06_kinship_benchmark/outputs/plink_times.tsv")
     cnt_s = read_tsv(jg_root / "acceleration/04_reuse/outputs/count_summary.tsv")
     rep_s = read_tsv(jg_root / "acceleration/04_reuse/outputs/summary.tsv")
 
-    fig, axes = plt.subplots(
-        2, 2, figsize=(12.4, 7.7),
-        gridspec_kw={"wspace": 0.50, "hspace": 0.36},
-    )
-    axA, axB = axes[0, 0], axes[0, 1]
-    axC, axD = axes[1, 0], axes[1, 1]
+    fig = plt.figure(figsize=(11.8, 6.95))
+    outer = gridspec.GridSpec(2, 1, height_ratios=[1.05, 0.92], hspace=0.40)
+    top = gridspec.GridSpecFromSubplotSpec(1, 2, subplot_spec=outer[0], width_ratios=[1.15, 1.0], wspace=0.32)
+    axA = fig.add_subplot(top[0])
+    axB = fig.add_subplot(top[1])
+    axC = fig.add_subplot(outer[1])
 
-    # Panel A: AADR v66.p1 ATLAS G/C-over-A/T transversion skew
-    grp_style = {
-        "Norwich_ATLAS": ("#dc2626", "D", 46, "Norwich ATLAS .SG"),
-        "Belgium_SG_Hit": ("#d97706", "s", 42, "Belgium ATLAS .SG"),
-        "Erfurt_SG_Ctrl": ("#1d4ed8", "o", 34, "Erfurt .SG / capture"),
-        "Erfurt_Cap_Ctrl": ("#1d4ed8", "o", 34, None),
-        "Tarrega_Focal": ("#0f766e", "^", 38, "T\u00e0rrega & Roman .SG controls"),
-        "Historical_Ctrl": ("#0f766e", "^", 38, None),
-    }
-    seen_lbl = set()
-    for r in atlas:
-        g = r["panel"]
-        col, mk, sz, lbl = grp_style[g]
-        use_lbl = lbl if (lbl and lbl not in seen_lbl) else None
-        if use_lbl:
-            seen_lbl.add(use_lbl)
-        axA.scatter(float(r["P_C_at_AC"]) * 100, float(r["P_G_at_GT"]) * 100,
-                    c=col, marker=mk, s=sz, edgecolors="white", lw=0.6, label=use_lbl, zorder=4)
-
-    axA.axvline(50.0, color="#64748b", ls=":", lw=0.8)
-    axA.axhline(50.0, color="#64748b", ls=":", lw=0.8)
-    axA.plot([46, 72], [46, 72], color="#cbd5e1", ls="--", lw=0.9, zorder=1)
-    axA.axvline(54.5, color="#b91c1c", ls="--", lw=0.8, alpha=0.65)
-    axA.axhline(54.5, color="#b91c1c", ls="--", lw=0.8, alpha=0.65)
-
-    ann_a = {
-        "SB676.SG": (68.2, 69.67, (61.5, 70.3), "#991b1b"),
-        "SB605.SG": (63.7, 63.84, (64.4, 61.5), "#991b1b"),
-        "SB604.SG": (60.09, 60.55, (61.3, 58.0), "#991b1b"),
-        "SB696.SG": (57.9, 64.02, (51.0, 65.8), "#991b1b"),
-        "ST2814.SG": (57.12, 55.73, (59.2, 54.4), "#92400e"),
-    }
-    for gid, (px, py, (tx, ty), col) in ann_a.items():
-        axA.annotate(
-            gid, xy=(px, py), xytext=(tx, ty), fontsize=6.8, color=col, fontweight="bold",
-            arrowprops=dict(arrowstyle="-", color=col, lw=0.65, alpha=0.8),
-            bbox=dict(boxstyle="round,pad=0.14", fc="white", ec="none", alpha=0.85), zorder=6,
-        )
-    axA.text(46.6, 51.8, "Unbiased libraries\n(48.6\u201351.7%)", fontsize=6.7, color="#1e3a8a")
-    axA.set_xlabel("C allele share at mid-AF A/C transversions (%)")
-    axA.set_ylabel("G allele share at mid-AF G/T transversions (%)")
-    axA.set_xlim(46, 72)
-    axA.set_ylim(46, 72.5)
-    axA.grid(ls=":", alpha=0.35)
-    axA.legend(frameon=False, loc="lower right", fontsize=6.9)
-    axA.set_title("A. AADR v66.p1 ATLAS G/C-over-A/T transversion skew", loc="left", fontweight="bold", pad=8)
-
-    # Panel B: 256-person runtime and memory scaling (Study 6)
+    # Panel A: 256-person runtime and memory scaling (Study 6)
     c256 = {r["stage"]: r for r in cal_t if r["people"] == "256"}
     p256 = {r["stage"]: r for r in plk_t if r["people"] == "256"}
     read_wall = float(c256["convert"]["wall_s"]) + float(c256["read"]["wall_s"])
@@ -567,7 +567,7 @@ def make_fig5(jg_root: Path) -> None:
     adap_top25_wall = float(p256["adaptive_top_stable"]["wall_s"])
     adap_top25_gib = float(p256["adaptive_top_stable"]["peak_group_bytes"]) / (1024**3)
 
-    rows_b = [
+    rows_a = [
         ("Adaptive genome-wide flag", float(c256["native"]["wall_s"]), float(c256["native"]["peak_group_bytes"]) / (1024**3), "#1d4ed8"),
         ("Adaptive top-25 + segments (20/25)", adap_top25_wall, adap_top25_gib, "#2563eb"),
         ("PLINK top-25 + conversion (12/25)", plink_seg_wall, plink_seg_gib, "#64748b"),
@@ -575,21 +575,21 @@ def make_fig5(jg_root: Path) -> None:
         ("Adaptive exhaustive scan (30,406 pairs)", float(c256["sweep"]["wall_s"]), float(c256["sweep"]["peak_group_bytes"]) / (1024**3), "#d97706"),
         ("READv2 v2.01 (with conversion)", read_wall, read_gib, "#dc2626"),
     ]
-    yb = np.arange(len(rows_b))[::-1]
-    axB.barh(yb, [r[1] for r in rows_b], height=0.58, color=[r[3] for r in rows_b], edgecolor="white", lw=0.6)
-    axB.set_xscale("log")
-    for yi, (_, ws, gib, col) in zip(yb, rows_b):
-        axB.text(ws * 1.15, yi, f"{ws:.1f} s ({gib:.2f} GiB)", va="center", ha="left",
-                 fontsize=7.0, color="#0f172a", fontweight="bold" if ws > 200 or ws < 8 else "normal")
-    axB.set_yticks(yb)
-    axB.set_yticklabels([r[0] for r in rows_b], fontsize=7.3)
-    axB.set_xlabel("Elapsed wall time on 256-person panel (seconds, log scale)")
-    axB.set_xlim(1.0, 5500)
-    axB.grid(axis="x", ls=":", alpha=0.45)
-    axB.set_axisbelow(True)
-    axB.set_title("B. Screening runtime and peak memory (32,640 pairs)", loc="left", fontweight="bold", pad=8)
+    ya = np.arange(len(rows_a))[::-1]
+    axA.barh(ya, [r[1] for r in rows_a], height=0.58, color=[r[3] for r in rows_a], edgecolor="white", lw=0.6)
+    axA.set_xscale("log")
+    for yi, (_, ws, gib, _) in zip(ya, rows_a):
+        axA.text(ws * 1.15, yi, f"{ws:.1f} s ({gib:.2f} GiB)", va="center", ha="left",
+                 fontsize=7.2, color="#0f172a", fontweight="bold" if ws > 200 or ws < 8 else "normal")
+    axA.set_yticks(ya)
+    axA.set_yticklabels([r[0] for r in rows_a], fontsize=7.5)
+    axA.set_xlabel("Elapsed wall time on 256-person panel (seconds, log scale)")
+    axA.set_xlim(1.0, 5800)
+    axA.grid(axis="x", ls=":", alpha=0.45)
+    axA.set_axisbelow(True)
+    axA.set_title("A. Screening runtime and peak memory (32,640 pairs)", loc="left", fontweight="bold", pad=8)
 
-    # Panel C: Non-LLM exact INT8->INT32 matrix counting (CPU vs Radeon vs NPU)
+    # Panel B: Non-LLM exact INT8->INT32 matrix counting (CPU vs Radeon vs NPU)
     def get_ms(pairs, method):
         return float(next(r for r in cnt_s if r["run"] == "fixed" and r["pairs"] == str(pairs) and r["method"] == method)["median_ms"])
 
@@ -598,67 +598,68 @@ def make_fig5(jg_root: Path) -> None:
     gpu_ms = [get_ms(p, "gpu_fixed") for p in pair_sizes]
     npu_ms = [get_ms(p, "npu_fixed") for p in pair_sizes]
 
-    xc = np.arange(len(pair_sizes))
-    wc = 0.24
-    axC.bar(xc - wc, cpu_ms, width=wc, color="#94a3b8", edgecolor="white", lw=0.6, label="Single CPU worker (fixed ref)")
-    axC.bar(xc, gpu_ms, width=wc, color="#1d4ed8", edgecolor="white", lw=0.6, label="AMD Radeon 8060S GPU (hipBLAS)")
-    axC.bar(xc + wc, npu_ms, width=wc, color="#0f766e", edgecolor="white", lw=0.6, label="AMD RyzenAI-npu5 NPU (INT8\u2192INT32)")
+    xb = np.arange(len(pair_sizes))
+    wb = 0.22
+    gap = 0.25
+    axB.bar(xb - gap, cpu_ms, width=wb, color="#94a3b8", edgecolor="white", lw=0.6, label="Single CPU worker (fixed ref)")
+    axB.bar(xb, gpu_ms, width=wb, color="#1d4ed8", edgecolor="white", lw=0.6, label="Radeon 8060S GPU (hipBLAS)")
+    axB.bar(xb + gap, npu_ms, width=wb, color="#0f766e", edgecolor="white", lw=0.6, label="RyzenAI-npu5 NPU (INT8\u219232)")
 
     for i in range(len(pair_sizes)):
-        axC.text(xc[i] - wc, cpu_ms[i] + 2.5, f"{cpu_ms[i]:.1f}\nms", ha="center", va="bottom", fontsize=6.8, color="#334155")
-        axC.text(xc[i], gpu_ms[i] + 2.5, f"{gpu_ms[i]:.2f} ms\n({cpu_ms[i]/gpu_ms[i]:.1f}\u00d7)", ha="center", va="bottom", fontsize=6.8, color="#1e3a8a", fontweight="bold")
-        axC.text(xc[i] + wc, npu_ms[i] + 2.5, f"{npu_ms[i]:.2f} ms\n({cpu_ms[i]/npu_ms[i]:.1f}\u00d7)", ha="center", va="bottom", fontsize=6.8, color="#0f766e", fontweight="bold")
+        axB.text(xb[i] - gap, cpu_ms[i] + 2.5, f"{cpu_ms[i]:.1f}\nms", ha="center", va="bottom", fontsize=6.8, color="#334155")
+        axB.text(xb[i] - 0.02, gpu_ms[i] + 2.5, f"{gpu_ms[i]:.2f}\n({cpu_ms[i]/gpu_ms[i]:.1f}\u00d7)", ha="center", va="bottom", fontsize=6.6, color="#1e3a8a", fontweight="bold")
+        axB.text(xb[i] + gap + 0.03, npu_ms[i] + 2.5, f"{npu_ms[i]:.2f}\n({cpu_ms[i]/npu_ms[i]:.1f}\u00d7)", ha="center", va="bottom", fontsize=6.6, color="#0f766e", fontweight="bold")
 
-    axC.text(
+    axB.text(
         0.03, 0.96,
         "All-chromosome NPU audit (22 autosomes \u00d7 2 panels):\n"
         "  130,658,000 pair-by-panel checks: 0 discrepancies vs. CPU",
-        transform=axC.transAxes, va="top", ha="left", fontsize=6.9, color="#1e293b",
-        bbox=dict(boxstyle="round,pad=0.32", fc="#f0fdfa", ec="#99f6e4", lw=0.7),
+        transform=axB.transAxes, va="top", ha="left", fontsize=6.8, color="#1e293b",
+        bbox=dict(boxstyle="round,pad=0.28", fc="#f0fdfa", ec="#99f6e4", lw=0.7),
     )
-    axC.set_xticks(xc)
-    axC.set_xticklabels(["128,000 pairs\n(256 \u00d7 500, chr 22)", "512,000 pairs\n(1,024 \u00d7 500, chr 22)"])
-    axC.set_ylabel("Six-run median elapsed time (ms)")
-    axC.set_ylim(0, 178)
-    axC.grid(axis="y", ls=":", alpha=0.45)
-    axC.set_axisbelow(True)
-    axC.legend(frameon=False, loc="upper left", bbox_to_anchor=(0.01, 0.78), fontsize=6.9)
-    axC.set_title("C. Exact integer genotype counting on CPU, GPU, and NPU", loc="left", fontweight="bold", pad=8)
+    axB.set_xticks(xb)
+    axB.set_xticklabels(["128,000 pairs\n(256 \u00d7 500, chr 22)", "512,000 pairs\n(1,024 \u00d7 500, chr 22)"])
+    axB.set_ylabel("Six-run median elapsed time (ms)")
+    axB.set_ylim(0, 182)
+    axB.grid(axis="y", ls=":", alpha=0.45)
+    axB.set_axisbelow(True)
+    axB.legend(frameon=False, loc="upper left", bbox_to_anchor=(0.01, 0.77), fontsize=6.5)
+    axB.set_title("B. Exact integer genotype counting on CPU, GPU, and NPU", loc="left", fontweight="bold", pad=8)
 
-    # Panel D: Full 22-chromosome medieval replay breakdown (CPU, NPU, Radeon, Compact Cache)
+    # Panel C: Full 22-chromosome medieval replay breakdown (CPU, NPU, Radeon, Compact Cache)
     by_m = {r["method"]: r for r in rep_s}
-    rows_d = [
-        ("CPU control (loaded host)", by_m["cpu_busy"]),
-        ("CPU + RyzenAI NPU (\u221225.1%)", by_m["npu"]),
-        ("CPU + Radeon 8060S (\u221232.7%)", by_m["radeon"]),
-        ("Compact cache +78 pairs (17.1\u00d7)", by_m["compact"]),
-        ("Compact cache repeat (23.0\u00d7)", by_m["compact_repeat"]),
+    rows_c = [
+        ("CPU control (loaded host, ~12 logical CPUs busy)", by_m["cpu_busy"]),
+        ("CPU + AMD RyzenAI-npu5 NPU (\u221259.6% calibration, \u221225.1% total)", by_m["npu"]),
+        ("CPU + AMD Radeon 8060S GPU (\u221271.9% calibration, \u221232.7% total)", by_m["radeon"]),
+        ("Compact 843-window cache, +78 new pairs (17.1\u00d7 faster)", by_m["compact"]),
+        ("Compact cache repeat, 0 new pairs (23.0\u00d7 faster)", by_m["compact_repeat"]),
     ]
-    yd = np.arange(len(rows_d))[::-1]
-    cal_v = [float(r[1]["calibration_s"]) for r in rows_d]
-    pair_v = [float(r[1]["pairs_s"]) for r in rows_d]
-    rem_v = [float(r[1]["remaining_s"]) for r in rows_d]
-    tot_v = [float(r[1]["elapsed_s"]) for r in rows_d]
+    yc = np.arange(len(rows_c))[::-1]
+    cal_v = [float(r[1]["calibration_s"]) for r in rows_c]
+    pair_v = [float(r[1]["pairs_s"]) for r in rows_c]
+    rem_v = [float(r[1]["remaining_s"]) for r in rows_c]
+    tot_v = [float(r[1]["elapsed_s"]) for r in rows_c]
 
-    axD.barh(yd, cal_v, height=0.56, color="#0f766e", edgecolor="white", lw=0.5, label="22-chromosome calibration")
-    axD.barh(yd, pair_v, left=cal_v, height=0.56, color="#1d4ed8", edgecolor="white", lw=0.5, label="Window pair scoring")
-    axD.barh(yd, rem_v, left=[a + b for a, b in zip(cal_v, pair_v)], height=0.56, color="#94a3b8", edgecolor="white", lw=0.5, label="Audits & table output")
+    axC.barh(yc, cal_v, height=0.58, color="#0f766e", edgecolor="white", lw=0.5, label="22-chromosome calibration")
+    axC.barh(yc, pair_v, left=cal_v, height=0.58, color="#1d4ed8", edgecolor="white", lw=0.5, label="Window pair scoring")
+    axC.barh(yc, rem_v, left=[a + b for a, b in zip(cal_v, pair_v)], height=0.58, color="#94a3b8", edgecolor="white", lw=0.5, label="Audits & table output")
 
-    for yi, tv, cv in zip(yd, tot_v, cal_v):
-        extra = f" (cal {cv:.1f} s)" if cv > 1.0 else " (33/33 tables)"
-        axD.text(tv + 1.8, yi, f"{tv:.1f} s{extra}", va="center", ha="left",
-                 fontsize=7.0, color="#0f172a", fontweight="bold" if tv < 90 else "normal")
+    for yi, tv, cv in zip(yc, tot_v, cal_v):
+        extra = f" (calibration {cv:.1f} s; 33/33 tables exact)" if cv > 1.0 else " (33/33 tables byte-exact)"
+        axC.text(tv + 1.5, yi, f"{tv:.1f} s{extra}", va="center", ha="left",
+                 fontsize=7.3, color="#0f172a", fontweight="bold" if tv < 90 else "normal")
 
-    axD.set_yticks(yd)
-    axD.set_yticklabels([r[0] for r in rows_d], fontsize=7.4)
-    axD.set_xlabel("Complete 22-chromosome replay elapsed time (seconds)")
-    axD.set_xlim(0, 162)
-    axD.grid(axis="x", ls=":", alpha=0.45)
-    axD.set_axisbelow(True)
-    axD.legend(frameon=False, loc="lower right", fontsize=6.9)
-    axD.set_title("D. End-to-end replay: NPU, GPU, and incremental cache", loc="left", fontweight="bold", pad=8)
+    axC.set_yticks(yc)
+    axC.set_yticklabels([r[0] for r in rows_c], fontsize=7.6)
+    axC.set_xlabel("Complete 22-chromosome replay elapsed time (seconds)")
+    axC.set_xlim(0, 168)
+    axC.grid(axis="x", ls=":", alpha=0.45)
+    axC.set_axisbelow(True)
+    axC.legend(frameon=False, loc="lower right", ncol=3, fontsize=7.2)
+    axC.set_title("C. End-to-end 22-chromosome replay: NPU, GPU, and incremental window caching", loc="left", fontweight="bold", pad=8)
 
-    fig.subplots_adjust(left=0.07, right=0.98, top=0.94, bottom=0.08)
+    fig.subplots_adjust(left=0.31, right=0.98, top=0.94, bottom=0.08)
     fig.savefig(FIG_DIR / "fig5_forensic_qc_and_npu_acceleration.pdf", bbox_inches="tight")
     plt.close(fig)
 
@@ -674,7 +675,7 @@ def main() -> None:
     args = parser.parse_args()
     FIG_DIR.mkdir(parents=True, exist_ok=True)
     set_style()
-    make_fig1()
+    make_fig1(args.jewish_genetics)
     make_fig2()
     make_fig3(args.jewish_genetics)
     make_fig4()
