@@ -1,0 +1,396 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{placeins}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!45!black,
+  citecolor=blue!45!black,
+  urlcolor=blue!45!black,
+  pdftitle={Adaptive Kinship Screening, Calendar-Aware Graph Discovery, and Locus-Level Modern Placement Across Public Ancient DNA Archives},
+  pdfauthor={Daniel S. Goldman}
+}
+
+\renewcommand{\arraystretch}{1.15}
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\bottomfraction}{0.65}
+\renewcommand{\textfraction}{0.10}
+\renewcommand{\floatpagefraction}{0.82}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\setlength{\bibsep}{0.08em}
+\renewcommand{\bibfont}{\footnotesize}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\title{Adaptive Kinship Screening, Calendar-Aware Graph Discovery, and Locus-Level Modern Placement Across Public Ancient DNA Archives}
+\author{Daniel S. Goldman\\\href{https://orcid.org/0000-0003-2835-3521}{ORCID: 0000-0003-2835-3521}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Scaling biological kinship analysis across public ancient DNA archives encounters four recurring bottlenecks: nested population structure that inflates pooled pairwise screens, segment dropout at low marker overlap, burial-date ordering constraints that sever contemporaneous historical links, and multi-century gaps separating living cohorts from ancient cemeteries. We evaluate an interoperable open-source architecture combining label-blind hierarchical kinship screening, schema-bound calendar-aware graph discovery, and locus-level modern haplotype placement across public datasets from the Pacific, Europe, the Americas, and medieval Jewish communities. Three-fold cross-fitted hierarchical background adjustment lowers held-out mismatch prediction error by 66--67\% on all markers (47--49\% on transversions) in the structured Pacific panel, reducing pooled false flags across 3,375 later Guam--Saipan pairs from 3,375 to 0 alongside 93 of 128 testable controls recovered; across 707,651 tested pairs in the Americas, wider-screen routing evaluates 1.91\% of pairs and recovers 138 of 139 continental controls (153 of 196 with regional refits). Calibration on Vienna Basin first-degree pairs quantifies sparse-marker segment attrition: a mandatory stability rule retains 4 of 64 flagged pairs below 20,000 shared markers against 140 of 140 above 100,000 markers, motivating separate reporting of genome-wide and stable-segment leads. On a 507-person merged historical graph, permitting two calendar-compatible intermediaries recovers 154 of 180 hidden measured links (68 of 70 in the medieval Jewish network), compared with 117 under monotone burial-mean ordering; external validation across 148 pair searches in six additional populations shows that the strongest individual match selects the recorded family in 145 of 148 searches on all markers, matching two-comparison averaging. Across 1,916 living participants and 41,315 preselected modern windows, single-hop continuation remains sensitive to local allele-frequency references and individual hubs (collapsing to $p = 0.3319$ when Erfurt burial \texttt{I14903.AG} is withheld). Requiring dual-carrier same-locus concordance isolates 23 living Bray participants across 16 quartets and 9 medieval Erfurt--T\`{a}rrega loci on 8 chromosomes ($p = 0.0002$ against 9,999 matched reassignments; surviving every leave-one-out holdout including \texttt{I14903.AG} at $p = 0.0097$). Diploid \texttt{GLIMPSE2} genotype checks ($\mathrm{GP} \ge 0.99$) favor one transmitted chromosome copy over opposite-copy inheritance on all 16 quartets across all markers and on 8 of 9 loci on transversions, paired with formal three-person identifiability bounds showing that unshared endpoint markers leave descent and separate parental lines tied across all 832 simulated trios and that overlapping Bahamian links on chromosome~7 favor opposite copies in the middle burial.
+\end{abstract}
+
+\noindent\textbf{Keywords:} ancient DNA; cross-site kinship; adaptive background; genetic network discovery; calendar-aware search; dual-carrier concordance; diploid copy resolution; trio identifiability
+
+\section{Introduction}
+
+Biological relatedness inference in paleogenomics has matured rapidly around pairwise mismatch estimators (\texttt{READv2}, \texttt{KIN}) and imputation-based identity-by-descent (IBD) callers (\texttt{ancIBD}) \citep{alacamli2024,popli2023,ringbauer2024}. Standard applications analyze single cemeteries or single publications, leaving multi-study kin networks and sub-imputation libraries sparsely integrated. Cross-site screening across public releases of the Allen Ancient DNA Resource (AADR v66.p1) \citep{mallick2024,akbari2026} recently surfaced multi-study pedigrees spanning more than 1,000~km in both medieval Jewish communities \citep{goldman2026tarrega} and Viking-Age Northern Europe \citep{goldman2026viking}. Generalizing those pairwise screens into an extensible cross-cohort discovery and modern-placement toolkit exposes four structural problems that single-site pipelines rarely confront simultaneously.
+
+First, pooling heterogeneous ancient cohorts under a flat population baseline conflates shared regional ancestry with recent biological kinship. In archipelagic or founder-bottlenecked datasets such as the Mariana Islands \citep{liu2022}, shifting the background median can flag thousands of unrelated inter-island pairs at top thresholds. Conversely, over-correcting unstructured regional panels with fixed 5\% deficit cutoffs sacrifices distant cross-site relatives \citep{goldman2026viking}. Second, requiring a continuous, damage-resistant IBD segment for every pair introduces coverage-dependent attrition: low-overlap pairs can carry genuine genome-wide relatedness signals even when marker spacing along any single chromosome interrupts segment detection. Third, once measured historical links accumulate across studies, navigating the resulting graph requires handling uncertain radiocarbon ranges and contemporaneous burials. Enforcing monotone burial-mean ordering drops valid steps whenever a parent outlives a child or contemporaries have slightly offset radiocarbon midpoints. Fourth, bridging the multi-century gap ($\sim$20--24 generations) between modern cohorts and medieval cemeteries poses an identifiability hazard: an apparent continuation from a modern window through one matched burial onto a neighboring historical link can arise from dense local network geometry or from two independent haplotypes riding opposite parental chromosomes of the middle individual.
+
+Here we assemble and benchmark a modular, public-data framework addressing all four stages across four interoperable repositories: label-blind adaptive kinship screening and forensic quality control (\nolinkurl{adna-cross-site-kinship}), calendar-aware graph discovery (\nolinkurl{genetic-network-discovery}), a checksum-checked portable network collection (\nolinkurl{genetic-networks}), and modern-to-medieval haplotype placement (\nolinkurl{jewish-genetics}). Each component pairs cross-cohort recovery benchmarks with formal negative controls, matched-reassignment null distributions, diploid copy-resolution checks, and explicit identifiability boundaries.
+
+\section{Data and Methods}
+
+\subsection{Public Cohorts and Portable Panel Contract}
+
+All benchmarks use public ancient and modern genomic datasets compiled from AADR v66.p1 \citep{mallick2024,akbari2026}, published European Nucleotide Archive (ENA) alignments, the 1000~Genomes Phase~3 \texttt{GRCh37} haplotype panel, and public modern genotype arrays from Behar et al.~\citep{behar2013} ($n = 1{,}449$ in the wider search) and Bray et al.~\citep{bray2010} (\texttt{GSE23636}, $n = 467$ Ashkenazi Jewish participants). Historical benchmark cohorts span five geographic horizons (Table~\ref{tab:cohorts}): Pacific and Island Southeast Asia (79 early 1--650~CE and 223 later 1242--1881~CE individuals, including 120 Mariana Islands burials from Guam and Saipan) \citep{liu2022}, Viking-Age and early medieval Europe (1,090 primary genomes, 600--1250~CE) \citep{margaryan2020,rodriguezvarela2023,stolarek2023,goldman2026viking}, medieval Jewish cemeteries at Erfurt, T\`{a}rrega, and Norwich alongside historical comparators \citep{waldman2022,barnes2022,goldman2026tarrega}, a continental and regional Americas inventory (1,223 deduplicated individuals across 25 countries/territories) \citep{posth2018,fernandes2020,ferraz2023,sirak2026}, European calibration panels in the Vienna Basin ($n = 570$, including 375 M\"{o}dling burials) \citep{wang2025} and Falbygden, Sweden ($n = 94$), and six external family-ranking validation cohorts totaling 486 individuals across Britain \citep{cassidy2024,gretzinger2022}, Switzerland \citep{furtwaengler2020}, China \citep{liu2025}, Russia \citep{narasimhan2019}, and Spain \citep{villalbamouco2021}.
+
+Reviewed historical profiles, measured intervals, and screened modern entries are exchanged through a canonical UTF-8 JSON Lines contract (\texttt{panel.jsonl}) bound by its SHA-256 byte digest. Separate release pipelines publish primary panels for Erfurt--T\`{a}rrega (\texttt{jewish.jsonl}, 379 historical profiles, 70 measured pairs, 139 segments), the Mariana Islands (\texttt{pacific.jsonl}, 120 profiles, 109 measured pairs), and the Eastern Mediterranean (\texttt{mediterranean.jsonl}), together with a checksum-checked union graph (\texttt{merged.jsonl}, 507 historical profiles, 180 measured pairs forming 17 multi-person components) governed by an explicit reviewed identity register (\texttt{identities.tsv}, reconciling four shared cross-panel records: Dobri\'{c}, Osijek, Venosa, and \texttt{QED-7}). Companion family-evidence files (\texttt{pedigrees.jsonl}) carry archive family annotations, genome-wide leads, and reviewed birth ranges separately from measured continuous intervals so unsegmented family contacts inform graph search without fabricating continuous haplotype paths.
+
+\begin{table}[t!]
+\centering
+\caption{Public benchmark cohorts and network panels evaluated across the four methodological stages.}
+\label{tab:cohorts}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabularx}{\textwidth}{@{}llrrY@{}}
+\toprule
+Cohort or panel & Scope & Individuals & Tested pairs / queries & Primary methodological role \\
+\midrule
+Pacific \& Island SE Asia & 1--1881~CE & 302 & 41,642 scored & Hierarchical background, Guam--Saipan control \\
+Viking-Age Europe & 600--1250~CE & 1,090 & 535,547 cross-site & Flat vs.\ adaptive sensitivity trade-off \\
+Medieval Jewish (Erfurt/Norwich) & 1190--1400~CE & 36 & 594 scored & Small-group bottleneck \& identity guard \\
+Americas inventory & Pre-contact / contact & 1,223 & 707,651 tested & Routing efficiency, duplicate audit, Abaco trio \\
+Vienna Basin \& Falbygden & Calibration cohorts & 664 & 1,097 flags & Sparse-marker segment attrition \\
+Merged historical network & 3 portable panels & 507 & 180 hidden links & Calendar-aware multi-intermediary search \\
+Six external family panels & UK, CH, CN, RU, ES & 486 & 148 pair searches & Out-of-sample family ranking validation \\
+Modern placement search & Behar + Bray arrays & 1,916 & 41,315 windows & Single-hop vs.\ dual-carrier \& diploid 1-copy \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Label-Blind Adaptive Hierarchical Screening and Marker-Stability Voting}
+
+For each unordered pair of primary genomes $(i, j)$ sharing $S_{ij}$ autosomal markers outside the extended major histocompatibility complex (chromosome~6, 25--35~Mb) and chromosome~8p23 inversion (7--13~Mb), heterozygosity-normalized pairwise mismatch is computed as
+\begin{equation}
+R_{ij} = \frac{\sum_{s \in S_{ij}} \mathbf{1}(g_{is} \neq g_{js})}{\sum_{s \in S_{ij}} 2 p_s (1 - p_s)},
+\end{equation}
+where $p_s$ is the panel allele frequency at site $s$. In the flat baseline, $R_{ij}$ is double-centered by individual medians $b_i$ across all peers \citep{goldman2026viking}. In the label-blind adaptive screen, autosomes are partitioned into three disjoint chromosome sets used in rotation for training, validation, and held-out scoring. Without accessing locality, date, ancestry, or family metadata, the model fits a hierarchical partition of individuals on training chromosomes, validates splits on validation chromosomes by held-out root mean squared error (RMSE), and predicts expected pairwise sharing $\hat{R}_{ij}$ on held-out chromosomes alongside regional 10~cM sharing adjustments.
+
+Pairs meeting overlap floors ($\ge 3{,}000$ shared SNPs and $\ge 600$ transversions, excluding damage-restricted libraries) are evaluated for mismatch deficit relative to $\hat{R}_{ij}$ (ordinary screen: standardized $Z_{\mathrm{all}} \ge 4.43$, $Z_{\mathrm{tv}} \ge 2.0$, and $\ge 5\%$ mismatch deficit; wider routing screen: $Z_{\mathrm{all}} \ge 1.5$ and $Z_{\mathrm{tv}} \ge 0.5$), positive derived-allele and reference-allele excess on both marker panels, and a 22-chromosome duplicate-skeleton identity guard ($R_{ij} \approx 0.50$ uniformly across autosomes). Qualifying pairs enter a two-state $0.75\,e_0$ pseudo-haploid IBD1 hidden Markov model (HMM) evaluated on all SNPs and transversions separately, requiring coincident intervals where both panels agree.
+
+To measure sensitivity to marker thinning order, deterministic marker-stability voting performs 20 reproducible Fisher--Yates priority permutations per chromosome using a 64-bit SplitMix64 seed derived solely from chromosome number, marker class, and draw index (greedy thinning at $\ge 0.035$~cM), paired with 20 count-matched density controls. A pair attains the \texttt{stable} disposition when at least 11 of 20 priority selections support the same complete 12~cM window within an original joint stretch. Automatic selection further ranks each stable pair against at least 19 genetically and coverage-matched reference pairs drawn from separate inferred families, requiring a top-5\% rank. Genome-wide leads failing stability or lacking 19 comparable references retain separate \texttt{genome} or \texttt{unstable} dispositions.
+
+\subsection{Calendar-Aware Multi-Intermediary Graph Search and Family Ranking}
+
+Given a canonical panel and optional companion \texttt{pedigrees.jsonl} file, the graph engine (\texttt{genetic-\allowbreak network-\allowbreak discovery}) enumerates shortest open routes linking unmeasured pairs through up to $k$ intermediaries ($k = 2$ by default), recording route diversity via intermediary-disjoint shortest paths. To avoid dropping contemporaneous links under monotone burial-mean order ($\mathrm{mean\_ce}(B) \le \mathrm{mean\_ce}(A)$), calendar compatibility models each person's birth-year distribution by convolving uniform integer burial dates over the published date range with uniform ages at death (0--100~years when osteological age is unavailable). Each undirected kinship arm allows up to 180~years between births (including contemporaries), and directed generation queries test 12--60~years per step; joint compatibility mass is the fraction of birth-year assignments satisfying every arm simultaneously. Contradictory archive dates remain flagged on hold without entering date scores.
+
+For choosing which connected family matches a withheld query individual or query pair $(Q)$ across a disconnected break, we compare two frozen rules over total called segment lengths ($\ge 8$~cM, retaining measured zeros) across candidate multi-person families $F$:
+\begin{equation}
+S_{\max}(Q, F) = \max_{q \in Q,\, f \in F} L(q, f), \qquad
+S_{\mathrm{two}}(Q, F) = \max_{\substack{q_1 \neq q_2 \in Q \\ f_1 \neq f_2 \in F}} \frac{L(q_1, f_1) + L(q_2, f_2)}{2},
+\end{equation}
+requiring distinct query and family members in $S_{\mathrm{two}}$ (for single-person queries, two distinct members $f_1 \neq f_2 \in F$). Rules are evaluated across all markers, transitions, and transversions by uniquely correct top-ranked family selections and macro-averaged group credit.
+
+\subsection{Modern-to-Historical Placement and Multi-Carrier Copy Resolution}
+
+Modern placement freezes 41,315 candidate 12~cM windows shared by pairs of public living participants before consulting any historical genome. We separate two distinct placement regimes:
+\begin{enumerate}
+\item \textbf{Single-hop placement.} A frozen modern window shared by $(M_1, M_2)$ matches one historical burial $A$ directly, and the search extends across a measured historical link $A \leftrightarrow B$ sharing positive physical overlap and at least 4~cM with the modern window, with no requirement that $(M_1, M_2)$ match $B$ directly.
+\item \textbf{Dual-carrier same-locus concordance.} The same frozen modern window shared by $(M_1, M_2)$ matches both $A$ and $B$ independently, and $A$ and $B$ share a measured historical segment overlapping that same window by at least 4~cM (collapsed to distinct 10~cM chromosome bins and unique living participants).
+\end{enumerate}
+Both regimes are calibrated against 9,999 matched reassignments (seed 1348) that move each burial's complete bundle of modern matches together inside registered site, population-stratum, and direct-assay blocks (\texttt{blocks.tsv}) on the fixed historical graph. Specificity is tested via an any-chromosome control (requiring $A$ and $B$ to share a link anywhere in the genome regardless of interval overlap), restriction to movable blocks of size at least 2 (excluding singleton blocks \texttt{I14852.AG.TW} and \texttt{I14897.AG.TW}), and leave-one-out burial holdouts removing each candidate hub symmetrically from entries, links, and blocks.
+
+To test whether a dual-carrier overlap reflects one transmitted chromosome copy across all four individuals $(M_1, M_2, A, B)$ or two opposite copies carried through the middle burial, we evaluate high-confidence diploid genotypes ($\mathrm{GP}_{\max} \ge 0.99$ in archived \texttt{GLIMPSE2} \citep{rubinacci2023} HDF5 calls for both medieval burials, aligned site-by-site against \texttt{AADR v66.p1} \texttt{PUB.snp} \texttt{REF/ALT} alleles and checked against raw pseudo-haploid \texttt{I14903.AG} homozygous calls, paired with non-missing Bray array calls \texttt{BB.npz}). Under Bray allele frequencies $p_s$ and genotyping/imputation error $\epsilon = 0.005$ (emission matrix $\mathbf{E}$ over true genotypes $\{0,1,2\}$), let $P_M(g_1, g_2 \mid h)$ denote the probability of observing modern genotypes $(g_1, g_2)$ sharing allele $h \in \{0,1\}$, and let $P_A(h) = \sum_{u \in \{0,1\}} q_s^{1-u} p_s^u (\mathbf{g}_A \mathbf{E}^\top)_{h+u}$ (similarly $P_B(h)$) marginalize posterior probabilities over the unshared allele. At each high-confidence site $s$, we evaluate four likelihoods:
+\begin{align}
+L_{\mathrm{1copy}}(s) &= \sum_{h \in \{0,1\}} \pi_s(h)\, P_M(g_1, g_2 \mid h)\, P_A(h)\, P_B(h), \\
+L_{\mathrm{2copy}\text{-}A}(s) &= \sum_{h_1, h_2 \in \{0,1\}} \pi_s(h_1)\pi_s(h_2)\, (\mathbf{g}_A \mathbf{E}^\top)_{h_1+h_2}\, P_M(g_1, g_2 \mid h_1)\, P_B(h_2), \\
+L_{\mathrm{sep}}(s) &= \left(\sum_{h_1} \pi_s(h_1)\, P_M(g_1, g_2 \mid h_1)\right)\left(\sum_{h_2} \pi_s(h_2)\, P_A(h_2)\, P_B(h_2)\right),
+\end{align}
+with $L_{\mathrm{2copy}\text{-}B}(s)$ symmetric in $A$ and $B$, and $\pi_s(0) = 1 - p_s$, $\pi_s(1) = p_s$. We report summed log-likelihood ratios $\mathrm{LLR}_{1\mathrm{v}2} = \sum_s \log L_{\mathrm{1copy}}(s) - \max(\sum_s \log L_{\mathrm{2copy}\text{-}A}(s), \sum_s \log L_{\mathrm{2copy}\text{-}B}(s))$ and $\mathrm{LLR}_{1\mathrm{vs}} = \sum_s \log L_{\mathrm{1copy}}(s) - \sum_s \log L_{\mathrm{sep}}(s)$ separately on all sites and transversions, alongside four-way opposite-homozygote counts ($c_4$), unbroken zero-conflict core spans, and background carrier counts across all 467 Bray participants. Summed ratios across linked markers measure relative model fit, leaving calibrated posterior odds unestimated.
+
+For ancient three-person trios $(A, B, C)$ lacking diploid imputation, a separate joint genome-wide pedigree model compares 70 inheritance configurations (including unsampled generations) across direct ($A$--$C$ only), masked (each site assigned solely to $A$--$B$ or $B$--$C$), and joint ($A$--$B$--$C$) observation views, tested on documented three-generation families from Guam and M\"{o}dling and 832 simulated pedigrees per map. On raw BAM reads in the Abaco chromosome~7 window (122.73--134.73~cM), an analogous six-hypothesis read likelihood compares independent draws, single pairs ($AB$, $BC$, $AC$), one common copy across all three, and different copies in the middle burial.
+
+\section{Results}
+
+\subsection{Adaptive Background Control, Cross-Regional Recovery, and Sparse-Marker Attrition}
+
+Cross-fitted hierarchical background estimation suppresses structured false positives in archipelagic cohorts where flat pooling fails (Table~\ref{tab:screening}; Figure~\ref{fig:screen}A). In the pooled Pacific panel (302 individuals across early and later periods), flat double-centering shifted individual medians sufficiently to flag all 3,375 later Guam--Saipan pairs (3,135 at Tier~1) and all 9 unrelated Fiji comparisons. Learning a label-blind hierarchy on disjoint chromosome sets retained five recurring Pacific divisions, lowered held-out prediction RMSE from 0.0585 to 0.0198 on all SNPs ($-66\%$, range 66--67\% across rotations) and from 0.0648 to 0.0336 on transversions ($-48\%$, range 47--49\%), reduced Guam--Saipan flags from 3,375 to 0 of 3,375, and flagged 0 of 9 unrelated Fiji pairs and 0 of 16,109 cross-period pairs. Under this adjustment, 93 of 128 testable Pacific controls were flagged (90 with segment support, of which 88 of 89 screened pairs passed $\ge 11$ of 20 marker-stability draws; the 35 missed controls belonged to the more distant archive category).
+
+\begin{figure}[t!]
+\centering
+\includegraphics[width=0.98\textwidth]{figures/fig1_adaptive_screening_and_attrition.pdf}
+\caption{Adaptive hierarchical background control and sparse-marker segment attrition. (A)~Three-fold cross-fitted held-out RMSE comparing flat single-population double-centering against the label-blind adaptive hierarchy across Pacific, Viking, and Medieval panels; inset summarizes Guam--Saipan false-flag suppression (3,375 to 0). (B)~Retention versus loss among flagged Vienna Basin archive first-degree pairs when requiring a stable 12~cM segment ($\ge 11$ of 20 priority selections), stratified by jointly observed SNP count.}
+\label{fig:screen}
+\end{figure}
+
+In cohorts without strong discrete substructure, adaptive screening reproduces the flat baseline and highlights the sensitivity cost of fixed 5\% deficit cutoffs. Across 545,157 scored Viking pairs, every rotation retained a single population (0\% RMSE change), flagging 66 of 68 annotated relatives and 0 of 594 scored background pairs; across 529,556 cross-site pairs, imposing the 5\% mismatch deficit rule retained 2 of 5 previously supported cross-site pairs and missed Staraya Ladoga \texttt{VK20} $\times$ V\"{a}sterhus \texttt{wes056} (3.0\% adjusted deficit, $Z_{\mathrm{all}} = 4.37$) \citep{goldman2026viking}. In the 36-person Erfurt--Norwich panel, RMSE improved by under 0.6\%, all 4 Erfurt annotated relatives passed, and 2 of 3 Norwich sibling pairs triggered the identity safeguard due to low mismatch ratios, underscoring why identity holds require burial-code inspection and why the adaptive screen runs alongside the flat pan-regional baseline.
+
+\begin{table}[t!]
+\centering
+\caption{Adaptive screening recovery, false-flag control, and sparse-marker segment attrition across public cohorts.}
+\label{tab:screening}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabularx}{\textwidth}{@{}lrrrrY@{}}
+\toprule
+Cohort and benchmark & Scored pairs & Controls & Background / negative & Stable subset & Principal trade-off \\
+\midrule
+Pacific pooled (adaptive) & 41,642 & 93 / 128 & 0 / 3,375 Marianas & 88 / 89 screened & $-66\%$ RMSE; misses 35 distant kin \\
+Viking cross-site (adaptive) & 529,556 & 66 / 68 (all) & 0 / 594 background & 2 / 5 prior tracts & 5\% deficit misses \texttt{VK20}$\times$\texttt{wes056} \\
+Americas continental & 707,651 & 139 / 196 & 0 / 454,772 cross-region & 76 automatic & Wider routing checks 1.91\% (138 / 139) \\
+Americas + regional refits & 707,651 & 153 / 196 & 3 duplicate skeletons & 42 unlisted both & Regional fits recover 9 unstable controls \\
+Vienna Basin flags & 155,286 & 1,018 flags & $\le 16$ unlisted cut & 726 / 1,018 & 276 of 292 lost were recorded kin \\
+Falbygden flags & 4,028 & 79 flags & 0 unlisted cut & 64 / 79 & 13 of 15 lost were recorded kin \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Scaling the adaptive workflow across 1,223 deduplicated ancient individuals from the Americas (707,651 directly tested pairs across 25 countries and territories) quantified both routing efficiency and regional sensitivity. Before refitting, the 22-chromosome identity guard isolated three previously duplicated individuals across publications (\texttt{I9056}/\texttt{JBT019} and \texttt{I9057}/\texttt{JBT013} at Jabuticabeira~II; \texttt{PI-51}/\texttt{PDI010} at Paso del Indio; mismatch ratios 0.468--0.527 on all SNPs and transversions). Continentally, exhaustive testing recovered 139 of 196 recorded controls; the wider genome-wide routing screen evaluated 13,510 pairs (1.91\% of tested pairs, avoiding 98.1\% of exhaustive segment runs) and already captured 138 of those 139 controls. Adding four regional refits raised combined recovery to 153 of 196 controls (recovering 9 of 21 controls withheld for unstable continental predictions), with 0 of 454,772 cross-region pairs carrying a recurring segment.
+
+Calibration on the European benchmark panels quantifies the cost of treating segment stability as a mandatory gate (Figure~\ref{fig:screen}B). Across all 1,018 genome-wide flags in the Vienna Basin, requiring $\ge 11$ of 20 stability votes retained 726 and removed 292 pairs, of which 276 carried combined archive/published relative assignments (259 in AADR alone), leaving an upper bound of at most 16 false leads prevented; in Falbygden, 13 of 15 removed flags were recorded relatives. Stratifying flagged Vienna Basin first-degree archive pairs by shared marker count isolates the coverage threshold: only 4 of 64 flagged first-degree pairs survived stability at 3,000--19,999 shared markers (60 lost), rising to 65 of 82 at 20,000--99,999 markers (17 lost) and 140 of 140 at $\ge 100{,}000$ markers (0 lost). Retaining genome-wide leads alongside separately labeled stable-segment subsets preserves low-overlap relatives without inflating localized segment claims.
+
+\subsection{Calendar-Aware Graph Discovery, Network Boundaries, and Family Ranking}
+
+On the 507-person merged historical network (180 measured pairs across 17 multi-person components), leave-one-link-out masking tests how search depth and chronological rules govern indirect pair recovery (Figure~\ref{fig:graphs}A; Table~\ref{tab:graphs}). Allowing one intermediary recovered 140 of 180 hidden measured links. Expanding to two intermediaries recovered 154 of 180 (adding 14 Erfurt--T\`{a}rrega pairs and raising Jewish-panel retrieval from 54 to 68 of 70), with 136 of 417 open suggestions supported by at least two intermediary-disjoint shortest routes. Allowing three or unlimited intermediaries added only two Guam pairs (156 of 180); the remaining 24 links severed their components into disconnected pieces unreachable at any depth.
+
+\begin{figure}[t!]
+\centering
+\includegraphics[width=0.98\textwidth]{figures/fig2_calendar_graphs_and_family_ranking.pdf}
+\caption{Calendar-aware multi-intermediary retrieval and cross-panel family ranking. (A)~Hidden measured pairs recovered across 1, 2, 3, and unlimited intermediaries in the 507-person merged network ($n = 180$) under calendar-compatible ranges versus monotone burial-mean ordering, alongside the flat 87-pair continuous-interval localization floor and the Erfurt--T\`{a}rrega sub-panel ($n = 70$). (B)~Uniquely correct top-ranked family choices across 95 Pacific pair queries and 148 external pair queries in six independent cohorts comparing the strongest individual match against the mean of the best two distinct comparisons.}
+\label{fig:graphs}
+\end{figure}
+
+Replacing calendar-compatible date ranges with monotone burial-mean ordering reduced two-intermediary retrieval from 154 to 117 of 180 (a loss of 37 recoveries). Erfurt mother--son pair \texttt{I14850} $\times$ \texttt{I14853} illustrates the mechanism: with their direct link hidden, the shortest segment path traverses \texttt{ROQ7} and \texttt{I13863} with non-monotone burial means (1346, 1348, 1325, 1344~CE), which monotone ordering rejects from either direction. Supplying companion family records (\texttt{pedigrees.jsonl}) restores grave~51 daughter \texttt{I14898} as a single-intermediary contact between her mother and brother (lifting one-intermediary Jewish-panel recovery from 54 to 55 of 70 and searchable medieval pairs from 69 to 72) without altering measured placement paths. Across all 180 masked trials, continuous 4~cM interval localization remained fixed at 87 pairs across every search depth (84 in the Pacific and 3 in the Jewish panel, all representing the same chromosome~10 trio \texttt{ROQ4}--\texttt{I13862}--\texttt{I14738}), separating graph-level contact recovery from shared-locus localization. Breaking ranking ties with broad calendar ranges changed one boundary decision at rank 25 (61 vs.\ 61.67 expected recoveries), indicating that broad dates act primarily to exclude chronologically incompatible paths, leaving contemporaneous candidate ordering unchanged.
+
+Direct screening across disconnected panels marks where graph search stops. Testing all 2,992 scorable pairs separating the Mediterranean and Erfurt--T\`{a}rrega panels yielded 0 qualifying bridges (8 reached the wider screen, 4 within 200 mean years, none passing allele symmetry and segment checks). Only two group-joining comparisons fell within 200 mean years (\texttt{QED-2} from Mount Lebanon against Hvar burials \texttt{I33809} and \texttt{I33893}; 415,544 and 468,297 shared markers, matching background expectations), rising to five under shorter exploratory links. All four positive controls passed 19--20 of 20 stability votes, yet Hvar control \texttt{I33886} $\times$ \texttt{I33810} had only 14 matched comparison pairs (best attainable rank $1/15 = 6.7\%$, short of the 19-pair minimum for top 5\%); supplying that recorded link restored a third-person search recovering the 24.99~cM chromosome~5 overlap shared across \texttt{I33886}--\texttt{I33810}--\texttt{I33888}. Separately, comparing disconnected groups between the 26 connected medieval Jewish burials and the two Qornet ed-Deir relatives (\texttt{QED-2}, \texttt{QED-7}) ranked Erfurt burial \texttt{I14741} first and second among 52 pairs on all markers ($+0.882$ and $+0.868$), well below the 4.43 screen cutoff and dropping \texttt{QED-7} to 24th on transversions ($-0.098$).
+
+\begin{table}[t!]
+\centering
+\caption{Hidden-link retrieval and cross-panel family ranking performance across seven populations.}
+\label{tab:graphs}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabularx}{\textwidth}{@{}lrrrY@{}}
+\toprule
+Graph or family ranking benchmark & $N$ & Primary rule & Comparator rule & Key finding \\
+\midrule
+Merged hidden links (depth 1 $\rightarrow$ 2) & 180 & 140 $\rightarrow$ 154 & 107 $\rightarrow$ 117 (monotone) & Monotone means lose 37 pairs \\
+Jewish panel hidden links (depth 1 $\rightarrow$ 2) & 70 & 54 $\rightarrow$ 68 & 55 $\rightarrow$ 68 (with records) & 3 of 70 localized on chr~10 trio \\
+Pacific pair family ranking (all SNPs) & 95 & 95 (strongest) & 95 (best two distinct) & Tied on all SNPs; 61 / 62 single \\
+Pacific pair family ranking (transversions) & 95 & 91 (strongest) & 93 (best two distinct) & $+2$ TV gains in 5-person groups \\
+External six panels, pair queries (all SNPs) & 148 & 145 (strongest) & 145 (best two distinct) & 3 tied at zero; 134 / 142 single \\
+External six panels, pair queries (transversions) & 148 & 71 (strongest) & 72 (best two distinct) & $+1$ in Britain; 0 / 46 TV in Switzerland \\
+External lower-coverage pairs ($<300\mathrm{k}$ SNPs) & 39 & 36 all / 11 TV & 36 all / 11 TV & Zero gain from combining matches \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Across disconnected-family selection benchmarks (Figure~\ref{fig:graphs}B; Table~\ref{tab:graphs}), withholding all outside links of each query person or query pair tested whether averaging two distinct family comparisons improves upon the single strongest match. In the Pacific panel (120 Mariana Islands burials, 7,140 measured pairs), both $S_{\max}$ and $S_{\mathrm{two}}$ chose the recorded family outright in 95 of 95 eligible pair queries and 61 of 62 individual queries on all markers (including all 16 queries missed by earlier adaptive screens); on transversions, $S_{\mathrm{two}}$ increased pair recovery from 91 to 93 of 95. Freezing both rules for external validation across 148 pair searches from 19 connected families in six independent panels (Cassidy Britain, Furtw\"{a}ngler Switzerland, Gretzinger Britain, Liu China, Narasimhan Russia, Villalba-Mouco Spain) yielded 145 of 148 outright all-marker recoveries under both rules (macro-averaged group rate 95.07\%). On transversions, $S_{\mathrm{two}}$ improved one well-covered Dorset pair (\texttt{WBK17} $\times$ \texttt{WBK40}, shifting overall transversion recovery from 71 to 72 of 148, $+0.44$ percentage points macro-averaged), yielded zero gain across the other five panels (all 46 Swiss transversion searches tied at zero due to absent 8~cM transversion tracts), yielded zero gain across 39 lower-coverage searches ($<300{,}000$ SNPs; 36 all-marker and 11 transversion recoveries under both rules), and lost one transition choice in single-person Swiss queries (131 to 130). The strongest individual match therefore remains the default general ranking rule.
+
+\subsection{Multi-Century Modern Placement: Single-Hop Fragility vs.\ Dual-Carrier Concordance}
+
+Applying 41,315 preselected 12~cM modern pair windows across all 507 historical profiles (19,282,076 scorable comparisons; 25,653 direct matches) exposed a clear operational boundary between single-hop placement and dual-carrier same-locus concordance (Figure~\ref{fig:modern}A; Table~\ref{tab:placement}). Under single-hop continuation ($\ge 4$~cM physical and genetic overlap along a historical link without requiring a direct match to the destination burial), 728 of 1,916 living participants reached a second historical person under compatible dates against a 9,999-draw matched-reassignment mean of 711.2 (upper-tail $p = 0.0970$; 634 vs.\ 624.4 under monotone mean dates, $p = 0.2667$). Pacific direct matches were sensitive to allele-frequency reference choice: switching from the broad reference (14,362 matches) to a family-excluded local reference (696 matches) retained only 129 matches in the intersection. Restricting the merged search to those 129 retained Pacific matches alongside all 11,291 non-Pacific matches reduced single-hop reach to 297 against 267.8 expected ($p = 0.0623$), leaving only 4 participants reaching a wholly earlier burial (all passing through one Guam pair, \texttt{I24527}--\texttt{I24525}, against 1.7 expected, $p = 0.2288$, with neither modern window directly qualifying at the earlier burial).
+
+\begin{figure}[t!]
+\centering
+\includegraphics[width=0.98\textwidth]{figures/fig3_modern_placement_and_diploid_loci.pdf}
+\caption{Modern-to-medieval placement specificity and diploid single-copy resolution. (A)~Observed counts divided by 9,999-draw matched-reassignment means across single-hop placement regimes (amber), the any-chromosome specificity control (gray), and dual-carrier same-locus concordance including leave-one-out holdouts (blue). (B)~Unbroken diploid zero-conflict cores (blue) and edge-conflict margins (coral) across all 9 concordant Erfurt--T\`{a}rrega loci ($\mathrm{GP} \ge 0.99$), annotated with zero-conflict carrier counts across all 467 living Bray participants. (C)~Four-person diploid single-copy versus opposite-copy log-likelihood ratios ($\mathrm{LLR}_{1\mathrm{v}2}$) on all high-confidence markers (blue) and transversions alone (teal positive, red negative on chr~6:60--69~cM with 16 transversions).}
+\label{fig:modern}
+\end{figure}
+
+Within the Erfurt--T\`{a}rrega network itself, single-hop placement displayed hub fragility even after relaxing monotone burial-mean ordering. Monotone single-hop reach stood at 122 participants against 110.3 expected ($p = 0.2254$); undirected calendar-compatible traversal raised reach to 192 against 161.6 ($p = 0.0445$ at 4~cM; 159 vs.\ 123.5, $p = 0.0114$ at 7~cM). Holding out the single high-degree Erfurt burial \texttt{I14903.AG} symmetrically from entries, links, and its reassignment block removed single-hop separation at every overlap threshold: 129 vs.\ 124.3 ($p = 0.3319$) at 4~cM, 100 vs.\ 90.2 ($p = 0.1903$) at 7~cM, and 89 vs.\ 79.3 ($p = 0.1750$) at 8~cM (Table~\ref{tab:placement}).
+
+\begin{table}[t!]
+\centering
+\caption{Matched-reassignment calibration (9,999 draws, seed 1348) separating single-hop placement from dual-carrier same-locus concordance.}
+\label{tab:placement}
+\scriptsize
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Regime and scenario & Metric & Observed & Null mean & Fold ratio & Upper-tail $p$ \\
+\midrule
+Single-hop: merged 507, compatible dates & Participants & 728 & 711.17 & 1.02$\times$ & 0.0970 \\
+Single-hop: merged 507, post-Pacific local ref & Participants & 297 & 267.78 & 1.11$\times$ & 0.0623 \\
+Single-hop: Jewish panel, monotone means & Participants & 122 & 110.32 & 1.11$\times$ & 0.2254 \\
+Single-hop: Jewish panel, undirected full (4~cM) & Participants & 192 & 161.63 & 1.19$\times$ & 0.0445 \\
+Single-hop: Jewish panel, undirected holdout \texttt{I14903.AG} & Participants & 129 & 124.27 & 1.04$\times$ & 0.3319 \\
+\midrule
+Specificity control: dual-carrier, any chromosome & Trios & 51 & 43.90 & 1.16$\times$ & 0.1863 \\
+Dual-carrier same-locus: merged post-Pacific ($\ge 4$~cM) & Participants & 23 & 3.31 & 6.95$\times$ & 0.0002 \\
+Dual-carrier same-locus: Jewish full ($\ge 4$~cM) & Loci (trios) & 9 (16) & 1.20 (1.96) & 7.49$\times$ & 0.0002 \\
+Dual-carrier same-locus: movable blocks only ($\ge 4$~cM) & Loci (trios) & 8 (15) & 0.87 (1.62) & 9.24$\times$ & 0.0003 \\
+Dual-carrier same-locus: holdout \texttt{I14903.AG} (all) & Loci (trios) & 3 (3) & 0.62 (0.62) & 4.87$\times$ & 0.0097 \\
+Dual-carrier same-locus: holdout \texttt{I14903.AG} (movable) & Loci (trios) & 2 (2) & 0.29 (0.29) & 6.91$\times$ & 0.0307 \\
+Dual-carrier same-locus: holdout \texttt{I14741} / \texttt{I13863} / \texttt{I14850} & Loci & 6 / 6 / 6 & 0.61--0.77 & 7.7--9.9$\times$ & 0.0002--0.0024 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Requiring \textbf{dual-carrier same-locus concordance} altered the signal-to-null contrast across the entire merged network. After the local Pacific reference check across all 507 historical burials, exactly 23 living participants matched both linked historical burials directly on the same window against 3.31 expected ($p = 0.0002$). Every one of those 23 living participants belonged to the Bray Ashkenazi array and fell on 7 medieval pairs inside the Erfurt--T\`{a}rrega network, forming 16 modern--medieval quartets across 9 distinct genomic loci on 8 chromosomes (chromosomes~1, 2, 4, 5, 6 [two loci], 8, 10, and 22). Ignoring chromosomal coordinates in the any-chromosome specificity control yielded 51 trios against 43.90 expected ($p = 0.1863$; 72 participants vs.\ 61.02, $p = 0.0733$). Imposing $\ge 4$~cM same-locus overlap reduced the null expectation more than 20-fold (43.90 to 1.96 trios; 23.47 to 1.20 10~cM bins) and retained 16 trios and 9 loci ($p = 0.0002$ across trios, loci, and participants; 8 loci vs.\ 1.02 at $\ge 8$~cM, $p = 0.0003$). Enrichment survived excluding singleton reassignment blocks (\texttt{I14852.AG.TW} and \texttt{I14897.AG.TW}: 8 movable loci vs.\ 0.87, $p = 0.0003$) and survived every leave-one-out burial holdout: withholding \texttt{I14903.AG} retained 3 non-\texttt{I14903} loci (\texttt{ROQ7}$\times$\texttt{I14852} on chr~1, \texttt{I14740.SG}$\times$\texttt{I14850.AG} on chr~5, and \texttt{I14850.AG}$\times$\texttt{I14853.AG} on chr~10) against 0.62 expected ($p = 0.0097$; 2 movable loci vs.\ 0.29, $p = 0.0307$; withholding both \texttt{I14903.AG} and \texttt{I14741.AG.TW}: 3 vs.\ 0.53, $p = 0.0069$), and holding out \texttt{I14741.AG.TW}, \texttt{I13863.AG.TW}, or \texttt{I14850.AG} each retained 6 movable loci ($p = 0.0002$--$0.0024$).
+
+Diploid allele checks on archived \texttt{GLIMPSE2} calls ($\mathrm{GP}_{\max} \ge 0.99$) tested whether these 9 loci ride one transmitted chromosome copy over opposite parental chromosomes (Figure~\ref{fig:modern}B--C; Table~\ref{tab:loci}). Per-site \texttt{REF/ALT} alignment against \texttt{AADR v66.p1} \texttt{PUB.snp} across all 40,759 overlapping sites on the 8 chromosomes matched raw pseudo-haploid \texttt{I14903.AG} calls at 0.9972--1.0000 across 10,038 high-confidence homozygous sites (Bray-to-1000G allele-frequency correlation $r = 0.886$--$0.903$). Across all 16 quartets, medieval pairs carried 0 opposite homozygotes, and diploid likelihoods favored $H_{\mathrm{1copy}}$ over both opposite-copy inheritance ($\mathrm{LLR}_{1\mathrm{v}2} = +23.05$ to $+168.30$) and independent copies ($\mathrm{LLR}_{1\mathrm{vs}} = +27.57$ to $+69.33$). On transversions alone, 8 of 9 loci favored $H_{\mathrm{1copy}}$ over $H_{\mathrm{2copy}}$ ($+1.88$ to $+32.93$); the sole exception was chr~6 (60.07--69.00~cM, \texttt{I14741}$\times$\texttt{I14903}), where all three seeds carried 0 conflicts across 16 transversions and positive $\mathrm{LLR}_{1\mathrm{vs}}$ ($+0.89$ to $+3.28$) alongside $\mathrm{LLR}_{1\mathrm{v}2} = -0.51$ to $-0.38$. On chr~5 (\texttt{I14740}$\times$\texttt{I14850}), transversion $\mathrm{LLR}_{1\mathrm{v}2} = +6.49$ and $\mathrm{LLR}_{1\mathrm{vs}} = -0.06$ across 24 transversions including one edge conflict at 142.08~cM.
+
+\begin{table}[t!]
+\centering
+\caption{Diploid single-copy allele checks ($\mathrm{GP} \ge 0.99$) across all 9 dual-carrier concordant loci (16 quartets, 23 living Bray participants).}
+\label{tab:loci}
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}rllrrrrrr@{}}
+\toprule
+Chr & Span (cM) & Medieval pair & Seeds & $n_{99}$ & $c_4$ (core cM) & All $\mathrm{LLR}_{1\mathrm{v}2}$ & TV $\mathrm{LLR}_{1\mathrm{v}2}$ (TV $n_{99}$) & 0-conflict \\
+\midrule
+1 & 90.35--99.00 (8.65) & \texttt{I14852}$\times$\texttt{ROQ7} & 1 & 143 & 0 (8.65) & $+89.0$ & $+3.4$ (22) & 2 / 467 \\
+2 & 137.00--148.00 (11.00) & \texttt{I13863}$\times$\texttt{I14903} & 1 & 233 & 3 (9.72) & $+98.1$ & $+2.8$ (39) & 1 / 467 \\
+4 & 22.65--33.00 (10.35) & \texttt{I14741}$\times$\texttt{I14903} & 5 & 173--174 & 0--1 (10.30--10.35) & $+90.1$--$+109.3$ & $+19.7$--$+32.9$ (41--42) & 11 / 467 \\
+5 & 135.01--145.00 (9.99) & \texttt{I14740}$\times$\texttt{I14850} & 1 & 198 & 1 (7.08) & $+138.4$ & $+6.5$ (24) & 1 / 467 \\
+6 & 60.07--69.00 (8.93) & \texttt{I14741}$\times$\texttt{I14903} & 3 & 96--97 & 0 (8.93) & $+32.4$--$+43.3$ & $-0.5$--$-0.4$ (16) & 5 / 467 \\
+6 & 113.00--123.93 (10.93) & \texttt{I13868}$\times$\texttt{I14903} & 1 & 374 & 7 (6.79) & $+168.3$ & $+22.7$ (57) & 1 / 467 \\
+8 & 129.00--141.00 (12.00) & \texttt{I13863}$\times$\texttt{I14903} & 2 & 168 & 0--2 (11.47--12.00) & $+23.0$--$+27.9$ & $+5.6$--$+7.7$ (29) & 3 / 467 \\
+10 & 132.42--137.00 (4.58) & \texttt{I14850}$\times$\texttt{I14853} & 1 & 112 & 0 (4.58) & $+38.8$ & $+1.9$ (18) & 4 / 467 \\
+22 & 31.35--42.00 (10.65) & \texttt{I14736}$\times$\texttt{I14903} & 1 & 220 & 4 (8.76) & $+46.2$ & $+13.7$ (42) & 2 / 467 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Five of 9 loci (10 of 16 quartets) showed zero four-way opposite homozygotes across the entire overlap interval (4.58--12.00~cM). At the cross-site T\`{a}rrega--Erfurt locus on chromosome~1 (\texttt{ROQ7}$\times$\texttt{I14852}, 90.35--99.00~cM), Bray participants \texttt{B0124} and \texttt{B0417} were the sole 2 of 467 living individuals with zero conflicts against the medieval pair (0 of 465 outside them; background median 12.0 conflicts). On all 6 quartets with nonzero conflicts, every four-way conflict localized to one or both window margins (chr~2: 3 sites at 146.72--147.21~cM; chr~4 \texttt{S10024}: 1 site at 22.70~cM; chr~5: 1 site at 142.08~cM; chr~6: 1 site at 113.06~cM and 6 sites at 119.85--120.32~cM; chr~8 \texttt{S19982}: 2 sites at 140.47--140.49~cM; chr~22: 4 sites at 40.11--41.80~cM), leaving unbroken zero-conflict cores of 6.79--11.47~cM consistent with recombination breakpoints accumulated over $\sim$20--24 generations.
+
+\subsection{Trio Identifiability and Opposite-Copy Bounds}
+
+Formal three-person experiments define the mathematical and empirical boundaries of connecting individuals through an intermediary (Figure~\ref{fig:trio}). Across all 832 simulated trios on both the Guam and M\"{o}dling observation maps (covering 1+1 through 4+4 steps on each arm), masking markers jointly observed in endpoints $A$ and $C$ left a line of descent through $B$ and two separate ancestral lines into $B$ identically tied in every single draw (832 of 832 tied; Figure~\ref{fig:trio}A). Without co-observed endpoint sites, single-allele pairwise margins across arms $(A, B)$ and $(B, C)$ cannot distinguish whether $A$ and $C$ connect through one transmitted chromosome or enter $B$ from separate parents. When full joint observations are retained, the three-person model favors true descent in 64, 63, 53, and 39 of 64 trials across 2, 4, 6, and 8 generations on the Guam map (64, 64, 57, and 42 on M\"{o}dling), alongside 0, 0, 2, and 11 (0, 0, 5, and 9) separate-line pairs misclassified as descent; gains over direct $A$--$C$ comparison (51 and 33 at 6--8 generations on Guam; 54 and 32 on M\"{o}dling) vanish when marker density drops to 10\% (29 vs.\ 28 at 8 generations on M\"{o}dling).
+
+\begin{figure}[t!]
+\centering
+\includegraphics[width=0.98\textwidth]{figures/fig4_trio_identifiability_and_copy_resolution.pdf}
+\caption{Three-person pedigree identifiability and opposite-copy haplotype resolution. (A)~Paired 64-trial simulations on Guam and M\"{o}dling observation maps comparing joint three-person and endpoint-only descent recovery against separate-line false preferences and the masked-arms unidentifiability floor (832 of 832 trios tied). (B)~Abaco chromosome~7 (122.73--134.73~cM) raw-read log-likelihoods across four reference and marker regimes, where different chromosome copies in middle burial \texttt{I14875} lead every comparison.}
+\label{fig:trio}
+\end{figure}
+
+Empirical three-generation families expose two complementary behaviors. At M\"{o}dling (\texttt{MGS055}--\texttt{MGS060}--\texttt{MGS080}), transversion segment scanning missed both parent--child intervals (peak uninterrupted scores 9.52 and 6.23 below the scanner's opening penalty of 10), and the genome-wide joint fit recovered the three-generation structure on both marker sets (36,247 all SNPs and 7,136 transversions; beating full siblings in 64 of 64 chromosome-matched subsets). On Guam (\texttt{I24576}--\texttt{I24517}--\texttt{I24596}), transversions favored three generations and all markers favored a parent with two full siblings (25 of 64 subsets favoring three generations); restricting both families to the exact same 9,748 positions and call masks (3,150 three-way sites) kept M\"{o}dling on three generations on both sets and left Guam on siblings, pointing to population-history effects beyond missingness alone.
+
+Finally, raw-read evaluation of the overlapping Bahamian chromosome~7 interval (122.73--134.73~cM) discovered in the Americas sweep provides a direct empirical counterpart to Study 14's single-copy loci (Figure~\ref{fig:trio}B). Imperial Lighthouse Cave (\texttt{I13320}, 1033--1159~CE) and Bill Johnson's Cave (\texttt{I14875}, 772--973~CE, 72.8~km distant) ranked top 1--3 of 251 autosomal 12~cM windows across Caribbean and Bahamian references on both all markers and transversions; Bill Johnson's Cave overlapped the same window with Hope Town (\texttt{I14922}, 893--994~CE, 4.5~km away), and the outer pair \texttt{I13320} $\times$ \texttt{I14922} scored negatively on transversions under both references. Evaluating six read-level trio explanations at jointly covered sites favored \textbf{different chromosome copies} in middle individual \texttt{I14875} in every regime ($+44.95$ vs.\ $+22.31$ Caribbean all; $+7.45$ vs.\ $-0.05$ Caribbean transversions; $+52.89$ vs.\ $+42.61$ Bahamas all; $+9.70$ vs.\ $+3.81$ Bahamas transversions), separating only marginally from a single cave-pair match on Caribbean transversions ($+7.45$ vs.\ $+7.35$). Contrasting Abaco chromosome~7 against the 9 medieval Jewish loci illustrates why interval overlap alone leaves shared-copy inheritance open pending explicit multi-carrier allele testing.
+
+\section{Discussion}
+
+Synthesizing cross-cohort screening, portable graph discovery, modern haplotype placement, and formal identifiability controls yields four operational design principles for repository-scale paleogenomic kinship analysis.
+
+First, background calibration and segment validation serve distinct roles and belong on separate reporting tracks. Label-blind cross-fitted hierarchies remove structured population inflation (3,375 to 0 Guam--Saipan false flags) without relying on potentially noisy site or ancestry labels, paired with 22-chromosome duplicate guards that catch cross-study re-sequencing before background fitting. Because fixed 5\% deficit cutoffs can miss distant cross-site relatives in unstructured panels (such as \texttt{VK20} $\times$ \texttt{wes056}) and mandatory segment stability removes 60 of 64 flagged first-degree Vienna Basin pairs below 20,000 shared SNPs, production screening should pair adaptive and pan-regional models and report genome-wide leads separately from reproducible-segment calls.
+
+Second, historical kinship graphs gain reach from calendar-compatible multi-intermediary search without requiring complex scoring heuristics. Replacing monotone burial-mean ordering with uniform birth-year compatibility recovers 37 additional hidden pairs at two intermediaries (154 vs.\ 117 of 180) and accommodates contemporaneous relatives whose burial dates invert generational order, with companion \texttt{pedigrees.jsonl} files carrying documented unsegmented kin alongside measured intervals. Across 243 pair queries spanning seven populations, external validation showed that the strongest individual match achieves 240 of 243 outright all-marker family recoveries and leaves little basis to replace it with multi-pair averaging as a general default.
+
+Third, bridging multi-century gaps between living cohorts and historical burials requires separating \textbf{single-hop placement} from \textbf{dual-carrier same-locus concordance}. Across both the 507-person merged graph and the medieval Jewish sub-panel, single-hop continuation remains sensitive to local reference allele frequencies and single high-degree hubs (\texttt{I14903.AG}), serving as a candidate generator and leaving carrier specificity open. Requiring the same frozen modern window to match both linked burials independently on their shared segment reduces the matched-reassignment background more than 20-fold and isolates 9 surviving medieval Erfurt--T\`{a}rrega haplotypes across 8 chromosomes (23 living Bray participants, $p = 0.0002$; surviving every leave-one-out holdout including \texttt{I14903.AG} at $p = 0.0097$). Diploid \texttt{GLIMPSE2} checks indicate that all 16 quartets favor one shared chromosome copy over opposite copies (8 of 9 loci on transversions), with zero-conflict windows (including 2 of 467 Bray carriers on the cross-site \texttt{ROQ7}$\times$\texttt{I14852} chromosome~1 stretch) and unbroken 6.79--11.47~cM cores bounded by edge recombination breakpoints.
+
+Fourth, explicit copy-level and trio identifiability limits define where biological inference stops. Summed log-likelihood ratios over linked markers measure relative fit, leaving calibrated posterior probabilities unestimated; without co-observed endpoint sites, single-allele three-person data leave lineal descent and separate parental lines mathematically tied; and overlapping intervals across three burials can sit on opposite parental chromosomes, as observed on Abaco chromosome~7. Even a single shared 5--12~cM chromosome copy supported across $\sim$20--24 generations in a bottlenecked founder community indicates survival of a shared medieval family haplotype, leaving direct lineal descent from a specific buried skeleton unresolved. As denser regional and early-modern (1500--1900~CE) public genomes enter public archives, the SHA-256-bound \texttt{panel.jsonl} contract, calendar-aware graph engine, dual-carrier concordance screen, and diploid single-copy tests allow new intermediate burials to be incorporated incrementally without rebuilding the underlying framework.
+
+\section*{Data and Code Availability}
+
+{\raggedright All genomic datasets analyzed in this study are publicly available through AADR v66.p1 \citep{mallick2024,akbari2026} (\url{https://doi.org/10.7910/DVN/FFIDCW}), the 1000~Genomes Phase~3 \texttt{GRCh37} haplotype panel, Behar et al.~\citep{behar2013}, Bray et al.~\citep{bray2010} (\texttt{GSE23636}), and ENA public sequencing projects cited in each study's provenance manifest (\texttt{outputs/inputs.tsv}). All analysis code, portable panels, derived tables, regression suites, and figure scripts are publicly available under MIT (code) and CC~BY~4.0 (derived data and documentation) licenses across four repositories: \url{https://github.com/dgoldman0/adna-cross-site-kinship}, \url{https://github.com/dgoldman0/genetic-network-discovery}, \url{https://github.com/dgoldman0/genetic-networks}, and \url{https://github.com/dgoldman0/jewish-genetics}.\par}
+
+\begin{thebibliography}{27}
+\raggedright
+
+\bibitem{alacamli2024}
+Ala\c{c}aml{\i}, E. et al. READv2: advanced and user-friendly detection of biological relatedness in archaeogenomics. \emph{Genome Biology} 25, 216 (2024). \url{https://doi.org/10.1186/s13059-024-03350-3}.
+
+\bibitem{popli2023}
+Popli, D., Peyr\'{e}gne, S. and Peter, B. M. KIN: a method to infer relatedness from low-coverage ancient DNA. \emph{Genome Biology} 24, 10 (2023). \url{https://doi.org/10.1186/s13059-023-02847-7}.
+
+\bibitem{ringbauer2024}
+Ringbauer, H. et al. Accurate detection of identity-by-descent segments in human ancient DNA. \emph{Nature Genetics} 56, 143--151 (2024). \url{https://doi.org/10.1038/s41588-023-01582-w}.
+
+\bibitem{mallick2024}
+Mallick, S. et al. The Allen Ancient DNA Resource (AADR): a curated compendium of ancient human genomes. \emph{Scientific Data} 11, 182 (2024). \url{https://doi.org/10.1038/s41597-024-03031-7}.
+
+\bibitem{akbari2026}
+Akbari, A. et al. Ancient DNA reveals pervasive directional selection across West Eurasia. \emph{Nature} 654, 419--428 (2026). \url{https://doi.org/10.1038/s41586-026-10358-1}.
+
+\bibitem{goldman2026tarrega}
+Goldman, D. S. An Apparent Paternal-Line Second-Degree Relative Pair Linking 1348~CE T\`{a}rrega and 14th-Century Erfurt (2026).
+
+\bibitem{goldman2026viking}
+Goldman, D. S. Cross-Site Ancient DNA Kinship Screening Across the Viking Age: A Staraya Ladoga--V\"{a}sterhus Pedigree and an Unannotated Polish Sibling Pair (2026).
+
+\bibitem{rubinacci2023}
+Rubinacci, S. et al. Imputation of low-coverage sequencing data from 150,119 UK Biobank genomes. \emph{Nature Genetics} 55, 1088--1090 (2023). \url{https://doi.org/10.1038/s41588-023-01438-3}.
+
+\bibitem{behar2013}
+Behar, D. M. et al. No evidence from genome-wide data of a Khazar origin for the Ashkenazi Jews. \emph{Human Biology} 85, 859--900 (2013). \url{https://doi.org/10.3378/027.085.0604}.
+
+\bibitem{bray2010}
+Bray, S. M. et al. Signatures of founder effects, admixture, and selection in the Ashkenazi Jewish population. \emph{Proceedings of the National Academy of Sciences} 107, 16222--16227 (2010). \url{https://doi.org/10.1073/pnas.1004381107}.
+
+\bibitem{waldman2022}
+Waldman, S. et al. Genome-wide data from medieval German Jews show that the Ashkenazi founder event pre-dated the 14th century. \emph{Cell} 185, 4703--4716.e16 (2022). \url{https://doi.org/10.1016/j.cell.2022.11.002}.
+
+\bibitem{barnes2022}
+Barnes, I. et al. Medieval genomes from Norwich reveal early Ashkenazi Jewish ancestry. \emph{Current Biology} 32, 4341--4349.e6 (2022). \url{https://doi.org/10.1016/j.cub.2022.08.036}.
+
+\bibitem{liu2022}
+Liu, Y.-C. et al. Ancient DNA reveals five streams of migration into Micronesia and matrilocality in early Pacific seafarers. \emph{Science} 377, 72--79 (2022). \url{https://doi.org/10.1126/science.abm6536}.
+
+\bibitem{margaryan2020}
+Margaryan, A. et al. Population genomics of the Viking world. \emph{Nature} 585, 390--396 (2020). \url{https://doi.org/10.1038/s41586-020-2688-8}.
+
+\bibitem{rodriguezvarela2023}
+Rodr\'{i}guez-Varela, R. et al. The genetic history of Scandinavia from the Roman Iron Age to the present. \emph{Cell} 186, 32--46.e19 (2023). \url{https://doi.org/10.1016/j.cell.2022.11.024}.
+
+\bibitem{stolarek2023}
+Stolarek, I. et al. Genetic history of East-Central Europe in the first millennium CE. \emph{Genome Biology} 24, 173 (2023). \url{https://doi.org/10.1186/s13059-023-03013-9}.
+
+\bibitem{posth2018}
+Posth, C. et al. Reconstructing the deep population history of Central and South America. \emph{Cell} 175, 1185--1197.e22 (2018). \url{https://doi.org/10.1016/j.cell.2018.10.027}.
+
+\bibitem{fernandes2020}
+Fernandes, D. M. et al. A genetic history of the pre-contact Caribbean. \emph{Nature} 590, 103--110 (2021). \url{https://doi.org/10.1038/s41586-020-03053-2}.
+
+\bibitem{ferraz2023}
+Ferraz, T. et al. Genomic history of coastal societies from eastern South America. \emph{Nature Ecology \& Evolution} 7, 1315--1330 (2023). \url{https://doi.org/10.1038/s41559-023-02114-9}.
+
+\bibitem{sirak2026}
+Sirak, K. et al. Subsistence transition preceded population turnover in the eastern Colombian Andes. \emph{Cell} (2026). \url{https://doi.org/10.1016/j.cell.2026.10.010}.
+
+\bibitem{wang2025}
+Wang, K. et al. Ancient DNA reveals reproductive barrier despite shared Avar-period culture. \emph{Nature} 638, 1007--1014 (2025). \url{https://doi.org/10.1038/s41586-024-08418-5}.
+
+\bibitem{cassidy2024}
+Cassidy, L. M. et al. Continental influx and pervasive matrilocality in Iron Age Britain. \emph{Nature} 637, 1136--1142 (2025). \url{https://doi.org/10.1038/s41586-024-08409-6}.
+
+\bibitem{gretzinger2022}
+Gretzinger, J. et al. The Anglo-Saxon migration and the formation of the early English gene pool. \emph{Nature} 610, 112--119 (2022). \url{https://doi.org/10.1038/s41586-022-05247-2}.
+
+\bibitem{furtwaengler2020}
+Furtw\"{a}ngler, A. et al. Comparison of target enrichment strategies for ancient pathogen DNA. \emph{BioTechniques} 69, 455--459 (2020). \url{https://doi.org/10.2144/btn-2020-0100}.
+
+\bibitem{liu2025}
+Liu, J. et al. East Asian gene flow bridged by northern coastal populations over past 6000 years. \emph{Nature Communications} 16 (2025). \url{https://doi.org/10.1038/s41467-025-56555-w}.
+
+\bibitem{narasimhan2019}
+Narasimhan, V. M. et al. The formation of human populations in South and Central Asia. \emph{Science} 365, eaat7487 (2019). \url{https://doi.org/10.1126/science.aat7487}.
+
+\bibitem{villalbamouco2021}
+Villalba-Mouco, V. et al. Genomic transformation and social organization during the Copper Age--Bronze Age transition in southern Iberia. \emph{Science Advances} 7, eabi7038 (2021). \url{https://doi.org/10.1126/sciadv.abi7038}.
+
+\end{thebibliography}
+
+\end{document}
