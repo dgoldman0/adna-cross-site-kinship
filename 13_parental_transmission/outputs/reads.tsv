@@ -1,0 +1,13 @@
+region	markers	min_reads	predicted	shallow	mixed	checked	agree	major_agree
+inside	all	6	625	5	401	219	216	99
+inside	all	4	625	1	404	220	217	99
+inside	all	8	625	17	395	213	210	97
+inside	tv	6	129	2	82	45	45	15
+inside	tv	4	129	0	83	46	46	15
+inside	tv	8	129	4	81	44	44	14
+flanks	all	6	910	8	586	316	311	132
+flanks	all	4	910	1	588	321	316	135
+flanks	all	8	910	28	575	307	304	127
+flanks	tv	6	182	2	123	57	55	23
+flanks	tv	4	182	0	123	59	57	24
+flanks	tv	8	182	7	121	54	52	23

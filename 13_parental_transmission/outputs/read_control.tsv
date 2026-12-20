@@ -1,0 +1,3 @@
+region	n_sites	raw_R_vs_VK20	n_hom_vs_VK20	opposite_vs_VK20	raw_ibs0_vs_VK20	n_hom_vs_wes056	opposite_vs_wes056	raw_ibs0_vs_wes056
+inside	4836	0.6862	2446	3	0.00123	2403	2	0.00083
+flanks	6304	0.8943	3338	489	0.14649	3279	0	0.0
