@@ -1,0 +1,508 @@
+person	kind	earliest	latest	year_count	age_count	source
+3DT26.SG	burial	-50	350	301	101	Study 9 archive https://doi.org/10.1038/ncomms10326
+A1806.AG	burial	500	700	101	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.03.007
+A1810.AG	burial	600	800	101	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.03.007
+A181015.AG	burial	300	500	101	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.03.007
+A181024.AG	burial	250	450	101	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.03.007
+A181025.AG	burial	250	450	101	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.03.007
+A181029.AG	burial	300	500	101	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.03.007
+A1812.AG	burial	500	700	101	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.03.007
+A1814.AG	burial	650	800	51	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.03.007
+A1824.AG	burial	500	650	51	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.03.007
+ADN001.AG	burial	500	1000	401	101	Study 9 archive https://doi.org/10.1038/s41586-022-05247-2
+AHPS206W.SG	burial	600	900	201	101	Study 9 archive https://doi.org/10.1126/sciadv.adq5864
+ALT-369.SG	burial	600	900	201	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+ALT-442.SG	burial	500	800	201	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+ALT-596.SG	burial	600	900	201	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+ARK-38.SG	burial	557	775	119	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+ASZK-1.SG	burial	306	534	129	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+BOL002_antiquity.AG	burial	30	235	106	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.11.036
+BOL007.AG	burial	161	420	160	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.11.036
+BOL008.AG	burial	135	335	101	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.11.036
+CL102.AG	burial	450	650	101	101	Study 9 archive https://doi.org/10.1038/s41467-018-06024-4
+CL121.AG	burial	450	650	101	101	Study 9 archive https://doi.org/10.1038/s41467-018-06024-4
+COR002.AG	burial	672	943	172	101	Study 9 archive https://doi.org/10.1038/s41467-020-14523-6
+CSK009.AG	burial	500	800	201	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+CSK025.AG	burial	500	800	201	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+CSN013.AG	burial	-700	-200	401	101	Study 9 archive https://doi.org/10.1126/sciadv.abi7673
+CSPF-182.SG	burial	550	700	51	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+DA134.SG	burial	-900	100	901	101	Study 9 archive https://doi.org/10.1038/s41586-018-0094-2
+DA136.SG	burial	-900	100	901	101	Study 9 archive https://doi.org/10.1038/s41586-018-0094-2
+DA143.SG	burial	-900	100	901	101	Study 9 archive https://doi.org/10.1038/s41586-018-0094-2
+DA27_d.SG	burial	165	539	275	101	Study 9 archive https://doi.org/10.1038/s41586-018-0094-2
+GRO021.TW	hold	NA	NA	NA	NA	Study 9 hold ..
+HAD012.AG	burial	300	1100	701	101	Study 9 archive https://doi.org/10.1038/s41586-022-05247-2
+HNJ003.AG	burial	550	750	101	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+HNJ015.AG	burial	550	750	101	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+HUN001.SG	burial	161	428	168	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+I0574.AG	burial	-500	-200	201	101	Study 9 archive https://doi.org/10.1038/ncomms14615
+I0773.AG	burial	306	543	138	101	Study 9 archive https://doi.org/10.1038/s41586-022-05247-2
+I10430.AG	burial	579	823	145	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I10944.AG	burial	-580	-480	1	101	Study 9 archive https://doi.org/10.1073/pnas.2205272119
+I10947.AG	burial	-580	-480	1	101	Study 9 archive https://doi.org/10.1073/pnas.2205272119
+I11153.AG	burial	-505	-209	197	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I11675.AG	burial	-650	-350	201	101	Study 9 archive https://doi.org/10.1073/pnas.2106743119
+I11716.AG	burial	-267	-46	122	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I11991.AG	burial	-449	-50	300	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I12031.AG	burial	316	700	285	101	Study 9 archive https://doi.org/10.1126/science.aav4040
+I12778.AG	burial	-481	-203	179	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I12793.AG	burial	-500	-100	301	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I12844.AG	burial	-434	-54	281	101	Study 9 archive https://doi.org/10.1038/s41586-025-08913-3
+I12848.AG	burial	-496	-232	165	101	Study 9 archive https://doi.org/10.1038/s41586-025-08913-3
+I12927.AG	burial	-50	200	151	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I12991.AG	burial	609	880	172	101	Study 9 archive https://doi.org/10.1016/j.cell.2023.10.018
+I13685.AG	burial	-500	-208	193	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I13862.AG	burial	1150	1400	151	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.002
+I13863.AG.TW	burial	1150	1400	151	101	Study 9 archive ..
+I13864.AG	burial	1150	1400	151	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.002
+I13865.AG	burial	1150	1400	151	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.002
+I13866.AG	burial	1150	1400	151	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.002
+I13867.AG	burial	1150	1400	151	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.002
+I13868.AG	burial	1150	1400	151	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.002
+I13869.AG	burial	1176	1377	102	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.002
+I14106.AG	burial	-300	50	251	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I14347.AG	burial	-471	-176	196	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I14348.AG	burial	-468	-173	196	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I14534.AG	burial	400	700	201	101	Study 9 archive https://doi.org/10.1038/s41586-022-05247-2
+I14542.AG	burial	400	700	201	101	Study 9 archive https://doi.org/10.1038/s41586-022-05247-2
+I14688.AG	burial	-700	-400	201	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I14736.AG	burial	1150	1400	151	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.002
+I14738.SG	burial	1150	1400	151	101	Study 9 archive ..
+I14740.SG	burial	1204	1398	95	101	Study 9 archive ..
+I14741.AG.TW	burial	1185	1389	105	101	Study 9 archive ..
+I14820.AG	burial	1379	1635	157	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I14824.AG	burial	332	561	130	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I14844.AG	burial	1390	1639	150	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I14847.SG	burial	1150	1400	151	101	Study 9 archive ..
+I14850.AG	burial	1197	1395	99	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.002
+I14851.AG	burial	1201	1397	97	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.002
+I14852.AG.TW	burial	1150	1400	151	101	Study 9 archive ..
+I14853.AG	burial	1188	1389	102	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.002
+I14897.AG.TW	burial	1195	1394	100	101	Study 9 archive ..
+I14898.AG	burial	1182	1389	108	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.002
+I14901.AG	burial	1150	1400	151	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.002
+I14903.AG	burial	1150	1400	151	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.002
+I14904.AG	burial	1196	1390	95	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.002
+I14986.AG	burial	-450	-250	101	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I15049.AG	burial	-500	-250	151	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I15520.AG	burial	107	326	120	101	Study 9 archive https://doi.org/10.1016/j.cell.2023.10.018
+I15552.AG	burial	250	450	101	101	Study 9 archive https://doi.org/10.1016/j.cell.2023.10.018
+I15742.AG	burial	561	775	115	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I15951.AG	burial	-485	-206	180	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I16268.AG	burial	-500	-200	201	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I1639.AG	burial	-133	201	235	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I16441.AG	burial	-900	43	844	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I16508.AG	burial	507	774	168	101	Study 9 archive https://doi.org/10.1038/s41586-022-05247-2
+I16641.AG	burial	-300	-1	200	101	Study 9 archive https://doi.org/10.1016/j.cell.2025.09.002
+I16644.AG	burial	-194	58	153	101	Study 9 archive https://doi.org/10.1016/j.cell.2025.09.002
+I16645.AG	burial	-300	-1	200	101	Study 9 archive https://doi.org/10.1016/j.cell.2025.09.002
+I16744.AG	burial	500	650	51	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.03.007
+I16751.AG	burial	600	800	101	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.03.007
+I17016.AG	burial	-477	-178	200	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I17263.AG	burial	-446	-52	295	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I18193.AG	burial	-457	-167	191	101	Study 9 archive https://doi.org/10.1038/s41586-025-08913-3
+I18226.AG	burial	-500	-232	169	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I18743.AG	burial	500	650	51	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.03.007
+I18830.AG	burial	-600	-1	500	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I19104.AG	burial	600	900	201	101	Study 9 archive https://doi.org/10.1016/j.cell.2025.09.002
+I19110.AG	burial	300	600	201	101	Study 9 archive https://doi.org/10.1016/j.cell.2025.09.002
+I19265.AG	burial	100	800	601	101	Study 9 archive https://doi.org/10.1016/j.cell.2025.09.002
+I19266.AG	burial	100	800	601	101	Study 9 archive https://doi.org/10.1016/j.cell.2025.09.002
+I19327.AG	burial	-470	-197	174	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I19500.AG	burial	-400	-200	101	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I19910.AG	burial	72	405	234	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I19991.AG.TW	burial	-300	-1	200	101	Study 9 archive ..
+I20000.AG	burial	-127	476	504	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I20571.AG	burial	1344	1618	175	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I20661.AG	burial	300	600	201	101	Study 9 archive https://doi.org/10.1038/s41586-022-05247-2
+I20668.AG	burial	300	600	201	101	Study 9 archive https://doi.org/10.1038/s41586-022-05247-2
+I20752.AG	burial	-494	-208	187	101	Study 9 archive https://doi.org/10.1101/gr.267534.120
+I20983.AG	burial	-550	-1	450	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I20989.AG	burial	-454	-59	296	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I21116.AG	burial	545	759	115	101	Study 9 archive https://doi.org/10.1038/s41559-024-02322-x
+I21182.AG	burial	-500	-200	201	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I21276.AG	burial	-481	-201	181	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I21310.AG	burial	-486	58	445	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I21850.AG	burial	-244	15	160	101	Study 9 archive https://doi.org/10.1038/s41586-025-08913-3
+I21964.AG	burial	-274	-49	126	101	Study 9 archive https://doi.org/10.1038/s41586-025-08913-3
+I22060.AG	burial	-443	-1	343	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I22119.AG	burial	-461	-177	185	101	Study 9 archive https://doi.org/10.1038/s41586-025-08913-3
+I22122.AG	burial	-641	-402	140	101	Study 9 archive https://doi.org/10.1038/s41586-025-08913-3
+I24208.AG	burial	-638	-399	140	101	Study 9 archive https://doi.org/10.1038/s41586-025-08913-3
+I24213.AG	burial	-615	-392	124	101	Study 9 archive https://doi.org/10.1038/s41586-025-08913-3
+I24230.AG	burial	1120	1271	52	101	AADR v66.p1 Pacific
+I24236.AG	burial	1200	1650	351	101	AADR v66.p1 Pacific
+I24237.AG	burial	1300	1600	201	101	AADR v66.p1 Pacific
+I24238.AG	burial	1339	1474	36	101	AADR v66.p1 Pacific
+I24240.AG	burial	1100	1400	201	101	AADR v66.p1 Pacific
+I24241.AG	burial	1100	1650	451	101	AADR v66.p1 Pacific
+I24242.AG	burial	1100	1500	301	101	AADR v66.p1 Pacific
+I24243.AG	burial	1300	1600	201	101	AADR v66.p1 Pacific
+I24244.AG	burial	1100	1650	451	101	AADR v66.p1 Pacific
+I24246.AG	burial	1200	1550	251	101	AADR v66.p1 Pacific
+I24247.AG	burial	1200	1500	201	101	AADR v66.p1 Pacific
+I24249.AG	burial	1050	1350	201	101	AADR v66.p1 Pacific
+I24250.AG	burial	1100	1650	451	101	AADR v66.p1 Pacific
+I24251.AG	burial	1423	1655	133	101	AADR v66.p1 Pacific
+I24252.AG	burial	1100	1400	201	101	AADR v66.p1 Pacific
+I24253.AG	burial	1100	1500	301	101	AADR v66.p1 Pacific
+I24254.AG	burial	1100	1650	451	101	AADR v66.p1 Pacific
+I24255.AG	burial	1206	1401	96	101	AADR v66.p1 Pacific
+I24256.AG	burial	1300	1650	251	101	AADR v66.p1 Pacific
+I24257.AG	burial	1300	1600	201	101	AADR v66.p1 Pacific
+I24258.AG	burial	1100	1650	451	101	AADR v66.p1 Pacific
+I24259.AG	burial	1116	1271	56	101	AADR v66.p1 Pacific
+I24260.AG	burial	1200	1650	351	101	AADR v66.p1 Pacific
+I24261.AG	burial	1300	1500	101	101	AADR v66.p1 Pacific
+I24262.AG	burial	1200	1500	201	101	AADR v66.p1 Pacific
+I24264.AG	burial	1200	1550	251	101	AADR v66.p1 Pacific
+I24265.AG	burial	1347	1621	175	101	AADR v66.p1 Pacific
+I24297.AG	burial	1250	1550	201	101	AADR v66.p1 Pacific
+I24298.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24299.AG	burial	1390	1639	150	101	AADR v66.p1 Pacific
+I24339.AG	burial	1350	1700	251	101	AADR v66.p1 Pacific
+I24340.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24341.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24346.AG	burial	1350	1700	251	101	AADR v66.p1 Pacific
+I24347.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24348.AG	burial	1250	1550	201	101	AADR v66.p1 Pacific
+I24496.AG	burial	1202	1400	99	101	AADR v66.p1 Pacific
+I24497.AG	burial	1323	1455	33	101	AADR v66.p1 Pacific
+I24498.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24499.AG	burial	1331	1475	45	101	AADR v66.p1 Pacific
+I24500.AG	burial	1150	1550	301	101	AADR v66.p1 Pacific
+I24501.AG	burial	1425	1795	271	101	AADR v66.p1 Pacific
+I24502.AG	burial	1420	1647	128	101	AADR v66.p1 Pacific
+I24503.AG	burial	1250	1550	201	101	AADR v66.p1 Pacific
+I24504.AG	burial	1229	1436	108	101	AADR v66.p1 Pacific
+I24505.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24506.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24507.AG	burial	1250	1550	201	101	AADR v66.p1 Pacific
+I24508.AG	burial	1353	1625	173	101	AADR v66.p1 Pacific
+I24509.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24510.AG	burial	1348	1615	168	101	AADR v66.p1 Pacific
+I24511.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24512.AG	burial	1195	1391	97	101	AADR v66.p1 Pacific
+I24513.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24515.AG	burial	1150	1450	201	101	AADR v66.p1 Pacific
+I24517.AG	burial	1339	1615	177	101	AADR v66.p1 Pacific
+I24518.AG	burial	1314	1444	31	101	AADR v66.p1 Pacific
+I24519.AG	burial	1200	1550	251	101	AADR v66.p1 Pacific
+I24520.AG	burial	1250	1550	201	101	AADR v66.p1 Pacific
+I24522.AG	burial	1100	1650	451	101	AADR v66.p1 Pacific
+I24523.AG	burial	1100	1650	451	101	AADR v66.p1 Pacific
+I24524.AG	burial	1100	1650	451	101	AADR v66.p1 Pacific
+I24525.AG	burial	1205	1400	96	101	AADR v66.p1 Pacific
+I24526.AG	burial	1173	1378	106	101	AADR v66.p1 Pacific
+I24527.AG	burial	1302	1439	38	101	AADR v66.p1 Pacific
+I24528.AG	burial	1200	1650	351	101	AADR v66.p1 Pacific
+I24529.AG	burial	1321	1447	27	101	AADR v66.p1 Pacific
+I24530.AG	burial	1173	1378	106	101	AADR v66.p1 Pacific
+I24531.AG	burial	1250	1500	151	101	AADR v66.p1 Pacific
+I24532.AG	burial	1300	1600	201	101	AADR v66.p1 Pacific
+I24554.AG	burial	-249	18	168	101	Study 9 archive https://doi.org/10.1038/s41586-025-08913-3
+I24555.AG	burial	-486	-207	180	101	Study 9 archive https://doi.org/10.1038/s41586-025-08913-3
+I24567.AG	burial	1200	1650	351	101	AADR v66.p1 Pacific
+I24568.AG	burial	1150	1450	201	101	AADR v66.p1 Pacific
+I24569.AG	burial	1250	1500	151	101	AADR v66.p1 Pacific
+I24570.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24572.AG	burial	1100	1650	451	101	AADR v66.p1 Pacific
+I24573.AG	burial	1200	1550	251	101	AADR v66.p1 Pacific
+I24574.AG	burial	1100	1500	301	101	AADR v66.p1 Pacific
+I24575.AG	burial	1100	1650	451	101	AADR v66.p1 Pacific
+I24576.AG	burial	1328	1455	28	101	AADR v66.p1 Pacific
+I24577.AG	burial	1150	1450	201	101	AADR v66.p1 Pacific
+I24578.AG	burial	1100	1650	451	101	AADR v66.p1 Pacific
+I24579.AG	burial	1250	1500	151	101	AADR v66.p1 Pacific
+I24580.AG	burial	1050	1350	201	101	AADR v66.p1 Pacific
+I24581.AG	burial	1200	1550	251	101	AADR v66.p1 Pacific
+I24582.AG	burial	1200	1650	351	101	AADR v66.p1 Pacific
+I24583.AG	burial	1200	1650	351	101	AADR v66.p1 Pacific
+I24584.AG	burial	1100	1650	451	101	AADR v66.p1 Pacific
+I24585.AG	burial	1200	1450	151	101	AADR v66.p1 Pacific
+I24586.AG	burial	1100	1650	451	101	AADR v66.p1 Pacific
+I24587.AG	burial	1200	1650	351	101	AADR v66.p1 Pacific
+I24588.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24589.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24590.AG	burial	1211	1410	100	101	AADR v66.p1 Pacific
+I24591.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24592.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24593.AG	burial	1297	1437	41	101	AADR v66.p1 Pacific
+I24594.AG	burial	1100	1500	301	101	AADR v66.p1 Pacific
+I24595.AG	burial	1121	1273	53	101	AADR v66.p1 Pacific
+I24596.AG	burial	1250	1550	201	101	AADR v66.p1 Pacific
+I24597.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24598.AG	burial	1365	1633	169	101	AADR v66.p1 Pacific
+I24603.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24604.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24605.AG	burial	1300	1500	101	101	AADR v66.p1 Pacific
+I24606.AG	burial	1310	1446	37	101	AADR v66.p1 Pacific
+I24607.AG	burial	1200	1650	351	101	AADR v66.p1 Pacific
+I24608.AG	burial	1150	1450	201	101	AADR v66.p1 Pacific
+I24609.AG	burial	1200	1800	501	101	AADR v66.p1 Pacific
+I24610.AG	burial	1401	1641	141	101	AADR v66.p1 Pacific
+I24612.AG	burial	1200	1650	351	101	AADR v66.p1 Pacific
+I24613.AG	burial	1100	1500	301	101	AADR v66.p1 Pacific
+I24614.AG	burial	1200	1600	301	101	AADR v66.p1 Pacific
+I24615.AG	burial	1100	1650	451	101	AADR v66.p1 Pacific
+I24616.AG	burial	1100	1650	451	101	AADR v66.p1 Pacific
+I24617.AG	burial	1200	1550	251	101	AADR v66.p1 Pacific
+I25082.AG	burial	1365	1633	169	101	AADR v66.p1 Pacific
+I25187.AG	burial	900	1700	701	101	AADR v66.p1 Pacific
+I25188.AG	burial	900	1700	701	101	AADR v66.p1 Pacific
+I25190.AG	burial	900	1700	701	101	AADR v66.p1 Pacific
+I25191.AG	burial	900	1700	701	101	AADR v66.p1 Pacific
+I26707.AG	burial	-99	200	200	101	Study 9 archive https://doi.org/10.1016/j.cell.2023.10.018
+I26709.AG	burial	200	600	301	101	Study 9 archive https://doi.org/10.1016/j.cell.2023.10.018
+I26752.AG	burial	100	300	101	101	Study 9 archive https://doi.org/10.1016/j.cell.2023.10.018
+I26753.AG	burial	100	300	101	101	Study 9 archive https://doi.org/10.1016/j.cell.2023.10.018
+I26762.AG	burial	200	450	151	101	Study 9 archive https://doi.org/10.1016/j.cell.2023.10.018
+I26763.AG	burial	200	450	151	101	Study 9 archive https://doi.org/10.1016/j.cell.2023.10.018
+I26764.AG	burial	200	450	151	101	Study 9 archive https://doi.org/10.1016/j.cell.2023.10.018
+I26766.AG	burial	500	800	201	101	Study 9 archive https://doi.org/10.1016/j.cell.2023.10.018
+I26932.AG	burial	-483	-201	183	101	Study 9 archive https://doi.org/10.1038/s41586-025-08913-3
+I27017.AG	burial	-500	-100	301	101	Study 9 archive https://doi.org/10.1016/j.cell.2025.09.002
+I27018.AG	burial	-500	-100	301	101	Study 9 archive https://doi.org/10.1016/j.cell.2025.09.002
+I27019.AG	burial	-500	-100	301	101	Study 9 archive https://doi.org/10.1016/j.cell.2025.09.002
+I27020.AG	burial	-500	-100	301	101	Study 9 archive https://doi.org/10.1016/j.cell.2025.09.002
+I27117.AG	burial	-500	-100	301	101	Study 9 archive https://doi.org/10.1016/j.cell.2025.09.002
+I28392.AG	burial	600	900	201	101	Study 9 archive https://doi.org/10.1016/j.cell.2023.10.018
+I28397.AG	burial	600	900	201	101	Study 9 archive https://doi.org/10.1016/j.cell.2023.10.018
+I28447.AG	burial	200	450	151	101	Study 9 archive https://doi.org/10.1016/j.cell.2023.10.018
+I28448.AG	burial	200	450	151	101	Study 9 archive https://doi.org/10.1016/j.cell.2023.10.018
+I28504.AG	burial	-509	-365	45	101	Study 9 archive https://doi.org/10.1038/s41586-025-08913-3
+I3014.AG	burial	-477	-177	201	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I31735.TW	burial	-550	-150	301	101	Study 9 archive https://doi.org/10.1038/s41586-025-08913-3
+I32376.TW	burial	550	750	101	101	Study 9 archive https://doi.org/10.1016/j.cell.2025.09.002
+I32627.TW	burial	100	350	151	101	Study 9 archive https://doi.org/10.1016/j.cell.2025.09.002
+I32629.TW	burial	100	350	151	101	Study 9 archive https://doi.org/10.1016/j.cell.2025.09.002
+I3320.AG	burial	-400	-100	201	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I33809.TW	burial	200	500	201	101	Study 9 archive https://doi.org/10.1007/s12520-024-02050-0
+I33810.TW	burial	200	400	101	101	Study 9 archive https://doi.org/10.1007/s12520-024-02050-0
+I33812.TW	burial	200	500	201	101	Study 9 archive https://doi.org/10.1007/s12520-024-02050-0
+I33886.TW	burial	200	500	201	101	Study 9 archive https://doi.org/10.1007/s12520-024-02050-0
+I33888.TW	burial	200	500	201	101	Study 9 archive https://doi.org/10.1007/s12520-024-02050-0
+I33889.TW	burial	200	500	201	101	Study 9 archive https://doi.org/10.1007/s12520-024-02050-0
+I33890.TW	burial	200	500	201	101	Study 9 archive https://doi.org/10.1007/s12520-024-02050-0
+I33893.TW	burial	200	500	201	101	Study 9 archive https://doi.org/10.1007/s12520-024-02050-0
+I34292.TW	burial	200	500	201	101	Study 9 archive https://doi.org/10.1007/s12520-024-02050-0
+I34294.TW	burial	200	500	201	101	Study 9 archive https://doi.org/10.1007/s12520-024-02050-0
+I35081.TW	burial	550	900	251	101	Study 9 archive https://doi.org/10.1016/j.cell.2023.10.018
+I35285.TW	burial	-550	-200	251	101	Study 9 archive ..
+I35325.TW	burial	-498	-228	171	101	Study 9 archive https://doi.org/10.1038/s41586-025-08913-3
+I35327.TW	burial	-476	-201	176	101	Study 9 archive ..
+I35344.TW	burial	-550	-200	251	101	Study 9 archive ..
+I3758.SG	burial	-473	-199	175	101	Study 9 archive https://doi.org/10.1101/gr.276728.122
+I3916.AG	burial	-489	-208	182	101	Study 9 archive ..
+I4472.AG	burial	-450	-1	350	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I4475.AG	burial	575	774	100	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I4529.SG	burial	103	319	117	101	Study 9 archive ..
+I4530.AG	burial	141	362	122	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I4532.SG	burial	572	820	149	101	Study 9 archive https://doi.org/10.1101/gr.276728.122
+I4613.AG	burial	400	700	201	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I5505.AG	burial	-489	-203	187	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I5506.AG	burial	-458	-111	248	101	Study 9 archive https://doi.org/10.1038/s41586-021-04287-4
+I5696.SG	burial	-501	-208	194	101	Study 9 archive ..
+I5726.AG	burial	-638	-399	140	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I7218.AG	burial	-580	-480	1	101	Study 9 archive https://doi.org/10.1073/pnas.2205272119
+I7221.SG	burial	-580	-480	1	101	Study 9 archive ..
+I7833.AG	burial	152	412	161	101	Study 9 archive https://doi.org/10.1126/science.abm4247
+I8208.AG.TW	burial	-476	-201	176	101	Study 9 archive ..
+I8211.AG.TW	burial	-600	-450	51	101	Study 9 archive ..
+I8341.AG.TW	burial	-600	-350	151	101	Study 9 archive ..
+I8475.AG	burial	0	200	101	101	Study 9 archive https://doi.org/10.1126/science.aav4040
+IND009.AG	burial	300	800	401	101	Study 9 archive https://doi.org/10.1038/s41586-022-05247-2
+KBS14.SG	burial	700	900	101	101	Study 9 archive https://doi.org/10.1126/sciadv.adq5864
+KD-16.SG	burial	600	800	101	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+KD-29.SG	burial	600	800	101	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+KFJ004.AG	burial	600	850	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+KFJ033.AG	burial	450	850	301	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+KFJ036.AG	burial	550	850	201	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+KFJ043.AG	burial	550	750	101	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+KFP-7.SG	burial	441	643	103	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+KK1-252.SG	burial	550	700	51	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+KK2-429.SG	burial	650	800	51	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+KOS006.SG	burial	550	750	101	101	Study 9 archive https://doi.org/10.1073/pnas.2406734121
+KOS017.SG	burial	550	750	101	101	Study 9 archive https://doi.org/10.1073/pnas.2406734121
+KOS028.SG	burial	550	750	101	101	Study 9 archive https://doi.org/10.1073/pnas.2406734121
+KOS034.SG	burial	550	750	101	101	Study 9 archive https://doi.org/10.1073/pnas.2406734121
+KRY001.AG	burial	264	423	60	101	Study 9 archive https://doi.org/10.1126/sciadv.abe4414
+KUP011.AG	burial	600	850	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+KUP016.AG	burial	600	850	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+KUP026.AG	burial	450	700	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+LAK002.AG	burial	300	1100	701	101	Study 9 archive https://doi.org/10.1038/s41586-022-05247-2
+LEO020.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+LEO039.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+LEO054.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+LEO067.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+LEO087.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+LEO098.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+LEO104.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+LEO139.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+LEO153.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MA2198.SG	burial	-450	-1	350	101	Study 9 archive https://doi.org/10.1126/science.aar7711
+MDM002.SG	burial	320	565	146	101	Study 9 archive https://doi.org/10.1038/s41586-022-05247-2
+MGS001.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS030.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS039.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS055.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS110.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS115.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS142.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS143.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS150.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS151.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS174.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS206.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS215.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS248.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS263.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS286.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS292.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS305.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS307.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS315.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS316.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MGS407.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MJ-43.SG	burial	-513	-229	185	101	Study 9 archive https://doi.org/10.1016/j.cub.2019.06.019
+MJ-44.SG	burial	-467	-155	213	101	Study 9 archive https://doi.org/10.1016/j.cub.2019.06.019
+MLE001.AG	burial	250	400	51	101	Study 9 archive https://doi.org/10.1038/s41586-024-08418-5
+MM-61.SG	burial	478	649	72	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+MT-74.SG	burial	545	758	114	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+NEV021.AG	burial	-34	332	267	101	Study 9 archive https://doi.org/10.1073/pnas.2210611120
+OAI013.AG	burial	300	1100	701	101	Study 9 archive https://doi.org/10.1038/s41586-022-05247-2
+OBT-3.SG	burial	600	800	101	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+OBT-56.SG	burial	600	800	101	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+PCA0059.SG	burial	-53	74	28	101	Study 9 archive https://doi.org/10.1186/s13059-023-03013-9
+PCA0100.SG	burial	28	258	131	101	Study 9 archive https://doi.org/10.1186/s13059-023-03013-9
+POH003.AG	burial	300	1100	701	101	Study 9 archive https://doi.org/10.1038/s41586-022-05247-2
+PTL013.AG	burial	350	500	51	101	Study 9 archive https://doi.org/10.1073/pnas.2418485122
+QED-2.SG	burial	144	400	157	101	Study 9 reviewed https://doi.org/10.1016/j.ajhg.2019.03.015
+QED-7.SG	burial	137	389	153	101	Study 9 reviewed https://doi.org/10.1016/j.ajhg.2019.03.015
+R10338.SG	burial	-859	3	763	101	Study 9 archive https://doi.org/10.1038/s41559-023-02143-4
+R10341.SG	burial	-262	-51	112	101	Study 9 archive https://doi.org/10.1038/s41559-023-02143-4
+R10477.SG	burial	138	333	96	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R10499.SG	burial	157	404	148	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R105.SG	burial	300	600	201	101	Study 9 archive https://doi.org/10.1126/science.aay6826
+R10501.SG	burial	150	450	201	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R10631.SG	burial	-200	250	351	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R10658.SG	burial	-99	450	450	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R10660.SG	burial	-99	450	450	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R10665.SG	burial	560	774	115	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R10667.SG	burial	24	217	94	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R10766.SG	burial	-37	204	142	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R10838.SG	burial	300	550	151	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R110.SG	burial	300	600	201	101	Study 9 archive https://doi.org/10.1126/science.aay6826
+R11118.SG	burial	-99	400	400	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R11540.SG	burial	-505	-380	26	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R11550.SG	burial	157	404	148	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R11554.SG	burial	0	450	351	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R11557.SG	burial	161	413	153	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R11559.SG	burial	0	450	351	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R11653.SG	burial	-550	550	1001	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R11833.SG	burial	148	378	131	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R132.SG	burial	115	338	124	101	Study 9 archive https://doi.org/10.1126/science.aay6826
+R1545.SG	burial	-99	400	400	101	Study 9 archive https://doi.org/10.1126/science.aay6826
+R1548.SG	burial	-127	300	328	101	Study 9 archive https://doi.org/10.1126/science.aay6826
+R1550.SG	burial	-127	300	328	101	Study 9 archive https://doi.org/10.1126/science.aay6826
+R2200.SG	burial	-150	56	107	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R2204.SG	burial	0	200	101	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R32.SG	burial	200	700	401	101	Study 9 archive https://doi.org/10.1126/science.aay6826
+R37.SG	burial	-99	400	400	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R3745.SG	burial	-78	121	100	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R3746.SG	burial	27	227	101	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R38.SG	burial	-99	400	400	101	Study 9 archive https://doi.org/10.1126/science.aay6826
+R42.SG	burial	-74	126	101	101	Study 9 archive https://doi.org/10.1126/science.aay6826
+R436.SG	burial	-99	200	200	101	Study 9 archive https://doi.org/10.1126/science.aay6826
+R437.SG	burial	-500	-200	201	101	Study 9 archive https://doi.org/10.1126/science.aay6826
+R50.SG	burial	111	320	110	101	Study 9 archive https://doi.org/10.1126/science.aay6826
+R51.SG	burial	-99	400	400	101	Study 9 archive https://doi.org/10.1126/science.aay6826
+R6701.SG	burial	136	331	96	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+R68.SG	burial	0	300	201	101	Study 9 archive https://doi.org/10.1126/science.aay6826
+R69.SG	burial	0	300	201	101	Study 9 archive https://doi.org/10.1126/science.aay6826
+R81.SG	burial	-99	200	200	101	Study 9 archive https://doi.org/10.1126/science.aay6826
+R9673.SG	burial	-21	213	135	101	Study 9 archive https://doi.org/10.7554/eLife.79714
+RKC017.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+RKC029.AG	burial	550	900	251	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+RKF017.AG	burial	500	750	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+RKF038.AG	burial	550	800	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+RKF054.AG	burial	450	750	201	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+RKF055.AG	burial	450	750	201	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+RKF062.AG	burial	480	638	59	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+RKF074.AG	hold	NA	NA	NA	NA	Study 9 hold https://doi.org/10.1038/s41586-024-07312-4
+RKF116.AG	burial	450	700	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+RKF117.AG	burial	450	750	201	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+RKF124.AG	burial	450	700	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+RKF134.AG	burial	450	750	201	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+RKF189.AG	burial	450	750	201	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+RKF222.AG	burial	550	900	251	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+RKF226.AG	burial	500	750	151	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+RKF247.AG	burial	450	850	301	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+RKO005.AG	burial	450	850	301	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+RKO014.AG	burial	450	850	301	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+RKO018.AG	burial	450	850	301	101	Study 9 archive https://doi.org/10.1038/s41586-024-07312-4
+ROQ13	burial	1248	1348	1	101	Study 9 archive PRJEB107193
+ROQ2	burial	1248	1348	1	101	Study 9 archive PRJEB107193
+ROQ3	burial	1248	1348	1	101	Study 9 archive PRJEB107193
+ROQ4	burial	1248	1348	1	101	Study 9 archive PRJEB107193
+ROQ5	burial	1248	1348	1	101	Study 9 archive PRJEB107193
+ROQ7	burial	1248	1348	1	101	Study 9 archive PRJEB107193
+SBL001.AG	burial	-700	-200	401	101	Study 9 archive https://doi.org/10.1126/sciadv.abe4414
+SFI-15.SG	burial	-270	17	188	101	Study 9 archive https://doi.org/10.1016/j.ajhg.2020.05.008
+SFI-50.SG	burial	-650	-300	251	101	Study 9 archive https://doi.org/10.1016/j.ajhg.2020.05.008
+SGZ001.AG	burial	-475	-201	175	101	Study 9 archive https://doi.org/10.1126/sciadv.abe4414
+SGZ002.AG	burial	-600	-300	201	101	Study 9 archive https://doi.org/10.1126/sciadv.abe4414
+SHD001.AG	burial	-600	-200	301	101	Study 9 archive https://doi.org/10.1126/sciadv.abe4414
+SMV001.AG	burial	-501	-231	171	101	Study 9 archive https://doi.org/10.1126/sciadv.abe4414
+SMV002.AG	burial	-500	-200	201	101	Study 9 archive https://doi.org/10.1126/sciadv.abe4414
+SSD-35.SG	burial	552	773	122	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+ST3037.SG	burial	600	1000	301	101	Study 9 archive https://doi.org/10.1186/s13059-025-03580-z
+SZ15.SG	burial	300	650	251	101	Study 9 archive https://doi.org/10.1038/s41467-018-06024-4
+SZ2.SG	burial	300	650	251	101	Study 9 archive https://doi.org/10.1038/s41467-018-06024-4
+SZ23.AG	burial	300	650	251	101	Study 9 archive https://doi.org/10.1038/s41467-018-06024-4
+SZ43.SG	burial	338	605	168	101	Study 9 archive https://doi.org/10.1038/s41467-018-06024-4
+SZF-181.SG	burial	551	773	123	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+SZF-371.SG	burial	550	700	51	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+SZK-180.SG	burial	550	700	51	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+SZKT-311.SG	burial	550	700	51	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+SZRV-147.SG	burial	550	700	51	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+SZRV-67.SG	burial	600	800	101	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+TAQ002.AG	burial	-199	72	172	101	Study 9 archive https://doi.org/10.1126/sciadv.abi7673
+TAQ004.AG	burial	-500	-1	400	101	Study 9 archive https://doi.org/10.1126/sciadv.abi7673
+TAQ018.AG	burial	-500	-1	400	101	Study 9 archive https://doi.org/10.1126/sciadv.abi7673
+TGB023.AG	burial	300	600	201	101	Study 9 archive https://doi.org/10.1073/pnas.2418485122
+TGH015.AG	burial	300	600	201	101	Study 9 archive https://doi.org/10.1073/pnas.2418485122
+TGH016.AG	burial	300	600	201	101	Study 9 archive https://doi.org/10.1073/pnas.2418485122
+TGH058.AG	burial	300	600	201	101	Study 9 archive https://doi.org/10.1073/pnas.2418485122
+TGH068.AG	burial	300	600	201	101	Study 9 archive https://doi.org/10.1073/pnas.2418485122
+TMH-509.SG	burial	600	900	201	101	Study 9 archive https://doi.org/10.1016/j.cub.2022.04.093
+UKR045.SG	burial	200	400	101	101	Study 9 archive https://doi.org/10.1126/sciadv.adr0695
+UKR051.SG	burial	-250	-1	150	101	Study 9 archive https://doi.org/10.1126/sciadv.adr0695
+UKR090-I.SG	burial	-500	-300	101	101	Study 9 archive https://doi.org/10.1126/sciadv.adr0695
+UKR132.SG	burial	-600	-300	201	101	Study 9 archive https://doi.org/10.1126/sciadv.adr0695
+UKR152.SG	burial	-492	-206	187	101	Study 9 archive https://doi.org/10.1126/sciadv.adr0695
+UKR174-I.SG	burial	-459	-104	256	101	Study 9 archive https://doi.org/10.1126/sciadv.adr0695
+UN129.TW	burial	-250	-50	101	101	Study 9 archive ..
+VEN013.AG	burial	500	800	201	101	Study 9 archive https://doi.org/10.1126/sciadv.abi7673
+VEN015.AG	burial	570	775	106	101	Study 9 reviewed https://doi.org/10.1126/sciadv.abi7673
+VK291.SG	burial	700	900	101	101	Study 9 archive https://doi.org/10.1038/s41586-020-2688-8
+VK482.SG	burial	600	800	101	101	Study 9 archive https://doi.org/10.1038/s41586-020-2688-8
+VK486.SG	burial	600	800	101	101	Study 9 archive https://doi.org/10.1038/s41586-020-2688-8
+VK492.SG	burial	600	800	101	101	Study 9 archive https://doi.org/10.1038/s41586-020-2688-8
+VK523.SG	burial	-99	1000	1000	101	Study 9 archive https://doi.org/10.1038/s41586-020-2688-8
+VK529.SG	burial	600	900	201	101	Study 9 archive https://doi.org/10.1038/s41586-020-2688-8
+VK532.SG	burial	-99	200	200	101	Study 9 archive https://doi.org/10.1038/s41586-020-2688-8
+WBK05.SG	burial	-74	205	180	101	Study 9 archive https://doi.org/10.1038/s41586-024-08409-6
+WBK105.SG	burial	-267	8	176	101	Study 9 archive https://doi.org/10.1038/s41586-024-08409-6
+WBK19.SG	burial	-145	120	166	101	Study 9 archive https://doi.org/10.1038/s41586-024-08409-6
+WBK20.SG	burial	-74	207	182	101	Study 9 archive https://doi.org/10.1038/s41586-024-08409-6
+WBK40.SG	burial	-300	50	251	101	Study 9 archive https://doi.org/10.1038/s41586-024-08409-6
+WBK43.SG	burial	-260	20	181	101	Study 9 archive https://doi.org/10.1038/s41586-024-08409-6
+fra016_France.SG	burial	500	700	101	101	Study 9 archive https://doi.org/10.1038/s41467-024-51087-1
+gun011.SG	burial	604	887	184	101	Study 9 archive https://doi.org/10.1016/j.cub.2017.09.059
+hvr009.SG	burial	-40	215	156	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.024
+lau001.SG	burial	400	1050	551	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.024
+ldo054.SG	burial	400	1000	501	101	Study 9 archive https://doi.org/10.1126/sciadv.adp8625
+ldo060.SG	burial	400	1000	501	101	Study 9 archive https://doi.org/10.1126/sciadv.adp8625
+ldo254.SG	burial	400	1000	501	101	Study 9 archive https://doi.org/10.1126/sciadv.adp8625
+snb018.SG	burial	350	500	51	101	Study 9 archive https://doi.org/10.1016/j.cell.2022.11.024

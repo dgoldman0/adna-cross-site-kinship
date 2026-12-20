@@ -21,6 +21,62 @@ nice -n 15 python3 -B adaptive.py --roster panel.tsv --archive panel.npz \
 
 Use a separate output directory for each panel. The optional cache stores overlap, mismatch and expectation matrices by chromosome set and marker type. The cache key includes all three input hashes, marker floor and calculation version. The optional pair file records every unordered primary pair, including the reason for any withheld score. Interpret the numerical columns only for rows marked `scored`. The compact output includes every threshold crossing in `screen.tsv`, with the final disposition in `call`. Join by both identifiers. No location, published family links, dates, ancestry labels or target number of groups are needed.
 
+## Review dates after scoring
+
+The [calendar review](temporal.py) reads a completed screen or stability table.
+It shares the calendar calculation with Genetic Network Discovery 0.6.
+Set `BUILDER` to that checkout and run from this directory. The following
+example keeps the 101 rows of the later Pacific screen and ranks the 100 that
+passed its allele checks.
+
+```sh
+python3 -B temporal.py --builder "$BUILDER" \
+  --roster ../02_pacific/outputs/pooled/roster.tsv \
+  --pairs ../02_pacific/adaptive/outputs/periods/late/screen.tsv --out work/dated
+```
+
+For a stability table with several studies, supply `--study pooled` or the
+appropriate single study. Choose a fresh output directory. Each row of
+`pairs.tsv` retains all the source columns. The genetic rank orders eligible
+leads by decreasing all-marker score. The dated rank puts compatible pairs
+first, unknowns next and pairs outside the assumed window last. Within each
+class the score takes precedence and higher calendar compatibility breaks
+ties. Forced tests, identity holds and failed allele checks receive no rank.
+Genome-wide leads keep their eligibility when a stable interval is absent.
+A calendar result never changes the scanner's thresholds or evidence label.
+
+The roster supplies `genetic_id`, `master_id`, optional `full_date` and
+`date_ce` (or `mean_ce`). Supply a portable historical panel with `--panel`
+instead of a roster to use its identifiers and dates. The reported release
+is the SHA-256 of the roster bytes or the canonical panel digest. For
+individual age estimates or reviewed dates, pass a tab-separated file with
+`--dates`. Use these headings in this order.
+
+```text
+release	person	kind	early	late	age_min	age_max	source
+```
+
+Give an inclusive burial interval and age range in years for `burial`.
+Use zero ages for a direct `birth` interval. Mark disputed dates as `hold`.
+Unrecognized dates and inconsistent archive means leave the calendar unknown.
+The [worked study](../10_dated_networks/README.md) supplies a reviewed file
+for the integrated network. Each input year and age receives equal weight.
+Without a specific age estimate the calculation uses 0–100 years at death.
+This can make birth ranges broad. Archaeological phases shared by several
+burials can also make their dating errors dependent.
+
+For each pair, A is the first individual. The column `time_ab_2` gives the
+probability under the stated date assumptions that B could be born two
+generations after A, allowing 12–60 years per generation. The reverse
+comparison is `time_ba_2`. The default `--steps 3` reports one to three
+generations. The sibling window permits a birth gap up to 48 years.
+`time_kin` includes peers and any birth gap up to 60 years times the step
+limit. Each corresponding `time_log_` column gives the natural log of the
+compatibility mass divided by the number of allowed integer lags, assuming
+a uniform net lag over that window. Zero mass gives negative infinity.
+These are conditional date comparisons. They cannot estimate the probability
+that the people were relatives. Examine the genetic results separately.
+
 ## Automatic marker stability
 
 The [stability experiment](STABILITY.md) runs as a separate end-to-end screen. It fits the same population hierarchy and uses the combined regional settings from the benchmark. These add a regional adjustment to expected differences and set the segment model's chromosome multiplier to one. The program checks coincident lengths on all markers and transversions, then tests the stability of every qualifying pair. The original `adaptive.py` command and its decisions are unchanged.

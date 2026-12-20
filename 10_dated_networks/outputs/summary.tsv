@@ -1,0 +1,17 @@
+source	maximum	candidates	disjoint	tested	recovered	directed	matched	first25_evidence	first25_dated
+pooled	1	251	94	180	140	107	87	NA	NA
+pooled	2	417	136	180	154	117	87	61.66666666666667	61
+pooled	3	530	144	180	156	118	87	NA	NA
+pooled	all	645	145	180	156	118	87	NA	NA
+jewish	1	143	60	70	54	44	3	NA	NA
+jewish	2	210	91	70	68	54	3	0	0
+jewish	3	229	99	70	68	55	3	NA	NA
+jewish	all	231	100	70	68	55	3	NA	NA
+mediterranean	1	0	0	1	0	0	0	NA	NA
+mediterranean	2	0	0	1	0	0	0	0	0
+mediterranean	3	0	0	1	0	0	0	NA	NA
+mediterranean	all	0	0	1	0	0	0	NA	NA
+pacific	1	108	34	109	86	63	84	NA	NA
+pacific	2	207	45	109	86	63	84	61.66666666666667	61
+pacific	3	301	45	109	88	63	84	NA	NA
+pacific	all	414	45	109	88	63	84	NA	NA

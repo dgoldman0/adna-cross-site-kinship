@@ -14,6 +14,11 @@ The [automatic stability check](METHOD.md#automatic-marker-stability) tests ever
 
 The [segment background experiment](BACKGROUND.md) matched each pair to other families with similar coverage and genetic backgrounds. For 157 stable pooled Pacific pairs with at least six comparisons under both methods, apparent stretches occurred in 19.8% of genetically matched comparisons on average, against 7.1% under coverage matching alone. The [wider automatic search](METHOD.md#learning-the-background-of-segment-sharing) found stable sharing in 20 of 35 known pairs the combined screen missed. Only four of those 20 had enough comparisons to resolve the top 5%. The rank remains a supplementary measure.
 
+The optional [calendar review](METHOD.md#review-dates-after-scoring) applies
+birth and burial constraints after the genetic fit. It can also reassess
+saved three-person comparisons. The [dated network study](../10_dated_networks/README.md)
+compares review priorities with and without calendar information.
+
 ## Which divisions recur?
 
 The [Pacific consensus](../02_pacific/adaptive/README.md#which-divisions-recur) retained five groups. The other panels retained one each under the same agreement rule.

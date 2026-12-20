@@ -47,6 +47,8 @@ The [Austrian replication of Study 8](08_joint_pedigrees/moedling/README.md) rec
 
 - [Study 9. Connections between historical networks](09_network_bridges/README.md) tested 2,992 pairs between the Mediterranean and Erfurt–Tàrrega panels. None qualified to connect the panels. Only two pairs could join existing groups within 200 mean years, rising to five with the shorter exploratory links. All four known controls showed stable segments. One Hvar relationship had only 14 matched comparisons, too few to reach the top 5%. Supplying that recorded link restored a third-person comparison that the automatic search missed.
 
+- [Study 10. Dates and missing family connections](10_dated_networks/README.md) recovered 154 of 180 hidden comparisons through at most two intermediaries. Requiring equal or earlier mean dates at every step recovered 117. Using calendar ranges to break ties brought no gain in the first 25 suggestions. On Guam, one person still ranked first against 20 substitutes after removal of his strongest family comparison on all three marker sets. The three splits involving several people on both sides had at most three substitutes each.
+
 ## Data Policy & Reproducibility
 
 All analyses use public ancient DNA archives (`AADR v66.p1`, ENA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 digests in each study's `outputs/inputs.tsv` and ENA provenance manifests. Large genotype matrices and raw sequencing intermediates remain outside Git inside `work/`; every study ships a standalone `verify.py` regression suite.

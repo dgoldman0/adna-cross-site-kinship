@@ -38,6 +38,28 @@ python3 -B -m joint "$PANEL" --builder "$BUILDER" --evidence "$EVIDENCE" \
 
 The command hides the outer network link, checks the identities and reports the two arms, possible histories, marker counts and fit of each model. In `assessment.tsv`, compare the unrestricted winners with those possible under the recorded roles and birth ranges. A marker disagreement remains visible even if only one history fits the roles. The direct and joint views explicitly use outer observations. The masked view assigns each site to one arm only. A score tie describes histories the observations fail to separate. All results require review.
 
+## Review a revised chronology
+
+After the fit, use Genetic Network Discovery 0.6 and the [calendar review](../METHOD.md#review-dates-after-scoring)
+to try reviewed burial and age estimates. Point `DATES` at a calendar file bound
+to this exact panel. Without `--dates`, the review uses the supplied birth
+records followed by the panel dates where birth records are absent.
+
+```sh
+python3 -B temporal.py --builder "$BUILDER" --panel "$PANEL" --evidence "$EVIDENCE" \
+  --joint work/three --dates "$DATES" --out work/three-dated
+```
+
+Use the original evidence file if the fit used one. The program checks the
+release, masked endpoints and original constraints and reproduces the
+assessment from the saved scores. It then evaluates the probability that all
+sampled years fit each family configuration under the supplied calendar
+assumptions. Each person has one birth year throughout a history. Unobserved
+generations need a feasible assignment. Their number of possible assignments
+adds no weight. Read `chronology.tsv` for these compatibility values and
+`dated_assessment.tsv` for the best genetic fits among the feasible histories.
+The original scores and decisions remain available unchanged.
+
 ## What the middle person can resolve
 
 Hiding the recorded A–C relationship tests whether the search can find B. The joint fit can still compare A and C at every position where both have a call. To test what the two relationships with B contribute on their own, use the masked view (`arms` in the tables). Check that `ac` is zero. Each retained site then contributes either A–B or B–C observations.
