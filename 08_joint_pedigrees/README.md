@@ -4,6 +4,8 @@
 
 [Design and diagnostic amendment](DESIGN.md) · [Portable evidence](outputs/evidence.jsonl) · [Search ranks](outputs/ranks.tsv) · [Family assessments](outputs/assessment.tsv) · [Simulation results](outputs/recovery.tsv) · [Reusable command](../03_adaptive_kinship/joint/README.md)
 
+The [Mödling follow-up](moedling/README.md) tested one documented three-generation family in Austria. The joint calculation recovered the structure on both marker sets, even at positions matched exactly to Guam. The transversion segment search missed both parent–child links. The two-sided observations alone still left competing histories tied.
+
 ## Two withheld comparisons
 
 Start with the 120 people in the [Mariana Islands panel](../02_pacific/network/README.md). Hide the outer relationship, every segment on that comparison and its prior screen disposition. For each middle person B, list the pairs connected through B. Then supply just the endpoints A and C and rank all 118 possible intermediaries. The study knew these controls in advance and used reference groups informed by family relationships.

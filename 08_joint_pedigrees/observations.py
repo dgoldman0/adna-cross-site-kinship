@@ -9,11 +9,15 @@ class Archive:
         expected = {r["input_id"]:r["sha256"] for r in read(NET/"inputs.tsv")}
         for path,key in ((matrix,"pacific.npz"),(snp,SNP)):
             require(digest(path)==expected[key], "Public input digest mismatch "+key)
+        self.decode(matrix, snp, people, trios, {}, 56)
+
+    def decode(self, matrix, snp, people, trios, labels, expected_groups):
+        """Decode a checksum-verified archive, optionally resolving coded sample rows."""
         refs = {r["family"]:k for k,r in people.items() if r["representative"]=="1"}
-        require(len(refs)==56,"Changed family set")
+        require(len(refs)==expected_groups,"Changed family set")
         needed = set(refs.values()) | {x for ids in trios.values() for x in ids}
         with np.load(matrix,allow_pickle=False) as data:
-            ids = data["genetic_id"].astype(str).tolist()
+            ids = [labels.get(x,x) for x in data["genetic_id"].astype(str).tolist()]
             require(len(set(ids))==len(ids) and needed <= set(ids),"Archive identities")
             raw = data["packed_mat"]
         width = 4*raw.shape[1]
@@ -37,6 +41,7 @@ class Archive:
         repeat = (np.diff(chrom[pos])==0) & (np.diff(bp[pos])==0)
         pos = pos[~(np.r_[repeat,False] | np.r_[False,repeat])]
         self.chrom,self.cm,self.tv = chrom[pos],cm[pos],tv[pos]
+        self.bp = bp[pos]
         self.people,self.refs = people,refs
         self.data = {}
         self.ones,self.zeros = np.zeros((2,len(pos)),np.int16)
@@ -50,7 +55,7 @@ class Archive:
                 self.ones += calls==1
                 self.zeros += calls==0
 
-    def observe(self, ids):
+    def observe(self, ids, *, positions=False):
         from joint.inference import Observations
         ones,zeros = self.ones.copy(),self.zeros.copy()
         for group in {self.people[x]["family"] for x in ids}:
@@ -67,4 +72,5 @@ class Archive:
                 previous,last = self.cm[i],self.chrom[i]
         pos = np.array(keep,dtype=int)
         require(len(np.unique(self.chrom[pos]))==22,"Missing chromosome")
-        return Observations(self.chrom[pos],self.cm[pos],ones[pos],zeros[pos],calls[pos],self.tv[pos])
+        obs = Observations(self.chrom[pos],self.cm[pos],ones[pos],zeros[pos],calls[pos],self.tv[pos])
+        return (obs,pos) if positions else obs

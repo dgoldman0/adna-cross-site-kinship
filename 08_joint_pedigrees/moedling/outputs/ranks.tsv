@@ -1,0 +1,5 @@
+markers	direction	candidates	two_measured	rank	ties
+all	forward	25	11	1	1
+all	reverse	373	4	1	1
+tv	forward	25	0	1	25
+tv	reverse	373	0	12	2

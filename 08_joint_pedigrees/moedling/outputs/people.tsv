@@ -1,0 +1,376 @@
+person	assay	specimen	sex	mt	y	date	site	quality	markers	family	representative	group_size
+MGS001	MGS001.AG	no information (MGS001)	F	H13a1b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	650804	MGS462	0	306
+MGS002	MGS002.AG	no information (MGS002)	F	K2b1b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	560943	MGS462	0	306
+MGS003	MGS003.AG	no information (MGS003)	M	K1a4a1a	R-FT4187	650-800 CE	Mödling-An der Goldenen Stiege	Pass	565435	MGS462	0	306
+MGS005	MGS005.AG	no information (MGS005)	M	H2a2a	R-M417	650-800 CE	Mödling-An der Goldenen Stiege	Pass	276767	MGS462	0	306
+MGS006	MGS006.AG	no information (MGS006)	M	H5a1a	E-V13	650-800 CE	Mödling-An der Goldenen Stiege	Pass	642221	MGS462	0	306
+MGS007	MGS007.AG	no information (MGS007)	F	T2c1d	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	617451	MGS327	1	2
+MGS008	MGS008.AG	no information (MGS008)	F	T1a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	653095	MGS462	0	306
+MGS009	MGS009.AG	no information (MGS009)	M	T1a1'3	R-M417	650-800 CE	Mödling-An der Goldenen Stiege	Pass	374344	MGS462	0	306
+MGS010	MGS010.AG	no information (MGS010)	M	U5a1a1	J-Z6254	650-800 CE	Mödling-An der Goldenen Stiege	Pass	718636	MGS462	0	306
+MGS011	MGS011.AG	no information (MGS011)	F	H2a2a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	51484	MGS462	0	306
+MGS012	MGS012.AG	no information (MGS012)	M	U5a2b	J-Z6254	650-800 CE	Mödling-An der Goldenen Stiege	Pass	565144	MGS462	0	306
+MGS013	MGS013.AG	no information (MGS013)	M	H5m	R-Z645	650-800 CE	Mödling-An der Goldenen Stiege	Pass	646447	MGS462	0	306
+MGS014	MGS014.AG	no information (MGS014)	F	H5m	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	268348	MGS462	0	306
+MGS015	MGS015.AG	no information (MGS015)	F	H1a3b1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	653677	MGS462	0	306
+MGS016	MGS016.AG	no information (MGS016)	F	D4j11	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	438065	MGS462	0	306
+MGS017	MGS017.AG	no information (MGS017)	M	H40	I-CTS10228	650-800 CE	Mödling-An der Goldenen Stiege	Pass	620958	MGS462	0	306
+MGS018	MGS018.AG	no information (MGS018)	M	K1a2	G-Y142023	650-800 CE	Mödling-An der Goldenen Stiege	Pass	233229	MGS462	0	306
+MGS019	MGS019.AG	no information (MGS019)	F	H2b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	712147	MGS462	0	306
+MGS020	MGS020.AG	no information (MGS020)	M	X2e1b	R-YP4647	650-800 CE	Mödling-An der Goldenen Stiege	Pass	387068	MGS462	0	306
+MGS022	MGS022.AG	no information (MGS022)	M	K2b1b	I-CTS10228	650-800 CE	Mödling-An der Goldenen Stiege	Pass	689483	MGS462	0	306
+MGS023	MGS023.AG	no information (MGS023)	F	H1e1b1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	650960	MGS023	1	1
+MGS026	MGS026.AG	no information (MGS026)	F	T2b25	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	768092	MGS026	1	1
+MGS028	MGS028.AG	no information (MGS028)	M	H1c+152	R-YP4647	650-800 CE	Mödling-An der Goldenen Stiege	Pass	908619	MGS462	0	306
+MGS030	MGS030.AG	no information (MGS030)	M	W1i	R-CTS11962	650-800 CE	Mödling-An der Goldenen Stiege	Pass	383636	MGS462	0	306
+MGS031	MGS031.AG	no information (MGS031)	M	U3a1	R-Y96582	650-800 CE	Mödling-An der Goldenen Stiege	Pass	744325	MGS462	0	306
+MGS032	MGS032.AG	no information (MGS032)	M	J1b1a1	J-PF4876	650-800 CE	Mödling-An der Goldenen Stiege	Pass	673964	MGS462	0	306
+MGS033	MGS033.AG	no information (MGS033)	M	H+152	I-Y11251	650-800 CE	Mödling-An der Goldenen Stiege	Pass	784762	MGS462	0	306
+MGS034	MGS034.AG	no information (MGS034)	M	T2b8	R-YP4647	650-800 CE	Mödling-An der Goldenen Stiege	Pass	550054	MGS462	0	306
+MGS035	MGS035.AG	no information (MGS035)	F	H1c+152	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	451774	MGS462	0	306
+MGS036	MGS036.AG	no information (MGS036)	M	H5e1	G-Y142023	650-800 CE	Mödling-An der Goldenen Stiege	Pass	611394	MGS462	0	306
+MGS037	MGS037.AG	no information (MGS037)	F	H5e1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	658890	MGS462	0	306
+MGS038	MGS038.AG	no information (MGS038)	F	J2b1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	671333	MGS462	0	306
+MGS039	MGS039.AG	no information (MGS039)	F	H5e1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	607345	MGS462	0	306
+MGS040	MGS040.AG	no information (MGS040)	M	D4j11	G-L30	650-800 CE	Mödling-An der Goldenen Stiege	Pass	204454	MGS462	0	306
+MGS042	MGS042.AG	no information (MGS042)	M	..	DE	650-800 CE	Mödling-An der Goldenen Stiege	Pass	23240	MGS462	0	306
+MGS044	MGS044.AG	no information (MGS044)	F	H5e1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	771468	MGS462	0	306
+MGS045	MGS045.AG	no information (MGS045)	M	n/a (<2x)	L	650-800 CE	Mödling-An der Goldenen Stiege	Pass	45857	MGS462	0	306
+MGS046	MGS046.AG	no information (MGS046)	F	H	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	572357	MGS462	0	306
+MGS048	MGS048.AG	no information (MGS048)	M	X2b	R-Z159	650-800 CE	Mödling-An der Goldenen Stiege	Pass	827692	MGS048	1	1
+MGS049	MGS049.AG	no information (MGS049)	M	H	R-L151	650-800 CE	Mödling-An der Goldenen Stiege	Pass	682445	MGS063	1	2
+MGS050	MGS050.AG	no information (MGS050)	F	H5a3	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	679351	MGS050	1	1
+MGS051	MGS051.AG	no information (MGS051)	M	U5a2b	R-Y283538	650-800 CE	Mödling-An der Goldenen Stiege	Pass	601676	MGS462	0	306
+MGS052	MGS052.AG	no information (MGS052)	F	H2a2a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	133873	MGS462	0	306
+MGS053	MGS053.AG	no information (MGS053)	M	U5a1b1c1	T-CTS6507	650-800 CE	Mödling-An der Goldenen Stiege	Pass	425776	MGS462	0	306
+MGS054	MGS054.AG	no information (MGS054)	F	H5e1a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	735428	MGS054	1	1
+MGS055	MGS055.AG	no information (MGS055)	F	T1a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	790047	MGS462	0	306
+MGS057	MGS057.AG	no information (MGS057)	F	U1a1a2	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	693172	MGS057	1	1
+MGS058	MGS058.AG	no information (MGS058)	F	H1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	22234	MGS462	0	306
+MGS059	MGS059.AG	no information (MGS059)	M	J1b1a1	T-L208	650-800 CE	Mödling-An der Goldenen Stiege	Pass	189165	MGS462	0	306
+MGS060	MGS060.AG	no information (MGS060)	M	T1a1	R-M269	650-800 CE	Mödling-An der Goldenen Stiege	Pass	360231	MGS462	0	306
+MGS062	MGS062.AG	no information (MGS062)	M	H2a2	T-M70	650-800 CE	Mödling-An der Goldenen Stiege	Pass	102380	MGS462	0	306
+MGS063	MGS063.AG	no information (MGS063)	M	n/a (<2x)	F	650-800 CE	Mödling-An der Goldenen Stiege	Pass	76252	MGS063	0	2
+MGS066	MGS066.AG	no information (MGS066)	F	H3h6	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	650807	MGS462	0	306
+MGS067	MGS067.AG	no information (MGS067)	F	H5e1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	757293	MGS462	0	306
+MGS069	MGS069.AG	no information (MGS069)	M	H2b	J-Z18271	650-800 CE	Mödling-An der Goldenen Stiege	Pass	716241	MGS462	0	306
+MGS070	MGS070.AG	no information (MGS070)	F	H15a1a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	756995	MGS462	0	306
+MGS071	MGS071.AG	no information (MGS071)	M	T2e5	J-Y3088	650-800 CE	Mödling-An der Goldenen Stiege	Pass	521734	MGS462	0	306
+MGS072	MGS072.AG	no information (MGS072)	F	U8	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	16790	MGS462	0	306
+MGS073	MGS073.AG	no information (MGS073)	F	H15a1a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	578865	MGS462	0	306
+MGS074	MGS074.AG	no information (MGS074)	F	U2e1b1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	584688	MGS074	1	1
+MGS075	MGS075.AG	no information (MGS075)	M	H5	I-A6105	650-800 CE	Mödling-An der Goldenen Stiege	Pass	599458	MGS462	0	306
+MGS076	MGS076.AG	no information (MGS076)	M	H4a	R-M417	650-800 CE	Mödling-An der Goldenen Stiege	Pass	276758	MGS462	0	306
+MGS077	MGS077.AG	no information (MGS077)	M	H5e1	T-Y4964	650-800 CE	Mödling-An der Goldenen Stiege	Pass	588422	MGS462	0	306
+MGS078	MGS078.AG	no information (MGS078)	M	D1k	T-L208	650-800 CE	Mödling-An der Goldenen Stiege	Pass	65646	MGS462	0	306
+MGS079	MGS079.AG	no information (MGS079)	M	H13c1a	T-Y46771	650-800 CE	Mödling-An der Goldenen Stiege	Pass	680911	MGS462	0	306
+MGS080	MGS080.AG	no information (MGS080)	F	H1a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	550397	MGS462	0	306
+MGS082	MGS082.AG	no information (MGS082)	F	J1b1a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	145949	MGS462	0	306
+MGS083	MGS083.AG	no information (MGS083)	F	T1a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	733609	MGS344	1	2
+MGS084	MGS084.AG	no information (MGS084)	F	T2h	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	48012	MGS084	1	1
+MGS085	MGS085.AG	no information (MGS085)	F	U2e2a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	499338	MGS085	1	1
+MGS086	MGS086.AG	no information (MGS086)	F	H24	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	829683	MGS462	0	306
+MGS087	MGS087.AG	no information (MGS087)	M	H1at	R-M417	650-800 CE	Mödling-An der Goldenen Stiege	Pass	596242	MGS087	1	1
+MGS088	MGS088.AG	no information (MGS088)	M	H2a2a1	R-M269	650-800 CE	Mödling-An der Goldenen Stiege	Pass	92241	MGS462	0	306
+MGS090	MGS090.AG	no information (MGS090)	M	H1b1	R-Y14300	650-800 CE	Mödling-An der Goldenen Stiege	Pass	814130	MGS462	0	306
+MGS091	MGS091.AG	no information (MGS091)	F	W1i	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	746113	MGS462	0	306
+MGS093	MGS093.AG	no information (MGS093)	F	H6a1b2	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	893240	MGS093	1	1
+MGS094	MGS094.AG	no information (MGS094)	M	H5a1a	E-BY3880	650-800 CE	Mödling-An der Goldenen Stiege	Pass	861509	MGS462	0	306
+MGS096	MGS096.AG	no information (MGS096)	M	T2b4+152	R-YP4647	650-800 CE	Mödling-An der Goldenen Stiege	Pass	289028	MGS462	0	306
+MGS097	MGS097.AG	no information (MGS097)	F	H1a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	332690	MGS097	1	1
+MGS098	MGS098.AG	no information (MGS098)	M	T2g1	E-BY3880	650-800 CE	Mödling-An der Goldenen Stiege	Pass	252356	MGS462	0	306
+MGS099	MGS099.AG	no information (MGS099)	F	U5a2	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	213727	MGS462	0	306
+MGS100	MGS100.AG	no information (MGS100)	F	H10a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	594604	MGS462	0	306
+MGS101	MGS101.AG	no information (MGS101)	F	H1e1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	251542	MGS462	0	306
+MGS102	MGS102.AG	no information (MGS102)	M	H1b1	R-CTS1450	650-800 CE	Mödling-An der Goldenen Stiege	Pass	744963	MGS462	0	306
+MGS103	MGS103.AG	no information (MGS103)	F	..	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	36240	MGS462	0	306
+MGS106	MGS106.AG	no information (MGS106)	M	H5+709	T-CTS6507	650-800 CE	Mödling-An der Goldenen Stiege	Pass	779115	MGS462	0	306
+MGS107	MGS107.AG	no information (MGS107)	F	H13c1a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	676025	MGS462	0	306
+MGS108	MGS108.AG	no information (MGS108)	F	U5a2	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	492284	MGS108	1	1
+MGS109	MGS109.AG	no information (MGS109)	M	H2a2a1	D	650-800 CE	Mödling-An der Goldenen Stiege	Pass	46825	MGS465	0	9
+MGS110	MGS110.AG	no information (MGS110)	M	U2e2a1d	R-Y2613	650-800 CE	Mödling-An der Goldenen Stiege	Pass	850646	MGS462	0	306
+MGS111	MGS111.AG	no information (MGS111)	F	U7b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	882739	MGS111	1	1
+MGS112	MGS112.AG	no information (MGS112)	M	H3	R-M198	650-800 CE	Mödling-An der Goldenen Stiege	Pass	274551	MGS112	1	1
+MGS114	MGS114.AG	no information (MGS114)	F	W6a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	596733	MGS114	1	1
+MGS115	MGS115.AG	no information (MGS115)	F	H5	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	877279	MGS462	0	306
+MGS116	MGS116.AG	no information (MGS116)	F	H5e1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	656308	MGS462	0	306
+MGS117	MGS117.AG	no information (MGS117)	F	H56a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	48790	MGS462	0	306
+MGS118	MGS118.AG	no information (MGS118)	M	T2b	R-Z9	650-800 CE	Mödling-An der Goldenen Stiege	Pass	805699	MGS462	0	306
+MGS119	MGS119.AG	no information (MGS119)	M	H28	R-Z345	650-800 CE	Mödling-An der Goldenen Stiege	Pass	804640	MGS462	0	306
+MGS120	MGS120.AG	no information (MGS120)	F	T2+16189	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	750546	MGS462	0	306
+MGS122	MGS122.AG	no information (MGS122)	M	U5a1b1c	T-Z709	650-800 CE	Mödling-An der Goldenen Stiege	Pass	161269	MGS462	0	306
+MGS123	MGS123.AG	no information (MGS123)	M	U2e2a	R-M417	650-800 CE	Mödling-An der Goldenen Stiege	Pass	887156	MGS462	0	306
+MGS124	MGS124.AG	no information (MGS124)	M	H	I-L121	650-800 CE	Mödling-An der Goldenen Stiege	Pass	675932	MGS462	0	306
+MGS125	MGS125.AG	no information (MGS125)	F	H15a1a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	881800	MGS462	0	306
+MGS126	MGS126.AG	no information (MGS126)	F	H5e1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	813712	MGS462	0	306
+MGS127	MGS127.AG	no information (MGS127)	F	H6a1a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	348333	MGS462	0	306
+MGS128	MGS128.AG	no information (MGS128)	F	H24	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	804495	MGS462	0	306
+MGS129	MGS129.AG	no information (MGS129)	F	H24	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	870731	MGS462	0	306
+MGS130	MGS130.AG	no information (MGS130)	F	U5b2b4	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	732364	MGS130	1	1
+MGS131	MGS131.AG	no information (MGS131)	M	T2b4a	R-L1029	650-800 CE	Mödling-An der Goldenen Stiege	Pass	695412	MGS131	1	1
+MGS132	MGS132.AG	no information (MGS132)	F	T2e5	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	781611	MGS462	0	306
+MGS133	MGS133.AG	no information (MGS133)	M	W5a2	E-V13	650-800 CE	Mödling-An der Goldenen Stiege	Pass	493624	MGS133	1	1
+MGS134	MGS134.AG	no information (MGS134)	M	H2b	R-M417	650-800 CE	Mödling-An der Goldenen Stiege	Pass	659522	MGS462	0	306
+MGS135	MGS135.AG	no information (MGS135)	F	H5m	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	839430	MGS462	0	306
+MGS137	MGS137.AG	no information (MGS137)	F	J1b1a1b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	319124	MGS459	0	2
+MGS138	MGS138.AG	no information (MGS138)	M	N2a1	E-M78	650-800 CE	Mödling-An der Goldenen Stiege	Pass	175517	MGS462	0	306
+MGS139	MGS139.AG	no information (MGS139)	M	H1aj	R-YP1456	650-800 CE	Mödling-An der Goldenen Stiege	Pass	514492	MGS462	0	306
+MGS140	MGS140.AG	no information (MGS140)	M	H1c+152	I-Y3120	650-800 CE	Mödling-An der Goldenen Stiege	Pass	876409	MGS462	0	306
+MGS141	MGS141.AG	no information (MGS141)	F	D4j11	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	88819	MGS462	0	306
+MGS142	MGS142.AG	no information (MGS142)	M	U5a1a1b	E-CTS9320	650-800 CE	Mödling-An der Goldenen Stiege	Pass	419124	MGS462	0	306
+MGS143	MGS143.AG	no information (MGS143)	M	H1c+152	I-CTS10228	650-800 CE	Mödling-An der Goldenen Stiege	Pass	840002	MGS462	0	306
+MGS144	MGS144.AG	no information (MGS144)	F	H1a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	583522	MGS462	0	306
+MGS145	MGS145.AG	no information (MGS145)	M	V18a	G-Y12277	650-800 CE	Mödling-An der Goldenen Stiege	Pass	605262	MGS462	0	306
+MGS146	MGS146.AG	no information (MGS146)	M	V3c	E-BY3880	650-800 CE	Mödling-An der Goldenen Stiege	Pass	860830	MGS462	0	306
+MGS147	MGS147.AG	no information (MGS147)	M	HV	E-V13	650-800 CE	Mödling-An der Goldenen Stiege	Pass	238552	MGS462	0	306
+MGS148	MGS148.AG	no information (MGS148)	M	H26c	I-A6105	650-800 CE	Mödling-An der Goldenen Stiege	Pass	401022	MGS462	0	306
+MGS149	MGS149.AG	no information (MGS149)	M	U5a1a1b	E-CTS9320	650-800 CE	Mödling-An der Goldenen Stiege	Pass	747818	MGS462	0	306
+MGS150	MGS150.AG	no information (MGS150)	F	H36	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	714766	MGS150	1	1
+MGS151	MGS151.AG	no information (MGS151)	M	H56	N-BY72938	650-800 CE	Mödling-An der Goldenen Stiege	Pass	692322	MGS462	0	306
+MGS152	MGS152.AG	no information (MGS152)	F	J1c8a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	758600	MGS152	1	1
+MGS153	MGS153.AG	no information (MGS153)	F	H2a2a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	263730	MGS153	1	1
+MGS154	MGS154.AG	no information (MGS154)	M	H2a2a1	CT	650-800 CE	Mödling-An der Goldenen Stiege	Pass	30328	MGS462	0	306
+MGS155	MGS155.AG	no information (MGS155)	M	H1b	J1	650-800 CE	Mödling-An der Goldenen Stiege	Pass	121412	MGS462	0	306
+MGS156	MGS156.AG	no information (MGS156)	M	H	R-YP235	650-800 CE	Mödling-An der Goldenen Stiege	Pass	404135	MGS462	0	306
+MGS157	MGS157.AG	no information (MGS157)	M	T2	I1	650-800 CE	Mödling-An der Goldenen Stiege	Pass	295018	MGS462	0	306
+MGS158	MGS158.AG	no information (MGS158)	F	H6a1a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	569513	MGS462	0	306
+MGS159	MGS159.AG	no information (MGS159)	M	K1a4c1	R-M417	650-800 CE	Mödling-An der Goldenen Stiege	Pass	297751	MGS462	0	306
+MGS161	MGS161.AG	no information (MGS161)	F	H10e2	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	625675	MGS161	1	1
+MGS162	MGS162.AG	no information (MGS162)	F	H5r	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	94150	MGS462	0	306
+MGS163	MGS163.AG	no information (MGS163)	M	HV6a	I-Y3120	650-800 CE	Mödling-An der Goldenen Stiege	Pass	646208	MGS462	0	306
+MGS164	MGS164.AG	no information (MGS164)	F	V3c	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	79770	MGS462	0	306
+MGS165	MGS165.AG	no information (MGS165)	F	W1i	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	504493	MGS462	0	306
+MGS167	MGS167.AG	no information (MGS167)	F	H5r	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	419327	MGS462	0	306
+MGS169	MGS169.AG	no information (MGS169)	F	U5a1a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	672428	MGS462	0	306
+MGS171	MGS171.AG	no information (MGS171)	F	K2b1b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	302378	MGS462	0	306
+MGS173	MGS173.AG	no information (MGS173)	F	V+@72	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	548060	MGS462	0	306
+MGS174	MGS174.AG	no information (MGS174)	F	H+152	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	690960	MGS462	0	306
+MGS175	MGS175.AG	no information (MGS175)	M	H1+152	R-YP4647	650-800 CE	Mödling-An der Goldenen Stiege	Pass	670557	MGS462	0	306
+MGS176	MGS176.AG	no information (MGS176)	M	H4a	E-V13	650-800 CE	Mödling-An der Goldenen Stiege	Pass	348179	MGS462	0	306
+MGS177	MGS177.AG	no information (MGS177)	F	H4	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	33197	MGS462	0	306
+MGS178	MGS178.AG	no information (MGS178)	F	H3h6	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	748973	MGS462	0	306
+MGS179	MGS179.AG	no information (MGS179)	M	H5	I	650-800 CE	Mödling-An der Goldenen Stiege	Pass	50130	MGS462	0	306
+MGS180	MGS180.AG	no information (MGS180)	F	R0a2b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	238263	MGS462	0	306
+MGS182	MGS182.AG	no information (MGS182)	F	H13a1a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	709738	MGS462	0	306
+MGS183	MGS183.AG	no information (MGS183)	F	H28	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	798477	MGS462	0	306
+MGS184	MGS184.AG	no information (MGS184)	F	X2m2	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	699636	MGS462	0	306
+MGS185	MGS185.AG	no information (MGS185)	F	J2b1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	698913	MGS462	0	306
+MGS186	MGS186.AG	no information (MGS186)	M	H2a+152	R-YP4647	650-800 CE	Mödling-An der Goldenen Stiege	Pass	290454	MGS462	0	306
+MGS187	MGS187.AG	no information (MGS187)	F	T2h	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	600313	MGS462	0	306
+MGS188	MGS188.AG	no information (MGS188)	M	J2b1	R-YP4647	650-800 CE	Mödling-An der Goldenen Stiege	Pass	744033	MGS462	0	306
+MGS189	MGS189.AG	no information (MGS189)	F	K1a4a1a2a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	284213	MGS462	0	306
+MGS190	MGS190.AG	no information (MGS190)	F	T2h	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	733400	MGS462	0	306
+MGS191	MGS191.AG	no information (MGS191)	F	T2b25	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	322267	MGS462	0	306
+MGS192	MGS192.AG	no information (MGS192)	M	H24	G-Y12277	650-800 CE	Mödling-An der Goldenen Stiege	Pass	280890	MGS462	0	306
+MGS193	MGS193.AG	no information (MGS193)	F	H1b1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	164467	MGS193	1	1
+MGS194	MGS194.AG	no information (MGS194)	M	H3h6	G-P15	650-800 CE	Mödling-An der Goldenen Stiege	Pass	241476	MGS462	0	306
+MGS195	MGS195.AG	no information (MGS195)	M	H2a2a1	G	650-800 CE	Mödling-An der Goldenen Stiege	Pass	16980	MGS462	0	306
+MGS197	MGS197.AG	no information (MGS197)	M	H2a2a	G-Y12277	650-800 CE	Mödling-An der Goldenen Stiege	Pass	217371	MGS462	0	306
+MGS198	MGS198.AG	no information (MGS198)	M	U5a2e	T-Y152024	650-800 CE	Mödling-An der Goldenen Stiege	Pass	571158	MGS462	0	306
+MGS200	MGS200.AG	no information (MGS200)	M	K1a8b	I-Y3120	650-800 CE	Mödling-An der Goldenen Stiege	Pass	397460	MGS462	0	306
+MGS201	MGS201.AG	no information (MGS201)	F	C5c1a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	657010	MGS462	0	306
+MGS202	MGS202.AG	no information (MGS202)	M	H1+152	R-YP4647	650-800 CE	Mödling-An der Goldenen Stiege	Pass	644999	MGS462	0	306
+MGS203	MGS203.AG	no information (MGS203)	F	H+152	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	480517	MGS462	0	306
+MGS204	MGS204.AG	no information (MGS204)	M	J1c4	R-Z645	650-800 CE	Mödling-An der Goldenen Stiege	Pass	713185	MGS204	1	1
+MGS205	MGS205.AG	no information (MGS205)	M	H1c2	R-L151	650-800 CE	Mödling-An der Goldenen Stiege	Pass	688386	MGS205	1	1
+MGS206	MGS206.AG	no information (MGS206)	M	I1a1c	J-Y537521	650-800 CE	Mödling-An der Goldenen Stiege	Pass	444849	MGS462	0	306
+MGS207	MGS207.AG	no information (MGS207)	F	C5c1a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	640999	MGS462	0	306
+MGS208	MGS208.AG	no information (MGS208)	F	H7b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	28982	MGS208	1	1
+MGS209	MGS209.AG	no information (MGS209)	M	N1a1a1a1	R-Z645	650-800 CE	Mödling-An der Goldenen Stiege	Pass	705628	MGS209	1	1
+MGS210	MGS210.AG	no information (MGS210)	F	U2'3'4'7'8'9	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	27633	MGS462	0	306
+MGS211	MGS211.AG	no information (MGS211)	M	H7	E-FTA41153	650-800 CE	Mödling-An der Goldenen Stiege	Pass	285122	MGS462	0	306
+MGS212	MGS212.AG	no information (MGS212)	F	H	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	606907	MGS462	0	306
+MGS213	MGS213.AG	no information (MGS213)	F	U5a2e	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	421937	MGS462	0	306
+MGS214	MGS214.AG	no information (MGS214)	M	H	T-L162	650-800 CE	Mödling-An der Goldenen Stiege	Pass	57923	MGS462	0	306
+MGS215	MGS215.AG	no information (MGS215)	F	H13a2a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	576805	MGS465	0	9
+MGS216	MGS216.AG	no information (MGS216)	F	H13a2a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	42087	MGS465	0	9
+MGS217	MGS217.AG	no information (MGS217)	M	H13a	I-L701	650-800 CE	Mödling-An der Goldenen Stiege	Pass	77414	MGS465	0	9
+MGS218	MGS218.AG	no information (MGS218)	M	U3c	I-CTS10228	650-800 CE	Mödling-An der Goldenen Stiege	Pass	597056	MGS462	0	306
+MGS219	MGS219.AG	no information (MGS219)	M	J2b1a6	I-Y15505	650-800 CE	Mödling-An der Goldenen Stiege	Pass	690000	MGS220	0	2
+MGS220	MGS220.AG	no information (MGS220)	M	H5a1a	I-L813	650-800 CE	Mödling-An der Goldenen Stiege	Pass	764920	MGS220	1	2
+MGS221	MGS221.AG	no information (MGS221)	M	H2a2a1	CT	650-800 CE	Mödling-An der Goldenen Stiege	Pass	33979	MGS465	0	9
+MGS222	MGS222.AG	no information (MGS222)	M	H13a2a	R-PF7562	650-800 CE	Mödling-An der Goldenen Stiege	Pass	566138	MGS465	0	9
+MGS223	MGS223.AG	no information (MGS223)	M	U3b	I-Y3120	650-800 CE	Mödling-An der Goldenen Stiege	Pass	683076	MGS462	0	306
+MGS224	MGS224.AG	no information (MGS224)	F	U3b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	817692	MGS462	0	306
+MGS225	MGS225.AG	no information (MGS225)	M	H10a1	R-ZP137	650-800 CE	Mödling-An der Goldenen Stiege	Pass	731573	MGS465	1	9
+MGS226	MGS226.AG	no information (MGS226)	F	H5e1b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	186190	MGS465	0	9
+MGS227	MGS227.AG	no information (MGS227)	F	K1b2a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	772687	MGS227	1	1
+MGS230	MGS230.AG	no information (MGS230)	M	T1a1	R-L2	650-800 CE	Mödling-An der Goldenen Stiege	Pass	458935	MGS462	0	306
+MGS231	MGS231.AG	no information (MGS231)	M	U5b1e1	R-L20	650-800 CE	Mödling-An der Goldenen Stiege	Pass	765887	MGS231	1	1
+MGS232	MGS232.AG	no information (MGS232)	F	U5b1e1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	805984	MGS232	1	1
+MGS233	MGS233.AG	no information (MGS233)	F	H5a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	639179	MGS462	0	306
+MGS234	MGS234.AG	no information (MGS234)	F	U3b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	607739	MGS462	0	306
+MGS235	MGS235.AG	no information (MGS235)	M	U3b	R-Y5587	650-800 CE	Mödling-An der Goldenen Stiege	Pass	292278	MGS462	0	306
+MGS236	MGS236.AG	no information (MGS236)	M	H2a5b	J-PF5119	650-800 CE	Mödling-An der Goldenen Stiege	Pass	488164	MGS236	1	1
+MGS237	MGS237.AG	no information (MGS237)	F	H1e1b1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	711555	MGS462	0	306
+MGS238	MGS238.AG	no information (MGS238)	M	H1e1b1	T-Z709	650-800 CE	Mödling-An der Goldenen Stiege	Pass	541956	MGS462	0	306
+MGS239	MGS239.AG	no information (MGS239)	M	M1a	T-L907	650-800 CE	Mödling-An der Goldenen Stiege	Pass	697911	MGS462	0	306
+MGS240	MGS240.AG	no information (MGS240)	M	U3b	T-CTS6507	650-800 CE	Mödling-An der Goldenen Stiege	Pass	544344	MGS462	0	306
+MGS241	MGS241.AG	no information (MGS241)	M	M1a	T-CTS6507	650-800 CE	Mödling-An der Goldenen Stiege	Pass	623628	MGS462	0	306
+MGS242	MGS242.AG	no information (MGS242)	M	H1a	T-P77	650-800 CE	Mödling-An der Goldenen Stiege	Pass	780197	MGS462	0	306
+MGS243	MGS243.AG	no information (MGS243)	M	H1a	T-CTS6507	650-800 CE	Mödling-An der Goldenen Stiege	Pass	636711	MGS462	0	306
+MGS244	MGS244.AG	no information (MGS244)	M	T2a3	T-Y4964	650-800 CE	Mödling-An der Goldenen Stiege	Pass	652680	MGS462	0	306
+MGS245	MGS245.AG	no information (MGS245)	M	J1b1a1	T-L907	650-800 CE	Mödling-An der Goldenen Stiege	Pass	492943	MGS462	0	306
+MGS246	MGS246.AG	no information (MGS246)	F	T2b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	421335	MGS462	0	306
+MGS247	MGS247.AG	no information (MGS247)	M	J1b1a1	T-CTS6507	650-800 CE	Mödling-An der Goldenen Stiege	Pass	627049	MGS462	0	306
+MGS248	MGS248.AG	no information (MGS248)	F	J2a1a1a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	887529	MGS462	0	306
+MGS249	MGS249.AG	no information (MGS249)	F	T2a3	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	806451	MGS462	0	306
+MGS251	MGS251.AG	no information (MGS251)	M	I1a1	J1	650-800 CE	Mödling-An der Goldenen Stiege	Pass	74219	MGS462	0	306
+MGS252	MGS252.AG	no information (MGS252)	M	..	J	650-800 CE	Mödling-An der Goldenen Stiege	Pass	24472	MGS462	0	306
+MGS253	MGS253.AG	no information (MGS253)	M	H2a2a1	T-Y15711	650-800 CE	Mödling-An der Goldenen Stiege	Pass	117425	MGS462	0	306
+MGS255	MGS255.AG	no information (MGS255)	F	T2+16189	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	680903	MGS462	0	306
+MGS257	MGS257.AG	no information (MGS257)	M	..	..	650-800 CE	Mödling-An der Goldenen Stiege	Pass	16063	MGS462	0	306
+MGS258	MGS258.AG	no information (MGS258)	M	T2b	I-P78	650-800 CE	Mödling-An der Goldenen Stiege	Pass	671338	MGS462	0	306
+MGS259	MGS259.AG	no information (MGS259)	F	..	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	15631	MGS462	0	306
+MGS260	MGS260.AG	no information (MGS260)	M	H1b2	I-PH2670	650-800 CE	Mödling-An der Goldenen Stiege	Pass	626389	MGS462	0	306
+MGS261	MGS261.AG	no information (MGS261)	F	X2+225+@16223	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	715465	MGS462	0	306
+MGS262	MGS262.AG	no information (MGS262)	F	N1a1a1a2	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	567855	MGS462	0	306
+MGS263	MGS263.AG	no information (MGS263)	M	H2a1c	J-Z43041	650-800 CE	Mödling-An der Goldenen Stiege	Pass	743413	MGS474	1	2
+MGS264	MGS264.AG	no information (MGS264)	M	J2a1a1	I-P78	650-800 CE	Mödling-An der Goldenen Stiege	Pass	525538	MGS462	0	306
+MGS265	MGS265.AG	no information (MGS265)	F	J2a1a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	643185	MGS462	0	306
+MGS266	MGS266.AG	no information (MGS266)	M	H13a2c1	I-Y7219	650-800 CE	Mödling-An der Goldenen Stiege	Pass	723244	MGS462	0	306
+MGS267	MGS267.AG	no information (MGS267)	F	D4j8	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	753535	MGS462	0	306
+MGS268	MGS268.AG	no information (MGS268)	F	J1c2j	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	714844	MGS462	0	306
+MGS269	MGS269.AG	no information (MGS269)	M	D4j8	I-P78	650-800 CE	Mödling-An der Goldenen Stiege	Pass	749293	MGS462	0	306
+MGS270	MGS270.AG	no information (MGS270)	M	U5a2	I-P78	650-800 CE	Mödling-An der Goldenen Stiege	Pass	142273	MGS462	0	306
+MGS271	MGS271.AG	no information (MGS271)	M	H5a	R-M417	650-800 CE	Mödling-An der Goldenen Stiege	Pass	494844	MGS271	1	1
+MGS273	MGS273.AG	no information (MGS273)	M	N1a1a1a2	G-L13	650-800 CE	Mödling-An der Goldenen Stiege	Pass	240331	MGS462	0	306
+MGS274	MGS274.AG	no information (MGS274)	M	H	E-V13	650-800 CE	Mödling-An der Goldenen Stiege	Pass	354811	MGS462	0	306
+MGS275	MGS275.AG	no information (MGS275)	M	T2g1a	E-V13	650-800 CE	Mödling-An der Goldenen Stiege	Pass	175550	MGS462	0	306
+MGS276	MGS276.AG	no information (MGS276)	F	HV	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	421600	MGS462	0	306
+MGS277	MGS277.AG	no information (MGS277)	F	HV+16311	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	716797	MGS462	0	306
+MGS279	MGS279.AG	no information (MGS279)	F	H2a2a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	17931	MGS462	0	306
+MGS280	MGS280.AG	no information (MGS280)	F	T2g1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	784582	MGS462	0	306
+MGS281	MGS281.AG	no information (MGS281)	F	H5r	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	277165	MGS462	0	306
+MGS283	MGS283.AG	no information (MGS283)	M	V23	N-Y16313	650-800 CE	Mödling-An der Goldenen Stiege	Pass	692123	MGS462	0	306
+MGS284	MGS284.AG	no information (MGS284)	F	V7a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	287656	MGS462	0	306
+MGS287	MGS287.AG	no information (MGS287)	F	H2a2a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	83100	MGS462	0	306
+MGS289	MGS289.AG	no information (MGS289)	F	HV9+152	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	688713	MGS462	0	306
+MGS290	MGS290.AG	no information (MGS290)	F	..	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	39257	MGS462	0	306
+MGS291	MGS291.AG	no information (MGS291)	F	X2	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	756476	MGS462	0	306
+MGS292	MGS292.AG	no information (MGS292)	M	H3h6	I-S25733	650-800 CE	Mödling-An der Goldenen Stiege	Pass	964868	MGS462	0	306
+MGS293	MGS293.AG	no information (MGS293)	F	H2a2a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	855970	MGS462	0	306
+MGS294	MGS294.AG	no information (MGS294)	M	T2b25	E-M84	650-800 CE	Mödling-An der Goldenen Stiege	Pass	497886	MGS462	0	306
+MGS295	MGS295.AG	no information (MGS295)	F	K2b1b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	878710	MGS462	0	306
+MGS296	MGS296.AG	no information (MGS296)	F	H2a2a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	49557	MGS296	1	1
+MGS298	MGS298.AG	no information (MGS298)	F	H13a1a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	847459	MGS298	1	1
+MGS299	MGS299.AG	no information (MGS299)	F	H13a1a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	619607	MGS462	0	306
+MGS300	MGS300.AG	no information (MGS300)	M	H5r	R-CTS11962	650-800 CE	Mödling-An der Goldenen Stiege	Pass	96145	MGS462	0	306
+MGS301	MGS301.AG	no information (MGS301)	F	H5a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	815838	MGS462	0	306
+MGS302	MGS302.AG	no information (MGS302)	F	D4j11	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	861741	MGS302	1	1
+MGS303	MGS303.AG	no information (MGS303)	M	J1b1a1	G-Y142023	650-800 CE	Mödling-An der Goldenen Stiege	Pass	858894	MGS462	0	306
+MGS306	MGS306.AG	no information (MGS306)	M	H2a2a1	I-Y3120	650-800 CE	Mödling-An der Goldenen Stiege	Pass	772472	MGS462	0	306
+MGS307	MGS307.AG	no information (MGS307)	M	H	T-Y4964	650-800 CE	Mödling-An der Goldenen Stiege	Pass	843077	MGS462	0	306
+MGS308	MGS308.AG	no information (MGS308)	F	H5a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	135147	MGS462	0	306
+MGS309	MGS309.AG	no information (MGS309)	F	U3b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	843161	MGS462	0	306
+MGS310	MGS310.AG	no information (MGS310)	M	H24	I-A6105	650-800 CE	Mödling-An der Goldenen Stiege	Pass	885448	MGS462	0	306
+MGS311	MGS311.AG	no information (MGS311)	M	T2b	I-CTS10228	650-800 CE	Mödling-An der Goldenen Stiege	Pass	843414	MGS462	0	306
+MGS312	MGS312.AG	no information (MGS312)	F	D4j8	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	207410	MGS462	0	306
+MGS313	MGS313.AG	no information (MGS313)	M	D4	I-A6105	650-800 CE	Mödling-An der Goldenen Stiege	Pass	129255	MGS462	0	306
+MGS314	MGS314.AG	no information (MGS314)	M	..	G-Y12277	650-800 CE	Mödling-An der Goldenen Stiege	PROVISIONAL_PASS	1006657	MGS462	1	306
+MGS315	MGS315.AG	no information (MGS315)	M	X2+225+@16223	T-Y4964	650-800 CE	Mödling-An der Goldenen Stiege	Pass	869924	MGS462	0	306
+MGS316	MGS316.AG	no information (MGS316)	M	X2+225+@16223	T-CTS6507	650-800 CE	Mödling-An der Goldenen Stiege	Pass	894836	MGS462	0	306
+MGS317	MGS317.AG	no information (MGS317)	M	J1c3g	I-S25733	650-800 CE	Mödling-An der Goldenen Stiege	Pass	808615	MGS462	0	306
+MGS318	MGS318.AG	no information (MGS318)	F	H2a2a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	623732	MGS462	0	306
+MGS319	MGS319.AG	no information (MGS319)	M	H6a1a	E-BY4642	650-800 CE	Mödling-An der Goldenen Stiege	Pass	776898	MGS462	0	306
+MGS320	MGS320.AG	no information (MGS320)	F	H1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	803755	MGS462	0	306
+MGS321	MGS321.AG	no information (MGS321)	M	H5a6	R-Y14300	650-800 CE	Mödling-An der Goldenen Stiege	Pass	898312	MGS462	0	306
+MGS322	MGS322.AG	no information (MGS322)	M	HV2a1	R-Y14300	650-800 CE	Mödling-An der Goldenen Stiege	Pass	730048	MGS462	0	306
+MGS323	MGS323.AG	no information (MGS323)	M	J1b1a1b	R-A11753	650-800 CE	Mödling-An der Goldenen Stiege	Pass	711482	MGS462	0	306
+MGS324	MGS324.AG	no information (MGS324)	F	T1a1b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	198169	MGS462	0	306
+MGS325	MGS325.AG	no information (MGS325)	M	H3g1	R-M269	650-800 CE	Mödling-An der Goldenen Stiege	Pass	253601	MGS462	0	306
+MGS327	MGS327.AG	no information (MGS327)	F	H5a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	437099	MGS327	0	2
+MGS328	MGS328.AG	no information (MGS328)	M	H1c6	I-CTS10228	650-800 CE	Mödling-An der Goldenen Stiege	Pass	717854	MGS462	0	306
+MGS329	MGS329.AG	no information (MGS329)	M	H+73	R-PF6155	650-800 CE	Mödling-An der Goldenen Stiege	Pass	74078	MGS462	0	306
+MGS331	MGS331.AG	no information (MGS331)	F	U5a2	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	243426	MGS462	0	306
+MGS333	MGS333.AG	no information (MGS333)	M	X2+225+@16223	R-CTS6835	650-800 CE	Mödling-An der Goldenen Stiege	Pass	135218	MGS462	0	306
+MGS335	MGS335.AG	no information (MGS335)	F	J1b1a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	150790	MGS462	0	306
+MGS339	MGS339.AG	no information (MGS339)	F	U1a1a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	51148	MGS462	0	306
+MGS341	MGS341.AG	no information (MGS341)	F	K1a2	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	137558	MGS462	0	306
+MGS343	MGS343.AG	no information (MGS343)	M	T2b4+152	L-M11489	650-800 CE	Mödling-An der Goldenen Stiege	Pass	122345	MGS462	0	306
+MGS344	MGS344.AG	no information (MGS344)	M	H2a1	R-M269	650-800 CE	Mödling-An der Goldenen Stiege	Pass	104100	MGS344	0	2
+MGS345	MGS345.AG	no information (MGS345)	M	D4j5	T-Z709	650-800 CE	Mödling-An der Goldenen Stiege	Pass	328776	MGS462	0	306
+MGS347	MGS347.AG	no information (MGS347)	M	D4j5	T-L208	650-800 CE	Mödling-An der Goldenen Stiege	Pass	67871	MGS462	0	306
+MGS349	MGS349.AG	no information (MGS349)	M	H5e1	T-Z710	650-800 CE	Mödling-An der Goldenen Stiege	Pass	26739	MGS462	0	306
+MGS350	MGS350.AG	no information (MGS350)	F	H13c1a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	59025	MGS462	0	306
+MGS353	MGS353.AG	no information (MGS353)	F	H5e1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	118426	MGS462	0	306
+MGS354	MGS354.AG	no information (MGS354)	M	H41a	I-L621	650-800 CE	Mödling-An der Goldenen Stiege	Pass	60074	MGS462	0	306
+MGS355	MGS355.AG	no information (MGS355)	M	J1b1a	T-P77	650-800 CE	Mödling-An der Goldenen Stiege	Pass	193884	MGS462	0	306
+MGS357	MGS357.AG	no information (MGS357)	M	H1e1b	T-L907	650-800 CE	Mödling-An der Goldenen Stiege	Pass	172247	MGS462	0	306
+MGS358	MGS358.AG	no information (MGS358)	U	U3b1b	n/a (sex unknown)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	47575	MGS462	0	306
+MGS359	MGS359.AG	no information (MGS359)	M	H1b1	R-L754	650-800 CE	Mödling-An der Goldenen Stiege	Pass	85897	MGS462	0	306
+MGS361	MGS361.AG	no information (MGS361)	F	T2c1e	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	164553	MGS462	0	306
+MGS363	MGS363.AG	no information (MGS363)	M	T1a1	R-Y144465	650-800 CE	Mödling-An der Goldenen Stiege	Pass	111253	MGS462	0	306
+MGS365	MGS365.AG	no information (MGS365)	F	H40	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	119510	MGS462	0	306
+MGS366	MGS366.AG	no information (MGS366)	F	H1b1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	47665	MGS462	0	306
+MGS369	MGS369.AG	no information (MGS369)	F	U3b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	23185	MGS462	0	306
+MGS370	MGS370.AG	no information (MGS370)	F	W1i	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	452273	MGS462	0	306
+MGS371	MGS371.AG	no information (MGS371)	F	H5'36	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	15013	MGS462	0	306
+MGS372	MGS372.AG	no information (MGS372)	F	J1b1b2	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	45576	MGS372	1	1
+MGS373	MGS373.AG	no information (MGS373)	M	T2+16189	BT	650-800 CE	Mödling-An der Goldenen Stiege	Pass	21103	MGS462	0	306
+MGS384	MGS384.AG	no information (MGS384)	M	H4a1a1a2	R-FGC50227	650-800 CE	Mödling-An der Goldenen Stiege	Pass	158177	MGS384	1	1
+MGS385	MGS385.AG	no information (MGS385)	M	J1b1a	I-CTS10228	650-800 CE	Mödling-An der Goldenen Stiege	Pass	177511	MGS462	0	306
+MGS386	MGS386.AG	no information (MGS386)	M	H4a	E-Y145183	650-800 CE	Mödling-An der Goldenen Stiege	Pass	213556	MGS462	0	306
+MGS389	MGS389.AG	no information (MGS389)	F	V3c	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	219200	MGS462	0	306
+MGS392	MGS392.AG	no information (MGS392)	M	U4a	R-YP4647	650-800 CE	Mödling-An der Goldenen Stiege	Pass	435511	MGS462	0	306
+MGS393	MGS393.AG	no information (MGS393)	F	H5+709	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	25149	MGS462	0	306
+MGS396	MGS396.AG	no information (MGS396)	M	H5'36	J-ZS4416	650-800 CE	Mödling-An der Goldenen Stiege	Pass	100125	MGS462	0	306
+MGS398	MGS398.AG	no information (MGS398)	F	W1+119	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	69520	MGS462	0	306
+MGS399	MGS399.AG	no information (MGS399)	M	H5e1	J1	650-800 CE	Mödling-An der Goldenen Stiege	Pass	48782	MGS462	0	306
+MGS401	MGS401.AG	no information (MGS401)	M	W1+119	J1	650-800 CE	Mödling-An der Goldenen Stiege	Pass	29613	MGS462	0	306
+MGS402	MGS402.AG	no information (MGS402)	F	H13a2b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	689040	MGS402	1	1
+MGS403	MGS403.AG	no information (MGS403)	M	T	J1	650-800 CE	Mödling-An der Goldenen Stiege	Pass	111473	MGS462	0	306
+MGS404	MGS404.AG	no information (MGS404)	F	U5a1a1d	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	58464	MGS462	0	306
+MGS407	MGS407.AG	no information (MGS407)	M	U4b	G-P15	650-800 CE	Mödling-An der Goldenen Stiege	Pass	310019	MGS462	0	306
+MGS408	MGS408.AG	no information (MGS408)	F	T2b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	26375	MGS408	1	1
+MGS409	MGS409.AG	no information (MGS409)	F	H1ap1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	16435	MGS409	1	1
+MGS410	MGS410.AG	no information (MGS410)	M	H10a1	R-M269	650-800 CE	Mödling-An der Goldenen Stiege	Pass	111905	MGS462	0	306
+MGS411	MGS411.AG	no information (MGS411)	M	G1c2	R-M417	650-800 CE	Mödling-An der Goldenen Stiege	Pass	104946	MGS462	0	306
+MGS413	MGS413.AG	no information (MGS413)	F	H13a1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	321665	MGS462	0	306
+MGS414	MGS414.AG	no information (MGS414)	M	J1b1b1	R-L151	650-800 CE	Mödling-An der Goldenen Stiege	Pass	276232	MGS462	0	306
+MGS415	MGS415.AG	no information (MGS415)	F	U5a1g	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	78177	MGS462	0	306
+MGS417	MGS417.AG	no information (MGS417)	M	..	I-CTS4002	650-800 CE	Mödling-An der Goldenen Stiege	Pass	206760	MGS462	0	306
+MGS420	MGS420.AG	no information (MGS420)	M	T2b+152	R-YP4647	650-800 CE	Mödling-An der Goldenen Stiege	Pass	340420	MGS462	0	306
+MGS421	MGS421.AG	no information (MGS421)	M	T1a1	R-YP4647	650-800 CE	Mödling-An der Goldenen Stiege	Pass	661121	MGS462	0	306
+MGS423	MGS423.AG	no information (MGS423)	F	U3b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	473587	MGS462	0	306
+MGS424	MGS424.AG	no information (MGS424)	F	X2m2	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	207219	MGS462	0	306
+MGS426	MGS426.AG	no information (MGS426)	M	H13a1b	R-M417	650-800 CE	Mödling-An der Goldenen Stiege	Pass	463465	MGS462	0	306
+MGS428	MGS428.AG	no information (MGS428)	F	T2d2	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	22818	MGS462	0	306
+MGS429	MGS429.AG	no information (MGS429)	F	H6c	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	36304	MGS462	0	306
+MGS432	MGS432.AG	no information (MGS432)	F	U5a1a1d	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	242500	MGS462	0	306
+MGS434	MGS434.AG	no information (MGS434)	M	N	T-Z710	650-800 CE	Mödling-An der Goldenen Stiege	Pass	40467	MGS462	0	306
+MGS435	MGS435.AG	no information (MGS435)	F	H+195	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	27344	MGS462	0	306
+MGS436	MGS436.AG	no information (MGS436)	F	H8c	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	677981	MGS436	1	1
+MGS437	MGS437.AG	no information (MGS437)	F	H13a1a1b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	305365	MGS437	1	1
+MGS439	MGS439.AG	no information (MGS439)	F	H2	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	349538	MGS462	0	306
+MGS443	MGS443.AG	no information (MGS443)	F	..	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	40605	MGS462	0	306
+MGS445	MGS445.AG	no information (MGS445)	F	H46	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	814495	MGS445	1	1
+MGS446	MGS446.AG	no information (MGS446)	M	U3b	I-Y3120	650-800 CE	Mödling-An der Goldenen Stiege	Pass	180958	MGS462	0	306
+MGS447	MGS447.AG	no information (MGS447)	M	H5a	R-Y275423	650-800 CE	Mödling-An der Goldenen Stiege	Pass	642698	MGS462	0	306
+MGS450	MGS450.AG	no information (MGS450)	M	V3c	J-Y134450	650-800 CE	Mödling-An der Goldenen Stiege	Pass	219198	MGS462	0	306
+MGS452	MGS452.AG	no information (MGS452)	M	..	I-CTS10936	650-800 CE	Mödling-An der Goldenen Stiege	Pass	94336	MGS462	0	306
+MGS453	MGS453.AG	no information (MGS453)	F	K2a6	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	592879	MGS462	0	306
+MGS457	MGS457.AG	no information (MGS457)	M	W3b	G-Y12277	650-800 CE	Mödling-An der Goldenen Stiege	Pass	679241	MGS462	0	306
+MGS459	MGS459.AG	no information (MGS459)	F	H1e2	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	713239	MGS459	1	2
+MGS460	MGS460.AG	no information (MGS460)	F	W	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	246518	MGS462	0	306
+MGS461	MGS461.AG	no information (MGS461)	M	..	G-P15	650-800 CE	Mödling-An der Goldenen Stiege	Pass	46483	MGS462	0	306
+MGS462	MGS462.AG	no information (MGS462)	M	T1a1	J1	650-800 CE	Mödling-An der Goldenen Stiege	Pass	203980	MGS462	0	306
+MGS463	MGS463.AG	no information (MGS463)	M	H6c	T-Y4964	650-800 CE	Mödling-An der Goldenen Stiege	Pass	276970	MGS462	0	306
+MGS464	MGS464.AG	no information (MGS464)	F	H+152	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	185550	MGS464	1	1
+MGS465	MGS465.AG	no information (MGS465)	F	H13a1b	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	104192	MGS465	0	9
+MGS466	MGS466.AG	no information (MGS466)	M	..	J1	650-800 CE	Mödling-An der Goldenen Stiege	Pass	45105	MGS462	0	306
+MGS468	MGS468.AG	no information (MGS468)	M	H2a2	R-M198	650-800 CE	Mödling-An der Goldenen Stiege	Pass	67416	MGS462	0	306
+MGS470	MGS470.AG	no information (MGS470)	F	T	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	307912	MGS470	1	1
+MGS471	MGS471.AG	no information (MGS471)	F	..	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	61581	MGS462	0	306
+MGS472	MGS472.AG	no information (MGS472)	M	W	J1	650-800 CE	Mödling-An der Goldenen Stiege	Pass	30873	MGS462	0	306
+MGS473	MGS473.AG	no information (MGS473)	F	H1b1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	815808	MGS473	1	1
+MGS474	MGS474.AG	no information (MGS474)	F	H2a1c	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	667648	MGS474	0	2
+MGS477	MGS477.AG	no information (MGS477)	F	T2b+152	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	80463	MGS462	0	306
+MGS478	MGS478.AG	no information (MGS478)	M	H13a1a	R-M269	650-800 CE	Mödling-An der Goldenen Stiege	Pass	227095	MGS462	0	306
+MGS480	MGS480.AG	no information (MGS480)	M	U1a1a2	R-L151	650-800 CE	Mödling-An der Goldenen Stiege	Pass	231875	MGS462	0	306
+MGS481	MGS481.AG	no information (MGS481)	M	H	I-Y3120	650-800 CE	Mödling-An der Goldenen Stiege	Pass	17720	MGS462	0	306
+MGS482	MGS482.AG	no information (MGS482)	F	H1a3b1	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	148929	MGS462	0	306
+MGS483	MGS483.AG	no information (MGS483)	F	K1a4a1a2a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	181586	MGS462	0	306
+MGS486	MGS486.AG	no information (MGS486)	M	C4a	I	650-800 CE	Mödling-An der Goldenen Stiege	Pass	65713	MGS462	0	306
+MGS488	MGS488.AG	no information (MGS488)	M	U5b2a1a+16311	G-Y130402	650-800 CE	Mödling-An der Goldenen Stiege	Pass	615170	MGS488	1	1
+MGS489	MGS489.AG	no information (MGS489)	F	U2e2a	n/a (female)	650-800 CE	Mödling-An der Goldenen Stiege	Pass	290600	MGS462	0	306

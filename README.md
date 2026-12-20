@@ -35,6 +35,8 @@ The [Mariana Islands family network](02_pacific/network/README.md) uses all 7,14
 
 - [Study 8. Relationships through a third person](08_joint_pedigrees/README.md) connects the network search with a [joint pedigree model](03_adaptive_kinship/joint/README.md). Both withheld family controls recovered the recorded intermediary. When neither endpoint was visible at the same marker as the other, all 832 simulated trios left descent tied with separate parental lines. Joint observations sometimes helped, with conflicting results on the Guam control. The network keeps the possible histories separate from measured segments.
 
+The [Austrian replication of Study 8](08_joint_pedigrees/moedling/README.md) recovered the recorded three-generation structure in Mödling on both marker sets. At 9,748 positions matched for available observations in Mödling and Guam, the all-marker fits still differed. The comparison leaves the role of population history open.
+
 ## Data Policy & Reproducibility
 
 All analyses use public ancient DNA archives (`AADR v66.p1`, ENA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 digests in each study's `outputs/inputs.tsv` and ENA provenance manifests. Large genotype matrices and raw sequencing intermediates remain outside Git inside `work/`; every study ships a standalone `verify.py` regression suite.
