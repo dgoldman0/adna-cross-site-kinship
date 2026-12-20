@@ -1,0 +1,111 @@
+id1	id2	aadr	s33_row	s33
+I24230.AG	I24249.AG	2.0d	99	I24249-I24230 are 2nd degree relatives
+I24236.AG	I24247.AG	2.5d	57	I24247-I24236 are 2nd or 3rd degree relatives
+I24236.AG	I24583.AG	2.5d	85	I24236-I24583 are 2nd or 3rd degree relatives
+I24236.AG	I24614.AG	2.5d	55	I24614-I24236 are 2nd or 3rd degree relatives
+I24237.AG	I24238.AG	2.5d	63	I24238-I24237 are 2nd or 3rd degree relatives
+I24237.AG	I24243.AG	1.0d	36	I24237-I24243 are 1st degree relatives
+I24237.AG	I24260.AG	2.5d	71	I24237-I24260 are 2nd or 3rd degree relatives
+I24237.AG	I24520.AG	2.5d	72	I24237-I24520 are 2nd or 3rd degree relatives
+I24237.AG	I24610.AG	2.5d	69	I24610-I24237 are 2nd or 3rd degree relatives
+I24238.AG	I24243.AG	2.5d	64	I24238-I24243 are 2nd or 3rd degree relatives
+I24238.AG	I24257.AG	2.5d	60	I24257-I24238 are 2nd or 3rd degree relatives
+I24238.AG	I24520.AG	2.0d	38	I24238-I24520 are 2nd degree relatives
+I24238.AG	I24532.AG	2.5d	65	I24238-I24532 are 2nd or 3rd degree relatives
+I24238.AG	I24610.AG	2.5d	66	I24238-I24610 are 2nd or 3rd degree relatives
+I24240.AG	I24252.AG	2.5d	96	I24252-I24240 are 2nd or 3rd degree relatives
+I24240.AG	I24526.AG	2.5d	95	I24526-I24240 are 2nd or 3rd degree relatives
+I24240.AG	I24530.AG	2.0d	91	I24240-I24530 are 2nd degree relatives
+I24243.AG	I24260.AG	2.5d	73	I24243-I24260 are 2nd or 3rd degree relatives
+I24243.AG	I24520.AG	2.0d	39	I24243-I24520 are 2nd degree relatives
+I24243.AG	I24610.AG	2.5d	70	I24610-I24243 are 2nd or 3rd degree relatives
+I24246.AG	I24258.AG	2.0d	14	I24246-I24258 are 2nd degree relatives
+I24246.AG	I24264.AG	2.0d	15	I24246-I24264 are 2nd degree relatives
+I24246.AG	I24518.AG	2.5d	20	I24518-I24246 are 2nd or 3rd degree relatives
+I24247.AG	I24525.AG	2.5d	51	I24525-I24247 are 2nd or 3rd degree relatives
+I24247.AG	I24527.AG	2.5d	54	I24527-I24247 are 2nd or 3rd degree relatives
+I24247.AG	I24574.AG	1.0d sisters	34	I24247-I24574 are sisters
+I24247.AG	I24577.AG	2.5d	77	I24247-I24577 are 2nd or 3rd degree relatives
+I24247.AG	I24583.AG	2.5d	78	I24247-I24583 are 2nd or 3rd degree relatives
+I24247.AG	I24585.AG	2.5d	79	I24247-I24585 are 2nd or 3rd degree relatives
+I24247.AG	I24612.AG	2.5d	58	I24247-I24612 are 2nd or 3rd degree relatives
+I24252.AG	I24526.AG	1.0d mother-daughter	90	I24526-I24252 are daughter-mother
+I24253.AG	I24526.AG	2.5d	92	I24253-I24526 are 2nd or 3rd degree relatives
+I24255.AG	I24525.AG	2.5d	52	I24525-I24255 are 2nd or 3rd degree relatives
+I24255.AG	I24568.AG	1.0d	35	I24255-I24568 are 1st degree relatives
+I24255.AG	I24577.AG	2.5d	80	I24255-I24577 are 2nd or 3rd degree relatives
+I24255.AG	I24613.AG	2.5d	59	I24255-I24613 are 2nd or 3rd degree relatives
+I24256.AG	I24265.AG	2.5d	97	I24256-I24265 are 2nd or 3rd degree relatives
+I24257.AG	I24525.AG	2.5d	53	I24525-I24257 are 2nd or 3rd degree relatives
+I24257.AG	I24532.AG	2.5d	61	I24257-I24532 are 2nd or 3rd degree relatives
+I24257.AG	I24610.AG	2.5d	62	I24257-I24610 are 2nd or 3rd degree relatives
+I24260.AG	I24520.AG	2.5d	74	I24520-I24260 are 2nd or 3rd degree relatives
+I24261.AG	I24529.AG	1.0d brothers	102	I24529-I24261 are brothers
+I24262.AG	I24525.AG	2.5d	47	I24262-I24525 are 2nd or 3rd degree relatives
+I24262.AG	I24527.AG	2.5d	48	I24262-I24527 are 2nd or 3rd degree relatives
+I24262.AG	I24528.AG	2.5d	49	I24262-I24528 are 2nd or 3rd degree relatives
+I24262.AG	I24614.AG	2.5d	50	I24262-I24614 are 2nd or 3rd degree relatives
+I24264.AG	I24518.AG	2.5d	21	I24518-I24264 are 2nd or 3rd degree relatives
+I24297.AG	I24348.AG	2.5d	122	I24297-I24348 are 2nd or 3rd degree relatives
+I24297.AG	I24499.AG	1.0d mother-son	120	I24297-I24499 are mother-son
+I24297.AG	I24503.AG	1.0d mother-son	121	I24297-I24503 are mother-son
+I24339.AG	I24346.AG	2.5d	117	I24346-I24339 are 2nd or 3rd degree relatives
+I24339.AG	I24502.AG	1.0d siblings	115	I24502-I24339 are siblings
+I24346.AG	I24502.AG	2.5d	116	I24502-I24346 are 2nd or 3rd degree relatives
+I24348.AG	I24503.AG	2.5d	124	I24348-I24503 are 2nd or 3rd degree relatives
+I24348.AG	I24511.AG	2.5d	123	I24348-I24511 are 2nd or 3rd degree relatives
+I24499.AG	I24503.AG	1.0d brothers	NA	no_direct_entry
+I24500.AG	I24504.AG	2.5d	106	I24504-I24500 are 2nd or 3rd degree relatives
+I24500.AG	I24507.AG	2.5d	109	I24507-I24500 are 2nd or 3rd degree relatives
+I24504.AG	I24507.AG	2.5d	107	I24504-I24507 are 2nd or 3rd degree relatives
+I24504.AG	I24508.AG	2.5d	103	I24508-I24504 are 2nd or 3rd degree relatives
+I24507.AG	I24508.AG	2.5d	104	I24508-I24507 are 2nd or 3rd degree relatives
+I24507.AG	I24607.AG	2.5d	111	I24507-I24607 are 2nd or 3rd degree relatives
+I24512.AG	I24608.AG	2.5d	119	I24608-I24512 are 2nd or 3rd degree relatives
+I24515.AG	I24608.AG	2.5d	118	I24515-I24608 are 2nd or 3rd degree relatives
+I24517.AG	I24576.AG	1.0d son-mother	32	I24517-I24576 are son-mother
+I24517.AG	I24596.AG	1.0d father-son	31	I24517-I24596 are father-son
+I24517.AG	I24614.AG	2.5d	56	I24614-I24517 are 2nd or 3rd degree relatives
+I24518.AG	I24519.AG	2.0d	12	I24518-I24519 are 2nd degree relatives
+I24518.AG	I24531.AG	1.0d mother-daughter	9	I24518-I24531 are daughter-mother
+I24518.AG	I24573.AG	2.0d	16	I24573-I24518 are 2nd degree relatives
+I24518.AG	I24579.AG	1.0d	11	I24518-I24579 are 1st degree relatives
+I24518.AG	I24581.AG	2.0d	18	I24518-I24581 are 2nd degree relatives
+I24518.AG	I24617.AG	2.0d	13	I24518-I24617 are 2nd degree relatives
+I24519.AG	I24531.AG	2.5d	22	I24519-I24531 are 2nd or 3rd degree relatives
+I24519.AG	I24573.AG	2.0d	17	I24573-I24519 are 2nd degree relatives
+I24519.AG	I24579.AG	2.5d	28	I24519-I24579 are 2nd or 3rd degree relatives
+I24519.AG	I24617.AG	2.5d	23	I24519-I24617 are 2nd or 3rd degree relatives
+I24520.AG	I24532.AG	2.5d	67	I24532-I24520 are 2nd or 3rd degree relatives
+I24525.AG	I24527.AG	2.0d	37	I24525-I24527 are 2nd degree relatives
+I24525.AG	I24574.AG	2.5d	88	I24525-I24574 are 2nd or 3rd degree relatives
+I24525.AG	I24577.AG	2.5d	75	I24525-I24577 are 2nd or 3rd degree relatives
+I24525.AG	I24585.AG	1.0d sisters	33	I24525-I24585 are sisters
+I24525.AG	I24594.AG	2.5d	76	I24525-I24594 are 2nd or 3rd degree relatives
+I24527.AG	I24585.AG	2.0d	40	I24527-I24585 are 2nd degree relatives
+I24531.AG	I24573.AG	2.5d	25	I24573-I24531 are 2nd or 3rd degree relatives
+I24531.AG	I24579.AG	2.0d	19	I24531-I24579 are 2nd degree relatives
+I24531.AG	I24581.AG	1.0d daughter-mother	10	I24531-I24581 are daughter-mother
+I24531.AG	I24617.AG	2.5d	24	I24531-I24617 are 2nd or 3rd degree relatives
+I24532.AG	I24582.AG	2.0d	45	I24532-I24582 are 2nd degree relatives
+I24532.AG	I24610.AG	2.5d	68	I24532-I24610 are 2nd or 3rd degree relatives
+I24567.AG	I24574.AG	2.5d	83	I24574-I24567 are 2nd or 3rd degree relatives
+I24567.AG	I24583.AG	2.5d	86	I24583-I24567 are 2nd or 3rd degree relatives
+I24569.AG	I24593.AG	1.0d mother-son	113	I24569-I24593 are mother-son
+I24573.AG	I24579.AG	2.5d	26	I24573-I24579 are 2nd or 3rd degree relatives
+I24573.AG	I24617.AG	2.5d	27	I24573-I24617 are 2nd or 3rd degree relatives
+I24574.AG	I24577.AG	2.5d	84	I24574-I24577 are 2nd or 3rd degree relatives
+I24574.AG	I24583.AG	2.0d	41	I24574-I24583 are 2nd degree relatives
+I24574.AG	I24585.AG	2.5d	81	I24585-I24574 are 2nd or 3rd degree relatives
+I24574.AG	I24612.AG	2.0d	42	I24574-I24612 are 2nd degree relatives
+I24576.AG	I24596.AG	2.0d	46	I24596-I24576 are 2nd degree relatives
+I24577.AG	I24585.AG	2.5d	82	I24585-I24577 are 2nd or 3rd degree relatives
+I24577.AG	I24594.AG	2.0d	43	I24577-I24594 are 2nd degree relatives
+I24579.AG	I24581.AG	2.5d	29	I24579-I24581 are 2nd or 3rd degree relatives
+I24579.AG	I24617.AG	2.5d	30	I24579-I24617 are 2nd or 3rd degree relatives
+I24580.AG	I24595.AG	2.5d	101	I24580-I24595 are 2nd or 3rd degree relatives
+I24582.AG	I24587.AG	2.5d	87	I24582-I24587 are 2nd or 3rd degree relatives
+I24583.AG	I24612.AG	2.0d	44	I24612-I24583 are 2nd degree relatives
+I24605.AG	I24606.AG	1.0d brothers	114	I24605-I24606 are brothers
+I25188.AG	I25191.AG	1.0d	7	I25191-I25188 are 1st degree relatives
+I25190.AG	I25191.AG	2.5d	8	I25190-I25191 are 2nd or 3rd degree relatives

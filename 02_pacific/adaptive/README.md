@@ -38,6 +38,10 @@ The [Saipan read analysis](SAIPAN.md) supports shared inheritance between a woma
 
 A [Guam–Saipan follow-up](MARIANAS.md) found evidence of a possible family connection across 212 km. I24575 and I24607 missed the genome-wide screen in both fits but ranked first by total sharing in a separate scan of all 3,375 inter-island pairs. The read scan recovered 336 centimorgans across ten chromosomes. First cousins once removed, second cousins and several more distant connections fit the simulations. The Guam library fell short of the original sample identity requirement, so the read analysis remains exploratory.
 
+## Testing the two pairs against recorded families
+
+The [Mariana Islands network](../network/README.md) measured all 7,140 pairs on a common reference. I24591 and I24592 ranked first among the Saipan pairs without a direct archive entry. Neither had a recorded contact. I24575 and I24607 ranked first across the islands. Each shared a stretch with another family on their own island in both marker subsets. None of 5,475 inter-island trios with a measured recorded pair retained an overlap across the two subsets. Only 101 of 3,375 inter-island pairs had a transversion stretch anywhere. The [network explorer](../network/outputs/explorer.html) keeps these checks separate from the recorded links.
+
 ## Reproduction
 
 The [benchmark instructions](../../03_adaptive_kinship/METHOD.md#reproduce-the-three-studies) prepare the public matrices and score the pooled panel. Run those commands in the toolkit directory. The [period comparisons](PERIODS.md#reproduction) use the same panel and fit each period independently. The [regional comparison](../../03_adaptive_kinship/REGIONAL.md#reproduction-and-records), [stability tests](../../03_adaptive_kinship/STABILITY.md#reproduce-the-experiment) and [background experiment](../../03_adaptive_kinship/BACKGROUND.md#reproduction) use multiple populations. Each case report lists its own inputs and commands.

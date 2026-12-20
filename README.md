@@ -23,6 +23,8 @@ Three Pacific pairs received detailed read checks. The [Epi Island pair](02_paci
 
 A [Guam–Saipan comparison](02_pacific/adaptive/MARIANAS.md) that missed the adaptive screen ranked first for total sharing in a separate scan of all 3,375 inter-island pairs. The exploratory read analysis supports a possible family connection across 212 km. One sample fell short of the original coverage requirement for checking identity.
 
+The [Mariana Islands family network](02_pacific/network/README.md) uses all 7,140 pairwise measurements among 120 people from Guam and Saipan. The search through recorded relatives identified three within-island comparisons with a three-way overlap across disjoint marker sets. Neither earlier adaptive screen advanced those pairs to segment checks. Their precise relationships remain open. The [offline explorer](02_pacific/network/outputs/explorer.html) shows the evidence for each comparison.
+
 ## Data Policy & Reproducibility
 
 All analyses use public ancient DNA archives (`AADR v66.p1`, ENA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 digests in each study's `outputs/inputs.tsv` and ENA provenance manifests. Large genotype matrices and raw sequencing intermediates remain outside Git inside `work/`; every study ships a standalone `verify.py` regression suite.

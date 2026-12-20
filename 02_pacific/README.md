@@ -1,5 +1,7 @@
 # Two independent Pacific cross-site screens
 
+The [Mariana Islands network](network/README.md) compares all 7,140 pairs among 120 people from Guam and Saipan in the later period. Two pairs on Guam and one on Saipan shared a stretch with a mutual relative across separate marker scans. The [offline explorer](network/outputs/explorer.html) shows the recorded connections and the stretches behind each comparison.
+
 The [adaptive analyses](adaptive/README.md) revisit these samples with a model that estimates background sharing. They include the [period comparison](adaptive/PERIODS.md), [Epi](adaptive/EPI_READS.md), [Saipan](adaptive/SAIPAN.md) and [Guam–Saipan](adaptive/MARIANAS.md) read investigations and the [Saipan pedigree test](adaptive/PEDIGREE.md).
 
 The [pooled follow-up](POOLED.md) tested both periods under a shared calibration. It flagged every later Guam–Saipan pair. The independent screens below remain the primary results.

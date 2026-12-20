@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guam and Saipan | Family connections</title>
+<style>
+* { box-sizing:border-box }
+:root { --ink:#132f35; --teal:#006f69; --rust:#aa4f1e; --violet:#68499a; --rule:#d2dcd6; --muted:#435d60 }
+body { background:#f5f5ef; color:var(--ink); font:15px/1.48 system-ui,sans-serif; margin:0 auto; max-width:1270px; padding:30px 4% 48px; font-variant-numeric:tabular-nums }
+h1,h2,h3,p,figure { margin:0 }
+h1,h2 { font:normal 44px/1.12 Georgia,serif; letter-spacing:-.025em }
+h2 { font-size:27px }
+.cap,label,h3 { font-weight:700; font-size:12px; color:var(--teal); text-transform:uppercase; letter-spacing:.105em }
+header,.line,.key,nav { display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center }
+header,.line { justify-content:space-between }
+header { border-bottom:1px solid var(--rule); padding-bottom:13px; margin-bottom:17px }
+header div+div { font-size:13px; color:var(--muted) }
+p { margin-top:8px }
+.intro { color:var(--muted); max-width:835px; font-size:16px }
+nav { margin:20px 0 15px; gap:7px }
+button,select { font:inherit; cursor:pointer }
+button { color:#124b50; font-weight:620; font-size:14px; padding:8px 15px; border-radius:24px; background:transparent; border:1px solid #adc5c0 }
+button:hover,select:hover { border-color:var(--teal) }
+button[aria-pressed=true] { color:white; background:#0d5051; border-color:#0d5051 }
+select { color:var(--ink); border:1px solid #acbebb; background:white; font-size:15px; padding:9px; border-radius:7px; width:100%; margin-top:4px }
+.fields { display:grid; grid-template-columns:1fr 1.28fr 1.55fr; gap:14px; margin-bottom:19px }
+label { display:block; min-width:0 }
+main { display:grid; grid-template-columns:.96fr 1.09fr; gap:14px }
+article,.metric,.shelf { background:#fffefa; border:1px solid var(--rule); border-radius:14px; padding:20px }
+svg { display:block; width:100%; margin:auto; font:15px system-ui; fill:var(--ink) }
+svg text { text-anchor:middle }
+svg .node { font:bold 17px system-ui }
+svg .note { fill:var(--muted); font-size:14px }
+svg .amount { font-size:15px; font-weight:650; fill:var(--ink); stroke:#fffefa; stroke-width:6; paint-order:stroke }
+#chrom { min-width:158px; width:auto; padding:6px; font-size:14px; margin:0 }
+.key { font-size:13px; color:var(--muted); gap:5px 14px; margin:12px 0 6px }
+.key span::before { content:""; display:inline-block; margin:0 6px 3px 0; border-top:3px solid var(--teal); width:19px }
+.key .lead::before { border-top:3px dashed var(--rust) }
+.key .ts::before { border-color:var(--violet) }
+.key .tv::before { border-color:var(--rust) }
+#detail,#contact,#interval { font-size:14px }
+#map { max-width:490px }
+#tracks { max-width:590px }
+#interval { background:#edf4ef; border-radius:8px; padding:10px 13px; min-height:64px }
+#detail { margin:6px 0; color:var(--muted) }
+#contact { line-height:1.7 }
+a { color:#075d5b }
+.metrics { display:grid; grid-template-columns:1fr 1fr 1fr; gap:14px; margin-top:14px }
+.metric { padding:16px 18px }
+.metric strong { display:block; font:29px/1.3 Georgia,serif; color:#004f4e }
+.metric p { margin-top:3px; font-size:14px }
+.shelf { margin:14px 0 }
+.shelf p,details { color:var(--muted); font-size:14px }
+#connections { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:16px }
+#connections>div { border-top:1px solid var(--rule); padding-top:10px; min-width:0 }
+#connections a { display:inline-block; padding:2px 0; font-weight:550 }
+#connections p { font-size:14px }
+summary { font-weight:650; cursor:pointer }
+details { margin:16px 0 0; border-top:1px solid var(--rule); padding-top:12px }
+@media(max-width:950px) {
+main { grid-template-columns:1fr }
+.fields { grid-template-columns:1fr 1fr }
+.fields label:last-child { grid-column:1 / -1 }
+article { padding:16px }
+}
+@media(max-width:640px) {
+body { padding:20px 4% } h1 { font-size:35px } h2 { font-size:24px }
+.fields,.metrics,#connections { grid-template-columns:1fr; gap:8px }
+button { font-size:13px; padding:8px 11px }
+article { padding:13px } svg .node { font-size:19px } svg .note { font-size:17px }
+svg .amount { font-size:17px } #tracks { font-size:17px }
+}
+</style></head>
+<body>
+<header><div class="cap">Pacific kinship &nbsp; / &nbsp; Mariana Islands</div><div>120 people &nbsp; · &nbsp; 110 recorded pairs &nbsp; · &nbsp; 7,140 comparisons</div></header>
+<h1>Guam and Saipan</h1>
+<p class="intro">Choose a person and a pair to check whether all three DNA comparisons overlap at the same position. The lines distinguish recorded relationships from exploratory comparisons.</p>
+<nav aria-label="Examples" id="presets"></nav>
+<div class="fields">
+<label>Person<select id="who"></select></label>
+<label>Comparison group<select id="group"></select></label>
+<label>Pair to compare · longest overlap first<select id="anchor"></select></label>
+</div>
+<main>
+<article>
+<h3 id="heading"></h3>
+<p id="detail"></p>
+<svg id="map" viewBox="0 0 485 274" role="img" aria-label="Family contacts and total length shared by each pair"></svg>
+<div class="key"><span>Recorded relationship</span><span class="lead">Exploratory comparison</span></div>
+<p id="contact"></p>
+</article>
+<article>
+<div class="line"><h3>Chromosome intervals</h3><select id="chrom" aria-label="Chromosome"></select></div>
+<div class="key"><span>All markers</span><span class="ts">Transitions</span><span class="tv">Transversions</span></div>
+<svg id="tracks" viewBox="0 0 540 246" role="img" aria-label="Intervals for each pair on the selected chromosome"></svg>
+<p id="interval" aria-live="polite"></p>
+</article>
+</main>
+<div class="metrics" id="metrics"></div>
+<section class="shelf">
+<h2>Recorded relatives and suggested comparisons</h2>
+<p>Choose a recorded relative to start a new search. Each suggested pair has at least one recorded relative in common. Select a suggestion to inspect the three comparisons through that relative. The ranks come from all 108 suggestions in the recorded network.</p>
+<div id="connections"></div>
+<details open><summary>Three suggested pairs recur across all marker scans</summary>
+<p>These pairs have no direct entry in the archive family list. The counts show how many local substitutes matched or exceeded the all-marker overlap when each person was replaced in turn, keeping all shared relatives fixed. The links open the contact with the longest overlap across all three scans.</p>
+<div id="recurring"></div></details>
+</section>
+<section class="shelf">
+<h2>How to read the network</h2>
+<p id="broader"></p>
+<p>The lines show total length in centimorgans (cM) across the autosomes. The tracks show where the scanner called stretches of at least 8 cM. A three-way overlap needs at least 4 cM in common and shared physical coordinates. One matching location can involve different copies of a chromosome. Even a long overlap cannot establish a pedigree.</p>
+<p>Transitions and transversions are separate types of DNA change. Agreement across both scans checks whether different markers support the same location. Transversions provide fewer observations. No inter-island trio with a recorded pair passed both scans. The scanner found a transversion stretch in only 101 of 3,375 inter-island comparisons.</p>
+<details><summary>Local comparisons, sample limits and sources</summary>
+<p>Each comparison uses one allele per marker and the same family exclusions on both islands. The local comparison replaces the selected person with one representative per other family from the same island, excluding the tested families and matching marker counts on both comparisons within a factor of 1.25. Fewer than 19 comparison families cannot resolve the highest 5%. The broader comparison allows each representative to choose their strongest eligible recorded pair and matches the number of archive markers. These ranks reuse observations and reflect the selected sample.</p>
+<p>Guam and Saipan supplied 75 and 45 people respectively. Of the 110 recorded pairs, one had no measured stretch and remains in the relationship list only. Inferred family groups are used for exclusions. Two pairs examined in earlier read analyses can be selected separately as provisional links. The Guam woman's earlier read analysis remains exploratory because the sample missed the original identity count. The viewer uses archive calls throughout.</p>
+<p>Public sources include the <a href="https://doi.org/10.7910/DVN/FFIDCW">Allen Ancient DNA Resource v66.p1</a> and <a href="https://doi.org/10.1126/science.abm6536">Liu and colleagues, Table S33</a>. Genetic Network Discovery supplied the undirected search. The reader can inspect the original genetic map here. Coordinates refer to GRCh37.</p>
+</details>
+</section>
+<script>
+const data = /*PUBLIC_TABLES*/;
+const $ = id => document.getElementById(id);
+const examples = [
+ ['Chromosome 11','I24575','I24500-I24504'],
+ ['Guam brothers','I24575','I24261-I24529'],
+ ['Saipan mother and son','I24607','I24569-I24593'],
+ ['Guam–Saipan case','I24507','I24575-I24607'],
+ ['Saipan case','I24575','I24591-I24592']
+];
+const names = {between:'Across islands',within:'Same island, other families',family:'Same reference family',cases:'Provisional pairs'};
+const edge = (a,b) => [a,b].sort().join('-');
+const label = q => q.replace('-', ' + ');
+const paint = {all:'#006f69',ts:'#68499a',tv:'#aa4f1e'};
+const roles = {all:'All markers',ts:'Transitions',tv:'Transversions'};
+function choices(id, rows, current) {
+ const sel=$(id); sel.replaceChildren();
+ for(const [v,n] of rows) sel.add(new Option(n,v));
+ if(rows.some(d=>d[0]===current)) sel.value=current;
+}
+function text(x,y,content,style='') {
+ return '<text x="'+x+'" y="'+y+'" class="'+style+'">'+content+'</text>';
+}
+function showGraph(c,q) {
+ const [a,b]=q.split('-'), [island,sex,date]=data.people[c];
+ const ty=data.recorded[q];
+ const type=ty ? ty.replace('2.5d','Second or third degree').replace('2.0d','Second degree').replace('1.0d','First degree') : 'Provisional pair';
+ $('heading').textContent=label(q)+' · '+type;
+ $('detail').textContent=c+' · '+island+' · '+(sex==='F'?'Female':'Male')+' · '+date;
+ const pts = {[c]:[76,134],[a]:[310,47],[b]:[310,221]};
+ let graph='';
+ for (const [u,v,tx,ty] of [[a,b,374,140],[a,c,178,82],[b,c,178,197]]) {
+  const k=edge(u,v), [x,y]=pts[u], [s,t]=pts[v];
+  const line = data.recorded[k] ? 'stroke="#006f69"' : 'stroke="#aa4f1e" stroke-dasharray="7 5"';
+  graph+='<path d="M'+x+' '+y+'L'+s+' '+t+'" fill="none" '+line+' stroke-width="2.7"/>';
+  graph+=text(tx,ty,data.totals[k]+' cM','amount');
+ }
+ for (const [who,[x,y]] of Object.entries(pts)) {
+  graph+='<rect x="'+(x-54)+'" y="'+(y-21)+'" width="108" height="42" rx="21" fill="'+(who===c?'#ffebd9':'#eff7f1')+'" stroke="'+(who===c?'#aa4f1e':'#006f69')+'"/>';
+  graph+=text(x,y+6,who,'node')+text(who===a?x+95:x,who===a?y+5:y+41,data.people[who][0],'note');
+ }
+ $('map').innerHTML=graph;
+ $('contact').textContent='The lengths on the lines sum all stretches of at least 8 cM for each pair across 22 chromosomes.';
+ $('connections').innerHTML=[c,a,b].map(person=>{
+  const links=Object.keys(data.recorded).map(e=>e.split('-')).filter(e=>e.includes(person)).map(e=>e.find(p=>p!==person));
+  const adjacent=links.map(id=>'<a href="#'+id+'">'+id+'</a>').join(' · ');
+  const next=data.suggestions.filter(([,p])=>p.split('-').includes(person)).map(([rank,p,via])=>{
+    const other=p.split('-').find(v=>v!==person);
+    return '<a href="#'+person+'/'+edge(other,via)+'">#'+rank+' · '+other+' via '+via+'</a>';
+  });
+  return '<div><h3>'+person+' · '+data.people[person][0]+'</h3><p>Recorded relatives ('+links.length+')</p>'+
+   adjacent+(next.length ? '<details><summary>Suggested routes ('+next.length+')</summary>'+next.join('<br>')+'</details>' : '<p>No shared contact suggests another pair.</p>')+'</div>';
+ }).join('');
+}
+function getRuns(q,chr) { return data.runs[q+'/'+chr] || []; }
+function showChromosome() {
+ const chr=$('chrom').value, [lo,hi]=data.axes[chr], c=$('who').value, q=$('anchor').value;
+ const edges=[q,...q.split('-').map(h=>edge(c,h))], width=490;
+ const x=cm=>25+width*(cm-lo)/(hi-lo);
+ let chart='', longest=0, at='';
+ for (let i=0;i<edges.length;i++) {
+  const y=13+i*73;
+  chart+=text(111,y+3,label(edges[i]),'node');
+  for (const [j,mode] of Object.keys(paint).entries()) {
+   const yy=y+10+12*j;
+   chart+='<rect x="25" width="'+width+'" y="'+yy+'" height="9" rx="2" fill="#eceee9"/>';
+   for(const [m,s,t] of getRuns(edges[i],chr)) if (m===mode) {
+    chart+='<rect x="'+x(s)+'" y="'+yy+'" width="'+(x(t)-x(s))+'" height="9" fill="'+paint[m]+'"><title>'+roles[m]+' · '+s+'–'+t+' cM</title></rect>';
+   }
+  }
+ }
+ for(const [start,stop] of selectedWindows()) {
+  if(stop-start>longest) {longest=stop-start;at=start+'–'+stop;}
+  for(const pos of [start,stop]) chart+='<path d="M'+x(pos)+' 21v37m0 36v37m0 36v37" stroke="#292e33" stroke-dasharray="3 3" opacity=".8"/>';
+ }
+ function selectedWindows(){
+  return (data.windows[q+'/'+c+'/'+chr]||[]);
+ }
+ chart+=text(44,234,lo+' cM')+text(270,234,'Chromosome '+chr)+text(492,234,hi+' cM');
+ $('tracks').innerHTML=chart;
+ const repeated=data.repeated[c+'/'+q];
+ const note=repeated ? ' The longest interval in all three scans runs from '+repeated[1]+' to '+repeated[2]+' cM on chromosome '+repeated[0]+'.' : '';
+ $('interval').textContent=(longest ? 'The longest three-way overlap on chromosome '+chr+' spans '+longest+' cM, from '+at+' cM on the all-marker map.' : 'The all-marker scan found no three-way overlap of at least 4 cM on chromosome '+chr+'.')+note;
+}
+function metric(title,content) {
+ return '<div class="metric"><strong>'+title+'</strong><p>'+content+'</p></div>';
+}
+function view() {
+ const c=$('who').value, q=$('anchor').value, group=$('group').value;
+ const row=data.trios[c].find(r=>r[0]===q);
+ const [,,chr,total,repeated,n,above,tied]=row;
+ const options=Object.keys(data.axes).map(v=>[v,'Chromosome '+v]);
+ const [a,b]=q.split('-');
+ const defaultChr=chr || Object.keys(data.axes).find(k=>getRuns(q,k).length && (getRuns(edge(a,c),k).length || getRuns(edge(b,c),k).length)) || 1;
+ choices('chrom',options,String(defaultChr));
+ showGraph(c,q); showChromosome();
+ const broad=data.maxima[c+'/'+group];
+ let stats=metric(total+' cM','Longest overlap across all three comparisons using all markers.')+
+  metric(repeated+' cM','Longest stretch common to all three comparisons in all three marker scans.');
+ if(n===null) stats+=metric('Same group','The local comparison excludes people already in the family group.');
+ else if(!n) stats+=metric('No local peers','No other eligible family had similar coverage.');
+ else stats+=metric((above+tied)+' of '+n,'Other local families that matched or exceeded the selected overlap.'+(n<19?' This group cannot resolve the top 5%.':''));
+ $('metrics').innerHTML=stats;
+ $('broader').textContent=(!broad || !broad[2])?'':'Across '+broad[1]+' eligible recorded pairs, the best overlap for '+c+' was '+broad[0]+' cM. Allowing each comparison family its own best pair, '+broad[3]+' of '+broad[2]+' matched or exceeded it.';
+ [...$('presets').children].forEach((item,i)=>item.setAttribute('aria-pressed',String(examples[i][1]===c && examples[i][2]===q)));
+ history.replaceState(null,'','#'+c+'/'+q);
+}
+function refreshPair(selected) {
+ const rows=data.trios[$('who').value].filter(r=>r[1]===$('group').value).sort((a,b)=>b[3]-a[3] || a[0].localeCompare(b[0]));
+ choices('anchor',rows.map(r=>[r[0],label(r[0])+' · '+r[3]+' cM']),selected);view();
+}
+function refreshPerson(selected) {
+ const c=$('who').value, rows=data.trios[c], chosen=rows.find(r=>r[0]===selected);
+ const groups=Object.entries(names).filter(([g])=>rows.some(r=>r[1]===g));
+ choices('group',groups,chosen?chosen[1]:'between');refreshPair(selected);
+}
+function route(){
+ const [who,q,chrom]=location.hash.slice(1).split('/');
+ $('who').value=Object.hasOwn(data.trios,who) ? who : 'I24575';refreshPerson(q);
+ if (Object.hasOwn(data.axes,chrom)) { $('chrom').value=chrom; showChromosome(); }
+}
+choices('who',Object.keys(data.people).sort((a,b)=>data.people[a][0].localeCompare(data.people[b][0]) || a.localeCompare(b)).map(k=>[k,data.people[k][0]+' · '+k]),'I24575');
+for (const [title,c,q] of examples) {
+ const b=document.createElement('button'); b.textContent=title;
+ b.onclick=()=>{$('who').value=c;refreshPerson(q);};
+ $('presets').append(b);
+}
+$('who').onchange=()=>refreshPerson(); $('group').onchange=()=>refreshPair();
+$('anchor').onchange=view; $('chrom').onchange=showChromosome;
+$('recurring').innerHTML=data.recurring.map(([rank,a,b,via,cm])=>{
+ const [x,n]=data.local[edge(a,b)+'/'+a], [y,m]=data.local[edge(a,b)+'/'+b];
+ const path=a+'/'+edge(b,via);
+ return '<p><a href="#'+path+'/'+data.repeated[path][0]+'">#'+rank+' · '+a+' + '+b+' via '+via+'</a> · '+cm+' cM in all scans · '+x+' of '+n+' and '+y+' of '+m+' local substitutes</p>';
+}).join('');
+window.addEventListener('hashchange',route);route();
+</script>
+</body></html>
