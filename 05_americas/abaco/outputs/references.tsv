@@ -1,0 +1,226 @@
+person	family	country	snps	chosen	excluded_family
+ALG001	172	Guadeloupe	345950	1	0
+ALG002	173	Guadeloupe	255398	1	0
+ALG003	174	Guadeloupe	283726	1	0
+CAO001	27	Cuba	565277	1	0
+CAO002008	28	Cuba	1136853	1	0
+CAO004	29	Cuba	1134139	1	0
+CAO006	30	Cuba	113091	1	0
+CAO010	31	Cuba	895167	1	0
+CAO011	32	Cuba	914721	1	0
+CAO014	33	Cuba	785808	1	0
+CAO017	34	Cuba	807356	1	0
+CAO019	35	Cuba	405979	1	0
+CAO020	36	Cuba	944931	1	0
+CAO021	37	Cuba	1124826	1	0
+CAO022026	38	Cuba	990007	1	0
+CAO023025	39	Cuba	991990	1	0
+CAO024	40	Cuba	886036	1	0
+CAO027	41	Cuba	919172	1	0
+CAO028	42	Cuba	865288	1	0
+CAO029	43	Cuba	861581	1	0
+CAO030	44	Cuba	1006504	1	0
+CAO031	45	Cuba	879364	1	0
+CDE001	46	Cuba	878302	1	0
+CDE003	47	Cuba	832859	1	0
+CDE005	48	Cuba	913613	1	0
+CIP002	49	Cuba	47254	1	0
+CIP007012	50	Cuba	132281	1	0
+CIP009	51	Cuba	124991	1	0
+CIP010	52	Cuba	101620	1	0
+CUC001	53	Cuba	37879	1	0
+CUC002	54	Cuba	867918	1	0
+CUC004	54	Cuba	95605	0	0
+GUY001	55	Cuba	864334	1	0
+GUY002	56	Cuba	791439	1	0
+GUY003	57	Cuba	128248	1	0
+I10126	67	Dominican Republic	771173	1	0
+I10333	68	Dominican Republic	19550	1	0
+I10334	69	Dominican Republic	39790	1	0
+I10758	62	Curacao	902248	1	0
+I10759	63	Curacao	32114	1	0
+I11892	64	Curacao	175859	1	0
+I12341	70	Dominican Republic	598330	1	0
+I12344	71	Dominican Republic	944145	1	0
+I12347	72	Dominican Republic	955133	1	0
+I12350	73	Dominican Republic	938634	1	0
+I12575	175	Haiti	984928	1	0
+I12576	175	Haiti	908290	0	0
+I12967	65	Curacao	775845	1	0
+I13189	74	Dominican Republic	865412	1	0
+I13190	75	Dominican Republic	432016	1	0
+I13192	76	Dominican Republic	774835	1	0
+I13195	77	Dominican Republic	859578	1	0
+I13196	78	Dominican Republic	783276	1	0
+I13197	79	Dominican Republic	41851	1	0
+I13198	80	Dominican Republic	815675	1	0
+I13199	81	Dominican Republic	834245	1	0
+I13200	82	Dominican Republic	28768	1	0
+I13201	83	Dominican Republic	852618	1	0
+I13203	74	Dominican Republic	704710	0	0
+I13204	84	Dominican Republic	38111	1	0
+I13206	85	Dominican Republic	832009	1	0
+I13207	86	Dominican Republic	749469	1	0
+I13208	87	Dominican Republic	842648	1	0
+I13318	0	Bahamas	863275	1	0
+I13319	1	Bahamas	835587	1	0
+I13320	2	Bahamas	838415	0	1
+I13321	3	Bahamas	849441	1	0
+I13322	4	Bahamas	863446	1	0
+I13323	176	Puerto Rico	816958	1	0
+I13324	177	Puerto Rico	812418	1	0
+I13326	178	Puerto Rico	760163	1	0
+I13441	179	Puerto Rico	805094	1	0
+I13472	66	Curacao	834835	1	0
+I13538	180	Puerto Rico	751953	1	0
+I13539	181	Puerto Rico	811018	1	0
+I13540	182	Puerto Rico	850494	1	0
+I13541	183	Puerto Rico	861576	1	0
+I13558	5	Bahamas	269728	0	1
+I13559	6	Bahamas	114796	1	0
+I13560	7	Bahamas	318272	1	0
+I13736	8	Bahamas	161644	1	0
+I13737	9	Bahamas	673206	1	0
+I13738	10	Bahamas	309980	1	0
+I13739	11	Bahamas	258284	1	0
+I13741	12	Bahamas	16040	1	0
+I14875	13	Bahamas	427796	0	1
+I14876	14	Bahamas	294208	1	0
+I14879	15	Bahamas	1150130	1	0
+I14880	16	Bahamas	408542	1	0
+I14881	17	Bahamas	250250	1	0
+I14882	18	Bahamas	520630	1	0
+I14883	5	Bahamas	794319	0	1
+I14920	19	Bahamas	523052	1	0
+I14921	20	Bahamas	653013	1	0
+I14922	21	Bahamas	956744	0	1
+I14923	22	Bahamas	517281	1	0
+I14990	88	Dominican Republic	824143	1	0
+I14991	89	Dominican Republic	808752	1	0
+I14992	90	Dominican Republic	908569	1	0
+I14994	91	Dominican Republic	804074	1	0
+I15050	92	Dominican Republic	811922	1	0
+I15051	93	Dominican Republic	603137	0	0
+I15081	94	Dominican Republic	752041	1	0
+I15082	95	Dominican Republic	770142	1	0
+I15105	96	Dominican Republic	803289	1	0
+I15106	97	Dominican Republic	783843	1	0
+I15107	98	Dominican Republic	851043	1	0
+I15108	99	Dominican Republic	822708	1	0
+I15109	100	Dominican Republic	810286	1	0
+I15111	101	Dominican Republic	849518	1	0
+I15112	102	Dominican Republic	810582	1	0
+I15587	103	Dominican Republic	585360	1	0
+I15590	104	Dominican Republic	530239	0	0
+I15591	105	Dominican Republic	501680	1	0
+I15592	106	Dominican Republic	675147	1	0
+I15593	107	Dominican Republic	475668	1	0
+I15594	108	Dominican Republic	678986	1	0
+I15595	109	Dominican Republic	614671	0	0
+I15596	109	Dominican Republic	583236	0	0
+I15597	110	Dominican Republic	649822	1	0
+I15598	104	Dominican Republic	543498	0	0
+I15599	111	Dominican Republic	357610	0	0
+I15600	112	Dominican Republic	660114	1	0
+I15601	113	Dominican Republic	623021	0	1
+I15602	110	Dominican Republic	645060	0	0
+I15604	93	Dominican Republic	747211	1	0
+I15665	114	Dominican Republic	453491	1	0
+I15666	115	Dominican Republic	608931	1	0
+I15667	116	Dominican Republic	755319	1	0
+I15668	117	Dominican Republic	678954	1	0
+I15671	109	Dominican Republic	234919	0	0
+I15672	118	Dominican Republic	762250	1	0
+I15674	119	Dominican Republic	714213	1	0
+I15675	109	Dominican Republic	610026	0	0
+I15676	120	Dominican Republic	727753	1	0
+I15677	121	Dominican Republic	704489	1	0
+I15678	109	Dominican Republic	645336	1	0
+I15679	122	Dominican Republic	570424	1	0
+I15682	123	Dominican Republic	824725	1	0
+I15962	124	Dominican Republic	690914	1	0
+I15963	125	Dominican Republic	690761	1	0
+I15964	111	Dominican Republic	715426	0	0
+I15965	126	Dominican Republic	682604	1	0
+I15966	127	Dominican Republic	727008	1	0
+I15968	128	Dominican Republic	711757	1	0
+I15969	129	Dominican Republic	715508	1	0
+I15970	130	Dominican Republic	737905	1	0
+I15971	131	Dominican Republic	723365	1	0
+I15972	132	Dominican Republic	717690	1	0
+I15973	133	Dominican Republic	869860	1	0
+I15975	134	Dominican Republic	706670	1	0
+I15976	135	Dominican Republic	662709	1	0
+I15977	111	Dominican Republic	729890	1	0
+I15978	136	Dominican Republic	735433	1	0
+I16173	137	Dominican Republic	579804	1	0
+I16174	138	Dominican Republic	594408	1	0
+I16175	95	Dominican Republic	507032	0	0
+I16176	139	Dominican Republic	598675	1	0
+I16178	140	Dominican Republic	226199	1	0
+I16180	108	Dominican Republic	562898	0	0
+I16181	95	Dominican Republic	306349	0	0
+I16519	141	Dominican Republic	682889	1	0
+I16520	142	Dominican Republic	781587	1	0
+I16539	142	Dominican Republic	723597	0	0
+I16540	92	Dominican Republic	111729	0	0
+I16556	123	Dominican Republic	523738	0	0
+I16687	104	Dominican Republic	784464	1	0
+I17899	143	Dominican Republic	633675	1	0
+I17900	144	Dominican Republic	677673	1	0
+I17901	145	Dominican Republic	699595	1	0
+I17902	146	Dominican Republic	647019	1	0
+I17903	113	Dominican Republic	655011	0	1
+I17905	147	Dominican Republic	111216	1	0
+I17906	113	Dominican Republic	636178	0	1
+I17907	148	Dominican Republic	679687	1	0
+I17908	149	Dominican Republic	692303	1	0
+I18134	150	Dominican Republic	663681	1	0
+I18300	151	Dominican Republic	425657	1	0
+I18301	152	Dominican Republic	654731	1	0
+I18437	153	Dominican Republic	680539	1	0
+I20527	154	Dominican Republic	536037	1	0
+I7965	155	Dominican Republic	905742	1	0
+I7966	156	Dominican Republic	863745	1	0
+I7967	157	Dominican Republic	904768	1	0
+I7968	158	Dominican Republic	891073	1	0
+I7969	159	Dominican Republic	852898	1	0
+I7970	160	Dominican Republic	893379	1	0
+I7971	161	Dominican Republic	886460	1	0
+I7972	162	Dominican Republic	104867	1	0
+I7973	163	Dominican Republic	869868	1	0
+I7974	164	Dominican Republic	890481	1	0
+I7976	163	Dominican Republic	798860	0	0
+I7977	165	Dominican Republic	97018	1	0
+I7980	166	Dominican Republic	18364	1	0
+I8118	167	Dominican Republic	898194	1	0
+I8121	168	Dominican Republic	358180	1	0
+I8122	169	Dominican Republic	197873	1	0
+I8548	170	Dominican Republic	788889	1	0
+I8549	171	Dominican Republic	778239	1	0
+LAV001	190	Saint Lucia	744194	1	0
+LAV002	191	Saint Lucia	962584	1	0
+LAV003	192	Saint Lucia	850818	1	0
+LAV004	193	Saint Lucia	673763	1	0
+LAV005	194	Saint Lucia	723182	1	0
+LAV006	195	Saint Lucia	702615	1	0
+LAV007	196	Saint Lucia	474045	0	0
+LAV008	196	Saint Lucia	185830	0	0
+LAV010	196	Saint Lucia	540060	1	0
+PC537	23	Bahamas	1149791	1	0
+PCA006	184	Puerto Rico	170152	1	0
+PCV002	24	Bahamas	841169	1	0
+PCV003	25	Bahamas	370532	1	0
+PCV004	26	Bahamas	153093	1	0
+PDI008	185	Puerto Rico	119861	1	0
+PDI009	186	Puerto Rico	101421	1	0
+PDI010	187	Puerto Rico	754953	1	0
+PDI011	188	Puerto Rico	713743	1	0
+PDI012013	189	Puerto Rico	874383	1	0
+PDM003	58	Cuba	101251	1	0
+PDM004	59	Cuba	733936	1	0
+PDM008	60	Cuba	337880	1	0
+PDM009	61	Cuba	334621	1	0
+STM1	197	Sint Maarten	242463	0	0
+STM2	197	Sint Maarten	50995	0	0
+STM3	197	Sint Maarten	406681	1	0

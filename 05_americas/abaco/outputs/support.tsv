@@ -1,0 +1,7 @@
+a	b	region	islands	Bahamas
+I13320	I14875	target	positive_both	positive_both
+I13320	I14875	unused	thin	thin
+I13320	I14922	target	no	no
+I13320	I14922	unused	no	no
+I14875	I14922	target	no	positive_both
+I14875	I14922	unused	thin	thin

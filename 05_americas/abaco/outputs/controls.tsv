@@ -1,0 +1,5 @@
+ref	markers	lowest	first	second	cross_median	passed
+islands	all	0.739627	0.739627	0.833623	0.979532	1
+islands	tv	0.728228	0.728228	0.818107	0.979409	1
+Bahamas	all	0.691650	0.691650	0.786869	0.927496	1
+Bahamas	tv	0.694400	0.694400	0.782174	0.939574	1

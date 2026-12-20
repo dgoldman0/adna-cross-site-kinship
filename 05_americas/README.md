@@ -2,7 +2,9 @@
 
 The [continental sweep](continent/README.md) tested **707,651 pairs among 1,223 people**. Direct segment testing recovered 139 of the 196 recorded pairs, compared with 105 through the ordinary genome-wide screen and 138 through the wider screen. The regional fits recovered 147, bringing the combined total to 153. All six signals across country or territory labels in the continental fit had date gaps of at least 250 years. One additional Argentina–Chile comparison passed only in South America and had too few reference pairs for a rank.
 
-The [pair explorer](continent/outputs/explorer.html) compares the continental results with four regional fits, two Caribbean date groups and the earlier sweep. A [pair from two caves in the Bahamas](continent/outputs/explorer.html#I13320/I14875), 72.8 km apart, passed automatic selection in both the full and Caribbean analyses. Their direct date ranges are separated by 60 years and the central estimates by 223 years. Local sharing remains a possible explanation.
+The [pair explorer](continent/outputs/explorer.html) compares the continental results with four regional fits, two Caribbean date groups and the earlier sweep. A [pair from two caves in the Bahamas](continent/outputs/explorer.html#I13320/I14875), 72.8 km apart, passed automatic selection in both the full and Caribbean analyses. Their direct date ranges are separated by 60 years and the central estimates by 223 years.
+
+In the [Abaco read comparison](abaco/README.md), the cave pair retained the strongest evidence in a chromosome 7 interval also linked to Hope Town. Only 3 of 251 other windows in the cave pair scored as highly using Caribbean frequencies, and 2 of 251 using transversions alone. If both links reflect inheritance, different copies in the Bill Johnson's Cave individual fit best. The cave pair alone fits almost as well on Caribbean transversions. Regional ancestry and a more recent family connection remain difficult to distinguish.
 
 ## Six-area reference
 

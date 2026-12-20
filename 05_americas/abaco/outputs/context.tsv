@@ -1,0 +1,6 @@
+a	b	archive	tables	direct	min_gap	central_gap	max_gap
+I13320	I14875	none	none	1	60	223.0	387
+I14875	I14922	none	none	1	0	70.0	222
+I13320	I14922	none	none	1	39	153.0	266
+I17903	I17906	1.0d father-son(orderUnknown)	S5=first	0	0	5.0	242
+I13558	I14883	2.5d	S5=second	1	0	11.0	111

@@ -1,0 +1,17 @@
+ref	markers	omit	sites	best	second	gap
+islands	all	block1	390	different	common	20.868400
+islands	all	block2	406	different	common	15.840000
+islands	all	block3	338	different	AB	15.010965
+islands	all	block4	285	different	BC	1.458479
+islands	tv	block1	63	different	AB	0.953453
+islands	tv	block2	65	AB	different	1.249760
+islands	tv	block3	52	different	AB	0.885173
+islands	tv	block4	42	common	AB	0.259725
+Bahamas	all	block1	294	different	common	10.759423
+Bahamas	all	block2	309	different	common	3.171255
+Bahamas	all	block3	256	different	common	10.456101
+Bahamas	all	block4	224	different	common	6.462497
+Bahamas	tv	block1	55	different	AB	2.250807
+Bahamas	tv	block2	57	different	AB	0.017124
+Bahamas	tv	block3	48	different	AB	1.284739
+Bahamas	tv	block4	38	different	common	0.016377

@@ -1,0 +1,47 @@
+panel	a	b	country_a	country_b	Abaco_pair
+all	I12719	I17025	Argentina	Argentina	0
+all	I12724	I12725	Argentina	Argentina	0
+all	I12757	I12760	Argentina	Argentina	0
+all	I12759	I12763	Argentina	Argentina	0
+all	I19260	I19261	Argentina	Argentina	0
+all	I35527	I35528	Argentina	Argentina	0
+all	I13320	I14875	Bahamas	Bahamas	1
+all	I13558	I14883	Bahamas	Bahamas	0
+all	I14875	I14922	Bahamas	Bahamas	1
+all	JBT010	JBT023	Brazil	Brazil	0
+all	JBT010	JBT026	Brazil	Brazil	0
+all	Lapa01	Lapa25	Brazil	Brazil	0
+all	I0750	I0751	USA	USA	0
+all	I0750	I0756	USA	USA	0
+all	I0751	SC-04	USA	USA	0
+all	I22491	I22492	Colombia	Colombia	0
+all	I22495	I22496	Colombia	Colombia	0
+all	I22495	I22804	Colombia	Colombia	0
+all	I22496	I22497	Colombia	Colombia	0
+all	I22496	I22804	Colombia	Colombia	0
+all	I22497	I22804	Colombia	Colombia	0
+all	I23722	I23723	Colombia	Colombia	0
+all	I23722	I23726	Colombia	Colombia	0
+all	I23723	I23726	Colombia	Colombia	0
+all	PREC005	PREC007	Colombia	Colombia	0
+all	I15051	I15604	Dominican Republic	Dominican Republic	0
+all	I15598	I16687	Dominican Republic	Dominican Republic	0
+all	I15682	I16556	Dominican Republic	Dominican Republic	0
+all	I17903	I17906	Dominican Republic	Dominican Republic	0
+all	UC12_25	UC8_8173	Peru	Peru	0
+all	I5319	I5320	USA	USA	0
+all	I5320	I5321	USA	USA	0
+islands	I13320	I14875	Bahamas	Bahamas	1
+islands	I13558	I14883	Bahamas	Bahamas	0
+islands	I14875	I14922	Bahamas	Bahamas	1
+islands	I15051	I15604	Dominican Republic	Dominican Republic	0
+islands	I15594	I16180	Dominican Republic	Dominican Republic	0
+islands	I15596	I15965	Dominican Republic	Dominican Republic	0
+islands	I15598	I16520	Dominican Republic	Dominican Republic	0
+islands	I15598	I16687	Dominican Republic	Dominican Republic	0
+islands	I15601	I17903	Dominican Republic	Dominican Republic	0
+islands	I15601	I17906	Dominican Republic	Dominican Republic	0
+islands	I15682	I16556	Dominican Republic	Dominican Republic	0
+islands	I16175	I16181	Dominican Republic	Dominican Republic	0
+islands	I16520	I16687	Dominican Republic	Dominican Republic	0
+islands	I17903	I17906	Dominican Republic	Dominican Republic	0

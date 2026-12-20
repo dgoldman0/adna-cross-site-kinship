@@ -1,0 +1,9 @@
+person	assay	discovery	library	skeletal_code	locality	sex	mt	y	full_date	year	lo	hi	family	assessment	warning	roh_over20_cm
+I13320	I13320.AG	1	S13320.E1.L1	4722/ANTPA.004683 (Imperial Lighthouse cave, from a hole in the wall)	Imperial Lighthouse Cave (Abaco Islands, Great Abaco)	M	B2e	Q-M3	1033-1159 calCE (947±24 BP, OxA-38206)	1100.0	1033	1159	..	Pass	..	60.824
+I13558	I13558.AG	1	S13558.E1.L1	SBH #15	Sanctuary Blue Hole (Andros, South Andros)	F	C1b2	n/a (female)	1307-1406 calCE (593±19 BP, OxA-39129)	1351.0	1307	1406	2.5d:I13558:I14883	Pass	..	n/a (<300K SNPs)
+I14875	I14875.AG	1	S14875.Y1.E1.L1	Lubber's Quarters, Bill Johnson's Cave, Abaco	Lubber's Quarters (Abaco Islands, Bill Johnson's Cave)	M	B2	Q-L54	772-973 calCE (1161±19 BP, OxA-39170)	877.0	772	973	..	Pass	..	0
+I14883	I14883.AG	1	S14883.Y1.E1.L1	SBH #2	Sanctuary Blue Hole (Andros, South Andros)	M	A2	Q-L54	1319-1418 calCE (571±20 BP, OxA-39125)	1362.0	1319	1418	2.5d:I13558:I14883	Pass	..	0
+I14922	I14922.AG	0	S14922.Y1.E1.L1	Hopetown	Hope Town (Abaco Islands, Elbow Cay)	F	B2e	n/a (female)	893-994 calCE (1098±14 BP) [R_combine: (1119±19 BP, OxA-39245), (1075±20 BP, PSUAMS-7371)]	947.0	893	994	..	Pass	..	31.672788
+I14922	I14922.SG	1	S14922.Y1.E1.L1	Hopetown	Hope Town (Abaco Islands, Elbow Cay)	F	..	n/a (female)	893-994 calCE (1098±14 BP) [R_combine: (1119±19 BP, OxA-39245), (1075±20 BP, PSUAMS-7371)]	947.0	893	994	..	Pass	..	29.980492
+I17903	I17903.AG	1	S17903.Y1.E1.L1	Trinchera 1, Entierro 1A (3491)	Atajadizo (Southeast Coast, Altagracia, Yuma River Mouth of the)	M	D1	Q-M3	700-950 CE	825.0	700	950	1.0d father-son(orderUnknown):I17903:I17906	Pass	..	0
+I17906	I17906.AG	1	S17906.Y1.E1.L1	Trinchera 1, Entierro 1B (3494)	Atajadizo (Southeast Coast, Altagracia, Yuma River Mouth of the)	M	A2	Q-M3	708-884 calCE (1215±20 BP, PSUAMS-7367)	820.0	708	884	1.0d father-son(orderUnknown):I17903:I17906,2.5d:I15601:I17906	Pass	ANGSD=[0.005,0.011], hapConX=[0.005,0.009]	0
