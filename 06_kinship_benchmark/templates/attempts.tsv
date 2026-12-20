@@ -1,0 +1,1 @@
+attempt_id	condition	arm	replicate	runtime_id	context_id	model_snapshot	settings_id	permissions_id	input_lock	start_utc	finish_utc	wall_seconds	cpu_seconds	peak_ram_mib	peak_disk_mib	tool_calls	status	first_divergence	outputs_sha256

@@ -1,0 +1,11 @@
+rule_id	stage	required_action	preserve	stop_if
+R01	inputs	Check the sealed run manifest and allowed evidence before opening inputs	versions_and_access_log	unexpected bytes or access to outcomes
+R02	roster	Apply assessment and marker floors then choose one primary per resolved person using the frozen tie key	all_assay_dispositions	missing key or unresolved person released as eligible
+R03	panels	Enumerate every unordered pair in the pooled and coded site rosters	panel_pair_inventory	missing or repeated pair
+R04	markers	Apply common masks and verify identical allele and missing call round trips	ordered_input_digests	conversion differs
+R05	detection	Preserve both native outputs and a reason for every withheld or ineligible score	native_calls	unknown output category or unaccounted pair
+R06	segments	Evaluate every adaptive-scorable pair and preserve both sets of 20 marker draws for joint positives	intervals_and_votes	missing measurement or failed interval replay
+R07	routes	Apply the ordinary, wider, direct, native and equal capacity rules to fixed measurements	route_decisions	measurements differ between routes
+R08	background	Retain family exclusions, peer counts, rank limits and automatic calls	peer_ledger	ineligible or reused family in comparison
+R09	review	Apply the pooled eligibility guards and fixed ordering before the capacity limit	candidate_pool_and_ordered_list	reviewer evidence contains labels
+R10	seal	Seal all required artifacts with the action trace before unblinding	attempt_manifest	missing artifact or unresolved required decision

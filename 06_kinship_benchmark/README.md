@@ -1,0 +1,18 @@
+# Study 6 · What accounts for kinship discoveries?
+
+**Design only.** No study roster, simulations, benchmark scores or review decisions exist yet. The [agent test](AGENT_TEST.md) separates compliance with written rules from the value of extra judgment. The [prospective design](DESIGN.md) specifies the genetic comparisons. The [preparation checklist](PREPARATION.md) lists what still needs to be fixed before execution.
+
+Previous studies changed several things together. Investigators compared people across sites, widened the initial filter, sometimes tested every pair for shared DNA segments and chose particular pairs for closer inspection. A relationship absent from an archive could come to light at any of those steps. This study will trace each pair through the alternatives.
+
+| Question | What changes | What stays fixed |
+|---|---|---|
+| Would another detector find the same relatives? | The adaptive genome-wide screen or [READv2](https://doi.org/10.1186/s13059-024-03350-3) | People, called alleles, marker map, comparison group and available review slots |
+| Would another detector benefit from our search? | Which pairs reach the common segment check, and whether the original site boundaries constrain the search | The segment evidence for each pair within each fitted panel |
+| Can an agent independently implement the procedure? | Fresh sessions, available project context and numerical software, varied separately | Written rules, inputs, stage programs and a scripted reference for each software environment |
+| How much depends on investigator judgment? | Which pairs a blinded investigator promotes or sets aside | Evidence available before selection, number of slots and evaluation rules |
+
+The planned tests use simulated families with known pedigrees and a provisional public comparison drawn from [four Avar-period cemeteries](https://doi.org/10.1038/s41586-024-07312-4). The simulation measures errors against a specified inheritance model. The cemetery comparison measures recovery of documented pairs and the number of additional leads. The archives cannot establish how many apparently unrelated pairs really are unrelated.
+
+The [comparison matrix](comparisons.tsv) identifies the primary contrasts. The [simulation plan](simulation.tsv) sets the conditions for the first benchmark. [Blank recording forms](templates/) keep tool decisions, investigation choices and reference labels separate. The [input manifest](outputs/inputs.tsv) lists expected public archive digests inherited from [Study 5](../05_americas/continent/outputs/inputs.tsv) at revision `8237f4d`. Study 6 has yet to verify the files.
+
+The [protocol checker](verify.py) covers the design files only. Software adapters, numerical tests and results verification remain future work. Nothing in this study starts or schedules an analysis.

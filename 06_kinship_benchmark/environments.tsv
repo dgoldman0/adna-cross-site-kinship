@@ -1,0 +1,4 @@
+condition	runtime	context	reference_runs	procedure_attempts	review_attempts
+baseline	pinned	manual	2	3	3
+context	pinned	manual_and_examples	0	3	3
+runtime	alternate	manual	2	3	0

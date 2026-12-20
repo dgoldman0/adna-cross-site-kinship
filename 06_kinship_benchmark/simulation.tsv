@@ -1,0 +1,7 @@
+panel	ceu_families	yri_families	ceu_singletons	yri_singletons	people_at_0.10x	people_at_0.50x	replicate_first	replicate_last
+one_mixed	8	0	48	0	28	84	1	20
+one_uniform	8	0	48	0	0	112	1	20
+balanced_mixed	4	4	24	24	28	84	1	20
+balanced_uniform	4	4	24	24	0	112	1	20
+sparse_mixed	7	1	42	6	28	84	1	20
+sparse_uniform	7	1	42	6	0	112	1	20

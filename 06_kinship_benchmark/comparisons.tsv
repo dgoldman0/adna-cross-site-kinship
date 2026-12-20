@@ -1,0 +1,17 @@
+contrast	left	right	population	endpoint
+detector	adaptive_flag	read_native	all	alert
+rank	adaptive_top	read_top	common_scores	selected
+ordinary	adaptive_trigger	adaptive_trigger_stable	all	retained
+transfer	read_native	read_native_stable	all	retained
+same_check	adaptive_trigger_stable	read_native_stable	all	retained
+same_budget	adaptive_top_stable	read_top_stable	common_scores	retained
+widen	adaptive_trigger_stable	adaptive_wide_stable	all	retained
+bypass	adaptive_wide_stable	direct_stable	all	retained
+background	adaptive_wide_stable	automatic	all	retained
+refit	local	pooled	within_site	by_route
+reach	pooled_within	pooled_all	pooled	added_pairs
+combine	pooled	pooled_or_local	all	by_route
+repeatability	script_pinned	script_alternate	pooled_public	stage_agreement
+adherence	script_same_build	procedural_agent	pooled_public	stage_agreement
+context	agent_manual	agent_examples	pooled_public	stage_agreement
+judgment	fixed_list	reviewer_list	pooled_public	reviewed
