@@ -1,0 +1,10 @@
+assay	per_thousand	comparison	other	starts	site	country	date	method	review
+all	10	DV	I35325.TW	I26709.AG,VEN015.AG	Carthage (Tunis)	Tunisia	398-228 calBCE (2275±20 BP, PSUAMS-14120)	Twist1.4M	warning
+all	10	DV	QED-7.SG	I26709.AG,VEN015.AG	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	Lebanon	246-405 calCE (1734±33 BP)	Shotgun	mt_unknown,damage_unknown
+all	10	DV	R68.SG	I26709.AG,VEN015.AG	ANAS necropolis (Lazio, Rome, Acilia)	Italy	100-300 CE	Shotgun	mt_unknown,damage_unknown
+all	10	DM	3DT26.SG	I26709.AG,I14844.AG	Driffield Terrace (England, Yorkshire)	United Kingdom	50-350 CE	Shotgun	mt_unknown,damage_unknown
+all	10	DM	QED-7.SG	I26709.AG,I14844.AG	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	Lebanon	246-405 calCE (1734±33 BP)	Shotgun	mt_unknown,damage_unknown
+all	10	VM	I26753.AG	VEN015.AG,I14820.AG	Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)	Croatia	200-300 CE	1240k	none
+all	10	VM	I7221.SG	VEN015.AG,I14820.AG	Himera (Sicily, Palermo, Termini Imerese)	Italy	480 BCE	Shotgun	mt_unknown,damage_unknown,warning
+all	10	VM	NEV021.AG	VEN015.AG,I14820.AG	NevalıÇori (Şanlıurfa Province)	Turkey	66-332 calCE (1850±50, OxA-8246)	1240k	damage_unknown
+all	10	VM	QED-7.SG	VEN015.AG,I14844.AG	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	Lebanon	246-405 calCE (1734±33 BP)	Shotgun	mt_unknown,damage_unknown

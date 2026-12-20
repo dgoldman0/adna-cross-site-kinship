@@ -1,0 +1,11 @@
+test	start	other	all_n	tv_n	all_z	tv_z	llr_all	llr_tv	ibd_cm_all	ibd_cm_tv	support	failed_alleles	known
+primary	I14820.AG	I21108.AG	314383	48992	4.70124699	2.9685114	0.37	-1.06	27.56	0.0	none	k1_alt_gw_all,k1_alt_gw_tv	0
+primary	I14844.AG	I6573.AG	240625	38745	4.81706685	3.93224117	3.36	4.57	17.94	63.65	none	k1_alt_gw_tv	0
+primary	I14844.AG	QED-7.SG	383828	64510	4.89859817	3.37647734	0.18	0.02	0.0	0.0	none	k1_alt_gw_all,k1_alt_gw_tv	0
+primary	I14844.AG	SFI-15.SG	374643	62822	4.43127969	2.52984378	0.39	-1.77	29.7	0.0	none	k1_alt_gw_all,k1_alt_gw_tv	0
+primary	I14844.AG	SFI-24.SG	451730	74120	4.46282653	3.66333724	-2.35	-0.6	0.0	41.55	none	k1_alt_gw_all,k1_alt_gw_tv	0
+primary	I14844.AG	syr013.SG	466526	75596	4.82996002	5.37154042	-3.07	4.02	0.0	51.6	none	k1_alt_gw_all,k1_alt_gw_tv	0
+primary	I14844.AG	I24554.AG	368689	58762	4.73776425	2.01312252	-1.64	-3.22	22.77	0.0	none	k1_alt_gw_all,k1_alt_gw_tv	0
+primary	I14844.AG	I24558.AG	402626	64363	5.52055568	3.38461738	-1.03	4.93	0.0	79.69	none	k1_alt_gw_all,k1_alt_gw_tv	0
+primary	I14844.AG	I34297.TW	467580	75527	5.1650589	2.82530607	-1.46	-3.52	14.9	0.0	none	k1_alt_gw_all,k1_alt_gw_tv	0
+primary	I14844.AG	I4533.SG	459723	74098	4.57694991	3.11992799	-1.75	-0.18	0.0	40.58	none	k1_alt_gw_all,k1_alt_gw_tv	0

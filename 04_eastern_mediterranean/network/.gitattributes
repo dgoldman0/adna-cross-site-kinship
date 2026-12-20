@@ -1,0 +1,3 @@
+# Preserve byte-exact source files and trailing empty fields in the archived TSV.
+baseline/** -text whitespace=cr-at-eol
+baseline/medieval_jewish_kinship/outputs/stage2_validation_gates.tsv whitespace=cr-at-eol,-blank-at-eol

@@ -1,5 +1,9 @@
 # Kinship across the eastern Mediterranean
 
+The [Mediterranean network investigation](network/README.md) now continues here alongside the earlier regional inventory. It includes the four independent searches, the Qornet ed-Deir family, the original evidence and the [next research question](network/DESIGN.md). The inventory below describes the earlier stage.
+
+## Regional inventory
+
 Two men buried about 245 km apart at Gardun and Ščitarjevo in present-day Croatia are the first pair to check. Their radiocarbon ranges overlap in the sixth century CE. An earlier scan using one observed allele per person at each marker found a possible shared stretch of 30.5 centimorgans (cM). That gives us a place to look for a family connection across settlements. How often comparable people share such a stretch remains open.
 
 This study brings together earlier public results and defines the next comparisons. **No new genomes have been scored here.** The [review list](outputs/leads.tsv) distinguishes preliminary matches from cases already examined in the original sequencing reads.

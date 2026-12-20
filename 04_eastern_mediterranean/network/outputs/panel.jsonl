@@ -1,0 +1,30 @@
+{"build":"GRCh37","evidence":"8fad13b4cc799ab817aad2f747d5ee4c17124aaafa0e3fbb9943c1e3c8e80383","kind":"panel","min_cm":"4","name":"Mediterranean comparisons without chromosome 18","protocol":"recorded-family-no18-joint-12cm-v1","revision":"c6c98e61573c994ef32a46864ffa9e2212659e7d","schema":1}
+{"assay":"Shotgun","date":"50-350 CE","id":"3DT26.SG","kind":"person","master_id":"3DT26","mean_ce":"200.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Driffield Terrace (England, Yorkshire)"}
+{"assay":"1240k","date":"1479-1635 calCE (340±20 BP, PSUAMS-6789)","id":"I14820.AG","kind":"person","master_id":"I14820","mean_ce":"1560.0","reserved":false,"review":"none","root":true,"site":"Zeytinliada (Balikesir, Erdek)"}
+{"assay":"1240k","date":"1490-1639 calCE (330±20 BP, PSUAMS-6832)","id":"I14844.AG","kind":"person","master_id":"I14844","mean_ce":"1564.0","reserved":false,"review":"none","root":true,"site":"İznik-Yenişehirkapı (Bursa, İznik)"}
+{"assay":"1240k","date":"300-600 CE","id":"I26709.AG","kind":"person","master_id":"I26709","mean_ce":"450.0","reserved":false,"review":"none","root":true,"site":"Trogir-Dobrić (Split-Dalmatia County, Općina Marina)"}
+{"assay":"1240k","date":"200-300 CE","id":"I26753.AG","kind":"person","master_id":"I26753","mean_ce":"250.0","reserved":false,"review":"none","root":false,"site":"Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)"}
+{"assay":"Twist1.4M","date":"398-228 calBCE (2275±20 BP, PSUAMS-14120)","id":"I35325.TW","kind":"person","master_id":"I35325","mean_ce":"-328.0","reserved":false,"review":"warning","root":false,"site":"Carthage (Tunis)"}
+{"assay":"Shotgun","date":"480 BCE","id":"I7221.SG","kind":"person","master_id":"I7221","mean_ce":"-480.0","reserved":false,"review":"mt_unknown,damage_unknown,warning","root":false,"site":"Himera (Sicily, Palermo, Termini Imerese)"}
+{"assay":"1240k","date":"66-332 calCE (1850±50, OxA-8246)","id":"NEV021.AG","kind":"person","master_id":"NEV021","mean_ce":"190.0","reserved":false,"review":"damage_unknown","root":false,"site":"NevalıÇori (Şanlıurfa Province)"}
+{"assay":"Shotgun","date":"250-416 calCE (1712±36 BP)","id":"QED-2.SG","kind":"person","master_id":"QED-2","mean_ce":"340.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)"}
+{"assay":"Shotgun","date":"246-405 calCE (1734±33 BP)","id":"QED-7.SG","kind":"person","master_id":"QED-7","mean_ce":"323.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)"}
+{"assay":"Shotgun","date":"100-300 CE","id":"R68.SG","kind":"person","master_id":"R68","mean_ce":"200.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"ANAS necropolis (Lazio, Rome, Acilia)"}
+{"assay":"1240k","date":"600-800 CE","id":"VEN015.AG","kind":"person","master_id":"VEN015","mean_ce":"700.0","reserved":false,"review":"mt_unknown,damage_unknown","root":true,"site":"Venosa (Basilicata, Potenza)"}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/1/19","span":[1,17919587,81947930,"37.04","109.86"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/2/21","span":[2,1626358,129838543,"1.89","148.07"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/2/22","span":[2,175348838,235779795,"190.15","253.21"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/3/23","span":[3,134818645,197792756,"145.96","223.24"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/4/24","span":[4,171241,70335074,"0.36","85.03"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/5/25","span":[4,165289018,190763591,"169.16","214.51"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/6/26","span":[5,4912310,66155324,"12.26","73.74"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/7/27","span":[7,112828,17525084,"0.13","31.58"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/8/27","span":[7,24587380,155676703,"42.22","180.67"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/9/28","span":[8,22433508,102488478,"46.87","114.18"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/10/28","span":[8,119594390,146225112,"126.52","167.98"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/12/29","span":[12,83188780,133684321,"98.85","174.67"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/13/30","span":[14,38179163,104807688,"35.97","114.54"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/14/31","span":[15,27980106,102249178,"31.34","141.3"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/16/32","span":[17,6323324,80943893,"15.81","128.34"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/17/33","span":[21,17561654,47995443,"5.99","62.74"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/18/34","span":[22,17838809,50913543,"5.04","73.55"]}

@@ -1,0 +1,13 @@
+id	master_id	skeletal_code	root	first	common	prior_profile	country	site	sex	assay	mean_ce	full_date	review	accession	source
+3DT26.SG	3DT26	3DT26	0	0	1	0	United Kingdom	Driffield Terrace (England, Yorkshire)	M	Shotgun	200.0	50-350 CE	mt_unknown,damage_unknown	ENA:PRJEB11004	https://doi.org/10.1038/ncomms10326
+I14820.AG	I14820	ZK-77	1	0	0	0	Turkey	Zeytinliada (Balikesir, Erdek)	F	1240k	1560.0	1479-1635 calCE (340±20 BP, PSUAMS-6789)	none	ENA:PRJEB54831	https://doi.org/10.1126/science.abm4247
+I14844.AG	I14844	M3b	1	0	0	0	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	M	1240k	1564.0	1490-1639 calCE (330±20 BP, PSUAMS-6832)	none	ENA:PRJEB54831	https://doi.org/10.1126/science.abm4247
+I26709.AG	I26709	G 8 (P9163)	1	0	0	1	Croatia	Trogir-Dobrić (Split-Dalmatia County, Općina Marina)	F	1240k	450.0	300-600 CE	none	ENA:PRJEB66422	https://doi.org/10.1016/j.cell.2023.10.018
+I26753.AG	I26753	G 15 (P9195)	0	1	1	1	Croatia	Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)	M	1240k	250.0	200-300 CE	none	ENA:PRJEB66422	https://doi.org/10.1016/j.cell.2023.10.018
+I35325.TW	I35325	40 (P11962)	0	0	1	0	Tunisia	Carthage (Tunis)	F	Twist1.4M	-328.0	398-228 calBCE (2275±20 BP, PSUAMS-14120)	warning	ENA:PRJEB86313	https://doi.org/10.1038/s41586-025-08913-3
+I7221.SG	I7221	HIMR_W2825	0	0	1	0	Italy	Himera (Sicily, Palermo, Termini Imerese)	M	Shotgun	-480.0	480 BCE	mt_unknown,damage_unknown,warning	..	..
+NEV021.AG	NEV021	NEV021_34.RI	0	0	1	0	Turkey	NevalıÇori (Şanlıurfa Province)	F	1240k	190.0	66-332 calCE (1850±50, OxA-8246)	damage_unknown	ENA:PRJEB58620	https://doi.org/10.1073/pnas.2210611120
+QED-2.SG	QED-2	QED-2	0	1	0	0	Lebanon	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	M	Shotgun	340.0	250-416 calCE (1712±36 BP)	mt_unknown,damage_unknown	ENA:ERP114192	https://doi.org/10.1016/j.ajhg.2019.03.015
+QED-7.SG	QED-7	QED-7	0	1	1	1	Lebanon	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	F	Shotgun	323.0	246-405 calCE (1734±33 BP)	mt_unknown,damage_unknown	ENA:ERP114192	https://doi.org/10.1016/j.ajhg.2019.03.015
+R68.SG	R68	t. 34; Anas; Petrosa	0	0	1	0	Italy	ANAS necropolis (Lazio, Rome, Acilia)	M	Shotgun	200.0	100-300 CE	mt_unknown,damage_unknown	ENA:PRJEB32566	https://doi.org/10.1126/science.aay6826
+VEN015.AG	VEN015	3.8	1	0	0	1	Italy	Venosa (Basilicata, Potenza)	F	1240k	700.0	600-800 CE	mt_unknown,damage_unknown	ENA:PRJEB42866	https://doi.org/10.1126/sciadv.abi7673
