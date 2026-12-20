@@ -39,6 +39,10 @@ Provisionally select all four focal cemeteries in [Gnecchi-Ruscone et al.](https
 
 Count each documented pair once. Report archive-only, paper-only and shared labels, including whether a comparator helped establish them. Give separate estimates by degree, marker overlap, damage status and whether the pair spans sites. After unsealing, distinguish verified sites at least 10 km apart, closer sites and uncertain locations. Record overlapping date ranges, gaps of 1–100 years, larger gaps and unknown dates, distinguishing independent and family-derived dates. Neither geography nor chronology filters genetic recovery. An unlisted alert remains a lead pending identity review, archive and original kinship and segment tables, and independent evidence.
 
+### Separate recovery exercise in Sweden and Austria
+
+Apply the [registered recovery protocol](recovery/DESIGN.md) to Falbygden and the Vienna Basin as two separate populations. This exercise estimates documented recovery before and after common follow-up. It leaves the Hungarian test population, simulations, efficiency rounds and reviewer experiments on hold. Published examples were visible during source review. Treat these two panels as exploratory and keep them out of future blinded trials.
+
 ## Detector and pipeline comparisons
 
 Freeze the existing [regional detector](../03_adaptive_kinship/regional.py), [direct sweep](../05_americas/sweep/scan.py) and [tabulation](../05_americas/sweep/tabulate.py) at repository revision `8237f4d61e2418406ad21a812593b79d654d8999`. Use identical ordered pseudo-haploid calls, missingness, alleles and GRCh37 autosomal positions per fit for all three methods. Retain unique biallelic positions, mask heterozygous calls, confirm allele orientation and map order, and apply the [shared marker masks and call floors](../03_adaptive_kinship/METHOD.md#how-a-pair-receives-a-score) before format conversion. Verify a lossless round trip. Preserve each tool's internal exclusions.

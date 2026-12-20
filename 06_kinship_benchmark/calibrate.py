@@ -65,8 +65,9 @@ def panel(a):
     return load_panel(a.base / "panel.tsv", a.base / "panel.npz", a.snp)
 
 
-def convert(a):
-    p = panel(a)
+def convert(a, p=None):
+    if p is None:
+        p = panel(a)
     check(not np.any(p.g == 1), "Diploid heterozygotes")
     # EIGENSTRAT counts copies of the first allele. BED code 00 represents A1/A1.
     with open("calls.fam", "w") as f:
@@ -83,11 +84,14 @@ def convert(a):
                 j += 1
     check(j == len(p.bp), "Marker order")
     codes = np.array([0, 2, 3, 1], dtype=np.uint8)
-    check(a.size == len(p.rows) and a.size % 4 == 0, "BED width")
+    check(a.size == len(p.rows), "BED sample count")
     with open("calls.bed", "wb") as bed:
         bed.write(bytes([108, 27, 1]))
         for start in range(0, j, 8192):
             block = codes[p.g[:, start:start+8192].T]
+            # Pad the final byte only. No extra individuals enter the FAM file.
+            if a.size % 4:
+                block = np.pad(block, ((0, 0), (0, -a.size % 4)))
             bed.write((block[:, 0::4] | (block[:, 1::4] << 2) |
                        (block[:, 2::4] << 4) | (block[:, 3::4] << 6)).tobytes())
     write("conversion.tsv", [dict(markers=j, transversions=int(p.tv.sum()),
@@ -95,15 +99,18 @@ def convert(a):
                                   bim_sha256=digest("calls.bim"), fam_sha256=digest("calls.fam"))])
 
 
-def roundtrip(a):
-    p = panel(a)
+def roundtrip(a, p=None):
+    if p is None:
+        p = panel(a)
     raw = np.fromfile("calls.bed", dtype=np.uint8, offset=3).reshape(len(p.bp), -1)
     decode = np.array([0, 3, 1, 2], dtype=np.uint8)
     for i, person in enumerate(p.g):
         recovered = decode[(raw[:, i//4] >> (2*(i % 4))) & 3]
         check(np.array_equal(person, recovered), "Changed call or missingness")
     check(len(np.unique(p.chrom.astype(np.int64)*10**9 + p.bp)) == len(p.bp), "Duplicate locus")
-    check(len(p.rows) == a.size and raw.shape[1]*4 == a.size, "Sample count")
+    check(len(p.rows) == a.size and raw.shape[1] == (a.size+3)//4, "Sample count")
+    if a.size % 4:
+        check(not np.any(raw[:, -1] >> (2*(a.size % 4))), "BED padding")
     if a.stage == "plink_check":
         check_panel_lock(a.base, a.size)
     print("BED round trip OK", p.g.shape)
