@@ -1,0 +1,5 @@
+panel	people	localities	direct	relative	mean_1492_1700	within_1492_1700	annotated_pairs	annotated_across_localities	pairs	across_localities	across_with_overlap	across_with_direct_overlap	max_reference_pairs	archive_components	max_if_archive_families
+caribbean_400_999	35	14	30	4	0	0	7	2	595	521	235	141	16	29	14
+caribbean_1000_1491	102	27	87	8	0	0	12	0	5151	4559	2032	1176	50	91	45
+santiago_1492_1700	42	16	9	3	42	11	4	3	861	774	774	35	20	38	18
+mexico_colonial	13	2	5	0	12	8	0	0	78	30	21	5	5	13	5

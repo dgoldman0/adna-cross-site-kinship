@@ -1,0 +1,70 @@
+region	country	mean_band	people	localities	direct	relative	mean_1492_1700	within_1492_1700	annotated_pairs	annotated_across_localities
+Caribbean islands	Bahamas	1000_1491	24	12	17	0	0	0	1	0
+Caribbean islands	Bahamas	1_999	4	4	4	0	0	0	0	0
+Caribbean islands	Cuba	1000_1491	6	2	6	0	0	0	0	0
+Caribbean islands	Cuba	1492_1700	2	1	1	0	2	0	0	0
+Caribbean islands	Cuba	1_999	16	4	13	1	0	0	1	1
+Caribbean islands	Cuba	before_1	12	5	5	0	0	0	0	0
+Caribbean islands	Curacao	1000_1491	5	2	4	0	0	0	0	0
+Caribbean islands	Dominican Republic	1000_1491	91	11	65	15	0	0	18	0
+Caribbean islands	Dominican Republic	1492_1700	1	1	0	0	1	0	0	0
+Caribbean islands	Dominican Republic	1_999	30	8	22	7	0	0	11	1
+Caribbean islands	Dominican Republic	before_1	3	2	1	0	0	0	0	0
+Caribbean islands	Guadeloupe	1000_1491	2	1	2	0	0	0	0	0
+Caribbean islands	Guadeloupe	1_999	1	1	1	0	0	0	0	0
+Caribbean islands	Haiti	1000_1491	2	1	0	0	0	0	1	0
+Caribbean islands	Puerto Rico	1000_1491	10	3	6	0	0	0	0	0
+Caribbean islands	Puerto Rico	1_999	5	3	3	0	0	0	0	0
+Caribbean islands	Saint Lucia	1000_1491	9	1	5	0	0	0	0	0
+Caribbean islands	Sint Maarten	1492_1700	2	1	0	0	2	2	0	0
+Caribbean islands	Sint Maarten	after_1700	1	1	1	0	0	0	0	0
+Mexico and Central America	Belize	before_1	21	2	20	1	0	0	3	1
+Mexico and Central America	Honduras	1_999	6	1	5	0	0	0	0	0
+Mexico and Central America	Mexico	1000_1491	19	8	10	2	0	0	2	0
+Mexico and Central America	Mexico	1492_1700	12	2	4	0	12	8	0	0
+Mexico and Central America	Mexico	1_999	70	6	29	1	0	0	4	0
+Mexico and Central America	Mexico	before_1	5	4	2	0	0	0	0	0
+Mexico and Central America	Panama	1000_1491	4	2	4	0	0	0	0	0
+Mexico and Central America	Panama	1492_1700	1	1	0	0	1	1	0	0
+Mexico and Central America	Panama	1_999	4	3	4	0	0	0	0	0
+North incl Greenland	Canada	1000_1491	5	4	1	0	0	0	0	0
+North incl Greenland	Canada	1492_1700	1	1	1	0	1	0	0	0
+North incl Greenland	Canada	1_999	3	3	1	0	0	0	0	0
+North incl Greenland	Canada	before_1	3	3	3	0	0	0	0	0
+North incl Greenland	Greenland	1000_1491	15	5	5	0	0	0	3	0
+North incl Greenland	Greenland	1_999	2	2	2	0	0	0	0	0
+North incl Greenland	Greenland	before_1	1	1	1	0	0	0	0	0
+North incl Greenland	USA	1000_1491	44	16	23	2	0	0	6	0
+North incl Greenland	USA	1492_1700	15	7	6	0	15	0	0	0
+North incl Greenland	USA	1_999	35	15	26	0	0	0	1	0
+North incl Greenland	USA	after_1700	27	4	2	0	0	0	9	0
+North incl Greenland	USA	before_1	53	14	32	0	0	0	4	0
+South America	Argentina	1000_1491	87	56	47	3	0	0	6	0
+South America	Argentina	1492_1700	55	25	21	3	55	11	5	3
+South America	Argentina	1_999	47	38	28	0	0	0	3	0
+South America	Argentina	after_1700	12	7	6	0	0	0	0	0
+South America	Argentina	before_1	49	26	40	1	0	0	1	0
+South America	Bolivia	1000_1491	6	4	5	0	0	0	0	0
+South America	Bolivia	1492_1700	1	1	1	0	1	0	0	0
+South America	Bolivia	1_999	14	8	12	0	0	0	0	0
+South America	Brazil	1000_1491	3	3	3	0	0	0	0	0
+South America	Brazil	1492_1700	1	1	0	0	1	0	0	0
+South America	Brazil	1_999	7	3	6	0	0	0	0	0
+South America	Brazil	after_1700	1	1	1	0	0	0	0	0
+South America	Brazil	before_1	38	12	33	3	0	0	6	0
+South America	Chile	1000_1491	7	5	7	0	0	0	1	0
+South America	Chile	1492_1700	1	1	1	0	1	0	0	0
+South America	Chile	1_999	4	3	2	0	0	0	0	0
+South America	Chile	after_1700	1	1	0	0	0	0	0	0
+South America	Chile	before_1	4	3	4	0	0	0	0	0
+South America	Colombia	1000_1491	3	2	2	0	0	0	0	0
+South America	Colombia	1_999	3	2	2	0	0	0	0	0
+South America	Colombia	before_1	15	2	3	0	0	0	4	0
+South America	Paraguay	1_999	1	1	1	0	0	0	0	0
+South America	Peru	1000_1491	39	16	25	0	0	0	1	0
+South America	Peru	1492_1700	3	3	2	0	3	1	0	0
+South America	Peru	1_999	20	9	12	0	0	0	0	0
+South America	Peru	before_1	10	5	8	0	0	0	0	0
+South America	Uruguay	1000_1491	1	1	1	0	0	0	0	0
+South America	Uruguay	1_999	1	1	1	0	0	0	0	0
+South America	Venezuela	before_1	8	1	7	0	0	0	0	0

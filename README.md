@@ -25,6 +25,10 @@ A [Guam–Saipan comparison](02_pacific/adaptive/MARIANAS.md) that missed the ad
 
 The [Mariana Islands family network](02_pacific/network/README.md) uses all 7,140 pairwise measurements among 120 people from Guam and Saipan. The search through recorded relatives identified three within-island comparisons with a three-way overlap across disjoint marker sets. Neither earlier adaptive screen advanced those pairs to segment checks. Their precise relationships remain open. The [offline explorer](02_pacific/network/outputs/explorer.html) shows the evidence for each comparison.
 
+- [`04_eastern_mediterranean/`](04_eastern_mediterranean/README.md) — **Eastern Mediterranean.** The inventory covers earlier comparisons among 351 people from the Balkans, Anatolia and the Levant and identifies gaps in segment testing.
+
+- [`05_americas/`](05_americas/README.md) — **The Americas before and around European contact.** The public metadata inventory covers 1,014 people. Separate rosters cover two Caribbean periods, Santiago del Estero in Argentina and two early colonial burial contexts in Mexico. Genetic testing remains prospective.
+
 ## Data Policy & Reproducibility
 
 All analyses use public ancient DNA archives (`AADR v66.p1`, ENA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 digests in each study's `outputs/inputs.tsv` and ENA provenance manifests. Large genotype matrices and raw sequencing intermediates remain outside Git inside `work/`; every study ships a standalone `verify.py` regression suite.

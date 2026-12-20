@@ -1,0 +1,1296 @@
+master_id	genetic_id	country	snps_1240k	assessment	family	status
+11R	11R.SG	Mexico	7745	Pass	..	coverage
+19651	19651.SG	Canada	873400	Pass	..	primary
+2417J	2417J.SG	Mexico	549962	Pass	..	primary
+2417Q	2417Q.SG	Mexico	1072560	Pass	..	primary
+333B	333B.SG	Mexico	848340	Pass	..	primary
+523a	523a.SG	USA	692426	Pass	..	primary
+A460	A460.SG	Chile	1149661	Pass	..	primary
+AHUR770c	AHUR770c.SG	USA	145652	Pass	..	primary
+AHUR_2064	AHUR_2064.SG	USA	1150034	Pass	..	primary
+ALG001	ALG001.AG	Guadeloupe	345950	Pass	..	primary
+ALG002	ALG002.AG	Guadeloupe	255398	Pass	..	primary
+ALG003	ALG003.AG	Guadeloupe	283726	Pass	..	primary
+ALG004	ALG004.AG	Guadeloupe	207544	Questionable	..	assessment
+AM66	AM66.SG	Argentina	29055	Pass	..	primary
+AM71	AM71.SG	Argentina	124786	Pass	..	primary
+AM72	AM72.SG	Argentina	4830	Questionable	..	assessment
+AM73	AM73.SG	Argentina	22433	Pass	..	primary
+AM74	AM74.SG	Argentina	314633	Questionable	..	assessment
+ARG_22633_34	ARG_22633_34.AG	Argentina	1101466	PROVISIONAL_PASS	..	primary
+ARG_22640	ARG_22640.AG	Argentina	347214	PROVISIONAL_PASS	..	primary
+ARG_22645	ARG_22645.AG	Argentina	130479	PROVISIONAL_PASS	..	primary
+ARG_22647	ARG_22647.AG	Argentina	673866	PROVISIONAL_PASS	..	primary
+ARG_22664_66	ARG_22664_66.AG	Argentina	587552	PROVISIONAL_PASS	..	primary
+Aconcagua	Aconcagua.SG	Argentina	1062900	Pass	..	primary
+Ala1	Ala1.SG	USA	411289	Pass	..	primary
+Anzick	Anzick.SG	USA	1138801	Questionable	..	assessment
+B-03	B-03.SG	Mexico	407376	Pass	..	primary
+B-04	B-04.SG	Mexico	101910	Pass	..	primary
+BC23	BC23.SG	Mexico	9111	Pass	..	coverage
+BC25	BC25.SG	Mexico	179241	Pass	..	primary
+BC27	BC27.SG	Mexico	10016	Pass	..	coverage
+BC28	BC28.SG	Mexico	9328	Pass	..	coverage
+BC29	BC29.SG	Mexico	52499	Pass	..	primary
+BC30	BC30.SG	Mexico	112547	Pass	..	primary
+Bot17	Bot17.SG	Brazil	855415	Pass	..	primary
+Botocudo15	Botocudo15.SG	Brazil	896031	Questionable	..	assessment
+CAA001003	CAA001003.AG	Cuba	857923	Questionable	..	assessment
+CAA002	CAA002.AG	Cuba	658824	Questionable	..	assessment
+CAO001	CAO001.AG	Cuba	565277	Pass	..	primary
+CAO002008	CAO002008.AG	Cuba	718274	PROVISIONAL_PASS	..	alternate
+CAO002008	CAO002008.AG.TW	Cuba	1136853	PROVISIONAL_PASS	..	primary
+CAO004	CAO004.AG	Cuba	794131	PROVISIONAL_PASS	..	alternate
+CAO004	CAO004.AG.TW	Cuba	1134139	PROVISIONAL_PASS	..	primary
+CAO004	CAO004_alt.AG	Cuba	43636	Pass	..	alternate
+CAO006	CAO006.AG	Cuba	113091	Pass	..	primary
+CAO007	CAO007.AG	Cuba	603324	Questionable	..	assessment
+CAO009	CAO009.AG	Cuba	989636	MERGE_QUESTIONABLE	..	assessment
+CAO010	CAO010.AG	Cuba	450613	Pass	..	alternate
+CAO010	CAO010.AG.TW	Cuba	895167	PROVISIONAL_PASS	..	primary
+CAO010	CAO010_alt.AG	Cuba	450624	PROVISIONAL_PASS	..	alternate
+CAO010	CAO010_d.AG.TW	Cuba	93936	PROVISIONAL_PASS	..	alternate
+CAO011	CAO011.AG	Cuba	914721	Pass		primary
+CAO012	CAO012.AG	Cuba	897580	Questionable	..	assessment
+CAO014	CAO014.AG	Cuba	785808	Pass	..	primary
+CAO015	CAO015.AG	Cuba	877746	Questionable	..	assessment
+CAO016	CAO016.AG	Cuba	682381	Questionable	..	assessment
+CAO017	CAO017.AG	Cuba	807356	Pass	..	primary
+CAO018	CAO018.AG	Cuba	39836	CRITICAL	..	assessment
+CAO019	CAO019.AG	Cuba	373661	PROVISIONAL_PASS	..	alternate
+CAO019	CAO019.AG.TW	Cuba	405979	PROVISIONAL_PASS		primary
+CAO020	CAO020.AG	Cuba	913668	PROVISIONAL_PASS	..	alternate
+CAO020	CAO020.AG.TW	Cuba	944931	PROVISIONAL_PASS		primary
+CAO021	CAO021.AG	Cuba	870067	PROVISIONAL_PASS	..	alternate
+CAO021	CAO021.AG.TW	Cuba	1124826	PROVISIONAL_PASS	..	primary
+CAO022026	CAO022026.AG	Cuba	990007	Pass	..	primary
+CAO023025	CAO023025.AG	Cuba	991990	Pass	..	primary
+CAO024	CAO024.AG	Cuba	886036	Pass	..	primary
+CAO027	CAO027.AG	Cuba	919172	Pass		primary
+CAO028	CAO028.AG	Cuba	865288	Pass	..	primary
+CAO029	CAO029.AG	Cuba	861581	Pass	..	primary
+CAO030	CAO030.AG	Cuba	785167	PROVISIONAL_PASS	..	alternate
+CAO030	CAO030.AG.TW	Cuba	1006504	PROVISIONAL_PASS		primary
+CAO031	CAO031.AG	Cuba	841239	PROVISIONAL_PASS	..	alternate
+CAO031	CAO031.AG.TW	Cuba	879364	PROVISIONAL_PASS	2.5d:CIP010:CAO031	primary
+CAO032	CAO032.AG	Cuba	794123	Questionable	..	assessment
+CAP007	CAP007.AG	Brazil	360821	Pass	..	primary
+CBE003	CBE003.AG	Brazil	496701	Pass	..	primary
+CBE004	CBE004.AG	Brazil	403526	Pass	..	primary
+CDE001	CDE001.AG	Cuba	878302	Pass	..	primary
+CDE002	CDE002.AG	Cuba	886123	Questionable	..	assessment
+CDE003	CDE003.AG	Cuba	832859	Pass	..	primary
+CDE004	CDE004.AG	Cuba	826368	Questionable	..	assessment
+CDE005	CDE005.AG	Cuba	913613	Pass	..	primary
+CH-01	CH-01.SG	USA	7971	CRITICAL	..	assessment
+CH13	CH13.SG	Uruguay	46106	Pass	1.0d:CH13:CH19B	primary
+CH19B	CH19B.SG	Uruguay	196003	Pass	1.0d:CH13:CH19B	primary
+CIP001	CIP001.AG	Cuba	133865	Questionable	..	assessment
+CIP002	CIP002.AG	Cuba	47254	Pass	..	primary
+CIP003	CIP003.AG	Cuba	308373	Questionable	..	assessment
+CIP007012	CIP007012.AG	Cuba	132281	Pass	..	primary
+CIP008	CIP008.AG	Cuba	154978	Questionable	..	assessment
+CIP009	CIP009.AG	Cuba	124991	Pass	..	primary
+CIP010	CIP010.AG	Cuba	101620	Pass	2.5d:CIP010:CAO031	primary
+CIP011	CIP011.AG	Cuba	194523	Questionable	..	assessment
+CK-03	CK-03.SG	Canada	5026	Questionable	..	assessment
+CK-09	CK-09.SG	Canada	257598	Pass	..	primary
+CK-10	CK-10.SG	Canada	37090	Pass	..	primary
+CK-13	CK-13.SG	Canada	838719	Pass	..	primary
+CO001	CO001.SG	Peru	517697	Pass	2.5d:CO001:CO154	primary
+CO066	CO066.SG	Peru	511423	Pass	..	primary
+CO154	CO154.SG	Peru	703822	Pass	2.5d:CO001:CO154	primary
+CO193	CO193.SG	Peru	537471	Pass	..	primary
+CR-01	CR-01.SG	USA	1131296	Pass	..	primary
+CT-01	CT-01.SG	USA	1130670	Pass	..	primary
+CT-02	CT-02.SG	USA	36412	Pass	..	primary
+CUB002	CUB002.AG	Brazil	191734	Pass	..	primary
+CUB008	CUB008.AG	Brazil	57031	Pass	..	primary
+CUC001	CUC001.AG	Cuba	37879	Pass	..	primary
+CUC002	CUC002.AG	Cuba	867918	Pass	..	primary
+CUC003	CUC003.AG	Cuba	886042	Questionable	..	assessment
+CUC004	CUC004.AG	Cuba	95605	Pass	..	primary
+Chinchorroi15	Chinchorroi15.SG	Chile	7528	CRITICAL	..	assessment
+CpM0203	CpM0203.SG	Honduras	393199	PROVISIONAL_PASS	..	primary
+CpM0506	CpM0506.SG	Honduras	386851	PROVISIONAL_PASS	..	primary
+CpM11	CpM11.SG	Honduras	5187	PROVISIONAL_PASS	..	coverage
+CpM12	CpM12.SG	Honduras	298660	PROVISIONAL_PASS	..	primary
+CpM13	CpM13.SG	Honduras	84882	PROVISIONAL_PASS	..	primary
+CpM34	CpM34.SG	Honduras	36099	PROVISIONAL_PASS	..	primary
+CpM4243	CpM4243.SG	Honduras	53907	PROVISIONAL_PASS	..	primary
+Cuncaicha15-03	Cuncaicha15-03.AG	Peru	831038	Pass		alternate
+Cuncaicha15-03	Cuncaicha15-03.AG.SG	Peru	1019884	PROVISIONAL_PASS		primary
+Cuncaicha15-03	Cuncaicha15-03.SG	Peru	890111	Pass		alternate
+Cuncaicha15-04	Cuncaicha15-04.AG	Peru	796303	Questionable	..	assessment
+Cuncaicha15-07	Cuncaicha15-07.AG	Peru	957862	Pass	..	alternate
+Cuncaicha15-07	Cuncaicha15-07.SG	Peru	1149626	Pass	..	primary
+E19CdV	E19CdV.SG	Mexico	28321	Pass	..	primary
+E2	E2.SG	Mexico	12362	Pass	..	coverage
+E4	E4.SG	Mexico	14436	Pass	..	coverage
+E4CdV	E4CdV.SG	Mexico	14879	Pass	..	coverage
+E7CdV	E7CdV.SG	Mexico	28865	Pass	..	primary
+E8CdV	E8CdV.SG	Mexico	294567	Pass	..	primary
+ELM001	ELM001.AG	Cuba	715010	Questionable	..	assessment
+EMUI001	EMUI001.AG	Colombia	807435	Pass	..	primary
+EMUI002	EMUI002.AG	Colombia	879657	Pass	..	primary
+EPS001	EPS001.AG	Brazil	708576	Pass	..	primary
+EPS002	EPS002.AG	Brazil	359390	Pass	..	primary
+EPS003	EPS003.AG	Brazil	442606	Pass	..	primary
+EPS004	EPS004.AG	Brazil	377395	Pass	..	primary
+EPS005	EPS005.AG	Brazil	311323	Pass	..	primary
+EPS011	EPS011.AG	Brazil	303379	Pass	..	primary
+Enoque65	Enoque65.SG	Brazil	70152	Pass	..	primary
+F9	F9.SG	Mexico	725651	Pass	..	primary
+FORM001	FORM001.AG	Colombia	680047	Pass	..	primary
+FORM002	FORM002.AG	Colombia	713605	Pass	..	primary
+FORM003	FORM003.AG	Colombia	820584	Pass	..	primary
+FORM004	FORM004.AG	Colombia	527516	Pass	1.0d:FORM004:FORM006,2.5d:FORM004:FORM008	primary
+FORM005	FORM005.AG	Colombia	650147	Pass	..	primary
+FORM006	FORM006.AG	Colombia	668551	Pass	1.0d:FORM004:FORM006	primary
+FORM007	FORM007.AG	Colombia	456435	Pass	..	primary
+FORM008	FORM008.AG	Colombia	241697	Pass	2.5d:FORM004:FORM008	primary
+FORM009	FORM009.AG	Colombia	635073	Pass	..	primary
+GA4002	GA4002.AG	Brazil	226245	Pass	..	primary
+GUAN001	GUAN001.AG	Colombia	301895	Pass	..	primary
+GUAN002	GUAN002.AG	Colombia	581732	Pass	..	primary
+GUY001	GUY001.AG	Cuba	864334	PROVISIONAL_PASS		primary
+GUY001	GUY001_d.AG.TW	Cuba	426056	PROVISIONAL_PASS		alternate
+GUY002	GUY002.AG	Cuba	791439	Pass	..	primary
+GUY003	GUY003.AG	Cuba	128248	Pass	..	primary
+I0038	I0038.AG	Peru	982782	Pass	..	primary
+I0039	I0039.AG	Peru	642712	Pass	..	primary
+I0040	I0040.AG	Peru	669826	Pass	..	primary
+I0040	I0040.AG.BY	Peru	669562	Pass	..	alternate
+I0041	I0041.AG	Peru	594060	Pass	..	primary
+I0042	I0042.AG	Peru	1046117	Pass	..	primary
+I0044	I0044.AG	Peru	956435	Pass	..	primary
+I0045	I0045.AG	Peru	319528	Pass	..	primary
+I0237	I0237.AG	Peru	423085	Pass	..	primary
+I0238	I0238.AG	Peru	97165	Pass	..	primary
+I0238	I0238.AG.BY	Peru	96983	Pass	..	alternate
+I0308	I0308.AG	Argentina	461637	PROVISIONAL_PASS	..	alternate
+I0308	I0308.AG.BY	Argentina	461665	Pass	..	primary
+I0309	I0309.AG	Argentina	585985	Questionable	..	assessment
+I0324	I0324.AG	Peru	51286	Pass	..	primary
+I0712	I0712.AG	USA	411398	Pass	..	primary
+I0719	I0719.AG	USA	921378	Pass	..	alternate
+I0719	I0719.SG	USA	1045795	Pass	..	primary
+I0721	I0721.AG	USA	29777	Pass	..	primary
+I0748	I0748.AG	USA	895094	Pass	..	primary
+I0750	I0750.AG	USA	678034	Pass	..	primary
+I0751	I0751.AG	USA	916310	Pass	..	primary
+I0752	I0752.AG	USA	240257	Pass	..	primary
+I0755	I0755.AG	USA	511164	Pass	..	primary
+I0756	I0756.AG	USA	832320	Pass	..	primary
+I0758	I0758.AG	USA	745000	Pass	..	primary
+I0760	I0760.AG	USA	914310	Pass	..	primary
+I0964	I0964.AG	Peru	102845	Pass	..	primary
+I0965	I0965.AG	Peru	183843	Pass		primary
+I0966	I0966.AG	Peru	260333	Pass	..	primary
+I0967	I0967.AG	Peru	231633	Pass	..	primary
+I0968	I0968.AG	Peru	81583	Pass	..	primary
+I0969	I0969.AG	Peru	72491	Pass	..	primary
+I0971	I0971.AG	Peru	25179	Pass	..	primary
+I0972	I0972.AG	Peru	50342	Pass	..	primary
+I0974	I0974.AG	Peru	42282	Pass	..	primary
+I0975	I0975.AG	Peru	47794	Pass	..	primary
+I0976	I0976.AG	Bolivia	164800	Pass	..	primary
+I0977	I0977.AG	Bolivia	66678	Pass	..	primary
+I0978	I0978.AG	Bolivia	220293	Pass	..	primary
+I0979	I0979.AG	Bolivia	24853	Pass	..	primary
+I10126	I10126.AG	Dominican Republic	771173	Pass	..	primary
+I10333	I10333.AG	Dominican Republic	19550	MERGE_PASS	..	primary
+I10333	I10333_alt1.AG	Dominican Republic	5041	MERGE_PASS	..	coverage
+I10334	I10334.AG	Dominican Republic	39790	Pass	..	primary
+I10427	I10427.AG	Canada	124728	Pass	..	primary
+I10758	I10758.AG	Curacao	902248	Pass	..	primary
+I10759	I10759.AG	Curacao	32114	Pass	..	primary
+I10859	I10859.AG	Mexico	743189	Pass	..	primary
+I10860	I10860.AG	Mexico	602013	Pass	..	primary
+I10861	I10861.AG	Mexico	669865	Pass	..	primary
+I10862	I10862.AG	Mexico	569000	Pass	..	primary
+I10863	I10863.AG	Mexico	788692	Pass	..	primary
+I1118	I1118.AG	USA	777847	Questionable		assessment
+I1123	I1123.AG	USA	140953	Pass		primary
+I1124	I1124.AG	USA	169936	Pass		primary
+I11244	I11244.AG	USA	580432	Pass	..	primary
+I11245	I11245.AG	USA	209877	Pass	..	primary
+I1125	I1125.AG	USA	649435	Pass		primary
+I11256	I11256.AG	USA	525506	Pass	..	primary
+I11257	I11257.AG	USA	737170	Pass	..	primary
+I11259	I11259.AG	USA	715652	Pass	..	primary
+I1126	I1126.AG	USA	106119	Pass	..	primary
+I11260	I11260.AG	USA	745996	Pass	..	primary
+I11261	I11261.AG	USA	119144	Pass	..	primary
+I11262	I11262.AG	USA	746164	Pass	..	primary
+I1127	I1127.AG	USA	682191	Pass		primary
+I1128	I1128.AG	USA	360246	Pass	..	primary
+I11282	I11282.AG	USA	102515	Pass	..	primary
+I11283	I11283.AG	USA	752251	Pass	..	primary
+I11285	I11285.AG	USA	401400	Pass	..	primary
+I11286	I11286.AG	USA	35385	Pass	..	primary
+I11287	I11287.AG	USA	772746	Pass	..	primary
+I11288	I11288.AG	USA	764303	Pass	..	primary
+I11289	I11289.AG	USA	293748	Pass	..	primary
+I1129	I1129.AG	USA	504052	Pass	..	primary
+I11290	I11290.AG	USA	131887	Pass	..	primary
+I11291	I11291.AG	USA	559389	Pass	..	primary
+I11292	I11292.AG	USA	482398	Pass	..	primary
+I11293	I11293.AG	USA	795188	Pass	..	primary
+I11294	I11294.AG	USA	662324	Pass	..	primary
+I11295	I11295.AG	USA	790287	Pass	..	primary
+I11296	I11296.AG	USA	787420	Pass	..	primary
+I11551	I11551.AG	USA	270165	Pass	..	primary
+I11552	I11552.AG	USA	102715	Pass	..	primary
+I11553	I11553.AG	USA	13343	Questionable	..	assessment
+I11557	I11557.AG	USA	861536	Pass	..	primary
+I11558	I11558.AG	USA	846501	Pass	..	primary
+I11559	I11559.AG	USA	861431	Pass	..	primary
+I11892	I11892.AG	Curacao	175859	Pass	..	primary
+I11968	I11968.AG	USA	551950	Pass	..	primary
+I11969	I11969.AG	USA	860366	Pass	..	primary
+I11970	I11970.AG	USA	859514	Pass	..	primary
+I11974	I11974.AG	Chile	825391	Pass	..	alternate
+I11974	I11974.SG	Chile	1137873	Pass	..	primary
+I11983	I11983.AG	Mexico	960454	Pass	..	primary
+I11984	I11984.AG	Mexico	601157	Pass	2.5d:I11984:I11985	primary
+I11985	I11985.AG	Mexico	860129	Pass	2.5d:I11984:I11985	primary
+I11986	I11986.AG	Mexico	508836	Pass	..	primary
+I11987	I11987.AG	Mexico	751668	Pass	..	primary
+I11988	I11988.AG	Mexico	841159	Pass	..	primary
+I12341	I12341.AG	Dominican Republic	598330	Pass	..	primary
+I12344	I12344.AG	Dominican Republic	944145	Pass	..	primary
+I12347	I12347.AG	Dominican Republic	955133	Pass	..	primary
+I12350	I12350.AG	Dominican Republic	938634	Pass	..	primary
+I12354	I12354.AG	Argentina	905250	Pass	..	primary
+I12355	I12355.AG	Argentina	658852	Pass	..	primary
+I12356	I12356.AG	Argentina	630604	Pass	..	primary
+I12357	I12357.AG	Argentina	592812	Pass	..	primary
+I12358	I12358.AG	Argentina	761689	Pass	1.5d:I12358:I12360,2.5d:I12358:I12360	primary
+I12359	I12359.AG	Argentina	344788	Pass	..	primary
+I12360	I12360.AG	Argentina	120067	Pass	1.5d:I12358:I12360,2.5d:I12358:I12360	primary
+I12361	I12361.AG	Argentina	129628	Pass	..	primary
+I12362	I12362.AG	Argentina	771699	Pass	..	primary
+I12363	I12363.AG	Argentina	671295	Pass	..	primary
+I12364	I12364.AG	Argentina	215697	Pass	..	primary
+I12365	I12365.AG	Argentina	389599	MERGE_PASS		primary
+I12365	I12365_alt1.AG	Argentina	347971	MERGE_PASS		alternate
+I12366	I12366.AG	Argentina	562024	Pass	..	primary
+I12368	I12368.AG	Argentina	634810	Pass	..	primary
+I12369	I12369.AG	Argentina	778768	Pass	..	primary
+I12370	I12370.AG	Argentina	590702	Pass	..	primary
+I12371	I12371.AG	Argentina	213418	Pass	..	primary
+I12372	I12372.AG	Argentina	820603	Pass	..	primary
+I12373	I12373.AG	Argentina	117693	Pass	..	primary
+I12374	I12374.AG	Argentina	141437	Pass	..	primary
+I12376	I12376.AG	Argentina	196776	Pass	..	primary
+I12570	I12570.AG	Mexico	848197	Pass	..	primary
+I12571	I12571.AG	Mexico	200646	Pass	..	primary
+I12572	I12572.AG	Mexico	872194	Pass	..	primary
+I12574	I12574.AG	Mexico	40313	Pass	..	primary
+I12575	I12575.AG	Haiti	984928	Pass	2.5d:I12575:I12576	primary
+I12576	I12576.AG	Haiti	908290	Pass	2.5d:I12576:I12575,2.5d:I12575:I12576	primary
+I12601	I12601.AG	Argentina	374124	Pass	..	primary
+I12602	I12602.AG	Argentina	524262	Pass	..	primary
+I12603	I12603.AG	Argentina	553517	Pass	..	primary
+I12604	I12604.AG	Argentina	400418	Pass	..	primary
+I12605	I12605.AG	Argentina	22570	Pass	..	primary
+I12606	I12606.AG	Argentina	480118	Pass	..	primary
+I12712	I12712.AG	Argentina	35378	Pass	..	primary
+I12713	I12713.AG	Argentina	850573	Pass	..	primary
+I12714	I12714.TW	Argentina	138061	PROVISIONAL_PASS	..	primary
+I12716	I12716.AG	Argentina	152378	Pass	1.5d:I12716:I14566	primary
+I12717	I12717.AG	Argentina	596852	Pass	..	primary
+I12718	I12718.AG	Argentina	802652	Pass	..	primary
+I12719	I12719.AG	Argentina	610130	Pass	1.0d son-father:I12719:I17025	primary
+I12720	I12720.AG	Argentina	158951	Pass	..	primary
+I12721	I12721.AG	Argentina	38222	Pass	..	primary
+I12722	I12722.AG	Argentina	18885	Pass	..	primary
+I12723	I12723.AG	Argentina	159892	Pass	..	primary
+I12724	I12724.AG	Argentina	812721	Pass	1.0d sisters:I12724:I12725	primary
+I12725	I12725.AG	Argentina	732022	Pass	1.0d sisters:I12724:I12725	primary
+I12726	I12726.AG	Argentina	360420	Pass	..	primary
+I12727	I12727.AG	Argentina	653358	Pass	..	primary
+I12729	I12729.AG	Argentina	33474	Pass	..	primary
+I12730	I12730.AG	Argentina	354124	Pass	..	primary
+I12731	I12731.AG	Argentina	545022	Pass	..	primary
+I12732	I12732.AG	Argentina	537200	Pass	..	primary
+I12734	I12734.AG	Argentina	689435	Pass	..	primary
+I12735	I12735.AG	Argentina	395209	Pass	2.5d:I12735:I14559	primary
+I12736	I12736.AG	Argentina	659605	Questionable	..	assessment
+I12737	I12737.AG	Argentina	401510	Pass	..	primary
+I12738	I12738.AG	Argentina	469132	Pass	2.5d:I12738:I12742	primary
+I12739	I12739.AG	Argentina	472586	Pass	..	primary
+I12740	I12740.AG	Argentina	267802	Pass	..	primary
+I12741	I12741.AG	Argentina	689475	Pass	..	primary
+I12742	I12742.AG	Argentina	784139	Pass	2.5d:I12738:I12742	primary
+I12743	I12743.AG	Argentina	225656	Pass	..	primary
+I12744	I12744.AG	Argentina	464534	Pass	..	primary
+I12745	I12745.AG	Argentina	650302	Pass	..	primary
+I12748	I12748.AG	Argentina	54461	Pass	..	primary
+I12750	I12750.AG	Argentina	6445	Pass	..	coverage
+I12751	I12751.AG	Argentina	903039	Pass	..	primary
+I12754	I12754.AG	Argentina	444375	Pass	..	primary
+I12755	I12755.AG	Argentina	556649	Pass	..	primary
+I12757	I12757.AG	Argentina	412717	Pass	1.0d siblings:I12757:I12760	primary
+I12758	I12758.AG	Argentina	818124	Pass	2.5d:I12758:I12763,2.5d:I12758:I12759	primary
+I12759	I12759.AG	Argentina	468672	Pass	1.0d mother-son:I12759:I12763,2.5d:I12758:I12759	primary
+I12760	I12760.AG	Argentina	409205	Pass	1.0d siblings:I12757:I12760	primary
+I12763	I12763.AG	Argentina	335998	Pass	1.0d mother-son:I12759:I12763,2.5d:I12758:I12763	primary
+I12764	I12764.AG	Argentina	39915	Pass	..	primary
+I12765	I12765.AG	Argentina	162435	Pass	..	primary
+I12766	I12766.AG	Argentina	22627	Pass	..	primary
+I12767	I12767.AG	Argentina	29622	Pass	..	primary
+I12941	I12941.AG	Argentina	833739	Pass	..	primary
+I12942	I12942.AG	Argentina	292888	Pass	..	primary
+I12943	I12943.AG	Argentina	845245	Pass	..	primary
+I12944	I12944.AG	Argentina	677825	Pass	..	primary
+I12945	I12945.AG	Argentina	611335	Pass	..	primary
+I12946	I12946.AG	Argentina	401794	Pass	..	primary
+I12947	I12947.AG	Argentina	3703	Questionable	..	assessment
+I12948	I12948.AG	Argentina	68905	Pass	..	primary
+I12949	I12949.AG	Paraguay	177765	Pass	..	primary
+I12951	I12951.AG	Argentina	66488	Pass	..	primary
+I12967	I12967.AG	Curacao	775845	Pass	..	primary
+I13189	I13189.AG	Dominican Republic	865412	Pass	1.0d siblings:I13189:I13203	primary
+I13190	I13190.AG	Dominican Republic	432016	Pass	..	primary
+I13192	I13192.AG	Dominican Republic	774835	Pass	..	primary
+I13195	I13195.AG	Dominican Republic	859578	Pass	..	primary
+I13196	I13196.AG	Dominican Republic	783276	Pass		primary
+I13197	I13197.AG	Dominican Republic	41851	Pass	..	primary
+I13198	I13198.AG	Dominican Republic	815675	Pass	..	primary
+I13199	I13199.AG	Dominican Republic	834245	Pass		primary
+I13200	I13200.AG	Dominican Republic	28768	Pass	..	primary
+I13201	I13201.AG	Dominican Republic	852618	Pass	..	primary
+I13203	I13203.AG	Dominican Republic	704710	Pass	1.0d siblings:I13189:I13203	primary
+I13204	I13204.AG	Dominican Republic	38111	Pass	..	primary
+I13206	I13206.AG	Dominican Republic	832009	Pass	..	primary
+I13207	I13207.AG	Dominican Republic	749469	Pass	..	primary
+I13208	I13208.AG	Dominican Republic	842648	Pass		primary
+I13255	I13255.AG	Bahamas	7668	Pass	..	coverage
+I13266	I13266.AG	Belize	785551	Pass	..	primary
+I13267	I13267.AG	Belize	765180	Pass	..	primary
+I13268	I13268.AG	Belize	163722	Pass	..	primary
+I13318	I13318.AG	Bahamas	863275	Pass	..	primary
+I13319	I13319.AG	Bahamas	835587	Pass	..	primary
+I13320	I13320.AG	Bahamas	838415	Pass	..	primary
+I13321	I13321.AG	Bahamas	849441	Pass	..	primary
+I13322	I13322.AG	Bahamas	863446	Pass	..	primary
+I13323	I13323.AG	Puerto Rico	816958	Pass	..	primary
+I13324	I13324.AG	Puerto Rico	812418	Pass	..	primary
+I13326	I13326.AG	Puerto Rico	760163	Pass	..	primary
+I13441	I13441.AG	Puerto Rico	805094	Pass	..	primary
+I13472	I13472.AG	Curacao	834835	Pass	..	primary
+I1349	I1349.AG	Argentina	31870	Pass	..	primary
+I13538	I13538.AG	Puerto Rico	751953	Pass	..	primary
+I13539	I13539.AG	Puerto Rico	811018	Pass	..	primary
+I13540	I13540.AG	Puerto Rico	850494	Pass	..	primary
+I13541	I13541.AG	Puerto Rico	861576	Pass	..	primary
+I13557	I13557.AG	Bahamas	22127	Questionable	..	assessment
+I13558	I13558.AG	Bahamas	269728	Pass	2.5d:I13558:I14883	primary
+I13559	I13559.AG	Bahamas	114796	Pass	..	primary
+I1356	I1356.AG	Peru	662348	Pass	..	primary
+I13560	I13560.AG	Bahamas	318272	Pass	..	primary
+I13561	I13561.AG	Argentina	303635	Questionable	..	assessment
+I13562	I13562.AG	Argentina	498111	Pass	..	primary
+I13563	I13563.AG	Argentina	201124	Pass	..	primary
+I13564	I13564.AG	Argentina	90880	Pass	..	primary
+I1357	I1357.AG	Peru	727371	Pass	..	primary
+I1358	I1358.AG	Peru	591749	Pass	..	primary
+I13736	I13736.AG	Bahamas	161644	Pass	..	primary
+I13737	I13737.AG	Bahamas	673206	Pass	..	primary
+I13738	I13738.AG	Bahamas	309980	Pass	..	primary
+I13739	I13739.AG	Bahamas	258284	Pass	..	primary
+I13740	I13740.AG	Bahamas	7037	Pass	..	coverage
+I13741	I13741.AG	Bahamas	16040	Pass	..	primary
+I1396	I1396.AG	Peru	76195	CRITICAL	..	assessment
+I1400	I1400.AG	Peru	61437	Pass	..	primary
+I14009	I14009.AG	Chile	200775	Pass	2.5d:I14009:I17497	primary
+I14554	I14554.AG	Argentina	607237	Pass	..	primary
+I14555	I14555.AG	Argentina	191031	Pass	..	primary
+I14556	I14556.AG	Argentina	753122	Pass	..	primary
+I14557	I14557.AG	Argentina	500913	Pass	..	primary
+I14558	I14558.AG	Argentina	816368	Pass	..	primary
+I14559	I14559.AG	Argentina	392879	Pass	2.5d:I12735:I14559	primary
+I14560	I14560.AG	Argentina	139197	Pass	1.0d:I14560:I14567	primary
+I14561	I14561.AG	Argentina	534962	Pass	..	primary
+I14562	I14562.AG	Argentina	779928	Pass	..	primary
+I14563	I14563.AG	Argentina	405460	Pass	..	primary
+I14564	I14564.AG	Argentina	122766	Pass	..	primary
+I14565	I14565.AG	Argentina	165355	Pass	..	primary
+I14566	I14566.AG	Argentina	287659	Pass	1.5d:I12716:I14566	primary
+I14567	I14567.AG	Argentina	583206	Pass	1.0d:I14560:I14567	primary
+I14568	I14568.AG	Argentina	425362	Pass	..	primary
+I14569	I14569.AG	Argentina	143827	Pass	..	primary
+I14570	I14570.AG	Argentina	15556	Pass	..	primary
+I14571	I14571.AG	Argentina	755154	Pass	..	primary
+I14572	I14572.AG	Argentina	594057	Pass	..	primary
+I14573	I14573.AG	Argentina	395287	Pass	..	primary
+I14574	I14574.AG	Argentina	743362	Pass	..	primary
+I14575	I14575.AG	Argentina	91735	Pass	..	primary
+I14576	I14576.AG	Argentina	185036	Pass	..	primary
+I14577	I14577.AG	Argentina	417729	Pass	..	primary
+I14578	I14578.AG	Argentina	99738	Pass	..	primary
+I14579	I14579.AG	Argentina	719806	Pass	..	primary
+I14580	I14580.AG	Argentina	58806	Pass	..	primary
+I14582	I14582.AG	Argentina	108872	Pass	..	primary
+I14583	I14583.AG	Argentina	408254	Pass	..	primary
+I14584	I14584.AG	Argentina	101370	Pass	..	primary
+I1479	I1479.AG	Peru	593076	Pass	..	primary
+I14816	I14816.AG	USA	7936	Pass	..	coverage
+I14817	I14817.AG	USA	19577	Pass	..	primary
+I14825	I14825.AG	USA	373582	Pass	..	primary
+I14826	I14826.AG	USA	214156	Pass	..	primary
+I14827	I14827.AG	USA	9305	CRITICAL	..	assessment
+I14828	I14828.AG	USA	9949	CRITICAL	..	assessment
+I1484	I1484.AG	Peru	720191	Pass	..	primary
+I1485	I1485.AG	Peru	717669	Pass	..	primary
+I14875	I14875.AG	Bahamas	427796	Pass	..	primary
+I14876	I14876.AG	Bahamas	294208	Pass	..	primary
+I14879	I14879.AG	Bahamas	769074	Pass	..	alternate
+I14879	I14879.DG	Bahamas	1135303	Pass	..	alternate
+I14879	I14879.SG	Bahamas	1150130	Pass	..	primary
+I14880	I14880.AG	Bahamas	408542	Pass	..	primary
+I14881	I14881.AG	Bahamas	250250	Pass	..	primary
+I14882	I14882.AG	Bahamas	520630	Pass	..	primary
+I14883	I14883.AG	Bahamas	794319	Pass	2.5d:I13558:I14883	primary
+I14905	I14905.AG	Bahamas	3935	Questionable	..	assessment
+I14906	I14906.AG	Bahamas	5688	Pass	..	coverage
+I14920	I14920.AG	Bahamas	523052	Pass	..	primary
+I14921	I14921.AG	Bahamas	653013	Pass	..	primary
+I14922	I14922.AG	Bahamas	770630	Pass	..	alternate
+I14922	I14922.SG	Bahamas	956744	Pass	..	primary
+I14923	I14923.AG	Bahamas	517281	Pass	..	primary
+I14990	I14990.AG	Dominican Republic	824143	Pass	..	primary
+I14991	I14991.AG	Dominican Republic	808752	Pass	..	primary
+I14992	I14992.AG	Dominican Republic	908569	Pass	..	primary
+I14994	I14994.AG	Dominican Republic	804074	Pass	..	primary
+I15050	I15050.AG	Dominican Republic	811922	Pass	2.5d:I15050:I16540	primary
+I15051	I15051.AG	Dominican Republic	603137	Pass	2.5d:I15051:I15604,2.5d:I15051:I16540	primary
+I15081	I15081.AG	Dominican Republic	752041	Pass	..	primary
+I15082	I15082.AG	Dominican Republic	770142	Pass	2.5d:I15082:I16181	primary
+I15105	I15105.AG	Dominican Republic	803289	Pass	..	primary
+I15106	I15106.AG	Dominican Republic	783843	Pass	..	primary
+I15107	I15107.AG	Dominican Republic	851043	Pass	..	primary
+I15108	I15108.AG	Dominican Republic	822708	Pass	..	primary
+I15109	I15109.AG	Dominican Republic	810286	Pass	..	primary
+I15111	I15111.AG	Dominican Republic	849518	Pass	..	primary
+I15112	I15112.AG	Dominican Republic	810582	Pass	..	primary
+I15168	I15168.AG	USA	307327	Pass	..	primary
+I15170	I15170.AG	USA	731698	Pass	..	primary
+I15171	I15171.AG	USA	634365	Pass	..	primary
+I15172	I15172.AG	USA	145977	Pass	2.5d:I15172:I15173	primary
+I15173	I15173.AG	USA	680405	Pass	2.5d:I15172:I15173	primary
+I15174	I15174.AG	USA	658863	Pass	..	primary
+I15175	I15175.AG	USA	753782	Pass	..	primary
+I15176	I15176.AG	USA	503311	Pass	..	primary
+I15229	I15229.AG	Dominican Republic	10156	Pass	..	coverage
+I15330	I15330.AG	USA	516956	Pass	1.0d son1-son2-mother:I15330:I15331,2.5d:I15330:I15340	primary
+I15331	I15331.AG	USA	769273	Pass	1.0d son1-son2-mother:I15330:I15331,2.5d:I15331:I15340	primary
+I15332	I15332.AG	USA	396356	Pass	2.5d:I15332:I15340	primary
+I15333	I15333.AG	USA	606752	Pass	..	primary
+I15334	I15334.AG	USA	721293	Pass	..	primary
+I15335	I15335.AG	USA	420725	Pass	2.5d:I15335:I8089	primary
+I15336	I15336.AG	USA	500938	Pass	1.0d siblings:I15336:I15337	primary
+I15337	I15337.AG	USA	436063	Pass	1.0d siblings:I15336:I15337	primary
+I15338	I15338.AG	USA	41278	Pass	..	primary
+I15339	I15339.AG	USA	91019	Pass	1.0d:I15339:I8093,1.0d:I15339:I8092	primary
+I15340	I15340.AG	USA	613835	Questionable	2.5d:I15330:I15340,2.5d:I15331:I15340,2.5d:I15332:I15340	assessment
+I15341	I15341.AG	USA	125579	PROVISIONAL_PASS	..	primary
+I15342	I15342.AG	USA	307903	Pass	..	primary
+I15476	I15476.AG	USA	226688	Pass	..	primary
+I15477	I15477.AG	USA	406037	Pass	..	primary
+I15478	I15478.AG	USA	626948	Pass	..	primary
+I15479	I15479.AG	USA	168156	Pass	..	primary
+I15481	I15481.AG	USA	308929	Pass	..	primary
+I15587	I15587.AG	Dominican Republic	585360	Pass		primary
+I15590	I15590.AG	Dominican Republic	530239	Pass	1.0d siblings:I15590:I16687,2.5d:I15590:I15598,2.5d:I15590:I16520	primary
+I15591	I15591.AG	Dominican Republic	501680	Pass	..	primary
+I15592	I15592.AG	Dominican Republic	675147	Pass	..	primary
+I15593	I15593.AG	Dominican Republic	475668	Pass		primary
+I15594	I15594.AG	Dominican Republic	678986	Pass	2.5d:I15594:I16180	primary
+I15595	I15595.AG	Dominican Republic	614671	Pass	2.5d:I15595:I15596,2.5d:I15595:I15678	primary
+I15596	I15596.AG	Dominican Republic	583236	Pass	2.5d:I15596:I15678,2.5d:I15596:I15671,2.5d:I15595:I15596	primary
+I15597	I15597.AG	Dominican Republic	649822	Pass	2.5d:I15597:I15602,2.5d:I15597:I15601	primary
+I15598	I15598.AG	Dominican Republic	543498	Pass	2.5d:I15598:I16687,2.5d:I15590:I15598,2.5d:I15598:I16520	primary
+I15599	I15599.AG	Dominican Republic	357610	Pass	2.5d:I15599:I15964	primary
+I15600	I15600.AG	Dominican Republic	660114	Pass		primary
+I15601	I15601.AG	Dominican Republic	623021	Pass	2.5d:I15597:I15601,2.5d:I15601:I15602,2.5d:I15601:I17906	primary
+I15602	I15602.AG	Dominican Republic	645060	Pass	2.5d:I15597:I15602,2.5d:I15601:I15602	primary
+I15604	I15604.AG	Dominican Republic	747211	Pass	2.5d:I15051:I15604,2.5d:I15604:I15970	primary
+I15665	I15665.AG	Dominican Republic	453491	Pass		primary
+I15666	I15666.AG	Dominican Republic	608931	Pass		primary
+I15667	I15667.AG	Dominican Republic	755319	Pass	..	primary
+I15668	I15668.AG	Dominican Republic	678954	Pass	..	primary
+I15671	I15671.AG	Dominican Republic	234919	Pass	2.5d:I15596:I15671,2.5d:I15671:I15965,2.5d:I15671:I15977,2.5d:I15671:I15678	primary
+I15672	I15672.AG	Dominican Republic	762250	Pass	..	primary
+I15674	I15674.AG	Dominican Republic	714213	Pass	2.5d:I15674:I15973	primary
+I15675	I15675.AG	Dominican Republic	610026	Pass	2.5d:I15675:I15678	primary
+I15676	I15676.AG	Dominican Republic	727753	Pass	..	primary
+I15677	I15677.AG	Dominican Republic	704489	Pass		primary
+I15678	I15678.AG	Dominican Republic	645336	Pass	2.5d:I15595:I15678,2.5d:I15675:I15678,2.5d:I15671:I15678,2.5d:I15596:I15678	primary
+I15679	I15679.AG	Dominican Republic	570424	Pass		primary
+I15682	I15682.AG	Dominican Republic	824725	Pass	2.5d:I15682:I16556	primary
+I15962	I15962.AG	Dominican Republic	690914	Pass	..	primary
+I15963	I15963.AG	Dominican Republic	690761	Pass	..	primary
+I15964	I15964.AG	Dominican Republic	715426	Pass	2.5d:I15599:I15964,2.5d:I15964:I15977	primary
+I15965	I15965.AG	Dominican Republic	682604	Pass	2.5d:I15671:I15965,2.5d:I15965:I15977	primary
+I15966	I15966.AG	Dominican Republic	727008	Pass	..	primary
+I15968	I15968.AG	Dominican Republic	711757	Pass		primary
+I15969	I15969.AG	Dominican Republic	715508	Pass	..	primary
+I15970	I15970.AG	Dominican Republic	737905	Pass	2.5d:I15604:I15970	primary
+I15971	I15971.AG	Dominican Republic	723365	Pass	2.5d:I15971:I16173	primary
+I15972	I15972.AG	Dominican Republic	717690	Pass		primary
+I15973	I15973.AG	Dominican Republic	869860	Pass	2.5d:I15674:I15973	primary
+I15975	I15975.AG	Dominican Republic	706670	Pass	..	primary
+I15976	I15976.AG	Dominican Republic	662709	Pass	..	primary
+I15977	I15977.AG	Dominican Republic	729890	Pass	2.5d:I15977:I16556,2.5d:I15964:I15977,2.5d:I15671:I15977,2.5d:I15965:I15977	primary
+I15978	I15978.AG	Dominican Republic	735433	Pass	..	primary
+I16173	I16173.AG	Dominican Republic	579804	Pass	2.5d:I15971:I16173	primary
+I16174	I16174.AG	Dominican Republic	594408	Pass		primary
+I16175	I16175.AG	Dominican Republic	507032	Pass	2.5d:I16175:I16181	primary
+I16176	I16176.AG	Dominican Republic	598675	Pass	..	primary
+I16177	I16177.AG	Dominican Republic	14926	Pass	..	coverage
+I16178	I16178.AG	Dominican Republic	226199	Pass		primary
+I16180	I16180.AG	Dominican Republic	562898	Pass	2.5d:I15594:I16180	primary
+I16181	I16181.AG	Dominican Republic	306349	Pass	2.5d:I15082:I16181,2.5d:I16175:I16181	primary
+I16519	I16519.AG	Dominican Republic	682889	Pass	..	primary
+I16520	I16520.AG	Dominican Republic	781587	Pass	2.5d:I16520:I16687,2.5d:I15598:I16520,2.5d:I15590:I16520,2.5d:I16520:I16539	primary
+I16539	I16539.AG	Dominican Republic	723597	Pass	2.5d:I16520:I16539	primary
+I16540	I16540.AG	Dominican Republic	111729	Pass	2.5d:I15051:I16540,2.5d:I15050:I16540	primary
+I16556	I16556.AG	Dominican Republic	523738	Pass	2.5d:I15682:I16556,2.5d:I15977:I16556	primary
+I16687	I16687.AG	Dominican Republic	784464	Pass	1.0d siblings:I15590:I16687,2.5d:I15598:I16687,2.5d:I16520:I16687	primary
+I17025	I17025.AG	Argentina	566770	Pass	1.0d son-father:I12719:I17025	primary
+I17026	I17026.AG	Argentina	834598	Pass	..	primary
+I17027	I17027.AG	Argentina	321394	Pass	..	primary
+I17028	I17028.AG	Argentina	841887	Pass	..	primary
+I17029	I17029.AG	Argentina	630153	Pass	..	primary
+I17030	I17030.AG	Argentina	186769	Pass	..	primary
+I17031	I17031.AG	Argentina	397012	Pass	..	primary
+I17032	I17032.AG	Argentina	394267	Pass	..	primary
+I17033	I17033.AG	Argentina	22050	Pass	..	primary
+I17034	I17034.AG	Argentina	147360	Pass	..	primary
+I17035	I17035.AG	Argentina	15682	Pass	..	primary
+I17036	I17036.AG	Argentina	302283	Pass	..	primary
+I17037	I17037.AG	Argentina	684027	Pass	..	primary
+I17038	I17038.AG	Argentina	559369	Pass	..	primary
+I17039	I17039.AG	Argentina	702439	Pass	2.5d:I17039:I40460	primary
+I17041	I17041.AG	Argentina	796434	Pass	..	primary
+I17042	I17042.AG	Argentina	650353	Pass	..	primary
+I17043	I17043.AG	Argentina	845357	Pass	..	primary
+I17096	I17096.AG	Mexico	57528	Pass	..	primary
+I17108	I17108.AG	Mexico	6974	Questionable	1.0d:I17108:I17112,1.0d:I17108:I17109,2.5d:I17108:I8239	assessment
+I17109	I17109.AG	Mexico	123413	Pass	1.0d daughter-father:I17109:I8239,1.0d:I17108:I17109	primary
+I17112	I17112.AG	Mexico	82782	PROVISIONAL_CRITICAL	1.0d:I17108:I17112,2.5d:I17112:I8239	assessment
+I17112	I17112_d.AG	Mexico	6024	Pass	1.0d:I17108:I17112,2.5d:I17112:I8239	coverage
+I17113	I17113.AG	Mexico	139044	Pass	..	primary
+I17114	I17114.AG	Mexico	119150	Pass	..	primary
+I17125	I17125.AG	Mexico	161881	Pass	2.5d:I17125:I8236	primary
+I1742	I1742.AG	Peru	499185	Pass	..	primary
+I1743	I1743.AG	Peru	419120	Pass	..	primary
+I1744	I1744.AG	Peru	731768	Pass	..	primary
+I1748	I1748.AG	Argentina	28200	Pass	1.5d:I1748:I7090	primary
+I17497	I17497.AG	Chile	175391	Pass	2.5d:I14009:I17497	primary
+I1752	I1752.AG	Chile	786020	Pass	..	primary
+I1753	I1753.AG	Chile	805391	Pass	..	primary
+I1754	I1754.AG	Chile	842552	Pass	..	primary
+I17889	I17889.AG	Venezuela	678608	Pass	..	primary
+I17890	I17890.AG	Venezuela	702964	Pass	..	primary
+I17891	I17891.AG	Venezuela	658055	Pass	..	primary
+I17892	I17892.AG	Venezuela	656911	Pass	..	primary
+I17893	I17893.AG	Venezuela	664660	Pass	..	primary
+I17894	I17894.AG	Venezuela	663105	Pass	..	primary
+I17895	I17895.AG	Venezuela	667283	Pass	..	primary
+I17896	I17896.AG	Venezuela	661021	Pass	..	primary
+I17899	I17899.AG	Dominican Republic	633675	Pass	..	primary
+I17900	I17900.AG	Dominican Republic	677673	Pass	..	primary
+I17901	I17901.AG	Dominican Republic	699595	Pass	..	primary
+I17902	I17902.AG	Dominican Republic	647019	Pass	..	primary
+I17903	I17903.AG	Dominican Republic	655011	Pass	1.0d father-son(orderUnknown):I17903:I17906	primary
+I17905	I17905.AG	Dominican Republic	111216	Pass	..	primary
+I17906	I17906.AG	Dominican Republic	636178	Pass	1.0d father-son(orderUnknown):I17903:I17906,2.5d:I15601:I17906	primary
+I17907	I17907.AG	Dominican Republic	679687	Pass	..	primary
+I17908	I17908.AG	Dominican Republic	692303	Pass	..	primary
+I18134	I18134.AG	Dominican Republic	663681	Pass	..	primary
+I18300	I18300.AG	Dominican Republic	425657	Pass	..	primary
+I18301	I18301.AG	Dominican Republic	654731	Pass	..	primary
+I18437	I18437.AG	Dominican Republic	680539	Pass	..	primary
+I18477	I18477.AG	Dominican Republic	9599	Pass	..	coverage
+I1863	I1863.AG	Mexico	91525	Questionable	..	assessment
+I1864	I1864.AG	Mexico	501416	Pass	..	primary
+I1867	I1867.AG	Mexico	101871	Questionable	..	assessment
+I19167	I19167.AG	Belize	35537	Pass	..	primary
+I19169	I19169.AG	Belize	73148	Pass	1.0d:I19169:I19170	primary
+I19170	I19170.AG	Belize	71999	Pass	1.0d:I19169:I19170	primary
+I19221	I19221.AG	Argentina	531726	Pass	..	primary
+I19222	I19222.AG	Argentina	459818	Pass	..	primary
+I19223	I19223.AG.SG	Argentina	438622	Pass	..	primary
+I19224	I19224.AG	Argentina	507133	Pass	..	primary
+I19225	I19225.AG	Argentina	11813	Pass	..	coverage
+I19226	I19226.AG	Argentina	121558	Pass	..	primary
+I19229	I19229.AG	Argentina	18879	Pass	..	primary
+I19234	I19234.AG	Argentina	362626	Pass	..	primary
+I19240	I19240.AG	Argentina	4009	Questionable	..	assessment
+I19241	I19241.AG	Argentina	14677	Pass	..	coverage
+I19242	I19242.AG	Argentina	74499	Pass	..	primary
+I19244	I19244.AG	Argentina	9195	Questionable	..	assessment
+I19245	I19245.TW	Argentina	1103872	Pass	..	primary
+I19246	I19246.AG	Argentina	421637	Pass	..	primary
+I19248	I19248.AG	Argentina	28497	Pass	..	primary
+I19249	I19249.AG	Argentina	99967	Pass	..	primary
+I19252	I19252.AG	Argentina	4875	Questionable	..	assessment
+I19253	I19253.TW	Argentina	321955	Pass	..	primary
+I19254	I19254.TW	Argentina	52468	CRITICAL	..	assessment
+I19257	I19257.AG	Argentina	76961	Questionable	..	assessment
+I19258	I19258.AG	Argentina	365660	Pass	..	primary
+I19259	I19259.AG	Argentina	185781	Pass	..	primary
+I19260	I19260.AG	Argentina	635248	Pass	1.0d:I19260:I19261	primary
+I19261	I19261.TW	Argentina	819844	Pass	1.0d:I19260:I19261	primary
+I19263	I19263.AG	Argentina	426044	Pass	..	primary
+I19505	I19505.AG	Mexico	19609	Pass	..	primary
+I19942	I19942.AG	Belize	131869	Pass	..	primary
+I19944	I19944.AG	Belize	78815	PROVISIONAL_PASS	..	primary
+I19950	I19950.AG	Belize	638990	Pass	..	primary
+I20527	I20527.AG	Dominican Republic	536037	Pass	..	primary
+I21249	I21249.AG	USA	6696	Pass	..	coverage
+I21250	I21250.AG	USA	713159	Pass	3.0d:I21250:I21452	primary
+I21452	I21452.AG	USA	549351	Pass	3.0d:I21250:I21452	primary
+I22220	I22220.AG	Mexico	418655	Pass	..	primary
+I2230	I2230.AG	Argentina	827600	Pass	..	primary
+I2232	I2232.AG	Argentina	33148	Pass	..	primary
+I2233	I2233.AG	Peru	15587	Pass	..	primary
+I2236	I2236.AG	Peru	235910	Pass	..	primary
+I2237	I2237.AG	Peru	391896	Pass	..	primary
+I2238	I2238.AG	Peru	125230	Pass	..	primary
+I2241	I2241.AG	Peru	794540	Pass	..	primary
+I2242	I2242.AG	Peru	390819	Pass	..	primary
+I2243	I2243.AG	Peru	81333	Pass	..	primary
+I2244	I2244.AG	Peru	648184	Pass	..	primary
+I2250	I2250.AG	Peru	282767	Pass	2.5d:I2250:I2264	primary
+I2251	I2251.AG	Peru	695399	Pass	..	primary
+I2252	I2252.AG	Peru	393223	Pass	..	primary
+I2253	I2253.AG	Peru	11713	Pass	..	coverage
+I2261	I2261.AG	Peru	934074	Pass	..	alternate
+I2261	I2261.AG.BY	Peru	934090	Pass	..	primary
+I2262	I2262.AG	Peru	126141	Pass	..	primary
+I2263	I2263.AG	Peru	481198	Pass	..	primary
+I2264	I2264.AG	Peru	710934	Pass	2.5d:I2250:I2264	primary
+I2268	I2268.AG	Peru	21087	Pass	..	primary
+I23704	I23704.AG	Mexico	470462	Pass	..	primary
+I23705	I23705.AG	Mexico	381714	Pass	..	primary
+I23706	I23706.TW	Mexico	556804	Pass	..	primary
+I23707	I23707.AG	Mexico	676531	Pass	..	primary
+I23708	I23708.AG	Mexico	585500	Pass	2.5d:I23708:I23710	primary
+I23709	I23709.AG	Mexico	728421	Pass	2.5d:I23709:I23712	primary
+I23710	I23710.TW	Mexico	1078813	Pass	2.5d:I23708:I23710	primary
+I23711	I23711.AG	Mexico	552783	Pass	..	primary
+I23712	I23712.AG	Mexico	631786	Pass	2.5d:I23709:I23712	primary
+I23842	I23842.AG.TW	Argentina	891473	Questionable	..	assessment
+I23842	I23842_d.AG.TW	Argentina	184109	Pass	..	primary
+I24297	I24297.AG	USA	747262	Pass	1.0d mother-son:I24297:I24503,1.0d mother-son:I24297:I24499,2.5d:I24297:I24348	outside_americas
+I24298	I24298.AG	USA	835918	Pass	..	outside_americas
+I24299	I24299.AG	USA	870115	Pass		outside_americas
+I24339	I24339.AG	USA	791402	Pass	1.0d siblings:I24339:I24502,2.5d:I24339:I24346	outside_americas
+I24340	I24340.AG	USA	774907	Pass	..	outside_americas
+I24341	I24341.AG	USA	698778	Pass	..	outside_americas
+I24346	I24346.AG	USA	828526	Pass	2.5d:I24339:I24346,2.5d:I24346:I24502	outside_americas
+I24347	I24347.AG	USA	826953	Pass	..	outside_americas
+I24348	I24348.AG	USA	811888	Pass	2.5d:I24297:I24348,2.5d:I24348:I24503,2.5d:I24348:I24511	outside_americas
+I24496	I24496.AG	USA	833160	Pass	..	outside_americas
+I24497	I24497.AG	USA	824904	Pass	..	outside_americas
+I24498	I24498.AG	USA	786926	Pass	..	outside_americas
+I24499	I24499.AG	USA	840735	Pass	1.0d brothers:I24499:I24503,1.0d mother-son:I24297:I24499	outside_americas
+I24500	I24500.AG	USA	842859	Pass	2.5d:I24500:I24504,2.5d:I24500:I24507,2.5d:I24500:I24514	outside_americas
+I24501	I24501.AG	USA	798058	Pass	..	outside_americas
+I24502	I24502.AG	USA	872158	Pass	1.0d siblings:I24339:I24502,2.5d:I24346:I24502	outside_americas
+I24503	I24503.AG	USA	827655	Pass	1.0d mother-son:I24297:I24503,1.0d brothers:I24499:I24503,2.5d:I24348:I24503	outside_americas
+I24504	I24504.AG	USA	858175	Pass	2.5d:I24504:I24508,2.5d:I24500:I24504,2.5d:I24504:I24507,2.5d:I24504:I24514	outside_americas
+I24505	I24505.AG	USA	779907	Pass	..	outside_americas
+I24506	I24506.AG	USA	847805	Pass	..	outside_americas
+I24507	I24507.AG	USA	785880	Pass	2.5d:I24507:I24508,2.5d:I24507:I24607,2.5d:I24504:I24507,2.5d:I24500:I24507,2.5d:I24507:I24514	outside_americas
+I24508	I24508.AG	USA	855078	Pass	2.5d:I24504:I24508,2.5d:I24507:I24508,2.5d:I24508:I24514	outside_americas
+I24509	I24509.AG	USA	835529	Pass	..	outside_americas
+I24510	I24510.AG	USA	853393	Pass	..	outside_americas
+I24511	I24511.AG	USA	870643	Pass	2.5d:I24348:I24511	outside_americas
+I24512	I24512.AG	USA	834056	Pass	2.5d:I24512:I24608	outside_americas
+I24513	I24513.AG	USA	866642	Pass	..	outside_americas
+I24514	I24514.AG	USA	814516	CRITICAL	2.5d:I24504:I24514,2.5d:I24508:I24514,2.5d:I24500:I24514,2.5d:I24507:I24514	outside_americas
+I24515	I24515.AG	USA	809034	Pass	2.5d:I24515:I24608	outside_americas
+I24540	I24540.AG	Belize	333095	Pass	..	primary
+I24541	I24541.AG	Belize	2759	Questionable	..	assessment
+I24542	I24542.AG	Belize	622811	PROVISIONAL_PASS	..	primary
+I24569	I24569.AG	USA	843697	Pass	1.0d mother-son:I24569:I24593	outside_americas
+I24570	I24570.AG	USA	840388	Pass	..	outside_americas
+I24588	I24588.AG	USA	835749	Pass	..	outside_americas
+I24589	I24589.AG	USA	832472	Pass	..	outside_americas
+I24590	I24590.AG	USA	870646	Pass	..	outside_americas
+I24591	I24591.AG	USA	863979	Pass		outside_americas
+I24592	I24592.AG	USA	860695	Pass	..	outside_americas
+I24593	I24593.AG	USA	869398	Pass	1.0d mother-son:I24569:I24593	outside_americas
+I24597	I24597.AG	USA	815542	Pass	..	outside_americas
+I24598	I24598.AG	USA	873594	Pass	..	outside_americas
+I24603	I24603.AG	USA	864483	Pass	..	outside_americas
+I24604	I24604.AG	USA	795580	Pass		outside_americas
+I24605	I24605.AG	USA	785776	Pass	1.0d brothers:I24605:I24606	outside_americas
+I24606	I24606.AG	USA	818614	Pass	1.0d brothers:I24605:I24606	outside_americas
+I24607	I24607.AG	USA	795327	Pass	2.5d:I24507:I24607	outside_americas
+I24608	I24608.AG	USA	725764	Pass	2.5d:I24515:I24608,2.5d:I24512:I24608	outside_americas
+I24609	I24609.AG	USA	774907	Pass	..	outside_americas
+I2537	I2537.AG	Chile	530176	Pass	..	primary
+I2538	I2538.AG	Chile	172494	CRITICAL	..	assessment
+I2539	I2539.AG	Chile	67197	Pass	..	primary
+I2540	I2540.AG	Chile	437794	Pass	..	primary
+I2543	I2543.AG	Peru	11283	Pass	..	coverage
+I2544	I2544.AG	Peru	827746	Pass	..	primary
+I2545	I2545.AG	Peru	207749	Pass	..	primary
+I2549	I2549.AG	Peru	502664	Pass	..	primary
+I2550	I2550.AG	Peru	45283	Pass	..	primary
+I2551	I2551.AG	Peru	794402	Pass	..	primary
+I2557	I2557.AG	Peru	452042	Pass	..	primary
+I2558	I2558.AG	Peru	327403	Pass	..	primary
+I2560	I2560.AG	Peru	595962	Pass	..	primary
+I2563	I2563.AG	Peru	35425	Questionable	..	assessment
+I2703	I2703.AG	USA	787594	Pass		primary
+I2704	I2704.AG	USA	757571	Pass	..	primary
+I2705	I2705.AG	USA	717036	Pass		primary
+I2706	I2706.AG	USA	322002	Pass	..	primary
+I2707	I2707.AG	USA	819734	Pass		primary
+I2708	I2708.AG	USA	195774	Pass	..	primary
+I2709	I2709.AG	USA	345726	Pass	..	primary
+I2710	I2710.AG	USA	305125	Pass	2.5d:I2710:I2712,2.5d:I2710:I2711	primary
+I2711	I2711.AG	USA	555127	Pass	2.5d:I2711:I2712,2.5d:I2710:I2711	primary
+I2712	I2712.AG	USA	49008	Pass	2.5d:I2710:I2712,2.5d:I2711:I2712	primary
+I2713	I2713.AG	USA	12812	Pass	..	coverage
+I2715	I2715.AG	USA	170677	Pass	1.0d:I2715:I2717	primary
+I2716	I2716.AG	USA	230872	Pass		primary
+I2717	I2717.AG	USA	144796	Pass	1.0d:I2715:I2717	primary
+I2718	I2718.AG	USA	43417	Pass		primary
+I2719	I2719.AG	USA	101161	Pass		primary
+I30888	I30888.TW	Argentina	997491	Pass	..	primary
+I30889	I30889.TW	Argentina	1063526	Pass	..	primary
+I30890	I30890.TW	Argentina	827431	Pass	..	primary
+I30891	I30891.TW	Argentina	30587	Pass	..	primary
+I30892	I30892.TW	Argentina	39480	Pass	..	primary
+I30896	I30896.TW	Argentina	1044838	Pass	2.5d:I30896:I30898	primary
+I30897	I30897.TW	Argentina	41934	MERGE_PASS	..	primary
+I30898	I30898.TW	Argentina	852803	MERGE_PASS	2.5d:I30896:I30898	primary
+I30899	I30899.TW	Argentina	211601	PROVISIONAL_PASS	..	primary
+I3442	I3442.AG	Belize	984255	Questionable	..	assessment
+I3443	I3443.AG	Belize	458475	Pass	..	primary
+I34462	I34462.TW	Argentina	868935	Questionable	..	assessment
+I34463	I34463.TW	Argentina	1015205	Pass	..	primary
+I34464	I34464.TW	Argentina	986591	Pass	..	primary
+I34465	I34465.TW	Argentina	863785	Pass	..	primary
+I34466	I34466.TW	Argentina	575154	Pass	..	primary
+I34467	I34467.TW	Argentina	975478	Pass	..	primary
+I34468	I34468.TW	Argentina	102544	Pass	..	primary
+I34470	I34470.TW	Argentina	12239	Pass	..	coverage
+I34471	I34471.TW	Argentina	1072387	Pass	..	primary
+I34660	I34660.TW	Argentina	1076622	Pass	..	primary
+I34661	I34661.TW	Argentina	1067040	Pass	..	primary
+I34667	I34667.TW	Argentina	582302	Pass	..	primary
+I34668	I34668.TW	Argentina	151817	Questionable	..	assessment
+I34671	I34671.TW	Argentina	39662	Pass	..	primary
+I34672	I34672.TW	Argentina	200325	Pass	..	primary
+I34675	I34675.TW	Argentina	425888	Pass	..	primary
+I34676	I34676.TW	Argentina	706751	Pass	..	primary
+I34677	I34677.TW	Argentina	33106	Pass	..	primary
+I34678	I34678.TW	Argentina	710326	Pass	..	primary
+I34681	I34681.TW	Argentina	630736	Pass	..	primary
+I34684	I34684.TW	Argentina	504751	Questionable	..	assessment
+I34685	I34685.TW	Argentina	48309	Pass	..	primary
+I34686	I34686.TW	Argentina	104807	Pass	..	primary
+I34688	I34688.TW	Argentina	1101661	Pass	..	primary
+I34689	I34689.TW	Argentina	243554	Pass	..	primary
+I34691	I34691.TW	Argentina	409754	Pass	..	primary
+I34694	I34694.TW	Argentina	496799	Pass	..	primary
+I34833	I34833.TW	Argentina	480354	Pass	..	primary
+I34834	I34834.TW	Argentina	82467	Pass	..	primary
+I34835	I34835.TW	Argentina	1142142	Pass	..	primary
+I34837	I34837.TW	Argentina	166788	Pass	..	primary
+I34839	I34839.TW	Argentina	100688	PROVISIONAL_PASS	..	primary
+I34842	I34842.TW	Argentina	25691	PROVISIONAL_PASS	..	primary
+I34939	I34939.TW	Argentina	12124	Questionable	..	assessment
+I34940	I34940.TW	Argentina	196986	Pass	..	primary
+I34941	I34941.TW	Argentina	36983	Pass	..	primary
+I34943	I34943.TW	Argentina	93922	Pass	..	primary
+I34944	I34944.TW	Argentina	4144	Questionable	..	assessment
+I34945	I34945.TW	Argentina	7660	Pass	..	coverage
+I34946	I34946.TW	Argentina	790857	Pass	..	primary
+I34947	I34947.TW	Argentina	104237	Pass	..	primary
+I34948	I34948.TW	Argentina	29500	Pass	..	primary
+I34949	I34949.TW	Argentina	15868	Pass	..	primary
+I35514	I35514.TW	Argentina	287813	PROVISIONAL_PASS	..	primary
+I35517	I35517.TW	Argentina	34044	Pass	..	primary
+I35522	I35522.TW	Argentina	409830	Pass	..	primary
+I35526	I35526.TW	Argentina	113390	Pass	..	primary
+I35527	I35527.TW	Argentina	512118	Pass	1.0d:I35527:I35528	primary
+I35528	I35528.TW	Argentina	764891	Pass	1.0d:I35527:I35528	primary
+I35531	I35531.TW	Argentina	1115587	Pass	..	primary
+I3562	I3562.AG	USA	14556	Pass	..	coverage
+I3563	I3563.AG	USA	26535	Pass	..	primary
+I3564	I3564.AG	USA	809736	Pass	..	primary
+I3565	I3565.AG	USA	805462	Pass	..	primary
+I36281	I36281.TW	Argentina	231331	Pass	..	primary
+I36284	I36284.TW	Argentina	450418	Pass	..	primary
+I36288	I36288.TW	Argentina	246290	Pass	..	primary
+I39328	I39328.TW	Argentina	133838	PROVISIONAL_PASS	..	primary
+I39331	I39331.TW	Argentina	438418	PROVISIONAL_PASS	..	primary
+I39333	I39333.TW	Argentina	661602	PROVISIONAL_PASS	..	primary
+I40451	I40451.TW	Argentina	1010517	Pass	..	primary
+I40452	I40452.TW	Argentina	1056565	Pass	..	primary
+I40453	I40453.TW	Argentina	1126705	Pass	..	primary
+I40454	I40454.TW	Argentina	1027819	Pass	..	primary
+I40455	I40455.TW	Argentina	1080796	PROVISIONAL_PASS	..	primary
+I40456	I40456.TW	Argentina	396019	PROVISIONAL_PASS	..	primary
+I40457	I40457.TW	Argentina	1068064	PROVISIONAL_PASS	..	primary
+I40458	I40458.TW	Argentina	1114432	Pass	..	primary
+I40460	I40460.TW	Argentina	801736	Pass	2.5d:I17039:I40460	primary
+I40461	I40461.TW	Argentina	157697	PROVISIONAL_PASS	..	primary
+I40463	I40463.TW	Argentina	910648	PROVISIONAL_PASS	..	primary
+I42078	I42078.TW	Argentina	1089940	Pass	..	primary
+I42079	I42079.TW	Argentina	1111657	Pass	..	primary
+I42080	I42080.TW	Argentina	352612	Pass	..	primary
+I42319	I42319.TW	Argentina	1066526	Pass	..	primary
+I42320	I42320.TW	Argentina	1123882	Pass	..	primary
+I42327	I42327.TW	Argentina	160459	PROVISIONAL_PASS	..	primary
+I42331	I42331.TW	Argentina	41100	PROVISIONAL_PASS	..	primary
+I42332	I42332.TW	Argentina	18488	PROVISIONAL_PASS	..	primary
+I42333	I42333.TW	Argentina	8842	PROVISIONAL_PASS	..	coverage
+I42336	I42336.TW	Argentina	26954	PROVISIONAL_PASS	..	primary
+I42407	I42407.TW	Argentina	512487	PROVISIONAL_PASS	..	primary
+I42408	I42408.TW	Argentina	6586	PROVISIONAL_PASS	..	coverage
+I42409	I42409.TW	Argentina	17042	PROVISIONAL_PASS	..	primary
+I5319	I5319.AG	USA	997159	Pass	1.0d father-son(orderUnknown):I5319:I5320,2.5d:I5319:I5321	alternate
+I5319	I5319.DG	USA	1141800	Pass	1.0d father-son(orderUnknown):I5319:I5320,2.5d:I5319:I5321	alternate
+I5319	I5319.SG	USA	1149033	Pass	1.0d father-son(orderUnknown):I5319:I5320,2.5d:I5319:I5321	primary
+I5320	I5320.AG	USA	1003285	Pass	1.0d father-son(orderUnknown):I5319:I5320,2.5d:I5320:I5321	primary
+I5321	I5321.AG	USA	1020106	Pass	2.5d:I5319:I5321,2.5d:I5320:I5321	primary
+I5454	I5454.AG	Belize	647441	Pass	..	primary
+I5455	I5455.AG	Belize	755105	Pass	..	primary
+I5456	I5456.AG	Belize	478056	Pass	2.5d:I5456:I5457	primary
+I5457	I5457.AG	Belize	301437	Pass	2.5d:I5456:I5457	primary
+I6235	I6235.AG	Belize	771733	Pass	2.5d:I6235:I6236	primary
+I6236	I6236.AG	Belize	839995	Pass	2.5d:I6235:I6236	primary
+I7086	I7086.AG	Argentina	115855	Pass		primary
+I7090	I7090.AG	Argentina	223230	Questionable	1.5d:I1748:I7090	assessment
+I7543	I7543.AG	Belize	112728	Pass	..	primary
+I7544	I7544.AG	Belize	695222	Pass	..	primary
+I7556	I7556.AG	Belize	8319	Pass	..	coverage
+I7965	I7965.AG	Dominican Republic	905742	Pass	..	primary
+I7966	I7966.AG	Dominican Republic	863745	Pass	..	primary
+I7967	I7967.AG	Dominican Republic	904768	Pass	..	primary
+I7968	I7968.AG	Dominican Republic	891073	Pass	..	primary
+I7969	I7969.AG	Dominican Republic	852898	Pass	..	primary
+I7970	I7970.AG	Dominican Republic	893379	Pass	..	primary
+I7971	I7971.AG	Dominican Republic	886460	Pass	..	primary
+I7972	I7972.AG	Dominican Republic	104867	Pass	2.5d:I7972:I7974,2.5d:I7972:I7976	primary
+I7973	I7973.AG	Dominican Republic	869868	Pass	1.5d:I7973:I7976	primary
+I7974	I7974.AG	Dominican Republic	890481	Pass	2.5d:I7972:I7974	primary
+I7976	I7976.AG	Dominican Republic	798860	Pass	1.5d:I7973:I7976,2.5d:I7972:I7976	primary
+I7977	I7977.AG	Dominican Republic	97018	Pass	..	primary
+I7980	I7980.AG	Dominican Republic	18364	Pass	..	primary
+I8041	I8041.AG	Belize	70172	Pass	..	primary
+I8085	I8085.AG	USA	517028	Pass	1.0d siblings:I8085:I8097,2.5d:I8085:I8096	primary
+I8086	I8086.AG	USA	512771	Pass	..	primary
+I8087	I8087.AG	USA	568511	Pass	..	primary
+I8088	I8088.AG	USA	531387	Pass	..	primary
+I8089	I8089.AG	USA	515567	Pass	2.5d:I15335:I8089,2.5d:I8089:I8090	primary
+I8090	I8090.AG	USA	379924	PROVISIONAL_QUESTIONABLE	2.5d:I8089:I8090	assessment
+I8090	I8090_d.AG	USA	13765	Pass	2.5d:I8089:I8090	coverage
+I8091	I8091.AG	USA	383669	Pass	..	primary
+I8092	I8092.AG	USA	638364	Pass	1.0d siblings:I8092:I8093,1.0d:I15339:I8092	primary
+I8093	I8093.AG	USA	519337	Pass	1.0d siblings:I8092:I8093,1.0d:I15339:I8093	alternate
+I8093	I8093.AG.TW	USA	584748	Pass	1.0d siblings:I8092:I8093,1.0d:I15339:I8093	primary
+I8093	I8093.TW	USA	134067	Pass	1.0d siblings:I8092:I8093,1.0d:I15339:I8093	alternate
+I8094	I8094.AG	USA	693556	Pass	..	primary
+I8095	I8095.AG	USA	770276	Pass	..	primary
+I8096	I8096.AG	USA	738631	Pass	1.0d son-mother:I8096:I8097,2.5d:I8085:I8096	primary
+I8097	I8097.AG	USA	797799	Pass	1.0d son-mother:I8096:I8097,1.0d siblings:I8085:I8097	primary
+I8113	I8113.AG	Dominican Republic	4266	Questionable	..	assessment
+I8118	I8118.AG	Dominican Republic	898194	Pass	..	primary
+I8121	I8121.AG	Dominican Republic	358180	Pass	..	primary
+I8122	I8122.AG	Dominican Republic	197873	Pass	..	primary
+I8235	I8235.AG	Mexico	931191	Pass	..	primary
+I8236	I8236.AG	Mexico	986973	Pass	2.5d:I17125:I8236	primary
+I8237	I8237.AG	Mexico	982811	Pass	..	primary
+I8238	I8238.AG	Mexico	919626	Pass	..	primary
+I8239	I8239.AG	Mexico	817011	Pass	1.0d daughter-father:I17109:I8239,2.5d:I8239:I8241,2.5d:I17112:I8239,2.5d:I17108:I8239	primary
+I8240	I8240.AG	Mexico	899323	Pass	..	primary
+I8241	I8241.AG	Mexico	679751	CRITICAL	2.5d:I8239:I8241	assessment
+I8242	I8242.AG	Mexico	108415	Questionable	..	assessment
+I8243	I8243.AG	Mexico	221853	Questionable	..	assessment
+I8348	I8348.AG	Argentina	189221	Pass	..	primary
+I8349	I8349.AG	Argentina	400430	Pass	..	primary
+I8350	I8350.AG	Argentina	62662	Pass	..	primary
+I8351	I8351.AG	Argentina	627315	Pass	..	primary
+I8363	I8363.AG	Mexico	914217	Pass	..	primary
+I8547	I8547.AG	Dominican Republic	856805	Questionable	..	assessment
+I8548	I8548.AG	Dominican Republic	788889	Pass	..	primary
+I8549	I8549.AG	Dominican Republic	778239	Pass		primary
+I8550	I8550.AG	Dominican Republic	834440	Questionable	..	assessment
+I8555	I8555.AG	Mexico	778785	Pass	..	primary
+I8556	I8556.AG	Mexico	41157	Pass	..	primary
+I8557	I8557.AG	Mexico	675685	Pass	..	primary
+I8558	I8558.AG	Mexico	839169	Pass	..	primary
+I8559	I8559.AG	Mexico	794747	Pass	..	primary
+I8575	I8575.AG	Chile	518994	Pass	..	primary
+I8576	I8576.AG	Chile	688439	Pass	..	primary
+I8578	I8578.AG	USA	689047	Questionable	..	assessment
+I9054	I9054.AG	Brazil	790765	PROVISIONAL_PASS		primary
+I9054	I9054_alt.AG	Brazil	281010	PROVISIONAL_PASS	..	alternate
+I9055	I9055.AG	Brazil	51466	PROVISIONAL_PASS	..	primary
+I9056	I9056.AG	Brazil	88360	PROVISIONAL_PASS	..	primary
+I9057	I9057.AG	Brazil	21857	PROVISIONAL_PASS	..	primary
+I9058	I9058.AG	Brazil	100945	Pass	..	primary
+IL2	IL2.SG	Peru	1140794	Pass	..	primary
+IL3	IL3.SG	Peru	1133953	Pass	..	primary
+IL4	IL4.SG	Peru	809382	Questionable	..	assessment
+IL5	IL5.SG	Peru	1012913	Pass	..	primary
+IL7	IL7.SG	Peru	1138284	Pass	..	primary
+IO2	IO2.AG	Bolivia	600733	Pass	..	primary
+IPK12	IPK12.SG	Chile	1147789	Pass	..	primary
+IPK13	IPK13.SG	Chile	1109676	Pass	..	primary
+IPY08	IPY08.SG	Chile	1003046	Pass	..	primary
+IPY10	IPY10.SG	Chile	1148967	Pass	..	primary
+Inuk	Inuk.SG	Greenland	1087511	Pass	..	primary
+JBT001	JBT001.AG	Brazil	326529	PROVISIONAL_CRITICAL	1.0d:JBT001:JBT011,2.0d:JBT001:JBT022	assessment
+JBT009	JBT009.AG	Brazil	898722	Pass	2.0d:JBT009:JBT026,2.0d:JBT009:JBT018	primary
+JBT010	JBT010.AG	Brazil	544095	Pass	2.0d:JBT010:JBT023	primary
+JBT011	JBT011.AG	Brazil	295048	Pass	1.0d:JBT001:JBT011,1.0d:JBT011:JBT022	primary
+JBT012	JBT012.AG	Brazil	636119	Pass	2.0d:JBT012:JBT018	primary
+JBT013	JBT013.AG	Brazil	602910	Pass	..	primary
+JBT018	JBT018.AG	Brazil	763345	Pass	2.0d:JBT012:JBT018,2.0d:JBT009:JBT018	primary
+JBT019	JBT019.AG	Brazil	453876	Pass	..	primary
+JBT020	JBT020.AG	Brazil	248614	Pass		primary
+JBT021	JBT021.AG	Brazil	589562	Pass	..	primary
+JBT022	JBT022.AG	Brazil	713142	Pass	1.0d:JBT011:JBT022,2.0d:JBT001:JBT022	primary
+JBT023	JBT023.AG	Brazil	680596	Pass	2.0d:JBT010:JBT023	primary
+JBT025	JBT025.AG	Brazil	661196	Pass	..	primary
+JBT026	JBT026.AG	Brazil	674009	Pass	2.0d:JBT009:JBT026	primary
+K1	K1.SG	Peru	255104	Pass	..	primary
+LAR001	LAR001.AG	Brazil	443324	Pass	..	primary
+LAR002	LAR002.AG	Brazil	337120	Pass	..	primary
+LAV001	LAV001.AG	Saint Lucia	744194	Pass	..	primary
+LAV002	LAV002.AG	Saint Lucia	962584	Pass	..	primary
+LAV003	LAV003.AG	Saint Lucia	850818	Pass	..	primary
+LAV004	LAV004.AG	Saint Lucia	673763	Pass	..	primary
+LAV005	LAV005.AG	Saint Lucia	723182	Pass	..	primary
+LAV006	LAV006.AG	Saint Lucia	702615	Pass	..	primary
+LAV007	LAV007.AG	Saint Lucia	474045	Pass	..	primary
+LAV008	LAV008.AG	Saint Lucia	185830	Pass	..	primary
+LAV009	LAV009.AG	Saint Lucia	41091	Questionable	..	assessment
+LAV010	LAV010.AG	Saint Lucia	540060	Pass	..	primary
+LAV011	LAV011.AG	Saint Lucia	123484	Questionable	..	assessment
+LAV012	LAV012.AG	Saint Lucia	48164	Questionable	..	assessment
+LDC020	LDC020.AG	Peru	878646	Pass	..	primary
+LOI001	LOI001.AG	Puerto Rico	130151	Questionable	..	assessment
+LU-01	LU-01.SG	Canada	5020	Pass	..	coverage
+LU-02	LU-02.SG	Canada	6183	Pass	..	coverage
+LU-03	LU-03.SG	Canada	11479	Pass	..	coverage
+LU-05	LU-05.SG	Canada	4624	Questionable	..	assessment
+LU-06	LU-06.SG	Canada	27436	Pass	..	primary
+Lapa01	Lapa01.AG	Brazil	451345	Pass	1.0d:Lapa01:Lapa25	primary
+Lapa05	Lapa05.AG	Brazil	174828	Questionable	..	assessment
+Lapa14	Lapa14.AG	Brazil	508428	Questionable	..	assessment
+Lapa15	Lapa15.AG	Brazil	644521	Pass	..	primary
+Lapa22	Lapa22.AG	Brazil	483406	Pass	..	primary
+Lapa24	Lapa24.AG	Brazil	726651	Pass	..	primary
+Lapa25	Lapa25.AG	Brazil	735963	Pass	1.0d:Lapa01:Lapa25	alternate
+Lapa25	Lapa25.SG	Brazil	948131	Pass	1.0d:Lapa01:Lapa25	primary
+LateDorset-XIV-H_126	LateDorset-XIV-H_126.SG	Canada	322027	Pass	..	primary
+Lovelock1	Lovelock1.SG	USA	946528	Pass	..	primary
+Lovelock2	Lovelock2.SG	USA	1150011	Pass	..	primary
+Lovelock3	Lovelock3.SG	USA	1150103	Pass	..	primary
+Lovelock4	Lovelock4.SG	USA	549870	Pass	..	primary
+MA572	MA572.SG	Argentina	10342	Pass	..	coverage
+MA575	MA575.SG	Argentina	3549	Questionable	..	assessment
+MA577	MA577.SG	Argentina	925855	Questionable	..	assessment
+MARC1491	MARC1491.SG	Canada	48730	Pass	..	primary
+MARC1492	MARC1492.SG	Canada	139401	Pass	..	primary
+MARC481	MARC481.SG	Canada	40327	Pass	..	primary
+MIS3	MIS3.AG	Bolivia	816164	Pass	..	primary
+MIS5	MIS5.AG	Bolivia	482701	Pass	..	primary
+MIS7	MIS7.AG	Bolivia	717638	Pass		primary
+MOM6	MOM6.SG	Mexico	13316	Pass	..	coverage
+MOS001	MOS001.AG	Brazil	299708	Pass	..	primary
+MTO001	MTO001.AG	Cuba	551088	Questionable	..	assessment
+MUIS001	MUIS001.AG	Colombia	831200	Pass	..	primary
+MX-01	MX-01.SG	Mexico	149832	Pass	..	primary
+NC	NC.SG	USA	606675	Pass	..	primary
+PAI001	PAI001.AG	Brazil	363195	Pass	..	primary
+PAPV_114	PAPV_114.SG	Panama	128145	Pass	..	primary
+PAPV_117	PAPV_117.SG	Panama	236585	Pass	..	primary
+PAPV_118	PAPV_118.SG	Panama	141987	Pass	..	primary
+PAPV_137	PAPV_137.SG	Panama	8326	Pass	..	coverage
+PAPV_146	PAPV_146.SG	Panama	338499	Pass	..	primary
+PAPV_167	PAPV_167.SG	Panama	74657	Pass	..	primary
+PAPV_172	PAPV_172.SG	Panama	114395	Questionable	..	assessment
+PAPV_173	PAPV_173.SG	Panama	462658	Pass	..	primary
+PAPV_174	PAPV_174.SG	Panama	166304	Pass	..	primary
+PAPV_175	PAPV_175.SG	Panama	95443	Pass	..	primary
+PAPV_26	PAPV_26.SG	Panama	5978	CRITICAL	..	assessment
+PAPV_27	PAPV_27.SG	Panama	16664	Pass	..	primary
+PAPV_52	PAPV_52.SG	Panama	1798	CRITICAL	..	assessment
+PAPV_53	PAPV_53.SG	Panama	1996	CRITICAL	..	assessment
+PAPV_61	PAPV_61.SG	Panama	1724	CRITICAL	..	assessment
+PAPV_93	PAPV_93.SG	Panama	11930	Pass	..	coverage
+PC537	PC537.SG	Bahamas	1149791	Pass	..	primary
+PCA001	PCA001.AG	Puerto Rico	91137	Questionable	..	assessment
+PCA002	PCA002.AG	Puerto Rico	498525	Questionable	..	assessment
+PCA006	PCA006.AG	Puerto Rico	170152	Pass	..	primary
+PCA009	PCA009.AG	Puerto Rico	235372	CRITICAL	..	assessment
+PCA010	PCA010.AG	Puerto Rico	13928	Questionable	..	assessment
+PCV001	PCV001.AG	Bahamas	336740	Questionable	..	assessment
+PCV002	PCV002.AG	Bahamas	841169	Pass	..	primary
+PCV003	PCV003.AG	Bahamas	370532	Pass	..	primary
+PCV004	PCV004.AG	Bahamas	153093	Pass	..	primary
+PDI003	PDI003.AG	Puerto Rico	178797	CRITICAL	..	assessment
+PDI006	PDI006.AG	Puerto Rico	185314	Questionable	..	assessment
+PDI008	PDI008.AG	Puerto Rico	741490	Questionable	..	assessment
+PDI008	PDI008.WGC	Puerto Rico	119861	Pass	..	primary
+PDI009	PDI009.AG	Puerto Rico	101421	Pass	..	primary
+PDI010	PDI010.AG	Puerto Rico	754953	Pass	..	primary
+PDI011	PDI011.AG	Puerto Rico	713743	Pass	..	primary
+PDI012013	PDI012013.AG	Puerto Rico	874383	Pass	..	primary
+PDM001	PDM001.AG	Cuba	367056	Questionable	..	assessment
+PDM002	PDM002.AG	Cuba	280553	Questionable	..	assessment
+PDM003	PDM003.AG	Cuba	101251	Pass	..	primary
+PDM004	PDM004.AG	Cuba	733936	Pass	..	primary
+PDM006	PDM006.AG	Cuba	422285	Questionable	..	assessment
+PDM008	PDM008.AG	Cuba	337880	Pass	..	primary
+PDM009	PDM009.AG	Cuba	334621	Pass	..	primary
+PDM010	PDM010.AG	Cuba	481500	Questionable	..	assessment
+PI-51	PI-51.WGC	Puerto Rico	124299	Pass	..	primary
+PLM001	PLM001.AG	Brazil	378801	Pass	..	primary
+PREC001	PREC001.AG	Colombia	296232	Pass	..	primary
+PREC002	PREC002.AG	Colombia	425134	Pass	2.5d:PREC002:PREC005	primary
+PREC003	PREC003.AG	Colombia	230972	Pass	..	primary
+PREC004	PREC004.AG	Colombia	383231	Pass	..	primary
+PREC005	PREC005.AG	Colombia	475041	Pass	2.5d:PREC002:PREC005,2.5d:PREC005:PREC007	primary
+PREC006	PREC006.AG	Colombia	179675	Pass	..	primary
+PREC007	PREC007.AG	Colombia	386915	Pass	2.5d:PREC005:PREC007	primary
+PS-02	PS-02.SG	USA	63472	Pass	..	primary
+PS-03	PS-03.SG	USA	168373	Pass	..	primary
+PS-04	PS-04.SG	USA	4161	Questionable	..	assessment
+PS-06	PS-06.SG	USA	945726	Pass	..	primary
+PS-07	PS-07.SG	USA	381912	Pass	..	primary
+PS-09	PS-09.SG	USA	65377	Pass	..	primary
+PS-17	PS-17.SG	USA	70465	Pass	..	primary
+PS-18	PS-18.SG	USA	140202	Pass	..	primary
+PS-23	PS-23.SG	USA	35546	Pass	..	primary
+PS-26	PS-26.SG	USA	97421	Pass	..	primary
+PS-34	PS-34.SG	USA	115904	Pass	..	primary
+RBC1	RBC1.AG	USA	108976	PROVISIONAL_PASS	..	outside_americas
+RBC2	RBC2.AG	USA	231513	PROVISIONAL_PASS	..	outside_americas
+SA5832	SA5832.SG	Chile	888573	Pass	..	primary
+SAM014	SAM014.AG	Brazil	234964	Pass	..	primary
+SC-01	SC-01.SG	USA	316364	Pass	..	primary
+SC-02	SC-02.SG	USA	9101	Pass	..	coverage
+SC-03	SC-03.SG	USA	92192	Pass	..	primary
+SC-04	SC-04.SG	USA	314788	Pass	..	primary
+SC-05	SC-05.SG	USA	1138493	Pass	..	primary
+SC-06	SC-06.SG	USA	272332	Pass	..	primary
+SC-07	SC-07.SG	USA	284385	Pass	..	primary
+SJN001	SJN001.SG.AG	Mexico	786894	Pass	..	primary
+SJN002	SJN002.SG.AG	Mexico	729451	Pass	..	primary
+SJN003	SJN003.SG.AG	Mexico	845737	Pass	..	primary
+SM-01	SM-01.SG	USA	166907	Pass		primary
+SM-02	SM-02.SG	USA	1083198	Pass	..	primary
+SMP5	SMP5.SG	Peru	27582	CRITICAL	..	assessment
+SN-01	SN-01.SG	USA	236512	PROVISIONAL_CRITICAL		assessment
+SN-03	SN-03.SG	USA	384213	Pass	..	primary
+SN-04	SN-04.SG	USA	65796	Pass	..	primary
+SN-10	SN-10.SG	USA	412223	Pass	..	primary
+SN-11	SN-11.SG	USA	1060585	Pass	..	primary
+SN-12	SN-12.SG	USA	45085	Pass	..	primary
+SN-13	SN-13.SG	USA	668413	Pass	..	primary
+SN-15	SN-15.SG	USA	306129	Pass	..	primary
+SN-16	SN-16.SG	USA	198827	Pass	..	primary
+SN-17	SN-17.SG	USA	555837	Pass	1.0d:SN-17:SN-58	primary
+SN-20	SN-20.SG	USA	92247	Pass	..	primary
+SN-25	SN-25.SG	USA	97648	Pass	..	primary
+SN-31	SN-31.SG	USA	18533	Pass	..	primary
+SN-32	SN-32.SG	USA	166343	Pass	..	primary
+SN-37	SN-37.SG	USA	110566	Pass	..	primary
+SN-38	SN-38.SG	USA	126614	Pass	..	primary
+SN-39	SN-39.SG	USA	267264	Pass	..	primary
+SN-41	SN-41.SG	USA	12853	Pass	..	coverage
+SN-43	SN-43.SG	USA	28044	Pass	..	primary
+SN-44	SN-44.SG	USA	1135199	Pass	..	primary
+SN-45	SN-45.SG	USA	9207	Pass	..	coverage
+SN-48	SN-48.SG	USA	340661	Pass	..	primary
+SN-50	SN-50.SG	USA	594141	Pass	1.0d:SN-50:SN-51	primary
+SN-51	SN-51.SG	USA	286329	Pass	1.0d:SN-50:SN-51	primary
+SN-52	SN-52.SG	USA	309871	Pass	..	primary
+SN-53	SN-53.SG	USA	414583	Pass	..	primary
+SN-54	SN-54.SG	USA	285968	Pass	..	primary
+SN-55	SN-55.SG	USA	20114	Pass	..	primary
+SN-56	SN-56.SG	USA	18283	Pass	..	primary
+SN-57	SN-57.SG	USA	29510	Pass	..	primary
+SN-58	SN-58.SG	USA	113417	Pass	1.0d:SN-17:SN-58	primary
+SN-59	SN-59.SG	USA	113890	Pass	..	primary
+SN-60	SN-60.SG	USA	15743	CRITICAL	..	assessment
+STM1	STM1.SG	Sint Maarten	242463	Pass	..	primary
+STM2	STM2.SG	Sint Maarten	50995	Pass	..	primary
+STM3	STM3.SG	Sint Maarten	406681	Pass	..	primary
+ShukaKaa	ShukaKaa.SG	USA	26505	CRITICAL	..	assessment
+Sumidouro4	Sumidouro4.SG	Brazil	644391	Questionable	..	assessment
+Sumidouro4	Sumidouro4_d.SG	Brazil	202135	Pass	..	primary
+Sumidouro5	Sumidouro5.SG	Brazil	1149384	Questionable	..	assessment
+Sumidouro5	Sumidouro5_d.SG	Brazil	1063812	Pass	..	primary
+Sumidouro6	Sumidouro6.SG	Brazil	993578	Questionable	..	assessment
+Sumidouro6	Sumidouro6_d.SG	Brazil	449210	Pass	..	primary
+Sumidouro7	Sumidouro7.SG	Brazil	373358	Pass	..	primary
+Sumidouro8	Sumidouro8.SG	Brazil	172271	Pass	..	primary
+TDA002	TDA002.AG	Brazil	259172	Pass	..	primary
+TIB001	TIB001.AG	Puerto Rico	119406	Questionable	..	assessment
+TIB002	TIB002.AG	Puerto Rico	297164	Questionable	..	assessment
+TW004	TW004.SG	Bolivia	437265	Pass	..	primary
+TW008	TW008.SG	Bolivia	232779	Pass	..	primary
+TW013	TW013.SG	Bolivia	931098	Pass	..	primary
+TW020	TW020.SG	Bolivia	231532	Pass	..	primary
+TW027	TW027.SG	Bolivia	205299	Pass	..	primary
+TW028	TW028.SG	Bolivia	685612	Pass	..	primary
+TW033	TW033.SG	Bolivia	227996	Pass	..	primary
+TW056	TW056.SG	Bolivia	696184	Pass	..	primary
+TW059	TW059.SG	Bolivia	279678	Pass	..	primary
+TW060	TW060.SG	Bolivia	230649	Pass	..	primary
+TW061	TW061.SG	Bolivia	73861	Pass	..	primary
+TW063	TW063.SG	Bolivia	551250	Pass	..	primary
+TW097	TW097.SG	Bolivia	184463	Pass	..	primary
+TrailCreek	TrailCreek.SG	USA	447668	Pass	..	primary
+UC12_12	UC12_12.SG	Peru	840545	Pass	..	primary
+UC12_12	UC12_12_alt.SG	Peru	833945	PROVISIONAL_QUESTIONABLE	..	assessment
+UC12_20	UC12_20.SG	Peru	986811	Pass	..	primary
+UC12_20	UC12_20_alt.SG	Peru	979969	PROVISIONAL_QUESTIONABLE	..	assessment
+UC12_24	UC12_24.SG	Peru	832101	Pass	..	primary
+UC12_25	UC12_25.SG	Peru	1007673	PROVISIONAL_QUESTIONABLE	..	assessment
+UC12_25	UC12_25_alt.SG	Peru	985986	Pass	..	primary
+UC8_8168	UC8_8168.SG	Peru	675756	Pass	..	primary
+UC8_8168	UC8_8168_alt.SG	Peru	669112	PROVISIONAL_PASS	..	alternate
+UC8_8173	UC8_8173.SG	Peru	989011	Pass	..	primary
+UC8_8173	UC8_8173_alt.SG	Peru	880243	PROVISIONAL_PASS	..	alternate
+US-14	US-14.SG	USA	300449	Pass	..	primary
+USR1	USR1.SG	USA	1150068	Pass	..	primary
+USR2	USR2.SG	USA	152101	Pass	..	primary
+VK1	VK1.SG	Greenland	1115109	Pass	1.0d:VK1:VK9	primary
+VK11	VK11.SG	Greenland	95790	Pass	1.0d:VK11:VK9,1.0d:VK1:VK11	primary
+VK179	VK179.SG	Greenland	1005472	Pass	..	primary
+VK180	VK180.SG	Greenland	10369	Pass	..	coverage
+VK182	VK182.SG	Greenland	12446	Pass	..	coverage
+VK183	VK183.SG	Greenland	508697	Pass	3.0d:VK183:VK187	primary
+VK184	VK184.SG	Greenland	855743	Pass	..	primary
+VK185	VK185.SG	Greenland	3148	Questionable	..	assessment
+VK186	VK186.SG	Greenland	696017	Pass	..	primary
+VK187	VK187.SG	Greenland	702300	Pass	3.0d:VK183:VK187	primary
+VK189	VK189.SG	Greenland	66572	Pass	..	primary
+VK190	VK190.SG	Greenland	1146892	Pass	..	primary
+VK191	VK191.SG	Greenland	34862	Pass	..	primary
+VK193	VK193.SG	Greenland	54801	Pass	..	primary
+VK196	VK196.SG	Greenland	54751	Pass	..	primary
+VK513	VK513.SG	Greenland	1052106	Pass	..	primary
+VK6	VK6.SG	Greenland	1025730	Pass	..	primary
+VK74	VK74.SG	Greenland	3374	Questionable	..	assessment
+VK75	VK75.SG	Greenland	300548	Pass	..	primary
+VK76	VK76.SG	Greenland	3123	Questionable	..	assessment
+VK77	VK77.SG	Greenland	4963	Questionable	..	assessment
+VK78	VK78.SG	Greenland	32923	Pass	..	primary
+VK9	VK9.SG	Greenland	107780	Pass	1.0d:VK1:VK9,1.0d:VK11:VK9	primary
+VSM001	VSM001.AG	Brazil	735444	Pass	..	primary
+XIV_C_748	XIV_C_748.SG	Canada	97145	Pass	..	primary
+XVII-B-939	XVII-B-939.SG	Canada	391084	Pass	..	primary
+YCH001	YCH001.AG	Mexico	613672	Pass	..	primary
+YCH001	YCH001.IM	Mexico	31536	Pass	..	alternate
+YCH002	YCH002.AG	Mexico	661690	Pass	..	primary
+YCH002	YCH002.IM	Mexico	45333	Pass	..	alternate
+YCH003	YCH003.AG	Mexico	699989	Pass	..	primary
+YCH003	YCH003.IM	Mexico	34385	Pass	..	alternate
+YCH004	YCH004.AG	Mexico	590536	Pass	..	primary
+YCH004	YCH004.IM	Mexico	26496	Pass	..	alternate
+YCH006	YCH006.AG	Mexico	238569	Pass	..	primary
+YCH006	YCH006.IM	Mexico	5755	Pass	..	coverage
+YCH007	YCH007.IM	Mexico	43055	Pass	..	primary
+YCH008	YCH008.IM	Mexico	31720	Pass	..	primary
+YCH009	YCH009.AG	Mexico	680625	Pass	0.5d:YCH009:YCH017,1.0d:YCH009:YCH042	primary
+YCH010	YCH010.IM	Mexico	45772	Pass	..	primary
+YCH011	YCH011.AG	Mexico	1027169	Pass	..	primary
+YCH011	YCH011.IM	Mexico	37805	Pass	..	alternate
+YCH012	YCH012.AG	Mexico	1029750	Pass	..	primary
+YCH012	YCH012.IM	Mexico	69253	Pass	..	alternate
+YCH013	YCH013.AG	Mexico	139382	Pass	..	primary
+YCH015	YCH015.AG	Mexico	896458	Pass	..	primary
+YCH015	YCH015.IM	Mexico	19005	Pass	..	alternate
+YCH016	YCH016.IM	Mexico	89172	Pass	..	primary
+YCH017	YCH017.AG	Mexico	1064203	MERGE_PASS	..	primary
+YCH017	YCH017.IM	Mexico	39795	MERGE_PASS	..	alternate
+YCH017	YCH017_alt.IM	Mexico	54616	PROVISIONAL_CRITICAL	..	assessment
+YCH017	YCH017_alt1.AG	Mexico	597662	MERGE_PASS	0.5d:YCH009:YCH017,1.0d:YCH042:YCH017	alternate
+YCH017	YCH017_alt2.AG	Mexico	595425	MERGE_PASS	..	alternate
+YCH017	YCH017_alt3.AG	Mexico	546128	MERGE_PASS	..	alternate
+YCH017	YCH017_alt4.AG	Mexico	302589	MERGE_PASS	..	alternate
+YCH017	YCH017_alt5.AG	Mexico	60678	MERGE_PASS	..	alternate
+YCH017	YCH017_alt6.AG	Mexico	30217	MERGE_PASS	..	alternate
+YCH017	YCH017_d.AG	Mexico	11509	PROVISIONAL_PASS	..	coverage
+YCH017	YCH017_d.IM	Mexico	7796	PROVISIONAL_CRITICAL	..	assessment
+YCH018	YCH018.IM	Mexico	60988	Pass	..	primary
+YCH020	YCH020.IM	Mexico	35711	Pass	..	primary
+YCH021	YCH021.IM	Mexico	20750	Pass	..	primary
+YCH022	YCH022.AG	Mexico	163903	Pass	..	primary
+YCH023	YCH023.AG	Mexico	740663	Pass	..	primary
+YCH023	YCH023.IM	Mexico	9568	Pass	..	coverage
+YCH024	YCH024.AG	Mexico	999915	Pass	..	primary
+YCH024	YCH024.IM	Mexico	51554	Pass	..	alternate
+YCH025	YCH025.AG	Mexico	3589	Questionable	..	assessment
+YCH026	YCH026.IM	Mexico	4889	Questionable	..	assessment
+YCH027	YCH027.AG	Mexico	1022104	Pass	..	primary
+YCH027	YCH027.IM	Mexico	80655	Pass	..	alternate
+YCH028	YCH028.IM	Mexico	26941	Pass	..	primary
+YCH029	YCH029.AG	Mexico	3003	Questionable	..	assessment
+YCH030	YCH030.IM	Mexico	30051	Pass	..	primary
+YCH031	YCH031.AG	Mexico	949281	Pass	..	primary
+YCH031	YCH031.IM	Mexico	23710	Pass	..	alternate
+YCH032	YCH032.IM	Mexico	2764	Questionable	..	assessment
+YCH033	YCH033.AG	Mexico	1063142	PROVISIONAL_PASS	..	primary
+YCH033	YCH033.IM	Mexico	36808	Pass	..	alternate
+YCH034	YCH034.AG	Mexico	1035426	Pass	..	primary
+YCH034	YCH034.IM	Mexico	80560	Pass	..	alternate
+YCH035	YCH035.AG	Mexico	328271	PROVISIONAL_PASS	..	primary
+YCH036	YCH036.AG	Mexico	971142	Pass	..	primary
+YCH036	YCH036.IM	Mexico	63026	Pass	..	alternate
+YCH037	YCH037.IM	Mexico	28505	Pass	..	primary
+YCH038	YCH038.AG	Mexico	3549	Questionable	..	assessment
+YCH039	YCH039.AG	Mexico	931526	Pass	..	primary
+YCH039	YCH039.IM	Mexico	23519	Pass	..	alternate
+YCH040	YCH040.AG	Mexico	992478	Pass	..	primary
+YCH040	YCH040.IM	Mexico	43457	Pass	..	alternate
+YCH042	YCH042.AG	Mexico	853177	PROVISIONAL_QUESTIONABLE	1.0d:YCH009:YCH042,1.0d:YCH042:YCH017	assessment
+YCH042	YCH042_d.AG	Mexico	333171	PROVISIONAL_QUESTIONABLE	1.0d:YCH009:YCH042,1.0d:YCH042:YCH017	assessment
+YCH043	YCH043.AG	Mexico	877107	Pass	..	primary
+YCH043	YCH043.IM	Mexico	26477	Pass	..	alternate
+YCH044	YCH044.AG	Mexico	2437	CRITICAL	..	assessment
+YCH045	YCH045.AG	Mexico	803067	Pass	..	primary
+YCH045	YCH045.IM	Mexico	19325	Pass	..	alternate
+YCH047	YCH047.AG	Mexico	389736	PROVISIONAL_QUESTIONABLE	..	assessment
+YCH047	YCH047_d.AG	Mexico	87930	PROVISIONAL_PASS	..	primary
+YCH048	YCH048.IM	Mexico	45441	Pass	..	primary
+YCH050	YCH050.AG	Mexico	1005062	Pass	..	primary
+YCH050	YCH050.IM	Mexico	41505	Pass	..	alternate
+YCH051	YCH051.AG	Mexico	404678	Pass	..	primary
+YCH051	YCH051.IM	Mexico	60933	Pass	..	alternate
+YCH052	YCH052.AG	Mexico	285239	Pass	..	primary
+YCH052	YCH052.IM	Mexico	2616	Questionable	..	assessment
+YCH053	YCH053.AG	Mexico	900092	Pass	..	primary
+YCH053	YCH053.IM	Mexico	17594	Pass	..	alternate
+YCH055	YCH055.AG	Mexico	501604	Pass	..	primary
+YCH055	YCH055.IM	Mexico	4825	Questionable	..	assessment
+YCH056	YCH056.IM	Mexico	44147	Pass	..	primary
+YCH058	YCH058.IM	Mexico	35230	Pass	..	primary
+YCH060	YCH060.IM	Mexico	51997	Pass	..	primary
+YCH063	YCH063.IM	Mexico	38763	Pass	..	primary
+YCH064	YCH064.AG	Mexico	168149	Pass	..	primary
+Yaghan890	Yaghan890.SG	Argentina	270794	Pass	..	primary
+Yaghan894	Yaghan894.SG	Argentina	629575	Pass	..	primary
+Yaghan895	Yaghan895.SG	Argentina	674317	Pass	..	primary
+ZH1540	ZH1540.SG	Brazil	6258	Pass	..	coverage
+kennewick	kennewick.SG	USA	472663	Questionable	..	assessment
