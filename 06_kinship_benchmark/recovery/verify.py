@@ -39,6 +39,10 @@ def add(rows,key):
 
 
 def verify():
+    # Digest of the sorted checksum lines for the twenty aggregate exports.
+    manifest = sorted(f"{sha(f)}  {f.name}\n" for f in OUT.glob("*.tsv") if f.name != "inputs.tsv")
+    assert hashlib.sha256("".join(manifest).encode()).hexdigest() == (
+        "6813606296e2df97e74f1f9f9c48b4dbf8cd0517b2ceb5921abf93cc7e07c42a")
     fixed = read("inputs",HERE.parent/"outputs")
     files = read("inputs")
     assert len(files) == 10 and files[:7] == fixed[:4]+fixed[-3:]
@@ -132,6 +136,28 @@ def verify():
             method = r[side]
             total = (num(summary[name,method],"hits") if group=="all" else num(groups[name,group],method))
             assert num(r,"both")+num(r,side+"_only")==total
+    for pop in ("S","V"):
+        for group in ("overall","site","overlap"):
+            subset = [r for r in read("archive_groups") if r["pop"]==pop and r["group"]==group]
+            archive = groups[pop+"0","archive"]
+            assert add(subset,"pairs")==num(archive,"controls")
+            assert add(subset,"scored")==num(archive,"scorable")
+            for m in ("read_native","adaptive_flag","wide_stable","direct"):
+                assert add(subset,m)==num(archive,m)
+        for method,field in (("adaptive","adaptive_rank"),("plink","mismatch_rank")):
+            results = [r for r in read("shortlist_diagnostics") if r["pop"]==pop and r["method"]==method]
+            for row in results:
+                sample = [r for r in shortlist if r["panel"]==pop+"0" and r[field]!="NA"
+                          and (row["outcome"]=="all" or (r["stable"]=="1")==(row["outcome"]=="kept"))]
+                assert len(sample)==num(row,"pairs")
+                assert num(row,"read_first")==sum(r["read_degree"]=="1" for r in sample)
+                counts = [num(r,"markers") for r in sample]
+                assert min(counts)==num(row,"min_overlap") and max(counts)==num(row,"max_overlap")
+    assert add(read("swedish_labels"),"pairs")==num(groups["S0","paper"],"controls")
+    for r in read("swedish_labels"):
+        assert num(r,"outside_midpoints") <= num(r,"pairs")
+    for r in read("identity_warnings"):
+        assert r["read_degree"]=="-2" or r["adaptive"]=="check_identity"
     print("Verified eight fits, two population unions, control sources, rankings, segment outcomes and paired counts.")
 
 

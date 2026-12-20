@@ -1,6 +1,6 @@
 # Preparing the benchmark
 
-**Current state** — GEEKOM completed the [original cost pilot](CALIBRATION.md) and [PLINK calibration](PLINK.md) at 128 and 256 people. The full study remains on hold. No timed start or automatic resumption is part of this plan. The [offline checker](verify.py) reads the design, reference metadata and compact pilot records. Separate audits check the underlying [original](audit_calibration.py) and [PLINK](audit_plink.py) measurements on the compute host.
+**Current state** — GEEKOM completed the [original cost pilot](CALIBRATION.md) and [PLINK calibration](PLINK.md) at 128 and 256 people, followed by a separate [recovery exercise](recovery/README.md) in Sweden and Austria. Reserve new data for blinded testing. The full study remains on hold. No timed start or automatic resumption is part of this plan. The [offline checker](verify.py) reads the design, reference metadata and compact pilot records. Separate audits check the underlying [original](audit_calibration.py) and [PLINK](audit_plink.py) measurements on the compute host.
 
 ## Before execution
 

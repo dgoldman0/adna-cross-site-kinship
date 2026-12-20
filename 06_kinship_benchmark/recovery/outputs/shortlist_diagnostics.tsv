@@ -1,0 +1,11 @@
+pop	method	outcome	pairs	archive_first	archive_second	adaptive_flags	read_first	read_positive	joint	min_overlap	median_overlap	max_overlap
+S	adaptive	all	25	21	4	25	21	25	25	16945	111960	682902
+S	adaptive	kept	25	21	4	25	21	25	25	16945	111960	682902
+S	plink	all	25	25	0	25	25	25	24	13964	87600	682902
+S	plink	kept	24	24	0	24	24	24	24	16945	87927.0	682902
+S	plink	lost	1	1	0	1	1	1	0	13964	13964	13964
+V	adaptive	all	25	25	0	25	25	25	25	236787	327739	418469
+V	adaptive	kept	25	25	0	25	25	25	25	236787	327739	418469
+V	plink	all	25	25	0	25	25	25	18	5352	100278	414568
+V	plink	kept	18	18	0	18	18	18	18	25078	119244.0	414568
+V	plink	lost	7	7	0	7	7	7	0	5352	6723	10837

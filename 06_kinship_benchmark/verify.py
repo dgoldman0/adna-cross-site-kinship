@@ -246,6 +246,8 @@ def main():
         if table(f"templates/{name}.tsv", fields):
             raise ValueError(f"Keep observations outside the {name} template")
     calibration(inputs)
+    from recovery.verify import verify as check_recovery
+    check_recovery()
     print("Verified the study plan, both calibrations, matched inputs, shortlist counts and timings.")
 
 

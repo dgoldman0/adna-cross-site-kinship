@@ -1,0 +1,13 @@
+status	degree	pairs	below_point_one	outside_midpoints	median_lower_coverage	median_relatedness
+disagreement	1	2	0	2	0.4465	0.35
+disagreement	2	8	3	3	0.164	0.19
+disagreement	3	4	1	0	0.1125	0.165
+fractional	1	1	0	0	0.184	0.42
+fractional	2	2	1	0	0.352	0.22999999999999998
+fractional	3	1	0	1	2.178	0.2
+paper_only	1	1	1	1	0.085	0.21
+paper_only	2	175	168	172	0.085	0.05
+paper_only	3	404	310	249	0.053	0.05
+shared	1	29	5	0	0.14	0.52
+shared	2	54	11	3	0.155	0.26
+shared	3	4	1	0	0.6765	0.175

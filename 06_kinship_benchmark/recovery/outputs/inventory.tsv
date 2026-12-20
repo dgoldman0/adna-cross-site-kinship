@@ -1,0 +1,14 @@
+pop	reason	assays
+S	alternate	1
+S	assessment	7
+S	coverage	7
+S	identity	1
+S	other_site	4
+S	primary	94
+V	alternate	14
+V	assessment	53
+V	coverage	36
+V	identity	19
+V	other_site	5
+V	primary	570
+V	source_contamination	36
