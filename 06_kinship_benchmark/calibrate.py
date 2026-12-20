@@ -14,6 +14,7 @@ from panels import digest, load_panel, read, write, primary_rows
 ROSTER = "5ed83aa5a73ced22fe924b36b133747e11f6e0e4e9d907e6c40a8eed4c1000af"
 CALLS = "e755fedd68cb442a7b22a53de406c9a02b676d617dab55b9bced25b7e975d936"
 MAP = "8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0"
+RANKED = ("adaptive_top", "plink_top", "adaptive_top_stable", "plink_top_stable")
 
 
 def check(ok, what):
@@ -103,7 +104,19 @@ def roundtrip(a):
         check(np.array_equal(person, recovered), "Changed call or missingness")
     check(len(np.unique(p.chrom.astype(np.int64)*10**9 + p.bp)) == len(p.bp), "Duplicate locus")
     check(len(p.rows) == a.size and raw.shape[1]*4 == a.size, "Sample count")
+    if a.stage == "plink_check":
+        check_panel_lock(a.base, a.size)
     print("BED round trip OK", p.g.shape)
+
+
+def check_panel_lock(base, size):
+    """Require the same prepared panel and PLINK files as the original cost pilot."""
+    lock, = (r for r in read(HERE/"outputs/calibration_panels.tsv") if int(r["people"]) == size)
+    for name, key in (("panel.tsv", "roster"), ("panel.npz", "packed"),
+                      ("plink/calls.bed", "calls"), ("plink/calls.bim", "bim"),
+                      ("plink/calls.fam", "fam")):
+        check(digest(base/name) == lock[key + "_sha256"], f"Pilot input changed: {name}")
+    return lock
 
 
 def sweep(a):
@@ -142,6 +155,21 @@ def read_route(base, data):
     return np.array([(i, j) in chosen for i, j in zip(data["i"], data["j"], strict=True)])
 
 
+def ranked_route(a, result, data):
+    from plink_screen import distances, shortlist
+    i, j = data["i"], data["j"]
+    plink = a.stage.startswith("plink_")
+    if plink:
+        scores = distances(a.base/"plink", result.overlap[0])[i, j]
+    else:
+        scores = data["z"][0]
+    order = shortlist(i, j, scores, lower=plink)
+    write("rank.tsv", [dict(rank=r, index=k, i=i[k], j=j[k], score=float(scores[k]))
+                       for r, k in enumerate(order, 1)], ["rank", "index", "i", "j", "score"])
+    np.savez("scores.npz", i=i, j=j, scores=scores)
+    return sorted(order.tolist())
+
+
 def routed(a):
     from adaptive import PILOT_HASH, cross_fit, apply_quality
     from panels import moments
@@ -153,14 +181,24 @@ def routed(a):
     sums = moments(p)
     result = cross_fit(sums)
     apply_quality(result, p.rows)
-    with tempfile.TemporaryDirectory() as tmp:
-        data, _ = regional_fit(p, sums, result, compiler(tmp))
-    route = data["trigger"]
-    if a.stage == "wide":
-        route = plan(p, data)[1]
-    if a.stage == "follow":
-        route = read_route(a.base, data)
-    indices = np.flatnonzero(route).tolist()
+    if a.stage == "plink_top":
+        # Global eligibility requires the quality fit. Regional scores play no part here.
+        i, j = np.where(np.triu(result.reason == 0, 1))
+        data = dict(i=i, j=j)
+    else:
+        with tempfile.TemporaryDirectory() as tmp:
+            data, _ = regional_fit(p, sums, result, compiler(tmp))
+    if a.stage in RANKED:
+        indices = ranked_route(a, result, data)
+        if not a.stage.endswith("_stable"):
+            return
+    else:
+        route = data["trigger"]
+        if a.stage == "wide":
+            route = plan(p, data)[1]
+        if a.stage == "follow":
+            route = read_route(a.base, data)
+        indices = np.flatnonzero(route).tolist()
     if a.stage == "native":
         write("native.tsv", native_calls(p, result, data, a.pilot, indices), ["index", "original"])
         return
@@ -169,16 +207,17 @@ def routed(a):
                               votes=r["priority_votes"], density=r["density_votes"],
                               intervals=r["baseline"]) for k, (r, _, _, _) in zip(indices, batch, strict=True)],
           ["index", "original", "joint", "votes", "density", "intervals"])
-    write("counts.tsv", [dict(scored=len(route), referred=len(indices), markers=len(p.bp))])
+    write("counts.tsv", [dict(scored=len(data["i"]), referred=len(indices), markers=len(p.bp))])
 
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("stage", choices=("prepare", "convert", "roundtrip", "sweep", "ordinary",
-                                      "wide", "native", "follow"))
+    stages = dict(prepare=prepare, convert=convert, roundtrip=roundtrip, plink_check=roundtrip,
+                  sweep=sweep, ordinary=routed, wide=routed, native=routed, follow=routed)
+    stages.update(dict.fromkeys(RANKED, routed))
+    cli.add_argument("stage", choices=stages)
     cli.add_argument("--size", type=int, choices=(64, 128, 256), required=True)
     for key in ("source", "base", "snp", "pilot"):
         cli.add_argument("--" + key, required=True, type=Path)
     args = cli.parse_args()
-    dict(prepare=prepare, convert=convert, roundtrip=roundtrip, sweep=sweep,
-         ordinary=routed, wide=routed, native=routed, follow=routed)[args.stage](args)
+    stages[args.stage](args)

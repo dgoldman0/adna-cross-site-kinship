@@ -1,12 +1,11 @@
 """Check the Study 6 design and compact calibration records without genotype access."""
 
 import csv
-from datetime import datetime, timedelta
 import hashlib
 import io
-import math
 from pathlib import Path
 import re
+from pilot_costs import PATHS, RANK_PATHS, check_times
 
 HERE = Path(__file__).resolve().parent
 TEMPLATES = {
@@ -120,24 +119,22 @@ def calibration(inputs):
     stages = "prepare convert roundtrip read ordinary wide sweep native follow".split()
     if sorted(row[:2] for row in times) != sorted((p[0], s) for p in panels for s in stages):
         raise ValueError("Missing or repeated stage")
-    end = None
-    for _, _, utc, status, wall, cpu, peak, rss in sorted(times, key=lambda r: r[2]):
-        start = datetime.fromisoformat(utc)
-        if (status != "0" or not 0 < float(wall) <= 1140 or
-                not math.isfinite(float(cpu)) or float(cpu) <= 0 or
-                not 0 < int(peak) <= 32*1024**3 or int(rss) <= 0):
-            raise ValueError("Invalid timing or resource limit")
-        if end and start < end - timedelta(seconds=1):
-            raise ValueError("Overlapping stages")
-        end = start + timedelta(seconds=float(wall))
+    check_times(times)
 
 
 def main():
     header = "input_id public_source_accession size_bytes sha256"
     expected = table("../05_americas/continent/outputs/inputs.tsv", header)[:7]
     inputs = table("outputs/inputs.tsv", header)
-    if len(expected) != 7 or inputs[:7] != expected or len(inputs) != 11:
+    if len(expected) != 7 or inputs[:7] != expected or len(inputs) != 12:
         raise ValueError("Expected public archive records differ from Study 5")
+    if inputs[-1] != ("plink1.9", "Ubuntu noble amd64 plink1.9 1.90~b7.2-231211-1 executable",
+                      "2027016", "0105040613b5e2d89f634e415b935a7221a1cfb1a6069c119cc06f1282bd9253"):
+        raise ValueError("PLINK build changed")
+    if (HERE/"plink.args").read_text().split() != (
+            "--bfile calls --distance square bin 1-ibs flat-missing "
+            "--threads 15 --memory 4096 --out pairs").split():
+        raise ValueError("PLINK measurement options changed")
 
     conditions = table(
         "environments.tsv",
@@ -181,11 +178,14 @@ def main():
         raise ValueError("Unexpected rule order or missing stage")
 
     contrasts = table("comparisons.tsv", "contrast left right population endpoint")
-    names = ("detector rank ordinary transfer same_check same_budget widen bypass "
+    names = ("detector rank plink_rank ordinary transfer same_check same_budget plink_budget widen bypass "
              "background refit reach combine repeatability adherence context judgment")
     timing = [
         ("native_cost", "adaptive_flag", "read_native", "scaling", "throughput_and_cost"),
         ("pipeline_cost", "adaptive_trigger_stable", "read_native_stable",
+         "scaling", "throughput_and_cost"),
+        ("rank_cost", "adaptive_top", "plink_top", "scaling", "throughput_and_cost"),
+        ("rank_segment_cost", "adaptive_top_stable", "plink_top_stable",
          "scaling", "throughput_and_cost"),
         ("wider_cost", "adaptive_trigger_stable", "adaptive_wide_stable",
          "scaling", "incremental_recovery"),
@@ -198,12 +198,23 @@ def main():
         raise ValueError("Missing, reordered or degenerate comparison")
     if contrasts[-len(timing):] != timing:
         raise ValueError("Efficiency comparisons differ from the registered paths")
+    if [r for r in original if r[0].startswith("plink_")] != [
+        ("plink_rank", "adaptive_top", "plink_top", "common_plink", "selected"),
+        ("plink_budget", "adaptive_top_stable", "plink_top_stable", "common_plink", "retained"),
+    ]:
+        raise ValueError("PLINK must use the same eligible set at both endpoints")
+    paths = {p for _, left, right, panel, _ in timing if panel == "scaling" for p in (left, right)}
+    if paths != set(PATHS) | {name for name in RANK_PATHS if "_top" in name} or len(paths) != 10:
+        raise ValueError("Timed comparisons do not cover the ten registered paths")
+    for stage in ("plink_top", "plink_top_stable"):
+        if RANK_PATHS[stage] != ("plink_convert", "plink_distance", stage):
+            raise ValueError("Incomplete accounting for PLINK")
 
     for name, fields in TEMPLATES.items():
         if table(f"templates/{name}.tsv", fields):
             raise ValueError(f"Keep observations outside the {name} template")
     calibration(inputs)
-    print("Verified the study plan, pilot rosters, pair counts and timing records.")
+    print("Verified the study plan, PLINK specification, pilot rosters, pair counts and original timings.")
 
 
 if __name__ == "__main__":

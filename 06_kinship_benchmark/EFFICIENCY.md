@@ -27,8 +27,14 @@ Rebuild each size independently. Within a size, supply identical calls, masks an
 | `read_native_stable` | Run READv2, fit the adaptive background needed by the shared check and check eligible READv2 referrals | Stable pairs |
 | `adaptive_wide_stable` | Fit the adaptive detector and check wider referrals | Stable pairs |
 | `direct_stable` | Fit the adaptive detector and check every scorable pair | Stable pairs |
+| `adaptive_top` | Fit the adaptive detector and rank eligible pairs by regional score | Fixed number of referrals |
+| `plink_top` | Convert input, compute PLINK distances, fit the common eligibility rules and rank by mismatch | Same number of referrals |
+| `adaptive_top_stable` | Repeat the adaptive ranking and test its referrals | Stable pairs |
+| `plink_top_stable` | Repeat the PLINK ranking, fit the regional background and test its referrals | Stable pairs |
 
-Each path pays its own conversion, model fitting, required checks and output costs. Preserve both marker sampling schemes for joint positives. Count a required repeated check as work and a pair only once in the endpoint. Stop at the stated endpoint. Charge subsequent family ranking, automatic selection, local refits and review separately when performed. Include all necessary comparison pairs in those costs. The common segment check depends on the adaptive model even when READv2 supplies the referrals.
+Each path pays its own conversion, model fitting, required checks and output costs. Preserve both marker sampling schemes for joint positives. Count a required repeated check as work and a pair only once in the endpoint. Stop at the stated endpoint. Charge subsequent family ranking, automatic selection, local refits and review separately when performed. Include all necessary comparison pairs in those costs. The common segment check depends on the adaptive model even when READv2 or PLINK supplies the referrals.
+
+For the last four paths use the [adaptive and PLINK comparison set and capacity](DESIGN.md#review-at-equal-capacity). Record the PLINK matrix calculation separately with and without conversion. These stage times measure how quickly the program computes distances. The time to an eligible list also includes computing overlap, fitting the common quality criteria and ranking. Both segment paths pay for a fresh regional fit. Compare elapsed and CPU time at each matched endpoint, list overlap, referrals lost at the segment check and control recovery where labels are available. Keep the original six paths and the READv2 capacity comparison intact.
 
 ## Measurement
 

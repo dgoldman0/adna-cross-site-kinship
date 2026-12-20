@@ -29,7 +29,7 @@ The [Mariana Islands family network](02_pacific/network/README.md) uses all 7,14
 
 - [`05_americas/`](05_americas/README.md) — **The Americas before and around European contact.** The [continental sweep](05_americas/continent/README.md) tested 707,651 pairs among 1,223 people and recovered 139 of 196 recorded pairs. The regional fits brought the combined total to 153. The [pair explorer](05_americas/continent/outputs/explorer.html) compares the expanded analysis with regional fits, two Caribbean date groups and the [first six-area sweep](05_americas/sweep/README.md).
 
-- [`06_kinship_benchmark/`](06_kinship_benchmark/README.md) — **What accounts for kinship discoveries?** A [cost calibration](06_kinship_benchmark/CALIBRATION.md) timed the adaptive scanner and READv2 on 128 and 256 people. The planned study compares [efficiency and recovery](06_kinship_benchmark/EFFICIENCY.md) as cohorts grow and [tests whether agents reproduce the procedure](06_kinship_benchmark/AGENT_TEST.md) across environments. The full comparison remains on hold.
+- [`06_kinship_benchmark/`](06_kinship_benchmark/README.md) — **What accounts for kinship discoveries?** A [cost calibration](06_kinship_benchmark/CALIBRATION.md) timed the adaptive scanner and READv2 on 128 and 256 people. A [planned PLINK comparison](06_kinship_benchmark/PLINK.md) will measure the cost of ranking pairs and checking equal-size lists for shared segments. The planned study compares [efficiency and recovery](06_kinship_benchmark/EFFICIENCY.md) as cohorts grow and [tests whether agents reproduce the procedure](06_kinship_benchmark/AGENT_TEST.md) across environments. The full comparison remains on hold.
 
 ## Data Policy & Reproducibility
 

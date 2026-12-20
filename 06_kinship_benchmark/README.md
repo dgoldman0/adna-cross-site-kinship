@@ -1,12 +1,13 @@
 # Study 6 · What accounts for kinship discoveries?
 
-**Development calibration only.** The [pilot](CALIBRATION.md) measures elapsed time, CPU time and memory using public Americas data. The full study remains on hold. The [prospective design](DESIGN.md) specifies the genetic comparisons. The [efficiency benchmark](EFFICIENCY.md) asks how quickly each method can search a larger population and how many relationships it recovers for the effort. The [agent test](AGENT_TEST.md) separates compliance with written rules from the value of extra judgment. The [preparation checklist](PREPARATION.md) lists what remains before the full comparison.
+**Development calibration only.** The [pilot](CALIBRATION.md) measured elapsed time, CPU time and memory for the adaptive scanner and READv2 using public Americas data. The [PLINK comparison](PLINK.md) is ready for a separate calibration on the same panels. The full study remains on hold. The [prospective design](DESIGN.md) specifies the genetic comparisons. The [efficiency benchmark](EFFICIENCY.md) asks how quickly each method can search a larger population and how many relationships it recovers for the effort. The [agent test](AGENT_TEST.md) separates compliance with written rules from the value of extra judgment. The [preparation checklist](PREPARATION.md) lists what remains before the full comparison.
 
 Previous studies changed several things together. Investigators compared people across sites, widened the initial filter, sometimes tested every pair for shared DNA segments and chose particular pairs for closer inspection. A relationship absent from an archive could come to light at any of those steps. This study will trace each pair through the alternatives.
 
 | Question | What changes | What stays fixed |
 |---|---|---|
 | Would another detector find the same relatives? | The adaptive genome-wide screen or [READv2](https://doi.org/10.1186/s13059-024-03350-3) | People, called alleles, marker map, comparison group and available review slots |
+| Which relatives would each ranking prioritize? | Regional adaptive score or [PLINK 1.9](https://doi.org/10.1186/s13742-015-0047-8) mismatch fraction | Eligible pairs, referral count and segment checks |
 | Would another detector benefit from our search? | Which pairs reach the common segment check, and whether the original site boundaries constrain the search | The segment evidence for each pair within each fitted panel |
 | How efficiently can we search larger cohorts? | Cohort size, detector and which pairs actually receive segment tests | Same people and calls at each size, hardware limits, timing boundaries and recovery definitions |
 | What does deeper investigation add per hour? | Breadth of follow-up and discretionary review | Starting evidence, definitions of a recovery and accounting for missed pairs |

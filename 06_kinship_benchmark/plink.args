@@ -1,0 +1,5 @@
+--bfile calls
+--distance square bin 1-ibs flat-missing
+--threads 15
+--memory 4096
+--out pairs
