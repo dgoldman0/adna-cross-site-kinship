@@ -53,6 +53,8 @@ The [Austrian replication of Study 8](08_joint_pedigrees/moedling/README.md) rec
 
 An [external test of the two rankings](11_collective_matching/validation/README.md) covered 148 searches from 19 family groups in six other panels. Both rankings chose the correct family outright 145 times on all markers. Combining two comparisons added a single transversion recovery in Britain and none in the 39 lower-coverage searches. The strongest individual match remains the recommended ranking.
 
+- [Study 12. Following a modern match through the merged network](12_modern_network/README.md) tested 41,315 modern pair windows across all 507 historical people. Of 1,916 modern participants, 728 reached a second historical person on at least four continuous centimorgans, compared with 711 on average after matched reassignment (upper tail 0.0970). Requiring Pacific matches to pass against a local reference left four participants who reached a wholly earlier burial. All four led through the same two people on Guam. In a separate check allowing contemporaries, 23 participants matched both historical people directly on the same window. Each overlap spanned a single medieval link.
+
 ## Data Policy & Reproducibility
 
 All analyses use public ancient DNA archives (`AADR v66.p1`, ENA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 digests in each study's `outputs/inputs.tsv` and ENA provenance manifests. Large genotype matrices and raw sequencing intermediates remain outside Git inside `work/`; every study ships a standalone `verify.py` regression suite.

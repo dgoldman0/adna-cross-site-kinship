@@ -1,0 +1,3 @@
+test	measure	observed	draws	mean	low	high	as_large	upper_tail	variable	cells	variable_cells
+frozen	shared_starts	1388	9999	578.2453	543	614	0	0.0001	1	1875	982
+retained	shared_starts	56	9999	26.7716	18	35	0	0.0001	1	1875	109

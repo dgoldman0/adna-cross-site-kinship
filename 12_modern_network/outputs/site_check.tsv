@@ -1,0 +1,4 @@
+test	measure	observed	draws	mean	low	high	as_large	upper_tail	variable	movable_people	movable_entries	movable_relatives	family_members
+same_site	remaining	157	9999	149.8233	134	166	2150	0.2151	1	217	7321	36	42
+same_site	different_chromosome	138	9999	135.8648	121	151	4189	0.4190	1	217	7321	36	42
+same_site	same_pair_window	97	9999	82.7174	70	96	215	0.0216	1	217	7321	36	42

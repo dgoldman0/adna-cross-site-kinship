@@ -1,0 +1,508 @@
+person	networks	region	assay	period	coverage	review	date	early	late	mean	component	size	family	representative	block	block_size
+3DT26.SG	mediterranean	United Kingdom	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	50	350	200.0	0	1			67	7
+A1806.AG	jewish	Hungary	1240k	501-850	high	mt_unknown	burial	600	700	650.0	1	1			84	37
+A1810.AG	jewish	Hungary	1240k	501-850	high	mt_unknown	burial	700	800	750.0	2	1			84	37
+A181015.AG	jewish	Hungary	1240k	-500-500	high	mt_unknown	burial	400	500	450.0	3	1			26	7
+A181024.AG	jewish	Hungary	1240k	-500-500	high	mt_unknown	burial	350	450	400.0	4	1			26	7
+A181025.AG	jewish	Hungary	1240k	-500-500	high	mt_unknown	burial	350	450	400.0	5	1			26	7
+A181029.AG	jewish	Hungary	1240k	-500-500	high	mt_unknown	burial	400	500	450.0	6	1			26	7
+A1812.AG	jewish	Hungary	1240k	501-850	high	mt_unknown	burial	600	700	650.0	7	1			84	37
+A1814.AG	jewish	Hungary	1240k	501-850	high	mt_unknown	burial	750	800	775.0	8	1			84	37
+A1824.AG	jewish	Hungary	1240k	501-850	high	mt_unknown	burial	600	650	625.0	9	1			84	37
+ADN001.AG	jewish	Germany	1240k	501-850	high	mt_unknown	burial	600	1000	800.0	10	1			83	2
+AHPS206W.SG	jewish	Hungary	Shotgun	501-850	middle	mt_unknown,damage_unknown	burial	700	900	800.0	11	1			86	1
+ALT-369.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown,warning	burial	700	900	800.0	12	1			85	26
+ALT-442.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown,warning	burial	600	800	700.0	13	1			85	26
+ALT-596.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown	burial	700	900	800.0	14	1			85	26
+ARK-38.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown	burial	657	775	718.0	15	1			85	26
+ASZK-1.SG	jewish	Romania	Shotgun	-500-500	high	mt_unknown,X_unknown	burial	406	534	450.0	16	4			43	1
+BOL002_antiquity.AG	jewish	Russia	1240k	-500-500	high	mt_unknown	burial	130	235	188.0	17	1			44	17
+BOL007.AG	jewish	Russia	1240k	-500-500	high	mt_unknown	burial	261	420	373.0	18	1			44	17
+BOL008.AG	jewish	Russia	1240k	-500-500	high	mt_unknown	burial	235	335	289.0	19	1			44	17
+CL102.AG	jewish	Italy	1240k	501-850	middle	mt_unknown	burial	550	650	600.0	20	1			88	2
+CL121.AG	jewish	Italy	1240k	501-850	high	mt_unknown	burial	550	650	600.0	21	1			87	3
+COR002.AG	jewish	Italy	1240k	501-850	high	none	burial	772	943	844.0	22	1			87	3
+CSK009.AG	jewish	Austria	1240k	501-850	middle	mt_unknown	burial	600	800	700.0	23	1			74	11
+CSK025.AG	jewish	Austria	1240k	501-850	high	mt_unknown	burial	600	800	700.0	24	2			73	22
+CSN013.AG	jewish	Italy	1240k	-500-500	high	mt_unknown,damage_unknown	burial	-600	-200	-400.0	25	1			30	15
+CSPF-182.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown,warning	burial	650	700	675.0	26	1			85	26
+DA134.SG	jewish	Russia	Shotgun	-500-500	middle	mt_unknown,damage_unknown	burial	-800	100	-350.0	27	1			46	5
+DA136.SG	jewish	Russia	Shotgun	-500-500	middle	mt_unknown,damage_unknown	burial	-800	100	-350.0	28	1			46	5
+DA143.SG	jewish	Russia	Shotgun	-500-500	middle	mt_unknown,damage_unknown	burial	-800	100	-350.0	29	1			46	5
+DA27_d.SG	jewish	Kazakhstan	Shotgun	-500-500	middle	mt_unknown,X_unknown,damage_unknown	burial	265	539	442.0	30	1			35	1
+GRO021.TW	jewish	Netherlands	Twist1.4M	501-850	high	none	hold	850	1000	825.0	31	1			89	1
+HAD012.AG	jewish	United Kingdom	1240k	501-850	high	mt_unknown	burial	400	1100	750.0	32	1			99	7
+HNJ003.AG	jewish	Hungary	1240k	501-850	high	mt_unknown	burial	650	750	700.0	33	1			84	37
+HNJ015.AG	jewish	Hungary	1240k	501-850	high	mt_unknown	burial	650	750	700.0	34	1			84	37
+HUN001.SG	jewish	Hungary	Shotgun	-500-500	high	mt_unknown	burial	261	428	384.0	16	4			29	1
+I0574.AG	jewish	Russia	1240k	-500-500	middle	none	burial	-400	-200	-300.0	35	1			45	1
+I0773.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	406	543	471.0	36	1			66	25
+I10430.AG	jewish	Turkey	1240k	501-850	high	none	burial	679	823	732.0	37	1			97	3
+I10944.AG	jewish	Italy	1240k	-500-500	high	none	burial	-480	-480	-480.0	38	1			30	15
+I10947.AG	jewish	Italy	1240k	-500-500	high	none	burial	-480	-480	-480.0	39	1			30	15
+I11153.AG	jewish	United Kingdom	1240k	-500-500	high	warning	burial	-405	-209	-335.0	40	1			66	25
+I11675.AG	jewish	Hungary	1240k	-500-500	high	mt_unknown,damage_unknown	burial	-550	-350	-450.0	41	1			26	7
+I11716.AG	jewish	Slovakia	1240k	-500-500	high	warning	burial	-167	-46	-101.0	42	1			50	1
+I11991.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	-349	-50	-166.0	43	1			66	25
+I12031.AG	jewish	Spain	1240k	501-850	middle	none	burial	416	700	558.0	44	1			94	1
+I12778.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	-381	-203	-280.0	45	1			66	25
+I12793.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	-400	-100	-250.0	46	1			66	25
+I12844.AG	jewish	Italy	1240k	-500-500	high	warning	burial	-334	-54	-136.0	47	1			30	15
+I12848.AG	jewish	Italy	1240k	-500-500	high	none	burial	-396	-232	-340.0	48	1			30	15
+I12927.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	50	200	125.0	49	1			66	25
+I12991.AG	jewish	Slovakia	1240k	501-850	high	none	burial	709	880	817.0	50	1			93	1
+I13685.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	-400	-208	-315.0	51	1			66	25
+I13862.AG	jewish	Germany	1240k	851-1399	high	warning	burial	1250	1400	1325.0	52	26			0	7
+I13863.AG.TW	jewish	Germany	1240k,Twist1.4M	851-1399	middle	warning	burial	1250	1400	1325.0	52	26			5	2
+I13864.AG	jewish	Germany	1240k	851-1399	high	none	burial	1250	1400	1325.0	52	26			4	6
+I13865.AG	jewish	Germany	1240k	851-1399	middle	warning	burial	1250	1400	1325.0	52	26			4	6
+I13866.AG	jewish	Germany	1240k	851-1399	high	none	burial	1250	1400	1325.0	52	26			0	7
+I13867.AG	jewish	Germany	1240k	851-1399	high	none	burial	1250	1400	1325.0	52	26			4	6
+I13868.AG	jewish	Germany	1240k	851-1399	high	none	burial	1250	1400	1325.0	52	26			0	7
+I13869.AG	jewish	Germany	1240k	851-1399	high	none	burial	1276	1377	1291.0	52	26			0	7
+I14106.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	-200	50	-75.0	53	1			66	25
+I14347.AG	jewish	United Kingdom	1240k	-500-500	high	warning	burial	-371	-176	-274.0	54	1			66	25
+I14348.AG	jewish	United Kingdom	1240k	-500-500	high	warning	burial	-368	-173	-272.0	55	1			66	25
+I14534.AG	jewish	United Kingdom	1240k	501-850	high	none	burial	500	700	600.0	56	1			99	7
+I14542.AG	jewish	United Kingdom	1240k	501-850	high	none	burial	500	700	600.0	57	1			99	7
+I14688.AG	jewish	Albania	1240k	-500-500	high	none	burial	-600	-400	-500.0	58	1			10	1
+I14736.AG	jewish	Germany	1240k	851-1399	high	warning	burial	1250	1400	1325.0	52	26			4	6
+I14738.SG	jewish	Germany	Shotgun	851-1399	high	mt_unknown,damage_unknown	burial	1250	1400	1325.0	52	26			2	3
+I14740.SG	jewish	Germany	Shotgun	851-1399	high	mt_unknown,damage_unknown	burial	1304	1398	1347.0	52	26			2	3
+I14741.AG.TW	jewish	Germany	1240k,Twist1.4M	851-1399	high	none	burial	1285	1389	1341.0	52	26			5	2
+I14820.AG	mediterranean	Turkey	1240k	1400-1850	high	none	burial	1479	1635	1560.0	59	1			72	3
+I14824.AG	jewish	Turkey	1240k	-500-500	high	none	burial	432	561	494.0	60	1			61	6
+I14844.AG	mediterranean	Turkey	1240k	1400-1850	high	none	burial	1490	1639	1564.0	61	1			72	3
+I14847.SG	jewish	Germany	Shotgun	851-1399	high	mt_unknown,damage_unknown	burial	1250	1400	1325.0	52	26			2	3
+I14850.AG	jewish	Germany	1240k	851-1399	middle	warning	burial	1297	1395	1346.0	52	26			0	7
+I14851.AG	jewish	Germany	1240k	851-1399	middle	warning	burial	1301	1397	1346.0	52	26			4	6
+I14852.AG.TW	jewish	Germany	1240k,Twist1.4M	851-1399	high	warning	burial	1250	1400	1325.0	52	26			3	1
+I14853.AG	jewish	Germany	1240k	851-1399	middle	warning	burial	1288	1389	1344.0	52	26			0	7
+I14897.AG.TW	jewish	Germany	1240k,Twist1.4M	851-1399	middle	none	burial	1295	1394	1347.0	52	26			1	1
+I14898.AG	jewish	Germany	1240k	851-1399	low	none	burial	1282	1389	1335.0	52	26			8	1
+I14901.AG	jewish	Germany	1240k	851-1399	low	none	burial	1250	1400	1325.0	62	1			9	1
+I14903.AG	jewish	Germany	1240k	851-1399	high	none	burial	1250	1400	1325.0	52	26			4	6
+I14904.AG	jewish	Germany	1240k	851-1399	high	none	burial	1296	1390	1344.0	52	26			0	7
+I14986.AG	jewish	Czechia	1240k	-500-500	high	none	burial	-350	-250	-300.0	63	1			20	2
+I15049.AG	jewish	Czechia	1240k	-500-500	middle	none	burial	-400	-250	-325.0	64	1			21	2
+I15520.AG	jewish	Serbia	1240k	-500-500	middle	none	burial	207	326	254.0	65	1			48	2
+I15552.AG	jewish	Serbia	1240k	-500-500	middle	none	burial	350	450	400.0	66	1			48	2
+I15742.AG	jewish	Croatia	1240k	501-850	high	none	burial	661	775	718.0	67	1			78	4
+I15951.AG	jewish	Czechia	1240k	-500-500	high	warning	burial	-385	-206	-285.0	68	1			20	2
+I16268.AG	jewish	Czechia	1240k	-500-500	middle	none	burial	-400	-200	-300.0	69	1			21	2
+I1639.AG	jewish	Armenia	1240k	-500-500	high	none	burial	-33	201	78.0	70	1			12	2
+I16441.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	-800	43	-379.0	71	1			66	25
+I16508.AG	jewish	United Kingdom	1240k	501-850	high	none	burial	607	774	674.0	72	1			99	7
+I16641.AG	jewish	Russia	1240k	-500-500	high	none	burial	-200	-1	-101.0	73	1			44	17
+I16644.AG	jewish	Russia	1240k	-500-500	high	none	burial	-94	58	-17.0	74	1			44	17
+I16645.AG	jewish	Russia	1240k	-500-500	high	none	burial	-200	-1	-101.0	75	1			44	17
+I16744.AG	jewish	Hungary	1240k	501-850	high	none	burial	600	650	625.0	76	1			84	37
+I16751.AG	jewish	Hungary	1240k	501-850	high	none	burial	700	800	750.0	77	1			84	37
+I17016.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	-377	-178	-276.0	78	1			66	25
+I17263.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	-346	-52	-164.0	79	1			66	25
+I18193.AG	jewish	Spain	1240k	-500-500	high	none	burial	-357	-167	-268.0	80	1			54	3
+I18226.AG	jewish	Hungary	1240k	-500-500	high	none	burial	-400	-232	-345.0	81	1			26	7
+I18743.AG	jewish	Hungary	1240k	501-850	high	none	burial	600	650	625.0	82	1			84	37
+I18830.AG	jewish	Croatia	1240k	-500-500	high	warning	burial	-500	-1	-251.0	83	1			17	11
+I19104.AG	jewish	Russia	1240k	501-850	high	none	burial	700	900	800.0	84	1			91	1
+I19110.AG	jewish	Russia	1240k	-500-500	high	none	burial	400	600	500.0	85	1			44	17
+I19265.AG	jewish	Russia	1240k	-500-500	high	mt_unknown,X_unknown,damage_unknown	burial	200	800	500.0	86	1			44	17
+I19266.AG	jewish	Russia	1240k	-500-500	high	mt_unknown,X_unknown,damage_unknown	burial	200	800	500.0	87	1			44	17
+I19327.AG	jewish	Armenia	1240k	-500-500	high	none	burial	-370	-197	-275.0	88	1			12	2
+I19500.AG	jewish	Bulgaria	1240k	-500-500	middle	none	burial	-300	-200	-250.0	89	1			16	1
+I19910.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	172	405	196.0	90	1			66	25
+I19991.AG.TW	jewish	Spain	1240K,Twist1.4M	-500-500	middle	none	burial	-200	-1	-101.0	91	1			53	1
+I20000.AG	jewish	Turkey	1240k	-500-500	high	warning	burial	-27	476	224.0	92	1			61	6
+I20571.AG	jewish	Turkey	1240k	1400-1850	high	none	burial	1444	1618	1486.0	93	1			72	3
+I20661.AG	jewish	United Kingdom	1240k	-500-500	high	warning	burial	400	600	500.0	94	1			66	25
+I20668.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	400	600	500.0	95	1			66	25
+I20752.AG	jewish	Hungary	1240k	-500-500	high	none	burial	-394	-208	-306.0	96	1			26	7
+I20983.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	-450	-1	-226.0	97	1			66	25
+I20989.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	-354	-59	-223.0	98	1			66	25
+I21116.AG	jewish	Yemen	1240k	501-850	middle	none	burial	645	759	668.0	99	1			100	1
+I21182.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	-400	-200	-300.0	100	1			66	25
+I21276.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	-381	-201	-279.0	101	1			66	25
+I21310.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	-386	58	-165.0	102	1			66	25
+I21850.AG	jewish	Italy	1240k	-500-500	high	none	burial	-144	15	-46.0	103	1			30	15
+I21964.AG	jewish	Italy	1240k	-500-500	high	mt_unknown,damage_unknown	burial	-174	-49	-115.0	104	1			30	15
+I22060.AG	jewish	United Kingdom	1240k	-500-500	high	warning	burial	-343	-1	-124.0	105	1			66	25
+I22119.AG	jewish	Italy	1240k	-500-500	high	none	burial	-361	-177	-275.0	106	1			30	15
+I22122.AG	jewish	Italy	1240k	-500-500	high	none	burial	-541	-402	-469.0	107	1			30	15
+I24208.AG	jewish	Tunisia	1240k	-500-500	high	none	burial	-538	-399	-457.0	108	1			59	3
+I24213.AG	jewish	Tunisia	1240k	-500-500	high	none	burial	-515	-392	-431.0	109	1			59	3
+I24230.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1220	1271	1245.0	110	2	84	1	101	20
+I24236.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1300	1650	1475.0	111	30	85	0	68	47
+I24237.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1400	1600	1500.0	111	30	85	0	68	47
+I24238.AG	pacific	Guam	1240k	1400-1850	high	PROVISIONAL_PASS	burial	1439	1474	1454.0	111	30	85	0	68	47
+I24240.AG	pacific	Guam	1240k	851-1399	high	PROVISIONAL_PASS	burial	1200	1400	1300.0	112	6	92	0	101	20
+I24241.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1200	1650	1425.0	113	1	87	1	68	47
+I24242.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1200	1500	1350.0	114	1	88	1	101	20
+I24243.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1400	1600	1500.0	111	30	85	0	68	47
+I24244.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1200	1650	1425.0	115	1	89	1	68	47
+I24246.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1300	1550	1425.0	116	10	90	0	68	47
+I24247.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1300	1500	1400.0	111	30	85	0	68	47
+I24249.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1150	1350	1250.0	110	2	84	0	101	20
+I24250.AG	pacific	Guam	1240k	1400-1850	low	PROVISIONAL_PASS	burial	1200	1650	1425.0	112	6	92	0	69	3
+I24251.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1523	1655	1585.0	117	1	172	1	68	47
+I24252.AG	pacific	Guam	1240k	851-1399	high	PROVISIONAL_PASS	burial	1200	1400	1300.0	112	6	92	0	101	20
+I24253.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1200	1500	1350.0	112	6	92	0	101	20
+I24254.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1200	1650	1425.0	118	1	93	1	68	47
+I24255.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1306	1401	1349.0	111	30	85	0	101	20
+I24256.AG	pacific	Guam	1240k	1400-1850	middle	PROVISIONAL_PASS	burial	1400	1650	1525.0	119	3	99	0	70	2
+I24257.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1400	1600	1500.0	111	30	85	0	68	47
+I24258.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1200	1650	1425.0	116	10	90	0	68	47
+I24259.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1216	1271	1242.0	120	1	96	1	101	20
+I24260.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1300	1650	1475.0	111	30	85	0	68	47
+I24261.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1400	1500	1450.0	121	2	98	0	68	47
+I24262.AG	pacific	Guam	1240k	1400-1850	high	PROVISIONAL_PASS	burial	1300	1500	1400.0	111	30	85	0	68	47
+I24264.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1300	1550	1425.0	116	10	90	0	68	47
+I24265.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1447	1621	1503.0	119	3	99	1	68	47
+I24297.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1350	1550	1450.0	122	5	100	0	71	40
+I24298.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	123	1	101	1	71	40
+I24299.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1490	1639	1564.0	124	1	102	1	71	40
+I24339.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1450	1700	1575.0	125	3	103	0	71	40
+I24340.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	126	1	104	1	71	40
+I24341.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	127	1	105	1	71	40
+I24346.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1450	1700	1575.0	125	3	103	0	71	40
+I24347.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	128	1	106	1	71	40
+I24348.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1350	1550	1450.0	122	5	100	0	71	40
+I24496.AG	pacific	Saipan	1240k	851-1399	high	Pass	burial	1302	1400	1348.0	129	1	108	1	103	5
+I24497.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1423	1455	1440.0	130	1	109	1	71	40
+I24498.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	131	1	110	1	71	40
+I24499.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1431	1475	1451.0	122	5	100	0	71	40
+I24500.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1250	1550	1400.0	132	5	111	0	71	40
+I24501.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1525	1795	1632.0	133	1	112	1	71	40
+I24502.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1520	1647	1568.0	125	3	103	1	71	40
+I24503.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1350	1550	1450.0	122	5	100	0	71	40
+I24504.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1329	1436	1410.0	132	5	111	1	71	40
+I24505.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	134	1	113	1	71	40
+I24506.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	135	1	114	1	71	40
+I24507.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1350	1550	1450.0	132	5	111	0	71	40
+I24508.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1453	1625	1527.0	132	5	111	0	71	40
+I24509.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	136	1	117	1	71	40
+I24510.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1448	1615	1483.0	137	1	118	1	71	40
+I24511.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	122	5	100	1	71	40
+I24512.AG	pacific	Saipan	1240k	851-1399	high	Pass	burial	1295	1391	1346.0	138	3	119	1	103	5
+I24513.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	139	1	120	1	71	40
+I24515.AG	pacific	Saipan	1240k	851-1399	high	Pass	burial	1250	1450	1350.0	138	3	119	0	103	5
+I24517.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1439	1615	1472.0	111	30	85	0	68	47
+I24518.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1414	1444	1430.0	116	10	90	0	68	47
+I24519.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1300	1550	1425.0	116	10	90	0	68	47
+I24520.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1350	1550	1450.0	111	30	85	0	68	47
+I24522.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1200	1650	1425.0	140	1	125	1	68	47
+I24523.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1200	1650	1425.0	141	1	126	1	68	47
+I24524.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1200	1650	1425.0	142	1	127	1	68	47
+I24525.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1305	1400	1348.0	111	30	85	0	101	20
+I24526.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1273	1378	1294.0	112	6	92	1	101	20
+I24527.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1402	1439	1419.0	111	30	85	1	68	47
+I24528.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1300	1650	1475.0	111	30	85	0	68	47
+I24529.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1421	1447	1433.0	121	2	98	1	68	47
+I24530.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1273	1378	1294.0	112	6	92	0	101	20
+I24531.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1350	1500	1425.0	116	10	90	0	68	47
+I24532.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1400	1600	1500.0	111	30	85	0	68	47
+I24554.AG	jewish	Italy	1240k	-500-500	high	none	burial	-149	18	-48.0	143	1			30	15
+I24555.AG	jewish	Italy	1240k	-500-500	high	none	burial	-386	-207	-288.0	144	1			30	15
+I24567.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1300	1650	1475.0	111	30	85	0	68	47
+I24568.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1250	1450	1350.0	111	30	85	0	101	20
+I24569.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1350	1500	1425.0	145	2	134	0	71	40
+I24570.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	146	1	135	1	71	40
+I24572.AG	pacific	Guam	1240k	1400-1850	low	Pass	burial	1200	1650	1425.0	119	3	99	0	69	3
+I24573.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1300	1550	1425.0	116	10	90	1	68	47
+I24574.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1200	1500	1350.0	111	30	85	0	101	20
+I24575.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1200	1650	1425.0	147	1	137	1	68	47
+I24576.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1428	1455	1442.0	111	30	85	0	68	47
+I24577.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1250	1450	1350.0	111	30	85	0	101	20
+I24578.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1200	1650	1425.0	148	1	139	1	68	47
+I24579.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1350	1500	1425.0	116	10	90	0	68	47
+I24580.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1150	1350	1250.0	149	2	140	0	101	20
+I24581.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1300	1550	1425.0	116	10	90	0	68	47
+I24582.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1300	1650	1475.0	111	30	85	0	68	47
+I24583.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1300	1650	1475.0	111	30	85	0	68	47
+I24584.AG	pacific	Guam	1240k	1400-1850	middle	Pass	burial	1200	1650	1425.0	150	1	141	1	70	2
+I24585.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1300	1450	1375.0	111	30	85	0	101	20
+I24586.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1200	1650	1425.0	151	1	142	1	68	47
+I24587.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1300	1650	1475.0	111	30	85	0	68	47
+I24588.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	152	1	144	1	71	40
+I24589.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	153	1	145	1	71	40
+I24590.AG	pacific	Saipan	1240k	851-1399	high	Pass	burial	1311	1410	1356.0	154	1	146	1	103	5
+I24591.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	155	2	147	1	71	40
+I24592.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	155	2	148	1	71	40
+I24593.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1397	1437	1414.0	145	2	134	1	71	40
+I24594.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1200	1500	1350.0	111	30	85	0	101	20
+I24595.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1221	1273	1246.0	149	2	140	1	101	20
+I24596.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1350	1550	1450.0	111	30	85	0	68	47
+I24597.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	156	1	149	1	71	40
+I24598.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1465	1633	1550.0	157	1	150	1	71	40
+I24603.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	158	1	151	1	71	40
+I24604.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	159	1	152	1	71	40
+I24605.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1400	1500	1450.0	160	2	153	0	71	40
+I24606.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1410	1446	1429.0	160	2	153	1	71	40
+I24607.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1650	1475.0	132	5	111	0	71	40
+I24608.AG	pacific	Saipan	1240k	851-1399	high	Pass	burial	1250	1450	1350.0	138	3	119	0	103	5
+I24609.AG	pacific	Saipan	1240k	1400-1850	high	Pass	burial	1300	1800	1550.0	161	1	155	1	71	40
+I24610.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1501	1641	1567.0	111	30	85	0	68	47
+I24612.AG	pacific	Guam	1240k	1400-1850	high	PROVISIONAL_PASS	burial	1300	1650	1475.0	111	30	85	0	68	47
+I24613.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1200	1500	1350.0	111	30	85	0	101	20
+I24614.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1300	1600	1450.0	111	30	85	0	68	47
+I24615.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1200	1650	1425.0	162	1	159	1	68	47
+I24616.AG	pacific	Guam	1240k	1400-1850	low	PROVISIONAL_PASS	burial	1200	1650	1425.0	163	1	202	1	69	3
+I24617.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1300	1550	1425.0	116	10	90	0	68	47
+I25082.AG	pacific	Guam	1240k	1400-1850	high	Pass	burial	1465	1633	1550.0	164	1	161	1	68	47
+I25187.AG	pacific	Guam	1240k	851-1399	low	Pass	burial	1000	1700	1350.0	165	1	162	1	102	3
+I25188.AG	pacific	Guam	1240k	851-1399	low	Pass	burial	1000	1700	1350.0	166	3	163	0	102	3
+I25190.AG	pacific	Guam	1240k	851-1399	low	Pass	burial	1000	1700	1350.0	166	3	163	0	102	3
+I25191.AG	pacific	Guam	1240k	851-1399	high	Pass	burial	1000	1700	1350.0	166	3	163	1	101	20
+I26707.AG	jewish	Croatia	1240k	-500-500	high	none	burial	1	200	100.0	167	1			17	11
+I26709.AG	jewish,mediterranean	Croatia	1240k	-500-500	high	none	burial	300	600	450.0	168	1			17	11
+I26752.AG	jewish	Croatia	1240k	-500-500	high	none	burial	200	300	250.0	169	1			17	11
+I26753.AG	jewish,mediterranean	Croatia	1240k	-500-500	high	none	burial	200	300	250.0	170	1			17	11
+I26762.AG	jewish	Croatia	1240k	-500-500	high	none	burial	300	450	375.0	171	1			17	11
+I26763.AG	jewish	Croatia	1240k	-500-500	high	warning	burial	300	450	375.0	172	1			17	11
+I26764.AG	jewish	Croatia	1240k	-500-500	high	none	burial	300	450	375.0	173	1			17	11
+I26766.AG	jewish	Croatia	1240k	501-850	high	warning	burial	600	800	700.0	174	1			78	4
+I26932.AG	jewish	Spain	1240k	-500-500	high	none	burial	-383	-201	-280.0	175	1			54	3
+I27017.AG	jewish	Russia	1240k	-500-500	high	none	burial	-400	-100	-250.0	176	1			44	17
+I27018.AG	jewish	Russia	1240k	-500-500	high	none	burial	-400	-100	-250.0	177	1			44	17
+I27019.AG	jewish	Russia	1240k	-500-500	high	none	burial	-400	-100	-250.0	178	1			44	17
+I27020.AG	jewish	Russia	1240k	-500-500	high	none	burial	-400	-100	-250.0	179	1			44	17
+I27117.AG	jewish	Russia	1240k	-500-500	high	none	burial	-400	-100	-250.0	180	1			44	17
+I28392.AG	jewish	Croatia	1240k	501-850	high	none	burial	700	900	800.0	181	1			78	4
+I28397.AG	jewish	Croatia	1240k	501-850	high	none	burial	700	900	800.0	182	1			78	4
+I28447.AG	jewish	Croatia	1240k	-500-500	high	none	burial	300	450	375.0	183	1			17	11
+I28448.AG	jewish	Croatia	1240k	-500-500	high	none	burial	300	450	375.0	184	1			17	11
+I28504.AG	jewish	Tunisia	1240k	-500-500	high	warning	burial	-409	-365	-387.0	185	1			59	3
+I3014.AG	jewish	United Kingdom	1240k	-500-500	high	warning	burial	-377	-177	-275.0	186	1			66	25
+I31735.TW	jewish	Tunisia	Twist1.4M	-500-500	high	none	burial	-450	-150	-300.0	187	1			60	5
+I32376.TW	jewish	Russia	Twist1.4M	501-850	high	none	burial	650	750	700.0	188	1			92	1
+I32627.TW	jewish	Russia	Twist1.4M	-500-500	high	warning	burial	200	350	275.0	189	1			47	2
+I32629.TW	jewish	Russia	Twist1.4M	-500-500	high	none	burial	200	350	275.0	190	1			47	2
+I3320.AG	jewish	Spain	1240k	-500-500	high	warning	burial	-300	-100	-200.0	191	1			54	3
+I33809.TW	jewish	Croatia	Twist1.4M	-500-500	high	none	burial	300	500	400.0	192	2			19	10
+I33810.TW	jewish	Croatia	Twist1.4M	-500-500	high	none	burial	300	400	350.0	193	3			19	10
+I33812.TW	jewish	Croatia	Twist1.4M	-500-500	high	none	burial	300	500	400.0	194	1			19	10
+I33886.TW	jewish	Croatia	Twist1.4M	-500-500	high	none	burial	300	500	400.0	193	3			19	10
+I33888.TW	jewish	Croatia	Twist1.4M	-500-500	high	none	burial	300	500	400.0	193	3			19	10
+I33889.TW	jewish	Croatia	Twist1.4M	-500-500	high	none	burial	300	500	400.0	195	1			19	10
+I33890.TW	jewish	Croatia	Twist1.4M	-500-500	high	none	burial	300	500	400.0	196	1			19	10
+I33893.TW	jewish	Croatia	Twist1.4M	-500-500	high	none	burial	300	500	400.0	192	2			19	10
+I34292.TW	jewish	Croatia	Twist1.4M	-500-500	high	none	burial	300	500	400.0	197	1			19	10
+I34294.TW	jewish	Croatia	Twist1.4M	-500-500	high	none	burial	300	500	400.0	198	1			19	10
+I35081.TW	jewish	Croatia	Twist1.4M	501-850	high	none	burial	650	900	775.0	199	1			79	1
+I35285.TW	jewish	Tunisia	Twist1.4M	-500-500	high	warning	burial	-450	-200	-325.0	200	1			60	5
+I35325.TW	mediterranean	Tunisia	Twist1.4M	-500-500	high	warning	burial	-398	-228	-328.0	201	1			60	5
+I35327.TW	jewish	Tunisia	Twist1.4M	-500-500	high	none	burial	-376	-201	-276.0	202	1			60	5
+I35344.TW	jewish	Tunisia	Twist1.4M	-500-500	high	none	burial	-450	-200	-325.0	203	1			60	5
+I3758.SG	jewish	Spain	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	-373	-199	-276.0	204	1			57	1
+I3916.AG	jewish	Turkey	1240k	-500-500	high	damage_unknown	burial	-389	-208	-294.0	205	1			61	6
+I4472.AG	jewish	Turkey	1240k	-500-500	high	none	burial	-350	-1	-176.0	206	1			61	6
+I4475.AG	jewish	Turkey	1240k	501-850	high	none	burial	675	774	722.0	207	1			97	3
+I4529.SG	jewish	Turkey	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	203	319	234.0	208	1			62	1
+I4530.AG	jewish	Turkey	1240k	-500-500	high	none	burial	241	362	302.0	209	1			61	6
+I4532.SG	jewish	Turkey	Shotgun	501-850	high	mt_unknown,damage_unknown	burial	672	820	728.0	210	1			98	1
+I4613.AG	jewish	Turkey	1240k	501-850	high	none	burial	500	700	600.0	211	1			97	3
+I5505.AG	jewish	United Kingdom	1240k	-500-500	high	mt_unknown,damage_unknown,warning	burial	-389	-203	-286.0	212	1			66	25
+I5506.AG	jewish	United Kingdom	1240k	-500-500	high	none	burial	-358	-111	-252.0	213	1			66	25
+I5696.SG	jewish	Slovenia	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	-401	-208	-322.0	214	1			52	2
+I5726.AG	jewish	Croatia	1240k	-500-500	high	none	burial	-538	-399	-457.0	215	1			17	11
+I7218.AG	jewish	Italy	1240k	-500-500	high	none	burial	-480	-480	-480.0	216	1			30	15
+I7221.SG	mediterranean	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown,warning	burial	-480	-480	-480.0	217	1			31	21
+I7833.AG	jewish	Greece	1240k	-500-500	high	mt_unknown,damage_unknown	burial	252	412	340.0	218	1			25	1
+I8208.AG.TW	jewish	Spain	1240k,Twist1.4M	-500-500	high	warning	burial	-376	-201	-276.0	219	1			56	3
+I8211.AG.TW	jewish	Spain	1240k,Twist1.4M	-500-500	high	warning	burial	-500	-450	-475.0	220	1			56	3
+I8341.AG.TW	jewish	Spain	1240k,Twist1.4M	-500-500	high	warning	burial	-500	-350	-425.0	221	1			56	3
+I8475.AG	jewish	Spain	1240k	-500-500	middle	none	burial	100	200	150.0	222	1			55	1
+IND009.AG	jewish	Germany	1240k	501-850	high	mt_unknown	burial	400	800	600.0	223	1			83	2
+KBS14.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown,damage_unknown	burial	800	900	850.0	224	1			85	26
+KD-16.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown,warning	burial	700	800	750.0	225	1			85	26
+KD-29.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown	burial	700	800	750.0	226	1			85	26
+KFJ004.AG	jewish	Hungary	1240k	501-850	high	mt_unknown	burial	700	850	775.0	227	1			84	37
+KFJ033.AG	jewish	Hungary	1240k	501-850	high	X_unknown	burial	550	850	600.0	228	12			84	37
+KFJ036.AG	jewish	Hungary	1240k	501-850	high	mt_unknown	burial	650	850	750.0	228	12			84	37
+KFJ043.AG	jewish	Hungary	1240k	501-850	high	none	burial	650	750	700.0	228	12			84	37
+KFP-7.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown,warning	burial	541	643	583.0	229	1			85	26
+KK1-252.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown,warning	burial	650	700	675.0	230	1			85	26
+KK2-429.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown	burial	750	800	775.0	231	1			85	26
+KOS006.SG	jewish	Belgium	Shotgun	501-850	high	mt_unknown,X_unknown,damage_unknown	burial	650	750	700.0	232	1			76	5
+KOS017.SG	jewish	Belgium	Shotgun	501-850	high	mt_unknown,X_unknown,damage_unknown	burial	650	750	700.0	233	1			76	5
+KOS028.SG	jewish	Belgium	Shotgun	501-850	high	mt_unknown,X_unknown,damage_unknown	burial	650	750	700.0	234	1			76	5
+KOS034.SG	jewish	Belgium	Shotgun	501-850	high	mt_unknown,damage_unknown	burial	650	750	700.0	235	1			76	5
+KRY001.AG	jewish	Kazakhstan	1240k	-500-500	middle	mt_unknown	burial	364	423	398.0	236	1			34	2
+KUP011.AG	jewish	Hungary	1240k	501-850	high	mt_unknown,X_unknown	burial	700	850	775.0	237	1			84	37
+KUP016.AG	jewish	Hungary	1240k	501-850	high	none	burial	700	850	775.0	238	1			84	37
+KUP026.AG	jewish	Hungary	1240k	501-850	high	mt_unknown,X_unknown	burial	550	700	625.0	228	12			84	37
+LAK002.AG	jewish	United Kingdom	1240k	501-850	high	mt_unknown	burial	400	1100	750.0	239	1			99	7
+LEO020.AG	jewish	Austria	1240k	501-850	middle	mt_unknown,X_unknown	burial	650	800	725.0	228	12			74	11
+LEO039.AG	jewish	Austria	1240k	501-850	high	mt_unknown,X_unknown	burial	650	800	725.0	228	12			73	22
+LEO054.AG	jewish	Austria	1240k	501-850	middle	mt_unknown	burial	650	800	725.0	240	1			74	11
+LEO067.AG	jewish	Austria	1240k	501-850	middle	mt_unknown,X_unknown	burial	650	800	725.0	228	12			74	11
+LEO087.AG	jewish	Austria	1240k	501-850	high	mt_unknown,X_unknown	burial	650	800	725.0	228	12			73	22
+LEO098.AG	jewish	Austria	1240k	501-850	high	mt_unknown,X_unknown	burial	650	800	725.0	228	12			73	22
+LEO104.AG	jewish	Austria	1240k	501-850	high	mt_unknown,X_unknown	burial	650	800	725.0	228	12			73	22
+LEO139.AG	jewish	Austria	1240k	501-850	middle	mt_unknown,X_unknown	burial	650	800	725.0	228	12			74	11
+LEO153.AG	jewish	Austria	1240k	501-850	middle	mt_unknown	burial	650	800	725.0	228	12			74	11
+MA2198.SG	jewish	Turkey	Shotgun	-500-500	middle	mt_unknown,damage_unknown	burial	-350	-1	-176.0	241	1			63	1
+MDM002.SG	jewish	Netherlands	Shotgun	-500-500	high	mt_unknown	burial	420	565	492.0	242	1			38	1
+MGS001.AG	jewish	Austria	1240k	501-850	high	mt_unknown	burial	650	800	725.0	243	1			73	22
+MGS030.AG	jewish	Austria	1240k	501-850	middle	mt_unknown,X_unknown	burial	650	800	725.0	244	1			74	11
+MGS039.AG	jewish	Austria	1240k	501-850	high	mt_unknown	burial	650	800	725.0	245	5			73	22
+MGS055.AG	jewish	Austria	1240k	501-850	high	mt_unknown	burial	650	800	725.0	246	1			73	22
+MGS110.AG	jewish	Austria	1240k	501-850	high	mt_unknown,X_unknown	burial	650	800	725.0	247	2			73	22
+MGS115.AG	jewish	Austria	1240k	501-850	high	mt_unknown	burial	650	800	725.0	247	2			73	22
+MGS142.AG	jewish	Austria	1240k	501-850	middle	mt_unknown,X_unknown	burial	650	800	725.0	248	1			74	11
+MGS143.AG	jewish	Austria	1240k	501-850	high	mt_unknown,X_unknown	burial	650	800	725.0	249	1			73	22
+MGS150.AG	jewish	Austria	1240k	501-850	high	mt_unknown	burial	650	800	725.0	250	1			73	22
+MGS151.AG	jewish	Austria	1240k	501-850	high	mt_unknown,X_unknown	burial	650	800	725.0	251	1			73	22
+MGS174.AG	jewish	Austria	1240k	501-850	high	mt_unknown	burial	650	800	725.0	252	1			73	22
+MGS206.AG	jewish	Austria	1240k	501-850	middle	mt_unknown,X_unknown	burial	650	800	725.0	253	1			74	11
+MGS215.AG	jewish	Austria	1240k	501-850	middle	mt_unknown	burial	650	800	725.0	254	1			74	11
+MGS248.AG	jewish	Austria	1240k	501-850	high	mt_unknown	burial	650	800	725.0	245	5			73	22
+MGS263.AG	jewish	Austria	1240k	501-850	high	mt_unknown,X_unknown	burial	650	800	725.0	255	1			73	22
+MGS286.AG	jewish	Austria	1240k	501-850	high	mt_unknown,X_unknown	burial	650	800	725.0	256	1			73	22
+MGS292.AG	jewish	Austria	1240k	501-850	high	mt_unknown,X_unknown	burial	650	800	725.0	24	2			73	22
+MGS305.AG	jewish	Austria	1240k	501-850	high	mt_unknown	burial	650	800	725.0	257	1			73	22
+MGS307.AG	jewish	Austria	1240k	501-850	high	mt_unknown,X_unknown	burial	650	800	725.0	245	5			73	22
+MGS315.AG	jewish	Austria	1240k	501-850	high	mt_unknown,X_unknown	burial	650	800	725.0	245	5			73	22
+MGS316.AG	jewish	Austria	1240k	501-850	high	mt_unknown,X_unknown	burial	650	800	725.0	245	5			73	22
+MGS407.AG	jewish	Austria	1240k	501-850	middle	mt_unknown,X_unknown	burial	650	800	725.0	258	1			74	11
+MJ-43.SG	jewish	Russia	Shotgun	-500-500	middle	mt_unknown,damage_unknown	burial	-413	-229	-362.0	259	1			46	5
+MJ-44.SG	jewish	Russia	Shotgun	-500-500	middle	mt_unknown,damage_unknown	burial	-367	-155	-263.0	260	1			46	5
+MLE001.AG	jewish	Austria	1240k	-500-500	high	mt_unknown	burial	350	400	375.0	261	1			14	1
+MM-61.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown,warning	burial	578	649	617.0	262	1			85	26
+MT-74.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown,warning	burial	645	758	664.0	263	1			85	26
+NEV021.AG	mediterranean	Turkey	1240k	-500-500	high	damage_unknown	burial	66	332	190.0	264	1			61	6
+OAI013.AG	jewish	United Kingdom	1240k	501-850	high	mt_unknown	burial	400	1100	750.0	265	1			99	7
+OBT-3.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown,warning	burial	700	800	750.0	266	2			85	26
+OBT-56.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown,warning	burial	700	800	750.0	266	2			85	26
+PCA0059.SG	jewish	Poland	Shotgun	-500-500	high	mt_unknown	burial	47	74	60.0	267	1			40	2
+PCA0100.SG	jewish	Poland	Shotgun	-500-500	high	mt_unknown	burial	128	258	193.0	268	1			40	2
+POH003.AG	jewish	United Kingdom	1240k	501-850	high	mt_unknown	burial	400	1100	750.0	269	1			99	7
+PTL013.AG	jewish	Hungary	1240k	-500-500	middle	mt_unknown,damage_unknown	burial	450	500	475.0	16	4			28	5
+QED-2.SG	mediterranean	Lebanon	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	244	400	340.0	270	2			36	4
+QED-7.SG	jewish,mediterranean	Lebanon	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	237	389	323.0	270	2			36	4
+R10338.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	-759	3	-378.0	271	1			31	21
+R10341.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	-162	-51	-104.0	272	1			31	21
+R10477.SG	jewish	Slovenia	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	238	333	291.0	273	1			52	2
+R10499.SG	jewish	Portugal	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	257	404	341.0	274	2			42	2
+R105.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	400	600	500.0	275	1			31	21
+R10501.SG	jewish	Portugal	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	250	450	350.0	274	2			42	2
+R10631.SG	jewish	Poland	Shotgun	-500-500	middle	mt_unknown,damage_unknown	burial	-100	250	75.0	276	1			41	1
+R10658.SG	jewish	Austria	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	1	450	225.0	277	1			15	3
+R10660.SG	jewish	Austria	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	1	450	225.0	278	1			15	3
+R10665.SG	jewish	Austria	Shotgun	501-850	high	mt_unknown,damage_unknown	burial	660	774	715.0	279	1			75	1
+R10667.SG	jewish	Austria	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	124	217	170.0	280	1			15	3
+R10766.SG	jewish	Algeria	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	63	204	114.0	281	1			11	1
+R10838.SG	jewish	Lithuania	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	400	550	475.0	282	1			37	1
+R110.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	400	600	500.0	283	1			31	21
+R11118.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	1	400	200.0	284	1			31	21
+R11540.SG	jewish	Armenia	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	-405	-380	-391.0	285	1			13	2
+R11550.SG	jewish	France	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	257	404	341.0	286	1			23	4
+R11554.SG	jewish	France	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	100	450	275.0	287	1			23	4
+R11557.SG	jewish	France	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	261	413	363.0	288	1			23	4
+R11559.SG	jewish	France	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	100	450	275.0	289	1			23	4
+R11653.SG	jewish	Armenia	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	-450	550	50.0	290	1			13	2
+R11833.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	248	378	311.0	291	1			31	21
+R132.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	215	338	280.0	292	1			31	21
+R1545.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	1	400	200.0	293	1			31	21
+R1548.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	-27	300	136.0	294	1			31	21
+R1550.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	-27	300	136.0	295	1			31	21
+R2200.SG	jewish	Slovakia	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	-50	56	-10.0	296	1			51	2
+R2204.SG	jewish	Slovakia	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	100	200	150.0	297	1			51	2
+R32.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	300	700	500.0	298	1			31	21
+R37.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,warning	burial	1	400	200.0	299	1			31	21
+R3745.SG	jewish	Croatia	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	22	121	70.0	300	1			18	2
+R3746.SG	jewish	Croatia	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	127	227	177.0	301	1			18	2
+R38.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	1	400	200.0	302	1			31	21
+R42.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	26	126	87.0	303	1			31	21
+R436.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	1	200	100.0	304	1			31	21
+R437.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	-400	-200	-300.0	305	1			31	21
+R50.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	211	320	251.0	306	1			31	21
+R51.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	1	400	200.0	307	1			31	21
+R6701.SG	jewish	Serbia	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	236	331	289.0	308	1			49	2
+R68.SG	mediterranean	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	100	300	200.0	309	1			31	21
+R69.SG	jewish	Italy	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	100	300	200.0	310	1			31	21
+R81.SG	jewish	Italy	Shotgun	-500-500	middle	mt_unknown,damage_unknown	burial	1	200	100.0	311	1			32	1
+R9673.SG	jewish	Serbia	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	79	213	150.0	312	1			49	2
+RKC017.AG	jewish	Hungary	1240k	501-850	high	none	burial	650	800	725.0	313	1			84	37
+RKC029.AG	jewish	Hungary	1240k	501-850	high	none	burial	650	900	775.0	314	1			84	37
+RKF017.AG	jewish	Hungary	1240k	501-850	high	mt_unknown	burial	600	750	675.0	315	1			84	37
+RKF038.AG	jewish	Hungary	1240k	501-850	high	mt_unknown,X_unknown	burial	650	800	725.0	316	1			84	37
+RKF054.AG	jewish	Hungary	1240k	501-850	high	mt_unknown,X_unknown	burial	550	750	650.0	317	1			84	37
+RKF055.AG	jewish	Hungary	1240k	501-850	high	mt_unknown	burial	550	750	650.0	318	1			84	37
+RKF062.AG	jewish	Hungary	1240k	501-850	high	mt_unknown,X_unknown	burial	580	638	609.0	319	1			84	37
+RKF074.AG	jewish	Hungary	1240k	501-850	high	mt_unknown,X_unknown	hold	-650	-600	625.0	320	1			84	37
+RKF116.AG	jewish	Hungary	1240k	501-850	high	mt_unknown	burial	550	700	625.0	321	1			84	37
+RKF117.AG	jewish	Hungary	1240k	501-850	high	X_unknown	burial	550	750	650.0	322	1			84	37
+RKF124.AG	jewish	Hungary	1240k	501-850	high	mt_unknown,X_unknown	burial	550	700	625.0	323	1			84	37
+RKF134.AG	jewish	Hungary	1240k	501-850	high	mt_unknown	burial	550	750	650.0	324	1			84	37
+RKF189.AG	jewish	Hungary	1240k	501-850	high	mt_unknown	burial	550	750	650.0	325	1			84	37
+RKF222.AG	jewish	Hungary	1240k	501-850	high	none	burial	650	900	775.0	326	1			84	37
+RKF226.AG	jewish	Hungary	1240k	501-850	high	mt_unknown,X_unknown	burial	600	750	675.0	327	1			84	37
+RKF247.AG	jewish	Hungary	1240k	501-850	high	mt_unknown,X_unknown	burial	550	850	600.0	328	1			84	37
+RKO005.AG	jewish	Hungary	1240k	501-850	high	mt_unknown,X_unknown	burial	550	850	600.0	329	1			84	37
+RKO014.AG	jewish	Hungary	1240k	501-850	high	mt_unknown	burial	550	850	600.0	330	1			84	37
+RKO018.AG	jewish	Hungary	1240k	501-850	high	mt_unknown,X_unknown	burial	550	850	600.0	331	1			84	37
+ROQ13	jewish	Spain	TW_WGS	851-1399	high	none	burial	1348	1348	1348.0	52	26			6	3
+ROQ2	jewish	Spain	TW_WGS	851-1399	high	X_unknown	burial	1348	1348	1348.0	52	26			6	3
+ROQ3	jewish	Spain	TW_WGS	851-1399	high	none	burial	1348	1348	1348.0	332	1			6	3
+ROQ4	jewish	Spain	TW_WGS	851-1399	high	X_unknown	burial	1348	1348	1348.0	52	26			7	3
+ROQ5	jewish	Spain	TW_WGS	851-1399	middle	none	burial	1348	1348	1348.0	52	26			7	3
+ROQ7	jewish	Spain	TW_WGS	851-1399	middle	X_unknown	burial	1348	1348	1348.0	52	26			7	3
+SBL001.AG	jewish	Kazakhstan	1240k	-500-500	middle	mt_unknown	burial	-600	-200	-400.0	333	1			34	2
+SFI-15.SG	jewish	Lebanon	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	-170	17	-77.0	334	1			36	4
+SFI-50.SG	jewish	Lebanon	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	-550	-300	-425.0	335	1			36	4
+SGZ001.AG	jewish	Kazakhstan	1240k	-500-500	high	mt_unknown	burial	-375	-201	-276.0	336	1			33	2
+SGZ002.AG	jewish	Kazakhstan	1240k	-500-500	high	mt_unknown	burial	-500	-300	-400.0	337	1			33	2
+SHD001.AG	jewish	Russia	1240k	-500-500	high	mt_unknown	burial	-500	-200	-350.0	338	1			44	17
+SMV001.AG	jewish	Russia	1240k	-500-500	high	mt_unknown	burial	-401	-231	-345.0	339	1			44	17
+SMV002.AG	jewish	Russia	1240k	-500-500	high	mt_unknown	burial	-400	-200	-300.0	340	1			44	17
+SSD-35.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown	burial	652	773	691.0	341	1			85	26
+ST3037.SG	jewish	Belgium	Shotgun	501-850	high	mt_unknown,damage_unknown	burial	700	1000	850.0	342	1			76	5
+SZ15.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown	burial	400	650	525.0	343	1			85	26
+SZ2.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown	burial	400	650	525.0	344	1			85	26
+SZ23.AG	jewish	Hungary	1240k	501-850	high	mt_unknown	burial	400	650	525.0	345	1			84	37
+SZ43.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown	burial	438	605	557.0	346	1			85	26
+SZF-181.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown	burial	651	773	683.0	347	1			85	26
+SZF-371.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown	burial	650	700	675.0	348	1			85	26
+SZK-180.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown,warning	burial	650	700	675.0	349	1			85	26
+SZKT-311.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown,warning	burial	650	700	675.0	350	1			85	26
+SZRV-147.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown,warning	burial	650	700	675.0	351	1			85	26
+SZRV-67.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown	burial	700	800	750.0	352	1			85	26
+TAQ002.AG	jewish	Italy	1240k	-500-500	high	mt_unknown,damage_unknown	burial	-99	72	-10.0	353	1			30	15
+TAQ004.AG	jewish	Italy	1240k	-500-500	high	mt_unknown,damage_unknown	burial	-400	-1	-201.0	354	1			30	15
+TAQ018.AG	jewish	Italy	1240k	-500-500	high	mt_unknown,damage_unknown	burial	-400	-1	-201.0	355	1			30	15
+TGB023.AG	jewish	Hungary	1240k	-500-500	middle	mt_unknown,damage_unknown	burial	400	600	500.0	356	3			28	5
+TGH015.AG	jewish	Hungary	1240k	-500-500	middle	mt_unknown,damage_unknown	burial	400	600	500.0	356	3			28	5
+TGH016.AG	jewish	Hungary	1240k	-500-500	middle	mt_unknown,damage_unknown	burial	400	600	500.0	356	3			28	5
+TGH058.AG	jewish	Hungary	1240k	-500-500	low	mt_unknown,damage_unknown	burial	400	600	500.0	16	4			27	1
+TGH068.AG	jewish	Hungary	1240k	-500-500	middle	mt_unknown,damage_unknown	burial	400	600	500.0	357	1			28	5
+TMH-509.SG	jewish	Hungary	Shotgun	501-850	high	mt_unknown,warning	burial	700	900	800.0	358	1			85	26
+UKR045.SG	jewish	Ukraine	Shotgun	-500-500	middle	mt_unknown,damage_unknown	burial	300	400	350.0	359	1			65	5
+UKR051.SG	jewish	Ukraine	Shotgun	-500-500	middle	mt_unknown,damage_unknown	burial	-150	-1	-76.0	360	1			65	5
+UKR090-I.SG	jewish	Ukraine	Shotgun	-500-500	middle	mt_unknown,damage_unknown	burial	-400	-300	-350.0	361	1			65	5
+UKR132.SG	jewish	Ukraine	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	-500	-300	-400.0	362	1			64	1
+UKR152.SG	jewish	Ukraine	Shotgun	-500-500	middle	mt_unknown,damage_unknown	burial	-392	-206	-295.0	363	1			65	5
+UKR174-I.SG	jewish	Ukraine	Shotgun	-500-500	middle	mt_unknown,damage_unknown	burial	-359	-104	-244.0	364	1			65	5
+UN129.TW	jewish	France	Twist1.4M	-500-500	high	mt_unknown	burial	-150	-50	-100.0	365	1			24	1
+VEN013.AG	jewish	Italy	1240k	501-850	middle	mt_unknown,damage_unknown,warning	burial	600	800	700.0	366	1			88	2
+VEN015.AG	jewish,mediterranean	Italy	1240k	501-850	high	mt_unknown,damage_unknown	burial	670	775	700.0	367	1			87	3
+VK291.SG	jewish	Denmark	Shotgun	501-850	high	mt_unknown,damage_unknown	burial	800	900	850.0	368	1			80	1
+VK482.SG	jewish	Estonia	Shotgun	501-850	high	mt_unknown,damage_unknown	burial	700	800	750.0	369	1			81	3
+VK486.SG	jewish	Estonia	Shotgun	501-850	high	mt_unknown,damage_unknown	burial	700	800	750.0	370	1			81	3
+VK492.SG	jewish	Estonia	Shotgun	501-850	high	mt_unknown,damage_unknown	burial	700	800	750.0	371	1			81	3
+VK523.SG	jewish	Norway	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	1	1000	500.0	372	1			39	2
+VK529.SG	jewish	Norway	Shotgun	501-850	high	mt_unknown,damage_unknown	burial	700	900	800.0	373	1			90	1
+VK532.SG	jewish	Denmark	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	1	200	100.0	374	1			22	1
+WBK05.SG	jewish	United Kingdom	Shotgun	-500-500	high	mt_unknown,X_unknown,damage_unknown	burial	26	205	107.0	375	1			67	7
+WBK105.SG	jewish	United Kingdom	Shotgun	-500-500	high	mt_unknown,X_unknown,damage_unknown	burial	-167	8	-79.0	376	2			67	7
+WBK19.SG	jewish	United Kingdom	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	-45	120	34.0	377	1			67	7
+WBK20.SG	jewish	United Kingdom	Shotgun	-500-500	high	mt_unknown,X_unknown,damage_unknown	burial	26	207	112.0	378	1			67	7
+WBK40.SG	jewish	United Kingdom	Shotgun	-500-500	high	mt_unknown,damage_unknown	burial	-200	50	-75.0	376	2			67	7
+WBK43.SG	jewish	United Kingdom	Shotgun	-500-500	high	mt_unknown,X_unknown,damage_unknown	burial	-160	20	-61.0	379	1			67	7
+fra016_France.SG	jewish	France	Shotgun	501-850	high	mt_unknown,damage_unknown,warning	burial	600	700	650.0	380	1			82	1
+gun011.SG	jewish	Canary Islands	Shotgun	501-850	high	mt_unknown,damage_unknown	burial	704	887	813.0	381	1			77	1
+hvr009.SG	jewish	Norway	Shotgun	-500-500	high	mt_unknown	burial	60	215	137.0	382	1			39	2
+lau001.SG	jewish	Sweden	Shotgun	501-850	high	mt_unknown	burial	500	1050	775.0	383	1			96	1
+ldo054.SG	jewish	Spain	Shotgun	501-850	high	mt_unknown,damage_unknown	burial	500	1000	750.0	384	1			95	3
+ldo060.SG	jewish	Spain	Shotgun	501-850	high	mt_unknown,X_unknown,damage_unknown	burial	500	1000	750.0	385	1			95	3
+ldo254.SG	jewish	Spain	Shotgun	501-850	high	mt_unknown,damage_unknown	burial	500	1000	750.0	386	1			95	3
+snb018.SG	jewish	Sweden	Shotgun	-500-500	high	mt_unknown	burial	450	500	475.0	387	1			58	1

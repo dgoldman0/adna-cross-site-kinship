@@ -1,0 +1,12 @@
+model	panel	linked	tried	adequate	scores	passed
+frozen	interpanel	0	33960	33870	11830	11720
+frozen	interpanel	1	13281	13261	5037	4982
+frozen	other	0	7301	7281	2413	2386
+frozen	other	1	539	537	206	205
+frozen	pacific	0	66792	66763	56204	56125
+frozen	pacific	1	41702	41661	34763	34724
+retained	interpanel	0	126	125	35	35
+retained	interpanel	1	40	40	13	13
+retained	other	0	7301	7281	2413	2386
+retained	other	1	539	537	206	205
+retained	pacific	0	2	2	1	1

@@ -1,0 +1,2 @@
+test	measure	observed	draws	mean	low	high	as_large	upper_tail	variable	shared	variable_starts
+conditional	starts_with_marker_support	24	9999	15.3851	11	20	10	0.0011	1	56	33
