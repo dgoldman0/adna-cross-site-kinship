@@ -29,7 +29,7 @@ The [Mariana Islands family network](02_pacific/network/README.md) uses all 7,14
 
 - [`05_americas/`](05_americas/README.md) — **The Americas before and around European contact.** The [continental sweep](05_americas/continent/README.md) tested 707,651 pairs among 1,223 people and recovered 139 of 196 recorded pairs. The regional fits brought the combined total to 153. The [pair explorer](05_americas/continent/outputs/explorer.html) compares the expanded analysis with regional fits, two Caribbean date groups and the [first six-area sweep](05_americas/sweep/README.md).
 
-- [`06_kinship_benchmark/`](06_kinship_benchmark/README.md) — **What accounts for kinship discoveries?** Design only. Compare detectors on the same people, measure what the search rules add, and [test whether an agent follows those rules](06_kinship_benchmark/AGENT_TEST.md) across environments. Evaluate discretionary review separately.
+- [`06_kinship_benchmark/`](06_kinship_benchmark/README.md) — **What accounts for kinship discoveries?** Design only. Compare detectors on the same people, measure what the search rules add, and [benchmark speed and cost per recovery](06_kinship_benchmark/EFFICIENCY.md) as cohorts grow. [Test whether an agent follows the rules](06_kinship_benchmark/AGENT_TEST.md) across environments and evaluate discretionary review separately.
 
 ## Data Policy & Reproducibility
 

@@ -15,6 +15,16 @@ TEMPLATES = {
         "cpu_seconds peak_ram_mib peak_disk_mib tool_calls status first_divergence "
         "outputs_sha256"
     ),
+    "resources": (
+        "attempt_id panel roster_sha256 calls_sha256 path round stage status host_lock "
+        "cache_state workers people markers possible_pairs scored_pairs withheld_pairs "
+        "referrals segment_pairs wall_seconds cpu_seconds peak_ram_mib peak_scratch_mib "
+        "retained_bytes transfer_bytes"
+    ),
+    "effort": (
+        "attempt_id stage actor action_id scope_id intervention_kind active_seconds "
+        "wait_seconds tool_calls cost currency"
+    ),
     "actions": (
         "attempt_id event_index time_utc actor rule_id scope_id observed_action "
         "evidence_id parameters_id input_sha256 output_sha256 stated_reason "
@@ -88,6 +98,12 @@ def main():
     if panels != planned:
         raise ValueError("Simulation composition or pairing changed")
 
+    sizes = table("scaling.tsv", "people possible_pairs rounds")
+    if sizes != [
+        (str(n), str(n * (n - 1) // 2), "3") for n in (128, 256, 512, 1024, 1223)
+    ]:
+        raise ValueError("Unexpected scaling panels, pair counts or timing rounds")
+
     rules = table("rules.tsv", "rule_id stage required_action preserve stop_if")
     stages = "inputs roster panels markers detection segments routes background review seal"
     if [r[:2] for r in rules] != [
@@ -98,8 +114,21 @@ def main():
     contrasts = table("comparisons.tsv", "contrast left right population endpoint")
     names = ("detector rank ordinary transfer same_check same_budget widen bypass "
              "background refit reach combine repeatability adherence context judgment")
-    if [r[0] for r in contrasts] != names.split() or any(r[1] == r[2] for r in contrasts):
+    timing = [
+        ("native_cost", "adaptive_flag", "read_native", "scaling", "throughput_and_cost"),
+        ("pipeline_cost", "adaptive_trigger_stable", "read_native_stable",
+         "scaling", "throughput_and_cost"),
+        ("wider_cost", "adaptive_trigger_stable", "adaptive_wide_stable",
+         "scaling", "incremental_recovery"),
+        ("direct_cost", "adaptive_wide_stable", "direct_stable",
+         "scaling", "incremental_recovery"),
+        ("review_cost", "fixed_list", "reviewer_list", "pooled_public", "interventions_and_time"),
+    ]
+    original = contrasts[:-len(timing)]
+    if [r[0] for r in original] != names.split() or any(r[1] == r[2] for r in original):
         raise ValueError("Missing, reordered or degenerate comparison")
+    if contrasts[-len(timing):] != timing:
+        raise ValueError("Efficiency comparisons differ from the registered paths")
 
     for name, fields in TEMPLATES.items():
         if table(f"templates/{name}.tsv", fields):
