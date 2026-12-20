@@ -51,6 +51,8 @@ The [Austrian replication of Study 8](08_joint_pedigrees/moedling/README.md) rec
 
 - [Study 11. Choosing among families from shared DNA](11_collective_matching/README.md) hid every outside relationship of each person or pair of relatives in the Pacific network. The strongest individual match selected a recorded family outright for 61 of 62 eligible people and all 95 eligible pairs. Combining two comparisons involving different people matched those results on all markers. On transversions alone it raised recovery from 91 to 93 pairs. The 95 searches came from five connected groups.
 
+An [external test of the two rankings](11_collective_matching/validation/README.md) covered 148 searches from 19 family groups in six other panels. Both rankings chose the correct family outright 145 times on all markers. Combining two comparisons added a single transversion recovery in Britain and none in the 39 lower-coverage searches. The strongest individual match remains the recommended ranking.
+
 ## Data Policy & Reproducibility
 
 All analyses use public ancient DNA archives (`AADR v66.p1`, ENA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 digests in each study's `outputs/inputs.tsv` and ENA provenance manifests. Large genotype matrices and raw sequencing intermediates remain outside Git inside `work/`; every study ships a standalone `verify.py` regression suite.

@@ -7,11 +7,13 @@ in a narrower setting. Using transversions alone, the two comparisons
 recovered two families that the single best match missed, one on Guam and
 one on Saipan.
 
-The full scan left little room for improvement. The one unresolved person
-had no qualifying stretch with anyone in any candidate family. Both earlier
-genome-wide screens had flagged his recorded relationship. Keep those leads
-in view, rank families by the strongest individual match and use the second
-comparison as a check when few markers are available.
+The [external validation](validation/README.md) found one extra transversion
+recovery in 148 searches across six panels. The gain came from a well-covered
+British pair. Both rules made the same all-marker choices. Keep the strongest
+individual match as the ranking rule and retain genome-wide leads. The one
+unresolved person in the Pacific scan had no qualifying stretch with anyone
+in any candidate family. Both earlier genome-wide screens had flagged his
+recorded relationship.
 
 [Registered design](DESIGN.md) · [Family choices](outputs/results.tsv) ·
 [Recovery by method](outputs/summary.tsv) · [Background comparisons](outputs/background.tsv) ·
@@ -182,9 +184,9 @@ and 1,637 of 1,651 eligible pairs. The earlier study measured 35 of the
 70,125 possible comparisons with its segment scanner. No eligible search
 had complete measurements.
 
-A useful replication would sample more distinct families, with a separate
-test for sparse data. It would need comparable length measurements and
-reviewed labels. Neither European cohort has supplied a replication here.
+The [subsequent validation](validation/README.md) measured six other
+panels with the same scanner. It included 19 groups supplying pairs of
+relatives and a separate check of 39 lower-coverage searches.
 
 ## Reproduction
 
