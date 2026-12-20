@@ -51,14 +51,28 @@ def report(panels, timing, paths):
             wall = sum(float(t["wall_s"]) for t in entries)
             cpu = sum(float(t["cpu_s"]) for t in entries)
             peak = max(int(t["peak_group_bytes"]) for t in entries)
-            total = wall + float(timing[n, "prepare"]["wall_s"])
-            print(n, name, f"{wall:.3f} {cpu:.3f} {peak/2**30:.3f} {total:.3f}")
+            # A raw distance calculation starts after conversion, outside the packed-panel clock.
+            total = "NA" if name == "plink_distance_only" else f"{wall + float(timing[n, 'prepare']['wall_s']):.3f}"
+            print(n, name, f"{wall:.3f} {cpu:.3f} {peak/2**30:.3f}", total)
 
 
 def main():
     panels = records("outputs/calibration_panels.tsv")
     timing = {(int(r["people"]), r["stage"]): r for r in records("outputs/calibration_times.tsv")}
     report(panels, timing, PATHS)
+
+    ranked = records("outputs/plink_panels.tsv")
+    ranked_times = {(int(r["people"]), r["stage"]): r for r in records("outputs/plink_times.tsv")}
+    print("PLINK matrix stages and equal-capacity paths. Each PLINK list includes conversion.")
+    report(ranked, ranked_times, RANK_PATHS)
+    print("With both formats available, calculated from the same stages including segment checks")
+    print("people adaptive_s plink_s shared_slots stable_shared stable_adaptive_only stable_plink_only")
+    for r in ranked:
+        n = int(r["people"])
+        shared = int(r["stable_both"])
+        plink = sum(float(ranked_times[n, s]["wall_s"]) for s in ("plink_distance", "plink_top_stable"))
+        print(n, ranked_times[n, "adaptive_top_stable"]["wall_s"], f"{plink:.3f}", r["both"],
+              shared, int(r["adaptive_stable"])-shared, int(r["plink_stable"])-shared)
 
     # A capacity scenario for the unmodified READv2 process, without conversion.
     # Two READv2 calls per size and round in the prospective comparison.

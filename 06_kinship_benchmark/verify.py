@@ -84,6 +84,8 @@ def calibration(inputs):
     for name, expected in (
         ("calibration_panels.tsv", "1d3f05a8027383be521ca3b2eb0d8d0e96f5a99c2802d5bb66b38b434c880641"),
         ("calibration_times.tsv", "b1c580f09c6f8bde8e71a5e04547debcceae97195a7967cfc4adfc939b20575c"),
+        ("plink_panels.tsv", "448ff39eb8db50a3fa8d641228ed3a3f6f3ebb4030341600f09ee3ee44d6e1e8"),
+        ("plink_times.tsv", "d71a4c3ebc277d738d619f5c436c4c8eef1514b090121d26f0130cb405d0d912"),
     ):
         if hashlib.sha256((HERE/"outputs"/name).read_bytes()).hexdigest() != expected:
             raise ValueError(f"Artifact differs from the audited compute-host copy: {name}")
@@ -114,12 +116,42 @@ def calibration(inputs):
                 int(r["read_referrals"]) <= int(r["possible"]) and
                 0 <= int(r["joint"]) <= int(r["sweep"])):
             raise ValueError("Invalid pilot accounting")
-    times = table("outputs/calibration_times.tsv",
-                  "people stage utc exit_code wall_s cpu_s peak_group_bytes largest_process_kib")
-    stages = "prepare convert roundtrip read ordinary wide sweep native follow".split()
-    if sorted(row[:2] for row in times) != sorted((p[0], s) for p in panels for s in stages):
-        raise ValueError("Missing or repeated stage")
-    check_times(times)
+    original = [dict(zip(header.split(), rec)) for rec in panels]
+    plink_calibration(original, inputs[-1][3])
+    for name, stages in (
+        ("calibration", "prepare convert roundtrip read ordinary wide sweep native follow"),
+        ("plink", "prepare plink_convert plink_check plink_distance adaptive_top plink_top "
+                  "adaptive_top_stable plink_top_stable"),
+    ):
+        times = table(f"outputs/{name}_times.tsv",
+                      "people stage utc exit_code wall_s cpu_s peak_group_bytes largest_process_kib")
+        expected = sorted((p[0], s) for p in panels for s in stages.split())
+        if sorted(row[:2] for row in times) != expected:
+            raise ValueError(f"Missing or repeated {name} stage")
+        check_times(times)
+
+
+def plink_calibration(original, binary):
+    header = ("people roster_sha256 calls_sha256 markers possible distances eligible slots both "
+              "stable_both adaptive_stable plink_stable plink_sha256 options_sha256 "
+              "matrix_sha256 sweep_sha256")
+    panels = table("outputs/plink_panels.tsv", header)
+    options = hashlib.sha256((HERE/"plink.args").read_bytes()).hexdigest()
+    for ref, row in zip(original, panels, strict=True):
+        r = dict(zip(header.split(), row))
+        shared = "people roster_sha256 calls_sha256 markers possible sweep_sha256".split()
+        if (any(r[k] != ref[k] for k in shared) or r["eligible"] != ref["sweep"] or
+                r["distances"] != ref["read_pairs"] or r["plink_sha256"] != binary or
+                r["options_sha256"] != options or not re.fullmatch("[0-9a-f]{64}", r["matrix_sha256"])):
+            raise ValueError("PLINK measurements differ from the pilot inputs or specification")
+        slots, both, stable, adaptive, plink = (
+            int(r[k]) for k in ("slots", "both", "stable_both", "adaptive_stable", "plink_stable")
+        )
+        if not (slots == min(25, (int(r["eligible"]) + 99) // 100) and
+                0 <= stable <= both <= slots and 2*slots-both <= int(r["eligible"]) and
+                0 <= adaptive-stable <= slots-both and 0 <= plink-stable <= slots-both and
+                adaptive+plink-stable <= int(ref["joint"])):
+            raise ValueError("Invalid shortlist capacity, intersection or stable-pair count")
 
 
 def main():
@@ -214,7 +246,7 @@ def main():
         if table(f"templates/{name}.tsv", fields):
             raise ValueError(f"Keep observations outside the {name} template")
     calibration(inputs)
-    print("Verified the study plan, PLINK specification, pilot rosters, pair counts and original timings.")
+    print("Verified the study plan, both calibrations, matched inputs, shortlist counts and timings.")
 
 
 if __name__ == "__main__":

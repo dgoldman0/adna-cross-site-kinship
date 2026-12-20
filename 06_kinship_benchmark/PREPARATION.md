@@ -1,6 +1,6 @@
 # Preparing the benchmark
 
-**Current state** — The [development pilot](CALIBRATION.md) measured computational cost on existing public data. The [PLINK extension](PLINK.md) awaits a separate calibration on GEEKOM. The full study remains on hold. No timed start or automatic resumption is part of this plan. The [offline checker](verify.py) reads the design, reference metadata and compact pilot records. The [compute-host audit](audit_calibration.py) checks the underlying pilot results.
+**Current state** — GEEKOM completed the [original cost pilot](CALIBRATION.md) and [PLINK calibration](PLINK.md) at 128 and 256 people. The full study remains on hold. No timed start or automatic resumption is part of this plan. The [offline checker](verify.py) reads the design, reference metadata and compact pilot records. Separate audits check the underlying [original](audit_calibration.py) and [PLINK](audit_plink.py) measurements on the compute host.
 
 ## Before execution
 

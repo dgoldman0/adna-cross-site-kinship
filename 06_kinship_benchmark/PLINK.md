@@ -1,10 +1,38 @@
 # Comparing PLINK and adaptive rankings
 
-**The two-panel calibration is pending.** How quickly can PLINK compute all pairwise distances? Does any time advantage persist when each search must return the same number of eligible pairs and test them for shared stretches of DNA?
+**The adaptive ranking selected more pairs with stable segments at both sizes.** Among 256 people, 20 of its 25 pairs passed the segment check, including all 12 that passed from PLINK's list. Subtracting the measured file conversion time left less than 0.2 seconds between the two searches at either size. GEEKOM completed one pass per size on 20 December 2026. Relationship labels stayed sealed.
+
+## Which pairs passed?
+
+Both searches ranked the same eligible pairs in each panel. A pair passed when the same 12-centimorgan stretch recurred on all markers and on transversions in at least 11 of 20 marker selections. The [panel records](outputs/plink_panels.tsv) give the list intersections and segment outcomes.
+
+| People | Eligible pairs | On both lists of 25 | Passed from both lists | Passed only from adaptive list | Passed only from PLINK list |
+|---:|---:|---:|---:|---:|---:|
+| 128 | 7,493 | 16 | 6 | 4 | 0 |
+| 256 | 30,406 | 15 | 12 | 8 | 0 |
+
+At 256 people the lists differed by ten choices each. Eight of the adaptive ranking's ten choices passed, compared with zero of PLINK's ten. At 128 people the corresponding counts were four of nine and zero of nine. The smaller panel is a subset of the larger one. Both searches used the adaptive background model for the segment check, so these results measure how well each ranking anticipates that check. The [full study](DESIGN.md#reporting-limits) will assess recovery of relatives and errors independently.
+
+## Where the time went
+
+PLINK calculated all 32,640 distances in the larger panel in 0.473 seconds after conversion. The complete PLINK search also had to convert the packed calls, establish eligibility and fit the adaptive background for the common segment check. The [timings](outputs/plink_times.tsv) below start with the packed panel except for the first row, which starts with the converted files.
+
+| Endpoint | 128 people, elapsed seconds | 256 people, elapsed seconds | 256 people, CPU seconds | 256 people, peak GiB |
+|---|---:|---:|---:|---:|
+| PLINK distances on converted files | 0.232 | 0.473 | 0.978 | 0.026 |
+| PLINK distances including conversion | 2.614 | 3.892 | 4.396 | 0.834 |
+| Adaptive top 25 | 2.901 | 6.670 | 6.669 | 0.853 |
+| PLINK top 25 | 4.843 | 8.111 | 8.614 | 0.853 |
+| Adaptive top 25 with segment checks | 4.070 | 8.548 | 25.359 | 0.854 |
+| PLINK top 25 with segment checks | 6.640 | 11.839 | 22.921 | 0.853 |
+
+On the larger panel the adaptive search finished 3.291 seconds sooner but used 2.438 more CPU seconds across workers. Conversion alone took 3.419 seconds. Subtracting that stage gives 8.420 seconds for PLINK with segment checks, compared with 8.548 for the adaptive search. At 128 people subtracting 2.382 seconds gives 4.258 versus 4.070 seconds. These calculations assume both input formats are already available. They reuse the measured stages. A single pass cannot resolve such small timing differences reliably.
+
+Preparing the two subsets took 0.963 and 1.058 seconds respectively. Both complete searches still need the packed calls for the adaptive fit. The time saved by reusing converted files therefore depends on which inputs a study already holds.
 
 ## What the comparison measures
 
-The [original pilot](CALIBRATION.md) leaves 7,493 eligible pairs among 128 people and 30,406 among 256. Each ranking therefore gets 25 slots at each size under the [capacity rule](DESIGN.md#review-at-equal-capacity). Keep the relationship labels sealed. Report how many pairs appear on both lists and how many referrals survive the same segment check. The [full study](DESIGN.md#reporting-limits) will measure recovery and errors.
+The [original pilot](CALIBRATION.md) supplied the reference roster and exhaustive segment measurements. The [capacity rule](DESIGN.md#review-at-equal-capacity) selects 1% of the eligible set, rounded up and capped at 25 pairs. Both panels reached the cap.
 
 The [PLINK options](plink.args) request a square double-precision matrix of one minus identity by state. [Flat missingness correction](https://www.cog-genomics.org/plink/1.9/distance) gives equal weight to each jointly observed marker. With homozygous or missing calls only, a distance multiplied by overlap must be within 0.000001 of an integer mismatch count. Divide that count by overlap before ranking so roundoff cannot decide ties. A pair without overlap has no score. Use the ordered opaque identifiers `P0000`, `P0001` and so on as the tie keys. The PLINK comparison makes no pedigree calls.
 
@@ -16,7 +44,11 @@ The [PLINK options](plink.args) request a square double-precision matrix of one 
 
 For this calibration only, measure conversion and the PLINK matrix once per size. Add both stages once to each PLINK list total. Sum elapsed and CPU seconds across sequential stages and take the largest memory peak. Show subset preparation separately. Exclude the technical round trip and the independent audit. The [formal timing rounds](EFFICIENCY.md#measurement) repeat all required work independently. Timing the raw matrix alone cannot establish which search reaches the shared endpoint first.
 
-## Reproduction on the compute host
+## Verification and reproduction
+
+The [compute-host audit](audit_plink.py) verified all 8,128 and 32,640 pairwise distances against direct counts on 457,999 and 512,007 markers respectively. The rebuilt rosters, packed calls and converted files matched the original digests. The audit reproduced both ordered lists from the original adaptive scores or direct mismatch counts. For every referral the disposition, intervals and both sets of marker votes matched the exhaustive results. The original pilot files remained unchanged.
+
+Run `python3 -B verify.py` and `python3 -B pilot_costs.py` in this directory to check the compact records and reproduce the timing totals offline. The recorded run used the [registered procedure](DESIGN.md#development-calibration-before-the-full-study) and code at revision `39e0c007656c28c3f53ca2d214c36fb0f54412f0` on the same Ryzen AI Max+ 395 host as the first pilot. The executable came from a verified copy of the Ubuntu package below.
 
 Use the [original environment and public source files](CALIBRATION.md#reproduction), including the original adaptive and sweep code. Set `ADAPTIVE_PY`, `ARCHIVE_DIR` and `PILOT_FILE` to absolute paths as before. Preserve the original calibration directory as `REFERENCE_WORK`. The audit reads its two `sweep/panel` directories. Neither READv2 nor an exhaustive rerun is part of this exercise.
 
@@ -55,4 +87,4 @@ nice -n 15 "$ADAPTIVE_PY" -B audit_plink.py "$CALIBRATION_WORK" "$REFERENCE_WORK
   "$ARCHIVE_DIR/v66.p1_2M_compatibility.aadr.patch.PUB.snp" 128 256
 ```
 
-The [audit](audit_plink.py) recounts mismatches from the masked calls, reconstructs both rankings independently and checks eligibility, referral order, interval coordinates, dispositions and both sets of marker votes against the exhaustive pilot. A discrepancy blocks the timing comparison. Only the aggregate `plink_panels.tsv` and `plink_times.tsv` need to leave the compute host. Keep the original pilot records separate.
+A discrepancy in the audit blocks the timing comparison. Only the aggregate `plink_panels.tsv` and `plink_times.tsv` need to leave the compute host. Keep the original pilot records separate.
