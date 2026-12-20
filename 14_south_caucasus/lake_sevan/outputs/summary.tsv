@@ -1,0 +1,5 @@
+location	pairs	scored	recorded	recovered	stable_recorded	leads	stable_leads	recurrent_outside_screen
+all	1326	1326	7	7	7	8	8	0
+same	354	354	3	3	3	4	4	0
+under_10	0	0	0	0	0	0	0	0
+at_least_10	972	972	4	4	4	4	4	0

@@ -1,0 +1,199 @@
+{"build":"GRCh37","kind":"panel","min_cm":4,"name":"Lake Sevan recorded families","schema":1}
+{"assay":"DA35.SG","date":"1421-1134 calBCE (3050±42 BP, UBA-33655)","id":"DA35.SG","kind":"person","master_id":"DA35","mean_ce":"-1309.0","reserved":false,"review":"Pass","root":false,"site":"Lchashen (Gegharkunik Province, Sevan Municipality)"}
+{"assay":"I15729.AG","date":"1250-1150 BCE","id":"I15729.AG","kind":"person","master_id":"I15729","mean_ce":"-1200.0","reserved":false,"review":"Pass","root":false,"site":"Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)"}
+{"assay":"I15731.AG","date":"1450-1250 BCE","id":"I15731.AG","kind":"person","master_id":"I15731","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":true,"site":"Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)"}
+{"assay":"I15732.AG","date":"1439-1293 calBCE (3110±25 BP, PSUAMS-7162)","id":"I15732.AG","kind":"person","master_id":"I15732","mean_ce":"-1368.0","reserved":false,"review":"Pass","root":false,"site":"Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)"}
+{"assay":"I15733.AG","date":"1434-1300 calBCE (3110±20 BP, UCIAMS-226541, PSUG-5449)","id":"I15733.AG","kind":"person","master_id":"I15733","mean_ce":"-1370.0","reserved":false,"review":"Pass","root":false,"site":"Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)"}
+{"assay":"I15734.AG","date":"1438-1302 calBCE (3115±20 BP, PSUAMS-7201)","id":"I15734.AG","kind":"person","master_id":"I15734","mean_ce":"-1375.0","reserved":false,"review":"Pass","root":false,"site":"Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)"}
+{"assay":"I15748.AG","date":"1450-1250 BCE","id":"I15748.AG","kind":"person","master_id":"I15748","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)"}
+{"assay":"I15749.AG","date":"1250-1150 BCE","id":"I15749.AG","kind":"person","master_id":"I15749","mean_ce":"-1200.0","reserved":false,"review":"Pass","root":false,"site":"Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)"}
+{"assay":"I15750.AG","date":"1450-1250 BCE","id":"I15750.AG","kind":"person","master_id":"I15750","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)"}
+{"assay":"I18166.AG","date":"1450-1250 BCE","id":"I18166.AG","kind":"person","master_id":"I18166","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":true,"site":"Lchashen (Gegharkunik Province, Sevan Municipality)"}
+{"assay":"I18167.AG","date":"1450-1250 BCE","id":"I18167.AG","kind":"person","master_id":"I18167","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Lchashen (Gegharkunik Province, Sevan Municipality)"}
+{"assay":"I18168.AG","date":"1450-1250 BCE","id":"I18168.AG","kind":"person","master_id":"I18168","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Lchashen (Gegharkunik Province, Sevan Municipality)"}
+{"assay":"I18267.AG","date":"1450-1250 BCE","id":"I18267.AG","kind":"person","master_id":"I18267","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Lchashen (Gegharkunik Province, Sevan Municipality)"}
+{"assay":"I18269.AG","date":"1450-1250 BCE","id":"I18269.AG","kind":"person","master_id":"I18269","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Lchashen (Gegharkunik Province, Sevan Municipality)"}
+{"assay":"I18270.AG","date":"1450-1250 BCE","id":"I18270.AG","kind":"person","master_id":"I18270","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Lchashen (Gegharkunik Province, Sevan Municipality)"}
+{"assay":"I18271.AG","date":"1450-1250 BCE","id":"I18271.AG","kind":"person","master_id":"I18271","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Lchashen (Gegharkunik Province, Sevan Municipality)"}
+{"assay":"I18272.AG","date":"1450-1250 BCE","id":"I18272.AG","kind":"person","master_id":"I18272","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Lchashen (Gegharkunik Province, Sevan Municipality)"}
+{"assay":"I18273.AG","date":"1450-1250 BCE","id":"I18273.AG","kind":"person","master_id":"I18273","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Lchashen (Gegharkunik Province, Sevan Municipality)"}
+{"assay":"I18274.AG","date":"1250-1150 BCE","id":"I18274.AG","kind":"person","master_id":"I18274","mean_ce":"-1200.0","reserved":false,"review":"Pass","root":false,"site":"Lchashen (Gegharkunik Province, Sevan Municipality)"}
+{"assay":"I18275.AG","date":"1450-1250 BCE","id":"I18275.AG","kind":"person","master_id":"I18275","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Lchashen (Gegharkunik Province, Sevan Municipality)"}
+{"assay":"I18276.AG","date":"1450-1250 BCE","id":"I18276.AG","kind":"person","master_id":"I18276","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":true,"site":"Lchashen (Gegharkunik Province, Sevan Municipality)"}
+{"assay":"I18277.AG","date":"1450-1250 BCE","id":"I18277.AG","kind":"person","master_id":"I18277","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Lchashen (Gegharkunik Province, Sevan Municipality)"}
+{"assay":"I18278.AG","date":"1450-1250 BCE","id":"I18278.AG","kind":"person","master_id":"I18278","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Lchashen (Gegharkunik Province, Sevan Municipality)"}
+{"assay":"I18279.AG","date":"1450-1250 BCE","id":"I18279.AG","kind":"person","master_id":"I18279","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Lchashen (Gegharkunik Province, Sevan Municipality)"}
+{"assay":"I18280.AG","date":"1450-1250 BCE","id":"I18280.AG","kind":"person","master_id":"I18280","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Lchashen (Gegharkunik Province, Sevan Municipality)"}
+{"assay":"I18467.AG","date":"1450-1250 BCE","id":"I18467.AG","kind":"person","master_id":"I18467","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I18468.AG","date":"1150-1050 BCE","id":"I18468.AG","kind":"person","master_id":"I18468","mean_ce":"-1100.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I18469.AG","date":"1050-750 BCE","id":"I18469.AG","kind":"person","master_id":"I18469","mean_ce":"-900.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I18470.AG","date":"1550-1300 BCE","id":"I18470.AG","kind":"person","master_id":"I18470","mean_ce":"-1425.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I18472.AG","date":"1450-1250 BCE","id":"I18472.AG","kind":"person","master_id":"I18472","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I18478.AG","date":"1000-600 BCE","id":"I18478.AG","kind":"person","master_id":"I18478","mean_ce":"-800.0","reserved":false,"review":"two burial codes, site review","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I18479.AG","date":"1250-1150 BCE","id":"I18479.AG","kind":"person","master_id":"I18479","mean_ce":"-1200.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I18481.AG","date":"1150-1050 BCE","id":"I18481.AG","kind":"person","master_id":"I18481","mean_ce":"-1100.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I18483.AG","date":"1250-1150 BCE","id":"I18483.AG","kind":"person","master_id":"I18483","mean_ce":"-1200.0","reserved":false,"review":"Pass","root":true,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I18486.AG","date":"1450-1250 BCE","id":"I18486.AG","kind":"person","master_id":"I18486","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I18487.AG","date":"1500-1350 BCE","id":"I18487.AG","kind":"person","master_id":"I18487","mean_ce":"-1425.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I19321.AG","date":"1150-1050 BCE","id":"I19321.AG","kind":"person","master_id":"I19321","mean_ce":"-1100.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I19323.AG","date":"1500-1350 BCE","id":"I19323.AG","kind":"person","master_id":"I19323","mean_ce":"-1425.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I19324.AG","date":"1050-750 BCE","id":"I19324.AG","kind":"person","master_id":"I19324","mean_ce":"-900.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I19325.AG","date":"1450-1250 BCE","id":"I19325.AG","kind":"person","master_id":"I19325","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I19326.AG","date":"1250-1150 BCE","id":"I19326.AG","kind":"person","master_id":"I19326","mean_ce":"-1200.0","reserved":false,"review":"Pass","root":true,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I19328.AG","date":"904-814 calBCE (2715±20 BP, PSUAMS-8888)","id":"I19328.AG","kind":"person","master_id":"I19328","mean_ce":"-859.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I19329.AG","date":"1385-1131 calBCE (3015±25 BP, PSUAMS-9006)","id":"I19329.AG","kind":"person","master_id":"I19329","mean_ce":"-1267.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I20436.AG","date":"1199-989 calBCE (2890±25 BP, PSUAMS-11923)","id":"I20436.AG","kind":"person","master_id":"I20436","mean_ce":"-1074.0","reserved":false,"review":"Pass","root":false,"site":"Sarukhan (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I20439.AG","date":"1012-906 calBCE (2810±20 BP, PSUAMS-8889)","id":"I20439.AG","kind":"person","master_id":"I20439","mean_ce":"-961.0","reserved":false,"review":"Pass","root":false,"site":"Sarukhan (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I20440.AG","date":"1263-1121 calBCE (2970±20 BP, PSUAMS-9011)","id":"I20440.AG","kind":"person","master_id":"I20440","mean_ce":"-1185.0","reserved":false,"review":"Pass","root":false,"site":"Sarukhan (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I20441.AG","date":"900-805 calBCE (2690±20 BP, PSUAMS-9012)","id":"I20441.AG","kind":"person","master_id":"I20441","mean_ce":"-843.0","reserved":false,"review":"Pass","root":false,"site":"Sarukhan (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I20443.AG","date":"1013-846 calBCE (2795±25 BP, PSUAMS-9013)","id":"I20443.AG","kind":"person","master_id":"I20443","mean_ce":"-946.0","reserved":false,"review":"Pass","root":false,"site":"Sarukhan (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"RISE407.SG","date":"1118-854 calBCE (2827±40 BP, UBA-27938)","id":"RISE407.SG","kind":"person","master_id":"RISE407","mean_ce":"-985.0","reserved":false,"review":"Pass","root":false,"site":"Norabak (Gegharkunik Province, Vardenis Municipality)"}
+{"assay":"RISE408.SG","date":"1212-1010 calBCE (2908±32 BP, UBA-27939)","id":"RISE408.SG","kind":"person","master_id":"RISE408","mean_ce":"-1100.0","reserved":false,"review":"Pass","root":false,"site":"Norabak (Gegharkunik Province, Vardenis Municipality)"}
+{"assay":"RISE412.SG","date":"1201-935 calBCE (2885±31 BP, UBA-27940)","id":"RISE412.SG","kind":"person","master_id":"RISE412","mean_ce":"-1068.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"RISE423.SG","date":"1407-1211 calBCE (3038±32 BP, UBA-27944)","id":"RISE423.SG","kind":"person","master_id":"RISE423","mean_ce":"-1301.0","reserved":false,"review":"Pass","root":false,"site":"Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)"}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/1","span":[1,13775122,144612646,"25.5","148.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/2","span":[1,153338751,203335702,"156.5","209.0"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/3","span":[1,208196081,234653716,"216.5","248.0"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/4","span":[2,1859666,75873573,"2.5","99.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/5","span":[2,133581889,194746880,"147.0","199.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/6","span":[2,205364886,241195609,"207.0","261.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/7","span":[3,7822324,67900184,"20.0","91.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/8","span":[3,114264286,179175603,"125.0","190.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/9","span":[4,35258510,60534555,"53.0","75.0"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/10","span":[4,85081980,153536676,"97.5","153.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/11","span":[5,5141931,146581907,"13.0","149.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/12","span":[5,162917734,177151329,"168.5","196.0"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/13","span":[6,39739992,169283478,"59.5","190.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/14","span":[7,21771290,40928658,"37.0","62.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/15","span":[7,80831733,151561573,"96.5","168.0"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/16","span":[8,514612,6930798,"1.0","19.0"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/17","span":[8,13002440,64210187,"30.0","82.0"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/18","span":[8,70628850,146293086,"88.0","171.0"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/19","span":[9,71370125,137406638,"70.0","158.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/20","span":[10,813416,17566748,"0.5","39.0"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/21","span":[10,20619385,45045988,"43.0","64.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/22","span":[10,49876324,133817742,"69.0","176.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/23","span":[11,12148752,133795519,"24.0","157.0"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/24","span":[12,326079,12812150,"0.5","28.0"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/25","span":[12,59575430,126005068,"73.5","150.0"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/26","span":[13,20710976,112125064,"1.5","121.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/27","span":[14,24872183,106199611,"14.5","115.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/28","span":[15,37973872,88330257,"39.0","93.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/29","span":[16,22874928,65905332,"45.5","87.0"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/30","span":[16,71077279,89443362,"90.0","134.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/31","span":[17,910857,20665676,"3.5","46.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/32","span":[17,36574625,76508551,"62.5","118.0"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/33","span":[18,29319423,60011615,"52.0","84.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/34","span":[19,10464843,54080999,"30.5","93.0"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/35","span":[20,36907423,61982124,"55.5","106.5"]}
+{"a":"I15731.AG","b":"I18166.AG","kind":"link","ref":"segments.tsv/I15731/I18166/all/36","span":[22,25687506,48903240,"22.5","65.5"]}
+{"a":"I15733.AG","b":"I15749.AG","kind":"link","ref":"segments.tsv/I15733/I15749/all/1","span":[1,91661332,144612646,"119.0","148.5"]}
+{"a":"I15733.AG","b":"I15749.AG","kind":"link","ref":"segments.tsv/I15733/I15749/all/2","span":[1,149039076,236630749,"153.5","252.0"]}
+{"a":"I15733.AG","b":"I15749.AG","kind":"link","ref":"segments.tsv/I15733/I15749/all/3","span":[3,5126013,108655918,"13.5","120.0"]}
+{"a":"I15733.AG","b":"I15749.AG","kind":"link","ref":"segments.tsv/I15733/I15749/all/4","span":[3,170189493,195858887,"177.0","221.5"]}
+{"a":"I15733.AG","b":"I15749.AG","kind":"link","ref":"segments.tsv/I15733/I15749/all/5","span":[4,33444407,190838074,"52.0","213.0"]}
+{"a":"I15733.AG","b":"I15749.AG","kind":"link","ref":"segments.tsv/I15733/I15749/all/6","span":[5,26330,34804612,"0.0","54.0"]}
+{"a":"I15733.AG","b":"I15749.AG","kind":"link","ref":"segments.tsv/I15733/I15749/all/7","span":[7,83686686,141689666,"100.0","152.5"]}
+{"a":"I15733.AG","b":"I15749.AG","kind":"link","ref":"segments.tsv/I15733/I15749/all/8","span":[9,897987,14540539,"1.5","32.0"]}
+{"a":"I15733.AG","b":"I15749.AG","kind":"link","ref":"segments.tsv/I15733/I15749/all/9","span":[11,103978176,128120266,"110.5","143.5"]}
+{"a":"I15733.AG","b":"I15749.AG","kind":"link","ref":"segments.tsv/I15733/I15749/all/10","span":[15,55985801,102398060,"55.5","131.5"]}
+{"a":"I15733.AG","b":"I15749.AG","kind":"link","ref":"segments.tsv/I15733/I15749/all/11","span":[16,24310857,82663438,"48.0","112.0"]}
+{"a":"I15733.AG","b":"I15749.AG","kind":"link","ref":"segments.tsv/I15733/I15749/all/12","span":[19,3591568,59087479,"12.5","108.0"]}
+{"a":"I15733.AG","b":"I15749.AG","kind":"link","ref":"segments.tsv/I15733/I15749/all/13","span":[20,6407642,54814658,"20.0","86.0"]}
+{"a":"I15733.AG","b":"I15749.AG","kind":"link","ref":"segments.tsv/I15733/I15749/all/14","span":[21,15214708,44027921,"2.0","56.5"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/1","span":[1,2220517,12153413,"2.0","23.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/2","span":[1,13775122,144612646,"25.5","148.5"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/3","span":[1,156406811,246607256,"159.0","275.5"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/4","span":[2,21783,85895704,"0.0","109.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/5","span":[2,105367083,131605195,"119.0","144.5"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/6","span":[2,146518415,242139126,"159.0","263.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/7","span":[3,63462,197080597,"0.0","223.5"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/8","span":[4,7210993,31246387,"15.5","49.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/9","span":[4,33444407,190467123,"52.0","212.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/10","span":[5,26330,176499468,"0.0","195.5"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/11","span":[6,203888,24998141,"0.0","47.5"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/12","span":[6,38692461,170802208,"58.0","193.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/13","span":[7,2563672,37907556,"3.0","59.5"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/14","span":[7,45221685,153654045,"68.0","173.5"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/15","span":[8,164984,6784256,"0.0","18.5"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/16","span":[8,13207743,146293086,"30.5","171.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/17","span":[9,1279995,38422331,"3.0","63.5"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/18","span":[9,68188408,138361170,"69.5","163.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/19","span":[10,3987977,37344528,"8.5","63.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/20","span":[10,64077615,134972160,"83.5","178.5"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/21","span":[11,1229227,134655879,"2.0","159.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/22","span":[12,6415951,130963193,"16.0","168.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/23","span":[13,19451443,112125064,"0.5","121.5"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/24","span":[14,21635871,104889492,"6.0","114.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/25","span":[15,35360863,102398060,"34.5","131.5"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/26","span":[16,24010125,69534636,"47.0","89.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/27","span":[16,71077279,90168481,"90.0","135.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/28","span":[17,291976,33613677,"2.0","57.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/29","span":[17,34815525,77438911,"59.0","122.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/30","span":[18,511960,76503253,"1.5","117.5"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/31","span":[19,782854,59087479,"2.5","108.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/32","span":[20,350457,57477090,"1.0","94.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/33","span":[21,15870171,48100155,"3.5","63.5"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/34","span":[22,16888784,21461274,"0.5","13.0"]}
+{"a":"I18276.AG","b":"I18483.AG","kind":"link","ref":"segments.tsv/I18276/I18483/all/35","span":[22,22483891,49530321,"15.0","69.0"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/1","span":[1,107488331,144612646,"132.0","148.5"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/2","span":[1,237773617,247524942,"255.5","276.5"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/3","span":[2,5167124,65083346,"9.5","85.5"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/4","span":[2,140002855,191971784,"153.5","196.5"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/5","span":[3,100554240,196710530,"112.5","223.0"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/6","span":[4,55714533,147151636,"69.0","149.5"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/7","span":[5,5141931,176499468,"13.0","195.5"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/8","span":[6,4778425,23205329,"12.5","44.0"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/9","span":[6,42219294,82853898,"64.5","91.5"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/10","span":[7,86863060,159119486,"101.5","187.0"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/11","span":[8,54528984,135900198,"73.5","154.0"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/12","span":[9,68188408,140761589,"69.5","168.0"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/13","span":[10,126070,43610671,"0.0","63.5"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/14","span":[10,49396099,101130859,"68.5","124.5"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/15","span":[11,19205425,122614303,"32.5","134.0"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/16","span":[13,93027274,107116312,"86.0","109.0"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/17","span":[14,33530154,78390880,"26.5","73.0"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/18","span":[14,95811544,101720669,"96.0","110.0"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/19","span":[15,67220199,95862468,"71.0","113.0"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/20","span":[16,3150929,16291871,"6.5","34.5"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/21","span":[16,22712979,90168481,"44.5","135.0"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/22","span":[18,7384596,76503253,"23.5","117.5"]}
+{"a":"I18276.AG","b":"I19326.AG","kind":"link","ref":"segments.tsv/I18276/I19326/all/23","span":[19,5814960,51243714,"18.5","83.5"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/1","span":[2,101329810,165555207,"115.5","173.0"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/2","span":[3,43204692,131998259,"65.5","143.5"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/3","span":[4,181783240,190467123,"189.5","212.0"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/4","span":[5,26330,61029525,"0.0","71.5"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/5","span":[6,108012831,152421130,"114.0","160.0"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/6","span":[9,204201,19126476,"0.0","39.5"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/7","span":[9,76203946,124960216,"74.0","137.0"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/8","span":[11,14139686,120535893,"27.5","130.5"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/9","span":[12,96441877,133810286,"111.0","173.0"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/10","span":[15,36827619,54615628,"37.0","54.5"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/11","span":[20,11762966,60099391,"31.0","101.5"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/12","span":[21,17830646,44481940,"8.0","57.5"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/1","span":[1,13932387,29631050,"26.5","50.5"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/2","span":[2,112651316,225719693,"126.5","232.5"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/3","span":[3,189533192,197669531,"208.5","224.5"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/4","span":[4,6369703,22750266,"12.5","36.5"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/5","span":[5,2308239,36649627,"4.5","56.0"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/6","span":[6,109653825,153349446,"116.0","161.5"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/7","span":[8,13002440,136103727,"30.0","154.5"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/8","span":[11,1896957,133017639,"3.5","155.0"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/9","span":[14,43324668,106199611,"38.5","115.5"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/10","span":[15,33686932,53611684,"30.5","53.0"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/11","span":[18,7384596,74710638,"23.5","112.0"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/12","span":[20,15691240,58580836,"37.5","97.0"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/13","span":[21,18414479,42188033,"9.5","50.0"]}
+{"a":"I19329.AG","b":"I20440.AG","kind":"link","ref":"segments.tsv/I19329/I20440/all/1","span":[1,149717647,201093883,"154.0","205.0"]}
+{"a":"I19329.AG","b":"I20440.AG","kind":"link","ref":"segments.tsv/I19329/I20440/all/2","span":[2,196449713,217238344,"201.0","220.0"]}
+{"a":"I19329.AG","b":"I20440.AG","kind":"link","ref":"segments.tsv/I19329/I20440/all/3","span":[3,62594564,186886205,"82.5","202.0"]}
+{"a":"I19329.AG","b":"I20440.AG","kind":"link","ref":"segments.tsv/I19329/I20440/all/4","span":[4,37391219,67033803,"55.0","80.0"]}
+{"a":"I19329.AG","b":"I20440.AG","kind":"link","ref":"segments.tsv/I19329/I20440/all/5","span":[6,13041498,24998141,"29.0","47.5"]}
+{"a":"I19329.AG","b":"I20440.AG","kind":"link","ref":"segments.tsv/I19329/I20440/all/6","span":[6,37226520,54438426,"56.5","77.5"]}
+{"a":"I19329.AG","b":"I20440.AG","kind":"link","ref":"segments.tsv/I19329/I20440/all/7","span":[6,137815987,160622708,"142.0","172.5"]}
+{"a":"I19329.AG","b":"I20440.AG","kind":"link","ref":"segments.tsv/I19329/I20440/all/8","span":[7,75387919,138433587,"89.5","147.5"]}
+{"a":"I19329.AG","b":"I20440.AG","kind":"link","ref":"segments.tsv/I19329/I20440/all/9","span":[8,13002440,41225470,"30.0","69.0"]}
+{"a":"I19329.AG","b":"I20440.AG","kind":"link","ref":"segments.tsv/I19329/I20440/all/10","span":[12,101992842,126005068,"117.5","150.0"]}
+{"a":"I19329.AG","b":"I20440.AG","kind":"link","ref":"segments.tsv/I19329/I20440/all/11","span":[14,24587504,91186670,"14.0","87.5"]}
+{"a":"I19329.AG","b":"I20440.AG","kind":"link","ref":"segments.tsv/I19329/I20440/all/12","span":[18,4608876,57168668,"14.5","80.0"]}
+{"a":"I19329.AG","b":"I20440.AG","kind":"link","ref":"segments.tsv/I19329/I20440/all/13","span":[19,390341,20630410,"0.5","47.0"]}
