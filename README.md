@@ -57,6 +57,16 @@ An [external test of the two rankings](11_collective_matching/validation/README.
 
 - [Study 13. Testing what an unsampled parent passed on](13_parental_transmission/README.md) extends the [Catoctin Furnace investigation of connections through an unsampled father](https://doi.org/10.1126/science.ade4995) with a check in a medieval family at Västerhus. After hiding one parent at a time, the inferred allele agreed at 1,791 of 1,800 checkable positions in the daughter and 1,832 of 1,838 in her brother. The two parental directions checked the same positions per child. With five candidates to review per interval, the direct ranking recovered a known match on all 13 intervals and the family ranking on 12. Use parental evidence to interpret existing matches. This test provides no basis for changing the ranking. A [proposed review of modern pairs](13_parental_transmission/README.md#reviewing-a-family-found-during-network-expansion) asks whether the same evidence can identify additional comparisons when several pairs share an interval.
 
+- [Study 14. South Caucasus](14_south_caucasus/README.md) begins with [families around Lake Sevan](14_south_caucasus/lake_sevan/README.md). The five-site study examines relationships between burial grounds and the possible routes of inheritance linking three people at Lchashen and Noratus.
+
+### Proposed regional studies
+
+| Study | Proposed investigations |
+|---|---|
+| [15. Eurasian steppe](15_eurasian_steppe/README.md) | [Xiongnu-period Mongolia](15_eurasian_steppe/xiongnu_mongolia/README.md) and [Iron Age Kazakhstan](15_eurasian_steppe/iron_age_kazakhstan/README.md) as separate networks |
+| [16. South Asia](16_south_asia/README.md) | [Swat Valley](16_south_asia/swat_valley/README.md) |
+| [17. East Africa](17_east_africa/README.md) | [Swahili coast](17_east_africa/swahili_coast/README.md) |
+
 ## Data Policy & Reproducibility
 
 All analyses use public ancient DNA archives (`AADR v66.p1`, ENA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 digests in each study's `outputs/inputs.tsv` and ENA provenance manifests. Large genotype matrices and raw sequencing intermediates remain outside Git inside `work/`; every study ships a standalone `verify.py` regression suite.
