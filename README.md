@@ -49,6 +49,8 @@ The [Austrian replication of Study 8](08_joint_pedigrees/moedling/README.md) rec
 
 - [Study 10. Dates and missing family connections](10_dated_networks/README.md) recovered 154 of 180 hidden comparisons through at most two intermediaries. Requiring equal or earlier mean dates at every step recovered 117. Using calendar ranges to break ties brought no gain in the first 25 suggestions. On Guam, one person still ranked first against 20 substitutes after removal of his strongest family comparison on all three marker sets. The three splits involving several people on both sides had at most three substitutes each.
 
+- [Study 11. Choosing among families from shared DNA](11_collective_matching/README.md) hid every outside relationship of each person or pair of relatives in the Pacific network. The strongest individual match selected a recorded family outright for 61 of 62 eligible people and all 95 eligible pairs. Combining two comparisons involving different people matched those results on all markers. On transversions alone it raised recovery from 91 to 93 pairs. The 95 searches came from five connected groups.
+
 ## Data Policy & Reproducibility
 
 All analyses use public ancient DNA archives (`AADR v66.p1`, ENA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 digests in each study's `outputs/inputs.tsv` and ENA provenance manifests. Large genotype matrices and raw sequencing intermediates remain outside Git inside `work/`; every study ships a standalone `verify.py` regression suite.
