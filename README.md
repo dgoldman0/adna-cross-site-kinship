@@ -27,7 +27,7 @@ The [Mariana Islands family network](02_pacific/network/README.md) uses all 7,14
 
 - [`04_eastern_mediterranean/`](04_eastern_mediterranean/README.md) — **Eastern Mediterranean.** The inventory covers earlier comparisons among 351 people from the Balkans, Anatolia and the Levant and identifies gaps in segment testing.
 
-- [`05_americas/`](05_americas/README.md) — **The Americas before and around European contact.** The [first six-area sweep](05_americas/sweep/README.md) tested 302,750 eligible pairs among 803 people. Direct segment testing recovered 105 of 127 recorded pairs. Three unlisted pairs at Tibanica in Colombia passed automatic selection in both the broad and regional analyses. No pair between the six areas passed the joint segment test.
+- [`05_americas/`](05_americas/README.md) — **The Americas before and around European contact.** The [continental sweep](05_americas/continent/README.md) tested 707,651 pairs among 1,223 people and recovered 139 of 196 recorded pairs. The regional fits brought the combined total to 153. The [pair explorer](05_americas/continent/outputs/explorer.html) compares the expanded analysis with regional fits, two Caribbean date groups and the [first six-area sweep](05_americas/sweep/README.md).
 
 ## Data Policy & Reproducibility
 

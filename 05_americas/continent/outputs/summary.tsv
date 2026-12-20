@@ -1,0 +1,793 @@
+panel	group	value	possible	scored	low_overlap	damage	few_peers	iteration_limit	unstable_prediction	annotated	triggered	wider	identity	joint	stable	screen_stable	missed_stable	both_selections	resolved	exceptional	automatic	unlisted_stable	review	wider_stable	direct_only	control_stable	unlisted_automatic
+all	apart	gap_over_100	471017	444024	19753	5993	0	0	1247	1	45	7256	0	27	13	5	8	13	2	2	2	12	0	13	0	1	1
+all	apart	overlap_or_close	247643	236867	9493	649	0	0	634	5	27	4075	0	47	27	15	12	27	5	5	5	25	25	27	0	2	3
+all	apart	unresolved	2405	2391	2	12	0	0	0	0	0	32	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	border	different_country_field	655043	621659	26019	6189	0	0	1176	0	8	8317	0	11	6	2	4	6	1	1	1	6	0	6	0	0	1
+all	border	same_country_field	92210	85992	4353	659	0	0	1206	196	392	5193	0	509	387	244	143	381	205	203	202	248	25	370	17	139	126
+all	border_origin	added	75937	71884	2174	1094	0	0	785	0	1	1007	0	1	1	1	0	1	0	0	0	1	0	1	0	0	0
+all	border_origin	mixed	330847	314836	12147	3487	0	0	377	0	5	4137	0	9	5	1	4	5	1	1	1	5	0	5	0	0	1
+all	border_origin	previous	248259	234939	11698	1608	0	0	14	0	2	3173	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	control_area	Argentina	15	15	0	0	0	0	0	15	14	15	0	13	13	13	0	13	10	10	10	0	0	13	0	13	0
+all	control_area	Bahamas	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	1	1	1	0	0	1	0	1	0
+all	control_area	Belize	3	2	1	0	0	0	0	3	2	2	0	2	2	2	0	2	2	2	2	0	0	2	0	2	0
+all	control_area	Brazil	6	6	0	0	0	0	0	6	6	6	0	6	6	6	0	6	6	6	6	0	0	6	0	6	0
+all	control_area	California	7	7	0	0	0	0	0	7	3	7	0	4	4	3	1	4	1	1	1	0	0	4	0	4	0
+all	control_area	Chile	1	1	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	control_area	Colombia	97	90	0	0	0	0	7	97	45	82	0	75	72	41	31	71	38	37	37	0	0	71	1	72	0
+all	control_area	Cuba	1	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	control_area	Dominican Republic	38	38	0	0	0	0	0	38	30	37	0	31	30	28	2	30	13	13	13	0	0	30	0	30	0
+all	control_area	Greenland	4	0	0	0	0	0	4	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	control_area	Haiti	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	1	1	1	0	0	1	0	1	0
+all	control_area	Mexico	6	6	0	0	0	0	0	6	5	5	0	5	5	5	0	5	3	3	3	0	0	5	0	5	0
+all	control_area	Peru	2	2	0	0	0	0	0	2	2	2	0	2	2	2	0	2	2	2	2	0	0	2	0	2	0
+all	control_area	USA	13	4	0	0	0	0	9	13	4	4	0	3	3	3	0	3	0	0	0	0	0	3	0	3	0
+all	control_area	Uruguay	1	1	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	control_dates	direct_overlap	25	25	0	0	0	0	0	25	20	24	0	21	21	20	1	21	11	11	11	0	0	21	0	21	0
+all	control_dates	gap_1_100	4	3	0	0	0	0	1	4	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	control_dates	gap_over_100	7	7	0	0	0	0	0	7	2	7	0	4	4	2	2	4	2	2	2	0	0	4	0	4	0
+all	control_dates	other_overlap	159	138	1	0	0	0	20	159	89	130	0	117	113	82	31	112	63	62	62	0	0	112	1	113	0
+all	control_dates	unresolved	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	1	1	1	0	0	1	0	1	0
+all	control_label	0.5d	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	control_label	1.0d	37	26	1	0	0	0	10	37	24	26	0	23	23	23	0	23	16	16	16	0	0	23	0	23	0
+all	control_label	1.5d	2	2	0	0	0	0	0	2	2	2	0	1	1	1	0	1	1	1	1	0	0	1	0	1	0
+all	control_label	1.5d|2.5d	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	1	0	1	0
+all	control_label	2.0d	26	22	0	0	0	0	4	26	21	22	0	20	20	20	0	20	14	14	14	0	0	20	0	20	0
+all	control_label	2.5d	126	120	0	0	0	0	6	126	64	111	0	97	93	59	34	92	46	45	45	0	0	92	1	93	0
+all	control_label	3.0d	3	2	0	0	0	0	1	3	2	2	0	1	1	1	0	1	0	0	0	0	0	1	0	1	0
+all	control_location	apart	6	4	0	0	0	0	2	6	4	4	0	3	3	3	0	3	3	3	3	0	0	3	0	3	0
+all	control_location	near	4	4	0	0	0	0	0	4	2	2	0	2	2	2	0	2	2	2	2	0	0	2	0	2	0
+all	control_location	same	186	166	1	0	0	0	19	186	108	158	0	138	134	100	34	133	72	71	71	0	0	133	1	134	0
+all	control_origin	added	69	54	1	0	0	0	14	69	45	53	0	44	43	41	2	43	23	23	23	0	0	43	0	43	0
+all	control_origin	previous	127	120	0	0	0	0	7	127	69	111	0	99	96	64	32	95	54	53	53	0	0	95	1	96	0
+all	dated	both_direct	230860	221447	6333	2652	0	0	428	35	149	4757	0	195	142	85	57	140	72	72	72	118	9	132	10	24	60
+all	dates	direct_overlap	24745	24010	617	14	0	0	104	25	93	833	0	124	97	67	30	96	58	58	58	76	5	89	8	21	47
+all	dates	gap_1_100	60316	58075	1879	144	0	0	218	4	17	1147	0	39	26	8	18	25	8	8	8	26	5	25	1	0	8
+all	dates	gap_over_100	484684	456748	20467	6137	0	0	1332	7	64	7791	0	66	38	14	24	37	10	10	10	34	0	35	3	4	8
+all	dates	other_overlap	175065	166389	7407	541	0	0	728	159	225	3694	0	290	231	156	75	228	129	127	126	118	15	226	5	113	64
+all	dates	unresolved	2443	2429	2	12	0	0	0	1	1	45	0	1	1	1	0	1	1	1	1	0	0	1	0	1	0
+all	division	different_region	479110	454772	20138	3650	0	0	550	0	0	5548	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	division	same_region	268143	252879	10234	3198	0	0	1832	196	400	7962	0	519	393	246	147	387	206	204	203	254	25	376	17	139	127
+all	geography	between_areas	661456	627784	26287	6189	0	0	1196	0	8	8385	0	11	6	2	4	6	1	1	1	6	0	6	0	0	1
+all	geography	within_area	85797	79867	4085	659	0	0	1186	196	392	5125	0	509	387	244	143	381	205	203	202	248	25	370	17	139	126
+all	location	apart	721065	683282	29248	6654	0	0	1881	6	72	11363	0	74	40	20	20	40	7	7	7	37	25	40	0	3	4
+all	location	near	7606	7463	48	95	0	0	0	4	24	410	0	23	17	11	6	16	10	10	10	15	0	17	0	2	8
+all	location	same	7638	6782	304	51	0	0	501	186	304	1519	0	423	336	215	121	331	189	187	186	202	0	319	17	134	115
+all	location	unresolved	10944	10124	772	48	0	0	0	0	0	218	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	origin	added	87990	82533	2352	1232	0	0	1873	69	188	1983	0	212	161	119	42	158	111	111	111	118	4	151	10	43	88
+all	origin	mixed	337260	320961	12415	3487	0	0	397	0	5	4205	0	9	5	1	4	5	1	1	1	5	0	5	0	0	1
+all	origin	previous	322003	304157	15605	2129	0	0	112	127	207	7322	0	299	227	126	101	224	94	92	91	131	21	220	7	96	38
+all	panel	all	747253	707651	30372	6848	0	0	2382	196	400	13510	0	520	393	246	147	387	206	204	203	254	25	376	17	139	127
+all	record	annotated	196	174	1	0	0	0	21	196	114	164	0	143	139	105	34	138	77	76	76	0	0	138	1	139	0
+all	record	unlisted	747057	707477	30371	6848	0	0	2361	0	286	13346	0	377	254	141	113	249	129	128	127	254	25	238	16	0	127
+all	region	Argentina / Argentina	31125	28185	2715	220	0	0	5	15	35	1496	0	37	26	19	7	26	18	18	18	13	2	26	0	13	8
+all	region	Argentina / Bahamas	7000	6639	334	27	0	0	0	0	0	79	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Belize	5250	4843	387	20	0	0	0	0	0	57	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Bolivia	5250	4868	362	20	0	0	0	0	0	115	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Brazil	12000	10727	515	757	0	0	1	0	0	191	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / California	30250	27754	2384	112	0	0	0	0	0	433	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Canada	3000	2545	445	10	0	0	0	0	0	56	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Chile	4250	4116	117	17	0	0	0	0	4	109	0	9	5	1	4	5	1	1	1	5	0	5	0	0	1
+all	region	Argentina / Colombia	58250	56324	1487	439	0	0	0	0	0	633	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Cuba	9000	8524	441	34	0	0	1	0	0	105	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Curacao	1250	1130	116	4	0	0	0	0	0	8	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Dominican Republic	31250	30331	800	119	0	0	0	0	0	338	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Greenland	4500	4020	455	16	0	0	9	0	0	69	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Guadeloupe	750	711	36	3	0	0	0	0	0	15	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Haiti	500	498	0	2	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Honduras	1500	1271	224	5	0	0	0	0	0	15	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Mexico	26500	23977	2212	301	0	0	10	0	0	276	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Panama	2250	1883	359	8	0	0	0	0	0	28	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Paraguay	250	218	31	1	0	0	0	0	0	8	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Peru	18000	16729	1203	68	0	0	0	0	0	251	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Puerto Rico	3500	3379	107	14	0	0	0	0	0	34	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Saint Lucia	2250	2205	36	9	0	0	0	0	0	33	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Sint Maarten	750	652	93	3	0	0	2	0	0	7	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / USA	13250	12478	679	50	0	0	43	0	0	138	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Uruguay	500	407	91	2	0	0	0	0	0	14	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Venezuela	2000	1992	0	8	0	0	0	0	0	10	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Bahamas	378	367	11	0	0	0	0	1	2	110	0	9	6	1	5	6	6	6	6	5	1	6	0	1	5
+all	region	Bahamas / Belize	588	574	14	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Bolivia	588	569	19	0	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Brazil	1344	1231	31	82	0	0	0	0	0	25	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / California	3388	3247	141	0	0	0	0	0	0	51	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Canada	336	311	25	0	0	0	0	0	0	10	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Chile	476	472	4	0	0	0	0	0	0	10	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Colombia	6524	6427	70	27	0	0	0	0	0	78	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Cuba	1008	990	18	0	0	0	0	0	0	17	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Curacao	140	135	5	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Dominican Republic	3500	3450	50	0	0	0	0	0	0	76	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Greenland	504	485	19	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Guadeloupe	84	81	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Haiti	56	56	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Honduras	168	151	17	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Mexico	2968	2819	122	27	0	0	0	0	0	33	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Panama	252	227	25	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Paraguay	28	27	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Peru	2016	1955	61	0	0	0	0	0	0	19	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Puerto Rico	392	389	3	0	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Saint Lucia	252	250	2	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Sint Maarten	84	79	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / USA	1484	1452	32	0	0	0	0	0	0	11	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Uruguay	56	52	4	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bahamas / Venezuela	224	224	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Belize	210	197	13	0	0	0	0	3	8	119	0	5	5	5	0	5	5	5	5	3	0	5	0	2	3
+all	region	Belize / Bolivia	441	420	21	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Brazil	1008	925	21	62	0	0	0	0	0	29	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / California	2541	2375	166	0	0	0	0	0	0	36	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Canada	252	214	38	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Chile	357	351	6	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Colombia	4893	4777	100	16	0	0	0	0	0	75	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Cuba	756	724	32	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Curacao	105	96	9	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Dominican Republic	2625	2570	55	0	0	0	0	0	0	33	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Greenland	378	332	46	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Guadeloupe	63	63	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Haiti	42	42	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Honduras	126	105	21	0	0	0	0	0	0	18	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Mexico	2226	2022	188	16	0	0	0	0	0	149	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Panama	189	165	24	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Paraguay	21	20	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Peru	1512	1421	91	0	0	0	0	0	0	8	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Puerto Rico	294	290	4	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Saint Lucia	189	188	1	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Sint Maarten	63	56	7	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / USA	1113	1073	40	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Uruguay	42	34	8	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Belize / Venezuela	168	168	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Bolivia	210	199	11	0	0	0	0	0	1	114	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Brazil	1008	928	18	62	0	0	0	0	0	11	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / California	2541	2391	150	0	0	0	0	0	0	35	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Canada	252	225	27	0	0	0	0	0	0	9	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Chile	357	352	5	0	0	0	0	0	0	29	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Colombia	4893	4788	86	19	0	0	0	0	0	57	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Cuba	756	731	25	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Curacao	105	96	9	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Dominican Republic	2625	2569	56	0	0	0	0	0	0	31	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Greenland	378	348	30	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Guadeloupe	63	61	2	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Haiti	42	42	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Honduras	126	111	15	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Mexico	2226	2084	124	18	0	0	0	0	0	26	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Panama	189	167	22	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Paraguay	21	20	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Peru	1512	1437	75	0	0	0	0	0	2	241	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Puerto Rico	294	290	4	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Saint Lucia	189	188	1	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Sint Maarten	63	59	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / USA	1113	1079	34	0	0	0	0	0	0	8	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Uruguay	42	38	4	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Venezuela	168	168	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Brazil	1128	984	6	138	0	0	0	6	119	233	0	72	63	63	0	62	63	63	63	57	0	63	0	6	57
+all	region	Brazil / California	5808	5250	206	352	0	0	0	0	0	98	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Canada	576	509	34	33	0	0	0	0	0	17	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Chile	816	762	3	51	0	0	0	0	0	13	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Colombia	11184	10364	82	738	0	0	0	0	0	128	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Cuba	1728	1595	26	107	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Curacao	240	220	6	14	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Dominican Republic	6000	5549	84	367	0	0	0	0	0	85	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Greenland	864	773	34	52	0	0	5	0	0	12	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Guadeloupe	144	135	0	9	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Haiti	96	90	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Honduras	288	254	16	18	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Mexico	5088	4547	195	346	0	0	0	0	0	47	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Panama	432	366	41	25	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Paraguay	48	45	0	3	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Peru	3456	3148	96	212	0	0	0	0	0	23	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Puerto Rico	672	625	5	42	0	0	0	0	0	17	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Saint Lucia	432	405	0	27	0	0	0	0	0	11	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Sint Maarten	144	131	4	9	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / USA	2544	2345	34	157	0	0	8	0	0	33	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Uruguay	96	86	4	6	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Brazil / Venezuela	384	360	0	24	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / California	7260	6721	498	0	0	0	41	7	89	462	0	105	77	43	34	76	7	7	7	73	18	76	1	4	6
+all	region	California / Canada	1452	1263	189	0	0	0	0	0	0	17	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Chile	2057	2014	43	0	0	0	0	0	0	35	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Colombia	28193	27458	630	105	0	0	0	0	0	334	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Cuba	4356	4167	189	0	0	0	0	0	0	55	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Curacao	605	558	47	0	0	0	0	0	0	10	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Dominican Republic	15125	14747	378	0	0	0	0	0	0	165	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Greenland	2178	1978	200	0	0	0	0	0	0	14	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Guadeloupe	363	348	15	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Haiti	242	242	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Honduras	726	631	95	0	0	0	0	0	0	15	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Mexico	12826	11753	968	101	0	0	4	0	0	157	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Panama	1089	950	139	0	0	0	0	0	0	19	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Paraguay	121	110	11	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Peru	8712	8172	540	0	0	0	0	0	0	114	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Puerto Rico	1694	1655	39	0	0	0	0	0	0	39	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Saint Lucia	1089	1078	11	0	0	0	0	0	0	23	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Sint Maarten	363	325	36	0	0	0	2	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / USA	6413	6125	268	0	0	0	20	0	0	68	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Uruguay	242	204	38	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Venezuela	968	968	0	0	0	0	0	0	0	15	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / Canada	66	50	16	0	0	0	0	0	2	12	0	1	1	1	0	1	0	0	0	1	0	1	0	0	0
+all	region	Canada / Chile	204	194	10	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / Colombia	2796	2658	130	8	0	0	0	0	0	42	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / Cuba	432	387	45	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / Curacao	60	49	11	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / Dominican Republic	1500	1431	69	0	0	0	0	0	0	29	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / Greenland	216	162	42	0	0	0	12	0	1	4	0	1	1	1	0	1	0	0	0	1	0	1	0	0	0
+all	region	Canada / Guadeloupe	36	35	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / Haiti	24	24	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / Honduras	72	55	17	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / Mexico	1272	1056	193	7	0	0	16	0	0	19	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / Panama	108	81	27	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / Paraguay	12	9	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / Peru	864	758	106	0	0	0	0	0	0	16	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / Puerto Rico	168	157	11	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / Saint Lucia	108	105	3	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / Sint Maarten	36	24	6	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / USA	636	482	58	0	0	0	96	0	0	11	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / Uruguay	24	17	7	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Canada / Venezuela	96	96	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / Chile	136	136	0	0	0	0	0	1	2	17	0	2	1	1	0	1	0	0	0	1	0	1	0	0	0
+all	region	Chile / Colombia	3961	3921	24	16	0	0	0	0	0	35	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / Cuba	612	605	7	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / Curacao	85	83	2	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / Dominican Republic	2125	2109	16	0	0	0	0	0	0	28	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / Greenland	306	295	11	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / Guadeloupe	51	51	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / Haiti	34	34	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / Honduras	102	97	5	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / Mexico	1802	1738	48	16	0	0	0	0	0	10	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / Panama	153	146	7	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / Paraguay	17	17	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / Peru	1224	1203	21	0	0	0	0	0	1	80	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / Puerto Rico	238	237	1	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / Saint Lucia	153	153	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / Sint Maarten	51	50	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / USA	901	892	9	0	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / Uruguay	34	33	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Chile / Venezuela	136	136	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Colombia	27028	26598	174	219	0	0	37	97	53	745	0	124	99	46	53	97	49	47	46	27	1	93	6	72	9
+all	region	Colombia / Cuba	8388	8248	108	32	0	0	0	0	0	57	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Curacao	1165	1132	29	4	0	0	0	0	0	8	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Dominican Republic	29125	28796	210	119	0	0	0	0	0	276	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Greenland	4194	4035	146	13	0	0	0	0	0	51	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Guadeloupe	699	691	5	3	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Haiti	466	464	0	2	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Honduras	1398	1322	72	4	0	0	0	0	0	28	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Mexico	24698	23750	645	303	0	0	0	0	0	302	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Panama	2097	1994	96	7	0	0	0	0	0	136	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Paraguay	233	229	3	1	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Peru	16776	16385	331	60	0	0	0	0	0	129	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Puerto Rico	3262	3229	20	13	0	0	0	0	0	36	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Saint Lucia	2097	2085	3	9	0	0	0	0	0	23	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Sint Maarten	699	673	24	2	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / USA	12349	12167	133	49	0	0	0	0	0	94	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Uruguay	466	441	24	1	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Venezuela	1864	1856	0	8	0	0	0	0	0	111	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Cuba / Cuba	630	163	15	0	0	0	452	1	0	53	0	7	5	0	5	5	0	0	0	5	2	4	1	0	0
+all	region	Cuba / Curacao	180	169	11	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Cuba / Dominican Republic	4500	4348	67	0	0	0	85	0	0	67	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Cuba / Greenland	648	602	46	0	0	0	0	0	0	9	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Cuba / Guadeloupe	108	108	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Cuba / Haiti	72	72	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Cuba / Honduras	216	192	24	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Cuba / Mexico	3816	3562	220	34	0	0	0	0	0	12	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Cuba / Panama	324	299	25	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Cuba / Paraguay	36	34	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Cuba / Peru	2592	2492	100	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Cuba / Puerto Rico	504	498	6	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Cuba / Saint Lucia	324	323	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Cuba / Sint Maarten	108	98	10	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Cuba / USA	1908	1859	47	0	0	0	2	0	0	8	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Cuba / Uruguay	72	62	10	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Cuba / Venezuela	288	288	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Curacao / Curacao	10	9	1	0	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Curacao / Dominican Republic	625	609	16	0	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Curacao / Greenland	90	81	9	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Curacao / Guadeloupe	15	15	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Curacao / Haiti	10	10	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Curacao / Honduras	30	26	4	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Curacao / Mexico	530	477	49	4	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Curacao / Panama	45	37	8	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Curacao / Paraguay	5	4	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Curacao / Peru	360	337	23	0	0	0	0	0	0	9	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Curacao / Puerto Rico	70	67	3	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Curacao / Saint Lucia	45	44	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Curacao / Sint Maarten	15	13	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Curacao / USA	265	250	15	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Curacao / Uruguay	10	8	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Curacao / Venezuela	40	40	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Dominican Republic / Dominican Republic	7750	7694	53	0	0	0	3	38	31	297	0	90	59	29	30	57	22	22	22	29	1	50	9	30	9
+all	region	Dominican Republic / Greenland	2250	2180	70	0	0	0	0	0	0	16	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Dominican Republic / Guadeloupe	375	368	7	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Dominican Republic / Haiti	250	250	0	0	0	0	0	0	0	10	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Dominican Republic / Honduras	750	712	38	0	0	0	0	0	0	11	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Dominican Republic / Mexico	13250	12808	323	119	0	0	0	0	0	112	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Dominican Republic / Panama	1125	1062	63	0	0	0	0	0	0	19	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Dominican Republic / Paraguay	125	122	3	0	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Dominican Republic / Peru	9000	8834	166	0	0	0	0	0	0	91	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Dominican Republic / Puerto Rico	1750	1732	18	0	0	0	0	0	0	22	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Dominican Republic / Saint Lucia	1125	1119	6	0	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Dominican Republic / Sint Maarten	375	360	15	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Dominican Republic / USA	6625	6527	98	0	0	0	0	0	0	34	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Dominican Republic / Uruguay	250	237	13	0	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Dominican Republic / Venezuela	1000	1000	0	0	0	0	0	0	0	10	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Greenland / Greenland	153	17	20	0	0	0	116	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Greenland / Guadeloupe	54	54	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Greenland / Haiti	36	36	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Greenland / Honduras	108	89	19	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Greenland / Mexico	1908	1596	202	11	0	0	99	0	0	10	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Greenland / Panama	162	135	27	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Greenland / Paraguay	18	16	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Greenland / Peru	1296	1184	112	0	0	0	0	0	0	8	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Greenland / Puerto Rico	252	241	11	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Greenland / Saint Lucia	162	160	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Greenland / Sint Maarten	54	0	7	0	0	0	47	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Greenland / USA	954	463	59	0	0	0	432	0	0	7	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Greenland / Uruguay	36	27	9	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Greenland / Venezuela	144	144	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Guadeloupe / Guadeloupe	3	3	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Guadeloupe / Haiti	6	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Guadeloupe / Honduras	18	18	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Guadeloupe / Mexico	318	304	11	3	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Guadeloupe / Panama	27	24	3	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Guadeloupe / Paraguay	3	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Guadeloupe / Peru	216	208	8	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Guadeloupe / Puerto Rico	42	42	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Guadeloupe / Saint Lucia	27	27	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Guadeloupe / Sint Maarten	9	9	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Guadeloupe / USA	159	158	1	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Guadeloupe / Uruguay	6	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Guadeloupe / Venezuela	24	24	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Haiti / Haiti	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	1	1	1	0	0	1	0	1	0
+all	region	Haiti / Honduras	12	12	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Haiti / Mexico	212	210	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Haiti / Panama	18	18	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Haiti / Paraguay	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Haiti / Peru	144	144	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Haiti / Puerto Rico	28	28	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Haiti / Saint Lucia	18	18	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Haiti / Sint Maarten	6	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Haiti / USA	106	106	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Haiti / Uruguay	4	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Haiti / Venezuela	16	16	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Honduras / Honduras	15	12	3	0	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Honduras / Mexico	636	540	93	3	0	0	0	0	0	53	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Honduras / Panama	54	43	11	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Honduras / Paraguay	6	5	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Honduras / Peru	432	375	57	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Honduras / Puerto Rico	84	78	6	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Honduras / Saint Lucia	54	53	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Honduras / Sint Maarten	18	15	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Honduras / USA	318	288	30	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Honduras / Uruguay	12	9	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Honduras / Venezuela	48	48	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Mexico / Mexico	5565	5088	380	82	0	0	15	6	19	551	0	19	16	12	4	16	11	11	11	11	0	16	0	5	8
+all	region	Mexico / Panama	954	808	139	7	0	0	0	0	0	24	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Mexico / Paraguay	106	92	13	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Mexico / Peru	7632	7069	501	62	0	0	0	0	0	70	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Mexico / Puerto Rico	1484	1426	44	14	0	0	0	0	0	18	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Mexico / Saint Lucia	954	930	15	9	0	0	0	0	0	9	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Mexico / Sint Maarten	318	267	32	2	0	0	17	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Mexico / USA	5618	5081	300	50	0	0	187	0	0	40	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Mexico / Uruguay	212	173	38	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Mexico / Venezuela	848	840	0	8	0	0	0	0	0	9	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Panama / Panama	36	29	7	0	0	0	0	0	0	18	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Panama / Paraguay	9	8	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Panama / Peru	648	563	85	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Panama / Puerto Rico	126	122	4	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Panama / Saint Lucia	81	79	2	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Panama / Sint Maarten	27	23	4	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Panama / USA	477	426	51	0	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Panama / Uruguay	18	13	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Panama / Venezuela	72	72	0	0	0	0	0	0	0	15	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Paraguay / Peru	72	69	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Paraguay / Puerto Rico	14	14	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Paraguay / Saint Lucia	9	9	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Paraguay / Sint Maarten	3	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Paraguay / USA	53	52	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Paraguay / Uruguay	2	2	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Paraguay / Venezuela	8	8	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Peru / Peru	2556	2427	129	0	0	0	0	2	8	781	0	13	9	6	3	9	9	9	9	7	0	9	0	2	7
+all	region	Peru / Puerto Rico	1008	985	23	0	0	0	0	0	0	9	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Peru / Saint Lucia	648	642	6	0	0	0	0	0	0	12	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Peru / Sint Maarten	216	195	21	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Peru / USA	3816	3677	139	0	0	0	0	0	0	33	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Peru / Uruguay	144	125	19	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Peru / Venezuela	576	576	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Puerto Rico / Puerto Rico	91	91	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Puerto Rico / Saint Lucia	126	126	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Puerto Rico / Sint Maarten	42	40	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Puerto Rico / USA	742	733	9	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Puerto Rico / Uruguay	28	26	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Puerto Rico / Venezuela	112	112	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Saint Lucia / Saint Lucia	36	36	0	0	0	0	0	0	3	9	0	2	2	2	0	2	1	1	1	2	0	2	0	0	1
+all	region	Saint Lucia / Sint Maarten	27	27	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Saint Lucia / USA	477	475	2	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Saint Lucia / Uruguay	18	18	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Saint Lucia / Venezuela	72	72	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Sint Maarten / Sint Maarten	3	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Sint Maarten / USA	159	56	11	0	0	0	92	0	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Sint Maarten / Uruguay	6	5	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Sint Maarten / Venezuela	24	24	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	USA / USA	1378	831	33	0	0	0	514	13	7	62	0	7	6	5	1	6	2	2	2	3	0	6	0	3	2
+all	region	USA / Uruguay	106	95	11	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	USA / Venezuela	424	424	0	0	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Uruguay / Uruguay	1	1	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Uruguay / Venezuela	16	16	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	region	Venezuela / Venezuela	28	28	0	0	0	0	0	0	12	27	0	15	11	10	1	11	11	11	11	11	0	11	0	0	11
+all	zone	central / central	10011	9009	879	108	0	0	15	9	27	948	0	24	21	17	4	21	16	16	16	14	0	21	0	7	11
+all	zone	central / islands	31950	30554	1165	214	0	0	17	0	0	294	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	zone	central / north	28968	26135	2358	169	0	0	306	0	0	328	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	zone	central / south	92584	85933	5420	1221	0	0	10	0	0	1172	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	zone	islands / islands	25200	24326	331	0	0	0	543	41	37	723	0	109	73	33	40	71	30	30	30	41	4	63	10	32	15
+all	zone	islands / north	45900	44345	1406	0	0	0	149	0	0	512	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	zone	islands / south	146700	142422	3186	1089	0	0	3	0	0	1554	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	zone	north / north	20706	18092	1383	0	0	0	1231	24	99	657	0	114	85	50	35	84	9	9	9	78	18	84	1	7	8
+all	zone	north / south	133008	125383	6603	957	0	0	65	0	0	1688	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	zone	south / south	212226	201452	7641	3090	0	0	43	122	237	5634	0	272	214	146	68	211	151	149	148	121	3	208	6	93	93
+caribbean_1000_1491	apart	gap_over_100	958	958	0	0	0	0	0	0	0	8	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	apart	overlap_or_close	3461	3456	5	0	0	0	0	0	0	40	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	border	different_country_field	3031	3026	5	0	0	0	0	0	0	26	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	border	same_country_field	2120	2119	1	0	0	0	0	12	17	106	0	28	22	16	6	22	3	3	3	10	0	21	1	12	1
+caribbean_1000_1491	border_origin	added	3031	3026	5	0	0	0	0	0	0	26	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	control_area	Bahamas	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	1	0	1	0
+caribbean_1000_1491	control_area	Dominican Republic	11	11	0	0	0	0	0	11	10	11	0	11	11	10	1	11	2	2	2	0	0	11	0	11	0
+caribbean_1000_1491	control_dates	direct_overlap	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	1	0	1	0
+caribbean_1000_1491	control_dates	other_overlap	11	11	0	0	0	0	0	11	10	11	0	11	11	10	1	11	2	2	2	0	0	11	0	11	0
+caribbean_1000_1491	control_label	1.0d	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	1	1	1	0	0	1	0	1	0
+caribbean_1000_1491	control_label	2.5d	11	11	0	0	0	0	0	11	10	11	0	11	11	10	1	11	1	1	1	0	0	11	0	11	0
+caribbean_1000_1491	control_location	same	12	12	0	0	0	0	0	12	11	12	0	12	12	11	1	12	2	2	2	0	0	12	0	12	0
+caribbean_1000_1491	control_origin	added	12	12	0	0	0	0	0	12	11	12	0	12	12	11	1	12	2	2	2	0	0	12	0	12	0
+caribbean_1000_1491	dated	both_direct	3741	3741	0	0	0	0	0	1	4	88	0	13	9	4	5	9	1	1	1	8	0	8	1	1	1
+caribbean_1000_1491	dates	direct_overlap	1307	1307	0	0	0	0	0	1	2	40	0	8	6	2	4	6	0	0	0	5	0	5	1	1	0
+caribbean_1000_1491	dates	gap_1_100	1715	1715	0	0	0	0	0	0	2	42	0	5	3	2	1	3	1	1	1	3	0	3	0	0	1
+caribbean_1000_1491	dates	gap_over_100	1146	1146	0	0	0	0	0	0	0	14	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	dates	other_overlap	983	977	6	0	0	0	0	11	13	36	0	15	13	12	1	13	2	2	2	2	0	13	0	11	0
+caribbean_1000_1491	division	same_region	5151	5145	6	0	0	0	0	12	17	132	0	28	22	16	6	22	3	3	3	10	0	21	1	12	1
+caribbean_1000_1491	geography	between_areas	3031	3026	5	0	0	0	0	0	0	26	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	geography	within_area	2120	2119	1	0	0	0	0	12	17	106	0	28	22	16	6	22	3	3	3	10	0	21	1	12	1
+caribbean_1000_1491	location	apart	4419	4414	5	0	0	0	0	0	0	48	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	location	near	39	39	0	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	location	same	592	591	1	0	0	0	0	12	17	74	0	28	22	16	6	22	3	3	3	10	0	21	1	12	1
+caribbean_1000_1491	location	unresolved	101	101	0	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	origin	added	5151	5145	6	0	0	0	0	12	17	132	0	28	22	16	6	22	3	3	3	10	0	21	1	12	1
+caribbean_1000_1491	panel	all	5151	5145	6	0	0	0	0	12	17	132	0	28	22	16	6	22	3	3	3	10	0	21	1	12	1
+caribbean_1000_1491	record	annotated	12	12	0	0	0	0	0	12	11	12	0	12	12	11	1	12	2	2	2	0	0	12	0	12	0
+caribbean_1000_1491	record	unlisted	5139	5133	6	0	0	0	0	0	6	120	0	16	10	5	5	10	1	1	1	10	0	9	1	0	1
+caribbean_1000_1491	region	Bahamas / Bahamas	105	105	0	0	0	0	0	1	1	14	0	1	1	1	0	1	0	0	0	0	0	1	0	1	0
+caribbean_1000_1491	region	Bahamas / Cuba	60	60	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Bahamas / Curacao	75	75	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Bahamas / Dominican Republic	945	945	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Bahamas / Guadeloupe	15	15	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Bahamas / Puerto Rico	75	75	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Bahamas / Saint Lucia	135	135	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Cuba / Cuba	6	6	0	0	0	0	0	0	3	3	0	3	3	3	0	3	0	0	0	3	0	3	0	0	0
+caribbean_1000_1491	region	Cuba / Curacao	20	20	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Cuba / Dominican Republic	252	252	0	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Cuba / Guadeloupe	4	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Cuba / Puerto Rico	20	20	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Cuba / Saint Lucia	36	36	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Curacao / Curacao	10	9	1	0	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Curacao / Dominican Republic	315	312	3	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Curacao / Guadeloupe	5	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Curacao / Puerto Rico	25	24	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Curacao / Saint Lucia	45	44	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Dominican Republic / Dominican Republic	1953	1953	0	0	0	0	0	11	10	68	0	22	16	10	6	16	3	3	3	5	0	15	1	11	1
+caribbean_1000_1491	region	Dominican Republic / Guadeloupe	63	63	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Dominican Republic / Puerto Rico	315	315	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Dominican Republic / Saint Lucia	567	567	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Guadeloupe / Puerto Rico	5	5	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Guadeloupe / Saint Lucia	9	9	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Puerto Rico / Puerto Rico	10	10	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Puerto Rico / Saint Lucia	45	45	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_1000_1491	region	Saint Lucia / Saint Lucia	36	36	0	0	0	0	0	0	3	12	0	2	2	2	0	2	0	0	0	2	0	2	0	0	0
+caribbean_1000_1491	zone	islands / islands	5151	5145	6	0	0	0	0	12	17	132	0	28	22	16	6	22	3	3	3	10	0	21	1	12	1
+caribbean_400_999	apart	gap_over_100	163	163	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	apart	overlap_or_close	353	353	0	0	0	0	0	2	1	7	0	2	2	1	1	2	0	0	0	1	1	2	0	1	0
+caribbean_400_999	border	different_country_field	383	383	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	border	same_country_field	212	210	2	0	0	0	0	7	6	19	0	15	13	6	7	12	0	0	0	7	1	8	5	6	0
+caribbean_400_999	border_origin	added	383	383	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	control_area	Cuba	1	1	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	control_area	Dominican Republic	6	6	0	0	0	0	0	6	6	6	0	6	6	6	0	6	0	0	0	0	0	6	0	6	0
+caribbean_400_999	control_dates	direct_overlap	2	2	0	0	0	0	0	2	2	2	0	2	2	2	0	2	0	0	0	0	0	2	0	2	0
+caribbean_400_999	control_dates	gap_1_100	1	1	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	control_dates	other_overlap	4	4	0	0	0	0	0	4	4	4	0	4	4	4	0	4	0	0	0	0	0	4	0	4	0
+caribbean_400_999	control_label	1.0d	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	1	0	1	0
+caribbean_400_999	control_label	2.5d	6	6	0	0	0	0	0	6	5	6	0	5	5	5	0	5	0	0	0	0	0	5	0	5	0
+caribbean_400_999	control_location	apart	2	2	0	0	0	0	0	2	1	2	0	1	1	1	0	1	0	0	0	0	0	1	0	1	0
+caribbean_400_999	control_location	same	5	5	0	0	0	0	0	5	5	5	0	5	5	5	0	5	0	0	0	0	0	5	0	5	0
+caribbean_400_999	control_origin	added	7	7	0	0	0	0	0	7	6	7	0	6	6	6	0	6	0	0	0	0	0	6	0	6	0
+caribbean_400_999	dated	both_direct	435	433	2	0	0	0	0	3	2	13	0	9	7	2	5	6	0	0	0	5	0	2	5	2	0
+caribbean_400_999	dates	direct_overlap	169	167	2	0	0	0	0	2	2	10	0	9	7	2	5	6	0	0	0	5	0	2	5	2	0
+caribbean_400_999	dates	gap_1_100	136	136	0	0	0	0	0	1	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	dates	gap_over_100	171	171	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	dates	other_overlap	119	119	0	0	0	0	0	4	4	7	0	6	6	4	2	6	0	0	0	2	1	6	0	4	0
+caribbean_400_999	division	same_region	595	593	2	0	0	0	0	7	6	20	0	15	13	6	7	12	0	0	0	7	1	8	5	6	0
+caribbean_400_999	geography	between_areas	383	383	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	geography	within_area	212	210	2	0	0	0	0	7	6	19	0	15	13	6	7	12	0	0	0	7	1	8	5	6	0
+caribbean_400_999	location	apart	516	516	0	0	0	0	0	2	1	7	0	2	2	1	1	2	0	0	0	1	1	2	0	1	0
+caribbean_400_999	location	near	5	5	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	location	same	74	72	2	0	0	0	0	5	5	12	0	13	11	5	6	10	0	0	0	6	0	6	5	5	0
+caribbean_400_999	origin	added	595	593	2	0	0	0	0	7	6	20	0	15	13	6	7	12	0	0	0	7	1	8	5	6	0
+caribbean_400_999	panel	all	595	593	2	0	0	0	0	7	6	20	0	15	13	6	7	12	0	0	0	7	1	8	5	6	0
+caribbean_400_999	record	annotated	7	7	0	0	0	0	0	7	6	7	0	6	6	6	0	6	0	0	0	0	0	6	0	6	0
+caribbean_400_999	record	unlisted	588	586	2	0	0	0	0	0	0	13	0	9	7	0	7	6	0	0	0	7	1	2	5	0	0
+caribbean_400_999	region	Bahamas / Bahamas	3	3	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	region	Bahamas / Cuba	33	33	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	region	Bahamas / Dominican Republic	54	54	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	region	Bahamas / Guadeloupe	3	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	region	Bahamas / Puerto Rico	6	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	region	Cuba / Cuba	55	53	2	0	0	0	0	1	0	6	0	8	6	0	6	5	0	0	0	6	0	1	5	0	0
+caribbean_400_999	region	Cuba / Dominican Republic	198	198	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	region	Cuba / Guadeloupe	11	11	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	region	Cuba / Puerto Rico	22	22	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	region	Dominican Republic / Dominican Republic	153	153	0	0	0	0	0	6	6	12	0	7	7	6	1	7	0	0	0	1	1	7	0	6	0
+caribbean_400_999	region	Dominican Republic / Guadeloupe	18	18	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	region	Dominican Republic / Puerto Rico	36	36	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	region	Guadeloupe / Puerto Rico	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	region	Puerto Rico / Puerto Rico	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+caribbean_400_999	zone	islands / islands	595	593	2	0	0	0	0	7	6	20	0	15	13	6	7	12	0	0	0	7	1	8	5	6	0
+central	apart	gap_over_100	4471	4082	350	39	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	apart	overlap_or_close	3101	2832	229	40	0	0	0	0	3	90	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	apart	unresolved	115	114	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	border	different_country_field	4185	3721	434	30	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	border	same_country_field	5826	5408	334	84	0	0	0	9	12	280	0	21	19	3	16	19	19	19	18	12	0	18	1	7	11
+central	border_origin	added	369	315	54	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	border_origin	mixed	3816	3406	380	30	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	control_area	Belize	3	3	0	0	0	0	0	3	2	3	0	2	2	1	1	2	2	2	2	0	0	2	0	2	0
+central	control_area	Mexico	6	6	0	0	0	0	0	6	2	5	0	5	5	2	3	5	5	5	5	0	0	5	0	5	0
+central	control_dates	direct_overlap	1	1	0	0	0	0	0	1	0	1	0	1	1	0	1	1	1	1	1	0	0	1	0	1	0
+central	control_dates	other_overlap	7	7	0	0	0	0	0	7	3	6	0	5	5	2	3	5	5	5	5	0	0	5	0	5	0
+central	control_dates	unresolved	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	1	1	1	0	0	1	0	1	0
+central	control_label	0.5d	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	control_label	1.0d	2	2	0	0	0	0	0	2	2	2	0	1	1	1	0	1	1	1	1	0	0	1	0	1	0
+central	control_label	2.5d	6	6	0	0	0	0	0	6	2	6	0	6	6	2	4	6	6	6	6	0	0	6	0	6	0
+central	control_location	near	1	1	0	0	0	0	0	1	0	1	0	1	1	0	1	1	1	1	1	0	0	1	0	1	0
+central	control_location	same	8	8	0	0	0	0	0	8	4	7	0	6	6	3	3	6	6	6	6	0	0	6	0	6	0
+central	control_origin	added	3	3	0	0	0	0	0	3	2	3	0	2	2	1	1	2	2	2	2	0	0	2	0	2	0
+central	control_origin	previous	6	6	0	0	0	0	0	6	2	5	0	5	5	2	3	5	5	5	5	0	0	5	0	5	0
+central	dated	both_direct	2926	2679	247	0	0	0	0	1	3	84	0	3	3	0	3	3	3	3	3	2	0	3	0	1	2
+central	dates	direct_overlap	497	471	26	0	0	0	0	1	3	34	0	2	2	0	2	2	2	2	2	1	0	2	0	1	1
+central	dates	gap_1_100	724	677	43	4	0	0	0	0	1	16	0	1	1	0	1	1	1	1	1	1	0	1	0	0	1
+central	dates	gap_over_100	5180	4698	443	39	0	0	0	0	0	52	0	2	2	0	2	2	2	2	1	2	0	1	1	0	1
+central	dates	other_overlap	3469	3143	256	70	0	0	0	7	7	177	0	15	13	2	11	13	13	13	13	8	0	13	0	5	8
+central	dates	unresolved	141	140	0	1	0	0	0	1	1	3	0	1	1	1	0	1	1	1	1	0	0	1	0	1	0
+central	division	same_region	10011	9129	768	114	0	0	0	9	12	282	0	21	19	3	16	19	19	19	18	12	0	18	1	7	11
+central	geography	between_areas	4185	3721	434	30	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	geography	within_area	5826	5408	334	84	0	0	0	9	12	280	0	21	19	3	16	19	19	19	18	12	0	18	1	7	11
+central	location	apart	7687	7028	579	80	0	0	0	0	3	97	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	location	near	119	110	9	0	0	0	0	1	0	27	0	1	1	0	1	1	1	1	1	0	0	1	0	1	0
+central	location	same	1389	1301	57	31	0	0	0	8	9	156	0	19	18	3	15	18	18	18	17	12	0	17	1	6	11
+central	location	unresolved	816	690	123	3	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	origin	added	630	558	72	0	0	0	0	3	2	48	0	4	4	1	3	4	4	4	4	2	0	4	0	2	2
+central	origin	mixed	3816	3406	380	30	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	origin	previous	5565	5165	316	84	0	0	0	6	10	233	0	17	15	2	13	15	15	15	14	10	0	14	1	5	9
+central	panel	all	10011	9129	768	114	0	0	0	9	12	282	0	21	19	3	16	19	19	19	18	12	0	18	1	7	11
+central	record	annotated	9	9	0	0	0	0	0	9	4	8	0	7	7	3	4	7	7	7	7	0	0	7	0	7	0
+central	record	unlisted	10002	9120	768	114	0	0	0	0	8	274	0	14	12	0	12	12	12	12	11	12	0	11	1	0	11
+central	region	Belize / Belize	210	202	8	0	0	0	0	3	2	31	0	4	4	1	3	4	4	4	4	2	0	4	0	2	2
+central	region	Belize / Honduras	126	106	20	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	region	Belize / Mexico	2226	2050	156	20	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	region	Belize / Panama	189	170	19	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	region	Honduras / Honduras	15	12	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	region	Honduras / Mexico	636	545	88	3	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	region	Honduras / Panama	54	39	15	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	region	Mexico / Mexico	5565	5165	316	84	0	0	0	6	10	233	0	17	15	2	13	15	15	15	14	10	0	14	1	5	9
+central	region	Mexico / Panama	954	811	136	7	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	region	Panama / Panama	36	29	7	0	0	0	0	0	0	16	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+central	zone	central / central	10011	9129	768	114	0	0	0	9	12	282	0	21	19	3	16	19	19	19	18	12	0	18	1	7	11
+islands	apart	gap_over_100	10649	10484	164	0	0	0	1	0	0	164	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	apart	overlap_or_close	11307	11129	178	0	0	0	0	2	1	225	0	6	3	1	2	3	3	3	3	2	2	3	0	1	2
+islands	border	different_country_field	16298	16024	273	0	0	0	1	0	0	221	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	border	same_country_field	8902	8820	82	0	0	0	0	41	50	738	0	176	121	39	82	118	110	108	106	86	2	116	5	35	73
+islands	border_origin	added	16298	16024	273	0	0	0	1	0	0	221	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	control_area	Bahamas	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	1	1	1	0	0	1	0	1	0
+islands	control_area	Cuba	1	1	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	control_area	Dominican Republic	38	38	0	0	0	0	0	38	38	38	0	34	33	33	0	32	31	31	31	0	0	33	0	33	0
+islands	control_area	Haiti	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	1	1	1	0	0	1	0	1	0
+islands	control_dates	direct_overlap	7	7	0	0	0	0	0	7	7	7	0	7	7	7	0	7	7	7	7	0	0	7	0	7	0
+islands	control_dates	gap_1_100	1	1	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	control_dates	gap_over_100	2	2	0	0	0	0	0	2	2	2	0	2	2	2	0	1	2	2	2	0	0	2	0	2	0
+islands	control_dates	other_overlap	31	31	0	0	0	0	0	31	31	31	0	27	26	26	0	26	24	24	24	0	0	26	0	26	0
+islands	control_label	1.0d	3	3	0	0	0	0	0	3	3	3	0	3	3	3	0	3	3	3	3	0	0	3	0	3	0
+islands	control_label	1.5d	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	1	1	1	0	0	1	0	1	0
+islands	control_label	2.5d	37	37	0	0	0	0	0	37	36	37	0	32	31	31	0	30	29	29	29	0	0	31	0	31	0
+islands	control_location	apart	2	2	0	0	0	0	0	2	1	2	0	1	1	1	0	1	1	1	1	0	0	1	0	1	0
+islands	control_location	same	39	39	0	0	0	0	0	39	39	39	0	35	34	34	0	33	32	32	32	0	0	34	0	34	0
+islands	control_origin	added	41	41	0	0	0	0	0	41	40	41	0	36	35	35	0	34	33	33	33	0	0	35	0	35	0
+islands	dated	both_direct	11935	11913	22	0	0	0	0	10	11	426	0	86	59	11	48	57	52	52	50	50	1	54	5	9	41
+islands	dates	direct_overlap	2146	2144	2	0	0	0	0	7	8	145	0	48	37	8	29	37	32	32	31	30	0	33	4	7	24
+islands	dates	gap_1_100	3723	3698	25	0	0	0	0	1	1	170	0	26	16	1	15	16	14	14	13	16	1	15	1	0	13
+islands	dates	gap_over_100	12063	11894	168	0	0	0	1	2	2	270	0	18	10	2	8	8	10	10	10	8	0	10	0	2	8
+islands	dates	other_overlap	7268	7108	160	0	0	0	0	31	39	374	0	84	58	28	30	57	54	52	52	32	1	58	0	26	28
+islands	division	same_region	25200	24844	355	0	0	0	1	41	50	959	0	176	121	39	82	118	110	108	106	86	2	116	5	35	73
+islands	geography	between_areas	16298	16024	273	0	0	0	1	0	0	221	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	geography	within_area	8902	8820	82	0	0	0	0	41	50	738	0	176	121	39	82	118	110	108	106	86	2	116	5	35	73
+islands	location	apart	21956	21613	342	0	0	0	1	2	1	389	0	7	3	1	2	3	3	3	3	2	2	3	0	1	2
+islands	location	near	207	207	0	0	0	0	0	0	0	38	0	6	3	0	3	3	3	3	3	3	0	3	0	0	3
+islands	location	same	2371	2358	13	0	0	0	0	39	49	512	0	163	115	38	77	112	104	102	100	81	0	110	5	34	68
+islands	location	unresolved	666	666	0	0	0	0	0	0	0	20	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	origin	added	25200	24844	355	0	0	0	1	41	50	959	0	176	121	39	82	118	110	108	106	86	2	116	5	35	73
+islands	panel	all	25200	24844	355	0	0	0	1	41	50	959	0	176	121	39	82	118	110	108	106	86	2	116	5	35	73
+islands	record	annotated	41	41	0	0	0	0	0	41	40	41	0	36	35	35	0	34	33	33	33	0	0	35	0	35	0
+islands	record	unlisted	25159	24803	355	0	0	0	1	0	10	918	0	140	86	4	82	84	77	75	73	86	2	81	5	0	73
+islands	region	Bahamas / Bahamas	378	366	12	0	0	0	0	1	2	96	0	9	6	1	5	6	6	6	6	5	1	6	0	1	5
+islands	region	Bahamas / Cuba	1008	990	18	0	0	0	0	0	0	18	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Bahamas / Curacao	140	135	5	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Bahamas / Dominican Republic	3500	3443	57	0	0	0	0	0	0	42	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Bahamas / Guadeloupe	84	81	3	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Bahamas / Haiti	56	56	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Bahamas / Puerto Rico	392	389	3	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Bahamas / Saint Lucia	252	249	3	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Bahamas / Sint Maarten	84	78	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Cuba / Cuba	630	615	15	0	0	0	0	1	2	41	0	15	9	1	8	9	0	0	0	9	0	6	3	0	0
+islands	region	Cuba / Curacao	180	169	11	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Cuba / Dominican Republic	4500	4430	69	0	0	0	1	0	0	16	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Cuba / Guadeloupe	108	108	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Cuba / Haiti	72	72	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Cuba / Puerto Rico	504	498	6	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Cuba / Saint Lucia	324	322	2	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Cuba / Sint Maarten	108	98	10	0	0	0	0	0	0	26	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Curacao / Curacao	10	9	1	0	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Curacao / Dominican Republic	625	607	18	0	0	0	0	0	0	9	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Curacao / Guadeloupe	15	14	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Curacao / Haiti	10	10	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Curacao / Puerto Rico	70	67	3	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Curacao / Saint Lucia	45	44	1	0	0	0	0	0	0	9	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Curacao / Sint Maarten	15	13	2	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Dominican Republic / Dominican Republic	7750	7696	54	0	0	0	0	38	39	566	0	149	103	34	69	100	101	99	97	70	1	101	2	33	66
+islands	region	Dominican Republic / Guadeloupe	375	367	8	0	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Dominican Republic / Haiti	250	250	0	0	0	0	0	0	0	17	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Dominican Republic / Puerto Rico	1750	1732	18	0	0	0	0	0	0	24	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Dominican Republic / Saint Lucia	1125	1117	8	0	0	0	0	0	0	12	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Dominican Republic / Sint Maarten	375	358	17	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Guadeloupe / Guadeloupe	3	3	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Guadeloupe / Haiti	6	6	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Guadeloupe / Puerto Rico	42	42	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Guadeloupe / Saint Lucia	27	27	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Guadeloupe / Sint Maarten	9	9	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Haiti / Haiti	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	1	1	1	0	0	1	0	1	0
+islands	region	Haiti / Puerto Rico	28	28	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Haiti / Saint Lucia	18	18	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Haiti / Sint Maarten	6	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Puerto Rico / Puerto Rico	91	91	0	0	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Puerto Rico / Saint Lucia	126	126	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Puerto Rico / Sint Maarten	42	39	3	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Saint Lucia / Saint Lucia	36	36	0	0	0	0	0	0	3	18	0	2	2	2	0	2	2	2	2	2	0	2	0	0	2
+islands	region	Saint Lucia / Sint Maarten	27	26	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	region	Sint Maarten / Sint Maarten	3	3	0	0	0	0	0	0	3	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+islands	zone	islands / islands	25200	24844	355	0	0	0	1	41	50	959	0	176	121	39	82	118	110	108	106	86	2	116	5	35	73
+north	apart	gap_over_100	15014	14259	750	0	0	0	5	0	4	280	0	2	2	2	0	2	0	0	0	2	0	2	0	0	0
+north	apart	overlap_or_close	4345	4138	207	0	0	0	0	1	2	105	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+north	apart	unresolved	203	203	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+north	border	different_country_field	5436	4987	447	0	0	0	2	0	3	109	0	1	1	1	0	1	0	0	0	1	0	1	0	0	0
+north	border	same_country_field	15270	14622	606	0	0	0	42	24	46	478	0	26	20	17	3	18	0	0	0	13	0	20	0	7	0
+north	border_origin	added	1806	1680	124	0	0	0	2	0	3	50	0	1	1	1	0	1	0	0	0	1	0	1	0	0	0
+north	border_origin	mixed	3630	3307	323	0	0	0	0	0	0	59	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+north	control_area	California	7	7	0	0	0	0	0	7	3	7	0	3	2	2	0	2	0	0	0	0	0	2	0	2	0
+north	control_area	Greenland	4	4	0	0	0	0	0	4	3	4	0	2	2	2	0	2	0	0	0	0	0	2	0	2	0
+north	control_area	USA	13	13	0	0	0	0	0	13	13	13	0	3	3	3	0	3	0	0	0	0	0	3	0	3	0
+north	control_dates	direct_overlap	2	2	0	0	0	0	0	2	1	2	0	1	1	1	0	1	0	0	0	0	0	1	0	1	0
+north	control_dates	gap_1_100	1	1	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+north	control_dates	gap_over_100	2	2	0	0	0	0	0	2	0	2	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+north	control_dates	other_overlap	19	19	0	0	0	0	0	19	17	19	0	6	6	6	0	6	0	0	0	0	0	6	0	6	0
+north	control_label	1.0d	14	14	0	0	0	0	0	14	13	14	0	4	4	4	0	4	0	0	0	0	0	4	0	4	0
+north	control_label	2.5d	8	8	0	0	0	0	0	8	5	8	0	4	3	3	0	3	0	0	0	0	0	3	0	3	0
+north	control_label	3.0d	2	2	0	0	0	0	0	2	1	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+north	control_location	apart	1	1	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+north	control_location	same	23	23	0	0	0	0	0	23	19	23	0	8	7	7	0	7	0	0	0	0	0	7	0	7	0
+north	control_origin	added	17	17	0	0	0	0	0	17	16	17	0	5	5	5	0	5	0	0	0	0	0	5	0	5	0
+north	control_origin	previous	7	7	0	0	0	0	0	7	3	7	0	3	2	2	0	2	0	0	0	0	0	2	0	2	0
+north	dated	both_direct	5151	5006	145	0	0	0	0	5	11	164	0	9	7	6	1	6	0	0	0	6	0	7	0	1	0
+north	dates	direct_overlap	518	499	19	0	0	0	0	2	8	48	0	5	5	5	0	4	0	0	0	4	0	5	0	1	0
+north	dates	gap_1_100	1212	1146	65	0	0	0	1	1	1	32	0	1	1	0	1	1	0	0	0	1	0	1	0	0	0
+north	dates	gap_over_100	15421	14630	786	0	0	0	5	2	5	309	0	6	3	3	0	3	0	0	0	3	0	3	0	0	0
+north	dates	other_overlap	3352	3131	183	0	0	0	38	19	35	194	0	15	12	10	2	11	0	0	0	6	0	12	0	6	0
+north	dates	unresolved	203	203	0	0	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+north	division	same_region	20706	19609	1053	0	0	0	44	24	49	587	0	27	21	18	3	19	0	0	0	14	0	21	0	7	0
+north	geography	between_areas	11849	11214	633	0	0	0	2	0	3	202	0	1	1	1	0	1	0	0	0	1	0	1	0	0	0
+north	geography	within_area	8857	8395	420	0	0	0	42	24	46	385	0	26	20	17	3	18	0	0	0	13	0	20	0	7	0
+north	location	apart	19562	18600	957	0	0	0	5	1	6	389	0	2	2	2	0	2	0	0	0	2	0	2	0	0	0
+north	location	near	165	161	2	0	0	0	2	0	0	10	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+north	location	same	979	848	94	0	0	0	37	23	43	188	0	24	19	16	3	17	0	0	0	12	0	19	0	7	0
+north	origin	added	3403	3191	176	0	0	0	36	17	28	153	0	8	8	8	0	8	0	0	0	3	0	8	0	5	0
+north	origin	mixed	10043	9534	509	0	0	0	0	0	0	152	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+north	origin	previous	7260	6884	368	0	0	0	8	7	21	282	0	19	13	10	3	11	0	0	0	11	0	13	0	2	0
+north	panel	all	20706	19609	1053	0	0	0	44	24	49	587	0	27	21	18	3	19	0	0	0	14	0	21	0	7	0
+north	record	annotated	24	24	0	0	0	0	0	24	19	24	0	8	7	7	0	7	0	0	0	0	0	7	0	7	0
+north	record	unlisted	20682	19585	1053	0	0	0	44	0	30	563	0	19	14	11	3	12	0	0	0	14	0	14	0	0	0
+north	region	California / California	7260	6884	368	0	0	0	8	7	21	282	0	19	13	10	3	11	0	0	0	11	0	13	0	2	0
+north	region	California / Canada	1452	1297	155	0	0	0	0	0	0	28	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+north	region	California / Greenland	2178	2010	168	0	0	0	0	0	0	31	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+north	region	California / USA	6413	6227	186	0	0	0	0	0	0	93	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+north	region	Canada / Canada	66	52	14	0	0	0	0	0	3	14	0	1	1	1	0	1	0	0	0	1	0	1	0	0	0
+north	region	Canada / Greenland	216	180	36	0	0	0	0	0	3	7	0	1	1	1	0	1	0	0	0	1	0	1	0	0	0
+north	region	Canada / USA	636	595	41	0	0	0	0	0	0	28	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+north	region	Greenland / Greenland	153	134	19	0	0	0	0	4	3	23	0	2	2	2	0	2	0	0	0	0	0	2	0	2	0
+north	region	Greenland / USA	954	905	47	0	0	0	2	0	0	15	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+north	region	USA / USA	1378	1325	19	0	0	0	34	13	19	66	0	4	4	4	0	4	0	0	0	1	0	4	0	3	0
+north	zone	north / north	20706	19609	1053	0	0	0	44	24	49	587	0	27	21	18	3	19	0	0	0	14	0	21	0	7	0
+south	apart	gap_over_100	137053	128159	5973	2916	0	0	5	1	6	2044	0	9	6	3	3	6	1	1	1	5	0	4	2	1	0
+south	apart	overlap_or_close	65159	62601	2525	33	0	0	0	2	4	987	0	12	6	2	4	6	1	1	1	5	5	6	0	1	0
+south	border	different_country_field	150014	142238	5283	2493	0	0	0	0	4	1847	0	5	5	1	4	5	0	0	0	5	1	3	2	0	0
+south	border	same_country_field	62212	58279	3349	572	0	0	12	122	130	1970	0	259	190	101	89	187	87	84	81	92	4	175	15	98	32
+south	border_origin	added	1557	1462	11	84	0	0	0	0	0	28	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	border_origin	mixed	43776	40719	1244	1813	0	0	0	0	4	591	0	5	5	1	4	5	0	0	0	5	1	3	2	0	0
+south	border_origin	previous	104681	100057	4028	596	0	0	0	0	0	1228	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	control_area	Argentina	15	15	0	0	0	0	0	15	14	15	0	14	13	13	0	13	5	5	5	0	0	13	0	13	0
+south	control_area	Brazil	6	5	0	0	0	0	1	6	4	5	0	5	5	4	1	5	1	1	1	0	0	5	0	5	0
+south	control_area	Chile	1	1	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	control_area	Colombia	97	97	0	0	0	0	0	97	48	86	0	83	78	45	33	77	43	42	42	0	0	74	4	78	0
+south	control_area	Peru	2	2	0	0	0	0	0	2	2	2	0	2	2	2	0	2	1	1	1	0	0	2	0	2	0
+south	control_area	Uruguay	1	1	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	control_dates	direct_overlap	15	15	0	0	0	0	0	15	12	15	0	15	13	12	1	13	3	3	3	0	0	13	0	13	0
+south	control_dates	gap_1_100	2	2	0	0	0	0	0	2	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	control_dates	gap_over_100	3	3	0	0	0	0	0	3	1	3	0	2	2	1	1	2	1	1	1	0	0	2	0	2	0
+south	control_dates	other_overlap	102	101	0	0	0	0	1	102	55	91	0	87	83	51	32	82	46	45	45	0	0	79	4	83	0
+south	control_label	1.0d	18	17	0	0	0	0	1	18	16	17	0	16	16	16	0	16	8	8	8	0	0	16	0	16	0
+south	control_label	1.5d	1	1	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	control_label	1.5d|2.5d	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0	1	0	1	0
+south	control_label	2.0d	26	26	0	0	0	0	0	26	24	26	0	24	24	23	1	24	14	14	14	0	0	24	0	24	0
+south	control_label	2.5d	75	75	0	0	0	0	0	75	26	64	0	63	57	24	33	56	28	27	27	0	0	53	4	57	0
+south	control_label	3.0d	1	1	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	control_location	apart	3	3	0	0	0	0	0	3	3	3	0	2	2	2	0	2	2	2	2	0	0	2	0	2	0
+south	control_location	near	3	3	0	0	0	0	0	3	1	2	0	2	1	1	0	1	0	0	0	0	0	1	0	1	0
+south	control_location	same	116	115	0	0	0	0	1	116	65	105	0	100	95	61	34	94	48	47	47	0	0	91	4	95	0
+south	control_origin	added	8	7	0	0	0	0	1	8	5	7	0	5	5	4	1	5	1	1	1	0	0	5	0	5	0
+south	control_origin	previous	114	114	0	0	0	0	0	114	64	103	0	99	93	60	33	92	49	48	48	0	0	89	4	93	0
+south	dated	both_direct	59685	56421	1925	1336	0	0	3	19	41	1264	0	66	49	30	19	48	14	14	14	35	1	49	0	14	10
+south	dates	direct_overlap	5823	5646	163	14	0	0	0	15	30	256	0	49	39	23	16	38	10	10	10	26	1	39	0	13	7
+south	dates	gap_1_100	13965	13490	462	12	0	0	1	2	4	265	0	11	4	1	3	4	2	2	2	4	1	4	0	0	2
+south	dates	gap_over_100	140966	131929	6016	3015	0	0	6	3	12	2194	0	25	18	7	11	18	2	2	2	16	0	11	7	2	1
+south	dates	other_overlap	51472	49452	1991	24	0	0	5	102	88	1102	0	179	134	71	63	132	73	70	67	51	3	124	10	83	22
+south	division	same_region	212226	200517	8632	3065	0	0	12	122	134	3817	0	264	195	102	93	192	87	84	81	97	5	178	17	98	32
+south	geography	between_areas	150014	142238	5283	2493	0	0	0	0	4	1847	0	5	5	1	4	5	0	0	0	5	1	3	2	0	0
+south	geography	within_area	62212	58279	3349	572	0	0	12	122	130	1970	0	259	190	101	89	187	87	84	81	92	4	175	15	98	32
+south	location	apart	202212	190760	8498	2949	0	0	5	3	10	3031	0	21	12	5	7	12	2	2	2	10	5	10	2	2	0
+south	location	near	7115	6983	37	95	0	0	0	3	11	241	0	22	10	5	5	10	6	6	5	9	0	8	2	1	5
+south	location	same	2899	2774	97	21	0	0	7	116	113	545	0	221	173	92	81	170	79	76	74	78	0	160	13	95	27
+south	origin	added	2850	2604	19	222	0	0	5	8	39	207	0	48	39	27	12	38	7	7	7	34	0	39	0	5	6
+south	origin	mixed	43776	40719	1244	1813	0	0	0	0	4	591	0	5	5	1	4	5	0	0	0	5	1	3	2	0	0
+south	origin	previous	165600	157194	7369	1030	0	0	7	114	91	3019	0	211	151	74	77	149	80	77	74	58	4	136	15	93	26
+south	panel	all	212226	200517	8632	3065	0	0	12	122	134	3817	0	264	195	102	93	192	87	84	81	97	5	178	17	98	32
+south	record	annotated	122	121	0	0	0	0	1	122	69	110	0	104	98	64	34	97	50	49	49	0	0	94	4	98	0
+south	record	unlisted	212104	200396	8632	3065	0	0	11	0	65	3707	0	160	97	38	59	95	37	35	32	97	5	84	13	0	32
+south	region	Argentina / Argentina	31125	27921	2986	217	0	0	1	15	32	918	0	37	27	20	7	27	11	11	11	14	3	27	0	13	6
+south	region	Argentina / Bolivia	5250	4812	418	20	0	0	0	0	0	92	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Argentina / Brazil	12000	10622	625	753	0	0	0	0	1	156	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Argentina / Chile	4250	4100	133	17	0	0	0	0	3	84	0	5	5	1	4	5	0	0	0	5	1	3	2	0	0
+south	region	Argentina / Colombia	58250	56124	1693	433	0	0	0	0	0	667	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Argentina / Paraguay	250	216	33	1	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Argentina / Peru	18000	16574	1360	66	0	0	0	0	0	222	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Argentina / Uruguay	500	400	98	2	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Argentina / Venezuela	2000	1992	0	8	0	0	0	0	0	18	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Bolivia / Bolivia	210	199	11	0	0	0	0	0	0	27	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Bolivia / Brazil	1008	924	22	62	0	0	0	0	0	16	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Bolivia / Chile	357	352	5	0	0	0	0	0	0	8	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Bolivia / Colombia	4893	4777	98	18	0	0	0	0	0	67	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Bolivia / Paraguay	21	20	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Bolivia / Peru	1512	1428	84	0	0	0	0	0	0	59	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Bolivia / Uruguay	42	37	5	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Bolivia / Venezuela	168	168	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Brazil / Brazil	1128	977	8	138	0	0	5	6	26	137	0	34	26	17	9	25	4	4	4	21	0	26	0	5	3
+south	region	Brazil / Chile	816	761	4	51	0	0	0	0	0	15	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Brazil / Colombia	11184	10343	105	736	0	0	0	0	0	113	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Brazil / Paraguay	48	45	0	3	0	0	0	0	0	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Brazil / Peru	3456	3133	115	208	0	0	0	0	0	57	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Brazil / Uruguay	96	85	5	6	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Brazil / Venezuela	384	360	0	24	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Chile / Chile	136	136	0	0	0	0	0	1	2	13	0	1	1	1	0	1	0	0	0	1	0	1	0	0	0
+south	region	Chile / Colombia	3961	3918	27	16	0	0	0	0	0	50	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Chile / Paraguay	17	17	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Chile / Peru	1224	1201	23	0	0	0	0	0	0	29	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Chile / Uruguay	34	33	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Chile / Venezuela	136	136	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Colombia / Colombia	27028	26599	206	217	0	0	6	97	55	660	0	162	115	50	65	113	65	62	59	37	1	100	15	78	17
+south	region	Colombia / Paraguay	233	229	3	1	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Colombia / Peru	16776	16342	375	59	0	0	0	0	0	121	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Colombia / Uruguay	466	439	26	1	0	0	0	0	0	12	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Colombia / Venezuela	1864	1856	0	8	0	0	0	0	0	20	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Paraguay / Peru	72	68	4	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Paraguay / Uruguay	2	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Paraguay / Venezuela	8	8	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Peru / Peru	2556	2418	138	0	0	0	0	2	4	186	0	12	9	4	5	9	4	4	4	7	0	9	0	2	3
+south	region	Peru / Uruguay	144	125	19	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Peru / Venezuela	576	576	0	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Uruguay / Uruguay	1	1	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Uruguay / Venezuela	16	16	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+south	region	Venezuela / Venezuela	28	28	0	0	0	0	0	0	11	28	0	13	12	9	3	12	3	3	3	12	0	12	0	0	3
+south	zone	south / south	212226	200517	8632	3065	0	0	12	122	134	3817	0	264	195	102	93	192	87	84	81	97	5	178	17	98	32

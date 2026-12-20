@@ -4,10 +4,10 @@ from zipfile import ZipFile
 
 import numpy as np
 
-from cohorts import AUDIT, OUT, REPEATS, WORK, check_roster, read
+from cohorts import AUDIT, CLEAN, OUT, REPEATS, WORK, check_roster, read
 from assemble import prepare, require, write
 from publications import check_sources
-from scan import cross_fit, load_panel, moments, profile
+from scan import apply_quality, cross_fit, load_panel, moments, profile
 
 
 def select(record, ids, entries):
@@ -41,6 +41,28 @@ def checks():
     require("PDI008 and PDI010) were duplicates of PI-420a and PI-51" in " ".join(text.split()), "SI4")
 
 
+def low_ratios(fit, ids):
+    eligible = np.triu((fit.overlap[0] >= 3000) & (fit.overlap[1] >= 600), 1)
+    return {frozenset((ids[i], ids[j])) for i, j in zip(*np.where(eligible & (fit.ratio[0] < .62)))}
+
+
+def verify_corrected(snp):
+    panel = load_panel(CLEAN / "all.tsv", CLEAN / "all.npz", snp)
+    ids = [r["master_id"] for r in panel.rows]
+    require(ids == [r["master_id"] for r in read("people", OUT)], "Corrected order")
+    root = CLEAN / "all"
+    cache = root / (panel.fingerprint() + ".moments.npz")
+    with np.load(cache, allow_pickle=False) as data:
+        require(str(data["key"]) == panel.fingerprint(), "Corrected moments")
+        fit = cross_fit(data["moments"])
+    low = low_ratios(fit, ids)
+    require(not low, f"Review remaining low ratios {low}")
+    apply_quality(fit, panel.rows)
+    with np.load(root / "measurements.npz", allow_pickle=False) as data:
+        require(np.array_equal(data["reason"], fit.reason) and np.array_equal(data["overlap"], fit.overlap),
+                "Corrected pair eligibility")
+
+
 def audit(snp):
     """Check the initial background before collapsing aliases. No segment outcome enters selection."""
     checks()
@@ -53,8 +75,7 @@ def audit(snp):
     sums = moments(panel, home / (panel.fingerprint() + ".moments.npz"))
     fit = cross_fit(sums)
     ids = list(people)
-    eligible = np.triu((fit.overlap[0] >= 3000) & (fit.overlap[1] >= 600), 1)
-    low = {frozenset((ids[i], ids[j])) for i, j in zip(*np.where(eligible & (fit.ratio[0] < .62)))}
+    low = low_ratios(fit, ids)
     require(low == {frozenset(pair) for pair in REPEATS.items()}, "Review initial identities")
     records = []
     codes = {"I9056": "Burial 102", "I9057": "Burial 110", "PI-51": "PI-51", "I9054": "JBT014"}

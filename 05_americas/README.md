@@ -1,12 +1,18 @@
 # Study 5 · Kinship in the Americas before and around European contact
 
+The [continental sweep](continent/README.md) tested **707,651 pairs among 1,223 people**. Direct segment testing recovered 139 of the 196 recorded pairs, compared with 105 through the ordinary genome-wide screen and 138 through the wider screen. The regional fits recovered 147, bringing the combined total to 153. All six signals across country or territory labels in the continental fit had date gaps of at least 250 years. One additional Argentina–Chile comparison passed only in South America and had too few reference pairs for a rank.
+
+The [pair explorer](continent/outputs/explorer.html) compares the continental results with four regional fits, two Caribbean date groups and the earlier sweep. A [pair from two caves in the Bahamas](continent/outputs/explorer.html#I13320/I14875), 72.8 km apart, passed automatic selection in both the full and Caribbean analyses. Their direct date ranges are separated by 60 years and the central estimates by 223 years. Local sharing remains a possible explanation.
+
+## Six-area reference
+
 The [first genetic sweep](sweep/README.md) covered 803 people from Argentina, Mexico, Peru, Bolivia, California and Colombia. We tested all 302,750 eligible pairs for shared stretches, including 233,822 comparisons between areas. **No pair between areas passed the joint segment test.** Within areas, the test recovered 105 of 127 recorded pairs. Restricting it to the ordinary genome-wide screen would have recovered 78.
 
 The [comparison across fits](sweep/outputs/recurrence.tsv) identifies three unlisted pairs at Tibanica, Colombia, that passed automatic selection in both analyses. Eleven unlisted pairs at least 10 km apart had recurring stretches in the broad analysis. Among these, only a Santa Rosa Island–San Miguel Island comparison recurred in a narrower fit. It had too few comparable families to rank and weaker support under the alternate sampling method. These are leads for review.
 
-The original [archive inventory](outputs/people.tsv) covers **1,014 people at 338 recorded localities**. The sweep used 591 of them and added 212 people from a separate Colombian release. The two Caribbean groups below remain untested. The larger has 87 directly dated people and 1,176 pairs across labels with overlapping direct dates. The [earlier island group](outputs/caribbean_400_999.tsv) has two recorded family connections across labels.
-
 ## Original planning comparisons
+
+The original [archive inventory](outputs/people.tsv) covers **1,014 primary records at 338 recorded localities**. The six-area sweep used 591 of them and added 212 people from a separate Colombian release. The continental analysis [identified three repeated people and replaced one combined assay](continent/README.md#roster-and-identity). The planning counts below retain the original archive identifiers. Both Caribbean rosters were unchanged. Their separate fits recovered six of seven recorded pairs in the earlier group and twelve of twelve in the later group.
 
 | Roster | People | Locality labels | Directly dated people | Recorded pairs across labels / all recorded pairs | Pairs across labels | Of those, overlapping direct dates |
 |---|---:|---:|---:|---:|---:|---:|
@@ -56,4 +62,4 @@ python3 -B verify.py --source "$AADR"
 python3 -B inventory.py --source "$AADR" --out work/inventory
 ```
 
-The [assay ledger](outputs/assays.tsv) records exclusions and alternate representations. Each roster carries one primary genetic identifier per person, the matching zero-based row in the public 2M index and the damage flag. The [genetic sweep](sweep/README.md#reproduction-and-records) has its own source manifest and offline check, `python3 -B sweep/verify.py`.
+The [assay ledger](outputs/assays.tsv) records exclusions and alternate representations. Each planning roster carries one primary genetic identifier per archive master ID, the matching zero-based row in the public 2M index and the damage flag. The [six-area study](sweep/README.md#reproduction-and-records) and [continental study](continent/REPRODUCE.md) each have a source manifest and offline check. Run `python3 -B sweep/verify.py` and `python3 -B continent/verify.py` to check both.

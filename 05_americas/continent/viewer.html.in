@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinship in the Americas · Pair explorer</title>
+<style>
+:root{--ink:#142f3d;--water:#006b64;--sea:#dfeee8;--warm:#994118;--muted:#52646a;--rule:#cdd7d3;--white:#fffefa;--paper:#f3f4ee}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1440px;margin:auto;padding:30px 4% 45px}
+header,.flex,.buttons,nav,.legend{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 18px}
+h1,h2,h3,p{margin:0}
+h1,h2{font:normal 44px/1.1 Georgia,serif;letter-spacing:-.025em}
+h2{font-size:28px;overflow-wrap:anywhere}
+h3,label,.cap,.tag{font:700 11px/1.4 system-ui,sans-serif;letter-spacing:.085em;text-transform:uppercase;color:var(--water)}
+header{border-top:4px solid var(--ink);padding-top:15px;margin-bottom:14px}
+header p{font-size:14px;color:var(--muted)}
+.totals{display:flex;gap:25px}
+.totals strong{display:block;font-size:23px;font-weight:620;letter-spacing:-.03em;color:var(--ink)}
+.tag{display:block;margin-bottom:7px}
+.intro{max-width:91ch;color:var(--muted)}
+nav{justify-content:start;margin:23px 0 14px;gap:8px}
+button,select,input{color:var(--ink);font:inherit;cursor:pointer;border:1px solid var(--rule);background:var(--white);border-radius:5px;padding:9px 12px}
+button:hover,select:hover{border-color:var(--water)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ab5907;outline-offset:2px}
+nav button{font-size:14px;display:flex;align-items:center;gap:9px;font-weight:540}
+nav button span{font-weight:650}
+nav button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.filters{display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr auto;gap:12px;align-items:end}
+select,input{font-size:14px;width:100%;letter-spacing:0;font-weight:450;display:block;margin-top:4px;text-transform:none;height:41px}
+input{cursor:text}
+label{min-width:0}
+#reset{font-size:14px;border-color:transparent;background:none;text-decoration:underline;text-underline-offset:4px}
+.layout{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);gap:18px;align-items:start;margin-top:20px}
+.panel{background:var(--white);border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+.listhead{padding:15px 17px;font-size:14px}
+.listhead select{width:auto;height:32px;padding:3px 8px;margin:0;font-size:13px}
+.scroll{max-height:660px;overflow:auto;border-top:1px solid var(--rule)}
+.record{display:grid;grid-template-columns:minmax(0,2fr) minmax(78px,.68fr) 62px;gap:12px;width:100%;padding:12px 15px;align-items:center;text-align:left;border:0;border-bottom:1px solid #e3e7e0;border-radius:0;min-height:66px;font-size:14px;overflow-wrap:anywhere}
+.record b{font-weight:640}
+small,.small{font-size:13px;color:var(--muted);line-height:1.45;display:block}
+.record[aria-current=true]{background:var(--sea);box-shadow:inset 4px 0 var(--water)}
+.record:hover{background:#eff4ec}
+.record:focus-visible{outline-offset:-3px}
+.number{text-align:right;white-space:nowrap}
+.record .meter{margin:5px 0 0;height:5px}
+#detail{padding:22px}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:17px 0}
+.person{overflow-wrap:anywhere;font-size:14px;border-top:1px solid var(--rule);padding-top:11px}
+.person p{margin:4px 0}
+.note{color:var(--muted);font-size:14px}
+.flags{padding:11px 14px;background:#edf3ef;border-radius:5px;margin:15px 0;font-size:14px}
+.warn{color:var(--warm);background:#fcf0e6}
+table{width:100%;border-collapse:collapse;text-align:left;margin:9px 0 12px;font-size:13px}
+th,td{padding:7px 4px 8px 0;vertical-align:top;border-bottom:1px solid var(--rule)}
+th{color:var(--muted);font-weight:550}
+td:first-child{width:34%;font-weight:600}
+.votes{width:23%}
+.meter{height:7px;background:#e5e8e2;border-radius:2px;overflow:hidden;margin:4px 8px 0 0;position:relative;display:block}
+.meter i{display:block;height:100%;background:var(--water)}
+.alt i{background:#5367a0}
+.meter:after{content:"";position:absolute;top:0;bottom:0;left:55%;border-left:1px solid #fff}
+#detail h3{margin-top:19px}
+#detail .note{margin-top:7px}
+#detail b{font-weight:620}
+.legend{font-size:13px;justify-content:start;color:var(--muted);gap:10px}
+.legend span:before{content:"";width:10px;height:10px;border-radius:2px;background:var(--water);margin-right:5px;display:inline-block}
+.legend .blue:before{background:#5367a0}
+details{margin-top:18px;color:var(--muted);max-width:100ch}
+summary{cursor:pointer;font-weight:620;color:var(--ink)}
+details p{margin-top:.65em}
+.empty{padding:30px;color:var(--muted)}
+a{color:var(--water);text-underline-offset:3px}
+@media(max-width:1000px){.layout{grid-template-columns:minmax(0,.95fr) minmax(0,1.1fr);gap:10px}.filters{grid-template-columns:1fr 1fr}.record{grid-template-columns:1fr 60px;gap:3px 8px}.record>:first-child{grid-row:1/3}.record>:nth-child(2){text-align:right}.record small{font-size:12px}.record .meter{display:none}main{padding:22px 3%}#detail{padding:16px}#reset{grid-column:2;justify-self:end;padding:2px}.listhead{padding:10px}}
+@media(max-width:760px){h1{font-size:36px}.layout{grid-template-columns:1fr}.scroll{max-height:34vh}.totals{gap:20px}.totals strong{font-size:20px}.filters{gap:8px}nav button{font-size:13px;padding:7px}.record{padding:10px 12px}input,select{padding:6px}#detail{padding:14px}.people{gap:12px}table{font-size:12px}#detail h2{font-size:25px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><span class="tag">Study 5 · Ancient DNA</span><h1>Kinship in the Americas</h1></div>
+<div class="totals" id="totals"></div>
+</header>
+<p class="intro">Compare shared DNA across the full inventory, regional groups and earlier tests. Each entry is a pair of people. A recurring stretch is a lead for review. The tests reuse the same genetic records.</p>
+<nav aria-label="Choose a comparison" id="tabs"></nav>
+<div class="filters">
+<label>Person or place<input type="search" id="find" placeholder="Search IDs or sites"></label>
+<label>Roster<select id="origin"><option value="">All pairs</option><option value="new">Includes an addition</option><option value="added">Two additions</option><option value="mixed">One addition</option><option value="previous">Earlier participants</option></select></label>
+<label>Burial area<select id="area"><option value="">All areas</option></select></label>
+<label>Dates<select id="dates"><option value="">All dates</option><option value="close">Overlap or gap ≤100 years</option><option value="direct_overlap">Overlapping direct dates</option><option value="other_overlap">Other overlap</option><option value="gap_over_100">Gap over 100 years</option><option value="unresolved">Unresolved</option></select></label>
+<button id="reset">Reset</button>
+</div>
+<div class="layout">
+<section class="panel" aria-label="Pairs">
+<div class="flex listhead"><b id="count" aria-live="polite"></b>
+<select id="sort" aria-label="Order pairs"><option value="evidence">Repeated evidence</option><option value="distance">Greatest distance</option><option value="votes">Most votes</option><option value="id">Identifier</option></select></div>
+<div id="list" class="scroll"></div>
+</section>
+<section id="detail" class="panel" aria-live="polite"></section>
+</div>
+<details><summary>How to read the comparisons</summary>
+<p>The list includes every pair with a recurring stretch in a continental fit or the previous pooled run, all recorded controls and the selected published comparisons with both people in the inventory. Counts within filters refer to distinct pairs. The same pair can appear in several views.</p>
+<p>The standard test requires support from all markers and from transversions, a subset of the same markers. At least 11 of 20 selections must cover the same 12-centimorgan window. A centimorgan (cM) measures genetic distance. Repeating the test with the same number of markers chosen a different way checks sensitivity to sampling. Each bar reports the best window in its own test.</p>
+<p>Automatic selection also requires the wider genome-wide screen and a top 5% rank among at least 19 comparison pairs from separate inferred families. A small reference set limits what we can tell about exceptional sharing. The rank is descriptive. It gives no probability of kinship.</p>
+<p>The distant view requires a pooled recurring stretch, at least 10 km between recorded coordinates and overlapping dates or a gap of at most 100 years. It excludes recorded controls. Coordinates may describe a whole locality. Contextual dates can cover many generations.</p>
+<p>Recorded pairs come from the archive family list and the Colombian supplement. The paper comparisons cover the Caribbean family list and X chromosome results from Fernandes and colleagues and the Brazilian family list from Ferraz and colleagues. Absence from a list cannot establish a discovery.</p>
+</details>
+</main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const data=JSON.parse($("data").textContent), people=data.people, c=data.counts;
+const esc=s=>String(s).replace(/[&<>"']/g,x=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[x]));
+const number=x=>Number(x).toLocaleString("en-US");
+const joined=x=>x!=="none" && x!=="NA";
+const close=r=>r.gap_years!=="NA" && +r.gap_years<=100;
+const stable=r=>r.pooled_result==="stable";
+const fresh=r=>r.origin!=="previous";
+const distant=r=>stable(r)&&close(r)&&r.location==="apart"&&r.control==="none";
+const fold=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const rows=data.values.map((v,i)=>{
+ const r=Object.fromEntries(data.keys.map((k,n)=>[k,v[n]]));
+ r.index=i; r.search=fold([r.a,r.b,...people[r.a].slice(0,3),...people[r.b].slice(0,3)].join(" "));
+ return r;
+});
+const tabs=[["Unlisted",r=>stable(r)&&r.control==="none"],["Distant",distant],["Recorded",r=>r.control!=="none"],["Paper comparisons",r=>r.published!=="none"],["All entries",()=>true]];
+let tab=0, current=-1;
+$("totals").innerHTML=[[c.scored,"pairs tested"],[c.stable,"recurring"],[c.automatic,"automatic"]].map(([v,k])=>"<p><strong>"+number(v)+"</strong>"+k+"</p>").join("");
+const area=m=>people[m][0]==="USA"?"Other USA":people[m][0];
+for(const a of [...new Set(rows.flatMap(r=>[area(r.a),area(r.b)]))].sort())$("area").add(new Option(a,a));
+const reason={no_joint:"No joint interval",unstable:"Below 11 votes",stable:"Recurring",identity:"Identity check",low_overlap:"Low coverage",damage:"Damage restriction",unstable_prediction:"Unstable estimate",iteration_limit:"Fit did not converge",few_peers:"Too few peers"};
+const labels={north:"North incl. Greenland",south:"South America",central:"Mexico and Central America",islands:"Caribbean islands",caribbean_400_999:"400–999 CE",caribbean_1000_1491:"1000–1491 CE"};
+const meter=(v,alt=false)=>'<span class="meter'+(alt?" alt":"")+'"><i style="width:'+(5*Number(v))+'%"></i></span>';
+const distance=r=>r.location==="same"?"Same locality":r.km==="NA"?"Unknown":Number(r.km).toLocaleString("en-US",{maximumFractionDigits:1})+" km";
+const dateLabel=r=>({direct_overlap:"Direct dates overlap",other_overlap:"Ranges overlap",unresolved:"Dates unresolved"}[r.dates] || "Gap between ranges of "+number(r.gap_years)+(r.gap_years==="1"?" year":" years"));
+const locus=s=>{const [c,x,y]=s.split(":");return "Chromosome "+c+", "+x+"–"+y+" cM"};
+function person(m){
+ const [,country,site,date,basis,doi]=people[m];
+ const ref=/^https:\/\/doi\.org\/10\./.test(doi)?'<a href="'+esc(doi)+'" target="_blank" rel="noreferrer">Source paper</a>':"";
+ const type={direct:"Direct date",context:"Contextual date",relative:"Date from a relative"}[basis]||basis;
+ return '<div class="person"><b>'+esc(m)+'</b> · '+esc(country)+'<p>'+esc(site)+'</p><small>'+esc(type)+' · '+esc(date)+'</small>'+ref+'</div>';
+}
+function test(r,p,name){
+ const outcome=r[p+"_result"];
+ if(outcome==="absent")return "";
+ const votes=r[p+"_votes"], density=r[p+"_density"], peers=r[p+"_peers"];
+ const cell=(v,alt)=>v==="NA"||outcome==="no_joint"?"—":v+"/20"+meter(v,alt);
+ return '<tr><td>'+esc(name)+'<small>'+reason[outcome]+'</small></td><td class="votes">'+cell(votes,false)+'</td><td class="votes">'+cell(density,true)+'</td><td>'+(peers==="NA"?"—":peers)+(r[p+"_automatic"]==="1"?"<small>Selected</small>":"")+'</td></tr>';
+}
+function detail(r){
+ if(!r){$("detail").innerHTML='<div class="empty">Try another filter to see a pair.</div>';return;}
+ const article={S5_first:"First degree",S5_second:"Second degree",S5_third_or_higher:"Third degree or higher",Data13_between_islands:"X chromosome, different islands",Data13_within_island:"X chromosome, same island"};
+ const brazil={Ferraz_first:"First degree",Ferraz_second:"Second degree",Ferraz_third:"Third degree"};
+ const report=brazil[r.published]?"Ferraz and colleagues · "+brazil[r.published]+(r.a==="I9054"?" · Separate tooth assays":""):article[r.published]?"Fernandes and colleagues · "+article[r.published]:"";
+ const evidence=data.evidence[r.a+" "+r.b];
+ const old={added:"Two additions",mixed:"One addition",previous:"Both in earlier sweep"};
+ const risk=r.a==="UC12_25" && r.b==="UC8_8173";
+ const note=risk?"The Chincha Valley result depends on the assay choice. Kinship interpretation is withheld.":r.control!=="none"?"Recorded relationship · "+esc(r.control):"No entry in the control list.";
+ let html='<span class="tag">'+old[r.origin]+'</span><h2>'+esc(r.a)+' &amp; '+esc(r.b)+'</h2>'+
+ '<p class="note">'+distance(r)+' · '+dateLabel(r)+(r.central_gap==="NA"?"":" · Central dates differ by "+number(r.central_gap)+(+r.central_gap===1?" year":" years"))+'</p><div class="people">'+person(r.a)+person(r.b)+'</div>'+
+ '<div class="flags'+(risk||r.dates==="gap_over_100"?" warn":"")+'">'+note+(report?'<br>'+report:"")+'</div>'+
+ '<h3>Support in each comparison</h3><table><thead><tr><th>Group</th><th>Standard</th><th>Alternate</th><th>Peers</th></tr></thead><tbody>'+
+ test(r,"pooled","Full inventory")+test(r,"regional",labels[r.regional_fit])+test(r,"period",labels[r.period_fit])+test(r,"previous","Earlier sweep")+'</tbody></table>'+
+ '<div class="legend"><span>Standard selections</span><span class="blue">Count-matched</span></div>'+
+ '<p class="note">The mark on each bar is 11 of 20 votes. A top 5% rank needs at least 19 comparison pairs.</p>';
+ if(evidence){
+  html+='<h3>Full inventory</h3><p class="note">'+number(evidence[0])+' shared markers, including '+number(evidence[1])+' transversions. '+
+   (evidence[3]==="NA"?"Too few comparisons for a rank.":"Rank "+(100*Number(evidence[3])).toFixed(1)+"%.")+'</p>';
+  if(joined(evidence[2]))html+='<p class="note">Best standard window · '+locus(evidence[2])+'</p>';
+  html+='<p class="note">'+(r.pooled_trigger==="1"?"Passed the ordinary genome-wide screen.":r.pooled_wider==="1"?"Passed only the wider genome-wide screen.":"Missed both genome-wide screens.")+'</p>';
+ }
+ const shared=[["Regional fit","regional"],["Date window","period"],["Earlier sweep","previous"]].filter(([,p])=>r[p+"_result"]!=="absent");
+ if(stable(r)&&shared.length){
+  html+='<h3>Same stretch as the full inventory</h3>';
+  for(const [title,p] of shared){
+   const both=r[p+"_with_density"], standard=r[p+"_shared"];
+   const v=joined(both)?locus(both)+" · both methods":joined(standard)?locus(standard)+" · standard only":"No shared qualifying window";
+   html+='<p class="note"><b>'+title+'</b><br>'+v+'</p>';
+  }
+  if(joined(r.all_caribbean_fits))html+='<p class="note"><b>All three Caribbean comparisons</b><br>'+locus(r.all_caribbean_fits)+' · both methods</p>';
+ }
+ $("detail").innerHTML=html;
+}
+function order(a,b){
+ const mode=$("sort").value;
+ if(mode==="evidence"){
+  const keys=r=>[r.pooled_automatic==="1"&&r.regional_automatic==="1",joined(r.regional_with_density),joined(r.regional_shared),joined(r.period_shared),close(r),fresh(r)];
+  const u=keys(a),v=keys(b);
+  for(let k=0;k<u.length;k++)if(u[k]!==v[k])return +v[k]-u[k];
+ }
+ const numeric=(r,k)=>r[k]==="NA"?-1:+r[k];
+ const d=mode==="distance"?numeric(b,"km")-numeric(a,"km"):mode==="id"?0:numeric(b,"pooled_votes")-numeric(a,"pooled_votes");
+ return d||a.a.localeCompare(b.a)||a.b.localeCompare(b.b);
+}
+function draw(){
+ const s=fold($("find").value.trim()).split(/\s+/),o=$("origin").value,location=$("area").value,d=$("dates").value;
+ const filtered=rows.filter(r=>s.every(v=>r.search.includes(v))&&(!o||(o==="new"?fresh(r):r.origin===o))&&(!location||[area(r.a),area(r.b)].includes(location))&&(!d||(d==="close"?close(r):d===r.dates)));
+ $("tabs").innerHTML=tabs.map(([k,f],i)=>'<button aria-pressed="'+(tab===i)+'" data-tab="'+i+'">'+k+' <span>'+filtered.filter(f).length+'</span></button>').join("");
+ const shown=filtered.filter(tabs[tab][1]).sort(order);
+ $("count").textContent=shown.length+(shown.length===1?" pair":" pairs");
+ current=shown.length?shown[0].index:-1;
+ $("list").innerHTML=shown.map(r=>{
+  const v=r.pooled_votes,geo=area(r.a)===area(r.b)?area(r.a):area(r.a)+" / "+area(r.b);
+  const mark=r.pooled_automatic==="1"?"Selected":reason[r.pooled_result];
+  return '<button class="record" data-i="'+r.index+'" aria-current="'+(r.index===current)+'"><span><b>'+esc(r.a)+' · '+esc(r.b)+'</b><small>'+esc(geo)+' · '+distance(r)+'</small></span><small>'+mark+'</small><span class="number">'+(v==="NA"||r.pooled_result==="no_joint"?"—":v+"/20"+meter(v))+'</span></button>';
+ }).join("")||'<p class="empty">No pairs meet these filters.</p>';
+ $("list").scrollTop=0;
+ detail(rows[current]);
+}
+$("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){tab=+b.dataset.tab;draw();$("tabs").children[tab].focus({preventScroll:true});}});
+$("list").addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;
+ const prior=$("list").querySelector("[aria-current=true]");if(prior)prior.setAttribute("aria-current","false");
+ current=+b.dataset.i;b.setAttribute("aria-current","true");detail(rows[current]);
+});
+$("find").addEventListener("input",draw);
+for(const k of ["origin","area","dates","sort"])$(k).addEventListener("change",draw);
+$("reset").addEventListener("click",()=>{for(const k of ["origin","area","dates","find"])$(k).value="";$("sort").selectedIndex=0;tab=0;draw()});
+const linked=rows.find(r=>location.hash==="#"+encodeURIComponent(r.a)+"/"+encodeURIComponent(r.b));
+if(linked){tab=4;$("find").value=linked.a+" "+linked.b}
+draw();
+</script>
+</body>
+</html>
