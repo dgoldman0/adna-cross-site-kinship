@@ -93,7 +93,7 @@ def panel_targets(snp, ids, local, expected_local):
     minor_first = dose <= called
     maf = np.minimum(dose, 2*called-dose)/(2*np.maximum(1, called))
     local_minor = np.where(minor_first, local_dose, 2*local_calls-local_dose)
-    fields = dict(chrom=chrom, bp=bp, cm=cm, first=first, second=second, tv=tv, joint=joint,
+    fields = dict(archive_index=idx, chrom=chrom, bp=bp, cm=cm, first=first, second=second, tv=tv, joint=joint,
                   retained=retained, left=left, right=right, called=called, minor_first=minor_first,
                   maf=maf, local_calls=local_calls, local_minor=local_minor, retained_late=retained_late)
     print("Biallelic positions", len(idx), "nonunique rows", (~unique).sum(),

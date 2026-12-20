@@ -6,6 +6,8 @@ A conflict here means that one person appears to carry two copies of one allele 
 
 These people came from separate burials at the same site. Their date ranges allow kinship but cannot place them in the same generation. The evidence leaves the degree of relationship open. Several ancestral lines in a small population could contribute to the total, and the reads do not show which parental chromosome carries each stretch.
 
+The [subsequent genome-wide reconstruction and pedigree test](PEDIGREE.md) found sharing in the first-cousin range. A direct line across three generations and two more distant connections also fit. The six selected stretches below cover only part of the genome-wide evidence.
+
 ## Which stretches hold up?
 
 ![All eight bins in the recurrent chromosome 2 stretch have zero high-depth conflicts. The full selections have eight on chromosome 1 and twenty on chromosome 2, with none on the other four chromosomes.](figures/saipan.svg)
