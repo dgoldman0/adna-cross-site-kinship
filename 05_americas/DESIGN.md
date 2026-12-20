@@ -2,6 +2,8 @@
 
 The [six-area sweep](sweep/DESIGN.md) defines the first genetic analysis. The four groups below remain the original planning inventory.
 
+The [continental comparison](continent/DESIGN.md) extends that sweep to the full inventory, with four regional fits and two Caribbean date windows.
+
 ## Question and evidence state
 
 How often does a systematic screen recover documented relatives across burial grounds, and what additional pairs warrant independent checks? A second question concerns chronology. How much apparent agreement between dates remains when both dates come from direct measurements, independent of prior kinship assignments?
