@@ -65,12 +65,12 @@ def check(path, size, md5):
             raise ValueError(f"Checksum mismatch for {path.name}")
 
 
-def download():
-    CACHE.mkdir(parents=True, exist_ok=True)
+def download(cache=CACHE, files=FILES):
+    cache.mkdir(parents=True, exist_ok=True)
     started = time.monotonic()
     jobs, ranges = [], {}
-    for run, filename, size, md5 in FILES:
-        target = CACHE/filename
+    for run, filename, size, md5 in files:
+        target = cache/filename
         offset = length(target)
         print("Continuing", filename, "from", offset, "of", size, flush=True)
         ranges[target] = []
@@ -82,7 +82,7 @@ def download():
             if boundary < offset or stop == size and boundary == 0:
                 path, start = target, 0
             else:
-                path, start = CACHE/f"{filename}.{boundary}.part", boundary
+                path, start = cache/f"{filename}.{boundary}.part", boundary
                 ranges[target].append((path, start))
             jobs.append((path, url(run, filename), start, stop, size))
     jobs.sort(key=lambda item: (item[2], item[0].name))
@@ -90,8 +90,8 @@ def download():
         for index, path in enumerate(pool.map(resume, jobs), 1):
             if index <= 4 or index % 8 == 0 or index == len(jobs):
                 print(index, "/", len(jobs), path.name, round(time.monotonic()-started), "seconds", flush=True)
-    for _, filename, size, md5 in FILES:
-        target = CACHE/filename
+    for _, filename, size, md5 in files:
+        target = cache/filename
         for part, start in ranges[target]:
             if length(target) != start:
                 raise ValueError("Concurrent or out of order append")

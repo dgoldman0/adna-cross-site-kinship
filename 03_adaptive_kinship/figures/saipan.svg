@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="710" viewBox="0 0 1230 710" role="img" aria-labelledby="title desc">
+<title id="title">Anaguan on Saipan. Opposite homozygotes at comparable positions</title>
+<desc id="desc">The first row is the recurrent portion of the chromosome 2 stretch. Cells count high-depth conflicts in successive five-centimorgan bins. The right side compares conflicts to expectations for this pair elsewhere on each chromosome.</desc>
+<rect width="1230" height="710" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="36" y="40" font-size="16" fill="#06685f" font-weight="700" text-anchor="start">ANAGUAN, SAIPAN    /    I24591 AND I24592</text>
+<text x="36" y="84" font-size="31" fill="#112f41" font-weight="700" text-anchor="start">Where the two people carry opposite alleles</text>
+<text x="36" y="119" font-size="16" fill="#455e6b" font-weight="400" text-anchor="start">Each cell counts high-depth conflicts at matched sites in the next 5 centimorgans (cM). The final cell covers the remainder.</text>
+<rect x="36" y="143" width="19" height="19" rx="4" fill="#06685f"/>
+<text x="65" y="158" font-size="15" fill="#112f41" font-weight="400" text-anchor="start">Includes a transversion</text>
+<rect x="307" y="143" width="19" height="19" rx="4" fill="#f8d7b6"/>
+<text x="336" y="158" font-size="15" fill="#112f41" font-weight="400" text-anchor="start">Transitions only</text>
+<rect x="516" y="143" width="19" height="19" rx="4" fill="#e9eef2"/>
+<text x="545" y="158" font-size="15" fill="#112f41" font-weight="400" text-anchor="start">No conflicts</text>
+<text x="36" y="203" font-size="15" fill="#455e6b" font-weight="400" text-anchor="start">Chromosome</text>
+<text x="210" y="203" font-size="15" fill="#455e6b" font-weight="400" text-anchor="start">High-depth conflicts along the selected stretch</text>
+<text x="1029" y="182" font-size="15" fill="#455e6b" font-weight="700" text-anchor="middle">Observed / expected conflicts</text>
+<text x="943" y="205" font-size="15" fill="#455e6b" font-weight="400" text-anchor="middle">Standard</text>
+<text x="1111" y="205" font-size="15" fill="#455e6b" font-weight="400" text-anchor="middle">High depth</text>
+<rect x="24" y="218" width="1182" height="62" rx="4" fill="#f1f8f7"/>
+<text x="36" y="243" font-size="17" fill="#06685f" font-weight="700" text-anchor="start">2  ·  Recurrent</text>
+<text x="36" y="264" font-size="14" fill="#455e6b" font-weight="400" text-anchor="start">143.43–180.48 cM</text>
+<rect x="210" y="229" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="225" y="255" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="243" y="229" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="258" y="255" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="276" y="229" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="291" y="255" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="309" y="229" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="324" y="255" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="342" y="229" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="357" y="255" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="375" y="229" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="390" y="255" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="408" y="229" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="423" y="255" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="441" y="229" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="456" y="255" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<text x="943" y="246" font-size="18" fill="#112f41" font-weight="700" text-anchor="middle">0 / 39.6</text>
+<text x="943" y="266" font-size="13" fill="#455e6b" font-weight="400" text-anchor="middle">2,049 sites</text>
+<text x="1111" y="246" font-size="18" fill="#112f41" font-weight="700" text-anchor="middle">0 / 13.1</text>
+<text x="1111" y="266" font-size="13" fill="#455e6b" font-weight="400" text-anchor="middle">804 sites</text>
+<text x="36" y="308" font-size="17" fill="#112f41" font-weight="700" text-anchor="start">1</text>
+<text x="36" y="329" font-size="14" fill="#455e6b" font-weight="400" text-anchor="start">199.28–241.91 cM</text>
+<rect x="210" y="294" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="225" y="320" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="243" y="294" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="258" y="320" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="276" y="294" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="291" y="320" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="309" y="294" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="324" y="320" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="342" y="294" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="357" y="320" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="375" y="294" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="390" y="320" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="408" y="294" width="30" height="39" rx="4" fill="#f8d7b6"/>
+<text x="423" y="320" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">1</text>
+<rect x="441" y="294" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="456" y="320" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="474" y="294" width="30" height="39" rx="4" fill="#f8d7b6"/>
+<text x="489" y="320" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">7</text>
+<text x="943" y="311" font-size="18" fill="#112f41" font-weight="700" text-anchor="middle">29 / 65.7</text>
+<text x="943" y="331" font-size="13" fill="#455e6b" font-weight="400" text-anchor="middle">3,643 sites</text>
+<text x="1111" y="311" font-size="18" fill="#112f41" font-weight="700" text-anchor="middle">8 / 27.1</text>
+<text x="1111" y="331" font-size="13" fill="#455e6b" font-weight="400" text-anchor="middle">1,682 sites</text>
+<text x="36" y="362" font-size="17" fill="#112f41" font-weight="700" text-anchor="start">2</text>
+<text x="36" y="383" font-size="14" fill="#455e6b" font-weight="400" text-anchor="start">89.59–180.87 cM</text>
+<rect x="210" y="348" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="225" y="374" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="243" y="348" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="258" y="374" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="276" y="348" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="291" y="374" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="309" y="348" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="324" y="374" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="342" y="348" width="30" height="39" rx="4" fill="#06685f"/>
+<text x="357" y="374" font-size="16" fill="white" font-weight="700" text-anchor="middle">1</text>
+<rect x="375" y="348" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="390" y="374" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="408" y="348" width="30" height="39" rx="4" fill="#06685f"/>
+<text x="423" y="374" font-size="16" fill="white" font-weight="700" text-anchor="middle">6</text>
+<rect x="441" y="348" width="30" height="39" rx="4" fill="#f8d7b6"/>
+<text x="456" y="374" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">2</text>
+<rect x="474" y="348" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="489" y="374" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="507" y="348" width="30" height="39" rx="4" fill="#06685f"/>
+<text x="522" y="374" font-size="16" fill="white" font-weight="700" text-anchor="middle">3</text>
+<rect x="540" y="348" width="30" height="39" rx="4" fill="#f8d7b6"/>
+<text x="555" y="374" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">8</text>
+<rect x="573" y="348" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="588" y="374" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="606" y="348" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="621" y="374" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="639" y="348" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="654" y="374" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="672" y="348" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="687" y="374" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="705" y="348" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="720" y="374" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="738" y="348" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="753" y="374" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="771" y="348" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="786" y="374" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="804" y="348" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="819" y="374" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<text x="943" y="365" font-size="18" fill="#112f41" font-weight="700" text-anchor="middle">41 / 134.5</text>
+<text x="943" y="385" font-size="13" fill="#455e6b" font-weight="400" text-anchor="middle">6,874 sites</text>
+<text x="1111" y="365" font-size="18" fill="#112f41" font-weight="700" text-anchor="middle">20 / 55.2</text>
+<text x="1111" y="385" font-size="13" fill="#455e6b" font-weight="400" text-anchor="middle">2,993 sites</text>
+<text x="36" y="416" font-size="17" fill="#112f41" font-weight="700" text-anchor="start">5</text>
+<text x="36" y="437" font-size="14" fill="#455e6b" font-weight="400" text-anchor="start">87.95–129.29 cM</text>
+<rect x="210" y="402" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="225" y="428" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="243" y="402" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="258" y="428" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="276" y="402" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="291" y="428" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="309" y="402" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="324" y="428" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="342" y="402" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="357" y="428" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="375" y="402" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="390" y="428" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="408" y="402" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="423" y="428" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="441" y="402" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="456" y="428" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="474" y="402" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="489" y="428" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<text x="943" y="419" font-size="18" fill="#112f41" font-weight="700" text-anchor="middle">1 / 30.4</text>
+<text x="943" y="439" font-size="13" fill="#455e6b" font-weight="400" text-anchor="middle">2,263 sites</text>
+<text x="1111" y="419" font-size="18" fill="#112f41" font-weight="700" text-anchor="middle">0 / 10.1</text>
+<text x="1111" y="439" font-size="13" fill="#455e6b" font-weight="400" text-anchor="middle">868 sites</text>
+<text x="36" y="470" font-size="17" fill="#112f41" font-weight="700" text-anchor="start">11</text>
+<text x="36" y="491" font-size="14" fill="#455e6b" font-weight="400" text-anchor="start">89.73–118.39 cM</text>
+<rect x="210" y="456" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="225" y="482" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="243" y="456" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="258" y="482" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="276" y="456" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="291" y="482" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="309" y="456" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="324" y="482" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="342" y="456" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="357" y="482" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="375" y="456" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="390" y="482" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<text x="943" y="473" font-size="18" fill="#112f41" font-weight="700" text-anchor="middle">0 / 24.3</text>
+<text x="943" y="493" font-size="13" fill="#455e6b" font-weight="400" text-anchor="middle">1,847 sites</text>
+<text x="1111" y="473" font-size="18" fill="#112f41" font-weight="700" text-anchor="middle">0 / 9.4</text>
+<text x="1111" y="493" font-size="13" fill="#455e6b" font-weight="400" text-anchor="middle">719 sites</text>
+<text x="36" y="524" font-size="17" fill="#112f41" font-weight="700" text-anchor="start">15</text>
+<text x="36" y="545" font-size="14" fill="#455e6b" font-weight="400" text-anchor="start">61.82–86.09 cM</text>
+<rect x="210" y="510" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="225" y="536" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="243" y="510" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="258" y="536" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="276" y="510" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="291" y="536" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="309" y="510" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="324" y="536" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="342" y="510" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="357" y="536" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<text x="943" y="527" font-size="18" fill="#112f41" font-weight="700" text-anchor="middle">2 / 32.7</text>
+<text x="943" y="547" font-size="13" fill="#455e6b" font-weight="400" text-anchor="middle">2,643 sites</text>
+<text x="1111" y="527" font-size="18" fill="#112f41" font-weight="700" text-anchor="middle">0 / 16.3</text>
+<text x="1111" y="547" font-size="13" fill="#455e6b" font-weight="400" text-anchor="middle">1,283 sites</text>
+<text x="36" y="578" font-size="17" fill="#112f41" font-weight="700" text-anchor="start">16</text>
+<text x="36" y="599" font-size="14" fill="#455e6b" font-weight="400" text-anchor="start">0.02–18.58 cM</text>
+<rect x="210" y="564" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="225" y="590" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="243" y="564" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="258" y="590" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="276" y="564" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="291" y="590" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<rect x="309" y="564" width="30" height="39" rx="4" fill="#e9eef2"/>
+<text x="324" y="590" font-size="16" fill="#112f41" font-weight="700" text-anchor="middle">0</text>
+<text x="943" y="581" font-size="18" fill="#112f41" font-weight="700" text-anchor="middle">1 / 27.0</text>
+<text x="943" y="601" font-size="13" fill="#455e6b" font-weight="400" text-anchor="middle">1,501 sites</text>
+<text x="1111" y="581" font-size="18" fill="#112f41" font-weight="700" text-anchor="middle">0 / 15.3</text>
+<text x="1111" y="601" font-size="13" fill="#455e6b" font-weight="400" text-anchor="middle">768 sites</text>
+<rect x="27" y="621" width="1176" height="71" rx="4" fill="#d8efea"/>
+<text x="42" y="649" font-size="15" fill="#112f41" font-weight="400" text-anchor="start">The first row is part of the chromosome 2 interval below. Each person contributed one library and at least 6 reads per site.</text>
+<text x="42" y="674" font-size="15" fill="#112f41" font-weight="400" text-anchor="start">High-depth conflicts require at least 10 reads per person, all supporting one allele in one person and the other allele in the other.</text>
+</g>
+</svg>

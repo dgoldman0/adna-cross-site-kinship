@@ -19,6 +19,14 @@ VERSION = "PRJEB24938"
 
 
 def targets(snp):
+    p = panel_targets(snp, IDS, lambda r: r["country"] == "Vanuatu", 10)
+    if (p.joint.sum(), p.retained.sum(), (p.retained & p.tv).sum()) != (896131, 442848, 85201):
+        raise ValueError("Single-call counts disagree with the previous Epi test")
+    p.vancalls, p.vanminor = p.local_calls, p.local_minor
+    return p
+
+
+def panel_targets(snp, ids, local, expected_local):
     """Keep excluded markers for comparison, including positions missing a focal call."""
     roster = PACIFIC/"outputs/pooled/roster.tsv"
     archive = ROOT/"work/pacific.npz"
@@ -51,48 +59,56 @@ def targets(snp):
     unique = ~(np.r_[duplicate, False] | np.r_[False, duplicate])
     chrom, bp, first, second, cm = [v[idx] for v in (chrom, bp, first, second, cm)]
     tv = ~np.isin(first.astype(int)+second, [ord("A")+ord("G"), ord("C")+ord("T")])
-    called, dose, vancalls, vandose = np.zeros((4, len(idx)), np.int32)
+    called, dose, local_calls, local_dose, late_calls, late_dose = np.zeros((6, len(idx)), np.int32)
     lut = ((np.arange(256)[:, None] >> np.array([6, 4, 2, 0])) & 3).astype(np.uint8)
     focal = {}
-    van = 0
+    count = 0
     for k, r in zip(keep, rows, strict=True):
         g = lut[packed[k]].ravel()[idx]
-        if r["master_id"] in IDS:
+        ok = g != 3
+        observed = np.where(ok, g, 0)
+        if r["period"] == "late":
+            late_calls += ok
+            late_dose += observed
+        if r["master_id"] in ids:
             if r["genetic_id"] != r["master_id"]+".AG":
                 raise ValueError("Unexpected assay")
             focal[r["master_id"]] = g
             continue
-        ok = g != 3
         called += ok
-        dose += np.where(ok, g, 0)
-        if r["country"] == "Vanuatu" and r["damage"] == "0":
-            van += 1
-            vancalls += ok
-            vandose += np.where(ok, g, 0)
-    if len(rows) != 302 or van != 10 or len(focal) != 2:
+        dose += observed
+        if local(r) and r["damage"] == "0":
+            count += 1
+            local_calls += ok
+            local_dose += observed
+    if len(rows) != 302 or count != expected_local or len(focal) != 2:
         raise ValueError("Unexpected reference membership")
-    left, right = [focal[i] for i in IDS]
+    left, right = [focal[i] for i in ids]
     joint = (left != 3) & (right != 3)
     total = called+(left != 3)+(right != 3)
     p = (dose + np.where(left == 3, 0, left) + np.where(right == 3, 0, right))/(2*np.maximum(total, 1))
     retained = joint & (total >= 50) & (2*p*(1-p) >= .02)
-    if (joint.sum(), retained.sum(), (retained & tv).sum()) != (896131, 442848, 85201):
-        raise ValueError("Single-call counts disagree with the previous Epi test")
+    late_p = late_dose/(2*np.maximum(1, late_calls))
+    retained_late = joint & (late_calls >= 50) & (2*late_p*(1-late_p) >= .02)
     minor_first = dose <= called
     maf = np.minimum(dose, 2*called-dose)/(2*np.maximum(1, called))
-    vanminor = np.where(minor_first, vandose, 2*vancalls-vandose)
+    local_minor = np.where(minor_first, local_dose, 2*local_calls-local_dose)
     fields = dict(chrom=chrom, bp=bp, cm=cm, first=first, second=second, tv=tv, joint=joint,
                   retained=retained, left=left, right=right, called=called, minor_first=minor_first,
-                  maf=maf, vancalls=vancalls, vanminor=vanminor)
+                  maf=maf, local_calls=local_calls, local_minor=local_minor, retained_late=retained_late)
     print("Biallelic positions", len(idx), "nonunique rows", (~unique).sum(),
           "joint", joint[unique].sum(), "retained", retained[unique].sum(), flush=True)
     return SimpleNamespace(**{k: v[unique] for k, v in fields.items()}, excluded=int((~unique).sum()))
 
 
-def headers(bam, person):
+def check_build(bam):
     if bam.references[:22] != tuple(map(str, range(1, 23))) or bam.lengths[:3] != (
             249250621, 243199373, 198022430) or not bam.check_index():
         raise ValueError("Expected indexed human GRCh37 autosomes")
+
+
+def headers(bam, person):
+    check_build(bam)
     groups = {}
     for row in bam.header.to_dict()["RG"]:
         name = row["ID"]
@@ -122,10 +138,10 @@ def compile_counter(directory):
     return counter
 
 
-def recount(bam, p, groups, raw, counts):
-    """Independently count every site in four 250 kb windows through indexed pysam."""
+def recount(bam, p, groups, raw, counts, extra_windows=()):
+    """Independently count every site in selected 250 kb windows through indexed pysam."""
     rows = []
-    for c, start in ((4, 35000000), (9, 28000000), (11, 106000000), (13, 21000000)):
+    for c, start in ((4, 35000000), (9, 28000000), (11, 106000000), (13, 21000000), *extra_windows):
         end = start+250000
         indices = np.flatnonzero((p.chrom == c) & (p.bp > start) & (p.bp <= end))
         lookup = {int(p.bp[i]-1): j for j, i in enumerate(indices)}
@@ -157,10 +173,10 @@ def recount(bam, p, groups, raw, counts):
     return rows
 
 
-def stream(person, path, counter, p):
+def stream(person, path, counter, p, *, read_groups=headers, extra_windows=()):
     import pysam
     with pysam.AlignmentFile(str(path), "rb") as bam:
-        groups = headers(bam, person)
+        groups = read_groups(bam, person)
         names = (ct.c_char_p*len(groups))(*(name.encode() for name in groups))
         library = np.array(list(groups.values()), np.int32)
         n = len(p.bp)
@@ -171,7 +187,7 @@ def stream(person, path, counter, p):
                          len(groups), names, library, raw, counts, stats)
         if status:
             raise RuntimeError(f"Native counter for {person} returned {status}")
-        checks = recount(bam, p, groups, raw, counts)
+        checks = recount(bam, p, groups, raw, counts, extra_windows)
         if np.any(counts.sum(axis=(1, 2)) > raw):
             raise ValueError("More counted than available bases")
         print(person, "primary alignments", stats[0], "passed read filters", stats[1],
@@ -180,11 +196,11 @@ def stream(person, path, counter, p):
                                checks=checks, person=person)
 
 
-def source(record):
+def source(record, cache=CACHE, project=VERSION):
     run, filename, size, md5 = record
-    path = CACHE/filename
+    path = cache/filename
     check(path, size, md5)
-    return dict(project=VERSION, run=run, input_id=filename, size_bytes=size,
+    return dict(project=project, run=run, input_id=filename, size_bytes=size,
                 md5=md5, sha256=digest(path), url=url(run, filename))
 
 

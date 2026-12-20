@@ -18,6 +18,8 @@ The [automatic stability check](METHOD.md#automatic-marker-stability) tests ever
 
 The [segment background experiment](BACKGROUND.md) matched each pair to other families with similar coverage and genetic backgrounds. For 157 stable pooled Pacific pairs with at least six comparisons under both methods, apparent stretches occurred in 19.8% of genetically matched comparisons on average, against 7.1% under coverage matching alone. The [wider automatic search](METHOD.md#learning-the-background-of-segment-sharing) found stable sharing in 20 of 35 known pairs the combined screen missed. Only four of those 20 had enough comparisons to resolve the top 5%. The rank remains a supplementary measure.
 
+The [Saipan read analysis](SAIPAN.md) supports shared inheritance between a woman and a man buried at Anaguan. They carried no opposite homozygotes at 2,049 matched positions in a recurrent 37.05-centimorgan stretch on chromosome 2, against 39.6 expected elsewhere on that chromosome. Four more chromosomes showed very few conflicts. Parts of the longer calls on chromosomes 1 and 2 contained clusters of conflicts. The evidence leaves their degree of kinship open.
+
 ## Which divisions recur?
 
 Each of three rotations uses different chromosomes to propose divisions, test them and score pairs. The three Pacific fits ended with 17, 14 and 13 groups. Their broadest division agreed closely. Correlations between rotations in the weight given to placing each pair together ranged from 0.994 to 0.995 at the first split and 0.532 to 0.864 at the final branches. The finer structure depends on the chromosomes used.
@@ -58,7 +60,7 @@ A separate check isolates part of the effect of fitting groups. With the same ma
 
 **Medieval Jewish samples.** The public archive supplied 31 people from [Erfurt](https://doi.org/10.1016/j.cell.2022.11.002) and five from [Norwich](https://doi.org/10.1016/j.cub.2022.08.036) after quality and coverage selection. None of the 146 scored comparisons between sites was flagged. The panel does not include Tàrrega. All seven controls reached segment checks. Two of the three published Norwich sibling pairs triggered the identity safeguard. Their skeleton codes differ and the study identifies them as siblings. Their unusually low mismatch ratios show why the safeguard needs review. Other Norwich flags remain unresolved. With only five people, Norwich cannot supply six independent observations for a separate branch.
 
-The [review table](outputs/review.tsv) includes all control pairs and all score triggers. The [identity table](outputs/identity.tsv) records skeletal identifiers, locations, sex, lineages and chromosome ranges, including three Viking pairs requiring identity review. This analysis establishes neither new pedigrees nor a general false positive rate. It includes no new raw-read validation.
+The [review table](outputs/review.tsv) includes all control pairs and all score triggers. The [identity table](outputs/identity.tsv) records skeletal identifiers, locations, sex, lineages and chromosome ranges, including three Viking pairs requiring identity review. This analysis establishes neither new pedigrees nor a general false positive rate. The read analyses of Epi and Saipan address two selected pairs separately.
 
 ## Using the toolkit
 

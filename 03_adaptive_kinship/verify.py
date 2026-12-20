@@ -13,6 +13,7 @@ from figure import draw, OUTPUT
 from verify_epi_reads import verify_reads
 from verify_stability import verify_stability
 from verify_background import verify_background
+from verify_saipan import verify_saipan
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "outputs"
@@ -633,6 +634,7 @@ def main():
     verify_reads(get)
     verify_stability(get)
     verify_background(get)
+    verify_saipan(get)
     ET.parse(OUTPUT)
     assert OUTPUT.read_text(encoding="utf-8") == draw()
     print("Public inputs, rotations, consensus, controls, replay record and figure verified.")

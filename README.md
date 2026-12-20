@@ -19,6 +19,8 @@ The [automatic marker stability workflow](03_adaptive_kinship/METHOD.md#automati
 
 The [segment background experiment](03_adaptive_kinship/BACKGROUND.md) measures how often similar sharing occurs among other families. The wider search found stable segments in 20 of 35 pairs of known Pacific relatives missed by the combined regional screen. Four of the 20 had enough comparable pairs to resolve a top 5% rank.
 
+Read checks gave different results for two Pacific pairs. The [Epi Island pair](03_adaptive_kinship/EPI_READS.md) had conflicting genotypes throughout their selected stretches. For the [Anaguan pair from Saipan](03_adaptive_kinship/SAIPAN.md), the reads support several stretches of shared inheritance. Their burials were at the same site and neither has a direct date.
+
 ## Data Policy & Reproducibility
 
 All analyses use public ancient DNA archives (`AADR v66.p1`, ENA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 digests in each study's `outputs/inputs.tsv` and ENA provenance manifests. Large genotype matrices and raw sequencing intermediates remain outside Git inside `work/`; every study ships a standalone `verify.py` regression suite.
