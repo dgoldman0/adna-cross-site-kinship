@@ -1,0 +1,7 @@
+lags	view	n	median_error_years	mean_error_years	median_width_years	covered	coverage	route_correct
+12-60	calendar	768	12.0	21.3125	89.0	693	0.902344	486
+12-60	four	768	8.0	8.849	32.0	707	0.920573	765
+12-60	trio	768	8.0	8.8737	33.0	708	0.921875	765
+18-40	calendar	768	6.0	16.0742	100.0	768	1.0	512
+18-40	four	768	5.0	5.9844	37.0	767	0.998698	767
+18-40	trio	768	5.0	6.0391	37.0	767	0.998698	765

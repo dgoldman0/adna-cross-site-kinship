@@ -1,0 +1,15 @@
+test	condition	change	criterion	passed
+route_accuracy	all	0.0207031	>=0.05	0
+route_exclusion	all	-0.0011719	<=0.02	1
+documented_correct	all	-1	>0	0
+documented_wrong	all	1	<=0	0
+route_accuracy	tv	0.0277344	>=0.0	1
+route_exclusion	tv	0.0027344	<=0.02	1
+documented_correct	tv	5	>0	1
+documented_wrong	tv	-5	<=0	1
+median_error_years	12-60	-4.0	<0	1
+median_width_years	12-60	-57.0	<0	1
+coverage_minus_floor	12-60	0.070573	>=0	1
+median_error_years	18-40	-1.0	<0	1
+median_width_years	18-40	-63.0	<0	1
+coverage_minus_floor	18-40	0.148698	>=0	1

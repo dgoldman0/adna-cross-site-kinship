@@ -1,0 +1,107 @@
+original	mode	target	trio	n	choices	different	any_exclusion
+MGS016-MGS314-MGS036-MGS037	all	parents	parents	3	MGS037=parents MGS040=parents MGS141=parents	0	0
+MGS016-MGS314-MGS036-MGS037	tv	parents	parents	3	MGS037=parents MGS040=parents MGS141=parents	0	0
+MGS028-MGS035-MGS175-MGS139	all	full	full	1	MGS139=full	0	0
+MGS028-MGS035-MGS175-MGS139	tv	full	full	1	MGS139=full	0	0
+MGS028-MGS035-MGS202-MGS139	all	full	full	1	MGS139=full	0	0
+MGS028-MGS035-MGS202-MGS139	tv	full	full	1	MGS139=full	0	0
+MGS035-MGS028-MGS139-MGS175	all	parents	parents	2	MGS175=parents MGS202=parents	0	0
+MGS035-MGS028-MGS139-MGS175	tv	parents	parents	2	MGS175=parents MGS202=parents	0	0
+MGS036-MGS037-MGS067-MGS044	all	full	full	2	MGS044=full MGS253=full	0	0
+MGS036-MGS037-MGS067-MGS044	tv	full	full	2	MGS044=full MGS253=full	0	0
+MGS036-MGS037-MGS353-MGS116	all	full	full	1	MGS116=full	0	0
+MGS036-MGS037-MGS353-MGS116	tv	full	full	1	MGS116=full	0	0
+MGS037-MGS036-MGS141-MGS016	all	second	second	1	MGS016=second	0	0
+MGS037-MGS036-MGS141-MGS016	tv	second	second	1	MGS016=second	0	0
+MGS037-MGS067-MGS253-MGS053	all	second	second	3	MGS053=second MGS079=second MGS245=second	0	0
+MGS037-MGS067-MGS253-MGS053	tv	second	second	3	MGS053=second MGS079=second MGS245=second	0	0
+MGS038-MGS185-MGS188-MGS392	all	full	full	1	MGS392=full	0	0
+MGS038-MGS185-MGS188-MGS392	tv	full	full	1	MGS392=full	0	0
+MGS039-MGS053-MGS253-MGS067	all	second	second	3	MGS067=full MGS079=second MGS245=second	1	1
+MGS039-MGS053-MGS253-MGS067	tv	second	full	3	MGS067=second MGS079=full MGS245=full	1	1
+MGS040-MGS016-MGS314-MGS036	all	full	full	1	MGS036=full	0	0
+MGS040-MGS016-MGS314-MGS036	tv	full	full	1	MGS036=full	0	0
+MGS044-MGS067-MGS037-MGS036	all	second	second	3	MGS036=second MGS353=second MGS471=second	0	0
+MGS044-MGS067-MGS037-MGS036	tv	second	second	3	MGS036=second MGS353=second MGS471=second	0	0
+MGS051-MGS060-MGS055-MGS230	all	parents	parents	1	MGS230=parents	0	0
+MGS051-MGS060-MGS055-MGS230	tv	parents	parents	1	MGS230=parents	0	0
+MGS053-MGS253-MGS067-MGS037	all	parents	parents	2	MGS037=parents MGS044=second	1	1
+MGS053-MGS253-MGS067-MGS037	tv	parents	parents	2	MGS037=parents MGS044=second	1	0
+MGS053-MGS253-MGS079-MGS107	all	second	second	2	MGS107=second MGS463=second	0	0
+MGS053-MGS253-MGS079-MGS107	tv	second	second	2	MGS107=second MGS463=second	0	0
+MGS053-MGS253-MGS245-MGS082	all	second	second	1	MGS082=second	0	0
+MGS053-MGS253-MGS245-MGS082	tv	second	second	1	MGS082=second	0	0
+MGS060-MGS051-MGS230-MGS055	all	full	full	1	MGS055=full	0	0
+MGS060-MGS051-MGS230-MGS055	tv	full	full	1	MGS055=full	0	0
+MGS067-MGS037-MGS353-MGS116	all	full	full	1	MGS116=full	0	0
+MGS067-MGS037-MGS353-MGS116	tv	full	full	1	MGS116=full	0	0
+MGS067-MGS253-MGS245-MGS082	all	second	second	1	MGS082=second	0	0
+MGS067-MGS253-MGS245-MGS082	tv	second	second	1	MGS082=second	0	0
+MGS079-MGS253-MGS245-MGS082	all	second	second	1	MGS082=second	0	0
+MGS079-MGS253-MGS245-MGS082	tv	second	second	1	MGS082=second	0	0
+MGS080-MGS060-MGS051-MGS230	all	second	second	1	MGS230=second	0	0
+MGS080-MGS060-MGS051-MGS230	tv	second	second	1	MGS230=second	0	0
+MGS080-MGS060-MGS055-MGS230	all	second	second	1	MGS230=second	0	0
+MGS080-MGS060-MGS055-MGS230	tv	second	second	1	MGS230=second	0	0
+MGS082-MGS245-MGS253-MGS053	all	parents	parents	3	MGS053=parents MGS067=parents MGS079=parents	0	0
+MGS082-MGS245-MGS253-MGS053	tv	parents	parents	3	MGS053=parents MGS067=parents MGS079=parents	0	0
+MGS100-MGS410-MGS414-MGS323	all	parents	parents	1	MGS323=parents	0	0
+MGS100-MGS410-MGS414-MGS323	tv	parents	parents	1	MGS323=parents	0	0
+MGS101-MGS237-MGS238-MGS239	all	full	full	2	MGS239=full MGS241=full	0	0
+MGS101-MGS237-MGS238-MGS239	tv	full	full	2	MGS239=full MGS241=full	0	0
+MGS101-MGS237-MGS357-MGS086	all	full	full	1	MGS086=full	0	0
+MGS101-MGS237-MGS357-MGS086	tv	full	full	1	MGS086=full	0	0
+MGS107-MGS079-MGS253-MGS053	all	parents	parents	3	MGS053=parents MGS067=parents MGS245=parents	0	0
+MGS107-MGS079-MGS253-MGS053	tv	parents	parents	3	MGS053=parents MGS067=parents MGS245=parents	0	0
+MGS110-MGS115-MGS162-MGS167	all	parents	parents	1	MGS167=parents	0	0
+MGS110-MGS115-MGS162-MGS167	tv	parents	parents	1	MGS167=parents	0	0
+MGS116-MGS353-MGS037-MGS036	all	second	second	3	MGS036=second MGS067=second MGS471=second	0	0
+MGS116-MGS353-MGS037-MGS036	tv	second	second	3	MGS036=second MGS067=second MGS471=second	0	0
+MGS122-MGS044-MGS067-MGS037	all	parents	parents	2	MGS037=parents MGS253=parents	0	0
+MGS122-MGS044-MGS067-MGS037	tv	parents	second	2	MGS037=parents MGS253=second	1	0
+MGS141-MGS016-MGS314-MGS036	all	full	full	1	MGS036=full	0	0
+MGS141-MGS016-MGS314-MGS036	tv	full	full	1	MGS036=full	0	0
+MGS159-MGS156-MGS123-MGS489	all	second	second	1	MGS489=second	0	0
+MGS159-MGS156-MGS123-MGS489	tv	second	second	1	MGS489=second	0	0
+MGS167-MGS162-MGS115-MGS110	all	second	second	1	MGS110=second	0	0
+MGS167-MGS162-MGS115-MGS110	tv	second	second	1	MGS110=second	0	0
+MGS175-MGS035-MGS202-MGS139	all	full	full	1	MGS139=full	0	0
+MGS175-MGS035-MGS202-MGS139	tv	full	full	1	MGS139=full	0	0
+MGS238-MGS237-MGS357-MGS086	all	full	full	1	MGS086=full	0	0
+MGS238-MGS237-MGS357-MGS086	tv	full	full	1	MGS086=full	0	0
+MGS239-MGS238-MGS237-MGS101	all	second	second	2	MGS101=second MGS357=second	0	0
+MGS239-MGS238-MGS237-MGS101	tv	second	second	2	MGS101=second MGS357=second	0	0
+MGS245-MGS082-MGS017-MGS385	all	second	second	2	MGS385=second MGS365=second	0	0
+MGS245-MGS082-MGS017-MGS385	tv	second	second	2	MGS385=second MGS365=second	0	0
+MGS245-MGS082-MGS247-MGS248	all	full	full	1	MGS248=full	0	0
+MGS245-MGS082-MGS247-MGS248	tv	full	full	1	MGS248=full	0	0
+MGS248-MGS247-MGS082-MGS017	all	second	second	4	MGS017=second MGS245=second MGS315=second MGS316=second	0	0
+MGS248-MGS247-MGS082-MGS017	tv	second	full	4	MGS017=second MGS245=second MGS315=second MGS316=second	0	0
+MGS314-MGS036-MGS037-MGS067	all	second	second	3	MGS067=second MGS353=second MGS471=second	0	0
+MGS314-MGS036-MGS037-MGS067	tv	second	second	3	MGS067=second MGS353=second MGS471=second	0	0
+MGS315-MGS082-MGS017-MGS385	all	second	second	2	MGS385=second MGS365=second	0	0
+MGS315-MGS082-MGS017-MGS385	tv	second	second	2	MGS385=second MGS365=second	0	0
+MGS316-MGS082-MGS017-MGS385	all	second	second	2	MGS385=second MGS365=second	0	0
+MGS316-MGS082-MGS017-MGS385	tv	second	second	2	MGS385=second MGS365=second	0	0
+MGS324-MGS323-MGS289-MGS413	all	second	second	1	MGS413=second	0	0
+MGS324-MGS323-MGS289-MGS413	tv	second	second	1	MGS413=second	0	0
+MGS324-MGS323-MGS414-MGS410	all	parents	parents	1	MGS410=parents	0	0
+MGS324-MGS323-MGS414-MGS410	tv	parents	parents	1	MGS410=parents	0	0
+MGS350-MGS107-MGS079-MGS253	all	full	full	2	MGS253=full MGS463=full	0	0
+MGS350-MGS107-MGS079-MGS253	tv	full	full	2	MGS253=full MGS463=full	0	0
+MGS413-MGS289-MGS323-MGS414	all	parents	parents	2	MGS414=parents MGS324=parents	0	0
+MGS413-MGS289-MGS323-MGS414	tv	parents	parents	2	MGS414=parents MGS324=parents	0	0
+MGS414-MGS323-MGS289-MGS413	all	second	second	1	MGS413=second	0	0
+MGS414-MGS323-MGS289-MGS413	tv	second	second	1	MGS413=second	0	0
+MGS463-MGS079-MGS107-MGS350	all	second	second	1	MGS350=second	0	0
+MGS463-MGS079-MGS107-MGS350	tv	second	second	1	MGS350=second	0	0
+MGS463-MGS079-MGS253-MGS053	all	second	second	3	MGS053=second MGS067=second MGS245=second	0	0
+MGS463-MGS079-MGS253-MGS053	tv	second	second	3	MGS053=second MGS067=second MGS245=second	0	0
+MGS471-MGS037-MGS036-MGS040	all	full	full	2	MGS040=full MGS314=full	0	0
+MGS471-MGS037-MGS036-MGS040	tv	full	full	2	MGS040=full MGS314=full	0	0
+MGS471-MGS037-MGS067-MGS044	all	full	full	2	MGS044=full MGS253=full	0	0
+MGS471-MGS037-MGS067-MGS044	tv	full	full	2	MGS044=full MGS253=full	0	0
+MGS478-MGS413-MGS289-MGS323	all	full	full	1	MGS323=full	0	0
+MGS478-MGS413-MGS289-MGS323	tv	full	full	1	MGS323=full	0	0
+MGS489-MGS123-MGS156-MGS134	all	parents	parents	3	MGS134=parents MGS159=parents MGS439=parents	0	0
+MGS489-MGS123-MGS156-MGS134	tv	parents	parents	3	MGS134=parents MGS159=parents MGS439=parents	0	0

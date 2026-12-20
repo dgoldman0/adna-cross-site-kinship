@@ -1,0 +1,6 @@
+source	mode	n	models	lost	partial
+observed	all	53	374	1	1
+observed	tv	53	359	3	3
+simulated	all	768	5526	0	0
+simulated	tenth	768	5511	0	0
+simulated	tv	768	5562	0	0

@@ -1,0 +1,14 @@
+test	max_error	status
+full_enumeration_and_reset	1.6653345369377348e-15	pass
+missing_fourth	0.0	pass
+duplicate_path	0.0	pass
+study8_pair	3.499647596716393e-08	pass
+study8_trio	1.751633971203148e-08	pass
+ordered_grouped	8.881784197001252e-16	pass
+ordered_interleaved	3.3306690738754696e-16	pass
+equal_pair_trio_totals_disjoint_quartets	0.0	pass
+cache	0.0	pass
+stale_key	0.0	pass
+altered_payload	0.0	pass
+duplicate_marker	0.0	pass
+calendar_enumeration	0.0	pass
