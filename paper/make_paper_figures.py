@@ -103,7 +103,8 @@ def make_fig1(jg_root: Path) -> None:
         0.98, 0.77,
         "Guam\u2013Saipan (n = 3,375):\n"
         "  Flat: 3,375 / 3,375 flagged\n"
-        "  Adaptive: 0 / 3,375 (93 / 128 kin)",
+        "  Adaptive: 0 / 3,375 flagged\n"
+        "Pacific controls: 93 / 128",
         transform=axA.transAxes, va="top", ha="right", fontsize=6.5, color="#1e293b",
         bbox=dict(boxstyle="round,pad=0.28", fc="#f8fafc", ec="#cbd5e1", lw=0.65),
     )
@@ -172,8 +173,7 @@ def make_fig1(jg_root: Path) -> None:
     axC.axvline(50.0, color="#64748b", ls=":", lw=0.8)
     axC.axhline(50.0, color="#64748b", ls=":", lw=0.8)
     axC.plot([46, 72], [46, 72], color="#cbd5e1", ls="--", lw=0.85, zorder=1)
-    axC.axvline(54.5, color="#b91c1c", ls="--", lw=0.8, alpha=0.65)
-    axC.axhline(54.5, color="#b91c1c", ls="--", lw=0.8, alpha=0.65)
+    axC.plot([46, 63], [63, 46], color="#b91c1c", ls="--", lw=0.85, alpha=0.70, zorder=2)
 
     ann_c = {
         "SB676.SG": (68.2, 69.67, (59.2, 70.1), "#991b1b"),
@@ -188,7 +188,7 @@ def make_fig1(jg_root: Path) -> None:
             arrowprops=dict(arrowstyle="-", color=col, lw=0.6, alpha=0.8),
             bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.85), zorder=6,
         )
-    axC.text(46.5, 51.8, "Unbiased\n(48.6\u201351.7%)", fontsize=6.2, color="#1e3a8a")
+    axC.text(46.5, 52.3, "Control means\n(48.6\u201351.7%)", fontsize=6.1, color="#1e3a8a")
     axC.set_xlabel("C share at A/C transversions (%)")
     axC.set_ylabel("G share at G/T transversions (%)")
     axC.set_xlim(46, 72)
@@ -253,7 +253,7 @@ def make_fig2() -> None:
     axA.set_xticks(xd)
     axA.set_xticklabels(depth_labels)
     axA.set_xlabel("Maximum intermediaries permitted")
-    axA.set_ylabel("Hidden measured pairs recovered")
+    axA.set_ylabel("Hidden measured pairs suggested")
     axA.set_ylim(38, 178)
     axA.grid(axis="y", ls=":", alpha=0.45)
     axA.set_axisbelow(True)
@@ -344,7 +344,8 @@ def make_fig3(jg_root: Path) -> None:
         ("Jewish panel, monotone mean dates (participants)", int(cont["original_mean"]["observed"]), float(cont["original_mean"]["mean"]), float(cont["original_mean"]["upper_tail"]), "single"),
         ("Jewish panel, undirected full (participants)", int(und["full", "4"]["participants"]), float(und["full", "4"]["expected"]), float(und["full", "4"]["upper_tail"]), "single"),
         ("Jewish panel, undirected holdout I14903.AG (participants)", int(und["holdout_I14903", "4"]["participants"]), float(und["holdout_I14903", "4"]["expected"]), float(und["holdout_I14903", "4"]["upper_tail"]), "single"),
-        ("Any-chromosome specificity control (trios)", int(sens["any_chrom_control"]["obs_trios"]), float(sens["any_chrom_control"]["null_trios_mean"]), float(sens["any_chrom_control"]["trios_p"]), "ctrl"),
+        ("Any-chromosome control (quartets)", int(sens["any_chrom_control"]["obs_trios"]), float(sens["any_chrom_control"]["null_trios_mean"]), float(sens["any_chrom_control"]["trios_p"]), "ctrl"),
+        ("Any-chromosome control (10 cM bins)", int(sens["any_chrom_control"]["obs_loci"]), float(sens["any_chrom_control"]["null_loci_mean"]), float(sens["any_chrom_control"]["loci_p"]), "ctrl"),
         ("Merged post-Pacific, dual-carrier same-locus (participants)", int(cont["retained_both_direct"]["observed"]), float(cont["retained_both_direct"]["mean"]), float(cont["retained_both_direct"]["upper_tail"]), "dual"),
         ("Jewish dual-carrier same-locus \u22654 cM (loci)", int(sens["full_4cm"]["obs_loci"]), float(sens["full_4cm"]["null_loci_mean"]), float(sens["full_4cm"]["loci_p"]), "dual"),
         ("Jewish dual-carrier movable blocks only (loci)", int(sens["movable_4cm"]["obs_loci"]), float(sens["movable_4cm"]["null_loci_mean"]), float(sens["movable_4cm"]["loci_p"]), "dual"),
@@ -362,11 +363,11 @@ def make_fig3(jg_root: Path) -> None:
 
     axA.axvline(1.0, color="#334155", ls="--", lw=0.9)
     axA.axhline(len(rows_a) - 5.5, color="#94a3b8", ls=":", lw=1.0)
-    axA.axhline(len(rows_a) - 6.5, color="#94a3b8", ls=":", lw=1.0)
+    axA.axhline(len(rows_a) - 7.5, color="#94a3b8", ls=":", lw=1.0)
     axA.text(14.9, len(rows_a) - 1.3, "Single-hop placement\n(hub-sensitive)", ha="right", va="top",
              fontsize=7.8, color="#92400e", fontweight="bold",
              bbox=dict(boxstyle="round,pad=0.25", fc="#fffbeb", ec="#fde68a", lw=0.6))
-    axA.text(14.9, 0.7, "Dual-carrier same-locus\n(survives all holdouts)", ha="right", va="center",
+    axA.text(14.9, 0.7, "Dual-carrier same-locus\n(4 individual holdouts)", ha="right", va="center",
              fontsize=7.8, color="#1e3a8a", fontweight="bold",
              bbox=dict(boxstyle="round,pad=0.25", fc="#eff6ff", ec="#bfdbfe", lw=0.6))
 
@@ -376,7 +377,7 @@ def make_fig3(jg_root: Path) -> None:
     axA.set_xlim(0, 15.2)
     axA.grid(axis="x", ls=":", alpha=0.45)
     axA.set_axisbelow(True)
-    axA.set_title("A. Single-hop placement fragility versus dual-carrier same-locus concordance", loc="left", fontweight="bold", pad=8)
+    axA.set_title("A. Single-hop placement versus dual-carrier same-locus concordance", loc="left", fontweight="bold", pad=8)
 
     # Panel B & C: 9 concordant loci (zero-conflict core + diploid 1-copy LLR)
     loci = []
@@ -395,7 +396,7 @@ def make_fig3(jg_root: Path) -> None:
     yb = np.arange(len(loci))[::-1]
     # Panel B: Zero-conflict core vs total overlap span (cM)
     axB.barh(yb, [l[1] for l in loci], height=0.58, color="#fca5a5", edgecolor="white", lw=0.5,
-             label="Edge-conflict margin")
+             label="Remaining span")
     axB.barh(yb, [l[2] for l in loci], height=0.58, color="#1d4ed8", edgecolor="white", lw=0.5,
              label="Unbroken zero-conflict core")
 
