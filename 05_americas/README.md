@@ -1,10 +1,12 @@
 # Study 5 · Kinship in the Americas before and around European contact
 
-Can we detect relatives buried in different places when the surviving dates and genetic coverage vary widely? The [public inventory](outputs/people.tsv) contains **1,014 people at 338 recorded localities**. Four separate rosters are ready for review. **No genotypes have been scored in this study.**
+The [first genetic sweep](sweep/README.md) covered 803 people from Argentina, Mexico, Peru, Bolivia, California and Colombia. We tested all 302,750 eligible pairs for shared stretches, including 233,822 comparisons between areas. **No pair between areas passed the joint segment test.** Within areas, the test recovered 105 of 127 recorded pairs. Restricting it to the ordinary genome-wide screen would have recovered 78.
 
-The strongest starting point is the **Caribbean in 1000–1491 CE**. Of 102 people whose entire reported ranges fall in that window, 87 have direct dates. They supply 1,176 pairs from different locality labels with overlapping direct dates. The [earlier island group](outputs/caribbean_400_999.tsv) adds two recorded family connections between localities for testing whether the method can recover them.
+The [comparison across fits](sweep/outputs/recurrence.tsv) identifies three unlisted pairs at Tibanica, Colombia, that passed automatic selection in both analyses. Eleven unlisted pairs at least 10 km apart had recurring stretches in the broad analysis. Among these, only a Santa Rosa Island–San Miguel Island comparison recurred in a narrower fit. It had too few comparable families to rank and weaker support under the alternate sampling method. These are leads for review.
 
-## Four proposed comparisons
+The original [archive inventory](outputs/people.tsv) covers **1,014 people at 338 recorded localities**. The sweep used 591 of them and added 212 people from a separate Colombian release. The two Caribbean groups below remain untested. The larger has 87 directly dated people and 1,176 pairs across labels with overlapping direct dates. The [earlier island group](outputs/caribbean_400_999.tsv) has two recorded family connections across labels.
+
+## Original planning comparisons
 
 | Roster | People | Locality labels | Directly dated people | Recorded pairs across labels / all recorded pairs | Pairs across labels | Of those, overlapping direct dates |
 |---|---:|---:|---:|---:|---:|---:|
@@ -15,7 +17,7 @@ The strongest starting point is the **Caribbean in 1000–1491 CE**. Of 102 peop
 
 The [comparison counts](outputs/panels.tsv) describe opportunities before checking marker overlap or confirming settlement boundaries. A locality is the archive's country and place label. The last column requires a direct date for each person and at least one calendar year in common. Relatives can live in different generations. Overlap alone cannot establish that they were contemporaries.
 
-**Can the scanner tell how unusual a match is?** A [top 5% rank](../03_adaptive_kinship/BACKGROUND.md) requires at least 19 other pairs, each drawn from two different families with no family used twice. If every set of people connected by recorded relationships counts as one family, the most comparisons available to any pair would be **14** in the earlier Caribbean group, **45** in the later one, **18** in Santiago del Estero and **5** in Mexico. The scanner will infer its own families. Matching for genetic background and coverage can further reduce those numbers. All four groups can still contribute evidence about shared segments.
+**Can the scanner tell how unusual a match is?** A [top 5% rank](../03_adaptive_kinship/BACKGROUND.md) requires at least 19 other pairs, each drawn from two different families with no family used twice. If every set of people connected by recorded relationships counts as one family, the most comparisons available to any pair would be **14** in the earlier Caribbean group, **45** in the later one, **18** in Santiago del Estero and **5** in Mexico. The scanner infers its own families. Matching for genetic background and coverage can further reduce those numbers. All four groups can still contribute evidence about shared segments.
 
 **Caribbean.** The larger group gives the best coverage of directly dated comparisons. Its 12 recorded pairs all come from within localities, and 11 have at least one contextual or family-based date. A rule requiring two direct dates would therefore discard most controls. [Fernandes and colleagues](https://doi.org/10.1038/s41586-020-03053-2) already tested relatives across sites and islands. Their Supplementary Table 5 and the published sharing analyses are essential when checking leads absent from the archive's family field.
 
@@ -39,7 +41,7 @@ The [Allen Ancient DNA Resource](https://doi.org/10.7910/DVN/FFIDCW) release v66
 
 The archive lists 103 distinct pairs with both people in this inventory. Eight join different locality labels. The [design](DESIGN.md) separates control recovery, date conflicts, interval evidence and independent validation. It also specifies which comparisons can support a geographical claim.
 
-## Reproduction
+## Reproducing the inventory
 
 Run these commands from this directory with Python 3.10 or later. The offline check uses only the standard library and the ten deposited tables.
 
@@ -54,4 +56,4 @@ python3 -B verify.py --source "$AADR"
 python3 -B inventory.py --source "$AADR" --out work/inventory
 ```
 
-The [assay ledger](outputs/assays.tsv) records exclusions and alternate representations. Each proposed roster carries one primary genetic identifier per person, the matching zero-based row in the public 2M index and the damage flag. The [adaptive method](../03_adaptive_kinship/METHOD.md) will also need the corresponding genotype rows and marker map before any scoring can begin.
+The [assay ledger](outputs/assays.tsv) records exclusions and alternate representations. Each roster carries one primary genetic identifier per person, the matching zero-based row in the public 2M index and the damage flag. The [genetic sweep](sweep/README.md#reproduction-and-records) has its own source manifest and offline check, `python3 -B sweep/verify.py`.

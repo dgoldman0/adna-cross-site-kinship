@@ -27,7 +27,7 @@ The [Mariana Islands family network](02_pacific/network/README.md) uses all 7,14
 
 - [`04_eastern_mediterranean/`](04_eastern_mediterranean/README.md) — **Eastern Mediterranean.** The inventory covers earlier comparisons among 351 people from the Balkans, Anatolia and the Levant and identifies gaps in segment testing.
 
-- [`05_americas/`](05_americas/README.md) — **The Americas before and around European contact.** The public metadata inventory covers 1,014 people. Separate rosters cover two Caribbean periods, Santiago del Estero in Argentina and two early colonial burial contexts in Mexico. Genetic testing remains prospective.
+- [`05_americas/`](05_americas/README.md) — **The Americas before and around European contact.** The [first six-area sweep](05_americas/sweep/README.md) tested 302,750 eligible pairs among 803 people. Direct segment testing recovered 105 of 127 recorded pairs. Three unlisted pairs at Tibanica in Colombia passed automatic selection in both the broad and regional analyses. No pair between the six areas passed the joint segment test.
 
 ## Data Policy & Reproducibility
 

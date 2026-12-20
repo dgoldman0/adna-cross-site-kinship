@@ -1,0 +1,194 @@
+panel	group	value	possible	scored	low_overlap	damage	few_peers	iteration_limit	unstable_prediction	annotated	triggered	wider	identity	joint	stable	screen_stable	missed_stable	both_selections	resolved	exceptional	automatic	unlisted_stable	review
+all	apart	gap_over_100	195398	182379	11409	1563	0	0	47	1	8	3015	0	6	0	0	0	0	0	0	0	0	0
+all	apart	overlap_or_close	114744	109003	5334	402	0	0	5	2	9	1711	0	22	12	2	10	11	0	0	0	11	11
+all	control_area	Argentina	15	15	0	0	0	0	0	15	14	15	0	13	13	13	0	13	6	6	6	0	0
+all	control_area	California	7	6	0	0	0	0	1	7	3	5	0	4	4	3	1	4	0	0	0	0	0
+all	control_area	Colombia	97	97	0	0	0	0	0	97	59	95	0	87	82	56	26	81	62	60	60	0	0
+all	control_area	Mexico	6	6	0	0	0	0	0	6	5	5	0	5	5	5	0	5	0	0	0	0	0
+all	control_area	Peru	2	2	0	0	0	0	0	2	2	2	0	2	1	1	0	1	1	1	1	0	0
+all	control_dates	direct_overlap	13	12	0	0	0	0	1	13	10	12	0	11	10	10	0	10	3	3	3	0	0
+all	control_dates	gap_1_100	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	control_dates	gap_over_100	4	4	0	0	0	0	0	4	1	3	0	3	2	0	2	2	1	1	1	0	0
+all	control_dates	other_overlap	109	109	0	0	0	0	0	109	72	107	0	97	93	68	25	92	65	63	63	0	0
+all	control_label	0.5d	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	control_label	1.0d	18	18	0	0	0	0	0	18	17	18	0	17	17	17	0	17	9	9	9	0	0
+all	control_label	1.5d	1	1	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0
+all	control_label	1.5d|2.5d	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0
+all	control_label	2.0d	22	22	0	0	0	0	0	22	21	22	0	20	20	20	0	20	15	15	15	0	0
+all	control_label	2.5d	82	81	0	0	0	0	1	82	41	78	0	72	66	39	27	65	45	43	43	0	0
+all	control_label	3.0d	2	2	0	0	0	0	0	2	2	2	0	1	1	1	0	1	0	0	0	0	0
+all	control_location	apart	3	3	0	0	0	0	0	3	3	3	0	2	1	1	0	1	0	0	0	0	0
+all	control_location	near	3	3	0	0	0	0	0	3	1	2	0	2	1	1	0	1	0	0	0	0	0
+all	control_location	same	121	120	0	0	0	0	1	121	79	117	0	107	103	76	27	102	69	67	67	0	0
+all	dated	both_direct	76245	72690	3165	363	0	0	27	17	39	1547	0	73	54	25	29	53	11	11	11	43	4
+all	dates	direct_overlap	7999	7704	291	0	0	0	4	13	26	295	0	40	32	17	15	31	6	6	6	22	4
+all	dates	gap_1_100	24825	23755	984	83	0	0	3	1	9	408	0	20	13	5	8	13	3	3	3	13	1
+all	dates	gap_over_100	199744	186536	11499	1661	0	0	48	4	18	3230	0	34	21	4	17	21	6	5	5	19	0
+all	dates	other_overlap	89435	84755	4317	358	0	0	5	109	123	1935	0	220	165	87	78	158	87	85	83	72	6
+all	geography	between_areas	248259	233822	12851	1586	0	0	0	0	5	3086	0	0	0	0	0	0	0	0	0	0	0
+all	geography	within_area	73744	68928	4240	516	0	0	60	127	171	2782	0	314	231	113	118	223	102	99	97	126	11
+all	location	apart	310142	291382	16743	1965	0	0	52	3	17	4726	0	28	12	2	10	11	0	0	0	11	11
+all	location	near	7276	7140	41	95	0	0	0	3	18	266	0	30	14	9	5	14	4	4	4	13	0
+all	location	same	4585	4228	307	42	0	0	8	121	141	876	0	256	205	102	103	198	98	95	93	102	0
+all	panel	all	322003	302750	17091	2102	0	0	60	127	176	5868	0	314	231	113	118	223	102	99	97	126	11
+all	record	annotated	127	126	0	0	0	0	1	127	83	122	0	111	105	78	27	104	69	67	67	0	0
+all	record	unlisted	321876	302624	17091	2102	0	0	59	0	93	5746	0	203	126	35	91	119	33	32	30	126	11
+all	region	Argentina / Argentina	31125	27967	2935	217	0	0	6	15	35	1035	0	38	25	21	4	25	12	12	12	12	2
+all	region	Argentina / Bolivia	5250	4820	410	20	0	0	0	0	0	92	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / California	30250	27518	2622	110	0	0	0	0	0	410	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Colombia	58250	56164	1653	433	0	0	0	0	0	645	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Mexico	26500	23834	2370	296	0	0	0	0	5	332	0	0	0	0	0	0	0	0	0	0	0
+all	region	Argentina / Peru	18000	16598	1335	67	0	0	0	0	0	258	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Bolivia	210	199	11	0	0	0	0	0	0	57	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / California	2541	2372	169	0	0	0	0	0	0	29	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Colombia	4893	4778	97	18	0	0	0	0	0	52	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Mexico	2226	2067	141	18	0	0	0	0	0	36	0	0	0	0	0	0	0	0	0	0	0
+all	region	Bolivia / Peru	1512	1431	81	0	0	0	0	0	0	76	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / California	7260	6694	538	0	0	0	28	7	45	342	0	71	55	20	35	53	0	0	0	51	8
+all	region	California / Colombia	28193	27374	715	104	0	0	0	0	0	347	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Mexico	12826	11676	1050	100	0	0	0	0	0	189	0	0	0	0	0	0	0	0	0	0	0
+all	region	California / Peru	8712	8122	590	0	0	0	0	0	0	96	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Colombia	27028	26583	202	217	0	0	26	97	65	744	0	176	126	60	66	121	81	79	77	44	1
+all	region	Colombia / Mexico	24698	23697	699	302	0	0	0	0	0	278	0	0	0	0	0	0	0	0	0	0	0
+all	region	Colombia / Peru	16776	16347	370	59	0	0	0	0	0	134	0	0	0	0	0	0	0	0	0	0	0
+all	region	Mexico / Mexico	5565	5067	416	82	0	0	0	6	22	334	0	18	16	9	7	15	2	1	1	11	0
+all	region	Mexico / Peru	7632	7024	549	59	0	0	0	0	0	112	0	0	0	0	0	0	0	0	0	0	0
+all	region	Peru / Peru	2556	2418	138	0	0	0	0	2	4	270	0	11	9	3	6	9	7	7	7	8	0
+andes	apart	gap_over_100	225	219	6	0	0	0	0	0	0	6	0	0	0	0	0	0	0	0	0	0	0
+andes	apart	overlap_or_close	681	660	21	0	0	0	0	0	0	17	0	0	0	0	0	0	0	0	0	0	0
+andes	control_area	Peru	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0
+andes	control_dates	other_overlap	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0
+andes	control_label	2.5d	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0
+andes	control_location	same	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0
+andes	dated	both_direct	435	417	18	0	0	0	0	0	0	14	0	0	0	0	0	0	0	0	0	0	0
+andes	dates	direct_overlap	172	164	8	0	0	0	0	0	0	9	0	0	0	0	0	0	0	0	0	0	0
+andes	dates	gap_1_100	177	173	4	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0
+andes	dates	gap_over_100	232	225	7	0	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	0
+andes	dates	other_overlap	409	395	14	0	0	0	0	1	2	28	0	2	2	2	0	2	0	0	0	1	0
+andes	geography	between_areas	234	223	11	0	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	0
+andes	geography	within_area	756	734	22	0	0	0	0	1	2	42	0	2	2	2	0	2	0	0	0	1	0
+andes	location	apart	906	879	27	0	0	0	0	0	0	23	0	0	0	0	0	0	0	0	0	0	0
+andes	location	near	27	27	0	0	0	0	0	0	1	5	0	1	1	1	0	1	0	0	0	1	0
+andes	location	same	57	51	6	0	0	0	0	1	1	21	0	1	1	1	0	1	0	0	0	0	0
+andes	panel	all	990	957	33	0	0	0	0	1	2	49	0	2	2	2	0	2	0	0	0	1	0
+andes	record	annotated	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0
+andes	record	unlisted	989	956	33	0	0	0	0	0	1	48	0	1	1	1	0	1	0	0	0	1	0
+andes	region	Bolivia / Bolivia	15	15	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0
+andes	region	Bolivia / Peru	234	223	11	0	0	0	0	0	0	7	0	0	0	0	0	0	0	0	0	0	0
+andes	region	Peru / Peru	741	719	22	0	0	0	0	1	2	40	0	2	2	2	0	2	0	0	0	1	0
+argentina	apart	gap_over_100	336	327	9	0	0	0	0	0	1	9	0	1	1	1	0	1	0	0	0	1	0
+argentina	apart	overlap_or_close	3334	2984	350	0	0	0	0	0	1	66	0	2	0	0	0	0	0	0	0	0	0
+argentina	control_area	Argentina	6	6	0	0	0	0	0	6	5	6	0	5	5	5	0	5	0	0	0	0	0
+argentina	control_dates	direct_overlap	1	1	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0
+argentina	control_dates	other_overlap	5	5	0	0	0	0	0	5	5	5	0	5	5	5	0	5	0	0	0	0	0
+argentina	control_label	1.0d	4	4	0	0	0	0	0	4	4	4	0	4	4	4	0	4	0	0	0	0	0
+argentina	control_label	2.5d	2	2	0	0	0	0	0	2	1	2	0	1	1	1	0	1	0	0	0	0	0
+argentina	control_location	same	6	6	0	0	0	0	0	6	5	6	0	5	5	5	0	5	0	0	0	0	0
+argentina	dated	both_direct	1081	1042	39	0	0	0	0	1	3	42	0	5	3	2	1	3	0	0	0	3	0
+argentina	dates	direct_overlap	630	608	22	0	0	0	0	1	2	31	0	4	2	1	1	2	0	0	0	2	0
+argentina	dates	gap_1_100	537	504	33	0	0	0	0	0	0	9	0	0	0	0	0	0	0	0	0	0	0
+argentina	dates	gap_over_100	339	329	10	0	0	0	0	0	1	10	0	1	1	1	0	1	0	0	0	1	0
+argentina	dates	other_overlap	2235	1927	308	0	0	0	0	5	5	56	0	7	6	5	1	6	0	0	0	1	0
+argentina	geography	within_area	3741	3368	373	0	0	0	0	6	8	106	0	12	9	7	2	9	0	0	0	4	0
+argentina	location	apart	3670	3311	359	0	0	0	0	0	2	75	0	3	1	1	0	1	0	0	0	1	0
+argentina	location	near	25	23	2	0	0	0	0	0	0	12	0	1	1	0	1	1	0	0	0	1	0
+argentina	location	same	46	34	12	0	0	0	0	6	6	19	0	8	7	6	1	7	0	0	0	2	0
+argentina	panel	all	3741	3368	373	0	0	0	0	6	8	106	0	12	9	7	2	9	0	0	0	4	0
+argentina	record	annotated	6	6	0	0	0	0	0	6	5	6	0	5	5	5	0	5	0	0	0	0	0
+argentina	record	unlisted	3735	3362	373	0	0	0	0	0	3	100	0	7	4	2	2	4	0	0	0	4	0
+argentina	region	Argentina / Argentina	3741	3368	373	0	0	0	0	6	8	106	0	12	9	7	2	9	0	0	0	4	0
+california	apart	gap_over_100	52	48	4	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0
+california	apart	overlap_or_close	443	434	9	0	0	0	0	0	2	11	0	3	2	1	1	1	0	0	0	2	2
+california	control_area	California	2	2	0	0	0	0	0	2	2	2	0	2	2	2	0	2	0	0	0	0	0
+california	control_dates	other_overlap	2	2	0	0	0	0	0	2	2	2	0	2	2	2	0	2	0	0	0	0	0
+california	control_label	2.5d	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0
+california	control_label	3.0d	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0
+california	control_location	same	2	2	0	0	0	0	0	2	2	2	0	2	2	2	0	2	0	0	0	0	0
+california	dated	both_direct	105	105	0	0	0	0	0	0	0	5	0	4	3	0	3	2	0	0	0	3	1
+california	dates	direct_overlap	42	42	0	0	0	0	0	0	0	3	0	4	3	0	3	2	0	0	0	3	1
+california	dates	gap_1_100	180	179	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+california	dates	gap_over_100	52	48	4	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0
+california	dates	other_overlap	287	279	8	0	0	0	0	2	6	20	0	14	12	3	9	11	0	0	0	10	1
+california	geography	within_area	561	548	13	0	0	0	0	2	6	25	0	18	15	3	12	13	0	0	0	13	2
+california	location	apart	495	482	13	0	0	0	0	0	2	13	0	3	2	1	1	1	0	0	0	2	2
+california	location	near	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+california	location	same	64	64	0	0	0	0	0	2	4	12	0	15	13	2	11	12	0	0	0	11	0
+california	panel	all	561	548	13	0	0	0	0	2	6	25	0	18	15	3	12	13	0	0	0	13	2
+california	record	annotated	2	2	0	0	0	0	0	2	2	2	0	2	2	2	0	2	0	0	0	0	0
+california	record	unlisted	559	546	13	0	0	0	0	0	4	23	0	16	13	1	12	11	0	0	0	13	2
+california	region	California / California	561	548	13	0	0	0	0	2	6	25	0	18	15	3	12	13	0	0	0	13	2
+colombia	apart	gap_over_100	65	65	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+colombia	apart	overlap_or_close	3950	3946	4	0	0	0	0	0	0	24	0	0	0	0	0	0	0	0	0	0	0
+colombia	control_area	Colombia	55	55	0	0	0	0	0	55	23	43	0	47	43	23	20	43	5	5	5	0	0
+colombia	control_dates	direct_overlap	1	1	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0
+colombia	control_dates	gap_1_100	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+colombia	control_dates	other_overlap	53	53	0	0	0	0	0	53	23	43	0	46	43	23	20	43	5	5	5	0	0
+colombia	control_label	1.0d	2	2	0	0	0	0	0	2	2	2	0	2	2	2	0	2	0	0	0	0	0
+colombia	control_label	2.0d	14	14	0	0	0	0	0	14	14	14	0	14	14	14	0	14	1	1	1	0	0
+colombia	control_label	2.5d	39	39	0	0	0	0	0	39	7	27	0	31	27	7	20	27	4	4	4	0	0
+colombia	control_location	near	2	2	0	0	0	0	0	2	0	0	0	1	0	0	0	0	0	0	0	0	0
+colombia	control_location	same	53	53	0	0	0	0	0	53	23	43	0	46	43	23	20	43	5	5	5	0	0
+colombia	dated	both_direct	136	136	0	0	0	0	0	2	0	3	0	1	0	0	0	0	0	0	0	0	0
+colombia	dates	direct_overlap	39	39	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0
+colombia	dates	gap_1_100	387	387	0	0	0	0	0	1	0	8	0	0	0	0	0	0	0	0	0	0	0
+colombia	dates	gap_over_100	136	136	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0
+colombia	dates	other_overlap	6698	6679	19	0	0	0	0	53	24	157	0	66	53	23	30	53	8	8	8	10	0
+colombia	geography	within_area	7260	7241	19	0	0	0	0	55	24	168	0	67	53	23	30	53	8	8	8	10	0
+colombia	location	apart	4015	4011	4	0	0	0	0	0	0	25	0	0	0	0	0	0	0	0	0	0	0
+colombia	location	near	2530	2519	11	0	0	0	0	2	0	45	0	3	0	0	0	0	0	0	0	0	0
+colombia	location	same	715	711	4	0	0	0	0	53	24	98	0	64	53	23	30	53	8	8	8	10	0
+colombia	panel	all	7260	7241	19	0	0	0	0	55	24	168	0	67	53	23	30	53	8	8	8	10	0
+colombia	record	annotated	55	55	0	0	0	0	0	55	23	43	0	47	43	23	20	43	5	5	5	0	0
+colombia	record	unlisted	7205	7186	19	0	0	0	0	0	1	125	0	20	10	0	10	10	3	3	3	10	0
+colombia	region	Colombia / Colombia	7260	7241	19	0	0	0	0	55	24	168	0	67	53	23	30	53	8	8	8	10	0
+colonial	apart	overlap_or_close	30	30	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0
+colonial	dated	both_direct	10	10	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0
+colonial	dates	direct_overlap	9	9	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0
+colonial	dates	gap_1_100	9	9	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+colonial	dates	other_overlap	60	60	0	0	0	0	0	0	0	2	0	5	0	0	0	0	0	0	0	0	0
+colonial	geography	within_area	78	78	0	0	0	0	0	0	0	6	0	5	0	0	0	0	0	0	0	0	0
+colonial	location	apart	30	30	0	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0
+colonial	location	same	48	48	0	0	0	0	0	0	0	3	0	5	0	0	0	0	0	0	0	0	0
+colonial	panel	all	78	78	0	0	0	0	0	0	0	6	0	5	0	0	0	0	0	0	0	0	0
+colonial	record	unlisted	78	78	0	0	0	0	0	0	0	6	0	5	0	0	0	0	0	0	0	0	0
+colonial	region	Mexico / Mexico	78	78	0	0	0	0	0	0	0	6	0	5	0	0	0	0	0	0	0	0	0
+mexico	apart	gap_over_100	95	91	4	0	0	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0
+mexico	apart	overlap_or_close	1476	1316	135	25	0	0	0	0	0	17	0	0	0	0	0	0	0	0	0	0	0
+mexico	control_area	Mexico	4	4	0	0	0	0	0	4	3	3	0	3	3	3	0	3	0	0	0	0	0
+mexico	control_dates	other_overlap	4	4	0	0	0	0	0	4	3	3	0	3	3	3	0	3	0	0	0	0	0
+mexico	control_label	0.5d	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+mexico	control_label	1.0d	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0
+mexico	control_label	2.5d	2	2	0	0	0	0	0	2	2	2	0	2	2	2	0	2	0	0	0	0	0
+mexico	control_location	same	4	4	0	0	0	0	0	4	3	3	0	3	3	3	0	3	0	0	0	0	0
+mexico	dated	both_direct	465	434	31	0	0	0	0	0	0	16	0	0	0	0	0	0	0	0	0	0	0
+mexico	dates	direct_overlap	301	283	18	0	0	0	0	0	0	12	0	0	0	0	0	0	0	0	0	0	0
+mexico	dates	gap_1_100	169	150	19	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0
+mexico	dates	gap_over_100	131	122	9	0	0	0	0	0	0	5	0	0	0	0	0	0	0	0	0	0	0
+mexico	dates	other_overlap	2100	1825	220	55	0	0	0	4	4	40	0	5	5	3	2	5	0	0	0	2	0
+mexico	geography	within_area	2701	2380	266	55	0	0	0	4	4	59	0	5	5	3	2	5	0	0	0	2	0
+mexico	location	apart	1571	1407	139	25	0	0	0	0	0	20	0	0	0	0	0	0	0	0	0	0	0
+mexico	location	same	1130	973	127	30	0	0	0	4	4	39	0	5	5	3	2	5	0	0	0	2	0
+mexico	panel	all	2701	2380	266	55	0	0	0	4	4	59	0	5	5	3	2	5	0	0	0	2	0
+mexico	record	annotated	4	4	0	0	0	0	0	4	3	3	0	3	3	3	0	3	0	0	0	0	0
+mexico	record	unlisted	2697	2376	266	55	0	0	0	0	1	56	0	2	2	0	2	2	0	0	0	2	0
+mexico	region	Mexico / Mexico	2701	2380	266	55	0	0	0	4	4	59	0	5	5	3	2	5	0	0	0	2	0
+santiago	apart	overlap_or_close	694	665	29	0	0	0	0	2	2	30	0	1	1	1	0	1	0	0	0	0	0
+santiago	control_area	Argentina	4	4	0	0	0	0	0	4	4	4	0	3	3	3	0	3	0	0	0	0	0
+santiago	control_dates	other_overlap	4	4	0	0	0	0	0	4	4	4	0	3	3	3	0	3	0	0	0	0	0
+santiago	control_label	1.0d	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0
+santiago	control_label	1.5d	1	1	0	0	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0
+santiago	control_label	2.5d	2	2	0	0	0	0	0	2	2	2	0	2	2	2	0	2	0	0	0	0	0
+santiago	control_location	apart	2	2	0	0	0	0	0	2	2	2	0	1	1	1	0	1	0	0	0	0	0
+santiago	control_location	near	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0
+santiago	control_location	same	1	1	0	0	0	0	0	1	1	1	0	1	1	1	0	1	0	0	0	0	0
+santiago	dated	both_direct	36	36	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+santiago	dates	direct_overlap	36	36	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+santiago	dates	other_overlap	825	796	29	0	0	0	0	4	4	39	0	3	3	3	0	3	0	0	0	0	0
+santiago	geography	within_area	861	832	29	0	0	0	0	4	4	39	0	3	3	3	0	3	0	0	0	0	0
+santiago	location	apart	694	665	29	0	0	0	0	2	2	30	0	1	1	1	0	1	0	0	0	0	0
+santiago	location	near	80	80	0	0	0	0	0	1	1	4	0	1	1	1	0	1	0	0	0	0	0
+santiago	location	same	87	87	0	0	0	0	0	1	1	5	0	1	1	1	0	1	0	0	0	0	0
+santiago	panel	all	861	832	29	0	0	0	0	4	4	39	0	3	3	3	0	3	0	0	0	0	0
+santiago	record	annotated	4	4	0	0	0	0	0	4	4	4	0	3	3	3	0	3	0	0	0	0	0
+santiago	record	unlisted	857	828	29	0	0	0	0	0	0	35	0	0	0	0	0	0	0	0	0	0	0
+santiago	region	Argentina / Argentina	861	832	29	0	0	0	0	4	4	39	0	3	3	3	0	3	0	0	0	0	0
