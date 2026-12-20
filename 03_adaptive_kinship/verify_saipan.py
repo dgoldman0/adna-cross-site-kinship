@@ -145,10 +145,10 @@ def check_counts(read, spans):
     return data
 
 
-def check_comparisons(read, counts):
+def check_comparisons(read, counts, regions=REGIONS, windows=("core", *PARTS), local_size=43):
     events = read("contrasts")
     metrics = {(r["region"], r["markers"], r["subset"], r["metric"]): r for r in events}
-    assert len(events) == len(metrics) == len(REGIONS)*len(MODES)*len(SUBSETS)*3
+    assert len(events) == len(metrics) == len(regions)*len(MODES)*len(SUBSETS)*3
     for r in events:
         check_rates(r)
         name, m, subset, metric = [r[f] for f in ("region", "markers", "subset", "metric")]
@@ -165,7 +165,7 @@ def check_comparisons(read, counts):
                 assert n <= int(metrics[name, m, "unused", metric][k+"sites"])
             if subset in ("pooled", "unused"):
                 assert n <= int(metrics[name, m, "all", metric][k+"sites"])
-        if name in ["core", *PARTS] and subset == "all" and metric != "mismatch":
+        if name in windows and subset == "all" and metric != "mismatch":
             bins = [b for b in read("bins") if b["region"] == name and b["markers"] == m]
             for k in ("matched", "seen", "expected"):
                 assert abs(float(r[k])-sum(float(b[metric+"_"+k]) for b in bins)) < 2e-5
@@ -187,7 +187,7 @@ def check_comparisons(read, counts):
             assert v("one_het")+v("both_het")+v("opposite") <= int(r["matched"])+2e-6
     uncommon = read("uncommon")
     index = {(r["region"], r["markers"], r["band"], r["restriction"]): r for r in uncommon}
-    assert len(uncommon) == len(index) == len(REGIONS)*2*3*2
+    assert len(uncommon) == len(index) == len(regions)*2*3*2
     for (region, mode, band, restriction), r in index.items():
         check_rates(r)
         check_rates(r, "carrier_")
@@ -197,7 +197,7 @@ def check_comparisons(read, counts):
         assert 0 <= int(r["local_none"]) <= int(r["local_under5"]) <= int(r["sites"])
         assert int(r["shared_unused"]) <= float(r["observed"])
         if int(r["sites"]):
-            assert 0 <= float(r["local_median"]) <= 43
+            assert 0 <= float(r["local_median"]) <= local_size
         if restriction == "no_observed_local":
             assert int(r["sites"]) <= int(index[region, mode, band, "all"]["sites"])
         if band == "to_5":
@@ -206,10 +206,10 @@ def check_comparisons(read, counts):
                 assert abs(float(r[k])-float(a[k])-float(b[k])) < 2e-6
 
 
-def check_selections(get, read):
-    sizes = {(r["study"], 0): r for r in get("stability/pairs") if focal(r)}
+def check_selections(get, read, regions=REGIONS, match=focal):
+    sizes = {(r["study"], 0): r for r in get("stability/pairs") if match(r)}
     sizes.update({(r["study"], int(r["draw"])): r for r in get("stability/draws")
-                  if focal(r) and r["arm"] == "priority"})
+                  if match(r) and r["arm"] == "priority"})
     assert len(sizes) == 42
     for r in read("selections"):
         ref = sizes.pop((r["study"], int(r["draw"])))
@@ -219,8 +219,8 @@ def check_selections(get, read):
     assert not sizes
     index = {(r["region"], r["markers"], r["metric"], r["subset"]): r
              for name in ("contrasts", "placement") for r in read(name)}
-    assert len(read("placement")) == len(REGIONS)*len(MODES)*2*3
-    for region in REGIONS:
+    assert len(read("placement")) == len(regions)*len(MODES)*2*3
+    for region in regions:
         for panel in MODES:
             for metric in ("opposite", "strict", "mismatch"):
                 key = region, panel, metric

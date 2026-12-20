@@ -20,6 +20,8 @@ The [segment background experiment](BACKGROUND.md) matched each pair to other fa
 
 The [Saipan read analysis](SAIPAN.md) supports shared inheritance between a woman and a man buried at Anaguan. They carried no opposite homozygotes at 2,049 matched positions in a recurrent 37.05-centimorgan stretch on chromosome 2, against 39.6 expected elsewhere on that chromosome. Four more chromosomes showed very few conflicts. Parts of the longer calls on chromosomes 1 and 2 contained clusters of conflicts. A [genome-wide reconstruction and pedigree test](PEDIGREE.md) found 866 centimorgans across 18 chromosomes, consistent with first cousins or other relationships of similar closeness. Multiple ancestral connections remain possible. The first filter detected all three documented parent–child pairs, but only one fit the pedigree simulation at its own marker coverage.
 
+A [Guam–Saipan follow-up](MARIANAS.md) found evidence of a possible family connection across 212 km. I24575 and I24607 missed the genome-wide screen in both fits but ranked first by total sharing in a separate scan of all 3,375 inter-island pairs. The read scan recovered 336 centimorgans across ten chromosomes. First cousins once removed, second cousins and several more distant connections fit the simulations. The Guam library fell short of the original sample identity requirement, so the read analysis remains exploratory.
+
 ## Which divisions recur?
 
 Each of three rotations uses different chromosomes to propose divisions, test them and score pairs. The three Pacific fits ended with 17, 14 and 13 groups. Their broadest division agreed closely. Correlations between rotations in the weight given to placing each pair together ranged from 0.994 to 0.995 at the first split and 0.532 to 0.864 at the final branches. The finer structure depends on the chromosomes used.
@@ -60,7 +62,7 @@ A separate check isolates part of the effect of fitting groups. With the same ma
 
 **Medieval Jewish samples.** The public archive supplied 31 people from [Erfurt](https://doi.org/10.1016/j.cell.2022.11.002) and five from [Norwich](https://doi.org/10.1016/j.cub.2022.08.036) after quality and coverage selection. None of the 146 scored comparisons between sites was flagged. The panel does not include Tàrrega. All seven controls reached segment checks. Two of the three published Norwich sibling pairs triggered the identity safeguard. Their skeleton codes differ and the study identifies them as siblings. Their unusually low mismatch ratios show why the safeguard needs review. Other Norwich flags remain unresolved. With only five people, Norwich cannot supply six independent observations for a separate branch.
 
-The [review table](outputs/review.tsv) includes all control pairs and all score triggers. The [identity table](outputs/identity.tsv) records skeletal identifiers, locations, sex, lineages and chromosome ranges, including three Viking pairs requiring identity review. This analysis establishes neither new pedigrees nor a general false positive rate. The read analyses of Epi and Saipan address two selected pairs separately.
+The [review table](outputs/review.tsv) includes all control pairs and all score triggers. The [identity table](outputs/identity.tsv) records skeletal identifiers, locations, sex, lineages and chromosome ranges, including three Viking pairs requiring identity review. This analysis establishes neither new pedigrees nor a general false positive rate. The read analyses address three selected Pacific pairs separately.
 
 ## Using the toolkit
 

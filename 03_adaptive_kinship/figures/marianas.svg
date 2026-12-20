@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1290" height="924" viewBox="0 0 1290 924" role="img" aria-labelledby="title description">
+<title id="title">Exploratory read analysis between Guam and Saipan</title>
+<desc id="description">The left panel compares the genome scan with the original regions. The right panel compares the total with simulated pedigrees.</desc>
+<rect width="1290" height="924" fill="white"/><g font-family="DejaVu Sans, sans-serif">
+<text x="36" y="41" font-size="16" fill="#006960" font-weight="700" text-anchor="start">NATON BEACH, GUAM   /   ANAGUAN, SAIPAN     •     EXPLORATORY READ ANALYSIS</text>
+<text x="36" y="88" font-size="33" fill="#143049" font-weight="700" text-anchor="start">The read scan found shared stretches on ten chromosomes</text>
+<text x="37" y="122" font-size="18" fill="#435d70" font-weight="400" text-anchor="start">Of 336 centimorgans (cM) in the scan, 64.18 cM fall inside the original regions and 271.82 cM fall elsewhere.</text>
+<rect x="36.00" y="146" width="1218.00" height="1" rx="2" fill="#cbd8df"/>
+<text x="36" y="187" font-size="23" fill="#143049" font-weight="700" text-anchor="start">Where sharing appears</text>
+<text x="37" y="216" font-size="16" fill="#435d70" font-weight="400" text-anchor="start">Genetic position on each chromosome (cM)</text>
+<text x="84.0" y="256" font-size="13" fill="#435d70" font-weight="400" text-anchor="middle">0</text>
+<rect x="84.00" y="264" width="1.00" height="559" rx="2" fill="#e8eef1"/>
+<text x="189.0" y="256" font-size="13" fill="#435d70" font-weight="400" text-anchor="middle">50</text>
+<rect x="189.00" y="264" width="1.00" height="559" rx="2" fill="#e8eef1"/>
+<text x="294.0" y="256" font-size="13" fill="#435d70" font-weight="400" text-anchor="middle">100</text>
+<rect x="294.00" y="264" width="1.00" height="559" rx="2" fill="#e8eef1"/>
+<text x="399.0" y="256" font-size="13" fill="#435d70" font-weight="400" text-anchor="middle">150</text>
+<rect x="399.00" y="264" width="1.00" height="559" rx="2" fill="#e8eef1"/>
+<text x="504.0" y="256" font-size="13" fill="#435d70" font-weight="400" text-anchor="middle">200</text>
+<rect x="504.00" y="264" width="1.00" height="559" rx="2" fill="#e8eef1"/>
+<text x="609.0" y="256" font-size="13" fill="#435d70" font-weight="400" text-anchor="middle">250</text>
+<rect x="609.00" y="264" width="1.00" height="559" rx="2" fill="#e8eef1"/>
+<text x="59" y="288" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">1</text>
+<rect x="84.00" y="276" width="584.85" height="12" rx="2" fill="#e8eef1"/>
+<rect x="119.70" y="276" width="16.80" height="12" rx="1" fill="#006960"/>
+<rect x="137.55" y="276" width="78.75" height="12" rx="1" fill="#006960"/>
+<rect x="342.30" y="276" width="24.15" height="12" rx="1" fill="#006960"/>
+<rect x="511.35" y="276" width="91.35" height="12" rx="1" fill="#006960"/>
+<rect x="561.75" y="280" width="23.10" height="4" rx="1" fill="#61d6bb"/>
+<text x="59" y="313" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">2</text>
+<rect x="84.00" y="301" width="553.35" height="12" rx="2" fill="#e8eef1"/>
+<rect x="570.15" y="301" width="43.05" height="12" rx="1" fill="#006960"/>
+<rect x="563.85" y="305" width="50.40" height="4" rx="1" fill="#61d6bb"/>
+<text x="59" y="338" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">3</text>
+<rect x="84.00" y="326" width="472.50" height="12" rx="2" fill="#e8eef1"/>
+<rect x="353.85" y="326" width="32.55" height="12" rx="1" fill="#006960"/>
+<text x="59" y="363" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">4</text>
+<rect x="84.00" y="351" width="448.35" height="12" rx="2" fill="#e8eef1"/>
+<rect x="100.80" y="351" width="17.85" height="12" rx="1" fill="#006960"/>
+<rect x="165.90" y="351" width="24.15" height="12" rx="1" fill="#006960"/>
+<rect x="193.20" y="351" width="30.45" height="12" rx="1" fill="#006960"/>
+<rect x="193.20" y="355" width="34.65" height="4" rx="1" fill="#61d6bb"/>
+<text x="59" y="388" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">5</text>
+<rect x="84.00" y="376" width="428.40" height="12" rx="2" fill="#e8eef1"/>
+<text x="59" y="413" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">6</text>
+<rect x="84.00" y="401" width="406.35" height="12" rx="2" fill="#e8eef1"/>
+<text x="59" y="438" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">7</text>
+<rect x="84.00" y="426" width="392.70" height="12" rx="2" fill="#e8eef1"/>
+<rect x="433.65" y="426" width="39.90" height="12" rx="1" fill="#006960"/>
+<text x="59" y="463" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">8</text>
+<rect x="82.95" y="451" width="359.10" height="12" rx="2" fill="#e8eef1"/>
+<rect x="84.00" y="451" width="35.70" height="12" rx="1" fill="#006960"/>
+<rect x="84.00" y="455" width="34.65" height="4" rx="1" fill="#61d6bb"/>
+<text x="59" y="488" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">9</text>
+<rect x="84.00" y="476" width="353.85" height="12" rx="2" fill="#e8eef1"/>
+<text x="59" y="513" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">10</text>
+<rect x="84.00" y="501" width="376.95" height="12" rx="2" fill="#e8eef1"/>
+<text x="59" y="538" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">11</text>
+<rect x="84.00" y="526" width="336.00" height="12" rx="2" fill="#e8eef1"/>
+<text x="59" y="563" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">12</text>
+<rect x="84.00" y="551" width="363.30" height="12" rx="2" fill="#e8eef1"/>
+<text x="59" y="588" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">13</text>
+<rect x="84.00" y="576" width="267.75" height="12" rx="2" fill="#e8eef1"/>
+<rect x="173.25" y="576" width="21.00" height="12" rx="1" fill="#006960"/>
+<text x="59" y="613" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">14</text>
+<rect x="84.00" y="601" width="246.75" height="12" rx="2" fill="#e8eef1"/>
+<rect x="280.35" y="601" width="36.75" height="12" rx="1" fill="#006960"/>
+<text x="59" y="638" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">15</text>
+<rect x="84.00" y="626" width="276.15" height="12" rx="2" fill="#e8eef1"/>
+<rect x="183.75" y="626" width="126.00" height="12" rx="1" fill="#006960"/>
+<rect x="182.70" y="630" width="71.40" height="4" rx="1" fill="#61d6bb"/>
+<rect x="258.30" y="630" width="35.70" height="4" rx="1" fill="#61d6bb"/>
+<rect x="184.09" y="641" width="86.08" height="4" rx="1" fill="#b65113"/>
+<text x="59" y="663" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">16</text>
+<rect x="84.00" y="651" width="283.50" height="12" rx="2" fill="#e8eef1"/>
+<text x="59" y="688" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">17</text>
+<rect x="82.95" y="676" width="275.10" height="12" rx="2" fill="#e8eef1"/>
+<text x="59" y="713" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">18</text>
+<rect x="85.05" y="701" width="250.95" height="12" rx="2" fill="#e8eef1"/>
+<text x="59" y="738" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">19</text>
+<rect x="84.00" y="726" width="226.80" height="12" rx="2" fill="#e8eef1"/>
+<text x="59" y="763" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">20</text>
+<rect x="84.00" y="751" width="227.85" height="12" rx="2" fill="#e8eef1"/>
+<text x="59" y="788" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">21</text>
+<rect x="81.90" y="776" width="133.35" height="12" rx="2" fill="#e8eef1"/>
+<text x="59" y="813" font-size="14" fill="#435d70" font-weight="700" text-anchor="end">22</text>
+<rect x="85.05" y="801" width="154.35" height="12" rx="2" fill="#e8eef1"/>
+<rect x="151.20" y="801" width="87.15" height="12" rx="1" fill="#006960"/>
+<rect x="151.20" y="805" width="48.30" height="4" rx="1" fill="#61d6bb"/>
+<rect x="180.47" y="816" width="48.70" height="4" rx="1" fill="#b65113"/>
+<rect x="37.00" y="852" width="29.00" height="11" rx="2" fill="#006960"/>
+<text x="76" y="863" font-size="15" fill="#143049" font-weight="400" text-anchor="start">All markers</text>
+<rect x="202.00" y="852" width="29.00" height="11" rx="2" fill="#61d6bb"/>
+<text x="241" y="863" font-size="15" fill="#143049" font-weight="400" text-anchor="start">Transversions</text>
+<rect x="403.00" y="852" width="29.00" height="11" rx="2" fill="#b65113"/>
+<text x="442" y="863" font-size="15" fill="#143049" font-weight="400" text-anchor="start">Original overlap</text>
+<text x="37" y="893" font-size="15" fill="#435d70" font-weight="400" text-anchor="start">Both scans use the same burials, I24575 and I24607.</text>
+<rect x="705.00" y="177" width="1.00" height="707" rx="2" fill="#e8eef1"/>
+<text x="744" y="187" font-size="23" fill="#143049" font-weight="700" text-anchor="start">How much sharing do we expect?</text>
+<text x="744" y="216" font-size="16" fill="#435d70" font-weight="400" text-anchor="start">Total length in 8,192 simulations per model (cM)</text>
+<text x="758.0" y="256" font-size="13" fill="#435d70" font-weight="400" text-anchor="middle">0</text>
+<rect x="758.00" y="264" width="1.00" height="356" rx="2" fill="#e8eef1"/>
+<text x="863.0" y="256" font-size="13" fill="#435d70" font-weight="400" text-anchor="middle">250</text>
+<rect x="863.00" y="264" width="1.00" height="356" rx="2" fill="#e8eef1"/>
+<text x="968.0" y="256" font-size="13" fill="#435d70" font-weight="400" text-anchor="middle">500</text>
+<rect x="968.00" y="264" width="1.00" height="356" rx="2" fill="#e8eef1"/>
+<text x="1073.0" y="256" font-size="13" fill="#435d70" font-weight="400" text-anchor="middle">750</text>
+<rect x="1073.00" y="264" width="1.00" height="356" rx="2" fill="#e8eef1"/>
+<text x="1178.0" y="256" font-size="13" fill="#435d70" font-weight="400" text-anchor="middle">1,000</text>
+<rect x="1178.00" y="264" width="1.00" height="356" rx="2" fill="#e8eef1"/>
+<text x="750" y="297" font-size="16" fill="#143049" font-weight="700" text-anchor="start">Guam–Saipan background alone</text>
+<text x="1238" y="297" font-size="16" fill="#315698" font-weight="700" text-anchor="end">11</text>
+<rect x="758.00" y="314" width="24.57" height="9" rx="4" fill="#b7cdea"/>
+<rect x="760.12" y="308" width="5.00" height="21" rx="2" fill="#315698"/>
+<rect x="897.62" y="305" width="3.00" height="28" rx="2" fill="#b65113"/>
+<text x="750" y="366" font-size="16" fill="#143049" font-weight="700" text-anchor="start">First cousins</text>
+<text x="1238" y="366" font-size="16" fill="#315698" font-weight="700" text-anchor="end">793</text>
+<rect x="993.53" y="383" width="206.52" height="9" rx="4" fill="#b7cdea"/>
+<rect x="1088.56" y="377" width="5.00" height="21" rx="2" fill="#315698"/>
+<rect x="897.62" y="374" width="3.00" height="28" rx="2" fill="#b65113"/>
+<text x="750" y="435" font-size="16" fill="#143049" font-weight="700" text-anchor="start">First cousins once removed</text>
+<text x="1238" y="435" font-size="16" fill="#315698" font-weight="700" text-anchor="end">392.5</text>
+<rect x="851.57" y="452" width="157.59" height="9" rx="4" fill="#b7cdea"/>
+<rect x="920.35" y="446" width="5.00" height="21" rx="2" fill="#315698"/>
+<rect x="897.62" y="443" width="3.00" height="28" rx="2" fill="#b65113"/>
+<text x="750" y="504" font-size="16" fill="#143049" font-weight="700" text-anchor="start">Second cousins</text>
+<text x="1238" y="504" font-size="16" fill="#315698" font-weight="700" text-anchor="end">193.25</text>
+<rect x="792.44" y="521" width="109.41" height="9" rx="4" fill="#b7cdea"/>
+<rect x="836.66" y="515" width="5.00" height="21" rx="2" fill="#315698"/>
+<rect x="897.62" y="512" width="3.00" height="28" rx="2" fill="#b65113"/>
+<text x="750" y="573" font-size="16" fill="#143049" font-weight="700" text-anchor="start">Two second-cousin connections</text>
+<text x="1238" y="573" font-size="16" fill="#315698" font-weight="700" text-anchor="end">372.5</text>
+<rect x="847.46" y="590" width="148.98" height="9" rx="4" fill="#b7cdea"/>
+<rect x="911.95" y="584" width="5.00" height="21" rx="2" fill="#315698"/>
+<rect x="897.62" y="581" width="3.00" height="28" rx="2" fill="#b65113"/>
+<rect x="754.00" y="646" width="40.00" height="8" rx="2" fill="#b7cdea"/>
+<rect x="772.00" y="641" width="4.00" height="18" rx="2" fill="#315698"/>
+<text x="806" y="656" font-size="15" fill="#435d70" font-weight="400" text-anchor="start">Middle 90% and median</text>
+<rect x="1056.00" y="641" width="3.00" height="18" rx="2" fill="#b65113"/>
+<text x="1069" y="656" font-size="15" fill="#435d70" font-weight="400" text-anchor="start">Observed 336 cM</text>
+<rect x="744.00" y="688" width="510.00" height="1" rx="2" fill="#cbd8df"/>
+<text x="744" y="725" font-size="20" fill="#143049" font-weight="700" text-anchor="start">What the lengths can tell us</text>
+<text x="745" y="757" font-size="16" fill="#435d70" font-weight="400" text-anchor="start">The longest stretch spans 60 cM. Ten reach 12 cM.</text>
+<text x="745" y="783" font-size="16" fill="#435d70" font-weight="400" text-anchor="start">Several family histories fit all seven test settings.</text>
+<text x="745" y="835" font-size="16" fill="#435d70" font-weight="400" text-anchor="start">The Guam sample provided 94,563 of the 100,000 sites</text>
+<text x="745" y="861" font-size="16" fill="#435d70" font-weight="400" text-anchor="start">required for the original identity check. Both libraries</text>
+<text x="745" y="887" font-size="16" fill="#435d70" font-weight="400" text-anchor="start">matched their own sample best on all 22 chromosomes.</text>
+</g>
+</svg>

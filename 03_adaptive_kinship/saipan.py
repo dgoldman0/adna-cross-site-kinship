@@ -20,10 +20,13 @@ DEST = OUT/"saipan"
 
 
 def groups(bam, person):
+    return library_groups(bam, person, "S"+person[1:]+".Y1.E2.L1")
+
+
+def library_groups(bam, person, lib):
     check_build(bam)
     labels = {}
     for row in bam.header.to_dict()["RG"]:
-        lib = "S"+person[1:]+".Y1.E2.L1"
         name = row["ID"]
         if (row.get("SM") != person or row.get("LB") != lib or "_half_"+lib+"_" not in name
                 or name in labels):

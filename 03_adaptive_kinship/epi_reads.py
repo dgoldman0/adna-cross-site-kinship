@@ -155,12 +155,18 @@ def decompose(a, b, base, group, called, p, inside, outside):
 
 
 def qc(p, people, profiles):
+    rows = quality_records(p, people, profiles)
+    for row in rows:
+        if row["concordant"] < .95*row["archive_homo_sites"] or row["archive_homo_sites"] < 100000:
+            raise ValueError(f"Check allele orientation and individual for {row['person']}")
+    return rows
+
+
+def quality_records(p, people, profiles):
     rows = []
     for s, x, ref in zip(people, profiles, (p.left, p.right), strict=True):
         consistent = np.isin(x.g, [0, 2]) & np.isin(ref, [0, 2])
         same = int((x.g[consistent] == ref[consistent]).sum())
-        if same < .95*consistent.sum() or consistent.sum() < 100000:
-            raise ValueError(f"Check allele orientation and individual for {s.person}")
         rows.append(dict(person=s.person, primary=int(s.stats[0]), filtered=int(s.stats[1]),
                          sites=len(p.bp), nonunique=p.excluded, raw_sites=int((s.raw > 0).sum()),
                          raw_bases=int(s.raw.sum()), filtered_bases=int(s.counts.sum()),

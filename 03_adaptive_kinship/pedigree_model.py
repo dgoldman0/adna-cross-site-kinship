@@ -83,10 +83,10 @@ def segments(grid, path):
             yield c, (grid.first[c-1]+lo)/2, (grid.first[c-1]+hi)/2, a+lo, a+hi
 
 
-@lru_cache(maxsize=1)
-def probabilities():
+@lru_cache(maxsize=2)
+def probabilities(limit=46):
     """Integrate the products of founder-allele probabilities using rising factorials."""
-    left, right = np.indices((46, 46))+.5
+    left, right = np.indices((limit, limit))+.5
 
     def moment(n, k):
         ans = np.ones_like(left)
@@ -95,7 +95,7 @@ def probabilities():
         return ans
 
     # Index both genotypes by the number of first alleles (0, 1, 2).
-    joint = np.empty((2, 3, 3, 46, 46))
+    joint = np.empty((2, 3, 3, limit, limit))
     for i in range(3):
         for j in range(3):
             joint[0, i, j] = (1+(i == 1))*(1+(j == 1))*moment(4, i+j)
@@ -143,7 +143,7 @@ def observation(lib, p, g, refs, x, y, *, tv=False, gap=.02):
     a, b = left[pos], right[pos]
     obs = SimpleNamespace(idx=pos, bins=bins, counts=np.bincount(bins, minlength=g.size),
                           a=a, b=b, single=single)
-    joint, one = probabilities()
+    joint, one = probabilities(121 if max(a.max(), b.max()) > 45 else 46)
     if single:
         obs.matrix = one[:, :, a, b]
         obs.loglr = obs.matrix[x[pos], y[pos], np.arange(n)].clip(-3, 3)

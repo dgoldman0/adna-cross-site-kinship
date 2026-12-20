@@ -48,22 +48,22 @@ def inputs(snp, workers):
     return p, samples, regions, sources
 
 
-def local_data(p):
+def archive_data(p, member, pair, size):
     roster = read(ROSTER)
     with np.load(ROOT/"work/pacific.npz", allow_pickle=False) as f:
         rows, indices = primary_rows(roster, f["genetic_id"].astype(str))
         packed = f["packed_mat"]
-    local = {r["genetic_id"]: i for r, i in zip(rows, indices, strict=True) if "Saipan" in r["locality"]}
+    local = {r["genetic_id"]: i for r, i in zip(rows, indices, strict=True) if member(r)}
     meta = {k: roster[i] for k, i in local.items()}
-    if len(meta) != 45 or any(r["damage"] != "0" for r in meta.values()):
-        raise ValueError("Saipan panel changed")
+    if len(meta) != size or not set(pair) <= set(meta) or any(r["damage"] != "0" for r in meta.values()):
+        raise ValueError("Local panel changed")
     lut = ((np.arange(256)[:, None] >> np.array([6, 4, 2, 0])) & 3).astype(np.uint8)
     data = {}
     for k, i in local.items():
         x = lut[packed[i]].ravel()[p.archive_index]
         if (x == 1).any():
             raise ValueError("Expected one allele per position")
-        if k in PAIR and not np.array_equal(x, (p.left, p.right)[PAIR.index(k)]):
+        if k in pair and not np.array_equal(x, (p.left, p.right)[pair.index(k)]):
             raise ValueError("Order of public panel changed")
         data[k] = np.where(x == 3, 2, x//2).astype(np.uint8)
     # Union over the full panel so even a path through a different site is excluded.
@@ -83,8 +83,15 @@ def local_data(p):
         ids = {meta[a]["master_id"], meta[b]["master_id"]}
         tag, = [x.split(":")[0] for x in meta[a]["aadr_family_rel"].split(",")
                 if set(x.split(":")[1:]) == ids]
-        labels[a, b] = {"1.0d mother-son": "parent", "1.0d brothers": "siblings",
-                        "1.0d siblings": "siblings", "2.5d": "degree2or3"}[tag]
+        labels[a, b] = tag
+    return meta, data, family, labels
+
+
+def local_data(p):
+    meta, data, family, raw = archive_data(p, lambda r: "Saipan" in r["locality"], PAIR, 45)
+    groups = {"1.0d mother-son": "parent", "1.0d brothers": "siblings",
+              "1.0d siblings": "siblings", "2.5d": "degree2or3"}
+    labels = {k: groups[tag] for k, tag in raw.items()}
     if Counter(labels.values()) != dict(parent=3, siblings=3, degree2or3=13):
         raise ValueError("Changed family annotations")
     if any(set(k) & set(PAIR) for k in labels):
@@ -131,11 +138,12 @@ def comparisons(lib, p, g, data, family, others, labels, refs, freq, workers):
             np.stack([r[2] for r in background]), controls)
 
 
-def reconstruct(lib, p, g, samples, data, refs, alternate, regions):
+def reconstruct(lib, p, g, samples, data, refs, alternate, regions, *,
+                pair=PAIR, original=None, extra_refs=None):
     x, y = samples
     main = observation(lib, p, g, refs, x, y)
     tv = observation(lib, p, g, refs, x, y, tv=True)
-    single = observation(lib, p, g, refs, *(data[v] for v in PAIR))
+    single = observation(lib, p, g, refs, *(data[v] for v in pair))
     runs = dict(reads=(main, 10), tv=(tv, 10), single=(single, 10), cost8=(main, 8),
                 cost12=(main, 12), sparse=(observation(lib, p, g, refs, x, y, gap=.04), 10),
                 all_refs=(observation(lib, p, g, alternate, x, y), 10))
@@ -144,7 +152,10 @@ def reconstruct(lib, p, g, samples, data, refs, alternate, regions):
     high = x.high & y.high
     strict = opposite & x.unanimous & y.unanimous
     paths, summary, stretches = {}, [], []
-    original = read(BASE/"intervals.tsv")
+    for name, freqs in (extra_refs or {}).items():
+        runs[name] = observation(lib, p, g, freqs, x, y), 10
+    if original is None:
+        original = read(BASE/"intervals.tsv")
     for arm, (obs, cost) in runs.items():
         path, result = infer(lib, g, obs.score, cost)
         paths[arm] = path
@@ -169,6 +180,8 @@ def reconstruct(lib, p, g, samples, data, refs, alternate, regions):
                                   high=high[sites].sum(), strict=strict[sites].sum(),
                                   tv_opposite=(opposite[sites] & p.tv[sites]).sum(),
                                   **{"with_"+s: float(w[u:v].sum()/2) for s, w in paths.items()}))
+    if pair != PAIR:
+        return summary, stretches, (main, tv, single)
     for metric, arr in (("called", both), ("opposite", opposite), ("strict", strict)):
         prior, = [r for r in read(BASE/"coverage.tsv") if r["region"] == "six" and r["markers"] == "all"]
         if arr[regions["six"]].sum() != int(prior[metric]):

@@ -15,6 +15,7 @@ from verify_stability import verify_stability
 from verify_background import verify_background
 from verify_saipan import verify_saipan
 from verify_pedigree import verify_pedigree
+from verify_marianas import verify_marianas
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "outputs"
@@ -637,6 +638,7 @@ def main():
     verify_background(get)
     verify_saipan(get)
     verify_pedigree(get)
+    verify_marianas(get)
     ET.parse(OUTPUT)
     assert OUTPUT.read_text(encoding="utf-8") == draw()
     print("Public inputs, rotations, consensus, controls, replay record and figure verified.")

@@ -22,18 +22,22 @@ def profile(counts, minor_first):
 
 
 def footprints(p, forward, core):
+    spans = {"core": core, **{f"chr{r[0]}": r for r in forward["pooled"]}}
+    return target_sites(p, forward, spans, {"six": set(), "other_five": {"chr2"}})
+
+
+def target_sites(p, forward, spans, aggregates):
     ticks = np.rint(p.cm*100).astype(int)
 
     def sites(c, lo, hi):
         return (p.chrom == c) & (lo <= ticks) & (ticks <= hi)
 
     excluded = np.zeros(len(ticks), bool)
-    for spans in forward.values():
-        for interval in spans:
+    for chosen in forward.values():
+        for interval in chosen:
             excluded |= sites(*interval)
     records, inside, controls = [], {}, {}
-    for c, lo, hi in [core, *forward["pooled"]]:
-        name = "core" if (c, lo, hi) == core else f"chr{c}"
+    for name, (c, lo, hi) in spans.items():
         idx = np.flatnonzero(sites(c, lo, hi))
         if not len(idx):
             raise ValueError("Empty target interval")
@@ -43,7 +47,7 @@ def footprints(p, forward, core):
         records.append(dict(region=name, chrom=c, start_cm=lo/100, end_cm=hi/100,
                             length_cm=(hi-lo)/100, first_bp=int(p.bp[idx[0]]),
                             last_bp=int(p.bp[idx[-1]]), targets=len(idx), controls=len(ctrl)))
-    for name, skip in (("six", set()), ("other_five", {"chr2"})):
+    for name, skip in aggregates.items():
         use = [k for k in inside if k.startswith("chr") and k not in skip]
         inside[name] = np.concatenate([inside[k] for k in use])
         controls[name] = np.concatenate([controls[k] for k in use])

@@ -56,15 +56,15 @@ def check_inputs(get, data):
     return known
 
 
-def check_scans(get, data):
+def check_maps(data, arms, spans, recurrent=True):
     maps = {int(r["chrom"]): r for r in data("maps")}
     assert list(maps) == list(range(1, 23))
     for r in maps.values():
         assert 2*(float(r["end"])-float(r["start"])) == int(r["bins"])
     scans = {r["arm"]: r for r in data("scans")}
-    assert tuple(scans) == ARMS
+    assert tuple(scans) == arms
     intervals = data("segments")
-    masks = {key: set() for key in ARMS}
+    masks = {key: set() for key in arms}
 
     def region(r):
         return {(int(r["chrom"]), j) for j in range(round(2*float(r["start"])), round(2*float(r["end"])))}
@@ -80,20 +80,29 @@ def check_scans(get, data):
         key = r["arm"]
         assert not (region(r) & masks[key])
         masks[key].update(region(r))
-        for core, field in ((True, "recurrent_cm"), (False, "original_cm")):
-            old = [t for t in get("saipan/intervals") if t["chrom"] == r["chrom"]
+        overlaps = [(False, "original_cm")]
+        if recurrent:
+            overlaps.append((True, "recurrent_cm"))
+        for core, field in overlaps:
+            old = [t for t in spans if t["chrom"] == r["chrom"]
                    and (t["region"] == "core") == core]
             length = sum(max(0., min(end, float(t["end_cm"]))-max(start, float(t["start_cm"]))) for t in old)
             assert abs(float(r[field])-length) < 1e-6
     for r in intervals:
-        for k in ARMS:
+        for k in arms:
             assert float(r["with_"+k]) == len(region(r) & masks[k])/2
     for key, row in scans.items():
         lengths = [float(s["cm"]) for s in intervals if s["arm"] == key]
         large = [v for v in lengths if v >= 12]
         assert len(lengths) == int(row["segments"])
-        assert [float(row[k]) for k in FIELDS] == [sum(lengths), sum(large), len(large), max(lengths)]
+        assert [float(row[k]) for k in FIELDS] == [sum(lengths), sum(large), len(large), max(lengths, default=0)]
         assert len(masks[key] & masks["reads"])/2 == float(row["shared_primary"])
+    return scans
+
+
+def check_scans(get, data):
+    scans = check_maps(data, ARMS, get("saipan/intervals"))
+    intervals = data("segments")
     main = [r for r in intervals if r["arm"] == "reads"]
     assert len(main) == 34 and len({r["chrom"] for r in main}) == 18
     assert [sum(int(r[k]) for r in main) for k in ("called", "opposite", "high", "strict")] == [
@@ -121,7 +130,7 @@ def complete(rows, keys, wanted):
     assert set(actual) == wanted and len(actual) == len(wanted)
 
 
-def check_models(data, scans, known):
+def check_simulations(data, scans, known, wanted):
     expected = pedigree_models()
     for i, r in enumerate(data("transmission")):
         assert int(r["seed"]) == 2459124692+i and int(r["replicates"]) == 8192
@@ -130,7 +139,7 @@ def check_models(data, scans, known):
             assert float(r["expected_"+k]) == value
             assert abs(float(r["observed_"+k])-value) <= 6*float(r["se_"+k])+1e-7
     assert [r["model"] for r in data("transmission")] == list(expected)
-    for name in ("transmission", "banks", "matched", "two_simulated"):
+    for name in ("transmission", "banks", "matched"):
         assert all(re.fullmatch("[0-9a-f]{64}", r["sha256"]) for r in data(name))
     banks = ("reads", "lower_error", "tv", "single")
     complete(data("banks"), ("bank", "copies"), {(b, str(i)) for b in banks for i in range(3)})
@@ -149,10 +158,6 @@ def check_models(data, scans, known):
         for k in FIELDS:
             assert float(r[k]) == float(row[k])
             assert 0 <= float(r[k+"_05"]) <= float(r[k+"_50"]) <= float(r[k+"_95"])
-    ok = {r["model"] for r in fits if r["arm"] == "reads" and r["compatible"] == "1"}
-    assert ok == {"direct_3", "half_3", "full_3", "double_4_4", "double_4_5"}
-    assert all(r["compatible"] == "0" for r in fits if r["model"] == "background")
-    assert all(r["compatible"] == "1" for r in fits if r["model"] in ok)
     complete(data("confusion"), ("generated", "tested"), {(a, b) for a in expected for b in expected})
     for r in data("confusion"):
         assert r["held_out"] == "512" and 0 <= int(r["compatible"]) <= 512
@@ -163,8 +168,6 @@ def check_models(data, scans, known):
         assert 0 <= float(r["tail"]) <= 1 and int(r["compatible"]) == (float(r["tail"]) >= .05)
     old = {(r["id1"], r["id2"], r["model"]): r for r in data("controls")}
     groups = {(r["id1"], r["id2"]): r for r in data("local")}
-    wanted = {"parent": {"direct_1"}, "siblings": {"full_1"},
-              "degree2or3": {m for m in expected if not m.startswith("double_") and m[-1] in "23"}}
     complete(data("matched"), ("id1", "id2", "model"),
              {(*q, m) for q in known for m in wanted[groups[q]["group"]]})
     for r in data("matched"):
@@ -174,6 +177,19 @@ def check_models(data, scans, known):
         assert float(r["p05"]) <= float(r["median"]) <= float(r["p95"])
     recovered = {q for q in known if any((r["id1"], r["id2"]) == q and r["compatible"] == "1"
                                          for r in data("matched"))}
+    return fits, groups, recovered
+
+
+def check_models(data, scans, known):
+    expected = pedigree_models()
+    wanted = {"parent": {"direct_1"}, "siblings": {"full_1"},
+              "degree2or3": {m for m in expected if not m.startswith("double_") and m[-1] in "23"}}
+    fits, groups, recovered = check_simulations(data, scans, known, wanted)
+    assert all(re.fullmatch("[0-9a-f]{64}", r["sha256"]) for r in data("two_simulated"))
+    ok = {r["model"] for r in fits if r["arm"] == "reads" and r["compatible"] == "1"}
+    assert ok == {"direct_3", "half_3", "full_3", "double_4_4", "double_4_5"}
+    assert all(r["compatible"] == "0" for r in fits if r["model"] == "background")
+    assert all(r["compatible"] == "1" for r in fits if r["model"] in ok)
     assert Counter(groups[q]["group"] for q in recovered) == dict(parent=1, siblings=3, degree2or3=11)
     results = {(r["generated"], r["tested"]): int(r["compatible"]) for r in data("confusion")}
     assert results["full_3", "double_4_4"] == 477 and results["double_4_4", "full_3"] == 490

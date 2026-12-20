@@ -12,7 +12,7 @@ EXPECTED = dict(parent=["direct_1"], siblings=["full_1"],
                 degree2or3=[f"{kind}_{d}" for kind in ("direct", "full", "half") for d in (2, 3)])
 
 
-def matched_controls(pool, lib, g, controls, background, proxy, tables, scoring):
+def matched_controls(pool, lib, g, controls, background, proxy, tables, scoring, expected=EXPECTED):
     features, vector, distances, tail = scoring
     prior = {(r["id1"], r["id2"], r["model"]): r for r in tables["controls"]}
     n = RUNS//2
@@ -22,7 +22,7 @@ def matched_controls(pool, lib, g, controls, background, proxy, tables, scoring)
         banks = np.stack([profiles(obs, h, 0., SEED+9+h) for h in range(3)])[None]
         results = []
         for idx, model in enumerate(models()):
-            if model[0] not in EXPECTED[control["group"]]:
+            if model[0] not in expected[control["group"]]:
                 continue
             values, _ = simulate(lib, g, banks, background, proxy, model, SEED+100+idx, single_only=True)
             sims = values[:, 0]*[.5, .5, 1., .5]

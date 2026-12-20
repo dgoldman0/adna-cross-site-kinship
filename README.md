@@ -19,7 +19,9 @@ The [automatic marker stability workflow](03_adaptive_kinship/METHOD.md#automati
 
 The [segment background experiment](03_adaptive_kinship/BACKGROUND.md) measures how often similar sharing occurs among other families. The wider search found stable segments in 20 of 35 pairs of known Pacific relatives missed by the combined regional screen. Four of the 20 had enough comparable pairs to resolve a top 5% rank.
 
-Read checks gave different results for two Pacific pairs. The [Epi Island pair](03_adaptive_kinship/EPI_READS.md) had conflicting genotypes throughout their selected stretches. For the [Anaguan pair from Saipan](03_adaptive_kinship/SAIPAN.md), the reads support several stretches of shared inheritance. A [genome-wide comparison of 31 inheritance models](03_adaptive_kinship/PEDIGREE.md) places the sharing in the first-cousin range while leaving several family histories possible. Their burials were at the same site and neither has a direct date.
+Three Pacific pairs received detailed read checks. The [Epi Island pair](03_adaptive_kinship/EPI_READS.md) had conflicting genotypes throughout their selected stretches. For the [Anaguan pair from Saipan](03_adaptive_kinship/SAIPAN.md), the reads support several stretches of shared inheritance. A [genome-wide comparison of 31 inheritance models](03_adaptive_kinship/PEDIGREE.md) places the sharing in the first-cousin range while leaving several family histories possible. Their burials were at the same site and neither has a direct date.
+
+A [Guam–Saipan comparison](03_adaptive_kinship/MARIANAS.md) that missed the adaptive screen ranked first for total sharing in a separate scan of all 3,375 inter-island pairs. The exploratory read analysis supports a possible family connection across 212 km. One sample fell short of the original coverage requirement for checking identity.
 
 ## Data Policy & Reproducibility
 

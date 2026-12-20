@@ -51,10 +51,10 @@ def masks(p, use, api, sampler):
         yield i, selected, counts
 
 
-def omitted(p, pairs, draws, pilot):
-    expected = {(r["study"], 0): r for r in pairs if focal(r)}
+def omitted(p, pairs, draws, pilot, matches=focal):
+    expected = {(r["study"], 0): r for r in pairs if matches(r)}
     expected.update({(r["study"], int(r["draw"])): r for r in draws
-                     if focal(r) and r["arm"] == "priority"})
+                     if matches(r) and r["arm"] == "priority"})
     original = np.zeros_like(p.retained)
     ever = np.zeros_like(p.retained)
     records = []
