@@ -1,7 +1,12 @@
-"""Offline Study 6 design checks only. No genotype, software or benchmark access."""
+"""Check the Study 6 design and compact calibration records without genotype access."""
 
 import csv
+from datetime import datetime, timedelta
+import hashlib
+import io
+import math
 from pathlib import Path
+import re
 
 HERE = Path(__file__).resolve().parent
 TEMPLATES = {
@@ -63,11 +68,75 @@ def table(relative, header):
         return rows
 
 
+def roster_digest(rows, size):
+    def key(i):
+        person = rows[i]["master_id"]
+        return hashlib.sha256(("study6-scale-v1|" + person).encode()).digest(), person
+    selected = sorted(sorted(range(len(rows)), key=key)[:size])
+    out = io.StringIO()
+    writer = csv.DictWriter(out, fieldnames=["master_id", "genetic_id", "role", "damage"],
+                            delimiter="\t", lineterminator="\n", extrasaction="ignore")
+    writer.writeheader()
+    writer.writerows(rows[i] for i in selected)
+    return hashlib.sha256(out.getvalue().encode()).hexdigest()
+
+
+def calibration(inputs):
+    for name, expected in (
+        ("calibration_panels.tsv", "1d3f05a8027383be521ca3b2eb0d8d0e96f5a99c2802d5bb66b38b434c880641"),
+        ("calibration_times.tsv", "b1c580f09c6f8bde8e71a5e04547debcceae97195a7967cfc4adfc939b20575c"),
+    ):
+        if hashlib.sha256((HERE/"outputs"/name).read_bytes()).hexdigest() != expected:
+            raise ValueError(f"Artifact differs from the audited compute-host copy: {name}")
+    with (HERE/"../05_americas/continent/outputs/people.tsv").open() as f:
+        rows = list(csv.DictReader(f, delimiter="\t"))
+    archives = table("../05_americas/continent/outputs/panels.tsv",
+                     "panel input_id size_bytes sha256")
+    if (len(rows) != 1223 or roster_digest(rows, 1223) != inputs[7][3] or
+            [(x[0], x[2], x[3]) for x in inputs[7:9]] != [x[1:] for x in archives[:2]]):
+        raise ValueError("Study 5 parent cohort has changed")
+    header = ("people repeated_positions masked_hets roster_sha256 packed_sha256 markers "
+              "transversions calls_sha256 bim_sha256 fam_sha256 possible read_pairs ordinary "
+              "wide follow read_referrals sweep joint read_sha256 sweep_sha256")
+    panels = table("outputs/calibration_panels.tsv", header)
+    if [r[0] for r in panels] != ["128", "256"]:
+        raise ValueError("Unexpected pilot sizes")
+    for rec in panels:
+        r = dict(zip(header.split(), rec))
+        n = int(r["people"])
+        if r["roster_sha256"] != roster_digest(rows, n):
+            raise ValueError("Pilot roster differs from registered hash order")
+        if any(not re.fullmatch("[0-9a-f]{64}", v) for k, v in r.items() if k.endswith("sha256")):
+            raise ValueError("Malformed digest")
+        if not (0 < int(r["transversions"]) <= int(r["markers"]) and
+                0 <= int(r["ordinary"]) <= int(r["wide"]) <= int(r["sweep"]) <=
+                int(r["read_pairs"]) == int(r["possible"]) == n*(n-1)//2 and
+                0 <= int(r["follow"]) <= min(int(r["read_referrals"]), int(r["sweep"])) and
+                int(r["read_referrals"]) <= int(r["possible"]) and
+                0 <= int(r["joint"]) <= int(r["sweep"])):
+            raise ValueError("Invalid pilot accounting")
+    times = table("outputs/calibration_times.tsv",
+                  "people stage utc exit_code wall_s cpu_s peak_group_bytes largest_process_kib")
+    stages = "prepare convert roundtrip read ordinary wide sweep native follow".split()
+    if sorted(row[:2] for row in times) != sorted((p[0], s) for p in panels for s in stages):
+        raise ValueError("Missing or repeated stage")
+    end = None
+    for _, _, utc, status, wall, cpu, peak, rss in sorted(times, key=lambda r: r[2]):
+        start = datetime.fromisoformat(utc)
+        if (status != "0" or not 0 < float(wall) <= 1140 or
+                not math.isfinite(float(cpu)) or float(cpu) <= 0 or
+                not 0 < int(peak) <= 32*1024**3 or int(rss) <= 0):
+            raise ValueError("Invalid timing or resource limit")
+        if end and start < end - timedelta(seconds=1):
+            raise ValueError("Overlapping stages")
+        end = start + timedelta(seconds=float(wall))
+
+
 def main():
     header = "input_id public_source_accession size_bytes sha256"
-    expected = table("../05_americas/continent/outputs/inputs.tsv", header)[:4]
+    expected = table("../05_americas/continent/outputs/inputs.tsv", header)[:7]
     inputs = table("outputs/inputs.tsv", header)
-    if len(expected) != 4 or inputs[:4] != expected:
+    if len(expected) != 7 or inputs[:7] != expected or len(inputs) != 11:
         raise ValueError("Expected public archive records differ from Study 5")
 
     conditions = table(
@@ -133,7 +202,8 @@ def main():
     for name, fields in TEMPLATES.items():
         if table(f"templates/{name}.tsv", fields):
             raise ValueError(f"Keep observations outside the {name} template")
-    print("Study 6 plan only. No source data, results or agent behavior verified.")
+    calibration(inputs)
+    print("Verified the study plan, pilot rosters, pair counts and timing records.")
 
 
 if __name__ == "__main__":
