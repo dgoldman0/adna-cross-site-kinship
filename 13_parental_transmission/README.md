@@ -160,5 +160,47 @@ comparisons within a fixed budget and confirm them independently.
 This single historical family cannot establish how often that would work
 against modern genomes or in populations with extensive shared ancestry.
 
+## Reviewing a family found during network expansion
+
+The Västerhus comparison asked whether the known relative ranked higher
+inside previously identified intervals. A different question arises when
+several modern pairs share a stretch of DNA. Can the alleles transmitted
+to a child help identify which people warrant comparison there? The
+following procedure combines the parental checks above with the
+[modern pair register](../12_modern_network/README.md#starting-anywhere-in-the-historical-network).
+Its value for finding new relatives remains to be tested.
+
+1. **Establish the family roles.** Use reviewed parent–child relationships.
+   Infer each transmission from the child and the sampled parent, recording
+   uncertainty and conflicts. A sibling can add positions and sometimes
+   identify both alleles of the absent parent. Keep each prediction attached
+   to its source family.
+2. **Search both parental contributions.** Search the eligible historical
+   and modern samples genome-wide and in predefined intervals. Keep earlier
+   nominations separate from comparisons found without their coordinates.
+   Retain qualified genome-wide leads even when the segment test is
+   inconclusive. Report reproducible segments separately.
+3. **Review all pairs covering a candidate interval.** Fix its physical
+   and genetic bounds. Include adjacent windows that span the interval
+   and pairs with no prior match to the family. Count people, pairs and
+   locations separately. Record which people the individual screen also
+   found and how many comparisons depend on one shared participant.
+4. **Test whether one copy fits throughout.** A person can carry the
+   matching allele on different chromosomes at successive sites. Follow
+   one copy per person across the full interval, checking additional
+   markers where available. Count informative sites and contradictions
+   for each parental origin and check transversions separately. Compare
+   the partners directly after leaving out their shared contact.
+5. **Measure the gain.** Repeat the selection procedure in comparison
+   groups matched for population background, assay, coverage and number
+   of partners. On withheld families, compare the individual search with
+   the additional pair review at the same review budget. Count independently
+   supported discoveries, errors and unresolved comparisons by family and
+   interval.
+
+Record the resulting groups as leads for review. Only direct evidence
+meeting the study's existing criteria can support a new network link.
+An inferred parent supplies no additional sampled person or route.
+
 [Study design](DESIGN.md) · [Depth supplement](DEPTH.md) ·
 [Reproduction and input guide](REPRODUCE.md) · [Review budgets](outputs/budget.tsv)
