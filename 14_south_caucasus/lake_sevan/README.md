@@ -1,12 +1,14 @@
 # Families around Lake Sevan
 
-A woman buried in Tomb 4 at Noratus had a son buried at Lchashen. The man who shared her tomb was also related to her son. [Lazaridis and colleagues](https://doi.org/10.1126/science.abm4247) identified both relationships. **Our comparison of all three people favors a connection through the son's father.** The evidence leaves the man's exact relationship to the son open.
+A woman buried in Tomb 4 at Noratus had a son buried at Lchashen. The man who shared her tomb was also related to her son. [Lazaridis and colleagues](https://doi.org/10.1126/science.abm4247) identified both relationships. **Our comparison of all three people favors a connection through the son's father.** The [follow-up using the original sequence reads](tomb4/README.md) supports second-degree kinship. A paternal uncle and a paternal half-brother both fit the evidence.
 
 Across five sites around Lake Sevan in present-day Armenia, the regional screen recovered all seven published pairs in the sample. It also identified one further comparison in Tomb 1 at Noratus. The dates assigned to one of those two men differ substantially between sources.
 
 ![Six groups of relatives around Lake Sevan. Two links connect the Lchashen son with the occupants of Tomb 4. A dashed line marks the additional Tomb 1 lead.](figures/families.svg)
 
 ## How the two people in Tomb 4 connect
+
+This section describes the first assessment, which used a single observed allele per person at each position. The [read comparison](tomb4/README.md#what-the-mother-tells-us) uses observations from both chromosome copies.
 
 The [Southern Arc supplement](https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/ChalcolithicBronzeAge_Supplement%20.zip), pages 77–80 and Data S1 rows 68, 86 and 87, identifies the mother as I18483, her son as I18276 and the other man as I19326. It places the men in the second- or third-degree range. We used those two known connections to ask whether the mother and the man also shared recent ancestry.
 
@@ -53,4 +55,4 @@ Four published pairs span different site names, including a second mother and so
 
 The [standalone panel](outputs/panel.jsonl) contains 52 people and 146 measured intervals for the seven published pairs. Use the matching [family and date records](outputs/evidence.jsonl) with it. The [map offsets](outputs/map.tsv) convert the original genetic positions to nonnegative panel coordinates. The network uses a separate interval scanner from the adaptive screen. For example, the network's transversion-only scan found no qualifying interval for the Nerkin Getashen mother–son comparison, while the adaptive screen recovered that pair with a reproducible window.
 
-The [reproduction guide](REPRODUCE.md) covers source selection, the measurements and the offline checks. The [full pair ledger](outputs/pairs.tsv) retains the comparisons that did not pass. The study ends with the public genotype analysis. The other regional investigations remain proposals.
+The [reproduction guide](REPRODUCE.md) covers source selection, the measurements and the offline checks. The [full pair ledger](outputs/pairs.tsv) retains the comparisons that did not pass. The [Tomb 4 pedigree study](tomb4/README.md) keeps its read measurements separate from the original network. The other regional investigations remain proposals.
