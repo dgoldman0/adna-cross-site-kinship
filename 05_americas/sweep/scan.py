@@ -37,12 +37,12 @@ def majority_starts(baseline, draws, arm, expected):
     return encode((c, x, y) for c, x, y, n in counts if n >= MAJORITY)
 
 
-def run(name, snp, workers, pilot):
+def run(name, snp, workers, pilot, *, work=WORK):
     start = time.monotonic()
     print("Preparing", name, flush=True)
-    path = WORK / name
+    path = work / name
     path.mkdir(exist_ok=True)
-    p = load_panel(WORK / (name + ".tsv"), WORK / (name + ".npz"), snp)
+    p = load_panel(work / (name + ".tsv"), work / (name + ".npz"), snp)
     sums = moments(p, path / (p.fingerprint() + ".moments.npz"))
     result = cross_fit(sums)
     apply_quality(result, p.rows)
@@ -59,7 +59,7 @@ def run(name, snp, workers, pilot):
         sample, route, _ = plan(p, data)
         # Keep the normal reference sample. Add every other pair to measurement only.
         records = measure(name, p, result, data, (sample, route, ~(sample | route)),
-                          pilot, workers, WORK / "blocks")
+                          pilot, workers, work / "blocks")
         if list(records) != list(range(n)):
             raise ValueError("Missing or repeated direct comparison")
         write(path / "measures.tsv", list(records.values()))

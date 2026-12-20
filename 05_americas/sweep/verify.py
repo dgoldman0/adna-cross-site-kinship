@@ -33,8 +33,8 @@ def digest(path):
     return h.hexdigest()
 
 
-def indexed(table, *fields):
-    rows = read(table)
+def indexed(table, *fields, out=OUT):
+    rows = read(table, out)
     mapping = {tuple(r[k] for k in fields): r for r in rows}
     check(len(rows) == len(mapping), f"Repeated key in {table}")
     return mapping
@@ -75,23 +75,24 @@ def inputs(folder):
     return people, {k: r["labels"] for k, r in controls.items()}
 
 
-def coverage(people, controls, evidence, families, folder):
-    matrix = indexed("status", "panel", "a")
-    setup = indexed("setup", "panel")
-    check(list(setup) == [(p,) for p in PANELS], "Missing panel")
-    checks = indexed("validation", "panel", "held", "markers")
-    check(set(checks) == {(p, str(i), m) for p in PANELS for i in range(3) for m in ("all", "tv")},
+def coverage(people, controls, evidence, families, folder, *, out=OUT, sizes=SIZES,
+             work=ROOT / "work", retain=()):
+    matrix = indexed("status", "panel", "a", out=out)
+    setup = indexed("setup", "panel", out=out)
+    check(list(setup) == [(p,) for p in sizes], "Missing panel")
+    checks = indexed("validation", "panel", "held", "markers", out=out)
+    check(set(checks) == {(p, str(i), m) for p in sizes for i in range(3) for m in ("all", "tv")},
           "Rotation coverage")
-    panel_files = read("panels")
-    check(len(panel_files) == 3 * len(PANELS), "Panel input files")
+    panel_files = read("panels", out)
+    check(len(panel_files) == 3 * len(sizes), "Panel input files")
     if folder:
         for r in panel_files:
             name = r["input_id"]
-            path = (folder if name.endswith(".snp") else ROOT / "work") / name
+            path = (folder if name.endswith(".snp") else work) / name
             check(digest(path) == r["sha256"], name)
     expected_families = set()
     used = set()
-    for panel, size in SIZES.items():
+    for panel, size in sizes.items():
         ids = [m for m, p in people.items() if panel in p["panels"].split(",")]
         row = setup[panel,]
         scored = int(row["scored"])
@@ -101,7 +102,7 @@ def coverage(people, controls, evidence, families, folder):
             expected_families.update((panel, m) for m in ids)
             check(len({families[panel, m] for m in ids}) == int(row["inferred_families"]), panel)
             if folder:
-                check(digest(ROOT / "work" / panel / "measures.tsv") == row["sha256"], panel)
+                check(digest(work / panel / "measures.tsv") == row["sha256"], panel)
         count = 0
         for i, a in enumerate(ids[:-1]):
             codes = matrix.pop((panel, a))["later"]
@@ -112,7 +113,7 @@ def coverage(people, controls, evidence, families, folder):
                 check((code in "ld" if damage else code != "d") and
                       (code in SCORED or code in STATUS.values()), k)
                 count += code in SCORED
-                if record == "none" and code != "t" and k not in evidence:
+                if record == "none" and code != "t" and k not in evidence and key(a, b) not in retain:
                     continue
                 r = evidence[k]
                 used.add(k)
@@ -128,16 +129,16 @@ def coverage(people, controls, evidence, families, folder):
                           (code in "wt") == (z >= 1.5 and tv >= .5), k)
                 else:
                     check(STATUS[r["reason"]] == code and r["votes"] == "NA" and
-                          r["joint"] == "0" and record != "none", k)
+                          r["joint"] == "0" and (record != "none" or key(a, b) in retain), k)
         check(count == scored == int(row["measured"]) and int(row["sampled"]) == min(count, 50000),
               f"Pair coverage {panel}")
     check(not matrix and used == set(evidence) and expected_families == set(families), "Extra rows")
 
 
-def intervals_and_ranks(evidence, families):
-    profiles = indexed("profiles", "panel", "a", "b")
-    references = indexed("references", "panel", "a", "b")
-    starts = indexed("starts", "panel", "a", "b")
+def intervals_and_ranks(evidence, families, *, out=OUT):
+    profiles = indexed("profiles", "panel", "a", "b", out=out)
+    references = indexed("references", "panel", "a", "b", out=out)
+    starts = indexed("starts", "panel", "a", "b", out=out)
     for k, row in evidence.items():
         panel, a, b = k
         joint, identity = row["joint"] == "1", row["original"] == "check_identity"

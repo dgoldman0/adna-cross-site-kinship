@@ -24,8 +24,8 @@ def collapse(text):
     return encode(runs)
 
 
-def analyze(name, people, controls, compiled, tables):
-    root = WORK / name
+def analyze(name, people, controls, compiled, tables, *, work=WORK, retain=()):
+    root = work / name
     with np.load(root / "measurements.npz", allow_pickle=False) as data:
         d = {k: data[k] for k in data.files}
     ids = d["names"].tolist()
@@ -86,7 +86,7 @@ def analyze(name, people, controls, compiled, tables):
                                overlap=int(overlap), tv=int(tv))
             if reason != "scored":
                 codes.append(STATUS[reason])
-                if family == "none":
+                if family == "none" and key(a, b) not in retain:
                     continue
                 values = dict(trigger=0, wider=0, original="NA", ratio="NA", z="NA", z_tv="NA",
                               total_cm="NA", longest_cm="NA", joint=0, intervals="NA", votes="NA",
@@ -100,7 +100,8 @@ def analyze(name, people, controls, compiled, tables):
                 r = records[idx]
                 trigger, wider = int(d["trigger"][idx]), int(d["route"][idx])
                 codes.append("t" if trigger else "w" if wider else "s")
-                if not (family != "none" or trigger or int(r["joint"]) or r["original"] == "check_identity"):
+                if not (family != "none" or trigger or int(r["joint"]) or
+                        r["original"] == "check_identity" or key(a, b) in retain):
                     continue
                 extra = additions.get(idx, {})
                 if extra:
@@ -125,22 +126,26 @@ def analyze(name, people, controls, compiled, tables):
     print(name, n, "measured,", len(additions), "joint", flush=True)
 
 
-def main(out, panels):
+def export(out, panels, *, source=OUT, work=WORK, retain=()):
     out.mkdir(exist_ok=True, parents=True)
-    people = {r["master_id"]: r for r in read(OUT / "people.tsv")}
-    controls = {(r["a"], r["b"]): r["labels"] for r in read(OUT / "controls.tsv")}
+    people = {r["master_id"]: r for r in read(source / "people.tsv")}
+    controls = {(r["a"], r["b"]): r["labels"] for r in read(source / "controls.tsv")}
     compiled = compile_peers()
     tables = {k: [] for k in ("setup", "panels", "validation", "families", "status", "evidence",
                               "profiles", "references", "starts")}
     for name in panels:
-        analyze(name, people, controls, compiled, tables)
+        analyze(name, people, controls, compiled, tables, work=work, retain=retain)
     for name, rows in tables.items():
         if rows:
             write(out / (name + ".tsv"), rows)
-    if tuple(panels) == PANELS:
+    if out.resolve() != source.resolve():
         for name in ("people", "controls"):
-            if out.resolve() != OUT.resolve():
-                (out / (name + ".tsv")).write_bytes((OUT / (name + ".tsv")).read_bytes())
+            (out / (name + ".tsv")).write_bytes((source / (name + ".tsv")).read_bytes())
+
+
+def main(out, panels):
+    export(out, panels)
+    if tuple(panels) == PANELS:
         write(out / "summary.tsv", report(out))
         write(out / "recurrence.tsv", compare(out))
 

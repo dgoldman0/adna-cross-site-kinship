@@ -57,7 +57,7 @@ def inner(z, end):
     return ZipFile(io.BytesIO(z.read(name)))
 
 
-def archive(folder):
+def archive(folder, *, entire=False, select=None):
     with (folder / prepare.IND).open() as stream:
         ids = [s.split()[0] for s in stream]
     with (folder / prepare.ANNO).open(encoding="utf-8") as stream:
@@ -69,14 +69,20 @@ def archive(folder):
         area = p["country"]
         if area == "USA" and "California" in p["locality"]:
             area = "California"
-        if area not in ("California", "Mexico", "Argentina", "Peru", "Bolivia", "Colombia"):
+        if not entire and area not in ("California", "Mexico", "Argentina", "Peru", "Bolivia", "Colombia"):
             continue
+        if select is not None:
+            p = select(p, ids, entries)
+            if p is None:
+                continue
         gid, m, i = p["genetic_id"], p["master_id"], int(p["source_row"])
         r = entries[gid]
-        require(ids[i] == gid and r[2] == m and p["location_check"] == "in_bounds", gid)
+        require(ids[i] == gid and r[2] == m and (entire or p["location_check"] == "in_bounds"), gid)
+        dates_ok = p["date_check"] == "ok"
         rows.append(dict(master_id=m, genetic_id=gid, source="AADR", source_row=i, role="PRIMARY",
                          damage=int(p["damage"]), area=area, locality=r[15], lat=r[17], lon=r[18],
-                         year=float(p["mean_year"]), lo=int(p["start_year"]), hi=int(p["end_year"]),
+                         year=float(p["mean_year"]), lo=int(p["start_year"]) if dates_ok else "NA",
+                         hi=int(p["end_year"]) if dates_ok else "NA",
                          basis=p["date_basis"], full_date=r[12], method=r[9], panel=p["panel"],
                          skeletal_code=r[3], sex=r[30], mt=r[38], y=r[34], assay=r[21],
                          snps=int(r[26]), assessment=r[47], warning=r[48] or "..",
@@ -141,16 +147,17 @@ def panels(p):
         yield "santiago"
 
 
-def assemble(folder):
+def assemble(folder, *, out=OUT, work=WORK, roster=panels, expected=803, entire=False, select=None):
     require(__debug__, "Run Python without -O for archive checks")
-    OUT.mkdir(exist_ok=True)
+    out.mkdir(exist_ok=True)
+    work.mkdir(exist_ok=True)
     inputs = manifest(folder)
-    aadr, n = archive(folder)
+    aadr, n = archive(folder, entire=entire, select=select)
     with ZipFile(WORK / "colombia.zip") as z:
         col, links = colombia(z)
         people = sorted(aadr + col, key=lambda r: (r["area"], r["master_id"]))
         ids = {p["master_id"] for p in people}
-        require(len(ids) == len({p["genetic_id"] for p in people}) == len(people) == 803, "Duplicates")
+        require(len(ids) == len({p["genetic_id"] for p in people}) == len(people) == expected, "Duplicates")
         codes = [(p["area"], p["locality"], p["skeletal_code"]) for p in people
                  if p["skeletal_code"] not in ("", "..", "n/a")]
         require(len(codes) == len(set(codes)) and "I11216" not in ids, "Review skeletons")
@@ -159,26 +166,27 @@ def assemble(folder):
         controls = [dict(a=a, b=b, labels="|".join(sorted(v)))
                     for (a, b), v in sorted(links.items()) if a in ids and b in ids]
         # Use the same checked single-allele converter in a separate process and directory.
-        prepare.PACKAGE, prepare.OUT = PACKAGE, OUT
+        prepare.PACKAGE, prepare.OUT = PACKAGE, out
         markers, data, dest = prepare.harmonize(folder / prepare.SNP, z, col, len(col))
     data.update(prepare.stream_aadr(folder / prepare.GENO, n, markers, aadr))
     arrays = [data[p["genetic_id"]] for p in people]
     orientation = prepare.check_panel(people, arrays, dest, "all")
-    write(OUT / "orientation.tsv", [orientation])
+    write(out / "orientation.tsv", [orientation])
     snp_hash, = [r["sha256"] for r in inputs if r["input_id"] == prepare.SNP]
-    write(OUT / "controls.tsv", controls)
-    write(OUT / "inputs.tsv", inputs)
+    write(out / "controls.tsv", controls)
+    write(out / "inputs.tsv", inputs)
     by_panel = defaultdict(list)
     for p in people:
-        p["panels"] = ",".join(panels(p))
-        for name in panels(p):
+        names = list(roster(p))
+        p["panels"] = ",".join(names)
+        for name in names:
             by_panel[name].append(p)
-    write(OUT / "people.tsv", people)
+    write(out / "people.tsv", people)
     for name, part in by_panel.items():
         gids = [r["genetic_id"] for r in part]
-        write(WORK / (name + ".tsv"), [{k: r[k] for k in ("master_id", "genetic_id", "role", "damage")}
+        write(work / (name + ".tsv"), [{k: r[k] for k in ("master_id", "genetic_id", "role", "damage")}
                                       for r in part])
-        np.savez(WORK / (name + ".npz"), genetic_id=gids, packed_mat=np.stack([data[k] for k in gids]),
+        np.savez(work / (name + ".npz"), genetic_id=gids, packed_mat=np.stack([data[k] for k in gids]),
                  snp_sha256=snp_hash)
         print(name, len(part), flush=True)
 
