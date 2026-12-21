@@ -143,3 +143,28 @@ A single base and missing coverage cannot establish or exclude a finer
 lineage. The archive calls and alignment evidence can share the same
 underlying reads. Keep the original assignments and all autosomal
 decisions unchanged.
+
+### Identity amendment before base comparisons
+
+The two submitted files named for I10769 and I10770 carry read group
+IDs for libraries S10270 and S10359. Withhold both from the Y comparison.
+A header search in the [same archive project](https://www.ebi.ac.uk/ena/browser/view/PRJEB37057)
+found the expected sample and library names in files named for I10263
+and I10270. The person column in the [additional accessions](outputs/extra.tsv)
+denotes the hypothesis from each header. Preserve the original filenames
+and archive calls. No cause for these discrepancies is assumed.
+
+Check all five Levantine files against the 68 archived Levantine assays.
+Use records beginning in the first 2.5 million compressed bytes, the
+same read and base filters as above and one unanimous observation per
+unique biallelic autosomal position. Compare only homozygous or
+pseudo-haploid calls. Rank by mismatch proportion with at least 1,000
+comparable positions including 100 transversions. Admit a candidate
+brother only if his sample and library IDs agree throughout the header,
+his archive row ranks first overall and on transversions, and the
+transversion mismatch fraction is at least 0.03 below the runner-up.
+Require the same DNA check for Hazor using library IDs embedded in the
+read groups. Retain every comparison including low coverage rows. This
+tests file correspondence to the archive and cannot establish the chain
+of custody before sequencing. Apply the original coverage and quality
+rules to any admitted Y comparison.
