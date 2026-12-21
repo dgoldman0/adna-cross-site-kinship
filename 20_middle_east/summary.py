@@ -1,7 +1,5 @@
 """Reconstruct the evidence groups and the direction-blind family control."""
 from collections import Counter, defaultdict
-from itertools import combinations
-from statistics import median
 
 from cohort_east import OUT, CHAIN, pair, gap, km, read, write, require
 from plan import FITS, controls
@@ -32,6 +30,7 @@ def classify(r, people, known, prior, burial):
 def strata(name, r, people, known, external):
     k = pair(r)
     x,y = (people[key] for key in k)
+    yield "all"
     if name == "neighbors":
         if k in external:
             yield "external_control"
@@ -41,7 +40,6 @@ def strata(name, r, people, known, external):
             yield "neighbor_contacts"
             yield other["group"]
             return
-    yield "all"
     if k in known:
         yield "recorded"
         e = known[k]

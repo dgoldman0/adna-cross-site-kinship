@@ -1,0 +1,138 @@
+master_id	site	component	size	reached	destinations
+AH1	Tepe-Abdul-Hosein	AH1	1	0	-
+AH2	Tepe-Abdul-Hosein	AH2	1	0	-
+AH4	Tepe-Abdul-Hosein	AH4	1	0	-
+AS_EMT	Abu Saiba	AS_EMT	1	0	-
+BOE001	Bozoodpey-Ghal-e Ben	BOE001	1	0	-
+BOE003	Bozoodpey-Ghal-e Ben	BOE003	1	0	-
+F38	Hasanlu	F38	1	0	-
+I11456	Shahr-i Sokhta	I11456	1	0	-
+I11459	Shahr-i Sokhta	I11459	1	0	-
+I11462	Shahr-i Sokhta	I11462	1	0	-
+I11466	Shahr-i Sokhta	I11466	1	0	-
+I11472	Shahr-i Sokhta	I11472	1	0	-
+I11474	Shahr-i Sokhta	I11474	1	0	-
+I11476	Shahr-i Sokhta	I11476	1	0	-
+I11478	Shahr-i Sokhta	I11478	1	0	-
+I11479	Shahr-i Sokhta	I11479	1	0	-
+I11483	Shahr-i Sokhta	I11483	1	0	-
+I1290	Ganj Dareh	I1290	1	0	-
+I1293	Hotu Cave	I1293	1	0	-
+I1661	Seh Gabi	I1661	1	0	-
+I1662	Seh Gabi	I1662	1	0	-
+I1665	Seh Gabi	I1665	1	0	-
+I1670	Seh Gabi	I1670	1	0	-
+I1671	Seh Gabi	I1671	1	0	-
+I1674	Seh Gabi	I1674	1	0	-
+I1944	Ganj Dareh	I1944	1	0	-
+I1945	Ganj Dareh	I1945	1	0	-
+I1946	Ganj Dareh	I1946	2	1	I1947
+I1947	Ganj Dareh	I1946	2	0	-
+I1949	Ganj Dareh	I1949	1	0	-
+I1954	Ganj Dareh	I1954	1	0	-
+I1955	Ganj Dareh	I1955	1	0	-
+I20691	Zaflah	I20691	7	0	-
+I20692	Zaflah	I20691	7	0	-
+I20693	Zaflah	I20691	7	0	-
+I20694	Zaflah	I20691	7	6	I20691,I20692,I20693,I20695,I20706,I20708
+I20695	Zaflah	I20691	7	0	-
+I20696	Zaflah	I20696	1	0	-
+I20697	Zaflah	I20697	5	0	-
+I20698	Zaflah	I20697	5	0	-
+I20699	Zaflah	I20699	1	0	-
+I20700	Zaflah	I20700	1	0	-
+I20701	Zaflah	I20701	1	0	-
+I20702	Zaflah	I20702	2	0	-
+I20703	Zaflah	I20703	1	0	-
+I20704	Zaflah	I20697	5	4	I20697,I20698,I20705,I20710
+I20705	Zaflah	I20697	5	4	I20697,I20698,I20704,I20710
+I20706	Zaflah	I20691	7	0	-
+I20707	Zaflah	I20707	1	0	-
+I20708	Zaflah	I20691	7	0	-
+I20709	Zaflah	I20709	1	0	-
+I20710	Zaflah	I20697	5	4	I20697,I20698,I20704,I20705
+I20723	Sayiher Di Hadiboh	I20723	2	0	-
+I21107	Wadi Asserho	I21107	1	0	-
+I21108	Zaflah	I20702	2	1	I20702
+I21113	Wadi Asserho	I21113	1	0	-
+I21114	Wadi Asserho	I21114	1	0	-
+I21115	Jaher Di Aberho	I21115	1	0	-
+I21116	Jaher Di Aberho	I21116	1	0	-
+I21117	Sayiher Di Hadiboh	I20723	2	1	I20723
+I21118	Sayiher Di Hadiboh	I21118	1	0	-
+I2323	Hajji Firuz	I2323	3	1	I4351
+I2327	Hajji Firuz	I2327	1	0	-
+I2337	Tepe Hissar	I2337	1	0	-
+I2512	Tepe Hissar	I2512	1	0	-
+I2514	Tepe Hissar	I2514	1	0	-
+I2921	Tepe Hissar	I2921	1	0	-
+I2922	Tepe Hissar	I2922	1	0	-
+I2923	Tepe Hissar	I2923	1	0	-
+I2924	Tepe Hissar	I2924	1	0	-
+I2925	Tepe Hissar	I2925	1	0	-
+I2927	Tepe Hissar	I2927	1	0	-
+I2928	Tepe Hissar	I2928	1	0	-
+I3882	Shanidar	I3882	1	0	-
+I3911	Dinkha Tepe	I3911	1	0	-
+I3912	Dinkha Tepe	I3912	1	0	-
+I3913	Dinkha Tepe	I3913	1	0	-
+I3914	Dinkha Tepe	I3914	1	0	-
+I3915	Dinkha Tepe	I3915	1	0	-
+I4097	Hasanlu	I4097	1	0	-
+I4098	Hasanlu	I4098	1	0	-
+I4099	Hasanlu	I4099	1	0	-
+I4100	Hasanlu	I4100	1	0	-
+I4232	Hasanlu	I4232	1	0	-
+I4233	Hasanlu	I4233	1	0	-
+I4236	Dinkha Tepe	I4236	1	0	-
+I4237	Dinkha Tepe	I4237	1	0	-
+I4238	Dinkha Tepe	I4238	1	0	-
+I4239	Dinkha Tepe	I4239	1	0	-
+I4241	Hajji Firuz	I4241	1	0	-
+I4269	Hasanlu	I4269	1	0	-
+I4272	Dinkha Tepe	I4272	1	0	-
+I4273	Dinkha Tepe	I4273	1	0	-
+I4280	Hasanlu	I4280	1	0	-
+I4338	Hasanlu	I4338	1	0	-
+I4340	Dinkha Tepe	I4340	1	0	-
+I4341	Dinkha Tepe	I4341	1	0	-
+I4349	Hajji Firuz	I2323	3	2	I2323,I4351
+I4351	Hajji Firuz	I2323	3	0	-
+I4353	Hasanlu	I4353	1	0	-
+I4356	Hasanlu	I4356	1	0	-
+I4357	Hasanlu	I4357	1	0	-
+I6388	Hasanlu	I6388	1	0	-
+I6426	Hasanlu	I6426	1	0	-
+I6428	Hasanlu	I6428	1	0	-
+I6429	Hasanlu	I6429	1	0	-
+I6430	Hasanlu	I6430	1	0	-
+I6431	Hasanlu	I6431	1	0	-
+I6432	Hasanlu	I6432	1	0	-
+I6441	Nemrik 9	I6441	1	0	-
+I6445	Nemrik 9	I6445	1	0	-
+I6457	Nemrik 9	I6457	1	0	-
+I7526	Ganj Dareh	I7526	1	0	-
+I8724	Shahr-i Sokhta	I8724	1	0	-
+I8725	Shahr-i Sokhta	I8725	1	0	-
+I8726	Shahr-i Sokhta	I8726	1	0	-
+I8728	Shahr-i Sokhta	I8728	1	0	-
+IRN02	Vestemin	IRN02	1	0	-
+IRN22	Liarsang-Bon	IRN22	1	0	-
+IRN23	Liarsang-Bon	IRN23	1	0	-
+IRN24	Gol-Afshan Tepe	IRN24	1	0	-
+IRN25	Liarsang-Bon	IRN25	1	0	-
+IRN31	Liarsang-Bon	IRN31	1	0	-
+IRN34	Liarsang-Bon	IRN34	1	0	-
+IRN85	Kalmakareh cave	IRN85	1	0	-
+MH1_LT	Madinat Hamad	MH1_LT	1	0	-
+MH2_LT	Madinat Hamad	MH2_LT	1	0	-
+MH3_LT	Madinat Hamad	MH3_LT	1	0	-
+NEO816	Tepe Guran	NEO816	1	0	-
+NEO819	Tepe Guran	NEO819	1	0	-
+WC1	Wezmeh-Cave	WC1	1	0	-
+sha003	Shah Tepe	sha003	1	0	-
+sha006	Shah Tepe	sha006	1	0	-
+sha007	Shah Tepe	sha007	1	0	-
+sha008	Shah Tepe	sha008	1	0	-
+sha009	Shah Tepe	sha009	1	0	-
+sha010	Shah Tepe	sha010	1	0	-

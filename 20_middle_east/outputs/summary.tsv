@@ -93,7 +93,7 @@ neighbors	Sevan	649	649	0	0	0	0	0	0	0	0	0	0	0	0
 neighbors	Yemen	37	37	0	0	0	0	0	0	21	0	21	12	17	33
 neighbors	Zaflah	36	36	0	0	0	0	0	0	20	0	20	11	16	32
 neighbors	Zaflah_recorded	36	36	0	0	0	0	0	0	20	0	20	11	16	32
-neighbors	all	44	44	0	0	0	0	0	0	27	1	26	16	21	38
+neighbors	all	1506	1506	0	0	0	0	0	0	42	1	41	29	34	56
 neighbors	different_cavities	26	26	0	0	0	0	0	0	11	0	11	7	12	23
 neighbors	distant	4	4	0	0	0	0	0	0	0	0	0	0	1	2
 neighbors	early_Levant	578	578	0	0	0	0	0	0	0	0	0	0	0	1

@@ -1,0 +1,3 @@
+master_id	row	skeletal_code	sex	date	reported_family	published_assay	chosen_assay	reported_mt	archive_mt	reported_y	archive_y	reported_libraries	archive_libraries
+I4241	382	F10 B1 S3	M	6021-5891 calBCE (7080±30 BP, PSUAMS-2163)	n/a (no relatives detected)	I4241_all	I4241.SG	K1a3	K1a3	J-Y31143	J-BY22519	S4241.E1.L1,S4241.E1.L2	S4241.E1.L2
+I2328	383	FH9 (F10 B1 skull 7)	M	6020-5889 calBCE (7075±30 BP, PSUAMS-2345)	n/a (no relatives detected)	I2328_all	I2328.AG	K1b1a	K1b1	J	J-A28999	S2328.E1.L1,S2328.E1.L2,S2328.E1.L3,S2328.E1.L4,S2328.E1.L5	S2328.E1.L1,S2328.E1.L2,S2328.E1.L3,S2328.E1.L4,S2328.E1.L5

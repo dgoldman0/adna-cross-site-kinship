@@ -76,6 +76,8 @@ The [recorded-family check](18_joint_families/transversions/validation/README.md
 
 - [Study 19. Does a second modern partner help us trace a match back in time?](19_backward_snowball/README.md) compared rankings at one review per modern participant and historical starting person. Adding pedigree evidence, parental transmissions and modern partners recovered 1,094 participant–burial pairs against 1,100 at baseline. With the local Pacific reference check, recoveries rose from 25 to 31. All seven gains and the one loss came from one group at Erfurt. Two gains required a change of partner and shared the same modern participant and historical interval. Neither ranking recovered a wholly earlier burial under the local check.
 
+- [Study 20. Families in Iran, Iraq and Arabia](20_middle_east/README.md) found 25 genome-wide leads among 137 people, all within burial sites. Sixteen pairs have reproducible segments in the [Middle East network](20_middle_east/outputs/panel.jsonl). None of 410 comparisons between people with overlapping dates at sites at least 10 km apart qualified. At Zaflah on Soqotra, adding a fourth relative favored the published grandparent relationship over half siblings. At [Hajji Firuz](20_middle_east/hajji_firuz/README.md), a lower-coverage comparison with one member of a known family survived both changes of reference population. It remains a genome-wide lead without a reproducible segment.
+
 ### Proposed regional studies
 
 | Study | Proposed investigations |
