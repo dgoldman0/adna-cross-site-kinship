@@ -74,6 +74,8 @@ In the [transversion calibration](18_joint_families/transversions/README.md), ch
 
 The [recorded-family check](18_joint_families/transversions/validation/README.md) found that selecting transversions first improved agreement with recorded degrees from 19 to 22 of 24 for trios and from 22 to 24 for quartets on the longer Mödling paths. Both orders reproduced all 24 labels at six people. The revised selection and the all-marker fit disagreed with one of seven background comparisons. That pair and one sibling pair came from [the same family](18_joint_families/transversions/validation/README.md#one-family-with-two-paths-of-descent). The published reconstruction places the children as half siblings whose fathers were brothers, a combination outside the fitted model. In the separate set of shorter paths, both orders recovered all 17 recorded degrees.
 
+- [Study 19. Does a second modern partner help us trace a match back in time?](19_backward_snowball/README.md) compared rankings at one review per modern participant and historical starting person. Adding pedigree evidence, parental transmissions and modern partners recovered 1,094 participant–burial pairs against 1,100 at baseline. With the local Pacific reference check, recoveries rose from 25 to 31. All seven gains and the one loss came from one group at Erfurt. Two gains required a change of partner and shared the same modern participant and historical interval. Neither ranking recovered a wholly earlier burial under the local check.
+
 ### Proposed regional studies
 
 | Study | Proposed investigations |
