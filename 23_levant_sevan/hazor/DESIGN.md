@@ -123,3 +123,21 @@ the named markers only. Keep the other Yleaf descendants on their own
 paths. An unresolved assignment in either tree cannot support a more
 specific inference. The YBrowse variant list supplies coordinates and
 ancestral alleles, with the tree sources above defining branch membership.
+
+## Supplement after the wider search
+
+The wider comparison yielded four positions with replicated focal
+agreement and at least two callable comparators showing a consistent
+different base. All four overlap repeat or duplication flags. Three
+involve substitutions labelled E-FTD267 by YBrowse and point to derived
+bases in the Lake Sevan comparison samples. The [external Armenian
+index](https://ftdnastat.github.io/en/c/armenia/ancient/) assigns the
+two men to that branch. The external assignments can reuse the reads.
+
+Inspect all four E-FTD267 entries (FTD267–270) in the same eight files,
+including the previously unselected FTD268. Apply the original quality
+checks and both end margins. Compare the actual substitutions and
+preserve other alternatives at the same positions. This check addresses
+the direction of the observed differences. It changes neither the
+original panel nor the acceptance rules. Report the observations
+separately from the prespecified tests.
