@@ -79,3 +79,35 @@ and identity before interpreting any lead. A missing or weak
 measurement cannot exclude distant kinship. No result here identifies
 the people buried at Xigao as residents of Kaifeng or members of a
 particular community.
+
+## Resolving a broader label
+
+Inspection of the published calls after the initial design identified
+KFJ036, a woman at Kunszállás-Fülöpjakab with the broader label G2a.
+This follow-up uses that observation to ask whether the reads in
+[ERR12669451](https://www.ebi.ac.uk/ena/browser/view/ERR12669451)
+support the more specific G2a5 reported for LX_9. Specify this test
+before inspecting any base in those reads. It cannot independently
+verify the Xigao assignment.
+
+Check the ENA sample, library, alignment index and reference. Use
+the revised Cambridge Reference Sequence NC_012920.1 for coordinates.
+Read every defining substitution for G2a as a positive control and for
+G2a1, the intermediate node at 152, and G2a2 through G2a5 as competing
+placements on the same tree. For G2a5 these are 4688C, 12192A, 13383T,
+14861A, 15562G and 16234T. Report reversions separately. All six
+substitutions are transitions, so transversions alone cannot test this
+branch. Do not count the reference at an unobserved site.
+
+Retain primary mapped reads passing quality checks without duplicate
+flags, mapping quality 30–254 and base quality at least 30. Count a
+fragment name once per position, keeping discordance and strand. Trim
+three bases from each end and repeat at zero and five. Require at
+least two distinct fragments in agreement and no contrary base at a
+site for a resolved observation. Require at least two non-reversion
+G2a control sites and two G2a5 positions, each with the same result
+at both three and five bases, for evidence in either direction. Keep
+mixed results visible. A single repeated contradiction limits branch
+assignment even when two other sites support it. Check against an
+independent pileup. This is a test of branch compatibility, with no
+new haplogroup assignment from a partial sequence.
