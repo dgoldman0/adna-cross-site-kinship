@@ -1,0 +1,5 @@
+run	url	bytes	md5
+ERR12657883	https://ftp.sra.ebi.ac.uk/vol1/run/ERR126/ERR12657883/I20691_hg19.bam.bai	5796032	38a7dcb8888b5185e4383e44261f36ba
+ERR12657889	https://ftp.sra.ebi.ac.uk/vol1/run/ERR126/ERR12657889/I20694_hg19.bam.bai	6070040	94b18584a4392526810aed47867eba95
+ERR12657891	https://ftp.sra.ebi.ac.uk/vol1/run/ERR126/ERR12657891/I20695_hg19.bam.bai	5884696	15871939227b92564b578f5c0d2fc224
+ERR12657947	https://ftp.sra.ebi.ac.uk/vol1/run/ERR126/ERR12657947/I21114_hg19.bam.bai	5910112	a831359cf7b9bbb5b2f57dec9cec72f9

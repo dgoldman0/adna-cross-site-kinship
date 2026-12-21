@@ -1,0 +1,15 @@
+system	parent	child	parent_branch	child_branch	flagged	eligible	comparison	measured
+Y	I20695.AG	I20691.AG	J-M205	J-Y45546	0	1	additional	0
+Y	I20694.AG	I20695.AG	J-FT263689	J-M205	0	1	additional	1
+Y	I24517.AG	I24596.AG	O-BY164485	O-BY164485	0	1	exact	1
+mt	I14850.AG	I14853.AG	U1b1	U1b1	1	0	unresolved	1
+mt	I14850.AG	I14898.AG	U1b1	U1b1	1	0	unresolved	0
+mt	I18166.AG	I15731.AG	X2	X2	1	0	unresolved	1
+mt	I18483.AG	I18276.AG	N1b1a3	N1b1a3	1	0	unresolved	1
+mt	I21108.AG	I20702.AG	U1a1	U1a1	0	1	exact	1
+mt	I24252.AG	I24526.AG	E2a	E2a	1	0	unresolved	1
+mt	I24297.AG	I24499.AG	E2a	E2a	1	0	unresolved	1
+mt	I24297.AG	I24503.AG	E2a	E2a	1	0	unresolved	1
+mt	I24576.AG	I24517.AG	E2a	E2a	1	0	unresolved	1
+mt	I24581.AG	I24531.AG	E2a	E2	0	1	additional	1
+mt	I24569.AG	I24593.AG	E1a1b	E1a1b	0	1	exact	1

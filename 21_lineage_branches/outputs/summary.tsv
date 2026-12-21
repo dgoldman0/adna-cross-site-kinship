@@ -1,0 +1,10 @@
+scope	system	eligible_pairs	exact	including_branches	additional	people_exact	people_including_branches	measured_exact	measured_additional
+all	Y	53628	839	2544	1705	134	309	9	9
+all	mt	163306	2980	6053	3073	314	535	63	9
+all	either	173863	3495	7785	4290	361	583	65	12
+disjoint	Y	35146	10	533	523	15	195	0	0
+disjoint	mt	113619	91	1327	1236	118	402	0	0
+disjoint	either	119375	101	1850	1749	130	450	0	0
+med_east	Y	1886	2	94	92	3	52	0	0
+med_east	mt	6834	13	218	205	17	138	0	0
+med_east	either	7064	15	311	296	20	145	0	0

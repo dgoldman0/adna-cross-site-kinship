@@ -80,6 +80,8 @@ The [recorded-family check](18_joint_families/transversions/validation/README.md
 
 The [Eastern Mediterranean extension](20_middle_east/mediterranean/README.md) scored 2,471 additional pairs, including 185 Levantine pairs with date ranges up to 50 years apart. None qualified. Rechecking the 797 Levantine pairs with overlapping dates also yielded no lead.
 
+- [Study 21. Comparing paternal and maternal branches](21_lineage_branches/README.md) recovered two documented father–son pairs on Soqotra and a mother–daughter pair on Guam that identical labels missed. The Eastern Mediterranean and Middle East panels shared 311 pairs under the branch comparison, up from 15. Of the 296 additions, 181 had burial ranges more than 1,000 years apart. The [Y chromosome reads](21_lineage_branches/README.md#what-the-y-reads-resolve) leave the finer relationship between the lineages at Yehud and Zaflah unresolved.
+
 ### Proposed regional studies
 
 | Study | Proposed investigations |
