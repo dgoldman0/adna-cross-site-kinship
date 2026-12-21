@@ -1,0 +1,53 @@
+genetic_id	master_id	country	site	markers	assessment	reason
+BOE002_alt.AG	BOE002	Iran	Bozoodpey-Ghal-e Ben (Mazandaran, Babol, Bozroodpey Tepe)	24369	PROVISIONAL_CRITICAL	assessment
+BOE002_d.AG	BOE002	Iran	Bozoodpey-Ghal-e Ben (Mazandaran, Babol, Bozroodpey Tepe)	5915	PROVISIONAL_PASS	damage
+I11460.AG	I11460	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	5585	Pass	coverage
+I11461.AG	I11461	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	2440	CRITICAL	assessment
+I11468.AG	I11468	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	49752	Questionable	assessment
+I11469.AG	I11469	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	6878	Pass	coverage
+I11471.AG	I11471	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	27573	CRITICAL	assessment
+I11488.AG	I11488	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	6642	Pass	coverage
+I1290.AG	I1290	Iran	Ganj Dareh (Hamadan Province, Tuyserkan)	855842	Pass	alternate
+I1290.SG	I1290	Iran	Ganj Dareh (Hamadan Province, Tuyserkan)	820698	Pass	alternate
+I1671.AG	I1671	Iran	Seh Gabi (Kermanshah Province, Kangavar County)	530758	Questionable	assessment
+I1671.TW	I1671	Iran	Seh Gabi (Kermanshah Province, Kangavar County)	610816	Pass	alternate
+I1674.AG	I1674	Iran	Seh Gabi (Kermanshah Province, Kangavar County)	630795	Pass	alternate
+I1674.TW	I1674	Iran	Seh Gabi (Kermanshah Province, Kangavar County)	916368	Pass	alternate
+I1945.AG	I1945	Iran	Ganj Dareh (Hamadan Province, Tuyserkan)	254766	Pass	alternate
+I1947.SG	I1947	Iran	Ganj Dareh (Hamadan Province, Tuyserkan)	632854	Pass	alternate
+I1952.AG	I1952	Iran	Ganj Dareh (Hamadan Province, Tuyserkan)	208641	CRITICAL	assessment
+I1954.AG	I1954	Iran	Ganj Dareh (Hamadan Province, Tuyserkan)	929338	Pass	alternate
+I20687.AG	I20687	Yemen	Wadi Asserho (Soqotra, Nouged)	5230	Pass	coverage
+I20722.AG	I20722	Yemen	Sayiher Di Hadiboh (Soqotra, Qalansiyah)	15618	Questionable	assessment
+I20724.AG	I20724	Yemen	Sayiher Di Hadiboh (Soqotra, Qalansiyah)	15889	Questionable	assessment
+I2312.AG	I2312	Iran	Belt Cave (Alborz Mountains, Semnan Province, Behshahr)	365954	CRITICAL	assessment
+I2312_d.AG	I2312	Iran	Belt Cave (Alborz Mountains, Semnan Province, Behshahr)	41244	Pass	damage
+I2513.AG	I2513	Iran	Tepe Hissar (Semnan Province, Damghan)	647150	Questionable	assessment
+I2514.AG	I2514	Iran	Tepe Hissar (Semnan Province, Damghan)	743523	Pass	alternate
+I2514.DG	I2514	Iran	Tepe Hissar (Semnan Province, Damghan)	1106332	Pass	alternate
+I2516.AG	I2516	Iraq	Shanidar (Mergasur District, Erbil Governorate, Shanadar)	41112	Questionable	assessment
+I3883_alt.AG	I3883	Iraq	Shanidar (Mergasur District, Erbil Governorate, Shanadar)	25217	Questionable	assessment
+I3911.AG	I3911	Iran	Dinkha Tepe (West Azerbaijan, Ashnavieh)	969726	Pass	alternate
+I4233.AG	I4233	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	971985	Pass	alternate
+I4241.AG	I4241	Iran	Hajji Firuz (West Azerbaijan Province, Naqadeh County)	933443	Pass	alternate
+I4243.AG	I4243	Iran	Hajji Firuz (West Azerbaijan Province, Naqadeh County)	963259	Questionable	assessment
+I4274.AG	I4274	Iran	Dinkha Tepe (West Azerbaijan, Ashnavieh)	935631	Questionable	assessment
+I4354.AG	I4354	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	660940	Questionable	assessment
+I4355.AG	I4355	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	575556	Questionable	assessment
+I4355_d.AG	I4355	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	277890	Pass	damage
+I6441.AG	I6441	Iraq	Nemrik 9 (Iraqi Kurdistan Region, Duhok Governorate, Simele District)	801899	Pass	alternate
+I6443.AG	I6443	Iraq	Nemrik 9 (Iraqi Kurdistan Region, Duhok Governorate, Simele District)	10100	Questionable	assessment
+I7526.AG	I7526	Iran	Ganj Dareh (Hamadan Province, Tuyserkan)	104206	MERGE_PASS	alternate
+I7526.TW	I7526	Iran	Ganj Dareh (Hamadan Province, Tuyserkan)	881866	Pass	alternate
+I8726.AG	I8726	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	620384	Pass	alternate
+I8843.AG	I8843	Iraq	Bestansur (Kurdistan Regional Government, Sulaimaniyah Province, Qaragoll)	6362	Questionable	assessment
+I8936.AG	I8936	Iraq	Bestansur (Kurdistan Regional Government, Sulaimaniyah Province, Qaragoll)	4578	Questionable	assessment
+I8955.AG	I8955	Iraq	Bestansur (Kurdistan Regional Government, Sulaimaniyah Province, Qaragoll)	13784	Questionable	assessment
+IRN26.SG	IRN26	Iran	Liarsang-Bon (Gilan Province, Amlash County)	631	PROVISIONAL_CRITICAL	assessment
+IRN28.SG	IRN28	Iran	Liarsang-Bon (Gilan Province, Amlash County)	507	PROVISIONAL_CRITICAL	assessment
+IRN77.SG	IRN77	Iran	Vestemin (Mazandaran Province, Sari County, Chahardangeh District, Kiasar City)	509	PROVISIONAL_CRITICAL	assessment
+sha004.SG	sha004	Iran	Shah Tepe (Golestan Province, Gorgan Plain)	1109133	Questionable	assessment
+sha004_d.SG	sha004	Iran	Shah Tepe (Golestan Province, Gorgan Plain)	526605	Pass	damage
+sha012.SG	sha012	Iran	Shah Tepe (Golestan Province, Gorgan Plain)	713575	CRITICAL	assessment
+sha014.SG	sha014	Iran	Shah Tepe (Golestan Province, Gorgan Plain)	964234	Questionable	assessment
+sha014_d.SG	sha014	Iran	Shah Tepe (Golestan Province, Gorgan Plain)	361626	Pass	damage

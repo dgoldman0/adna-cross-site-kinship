@@ -1,0 +1,47 @@
+a	b	group	archive	table13	published	table12	first	parent
+BOE001	BOE002	lower	1.0d	-	-	-	1	-
+I1946	I1947	core	1.0d father-son	-	-	-	1	-
+I20691	I20693	core	2.5d	23	2nd-degree	-	0	-
+I20691	I20694	core	2.5d	22	2nd-degree	-	0	-
+I20691	I20695	core	1.0d father-son	17	1st-degree	-	1	I20695
+I20692	I20693	core	2.5d	30	2nd- or 3rd-degree	-	0	-
+I20692	I20694	core	2.5d	26	2nd-degree	4	0	-
+I20692	I20697	core	2.5d	34	2nd- or 3rd-degree	-	0	-
+I20692	I20704	core	-	48	5th- to 7th-degree	6	0	-
+I20692	I20706	core	2.5d	32	2nd- or 3rd-degree	-	0	-
+I20692	I20707	core	-	50	5th- to 7th-degree	8	0	-
+I20692	I20708	core	2.5d	33	3rd- or 4th-degree	9	0	-
+I20693	I20694	core	1.0d daughter-father	18	1st-degree	-	1	I20694
+I20693	I20695	core	1.0d siblings	19	1st-degree	-	1	-
+I20693	I20706	core	2.5d	29	2nd- or 3rd-degree	-	0	-
+I20693	I20708	core	2.5d	31	2nd- or 3rd-degree	-	0	-
+I20694	I20695	core	1.0d son-father	16	1st-degree	-	1	I20694
+I20694	I20697	core	2.5d	28	2nd- or 3rd-degree	-	0	-
+I20694	I20704	core	-	49	5th- to 7th-degree	12	0	-
+I20694	I20706	core	2.5d	25	2nd- or 3rd-degree	-	0	-
+I20694	I20708	core	2.5d	27	2nd-degree	15	0	-
+I20695	I20706	core	2.5d	24	2nd- or 3rd-degree	-	0	-
+I20696	I20697	core	2.5d	36	2nd- or 3rd-degree	-	0	-
+I20697	I20704	core	2.5d	35	2nd- or 3rd-degree	-	0	-
+I20698	I20699	core	1.0d	20	1st-degree	-	1	-
+I20698	I20704	core	2.5d	38	2nd- or 3rd-degree	-	0	-
+I20698	I20705	core	2.5d	42	2nd- or 3rd-degree	-	0	-
+I20698	I20707	core	2.5d	45	2nd- or 3rd-degree	-	0	-
+I20698	I20710	core	2.5d	44	2nd- or 3rd-degree	-	0	-
+I20699	I20705	core	2.5d	40	2nd- or 3rd-degree	-	0	-
+I20699	I20710	core	2.5d	46	2nd- or 3rd-degree	-	0	-
+I20701	I20705	core	2.5d	43	2nd- or 3rd-degree	-	0	-
+I20702	I20707	core	2.5d	47	2nd- or 3rd-degree	-	0	-
+I20702	I21108	core	1.0d son-mother	21	1st-degree	-	1	I21108
+I20704	I20705	core	2.5d	37	2nd-degree	22	0	-
+I20704	I20710	core	2.5d	39	2nd- or 3rd-degree	-	0	-
+I20705	I20707	core	-	51	5th- to 7th-degree	26	0	-
+I20705	I20710	core	2.5d	41	2nd- or 3rd-degree	-	0	-
+I20721	I21117	lower	-	7	2nd- or 3rd-degree	-	0	-
+I20723	I21117	core	-	6	2nd- or 3rd-degree	-	0	-
+I2323	I4349	core	2.5d	-	-	-	0	-
+I2323	I4351	core	2.5d	-	-	-	0	-
+I2512	I2925	core	2.5d	-	-	-	0	-
+I4349	I4351	core	2.5d	-	-	-	0	-
+I8724	I8725	core	2.5d	-	-	-	0	-
+NEO816	NEO819	core	1.5d	-	-	-	0	-

@@ -1,0 +1,10 @@
+country	ancient_assays	modern_excluded	core	lower	excluded_assays	core_sites	extended_sites	earliest_mean	latest_mean
+Iran	149	2	100	7	42	17	17	-8850.0	1561.0
+Iraq	13	2	4	2	7	2	3	-8750.0	-1350.0
+Bahrain	4	0	4	0	0	2	2	50.0	612.0
+Yemen	38	2	29	6	3	4	5	668.0	1168.0
+Saudi Arabia	0	0	0	0	0	0	0	NA	NA
+Oman	0	0	0	0	0	0	0	NA	NA
+Qatar	0	0	0	0	0	0	0	NA	NA
+Kuwait	0	0	0	0	0	0	0	NA	NA
+United Arab Emirates	0	0	0	0	0	0	0	NA	NA

@@ -1,0 +1,36 @@
+master_id	sample_row	skeletal_code	site	tafone	sex	reported_mt	archive_mt	reported_y	archive_y
+I20688	5	SHP039/SK23/3	Wadi Asserho	J	F	I5a2a	I5a2a	n/a (female)	n/a (female)
+I21107	6	SHP039/SK26/1	Wadi Asserho	J	F	I5a2a	I5a2a	n/a (female)	n/a (female)
+I20691	7	SHP216/SK1/1	Zaflah	F	M	I5a2a	I5a2a	J-Y45076	J-Y45546
+I20692	8	SHP216/SK2/2	Zaflah	F	M	R0a1a1a	R0a1a1a	J-FT46678	J-FT263689
+I20693	9	SHP216/SK3/3	Zaflah	F	F	N1a1a3	N1a1a3	n/a (female)	n/a (female)
+I20694	10	SHP216/SK5/4	Zaflah	F	M	R2c	R2c	J-PF7321	J-FT263689
+I20695	11	SHP216/SK6/5	Zaflah	F	M	N1a1a3	N1a1a3	J-M205	J-M205
+I20696	12	SHP217/SK1/1	Zaflah	B	M	J2a2	J2a2	J-Z534	J-Y131354
+I20697	13	SHP217/SK4/2	Zaflah	B	M	R2c	R2c	J-Y45076	J-Z533
+I20698	14	SHP353/SK3/1	Zaflah	D	F	J2a2	J2a2	n/a (female)	n/a (female)
+I20699	15	SHP353/SK4/2	Zaflah	D	F	J2a2	J2a2	n/a (female)	n/a (female)
+I20700	16	SHP354/SK1/3	Zaflah	C	F	K1a4b	K1a4b	n/a (female)	n/a (female)
+I20701	17	SHP354/SK2/2	Zaflah	C	M	L3h2	L3h2	J-Y45447	J-FT46678
+I20702	18	SHP354/SK3/1	Zaflah	C	M	U1a1	U1a1	J-Y45447	J-Y45076
+I20703	19	SHP355/SK1/1	Zaflah	E	F	R0a2	R0a2	n/a (female)	n/a (female)
+I20704	20	SHP355/SK2/2	Zaflah	E	F	R2c	R2c	n/a (female)	n/a (female)
+I20705	21	SHP355/SK3/3	Zaflah	E	M	R2c	R2c	J-FT46678	J-FT263689
+I20706	22	SHP356/SK1/1	Zaflah	G	F	J1b	J1b	n/a (female)	n/a (female)
+I20707	23	SHP356/SK2/2	Zaflah	G	F	J2a2	J2a2	n/a (female)	n/a (female)
+I20708	24	SHP356/SK3/3	Zaflah	G	M	U2b2	U2b2	J-Y47134	J-Y45076
+I20709	25	SHP359/SK1/1	Zaflah	I	F	R2c	R2c	n/a (female)	n/a (female)
+I21108	26	SHP359/SK2/2	Zaflah	I	F	U1a1	U1a1	n/a (female)	n/a (female)
+I20710	27	SHP362/SK1/1	Zaflah	H	M	R0a2	R0a2	J-M205	J-Y45546
+I21109	28	SHP364/SK2/3	Jebel Hawari	A	M	N1a1a3	N1a1a3	J-Z2324	J-Z2331
+I21110	29	SHP364/SK4/1	Jebel Hawari	A	M	n/a (<2x)	n/a (<2x)	IJK	IJK
+I21111	30	SHP364/SK6/2	Jebel Hawari	A	M	J1b	J1b	J	F
+I21113	31	SHP368/SK2/2	Wadi Asserho	K	F	R0a2	R0a2	n/a (female)	n/a (female)
+I21114	32	SHP368/SK4/1	Wadi Asserho	K	M	K1a4b	K1a4b	J-M205	J-M205
+I20711	33	SHP368/SK6/3	Wadi Asserho	K	F	T2i	T2i	n/a (female)	n/a (female)
+I21115	35	SHP375/SK4/1	Jaher Di Aberho	L	F	I5a2a	I5a2a	n/a (female)	n/a (female)
+I21116	36	SHP375/SK7/2	Jaher Di Aberho	L	M	R0a2	R0a2	J-Y47134	J-Y130510
+I21117	37	SHP376/SK1/1	Sayiher Di Hadiboh	M	M	J1b	J1b	J-Z534	J-Y45076
+I20721	38	SHP378/SK11/2	Sayiher Di Hadiboh	O	F	J1b	J1b	n/a (female)	n/a (female)
+I21118	40	SHP378/SK4/3	Sayiher Di Hadiboh	O	M	I5a2a	I5a2a	J-Z534	J-Y45546
+I20723	41	SHP381/SK1/1	Sayiher Di Hadiboh	N	F	J1b	J1b	n/a (female)	n/a (female)
