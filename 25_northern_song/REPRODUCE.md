@@ -101,12 +101,11 @@ the deletion, insufficient flanking sequence and low-quality bases.
 
 The [publication](https://doi.org/10.1016/j.celrep.2026.118122) identifies
 [HRA021148](https://ngdc.cncb.ac.cn/gsa-human/browse/HRA021148) as
-the source of the trimmed alignments. The archive page repeatedly
-returned a browser verification screen. Connections to the HTTPS file
-service timed out on both machines and FTP returned no directory listing.
+the source of the trimmed alignments. The [subsequent catalogue check](../26_chaocheng/REPRODUCE.md)
+confirmed controlled access under committee HDAC010170 and identified
+both Xigao runs from the public sample and file tables.
 The [Poseidon community catalogue](https://server.poseidon-adna.org/explorer/community-archive)
 and an ENA study title search did not identify a corresponding deposit.
-These are retrieval limits. A genome-wide run still requires verified
-run identities for both graves, the Xigao alignments or equivalent
-public genotypes, and the extraction and control checks in the design.
+A genome-wide run still requires the Xigao alignments or equivalent
+public genotypes and the extraction and control checks in the design.
 No genotype from another cemetery stands in for either individual.

@@ -1,0 +1,13 @@
+A_target	B_source1	C_source2	D_pro1	E_pro2	F_std.err	G_p	H_nest-p
+Shandong_CC_Tang_Song_o1	YR_LBIA.SG	Kazakhstan_MLBA_Kairan.AG	0.338	0.835	0.165	0.011	1.95384e-45
+Shandong_CC_Tang_Song_o1	YR_LN.SG	Russia_MLBA_Sintashta.SG	0.471	0.848	0.152	0.011	1.51968e-42
+Shandong_CC_Tang_Song_o1	YR_LBIA.SG	Kazakhstan_Wusun.SG	0.274	0.806	0.194	0.014	5.37577e-45
+Shandong_CC_Tang_Song_o1	YR_LN.SG	Russia_MLBA_Krasnoyarsk.AG	0.269	0.84	0.16	0.012	6.34787e-42
+Shandong_CC_Tang_Song_o1	YR_LN.SG	Kazakhstan_MLBA_Kairan.AG	0.278	0.84	0.16	0.012	7.31064e-42
+Shandong_CC_Tang_Song_o1	YR_LBIA.SG	Kazakhstan_Kangju.SG	0.3	0.816	0.184	0.013	1.17909e-45
+Shandong_CC_Tang_Song_o1	YR_LN.SG	Kazakhstan_Kangju.SG	0.408	0.821	0.179	0.013	1.3535e-42
+Shandong_CC_Tang_Song_o1	YR_LBIA.SG	Russia_MLBA_Sintashta.SG	0.48	0.843	0.157	0.011	9.77888e-46
+Shandong_CC_Tang_Song_o1	YR_LBIA.SG	Russia_MLBA_Krasnoyarsk.AG	0.312	0.835	0.165	0.011	3.36596e-45
+Shandong_CC_Tang_Song_o1	YR_LBIA.SG	Uzbekistan_Dzharkutan_BA_1.AG	0.028	0.817	0.183	0.013	5.1737e-44
+Shandong_CC_Tang_Song_o1	YR_LN.SG	Uzbekistan_Dzharkutan_BA_1.AG	0.019	0.825	0.175	0.013	1.81401e-40
+Shandong_CC_Tang_Song_o1	YR_LN.SG	Kazakhstan_Wusun.SG	0.325	0.812	0.188	0.014	4.66575e-42

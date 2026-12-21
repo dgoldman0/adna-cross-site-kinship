@@ -1,0 +1,764 @@
+person	master_id	panels	country	site	sex	date	basis	dynasties	envelope	wider	northern_song
+3DT26.SG	3DT26	mediterranean	United Kingdom	Driffield Terrace (England, Yorkshire)	M	50-350 CE	Context: Archaeological	0	0	0	0
+A1806.AG	A1806	jewish	Hungary	Szarvas-Kovács-halom-8 / 1 (Békés County, Szarvas)	F	600-700 CE	Context: Archaeological	1	1	1	0
+A1810.AG	A1810	jewish	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	F	700-800 CE	Context: Archaeological	1	1	1	0
+A181015.AG	A181015	jewish	Hungary	Kecskemét-Mindszenti-dűlő-2 (Bács-Kiskun County, Kecskemét)	M	400-500 CE	Context: Archaeological	0	0	1	0
+A181024.AG	A181024	jewish	Hungary	Hajdúnánás-Fürj-halom-dűlő-2-M3 / 40A (Hajdú-Bihar County, Hajdúnánás)	F	350-450 CE	Context: Archaeological	0	0	0	0
+A181025.AG	A181025	jewish	Hungary	Hajdúnánás-Fürj-halom-dűlő-2-M3 / 40A (Hajdú-Bihar County, Hajdúnánás)	M	350-450 CE	Context: Archaeological	0	0	0	0
+A181029.AG	A181029	jewish	Hungary	Árpás-Dombiföld-Szérűskert (Győr-Moson-Sopron County, Tét)	M	400-500 CE	Context: Archaeological	0	0	1	0
+A1812.AG	A1812	jewish	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	M	600-700 CE	Context: Archaeological	1	1	1	0
+A1814.AG	A1814	jewish	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	M	750-800 CE	Context: Archaeological	1	1	1	0
+A1824.AG	A1824	jewish	Hungary	Kölked-Feketekapu (Baranya County, Mohács)	M	600-650 CE	Context: Archaeological	1	1	1	0
+ADN001.AG	ADN001	jewish	Germany	Anderten (Niedersachsen, Hannover, Hannover Region)	M	600-1000 CE	Context: Historical	1	1	1	1
+AH1.SG	AH1	middle_east	Iran	Tepe-Abdul-Hosein (Hamadan, Nahavand)	F	8250-7700 BCE	Context: Date of other individual(s) from same site: (AH2, AH4)	0	0	0	0
+AH2.SG	AH2	middle_east	Iran	Tepe-Abdul-Hosein (Hamadan, Nahavand)	M	8202-7752 calBCE (8833±41 BP, MAMS-25472)	Direct: IntCal20	0	0	0	0
+AH4.SG	AH4	middle_east	Iran	Tepe-Abdul-Hosein (Hamadan, Nahavand)	F	8201-7751 calBCE (8832±41 BP, MAMS-25473)	Direct: IntCal20	0	0	0	0
+AHPS206W.SG	AHPS206W	jewish	Hungary	Bodajk-Homoki-dűlő (Fejér County, Mór)	U	700-900 CE	Context: Archaeological	1	1	1	0
+ALT-369.SG	ALT-369	jewish	Hungary	Alattyán-Tulát (Jász-Nagykun-Szolnok County, Jászapáti)	U	700-900 CE	Context: Archaeological	1	1	1	0
+ALT-442.SG	ALT-442	jewish	Hungary	Alattyán-Tulát (Jász-Nagykun-Szolnok County, Jászapáti)	U	600-800 CE	Context: Archaeological	1	1	1	0
+ALT-596.SG	ALT-596	jewish	Hungary	Alattyán-Tulát (Jász-Nagykun-Szolnok County, Jászapáti)	F	700-900 CE	Context: Archaeological	1	1	1	0
+ARK-38.SG	ARK-38	jewish	Hungary	Árkus-Homokbánya (Hajdú-Bihar County, Balmazújváros)	F	657-775 calCE (1309±26 BP, DeA-22535)	Direct: IntCal20	1	1	1	0
+ASH029.AG	ASH029	mediterranean	Israel	Ashkelon (Southern District, Ashkelon)	F	1614-1514 calBCE (3296±18 BP, MAMS-30689)	Direct: IntCal20	0	0	0	0
+ASH033.AG	ASH033	mediterranean	Israel	Ashkelon (Southern District, Ashkelon)	F	1745-1626 calBCE (3403±19 BP, MAMS-30691)	Direct: IntCal20	0	0	0	0
+ASH034.AG	ASH034	mediterranean	Israel	Ashkelon (Southern District, Ashkelon)	F	1700-1500 BCE	Context: Archaeological	0	0	0	0
+ASH067.AG	ASH067	mediterranean	Israel	Ashkelon (Southern District, Ashkelon)	M	1383-1128 calBCE (3009±25 BP, MAMS-33792)	Direct: IntCal20	0	0	0	0
+ASH068.AG	ASH068	mediterranean	Israel	Ashkelon (Southern District, Ashkelon)	F	1370-1123 calBCE (2989±24 BP, MAMS-33790)	Direct: IntCal20	0	0	0	0
+ASH2-3.AG	ASH2-3	mediterranean	Israel	Ashkelon (Southern District, Ashkelon)	F	1381-1133 calBCE (3013±21 BP, MAMS-31617)	Direct: IntCal20	0	0	0	0
+ASZK-1.SG	ASZK-1	jewish	Romania	Marosszentgyörgy-Kerekdomb (Mureș County, Gornești)	M	406-534 calCE (1648±18 BP) [R_Combine: (1648±18 BP, DeA-26539), (1616±19 BP, DeA-26559)]	Direct: IntCal20, R_Combine	0	0	1	0
+AS_EMT.SG	AS_EMT	middle_east	Bahrain	Abu Saiba (Northern Governorate)	F	200 BCE - 300 CE	Context: Archaeological	0	0	0	0
+BOE001.AG	BOE001	middle_east	Iran	Bozoodpey-Ghal-e Ben (Mazandaran, Babol, Bozroodpey Tepe)	F	2861-2489 calBCE (4080±35 BP, Poz-151232)	Direct: IntCal20	0	0	0	0
+BOE003.AG	BOE003	middle_east	Iran	Bozoodpey-Ghal-e Ben (Mazandaran, Babol, Bozroodpey Tepe)	M	2881-2623 calBCE (4155±35 BP, Poz-151233)	Direct: IntCal20	0	0	0	0
+BOL002_antiquity.AG	BOL002_antiquity	jewish	Russia	Bolshoye-Davydovskoye-2 (Ivanovo Oblast, Gavrilovo-Posadsky District, Bolshoye Davydovskoye Village)	F	130-235 calCE (1853±17 BP, MAMS35353)	Direct: IntCal20	0	0	0	0
+BOL007.AG	BOL007	jewish	Russia	Bolshoye-Davydovskoye-2 (Ivanovo Oblast, Gavrilovo-Posadsky District, Bolshoye Davydovskoye Village)	F	261-420 calCE (1680±21 BP, MAMS35358)	Direct: IntCal20	0	0	0	0
+BOL008.AG	BOL008	jewish	Russia	Bolshoye-Davydovskoye-2 (Ivanovo Oblast, Gavrilovo-Posadsky District, Bolshoye Davydovskoye Village)	F	235-335 calCE (1780±17 BP, MAMS35359)	Direct: IntCal20	0	0	0	0
+CL102.AG	CL102	jewish	Italy	Collegno (Piedmont, Turin)	F	550-650 CE	Context: Archaeological	1	1	1	0
+CL121.AG	CL121	jewish	Italy	Collegno (Piedmont, Turin)	M	550-650 CE	Context: Archaeological	1	1	1	0
+COR002.AG	COR002	jewish	Italy	Corona Moltana/ Zarau (Sardinia, Sassari, Bonnanaro)	M	772-943 calCE (1182±21 BP, MAMS-38279)	Direct: IntCal20	1	1	1	0
+CSK009.AG	CSK009	jewish	Austria	Csokorgasse (Vienna)	F	600-800 CE	Context: Archaeological	1	1	1	0
+CSK025.AG	CSK025	jewish	Austria	Csokorgasse (Vienna)	F	600-800 CE	Context: Archaeological	1	1	1	0
+CSN013.AG	CSN013	jewish	Italy	Casenovole (Tuscany, Grosseto)	F	600-200 BCE	Context: Archaeological	0	0	0	0
+CSPF-182.SG	CSPF-182	jewish	Hungary	Csólyospálos-Felsőpálos (Csongrád-Csanád County, Kistelek)	U	650-700 CE	Context: Archaeological	1	1	1	0
+DA134.SG	DA134	jewish	Russia	Chebotarev-5 (Rostov Oblast, Myasnikovsky District)	M	800 BCE - 100 CE	Context: Archaeological	0	0	0	0
+DA136.SG	DA136	jewish	Russia	Nesvetay-2 (Rostov Oblast, Myasnikovsky District)	M	800 BCE - 100 CE	Context: Archaeological	0	0	0	0
+DA143.SG	DA143	jewish	Russia	Nesvetay-4 (Rostov Oblast, Myasnikovsky District)	F	800 BCE - 100 CE	Context: Archaeological	0	0	0	0
+DA27_d.SG	DA27	jewish	Kazakhstan	Halvay (Kostanay Region, Beimbet Mylin District)	M	265-539 calCE (1641±33 BP, UBA-31149)	Direct: IntCal20	0	0	1	0
+DA35.SG	DA35	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)	F	1421-1134 calBCE (3050±42 BP, UBA-33655)	Direct: IntCal20	0	0	0	0
+ERS1790729.SG	ERS1790729	mediterranean	Lebanon	College Site (Sidon)	F	1900-1700 BCE	Context: Archaeological	0	0	0	0
+ERS1790730.SG	ERS1790730	mediterranean	Lebanon	College Site (Sidon)	F	1800-1600 BCE	Context: Archaeological	0	0	0	0
+ERS1790731.SG	ERS1790731	mediterranean	Lebanon	College Site (Sidon)	F	1900-1700 BCE	Context: Archaeological	0	0	0	0
+ETM001.AG	ETM001	mediterranean	Syria	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	M	1900-1800 BCE	Context: Archaeological	0	0	0	0
+ETM004.AG	ETM004	mediterranean	Syria	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	F	2000-1800 BCE	Context: Archaeological	0	0	0	0
+ETM005.AG	ETM005	mediterranean	Syria	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	M	2000-1800 BCE	Context: Archaeological	0	0	0	0
+ETM006.AG	ETM006	mediterranean	Syria	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	F	2000-1800 BCE	Context: Archaeological	0	0	0	0
+ETM014.AG	ETM014	mediterranean	Syria	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	F	2000-1800 BCE	Context: Archaeological	0	0	0	0
+ETM016.AG	ETM016	mediterranean	Syria	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	F	2030-1891 calBCE (3605±25 BP, MAMS-41116)	Direct: IntCal20	0	0	0	0
+ETM026.AG	ETM026	mediterranean	Syria	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	M	2000-1800 BCE	Context: Archaeological	0	0	0	0
+F38.SG	F38	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	M	971-828 calBCE (2753±21 BP, MAMS-22352)	Direct: IntCal20	0	0	0	0
+GRO021.TW	GRO021	jewish	Netherlands	Martinikerkhof (Groningen)	M	850-1000 CE	Context: Historical	..	..	..	..
+HAD012.AG	HAD012	jewish	United Kingdom	Hatherdene (England, Cambridgeshire)	F	400-1100 CE	Context: Archaeological	1	1	1	1
+HNJ003.AG	HNJ003	jewish	Hungary	Hajdúnánás (Hajdú-Bihar County, Hajdúnánás)	F	650-750 CE	Context: Direct dates on other individuals at site	1	1	1	0
+HNJ015.AG	HNJ015	jewish	Hungary	Hajdúnánás (Hajdú-Bihar County, Hajdúnánás)	F	650-750 CE	Context: Direct dates on other individuals at site	1	1	1	0
+HUN001.SG	HUN001	jewish	Hungary	Budapest-Vezér-utca (Pest County, Dunakeszi)	M	261-428 calCE (1670±22 BP)	Direct: IntCal20 (WARNING: Missing lab code)	0	0	0	0
+I0574.AG	I0574	jewish	Russia	Pokrovka-2 (Orenburg Oblast, Novosergiyevsky District, Pokrovka Village)	F	400-200 BCE	Context: Archaeological	0	0	0	0
+I0773.AG	I0773	jewish	United Kingdom	Oakington (England, South Cambridgeshire)	F	406-543 calCE (1620±30 BP, Beta-397732)	Direct: IntCal20	0	0	1	0
+I10092.AG	I10092	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	F	1900-1700 BCE	Context: Archaeological	0	0	0	0
+I10093.AG	I10093	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	M	1900-1700 BCE	Context: Archaeological	0	0	0	0
+I10097.AG	I10097	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	F	1600-1500 BCE	Context: Archaeological	0	0	0	0
+I10099.AG	I10099	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	F	1600-1500 BCE	Context: Archaeological	0	0	0	0
+I10100.AG	I10100	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	F	1686-1534 calBCE (3338±21 BP, RTK-7899)	Direct: IntCal20	0	0	0	0
+I10101.AG	I10101	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	M	1600-1500 BCE	Context: Archaeological	0	0	0	0
+I10104.AG	I10104	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	M	1950-1800 BCE	Context: Archaeological	0	0	0	0
+I10106.AG	I10106	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	M	1700-1500 BCE	Context: Archaeological	0	0	0	0
+I10263.AG	I10263	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	F	1600-1500 BCE	Context: Archaeological	0	0	0	0
+I10264.AG	I10264	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	M	1881-1697 calBCE (3470±20 BP, OS-139224)	Direct: IntCal20	0	0	0	0
+I10266.AG	I10266	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	M	1628-1406 calBCE (3240±55 BP, RTK-6765)	Direct: IntCal20	0	0	0	0
+I10268.AG	I10268	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	M	2010-1779 calBCE (3560±20 BP, OS-139225)	Direct: IntCal20	0	0	0	0
+I10270.AG	I10270	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	F	1600-1500 BCE	Context: Archaeological	0	0	0	0
+I10359.AG	I10359	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	M	1614-1511 calBCE (3295±20 BP, PSUAMS-4852)	Direct: IntCal20	0	0	0	0
+I10430.AG	I10430	jewish	Turkey	Ilıpınar (Bursa, Orhangazi)	M	679-823 calCE (1255±15 BP, PSUAMS-4781)	Direct: IntCal20	1	1	1	0
+I10768.AG	I10768	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	M	1600-1500 BCE	Context: Archaeological	0	0	0	0
+I10769.AG	I10769	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	M	1550-1450 BCE	Context: Archaeological	0	0	0	0
+I10770.AG	I10770	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	M	1550-1450 BCE	Context: Archaeological	0	0	0	0
+I10771.AG	I10771	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	F	1650-1550 BCE	Context: Archaeological	0	0	0	0
+I10944.AG	I10944	jewish	Italy	Himera (Sicily, Palermo, Termini Imerese)	M	480 BCE	Known: 480 BCE battle (use this in preference to the direct radiocarbon date of 752-417 calBCE (2455�20 BP, PSUAMS-4865) calibrated as IntCal20)	0	0	0	0
+I10947.AG	I10947	jewish	Italy	Himera (Sicily, Palermo, Termini Imerese)	M	480 BCE	Known: 480 BCE battle (use this in preference to the direct radiocarbon date of 745-409 calBCE (2435�20 BP, PSUAMS-4220) calibrated as IntCal20)	0	0	0	0
+I11153.AG	I11153	jewish	United Kingdom	Trumpington Meadows (England, Cambridgeshire)	M	405-209 calBCE (2291±29 BP, SUERC-49492)	Direct: IntCal20	0	0	0	0
+I11456.AG	I11456	middle_east	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	F	2600-2500 BCE	Context: Archaeological	0	0	0	0
+I11459.AG	I11459	middle_east	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	M	2874-2630 calBCE (4150±25 BP, PSUAMS-5715)	Direct: IntCal20	0	0	0	0
+I11462.AG	I11462	middle_east	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	M	2911-2881 calBCE (4270±20 BP, PSUAMS-4778)	Direct: IntCal20	0	0	0	0
+I11466.AG	I11466	middle_east	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	F	2500-2000 BCE	Context: Archaeological	0	0	0	0
+I11472.AG	I11472	middle_east	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	F	2900-2700 BCE	Context: Archaeological	0	0	0	0
+I11474.AG	I11474	middle_east	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	M	2700-2600 BCE	Context: Archaeological	0	0	0	0
+I11476.AG	I11476	middle_east	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	F	3200-2100 BCE	Context: Archaeological	0	0	0	0
+I11478.AG	I11478	middle_east	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	M	3200-1900 BCE	Context: Archaeological	0	0	0	0
+I11479.AG	I11479	middle_east	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	F	2901-2706 calBCE (4228±18 BP) [R_combine: (4210±25 BP, PSUAMS-5716), (4245±25 BP, PSUAMS-4779)]	Direct: IntCal20; R_combine	0	0	0	0
+I11483.AG	I11483	middle_east	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	F	3092-2915 calBCE (4385±25 BP, PSUAMS-5717)	Direct: IntCal20	0	0	0	0
+I11675.AG	I11675	jewish	Hungary	Kesznyéten-Szérűskert (Borsod-Abaúj-Zemplén County, Tiszaújváros)	U	550-350 BCE	Context: Date of other individual(s) from same site: (I11677)	0	0	0	0
+I11716.AG	I11716	jewish	Slovakia	Pálffy-Palace (Bratislava Region, Bratislava I District)	F	167-46 calBCE (2090±20 BP, PSUAMS-8931)	Direct: IntCal20	0	0	0	0
+I11991.AG	I11991	jewish	United Kingdom	Worlebury (England, North Somerset)	M	349-50 calBCE (2133±30 BP, SUERC-94962)	Direct: IntCal20	0	0	0	0
+I12031.AG	I12031	jewish	Spain	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	M	416-700 CE	Context: Archaeological	1	1	1	0
+I12778.AG	I12778	jewish	United Kingdom	Carsington Pasture Cave (England, Derbyshire, Brassington)	M	381-203 calBCE (2230±20 BP, PSUAMS-8289)	Direct: IntCal20	0	0	0	0
+I12793.AG	I12793	jewish	United Kingdom	Tregunnel (England, Cornwall, Newquay)	M	400-100 BCE	Context: Archaeological	0	0	0	0
+I12844.AG	I12844	jewish	Italy	Motya (Mozia) (Sicily, Trapani, Marsala, San Pantaleo Island)	M	334-54 calBCE (2122±16 BP) [R_combine: (2130±20 BP, PSUAMS-6370), (2109±26 BP, 76.91±0.25 pMC, RTD-10616)]	Direct: IntCal20 [R_Combine]	0	0	0	0
+I12848.AG	I12848	jewish	Italy	Lilybaeum-Tribunale (Sicily, Trapani, Marsala)	M	396-232 calBCE (2277±16 BP) [R_combine: (2255±20 BP, PSUAMS-6371), (2310±25 BP, 75.01±0.24 pMC, RTD-10617)]	Direct: IntCal20 [R_Combine]	0	0	0	0
+I1290.AG.BY	I1290	middle_east	Iran	Ganj Dareh (Hamadan Province, Tuyserkan)	F	8170-7606 calBCE (8780±50 BP, Poz-81100)	Direct: IntCal20	0	0	0	0
+I12927.AG	I12927	jewish	United Kingdom	Cleevelands (England, Gloucestershire, Tewkesbury, Bishop's Cleeve)	M	50-200 CE	Context: Archaeological	0	0	0	0
+I1293.AG	I1293	middle_east	Iran	Hotu Cave (Alborz Mountains, near Behshahr)	M	9100-8600 BCE	Context: Archaeological	0	0	0	0
+I12991.AG	I12991	jewish	Slovakia	Blatné (Bratislava Region, Senec District)	F	709-880 calCE (1220±15 BP, PSUAMS-9770)	Direct: IntCal20	1	1	1	0
+I13685.AG	I13685	jewish	United Kingdom	Dibbles Farm (England, Somerset, Christon)	F	400-208 calBCE (2276±30 BP, SUERC-94980)	Direct: IntCal20	0	0	0	0
+I13862.AG	I13862	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	M	1250-1400 CE	Context: Date(s) from same site (I14897, I14737, I14851, I14853, I14741)	1	1	1	0
+I13863.AG.TW	I13863	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	F	1250-1400 CE	Context: Date(s) from same site (I14897, I14737, I14851, I14853, I14741)	1	1	1	0
+I13864.AG	I13864	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	M	1250-1400 CE	Context: Date(s) from same site (I14897, I14737, I14851, I14853, I14741)	1	1	1	0
+I13865.AG	I13865	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	M	1250-1400 CE	Context: Date(s) from same site (I14897, I14737, I14851, I14853, I14741)	1	1	1	0
+I13866.AG	I13866	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	M	1250-1400 CE	Context: Date(s) from same site (I14897, I14737, I14851, I14853, I14741)	1	1	1	0
+I13867.AG	I13867	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	F	1250-1400 CE	Context: Date(s) from same site (I14897, I14737, I14851, I14853, I14741)	1	1	1	0
+I13868.AG	I13868	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	M	1250-1400 CE	Context: Date(s) from same site (I14897, I14737, I14851, I14853, I14741)	1	1	1	0
+I13869.AG	I13869	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	F	1276-1377 calCE (699±13 BP) [R_combine: (725±20 BP, PSUAMS-9126), (685±15 BP, PSUAMS-10329)]	Direct: IntCal20, R_combine	1	1	1	0
+I14106.AG	I14106	jewish	United Kingdom	Pocklington (England, East Yorkshire)	F	200 BCE - 50 CE	Context: Date from same context of 176 calBCE - 6 calCE (2082±29 BP, SUERC-78041)	0	0	0	0
+I14347.AG	I14347	jewish	United Kingdom	Wattle Syke (England, West Yorkshire)	M	371-176 calBCE (2205±30 BP, SUERC-27303)	Direct: IntCal20	0	0	0	0
+I14348.AG	I14348	jewish	United Kingdom	Wattle Syke (England, West Yorkshire)	F	368-173 calBCE (2200±30 BP, SUERC-27302)	Direct: IntCal20	0	0	0	0
+I14534.AG	I14534	jewish	United Kingdom	Rookery Hill (England, Sussex, Bishopstone)	F	500-700 CE	Context: Archaeological	1	1	1	0
+I14542.AG	I14542	jewish	United Kingdom	Rookery Hill (England, Sussex, Bishopstone)	F	500-700 CE	Context: Archaeological	1	1	1	0
+I14688.AG	I14688	jewish	Albania	Çinamak (Northern Albania, Kukës County, Kukës Municipality, Surroj)	M	600-400 BCE	Context: Grave inventory and date(s) from I16253 of the same tumulus	0	0	0	0
+I14736.AG	I14736	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	F	1250-1400 CE	Context: Date(s) from same site (I14897, I14737, I14851, I14853, I14741)	1	1	1	0
+I14738.SG	I14738	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	F	1250-1400 CE	Context: Date(s) from same site (I14897, I14737, I14851, I14853, I14741)	1	1	1	0
+I14740.SG	I14740	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	F	1304-1398 calCE (610±15 BP, PSUAMS-9123)	Direct: IntCal20	0	0	1	0
+I14741.AG.TW	I14741	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	F	1285-1389 calCE (660±15 BP, PSUAMS-7670)	Direct: IntCal20	0	0	1	0
+I14820.AG	I14820	mediterranean	Turkey	Zeytinliada (Balikesir, Erdek)	F	1479-1635 calCE (340±20 BP, PSUAMS-6789)	Direct: IntCal20	0	0	0	0
+I14824.AG	I14824	jewish	Turkey	Zeytinliada (Balikesir, Erdek)	M	432-561 calCE (1565±20 BP, PSUAMS-6791)	Direct: IntCal20	0	0	1	0
+I14844.AG	I14844	mediterranean	Turkey	İznik-Yenişehirkapı (Bursa, İznik)	M	1490-1639 calCE (330±20 BP, PSUAMS-6832)	Direct: IntCal20	0	0	0	0
+I14847.SG	I14847	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	M	1250-1400 CE	Context: Date(s) from same site (I14897, I14737, I14851, I14853, I14741)	1	1	1	0
+I14850.AG	I14850	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	F	1297-1395 calCE (630±15 BP, PSUAMS-9124)	Direct: IntCal20	0	0	1	0
+I14851.AG	I14851	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	F	1301-1397 calCE (620±15 BP, PSUAMS-7675)	Direct: IntCal20	0	0	1	0
+I14852.AG.TW	I14852	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	F	1250-1400 CE	Context: Date(s) from same site (I14897, I14737, I14851, I14853, I14741)	1	1	1	0
+I14853.AG	I14853	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	M	1288-1389 calCE (655±15 BP, PSUAMS-7676)	Direct: IntCal20	0	0	1	0
+I14897.AG.TW	I14897	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	F	1295-1394 calCE (640±15 BP, PSUAMS-7677)	Direct: IntCal20	0	0	1	0
+I14898.AG	I14898	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	F	1282-1389 calCE (665±20 BP, PSUAMS-9125)	Direct: IntCal20	0	0	1	0
+I14901.AG	I14901	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	F	1250-1400 CE	Context: Date(s) from same site (I14897, I14737, I14851, I14853, I14741)	1	1	1	0
+I14903.AG	I14903	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	F	1250-1400 CE	Context: Date(s) from same site (I14897, I14737, I14851, I14853, I14741)	1	1	1	0
+I14904.AG	I14904	jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	M	1296-1390 calCE (643±11 BP) [R_combine: (655±15 BP, PSUAMS-9127), (630±15 BP, PSUAMS-10333)]	Direct: IntCal20, R_combine	0	0	1	0
+I14986.AG	I14986	jewish	Czechia	Radovesice-1 (Ústecký Region, Litoměřice District)	M	350-250 BCE	Context: Archaeological	0	0	0	0
+I15049.AG	I15049	jewish	Czechia	Radovesice-2 (Ústecký Region, Litoměřice District)	M	400-250 BCE	Context: Archaeological	0	0	0	0
+I15520.AG	I15520	jewish	Serbia	Viminacium-Vise-Grobalja (Braničevo District, Požarevac Municipality, Kostolac)	M	207-326 calCE (1810±20 BP, PSUAMS-9559)	Direct: IntCal20	0	0	0	0
+I15552.AG	I15552	jewish	Serbia	Timacum-Minus-Slog (Zaječar District, Knjaževac Municipality, Ravna)	M	350-450 CE	Context: Date(s) from same site (I15551, I15544, I15545)	0	0	0	0
+I15729.AG	I15729	lake_sevan	Armenia	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	F	1250-1150 BCE	Context: Archaeological	0	0	0	0
+I15731.AG	I15731	lake_sevan	Armenia	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	M	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I15732.AG	I15732	lake_sevan	Armenia	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	M	1439-1293 calBCE (3110±25 BP, PSUAMS-7162)	Direct: IntCal20	0	0	0	0
+I15733.AG	I15733	lake_sevan	Armenia	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	M	1434-1300 calBCE (3110±20 BP, UCIAMS-226541, PSUG-5449)	Direct: IntCal20	0	0	0	0
+I15734.AG	I15734	lake_sevan	Armenia	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	F	1438-1302 calBCE (3115±20 BP, PSUAMS-7201)	Direct: IntCal20	0	0	0	0
+I15742.AG	I15742	jewish	Croatia	Trogir (Split-Dalmatia County, Grad Trogir, Matije Gupca 15)	F	661-775 calCE (1311±16 BP, MAMS-38382)	Direct: IntCal20	1	1	1	0
+I15748.AG	I15748	lake_sevan	Armenia	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	F	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I15749.AG	I15749	lake_sevan	Armenia	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	F	1250-1150 BCE	Context: Date(s) on relative I15733	0	0	0	0
+I15750.AG	I15750	lake_sevan	Armenia	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	F	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I15951.AG	I15951	jewish	Czechia	Radovesice-2 (Ústecký Region, Litoměřice District)	M	385-206 calBCE (2240±20 BP, PSUAMS-10101)	Direct: IntCal20	0	0	0	0
+I16268.AG	I16268	jewish	Czechia	Praha-Jinonice (Prague Region, Prague District, Prague-5)	F	400-200 BCE	Context: Archaeological	0	0	0	0
+I1639.AG	I1639	jewish	Armenia	Aghitu (Syunik Province, Sisian Municipality)	F	33 calBCE - 201 calCE (1947±26 BP, OxA-3163)	Direct: IntCal20	0	0	0	0
+I16441.AG	I16441	jewish	United Kingdom	Harlyn Bay (England, Cornwall, Padstow, Harlyn)	F	800 BCE - 43 CE	Context: Archaeological	0	0	0	0
+I16508.AG	I16508	jewish	United Kingdom	Wolverton (England, Buckinghamshire)	M	607-774 calCE (1360±30 BP, SUERC-31585)	Direct: IntCal20	1	1	1	0
+I1661.AG	I1661	middle_east	Iran	Seh Gabi (Kermanshah Province, Kangavar County)	F	4700-4461 calBCE (5740±40 BP, Poz-81104)	Direct: IntCal20	0	0	0	0
+I1662.AG	I1662	middle_east	Iran	Seh Gabi (Kermanshah Province, Kangavar County)	M	4836-4610 calBCE (5860±40 BP, Poz-81105)	Direct: IntCal20	0	0	0	0
+I16641.AG	I16641	jewish	Russia	Starokirgizovo (Bashkortostan, Ilishevsky District, Starokirgizovo Village)	M	200-1 BCE	Context: Archaeological	0	0	0	0
+I16644.AG	I16644	jewish	Russia	Starokirgizovo (Bashkortostan, Ilishevsky District, Starokirgizovo Village)	F	94 calBCE - 58 calCE (2030±20 BP, PSUAMS-10313)	Direct: IntCal20	0	0	0	0
+I16645.AG	I16645	jewish	Russia	Starokirgizovo (Bashkortostan, Ilishevsky District, Starokirgizovo Village)	M	200-1 BCE	Context: Archaeological	0	0	0	0
+I1665.AG	I1665	middle_east	Iran	Seh Gabi (Kermanshah Province, Kangavar County)	F	3957-3792 calBCE (5070±30 BP, Poz-81106)	Direct: IntCal20	0	0	0	0
+I1670.AG	I1670	middle_east	Iran	Seh Gabi (Kermanshah Province, Kangavar County)	F	4840-4615 calBCE (5870±40 BP, Poz-81107)	Direct: IntCal20	0	0	0	0
+I1671.AG.TW	I1671	middle_east	Iran	Seh Gabi (Kermanshah Province, Kangavar County)	M	5840-5636 calBCE (6850±50 BP, OxA-33168)	Direct: IntCal20	0	0	0	0
+I1674.AG.TW	I1674	middle_east	Iran	Seh Gabi (Kermanshah Province, Kangavar County)	M	3978-3798 calBCE (5105±35 BP, Poz-81108)	Direct: IntCal20	0	0	0	0
+I16744.AG	I16744	jewish	Hungary	Hajdúböszörmény-Homokbánya-4 (Hajdú-Bihar County, Hajdúböszörmény)	F	600-650 CE	Context: Archaeological	1	1	1	0
+I16751.AG	I16751	jewish	Hungary	Visonta-Nagycsapás (Heves County, Gyöngyös)	F	700-800 CE	Context: Archaeological	1	1	1	0
+I17016.AG	I17016	jewish	United Kingdom	Dibbles Farm (England, Somerset, Christon)	M	377-178 calBCE (2210±30 BP, SUERC-94984)	Direct: IntCal20	0	0	0	0
+I17263.AG	I17263	jewish	United Kingdom	Danebury (England, Hampshire, Nether Wallop)	F	346-52 calBCE (2133±26 BP, OxA-25958)	Direct: IntCal20	0	0	0	0
+I18166.AG	I18166	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)	F	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18167.AG	I18167	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)	F	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18168.AG	I18168	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)	M	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18193.AG	I18193	jewish	Spain	Villaricos (Andalusia, Almería, Cuevas del Almazora)	M	357-167 calBCE (2180±20 BP, PSUAMS-7844)	Direct: IntCal20	0	0	0	0
+I18226.AG	I18226	jewish	Hungary	Tiszavasvári-Városföldje (Szabolcs-Szatmár-Bereg County, Tiszavasvári)	F	400-232 calBCE (2285±20 BP, PSUAMS-10135)	Direct: IntCal20	0	0	0	0
+I18267.AG	I18267	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)	F	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18269.AG	I18269	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)	F	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18270.AG	I18270	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)	F	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18271.AG	I18271	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)	F	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18272.AG	I18272	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)	F	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18273.AG	I18273	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)	F	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18274.AG	I18274	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)	F	1250-1150 BCE	Context: Archaeological	0	0	0	0
+I18275.AG	I18275	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)	F	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18276.AG	I18276	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)	M	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18277.AG	I18277	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)	M	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18278.AG	I18278	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)	F	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18279.AG	I18279	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)	F	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18280.AG	I18280	lake_sevan	Armenia	Lchashen (Gegharkunik Province, Sevan Municipality)	F	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18467.AG	I18467	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	F	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18468.AG	I18468	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	M	1150-1050 BCE	Context: Archaeological	0	0	0	0
+I18469.AG	I18469	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	M	1050-750 BCE	Context: Archaeological	0	0	0	0
+I18470.AG	I18470	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	M	1550-1300 BCE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	0	0
+I18472.AG	I18472	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	F	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18478.AG	I18478	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	M	1000-600 BCE	Context: Archaeological	0	0	0	0
+I18479.AG	I18479	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	F	1250-1150 BCE	Context: Archaeological	0	0	0	0
+I18481.AG	I18481	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	M	1150-1050 BCE	Context: Archaeological	0	0	0	0
+I18483.AG	I18483	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	F	1250-1150 BCE	Context: Archaeological	0	0	0	0
+I18486.AG	I18486	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	M	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I18487.AG	I18487	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	F	1500-1350 BCE	Context: Archaeological	0	0	0	0
+I18743.AG	I18743	jewish	Hungary	Albertirsa-Szentmártoni-ut (Pest County, Cegléd)	F	600-650 CE	Context: Archaeological	1	1	1	0
+I18830.AG	I18830	jewish	Croatia	Velim-Kosa (Zadar County, Grad Benkovac)	M	500-1 BCE	Context: Archaeological	0	0	0	0
+I19104.AG	I19104	jewish	Russia	Novinki (Samara Region, Volzhsky District, Novinki Village)	M	700-900 CE	Context: Archaeological	1	1	1	0
+I19110.AG	I19110	jewish	Russia	Bartym (Bashkortostan, Karaidelsky District, Bartym Village)	M	400-600 CE	Context: Archaeological	0	0	1	0
+I19265.AG	I19265	jewish	Russia	Birsk 2 (Bashkortostan Republic of, Birsky District, Birsk Municipality)	M	200-800 CE	Context: Archaeological	1	1	1	0
+I19266.AG	I19266	jewish	Russia	Birsk 2 (Bashkortostan Republic of, Birsky District, Birsk Municipality)	M	200-800 CE	Context: Archaeological	1	1	1	0
+I19321.AG	I19321	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	M	1150-1050 BCE	Context: Archaeological	0	0	0	0
+I19323.AG	I19323	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	M	1500-1350 BCE	Context: Archaeological	0	0	0	0
+I19324.AG	I19324	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	F	1050-750 BCE	Context: Archaeological	0	0	0	0
+I19325.AG	I19325	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	M	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I19326.AG	I19326	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	M	1250-1150 BCE	Context: Archaeological	0	0	0	0
+I19327.AG	I19327	jewish	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	M	370-197 calBCE (2210±20 BP, PSUAMS-9005)	Direct: IntCal20	0	0	0	0
+I19328.AG	I19328	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	F	904-814 calBCE (2715±20 BP, PSUAMS-8888)	Direct	0	0	0	0
+I19329.AG	I19329	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	M	1385-1131 calBCE (3015±25 BP, PSUAMS-9006)	Direct: IntCal20	0	0	0	0
+I1944.AG	I1944	middle_east	Iran	Ganj Dareh (Hamadan Province, Tuyserkan)	F	8000-7700 BCE	Context: Archaeological	0	0	0	0
+I1945.AG.TW.BY	I1945	middle_east	Iran	Ganj Dareh (Hamadan Province, Tuyserkan)	M	8000-7700 BCE	Context: Archaeological	0	0	0	0
+I1946.AG	I1946	middle_east	Iran	Ganj Dareh (Hamadan Province, Tuyserkan)	M	8200-7850 BCE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	0	0
+I1947.AG	I1947	middle_east	Iran	Ganj Dareh (Hamadan Province, Tuyserkan)	M	8211-7827 calBCE (8860±30 BP, Beta-432800)	Direct: IntCal20	0	0	0	0
+I1949.AG	I1949	middle_east	Iran	Ganj Dareh (Hamadan Province, Tuyserkan)	M	8242-7954 calBCE (8915±40 BP, PSUAMS-2261)	Direct: IntCal20	0	0	0	0
+I19500.AG	I19500	jewish	Bulgaria	Rozovo (Stara Zagora Province, Kazanlak Municipality)	M	300-200 BCE	Context: Archaeological	0	0	0	0
+I1954.AG.BY	I1954	middle_east	Iran	Ganj Dareh (Hamadan Province, Tuyserkan)	M	8295-7976 calBCE (9000±40 BP, Beta-436170)	Direct: IntCal20	0	0	0	0
+I1955.AG	I1955	middle_east	Iran	Ganj Dareh (Hamadan Province, Tuyserkan)	F	1480-1640 calCE (330±30 BP, Beta-432801)	Direct: IntCal20	0	0	0	0
+I19910.AG	I19910	jewish	United Kingdom	East Kent Access Road (England, Kent, Ramsgate)	F	172-405 calCE (1844±25 BP, SUERC-132757)	Direct: IntCal20	0	0	0	0
+I19991.AG.TW	I19991	jewish	Spain	Monte Bernorio (Castilla y León, Palencia, Villarén de Valdivia)	M	200-1 BCE	Context: Archaeological	0	0	0	0
+I20000.AG	I20000	jewish	Turkey	Camandras-and-Dalagöz (Muğla, Yatağan)	M	27 BCE - 476 CE	Context: Archaeological	0	0	0	0
+I20436.AG	I20436	lake_sevan	Armenia	Sarukhan (Gegharkunik Province, Gavar Municipality)	M	1199-989 calBCE (2890±25 BP, PSUAMS-11923)	Direct: IntCal20	0	0	0	0
+I20439.AG	I20439	lake_sevan	Armenia	Sarukhan (Gegharkunik Province, Gavar Municipality)	F	1012-906 calBCE (2810±20 BP, PSUAMS-8889)	Direct	0	0	0	0
+I20440.AG	I20440	lake_sevan	Armenia	Sarukhan (Gegharkunik Province, Gavar Municipality)	F	1263-1121 calBCE (2970±20 BP, PSUAMS-9011)	Direct: IntCal20	0	0	0	0
+I20441.AG	I20441	lake_sevan	Armenia	Sarukhan (Gegharkunik Province, Gavar Municipality)	M	900-805 calBCE (2690±20 BP, PSUAMS-9012)	Direct: IntCal20	0	0	0	0
+I20443.AG	I20443	lake_sevan	Armenia	Sarukhan (Gegharkunik Province, Gavar Municipality)	M	1013-846 calBCE (2795±25 BP, PSUAMS-9013)	Direct: IntCal20	0	0	0	0
+I20571.AG	I20571	jewish	Turkey	Çapalıbağ (Aegean, Muğla, Yatağan )	M	1444-1618 calCE (400±20 BP, PSUAMS-8836)	Direct: IntCal20	0	0	0	0
+I2062.SG	I2062	mediterranean	Israel	Tel Shadud (Northern Disctrict, Yizre'el)	M	1384-1112 calBCE (2990±35 BP, Poz-83506)	Direct: IntCal20	0	0	0	0
+I20661.AG	I20661	jewish	United Kingdom	West Heslerton (England, North Yorkshire, Vale of Pickering)	M	400-600 CE	Context: Archaeological	0	0	1	0
+I20668.AG	I20668	jewish	United Kingdom	West Heslerton (England, North Yorkshire, Vale of Pickering)	F	400-600 CE	Context: Archaeological	0	0	1	0
+I20691.AG	I20691	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	750-1050 CE	Context: Date(s) from same family (I20692, I21108)	1	1	1	1
+I20692.AG	I20692	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	675-775 calCE (1270±15 BP, PSUAMS-9528)	Direct: IntCal20	1	1	1	0
+I20693.AG	I20693	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	850-1100 CE	Method: Radiocarbon dated close genetic relatives	1	1	1	1
+I20694.AG	I20694	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	897-1025 calCE (1065±20 BP, PSUAMS-10363)	Direct: IntCal20	1	1	1	1
+I20695.AG	I20695	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	850-1100 CE	Method: Radiocarbon dated close genetic relatives	1	1	1	1
+I20696.AG	I20696	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	750-1050 CE	Context: Date(s) from same family (I20692, I21108)	1	1	1	1
+I20697.AG	I20697	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	600-850 CE	Method: Radiocarbon dated close genetic relatives	1	1	1	0
+I20698.AG	I20698	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	991-1036 calCE (1020±20 BP, PSUAMS-10364)	Direct: IntCal20	1	1	1	1
+I20699.AG	I20699	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	750-1050 CE	Context: Date(s) from same family (I20692, I21108)	1	1	1	1
+I20700.AG	I20700	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	1036-1159 calCE (940±20 BP, PSUAMS-12153)	Direct: IntCal20	1	1	1	1
+I20701.AG	I20701	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	1025-1152 calCE (975±15 BP, PSUAMS-12545)	Direct: IntCal20	1	1	1	1
+I20702.AG	I20702	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	750-1050 CE	Context: Date(s) from same family (I20692, I21108)	1	1	1	1
+I20703.AG	I20703	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	650-773 calCE (1340±20 BP, PSUAMS-12154)	Direct: IntCal20	1	1	1	0
+I20704.AG	I20704	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	900-1150 CE	Method: Radiocarbon dated close genetic relatives	1	1	1	1
+I20705.AG	I20705	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	900-1150 CE	Method: Radiocarbon dated close genetic relatives	1	1	1	1
+I20706.AG	I20706	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	750-1050 CE	Context: Date(s) from same family (I20692, I21108)	1	1	1	1
+I20707.AG	I20707	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	750-1050 CE	Context: Date(s) from same family (I20692, I21108)	1	1	1	1
+I20708.AG	I20708	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	750-1050 CE	Context: Date(s) from same family (I20692, I21108)	1	1	1	1
+I20709.AG	I20709	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	772-893 calCE (1185±20 BP, PSUAMS-12155)	Direct: IntCal20	1	1	1	0
+I20710.AG	I20710	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	900-1150 CE	Method: Radiocarbon dated close genetic relatives	1	1	1	1
+I20723.AG	I20723	middle_east	Yemen	Sayiher Di Hadiboh (Soqotra, Qalansiyah)	F	950-1300 CE	Context: Other individual from same site and context (I21117)	1	1	1	1
+I20752.AG	I20752	jewish	Hungary	Köröm-Kápolnadomb (Jász-Nagykun-Szolnok County, Szolnok)	F	394-208 calBCE (2260±20 BP, PSUAMS-10202)	Direct: IntCal20	0	0	0	0
+I20983.AG	I20983	jewish	United Kingdom	Suddern Farm (England, Hampshire, Middle Wallop)	F	450-1 BCE	Context: Date(s) from same site (I16609, I16611, I17261, I17262)	0	0	0	0
+I20989.AG	I20989	jewish	United Kingdom	Danebury (England, Hampshire, Nether Wallop)	M	354-59 calBCE (2157±26 BP, OxA-25955)	Direct: IntCal20	0	0	0	0
+I21107.AG	I21107	middle_east	Yemen	Wadi Asserho (Soqotra, Nouged)	F	1039-1158 calCE (940±15 BP, PSUAMS-9538)	Direct: IntCal20	1	1	1	1
+I21108.AG	I21108	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	993-1030 calCE (1025±15 BP, PSUAMS-9539)	Direct: IntCal20	1	1	1	1
+I21113.AG	I21113	middle_east	Yemen	Wadi Asserho (Soqotra, Nouged)	F	1045-1211 calCE (950±20 BP, PSUAMS-12043)	Direct: IntCal20	1	1	1	1
+I21114.AG	I21114	middle_east	Yemen	Wadi Asserho (Soqotra, Nouged)	M	783-880 calCE (1210±15 BP, PSUAMS-12278)	Direct: IntCal20	1	1	1	0
+I21115.AG	I21115	middle_east	Yemen	Jaher Di Aberho (Soqotra, Qalansiyah)	F	670-775 calCE (1275±20 BP, PSUAMS-12098)	Direct: IntCal20	1	1	1	0
+I21116.AG	I21116	jewish,middle_east	Yemen	Jaher Di Aberho (Soqotra, Qalansiyah)	M	645-759 calCE (1355±20 BP, PSUAMS-12099)	Direct: IntCal20	1	1	1	0
+I21117.AG	I21117	middle_east	Yemen	Sayiher Di Hadiboh (Soqotra, Qalansiyah)	M	1050-1220 calCE (885±20 BP, PSUAMS-10366)	Direct: IntCal20	1	1	1	1
+I21118.AG	I21118	middle_east	Yemen	Sayiher Di Hadiboh (Soqotra, Qalansiyah)	M	993-1149 calCE (995±15 BP, PSUAMS-12279)	Direct: IntCal20	1	1	1	1
+I21182.AG	I21182	jewish	United Kingdom	Yarnton (England, Oxfordshire)	M	400-200 BCE	Context: Archaeological	0	0	0	0
+I21276.AG	I21276	jewish	United Kingdom	Gravelly Guy (England, Oxfordshire, Stanton Harcourt)	F	381-201 calBCE (2224±24 BP, SUERC-104569)	Direct: IntCal20	0	0	0	0
+I21310.AG	I21310	jewish	United Kingdom	Battlesbury Bowl (England, Wiltshire)	F	386 calBCE - 58 calCE (2127±85 BP, NZA-13632)	Direct: IntCal20	0	0	0	0
+I21850.AG	I21850	jewish	Italy	Caserma Tukory (Sicily, Palermo)	M	144 calBCE - 15 calCE (2052±16 BP) [R_Combine: (2030±20 BP, PSUAMS-9200), (2080±23 BP, RTD-11157)]	Direct: IntCal20; R_combine	0	0	0	0
+I2189.AG	I2189	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	M	1600-1500 BCE	Context: Archaeological	0	0	0	0
+I21964.AG	I21964	jewish	Italy	Tharros (Sardinia, Oristano, Cabras)	M	174-49 calBCE (2105±20 BP, PSUAMS-9207)	Direct: IntCal20	0	0	0	0
+I2198.AG	I2198	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	M	1506-1431 calBCE (3207±20 BP, RTK-7898)	Direct: IntCal20	0	0	0	0
+I2200.AG	I2200	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	F	1600-1500 BCE	Context: Archaeological	0	0	0	0
+I22060.AG	I22060	jewish	United Kingdom	East Coast Pipeline (field 9) (England, East Riding of Yorkshire, Thornholme)	M	343-1 calBCE (2105±35 BP, SUERC-33543)	Direct: IntCal20	0	0	0	0
+I22119.AG	I22119	jewish	Italy	Tharros (Sardinia, Oristano, Cabras)	M	361-177 calBCE (2200±20 BP, PSUAMS-8838)	Direct: IntCal20	0	0	0	0
+I22122.AG	I22122	jewish	Italy	Tharros (Sardinia, Oristano, Cabras)	M	541-402 calBCE (2400±20 BP, PSUAMS-9238)	Direct: IntCal20	0	0	0	0
+I2323.AG	I2323	middle_east	Iran	Hajji Firuz (West Azerbaijan Province, Naqadeh County)	F	6064-5846 calBCE (7090±50 BP, Poz-81115)	Direct: IntCal20	0	0	0	0
+I2327.AG	I2327	middle_east	Iran	Hajji Firuz (West Azerbaijan Province, Naqadeh County)	M	1201-1015 calBCE (2910±20 BP, PSUAMS-4413)	Direct: IntCal20	0	0	0	0
+I2337.AG	I2337	middle_east	Iran	Tepe Hissar (Semnan Province, Damghan)	M	3640-3518 calBCE (4780±30 BP, PSUAMS-1919)	Direct: IntCal20	0	0	0	0
+I24208.AG	I24208	jewish	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	M	538-399 calBCE (2390±20 BP, PSUAMS-11777)	Direct: IntCal20	0	0	0	0
+I24213.AG	I24213	jewish	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	F	515-392 calBCE (2370±20 BP, PSUAMS-11778)	Direct: IntCal20	0	0	0	0
+I24230.AG	I24230	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1220-1271 calCE (800±20 BP, PSUAMS-11954)	Direct: IntCal20	1	1	1	0
+I24236.AG	I24236	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1300-1650 CE	Context: Date(s) from same family (I24525,I24238,I24517,I24610)	0	0	1	0
+I24237.AG	I24237	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1400-1600 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24238.AG	I24238	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1439-1474 calCE (425±15 BP, PSUAMS-10003)	Direct: IntCal20	0	0	0	0
+I24240.AG	I24240	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1200-1400 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	1	1	1	0
+I24241.AG	I24241	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1200-1650 CE	Context: Date(s) from same site (I24251, I24610, I24265, I24517, I24238, I24576, I24529, I24518, I24527, I24255, I24525, I24526, I24530, I24595, I24230, I24259)	1	1	1	0
+I24242.AG	I24242	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1200-1500 CE	Context: Date(s) from relatives (I24526, I24530)	1	1	1	0
+I24243.AG	I24243	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1400-1600 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24244.AG	I24244	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1200-1650 CE	Context: Date(s) from same site (I24251, I24610, I24265, I24517, I24238, I24576, I24529, I24518, I24527, I24255, I24525, I24526, I24530, I24595, I24230, I24259)	1	1	1	0
+I24246.AG	I24246	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1300-1550 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24247.AG	I24247	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1300-1500 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24249.AG	I24249	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1150-1350 CE	Context: Date(s) from relative (I24230)	1	1	1	0
+I24250.AG	I24250	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1200-1650 CE	Context: Date(s) from same site (I24251, I24610, I24265, I24517, I24238, I24576, I24529, I24518, I24527, I24255, I24525, I24526, I24530, I24595, I24230, I24259)	1	1	1	0
+I24251.AG	I24251	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1523-1655 calCE (285±15 BP, PSUAMS-11955)	Direct: IntCal20	0	0	0	0
+I24252.AG	I24252	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1200-1400 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	1	1	1	0
+I24253.AG	I24253	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1200-1500 CE	Context: Date(s) from relatives (I24526, I24530)	1	1	1	0
+I24254.AG	I24254	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1200-1650 CE	Context: Date(s) from same site (I24251, I24610, I24265, I24517, I24238, I24576, I24529, I24518, I24527, I24255, I24525, I24526, I24530, I24595, I24230, I24259)	1	1	1	0
+I24255.AG	I24255	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1306-1401 calCE (600±15 BP, PSUAMS-11595)	Direct: IntCal20	0	0	1	0
+I24256.AG	I24256	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1400-1650 CE	Context: Relative of I24265	0	0	1	0
+I24257.AG	I24257	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1400-1600 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24258.AG	I24258	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1200-1650 CE	Context: Date(s) from same site (I24251, I24610, I24265, I24517, I24238, I24576, I24529, I24518, I24527, I24255, I24525, I24526, I24530, I24595, I24230, I24259)	1	1	1	0
+I24259.AG	I24259	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1216-1271 calCE (810±20 BP, PSUAMS-10004)	Direct: IntCal20	1	1	1	0
+I24260.AG	I24260	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1300-1650 CE	Context: Date(s) from same family (I24525,I24238,I24517,I24610)	0	0	1	0
+I24261.AG	I24261	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1400-1500 CE	Context: Date(s) from relatives (I24529)	0	0	1	0
+I24262.AG	I24262	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1300-1500 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24264.AG	I24264	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1300-1550 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24265.AG	I24265	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1447-1621 calCE (390±20 BP, PSUAMS-11907)	Direct: IntCal20	0	0	0	0
+I24297.AG	I24297	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1350-1550 CE	Context: Date(s) from relative (I24499)	0	0	1	0
+I24298.AG	I24298	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24299.AG	I24299	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1490-1639 calCE (330±20 BP, PSUAMS-11956)	Direct: IntCal20	0	0	0	0
+I24339.AG	I24339	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1450-1700 CE	Context: Relative of I24502	0	0	0	0
+I24340.AG	I24340	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24341.AG	I24341	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24346.AG	I24346	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1450-1700 CE	Context: Relative of I24502	0	0	0	0
+I24347.AG	I24347	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24348.AG	I24348	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1350-1550 CE	Context: Date(s) from relative (I24499)	0	0	1	0
+I24496.AG	I24496	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1302-1400 calCE (610±20 BP, PSUAMS-10006)	Direct: IntCal20	0	0	1	0
+I24497.AG	I24497	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1423-1455 calCE (460±20 BP, PSUAMS-10007)	Direct: IntCal20	0	0	0	0
+I24498.AG	I24498	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24499.AG	I24499	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1431-1475 calCE (435±20 BP, PSUAMS-11957)	Direct: IntCal20	0	0	0	0
+I24500.AG	I24500	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1250-1550 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	1	1	1	0
+I24501.AG	I24501	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1525-1795 calCE (265±20 BP, PSUAMS-10008)	Direct: IntCal20	0	0	0	0
+I24502.AG	I24502	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1520-1647 calCE (300±15 BP, PSUAMS-11925)	Direct: IntCal20	0	0	0	0
+I24503.AG	I24503	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1350-1550 CE	Context: Date(s) from relative (I24499)	0	0	1	0
+I24504.AG	I24504	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1329-1436 calCE (530±20 BP, PSUAMS-11958)	Direct: IntCal20	0	0	1	0
+I24505.AG	I24505	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24506.AG	I24506	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24507.AG	I24507	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1350-1550 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24508.AG	I24508	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1453-1625 calCE (375±20 BP, PSUAMS-10009)	Direct: IntCal20	0	0	0	0
+I24509.AG	I24509	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24510.AG	I24510	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1448-1615 calCE (395±15 BP, PSUAMS-10010)	Direct: IntCal20	0	0	0	0
+I24511.AG	I24511	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24512.AG	I24512	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1295-1391 calCE (645±15 BP, PSUAMS-11959)	Direct: IntCal20	0	0	1	0
+I24513.AG	I24513	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24515.AG	I24515	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1250-1450 CE	Context: Date(s) from relative (I24512)	1	1	1	0
+I24517.AG	I24517	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1439-1615 calCE (410±20 BP, PSUAMS-10011)	Direct: IntCal20	0	0	0	0
+I24518.AG	I24518	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1414-1444 calCE (490±15 BP, PSUAMS-11960)	Direct: IntCal20	0	0	0	0
+I24519.AG	I24519	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1300-1550 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24520.AG	I24520	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1350-1550 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24522.AG	I24522	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1200-1650 CE	Context: Date(s) from same site (I24251, I24610, I24265, I24517, I24238, I24576, I24529, I24518, I24527, I24255, I24525, I24526, I24530, I24595, I24230, I24259)	1	1	1	0
+I24523.AG	I24523	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1200-1650 CE	Context: Date(s) from same site (I24251, I24610, I24265, I24517, I24238, I24576, I24529, I24518, I24527, I24255, I24525, I24526, I24530, I24595, I24230, I24259)	1	1	1	0
+I24524.AG	I24524	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1200-1650 CE	Context: Date(s) from same site (I24251, I24610, I24265, I24517, I24238, I24576, I24529, I24518, I24527, I24255, I24525, I24526, I24530, I24595, I24230, I24259)	1	1	1	0
+I24525.AG	I24525	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1305-1400 calCE (605±15 BP, PSUAMS-10012)	Direct: IntCal20	0	0	1	0
+I24526.AG	I24526	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1273-1378 calCE (705±20 BP, PSUAMS-11961)	Direct: IntCal20	1	1	1	0
+I24527.AG	I24527	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1402-1439 calCE (515±20 BP, PSUAMS-11915)	Direct: IntCal20	0	0	0	0
+I24528.AG	I24528	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1300-1650 CE	Context: Date(s) from same family (I24525,I24238,I24517,I24610)	0	0	1	0
+I24529.AG	I24529	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1421-1447 calCE (480±15 BP, PSUAMS-10205)	Direct: IntCal20	0	0	0	0
+I24530.AG	I24530	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1273-1378 calCE (705±20 BP, PSUAMS-11962)	Direct: IntCal20	1	1	1	0
+I24531.AG	I24531	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1350-1500 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24532.AG	I24532	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1400-1600 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24554.AG	I24554	jewish	Italy	Birgi (Sicily, Trapani, Marsala)	M	149 calBCE - 18 calCE (2052±19 BP) [R_Combine: (2041±42 BP, RTD-11183), (2055±20 BP, PSUAMS-9226)]	Direct: IntCal20; R_combine	0	0	0	0
+I24555.AG	I24555	jewish	Italy	Birgi (Sicily, Trapani, Marsala)	M	386-207 calBCE (2244±18 BP) [R_Combine: (2255±20 BP, PSUAMS-9227), (2202±39 BP, RTD-11184)]	Direct: IntCal20; R_Combine	0	0	0	0
+I24567.AG	I24567	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1300-1650 CE	Context: Date(s) from same family (I24525,I24238,I24517,I24610)	0	0	1	0
+I24568.AG	I24568	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1250-1450 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	1	1	1	0
+I24569.AG	I24569	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1350-1500 CE	Context: Date(s) from relative (I24593)	0	0	1	0
+I24570.AG	I24570	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24572.AG	I24572	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1200-1650 CE	Context: Date(s) from same site (I24251, I24610, I24265, I24517, I24238, I24576, I24529, I24518, I24527, I24255, I24525, I24526, I24530, I24595, I24230, I24259)	1	1	1	0
+I24573.AG	I24573	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1300-1550 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24574.AG	I24574	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1200-1500 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	1	1	1	0
+I24575.AG	I24575	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1200-1650 CE	Context: Date(s) from same site (I24251, I24610, I24265, I24517, I24238, I24576, I24529, I24518, I24527, I24255, I24525, I24526, I24530, I24595, I24230, I24259)	1	1	1	0
+I24576.AG	I24576	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1428-1455 calCE (455±15 BP, PSUAMS-11596)	Direct: IntCal20	0	0	0	0
+I24577.AG	I24577	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1250-1450 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	1	1	1	0
+I24578.AG	I24578	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1200-1650 CE	Context: Date(s) from same site (I24251, I24610, I24265, I24517, I24238, I24576, I24529, I24518, I24527, I24255, I24525, I24526, I24530, I24595, I24230, I24259)	1	1	1	0
+I24579.AG	I24579	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1350-1500 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24580.AG	I24580	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1150-1350 CE	Context: Relative of I24595	1	1	1	0
+I24581.AG	I24581	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1300-1550 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24582.AG	I24582	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1300-1650 CE	Context: Date(s) from same family (I24525,I24238,I24517,I24610)	0	0	1	0
+I24583.AG	I24583	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1300-1650 CE	Context: Date(s) from same family (I24525,I24238,I24517,I24610)	0	0	1	0
+I24584.AG	I24584	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1200-1650 CE	Context: Date(s) from same site (I24251, I24610, I24265, I24517, I24238, I24576, I24529, I24518, I24527, I24255, I24525, I24526, I24530, I24595, I24230, I24259)	1	1	1	0
+I24585.AG	I24585	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1300-1450 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24586.AG	I24586	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1200-1650 CE	Context: Date(s) from same site (I24251, I24610, I24265, I24517, I24238, I24576, I24529, I24518, I24527, I24255, I24525, I24526, I24530, I24595, I24230, I24259)	1	1	1	0
+I24587.AG	I24587	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1300-1650 CE	Context: Date(s) from same family (I24525,I24238,I24517,I24610)	0	0	1	0
+I24588.AG	I24588	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24589.AG	I24589	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24590.AG	I24590	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1311-1410 calCE (580±20 BP, PSUAMS-11908)	Direct: IntCal20	0	0	1	0
+I24591.AG	I24591	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24592.AG	I24592	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24593.AG	I24593	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1397-1437 calCE (525±20 BP, PSUAMS-11963)	Direct: IntCal20	0	0	1	0
+I24594.AG	I24594	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1200-1500 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	1	1	1	0
+I24595.AG	I24595	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1221-1273 calCE (795±20 BP, PSUAMS-11916)	Direct: IntCal20	1	1	1	0
+I24596.AG	I24596	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1350-1550 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24597.AG	I24597	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24598.AG	I24598	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1465-1633 calCE (355±20 BP, PSUAMS-11926)	Direct: IntCal20	0	0	0	0
+I24603.AG	I24603	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24604.AG	I24604	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24605.AG	I24605	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1400-1500 CE	Context: Date(s) from relatives (I24606)	0	0	1	0
+I24606.AG	I24606	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1410-1446 calCE (490±20 BP, PSUAMS-10206)	Direct: IntCal20	0	0	0	0
+I24607.AG	I24607	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1300-1650 CE	Context: Date(s) from relative (I24508, I24504)	0	0	1	0
+I24608.AG	I24608	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	F	1250-1450 CE	Context: Date(s) from relative (I24512)	1	1	1	0
+I24609.AG	I24609	pacific	USA	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	M	1300-1800 CE	Context: Date(s) from same site (I24496, I24497, I24510, I24508, I24501,I24606)	0	0	1	0
+I24610.AG	I24610	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1501-1641 calCE (320±15 BP, PSUAMS-10013)	Direct: IntCal20	0	0	0	0
+I24612.AG	I24612	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1300-1650 CE	Context: Date(s) from same family (I24525,I24238,I24517,I24610)	0	0	1	0
+I24613.AG	I24613	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1200-1500 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	1	1	1	0
+I24614.AG	I24614	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1300-1600 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I24615.AG	I24615	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1200-1650 CE	Context: Date(s) from same site (I24251, I24610, I24265, I24517, I24238, I24576, I24529, I24518, I24527, I24255, I24525, I24526, I24530, I24595, I24230, I24259)	1	1	1	0
+I24616.AG	I24616	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	F	1200-1650 CE	Context: Date(s) from same site (I24251, I24610, I24265, I24517, I24238, I24576, I24529, I24518, I24527, I24255, I24525, I24526, I24530, I24595, I24230, I24259)	1	1	1	0
+I24617.AG	I24617	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1300-1550 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	1	0
+I25082.AG	I25082	pacific	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	M	1465-1633 calCE (355±20 BP, PSUAMS-12276)	Direct: IntCal20	0	0	0	0
+I2512.AG	I2512	middle_east	Iran	Tepe Hissar (Semnan Province, Damghan)	M	2917-2786 calBCE (4265±25 BP, PSUAMS-1914)	Direct: IntCal20	0	0	0	0
+I2514.SG	I2514	middle_east	Iran	Tepe Hissar (Semnan Province, Damghan)	M	2471-2299 calBCE (3915±25 BP, PSUAMS-1918)	Direct: IntCal20	0	0	0	0
+I25187.AG	I25187	pacific	Guam	Haputo (Finegayan Station)	F	1000-1700 CE	Context: Archaeological	1	1	1	1
+I25188.AG	I25188	pacific	Guam	Haputo (Finegayan Station)	M	1000-1700 CE	Context: Archaeological	1	1	1	1
+I25190.AG	I25190	pacific	Guam	Haputo (Finegayan Station)	F	1000-1700 CE	Context: Archaeological	1	1	1	1
+I25191.AG	I25191	pacific	Guam	Haputo (Finegayan Station)	F	1000-1700 CE	Context: Archaeological	1	1	1	1
+I26707.AG	I26707	jewish	Croatia	Trogir-Dragulin (Split-Dalmatia County, Grad Trogir)	F	1-200 CE	Context: Archaeological	0	0	0	0
+I26709.AG	I26709	jewish,mediterranean	Croatia	Trogir-Dobrić (Split-Dalmatia County, Općina Marina)	F	300-600 CE	Context: Archaeological	0	0	1	0
+I26752.AG	I26752	jewish	Croatia	Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)	M	200-300 CE	Context: Archaeological	0	0	0	0
+I26753.AG	I26753	jewish,mediterranean	Croatia	Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)	M	200-300 CE	Context: Archaeological	0	0	0	0
+I26762.AG	I26762	jewish	Croatia	Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)	F	300-450 CE	Context: Archaeological	0	0	0	0
+I26763.AG	I26763	jewish	Croatia	Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)	M	300-450 CE	Context: Archaeological	0	0	0	0
+I26764.AG	I26764	jewish	Croatia	Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)	F	300-450 CE	Context: Archaeological	0	0	0	0
+I26766.AG	I26766	jewish	Croatia	Sipar (Istria County, Umag Municipality, Zambratija)	M	600-800 CE	Context: Date of other individual(s) from same site: (I26767)	1	1	1	0
+I26932.AG	I26932	jewish	Spain	Calle Mármoles (Andalusia, Málaga)	M	383-201 calBCE (2225±25 BP, PSUAMS-9814)	Direct: IntCal20	0	0	0	0
+I27017.AG	I27017	jewish	Russia	Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)	M	400-100 BCE	Context: Archaeological	0	0	0	0
+I27018.AG	I27018	jewish	Russia	Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)	M	400-100 BCE	Context: Archaeological	0	0	0	0
+I27019.AG	I27019	jewish	Russia	Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)	M	400-100 BCE	Context: Archaeological	0	0	0	0
+I27020.AG	I27020	jewish	Russia	Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)	M	400-100 BCE	Context: Archaeological	0	0	0	0
+I27117.AG	I27117	jewish	Russia	Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)	M	400-100 BCE	Context: Archaeological	0	0	0	0
+I28392.AG	I28392	jewish	Croatia	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	F	700-900 CE	Context: Date(s) from site (I28391, I28390)	1	1	1	0
+I28397.AG	I28397	jewish	Croatia	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	M	700-900 CE	Context: Date(s) from site (I28391, I28390)	1	1	1	0
+I28447.AG	I28447	jewish	Croatia	Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)	F	300-450 CE	Context: Archaeological	0	0	0	0
+I28448.AG	I28448	jewish	Croatia	Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)	F	300-450 CE	Context: Archaeological	0	0	0	0
+I28504.AG	I28504	jewish	Tunisia	Carthage (Tunis)	M	409-365 calBCE (2315±20 BP, PSUAMS-11033)	Direct: IntCal20	0	0	0	0
+I2921.AG	I2921	middle_east	Iran	Tepe Hissar (Semnan Province, Damghan)	F	3648-3528 calBCE (4820±30 BP, PSUAMS-1912)	Direct: IntCal20	0	0	0	0
+I2922.AG	I2922	middle_east	Iran	Tepe Hissar (Semnan Province, Damghan)	F	2198-1985 calBCE (3705±25 BP, PSUAMS-2227)	Direct: IntCal20	0	0	0	0
+I2923.AG	I2923	middle_east	Iran	Tepe Hissar (Semnan Province, Damghan)	M	2879-2632 calBCE (4160±25 BP, PSUAMS-1915)	Direct: IntCal20	0	0	0	0
+I2924.AG	I2924	middle_east	Iran	Tepe Hissar (Semnan Province, Damghan)	F	2882-2636 calBCE (4170±25 BP, PSUAMS-2262)	Direct: IntCal20	0	0	0	0
+I2925.AG	I2925	middle_east	Iran	Tepe Hissar (Semnan Province, Damghan)	F	2882-2636 calBCE (4170±25 BP, PSUAMS-1913)	Direct: IntCal20	0	0	0	0
+I2927.AG	I2927	middle_east	Iran	Tepe Hissar (Semnan Province, Damghan)	M	2575-2350 calBCE (3970±30 BP, PSUAMS-1916)	Direct: IntCal20	0	0	0	0
+I2928.AG	I2928	middle_east	Iran	Tepe Hissar (Semnan Province, Damghan)	F	2857-2501 calBCE (4095±25 BP, PSUAMS-1917)	Direct: IntCal20	0	0	0	0
+I3014.AG	I3014	jewish	United Kingdom	Carsington Pasture Cave (England, Derbyshire, Brassington)	F	377-177 calBCE (2209±31 BP, UBA-30432)	Direct: IntCal20	0	0	0	0
+I31735.TW	I31735	jewish	Tunisia	Carthage (Tunis)	M	450-150 BCE	Context: Date(s) of other individual from same site (I13525, I35336, I35327, I28503)	0	0	0	0
+I32376.TW	I32376	jewish	Russia	Brusyany (Samara Oblast, Stavropolsky District, Brusyany Village)	F	650-750 CE	Context: Archaeological	1	1	1	0
+I32627.TW	I32627	jewish	Russia	Dubrovsky (Udmurtia, Kiyasovsky District, Dubrovsky Village)	M	200-350 CE	Context: Archaeological	0	0	0	0
+I32629.TW	I32629	jewish	Russia	Turaevo-1 (Tatarstan Republic of, Mendeleevsky District, Turaevo Village)	F	200-350 CE	Context: Archaeological	0	0	0	0
+I3320.AG	I3320	jewish	Spain	Els Estrets de la Rata (Valencian Community, Castellón, Vilafamés)	M	300-100 BCE	Context: Archaeological	0	0	0	0
+I33809.TW	I33809	jewish	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	M	300-500 CE	Context: Archaeological	0	0	1	0
+I33810.TW	I33810	jewish	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	F	300-400 CE	Context: Archaeological	0	0	0	0
+I33812.TW	I33812	jewish	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	F	300-500 CE	Context: Archaeological	0	0	1	0
+I33886.TW	I33886	jewish	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	M	300-500 CE	Context: Archaeological	0	0	1	0
+I33888.TW	I33888	jewish	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	M	300-500 CE	Context: Archaeological	0	0	1	0
+I33889.TW	I33889	jewish	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	M	300-500 CE	Context: Archaeological	0	0	1	0
+I33890.TW	I33890	jewish	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	M	300-500 CE	Context: Archaeological	0	0	1	0
+I33893.TW	I33893	jewish	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	F	300-500 CE	Context: Archaeological	0	0	1	0
+I34292.TW	I34292	jewish	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	F	300-500 CE	Context: Archaeological	0	0	1	0
+I34294.TW	I34294	jewish	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	M	300-500 CE	Context: Archaeological	0	0	1	0
+I35081.TW	I35081	jewish	Croatia	Cepinski-Martinci (Osijek-Baranja County, Općina Čepin)	F	650-900 CE	Context: Archaeological	1	1	1	0
+I35285.TW	I35285	jewish	Tunisia	Carthage (Tunis)	M	450-200 BCE	Context: Date(s) of other individual from same site (I13525, I35336, I35327, I28503)	0	0	0	0
+I35325.TW	I35325	mediterranean	Tunisia	Carthage (Tunis)	F	398-228 calBCE (2275±20 BP, PSUAMS-14120)	Direct: IntCal20	0	0	0	0
+I35327.TW	I35327	jewish	Tunisia	Carthage (Tunis)	M	376-201 calBCE (2220±20 BP, PSUAMS-14130)	Direct: IntCal20	0	0	0	0
+I35344.TW	I35344	jewish	Tunisia	Carthage (Tunis)	M	450-200 BCE	Context: Date(s) of other individual from same site (I13525, I35336, I35327, I28503)	0	0	0	0
+I3703.AG	I3703	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	M	1550-1150 BCE	Context: Archaeological	0	0	0	0
+I3705.AG	I3705	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	M	1493-1304 calBCE (3130±25 BP, PSUAMS-1987)	Direct: IntCal20	0	0	0	0
+I3706.AG	I3706	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	M	1425-1284 calBCE (3095±25 BP, PSUAMS-1990)	Direct: IntCal20	0	0	0	0
+I3707.AG	I3707	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	F	1413-1264 calBCE (3070±25 BP, PSUAMS-1991)	Direct: IntCal20	0	0	0	0
+I3758.SG	I3758	jewish	Spain	La Hoya (Basque Country, Álava, Laguardia)	F	373-199 calBCE (2215±20 BP, PSUAMS-3466)	Direct: IntCal20	0	0	0	0
+I3832.AG	I3832	mediterranean	Israel	Hazor (Northern District, Yizre'el)	F	1450-1250 BCE	Context: Archaeological	0	0	0	0
+I3882.AG	I3882	middle_east	Iraq	Shanidar (Mergasur District, Erbil Governorate, Shanadar)	M	8288-7967 calBCE (8980±40 BP, PSUAMS-9800)	Direct: IntCal20	0	0	0	0
+I3911.SG	I3911	middle_east	Iran	Dinkha Tepe (West Azerbaijan, Ashnavieh)	M	2000-1000 BCE	Context: Archaeological	0	0	0	0
+I3912.AG	I3912	middle_east	Iran	Dinkha Tepe (West Azerbaijan, Ashnavieh)	M	1881-1693 calBCE (3465±25 BP, PSUAMS-1943)	Direct: IntCal20	0	0	0	0
+I3913.AG	I3913	middle_east	Iran	Dinkha Tepe (West Azerbaijan, Ashnavieh)	F	2012-1775 calBCE (3555±25 BP, PSUAMS-1944)	Direct: IntCal20	0	0	0	0
+I3914.AG	I3914	middle_east	Iran	Dinkha Tepe (West Azerbaijan, Ashnavieh)	F	1192-1008 calBCE (2895±20 BP, PSUAMS-2107)	Direct: IntCal20	0	0	0	0
+I3915.AG	I3915	middle_east	Iran	Dinkha Tepe (West Azerbaijan, Ashnavieh)	M	1002-841 calBCE (2780±20 BP, PSUAMS-4448)	Direct: IntCal20	0	0	0	0
+I3916.AG	I3916	jewish	Turkey	Gordion (Central, Ankara)	F	389-208 calBCE (2250±20 BP, PSUAMS-14619)	Direct: IntCal20	0	0	0	0
+I3965.AG	I3965	mediterranean	Israel	Hazor (Northern District, Yizre'el)	M	1800-1600 BCE	Context: Archaeological	0	0	0	0
+I3966.AG	I3966	mediterranean	Israel	Hazor (Northern District, Yizre'el)	M	1800-1600 BCE	Context: Archaeological	0	0	0	0
+I3985.AG	I3985	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	M	1415-1230 calBCE (3065±30 BP, PSUAMS-1992)	Direct: IntCal20	0	0	0	0
+I3986.AG	I3986	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	F	1550-1150 BCE	Context: Archaeological	0	0	0	0
+I3987.AG	I3987	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	M	1428-1290 calBCE (3100±25 BP, PSUAMS-1989)	Direct: IntCal20	0	0	0	0
+I4097.AG	I4097	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	M	1425-1284 calBCE (3095±25 BP, PSUAMS-1948)	Direct: IntCal20	0	0	0	0
+I4098.AG	I4098	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	F	1496-1323 calBCE (3150±20 BP, PSUAMS-3118)	Direct: IntCal20	0	0	0	0
+I4099.AG	I4099	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	F	1369-1117 calBCE (2980±25 BP, PSUAMS-1947)	Direct: IntCal20	0	0	0	0
+I4100.AG	I4100	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	F	1012-906 calBCE (2810±20 BP, PSUAMS-1946)	Direct: IntCal20	0	0	0	0
+I4232.AG	I4232	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	M	928-827 calBCE (2745±20 BP, PSUAMS-3181)	Direct: IntCal20	0	0	0	0
+I4233.SG	I4233	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	M	902-812 calBCE (2710±20 BP, PSUAMS-2982)	Direct: IntCal20	0	0	0	0
+I4236.AG	I4236	middle_east	Iran	Dinkha Tepe (West Azerbaijan, Ashnavieh)	F	2000-1000 BCE	Context: Archaeological	0	0	0	0
+I4237.AG	I4237	middle_east	Iran	Dinkha Tepe (West Azerbaijan, Ashnavieh)	F	1011-860 calBCE (2795±20 BP, PSUAMS-2621)	Direct: IntCal20	0	0	0	0
+I4238.AG	I4238	middle_east	Iran	Dinkha Tepe (West Azerbaijan, Ashnavieh)	M	1224-1056 calBCE (2950±15 BP, PSUAMS-2770)	Direct: IntCal20	0	0	0	0
+I4239.AG	I4239	middle_east	Iran	Dinkha Tepe (West Azerbaijan, Ashnavieh)	F	1391-1221 calBCE (3040±20 BP, PSUAMS-2162)	Direct: IntCal20	0	0	0	0
+I4241.SG	I4241	middle_east	Iran	Hajji Firuz (West Azerbaijan Province, Naqadeh County)	M	6021-5891 calBCE (7080±30 BP, PSUAMS-2163)	Direct: IntCal20	0	0	0	0
+I4269.AG	I4269	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	M	823-787 calBCE (2635±20 BP, PSUAMS-3001)	Direct: IntCal20	0	0	0	0
+I4272.AG	I4272	middle_east	Iran	Dinkha Tepe (West Azerbaijan, Ashnavieh)	F	1895-1749 calBCE (3510±20 BP, PSUAMS-2957)	Direct: IntCal20	0	0	0	0
+I4273.AG	I4273	middle_east	Iran	Dinkha Tepe (West Azerbaijan, Ashnavieh)	F	1111-931 calBCE (2855±20 BP, PSUAMS-2983)	Direct: IntCal20	0	0	0	0
+I4280.AG	I4280	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	M	805-773 calBCE (2590±20 BP, PSUAMS-3003)	Direct: IntCal20	0	0	0	0
+I4338.AG	I4338	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	F	761-479 calBCE (2470±20 BP, PSUAMS-2984)	Direct: IntCal20	0	0	0	0
+I4340.AG	I4340	middle_east	Iran	Dinkha Tepe (West Azerbaijan, Ashnavieh)	F	1411-1274 calBCE (3075±20 BP, PSUAMS-2958)	Direct: IntCal20	0	0	0	0
+I4341.AG	I4341	middle_east	Iran	Dinkha Tepe (West Azerbaijan, Ashnavieh)	F	1919-1747 calBCE (3510±25 BP, PSUAMS-2985)	Direct: IntCal20	0	0	0	0
+I4349.AG	I4349	middle_east	Iran	Hajji Firuz (West Azerbaijan Province, Naqadeh County)	M	5891-5720 calBCE (6915±40 BP, PSUAMS-2126)	Direct: IntCal20	0	0	0	0
+I4351.AG	I4351	middle_east	Iran	Hajji Firuz (West Azerbaijan Province, Naqadeh County)	F	6065-5889 calBCE (7100±45 BP, PSUAMS-2151)	Direct: IntCal20	0	0	0	0
+I4353.AG	I4353	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	M	1046-900 calBCE (2810±25 BP, PSUAMS-2150)	Direct: IntCal20	0	0	0	0
+I4356.AG	I4356	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	M	1111-931 calBCE (2855±20 BP, PSUAMS-2773)	Direct: IntCal20	0	0	0	0
+I4357.AG	I4357	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	F	925-826 calBCE (2740±20 BP, PSUAMS-2959)	Direct: IntCal20	0	0	0	0
+I4472.AG	I4472	jewish	Turkey	Cedit (Samsun, İlkadım)	F	350-1 BCE	Context: Historical	0	0	0	0
+I4475.AG	I4475	jewish	Turkey	Dara (Mardin, Artuklu)	M	675-774 calCE (1275±15 BP, PSUAMS-4140)	Direct: IntCal20	1	1	1	0
+I4518.AG	I4518	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	M	1550-1300 BCE	Context: Archaeological	0	0	0	0
+I4519.AG	I4519	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	M	1516-1436 calBCE (3220±20 BP, OS-139223)	Direct: IntCal20	0	0	0	0
+I4525.AG	I4525	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	M	1600-1500 BCE	Context: Archaeological	0	0	0	0
+I4529.SG	I4529	jewish	Turkey	Cedit (Samsun, İlkadım)	M	203-319 calCE (1820±15 BP, PSUAMS-3109)	Direct: IntCal20	0	0	0	0
+I4530.AG	I4530	jewish	Turkey	Cedit (Samsun, İlkadım)	M	241-362 calCE (1755±20 BP, PSUAMS-4141)	Direct: IntCal20	0	0	0	0
+I4532.SG	I4532	jewish	Turkey	Dara (Mardin, Artuklu)	M	672-820 calCE (1265±20 BP, PSUAMS-3061)	Direct: IntCal20	1	1	1	0
+I4613.AG	I4613	jewish	Turkey	Aktaş-Mevki (Mardin, Midyat)	F	500-700 CE	Context: Archaeological	1	1	1	0
+I5505.AG	I5505	jewish	United Kingdom	Pocklington (England, East Yorkshire)	M	389-203 calBCE (2239±29 BP, SUERC-96434)	Direct: IntCal22	0	0	0	0
+I5506.AG	I5506	jewish	United Kingdom	Pocklington (England, East Yorkshire)	F	358-111 calBCE (2171±25 BP, SUERC-83079)	Direct: IntCal20	0	0	0	0
+I5696.SG	I5696	jewish	Slovenia	Obrežje (jesenice na Dolenjskem)	M	401-208 calBCE (2281±29 BP, SUERC-69438)	Direct: IntCal20	0	0	0	0
+I5726.AG	I5726	jewish	Croatia	Sveti-Križ-Brdovečki (Zagreb County, Općina Marija Gorica)	F	538-399 calBCE (2390±20 BP, PSUAMS-2868)	Direct: IntCal20	0	0	0	0
+I6388.AG	I6388	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	M	1190-999 calBCE (2885±20 BP, PSUAMS-2813)	Direct: IntCal20	0	0	0	0
+I6426.AG	I6426	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	M	1377-1130 calBCE (3005±20 BP, PSUAMS-2814)	Direct: IntCal20	0	0	0	0
+I6428.AG	I6428	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	M	1115-932 calBCE (2860±20 BP, PSUAMS-2617)	Direct: IntCal20	0	0	0	0
+I6429.AG	I6429	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	M	1011-904 calBCE (2805±20 BP, PSUAMS-2618)	Direct: IntCal20	0	0	0	0
+I6430.AG	I6430	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	M	1200-600 BCE	Context: Archaeological	0	0	0	0
+I6431.AG	I6431	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	M	1192-1005 calBCE (2890±20 BP, PSUAMS-2619)	Direct: IntCal20	0	0	0	0
+I6432.AG	I6432	middle_east	Iran	Hasanlu (West Azerbaijan Province, Naqadeh County)	F	1262-1116 calBCE (2965±20 BP, PSUAMS-2620)	Direct: IntCal20	0	0	0	0
+I6441.AG.BY	I6441	middle_east	Iraq	Nemrik 9 (Iraqi Kurdistan Region, Duhok Governorate, Simele District)	M	1500-1200 BCE	Context: Archaeological	0	0	0	0
+I6445.AG	I6445	middle_east	Iraq	Nemrik 9 (Iraqi Kurdistan Region, Duhok Governorate, Simele District)	F	9500-8000 BCE	Context: Archaeological	0	0	0	0
+I6457.AG	I6457	middle_east	Iraq	Nemrik 9 (Iraqi Kurdistan Region, Duhok Governorate, Simele District)	M	9500-8000 BCE	Context: Archaeological	0	0	0	0
+I6459.AG	I6459	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	M	1386-1212 calBCE (3025±20 BP, PSUAMS-3719)	Direct: IntCal20	0	0	0	0
+I6460.AG	I6460	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	M	1550-1150 BCE	Context: Archaeological	0	0	0	0
+I6461.AG	I6461	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	M	1450-1250 BCE	Context: Date(s) on sibling, I3707	0	0	0	0
+I6462.AG	I6462	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	F	1550-1150 BCE	Context: Archaeological	0	0	0	0
+I6464.AG	I6464	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	M	1550-1150 BCE	Context: Archaeological	0	0	0	0
+I6564.AG	I6564	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	F	1550-1150 BCE	Context: Archaeological	0	0	0	0
+I6565.AG	I6565	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	F	1550-1150 BCE	Context: Archaeological	0	0	0	0
+I6566.AG	I6566	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	M	1550-1150 BCE	Context: Archaeological	0	0	0	0
+I6567.AG	I6567	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	F	1550-1150 BCE	Context: Archaeological	0	0	0	0
+I6569.AG	I6569	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	M	1550-1150 BCE	Context: Archaeological	0	0	0	0
+I6570.AG	I6570	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	F	1550-1150 BCE	Context: Archaeological	0	0	0	0
+I6571.AG	I6571	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	F	1497-1397 calBCE (3155±20 BP, PSUAMS-3720)	Direct: IntCal20	0	0	0	0
+I6572.AG	I6572	mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	F	1550-1150 BCE	Context: Archaeological	0	0	0	0
+I6923.AG	I6923	mediterranean	Israel	Yehud (Central District, Petah Tiqwa)	M	2000-1550 BCE	Context: Archaeological	0	0	0	0
+I7003.AG	I7003	mediterranean	Israel	Yehud (Central District, Petah Tiqwa)	M	2000-1550 BCE	Context: Archaeological	0	0	0	0
+I7182.AG	I7182	mediterranean	Israel	Yehud (Central District, Petah Tiqwa)	M	2000-1550 BCE	Context: Archaeological	0	0	0	0
+I7218.AG	I7218	jewish	Italy	Himera (Sicily, Palermo, Termini Imerese)	M	480 BCE	Known: 480 BCE battle	0	0	0	0
+I7221.SG	I7221	mediterranean	Italy	Himera (Sicily, Palermo, Termini Imerese)	M	480 BCE	Known: 480 BCE battle (use this in preference to the direct radiocarbon date of 734-408 calBCE (2425�20 BP, PSUAMS-4237) calibrated as IntCal20)	0	0	0	0
+I7526.AG.TW	I7526	middle_east	Iran	Ganj Dareh (Hamadan Province, Tuyserkan)	F	8200-7700 BCE	Context: Archaeological	0	0	0	0
+I7833.AG	I7833	jewish	Greece	Vranas Marathon (Attica, East Attica, Marathonas)	M	252-412 calCE (1715±25 BP, PSUAMS-3469)	Direct: IntCal20	0	0	0	0
+I8188.AG	I8188	mediterranean	Israel	Tel Megiddo (Jezreel Valley)	M	1800-1650 BCE	Context: Archaeological	0	0	0	0
+I8208.AG.TW	I8208	jewish	Spain	Necrópolis Granada (Catalonia, Girona, Empúries)	M	376-201 calBCE (2220±20 BP, PSUAMS-4277)	Direct: IntCal20	0	0	0	0
+I8211.AG.TW	I8211	jewish	Spain	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	M	500-450 BCE	Context: Archaeological	0	0	0	0
+I8341.AG.TW	I8341	jewish	Spain	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	M	500-350 BCE	Context: Archaeological	0	0	0	0
+I8475.AG	I8475	jewish	Spain	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	F	100-200 CE	Context: Archaeological	0	0	0	0
+I8724.AG	I8724	middle_east	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	M	3050-2850 BCE	Context: Date(s) on 2d/3d relative I8725	0	0	0	0
+I8725.AG	I8725	middle_east	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	M	3010-2881 calBCE (4300±25 BP, PSUAMS-3989)	Direct: IntCal20	0	0	0	0
+I8726.SG	I8726	middle_east	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	M	3100-3000 BCE	Context: Archaeological	0	0	0	0
+I8728.AG	I8728	middle_east	Iran	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	M	2600-2500 BCE	Context: Archaeological	0	0	0	0
+IND009.AG	IND009	jewish	Germany	Alt-Inden (Nordrhein-Westfalen, Köln, Düren)	M	400-800 CE	Context: Historical	1	1	1	0
+IRN02.TW.SG	IRN02	middle_east	Iran	Vestemin (Mazandaran Province, Sari County, Chahardangeh District, Kiasar City)	F	252-428 calCE	Direct (WARNING: MISSING UNCALIBRATED DATE): IntCal20	0	0	0	0
+IRN22.TW.SG	IRN22	middle_east	Iran	Liarsang-Bon (Gilan Province, Amlash County)	F	160-22 calBCE	Direct (WARNING: MISSING UNCALIBRATED DATE): IntCal20	0	0	0	0
+IRN23.TW	IRN23	middle_east	Iran	Liarsang-Bon (Gilan Province, Amlash County)	M	208-94 calBCE	Direct (WARNING: MISSING UNCALIBRATED DATE): IntCal20	0	0	0	0
+IRN24.TW	IRN24	middle_east	Iran	Gol-Afshan Tepe (Isfahan Province, Semirom County)	M	4784-4588 calBCE	Direct (WARNING: MISSING UNCALIBRATED DATE): IntCal20	0	0	0	0
+IRN25.TW	IRN25	middle_east	Iran	Liarsang-Bon (Gilan Province, Amlash County)	M	208-94 calBCE	Direct (WARNING: MISSING UNCALIBRATED DATE): IntCal20	0	0	0	0
+IRN31.SG	IRN31	middle_east	Iran	Liarsang-Bon (Gilan Province, Amlash County)	M	60 calBCE-59 calCE	Direct (WARNING: MISSING UNCALIBRATED DATE): IntCal20	0	0	0	0
+IRN34.TW	IRN34	middle_east	Iran	Liarsang-Bon (Gilan Province, Amlash County)	M	208-94 calBCE	Direct (WARNING: MISSING UNCALIBRATED DATE): IntCal20	0	0	0	0
+IRN85.TW.SG	IRN85	middle_east	Iran	Kalmakareh cave (Lurestan Province, Pol-e Dokhtar County)	F	1211-1269 calCE	Direct (WARNING: MISSING UNCALIBRATED DATE): IntCal20	1	1	1	0
+KBS14.SG	KBS14	jewish	Hungary	Himód-Káposztásföldek (Győr-Moson-Sopron County, Kapuvár)	U	800-900 CE	Context: Archaeological	1	1	1	0
+KD-16.SG	KD-16	jewish	Hungary	Kaba-Dögös (Hajdú-Bihar County, Hajdúszoboszló)	U	700-800 CE	Context: Archaeological	1	1	1	0
+KD-29.SG	KD-29	jewish	Hungary	Orosháza-Béketsz-Homokbánya (Békés County, Orosháza)	F	700-800 CE	Context: Archaeological	1	1	1	0
+KFJ004.AG	KFJ004	jewish	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	F	700-850 CE	Context: Archaeological	1	1	1	0
+KFJ033.AG	KFJ033	jewish	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	M	550-850 CE	Context: Archaeological	1	1	1	0
+KFJ036.AG	KFJ036	jewish	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	F	650-850 CE	Context: Archaeological	1	1	1	0
+KFJ043.AG	KFJ043	jewish	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	F	650-750 CE	Context: Archaeological	1	1	1	0
+KFP-7.SG	KFP-7	jewish	Hungary	Kunpeszér-Felsőpeszériút-Homokbánya (Pest County, Dabas)	F	541-643 calCE (1495±30 BP)	Direct: IntCal20	1	1	1	0
+KK1-252.SG	KK1-252	jewish	Hungary	Kiskundorozsma-Kettőshatár-1 (Csongrád-Csanád County, Szeged)	U	650-700 CE	Context: Archaeological	1	1	1	0
+KK2-429.SG	KK2-429	jewish	Hungary	Kiskundorozsma-Kettőshatár-2 (Csongrád-Csanád County, Szeged)	F	750-800 CE	Context: Archaeological	1	1	1	0
+KOS006.SG	KOS006	jewish	Belgium	Koksijde (Abbey of Saint Idesbald)	M	650-750 CE	Context: Archaeological	1	1	1	0
+KOS017.SG	KOS017	jewish	Belgium	Koksijde (Abbey of Saint Idesbald)	M	650-750 CE	Context: Archaeological	1	1	1	0
+KOS028.SG	KOS028	jewish	Belgium	Koksijde (Abbey of Saint Idesbald)	M	650-750 CE	Context: Archaeological	1	1	1	0
+KOS034.SG	KOS034	jewish	Belgium	Koksijde (Abbey of Saint Idesbald)	F	650-750 CE	Context: Archaeological	1	1	1	0
+KRY001.AG	KRY001	jewish	Kazakhstan	Kurayly (Aqtöbe Region, Aktobe Municipality)	M	364-423 calCE (1666?13 BP)	Direct: IntCal20 (WARNING: Missing lab code)	0	0	0	0
+KUP011.AG	KUP011	jewish	Hungary	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	M	700-850 CE	Context: Archaeological	1	1	1	0
+KUP016.AG	KUP016	jewish	Hungary	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	F	700-850 CE	Context: Archaeological	1	1	1	0
+KUP026.AG	KUP026	jewish	Hungary	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	M	550-700 CE	Context: Archaeological	1	1	1	0
+LAK002.AG	LAK002	jewish	United Kingdom	Lakenheath (England, Suffolk)	M	400-1100 CE	Context: Archaeological	1	1	1	1
+LEO020.AG	LEO020	jewish	Austria	Leobersdorf (Lower Austria, Baden District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+LEO039.AG	LEO039	jewish	Austria	Leobersdorf (Lower Austria, Baden District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+LEO054.AG	LEO054	jewish	Austria	Leobersdorf (Lower Austria, Baden District)	F	650-800 CE	Context: Archaeological	1	1	1	0
+LEO067.AG	LEO067	jewish	Austria	Leobersdorf (Lower Austria, Baden District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+LEO087.AG	LEO087	jewish	Austria	Leobersdorf (Lower Austria, Baden District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+LEO098.AG	LEO098	jewish	Austria	Leobersdorf (Lower Austria, Baden District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+LEO104.AG	LEO104	jewish	Austria	Leobersdorf (Lower Austria, Baden District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+LEO139.AG	LEO139	jewish	Austria	Leobersdorf (Lower Austria, Baden District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+LEO153.AG	LEO153	jewish	Austria	Leobersdorf (Lower Austria, Baden District)	F	650-800 CE	Context: Archaeological	1	1	1	0
+MA2198.SG	MA2198	jewish	Turkey	Kalehöyük (Kırşehir, Kaman)	F	350-1 BCE	Context: Archaeological	0	0	0	0
+MDM002.SG	MDM002	jewish	Netherlands	Midlum (Friesland)	F	420-565 calCE	Direct: (WARNING: MISSING UNCALIBRATED DATE, LAB CODE, CALIBRATION CODE UNKNOWN)	0	0	1	0
+MGS001.AG	MGS001	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	F	650-800 CE	Context: Archaeological	1	1	1	0
+MGS030.AG	MGS030	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+MGS039.AG	MGS039	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	F	650-800 CE	Context: Archaeological	1	1	1	0
+MGS055.AG	MGS055	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	F	650-800 CE	Context: Archaeological	1	1	1	0
+MGS110.AG	MGS110	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+MGS115.AG	MGS115	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	F	650-800 CE	Context: Archaeological	1	1	1	0
+MGS142.AG	MGS142	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+MGS143.AG	MGS143	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+MGS150.AG	MGS150	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	F	650-800 CE	Context: Archaeological	1	1	1	0
+MGS151.AG	MGS151	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+MGS174.AG	MGS174	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	F	650-800 CE	Context: Archaeological	1	1	1	0
+MGS206.AG	MGS206	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+MGS215.AG	MGS215	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	F	650-800 CE	Context: Archaeological	1	1	1	0
+MGS248.AG	MGS248	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	F	650-800 CE	Context: Archaeological	1	1	1	0
+MGS263.AG	MGS263	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+MGS286.AG	MGS286	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+MGS292.AG	MGS292	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+MGS305.AG	MGS305	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	F	650-800 CE	Context: Archaeological	1	1	1	0
+MGS307.AG	MGS307	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+MGS315.AG	MGS315	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+MGS316.AG	MGS316	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+MGS407.AG	MGS407	jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	M	650-800 CE	Context: Archaeological	1	1	1	0
+MH1_LT.SG	MH1_LT	middle_east	Bahrain	Madinat Hamad (Northern Governorate)	M	432-561 calCE	Direct: WARNING UNCALIBRATED DATE, CURVE, AND LAB CODE UNKNOWN	0	0	1	0
+MH2_LT.SG	MH2_LT	middle_east	Bahrain	Madinat Hamad (Northern Governorate)	F	300-650 CE	Context: Archaeological	1	1	1	0
+MH3_LT.SG	MH3_LT	middle_east	Bahrain	Madinat Hamad (Northern Governorate)	M	577-647 calCE	Direct: WARNING UNCALIBRATED DATE, CURVE, AND LAB CODE UNKNOWN	1	1	1	0
+MJ-43.SG	MJ-43	jewish	Russia	Sibay-1 (Bashkortostan, Baymaksky District)	F	413-229 calBCE (2310±30 BP, Poz-)	Direct (WARNING MISSING LAB CODE): IntCal20	0	0	0	0
+MJ-44.SG	MJ-44	jewish	Russia	Chumarovo-1 (Bashkortostan, Sterlitamaksky District)	F	367-155 calBCE (2185±30 BP, Poz-)	Direct (WARNING MISSING LAB CODE): IntCal20	0	0	0	0
+MLE001.AG	MLE001	jewish	Austria	Mödling-Lerchengasse (Lower Austria, Mödling District)	F	350-400 CE	Context: Archaeological	0	0	0	0
+MM-61.SG	MM-61	jewish	Hungary	Makó-Mikócsa-halom (Csongrád-Csanád County, Makó)	U	578-649 calCE (1450±23 BP, D-AMS010448)	Direct: IntCal20	1	1	1	0
+MT-74.SG	MT-74	jewish	Hungary	Madaras-Téglavető (Bács-Kiskun County, Bácsalmás)	U	645-758 calCE (1358±19 BP, DeA-26557)	Direct: IntCal20	1	1	1	0
+NEO816.SG	NEO816	middle_east	Iran	Tepe Guran (Luristan)	M	7400-7200 BCE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	0	0
+NEO819.SG	NEO819	middle_east	Iran	Tepe Guran (Luristan)	F	7486-7195 calBCE (8309±26 BP, OxA-39346; OxA-39347; UBA-40115)	Direct: IntCal20 combination date with freshwater correction per authors	0	0	0	0
+NEV021.AG	NEV021	mediterranean	Turkey	NevalıÇori (Şanlıurfa Province)	F	66-332 calCE (1850±50, OxA-8246)	Direct: IntCal20	0	0	0	0
+OAI013.AG	OAI013	jewish	United Kingdom	Oakington (England, South Cambridgeshire)	M	400-1100 CE	Context: Archaeological	1	1	1	1
+OBT-3.SG	OBT-3	jewish	Hungary	Orosháza-BónumTéglagyár (Békés County, Békéscsaba)	U	700-800 CE	Context: Archaeological	1	1	1	0
+OBT-56.SG	OBT-56	jewish	Hungary	Orosháza-BónumTéglagyár (Békés County, Békéscsaba)	U	700-800 CE	Context: Archaeological	1	1	1	0
+PCA0059.SG	PCA0059	jewish	Poland	Kowalewko (Greater Poland Province, Oborniki County)	F	47-74 calCE	Direct: IntCal20 (WARNING: uncalibrated date, lab code, and confidence missing)	0	0	0	0
+PCA0100.SG	PCA0100	jewish	Poland	Masłomęcz (Lublin Province, Hrubieszów County, Hrubieszów)	M	128-258 calCE	Direct: IntCal20 (WARNING: uncalibrated date, lab code, and confidence missing)	0	0	0	0
+POH003.AG	POH003	jewish	United Kingdom	Polhill (England, Kent)	M	400-1100 CE	Context: Archaeological	1	1	1	1
+PTL013.AG	PTL013	jewish	Hungary	Pusztataskony-Ledence-I (Jász-Nagykun-Szolnok County, Kunhegyes)	U	450-500 CE	Context: Archaeological	0	0	1	0
+QED-2.SG	QED-2	mediterranean	Lebanon	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	M	250-416 calCE (1712±36 BP)	Direct (WARNING MISSING LAB CODE): IntCal20	0	0	0	0
+QED-7.SG	QED-7	jewish,mediterranean	Lebanon	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	F	246-405 calCE (1734±33 BP)	Direct (WARNING MISSING LAB CODE): IntCal20	0	0	0	0
+R10338.SG	R10338	jewish	Italy	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	M	759 BCE - 3 CE	Context: Date of other individual(s) from same site	0	0	0	0
+R10341.SG	R10341	jewish	Italy	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	M	162-51 calBCE (2095±15 BP, UCIAMS-237606)	Direct: IntCal20	0	0	0	0
+R10477.SG	R10477	jewish	Slovenia	Emona (Ljubljana, Gosposvetska Road)	F	238-333 calCE (1775±15 BP, UCIAMS-237827)	Direct: IntCal20	0	0	0	0
+R10499.SG	R10499	jewish	Portugal	Miroiço (Lisbon, Cascais)	M	257-404 calCE (1715±15 BP, UCIAMS-235892)	Direct: IntCal20	0	0	0	0
+R105.SG	R105	jewish	Italy	Crypta Balbi (Lazio, Rome)	M	400-600 CE	Context: Archaeological	0	0	1	0
+R10501.SG	R10501	jewish	Portugal	Miroiço (Lisbon, Cascais)	M	250-450 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	0	0	0	0
+R10631.SG	R10631	jewish	Poland	Weklice (Warmian-Masurian Province, Elbląg County, Elbląg)	F	100 BCE - 250 CE	Context: Direct date(s) from site	0	0	0	0
+R10658.SG	R10658	jewish	Austria	Klosterneuburg (Lower Austria, Pannonia Province, Tulln)	F	1-450 CE	Context: Direct date(s) from site	0	0	0	0
+R10660.SG	R10660	jewish	Austria	Klosterneuburg (Lower Austria, Pannonia Province, Tulln)	F	1-450 CE	Context: Direct date(s) from site	0	0	0	0
+R10665.SG	R10665	jewish	Austria	Ovilava (Upper Austria, Wels)	M	660-774 calCE (1315±15 BP, UCIAMS-237560)	Direct: IntCal20	1	1	1	0
+R10667.SG	R10667	jewish	Austria	Ovilava-PP (Upper Austria, Wels)	M	124-217 calCE (1875±15 BP, UCIAMS-235912)	Direct: IntCal20	0	0	0	0
+R10766.SG	R10766	jewish	Algeria	Sitifis (Necropole Orientale)	M	63-204 calCE (1920±15 BP, UCIAMS-235947)	Direct: IntCal20	0	0	0	0
+R10838.SG	R10838	jewish	Lithuania	Marvelė Necropolis (Kaunas City)	M	400-550 CE	Context: Direct date(s) from site	0	0	1	0
+R110.SG	R110	jewish	Italy	Crypta Balbi (Lazio, Rome)	M	400-600 CE	Context: Archaeological	0	0	1	0
+R11118.SG	R11118	jewish	Italy	Isola Sacra (Lazio, Rome)	F	1-400 CE	Context: Archaeological	0	0	0	0
+R11540.SG	R11540	jewish	Armenia	Beniamin (Shirak Province, Akhuryan Municipality)	F	405-380 calBCE (2315±15 BP, UCIAMS-237550)	Direct: IntCal20	0	0	0	0
+R11550.SG	R11550	jewish	France	Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)	M	257-404 calCE (1715±15 BP, UCIAMS-237601)	Direct: IntCal20	0	0	0	0
+R11554.SG	R11554	jewish	France	Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)	F	100-450 CE	Context: Direct date(s) from site	0	0	0	0
+R11557.SG	R11557	jewish	France	Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)	M	261-413 calCE (1695±15 BP, UCIAMS-235957)	Direct: IntCal20	0	0	0	0
+R11559.SG	R11559	jewish	France	Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)	F	100-450 CE	Context: Direct date(s) from site	0	0	0	0
+R11653.SG	R11653	jewish	Armenia	Beniamin (Shirak Province, Akhuryan Municipality)	M	450 BCE - 550 CE	Context: Direct date(s) from site	0	0	1	0
+R11833.SG	R11833	jewish	Italy	Sant' Imbenia (Sardinia, Sassari, Porto Conte)	F	248-378 calCE (1740±15 BP, UCIAMS-237794)	Direct: IntCal20	0	0	0	0
+R132.SG	R132	jewish	Italy	Marcellino & Pietro (Lazio, Rome)	M	215-338 calCE (1790±25 BP, UCIAMS-213630)	Direct: IntCal20	0	0	0	0
+R1545.SG	R1545	jewish	Italy	Mazzano Romano (Lazio, Rome)	M	1-400 CE	Context: Archaeological	0	0	0	0
+R1548.SG	R1548	jewish	Italy	Monterotondo (Lazio, Rome)	M	27 BCE - 300 CE	Context: Archaeological	0	0	0	0
+R1550.SG	R1550	jewish	Italy	Monterotondo (Lazio, Rome)	M	27 BCE - 300 CE	Context: Archaeological	0	0	0	0
+R2200.SG	R2200	jewish	Slovakia	Bytča-Hrabové (Žilina Region, Bytca District)	F	50 calBCE - 56 calCE (2020±15 BP, UCIAMS-235902)	Direct: IntCal20	0	0	0	0
+R2204.SG	R2204	jewish	Slovakia	Zohor (Bratislava Region, Malacky District)	F	100-200 CE	Context: Archaeological	0	0	0	0
+R32.SG	R32	jewish	Italy	Mausoleo di Augusto (Lazio, Rome)	M	300-700 CE	Context: Archaeological	1	1	1	0
+R37.SG	R37	jewish	Italy	Isola Sacra (Lazio, Rome)	F	1-400 CE	Context: Archaeological	0	0	0	0
+R3745.SG	R3745	jewish	Croatia	Zadar-Hypo-banka (Zadar County, Grad Zadar)	M	22-121 calCE (1955±15 BP, UCIAMS-237595)	Direct: IntCal20	0	0	0	0
+R3746.SG	R3746	jewish	Croatia	Zadar-Poliklinika (Zadar County, Grad Zadar)	F	127-227 calCE (1865±15 BP, UCIAMS-237596)	Direct: IntCal20	0	0	0	0
+R38.SG	R38	jewish	Italy	Isola Sacra (Lazio, Rome)	F	1-400 CE	Context: Archaeological	0	0	0	0
+R42.SG	R42	jewish	Italy	Isola Sacra (Lazio, Rome)	F	26-126 calCE (1940±15 BP, UCIAMS-198587)	Direct: IntCal20	0	0	0	0
+R436.SG	R436	jewish	Italy	Palestrina Antina (Lazio, Rome)	F	1-200 CE	Context: Archaeological	0	0	0	0
+R437.SG	R437	jewish	Italy	Palestrina Selciata (Lazio, Rome)	M	400-200 BCE	Context: Archaeological	0	0	0	0
+R50.SG	R50	jewish	Italy	Centocelle (Lazio, Rome)	M	211-320 calCE (1810±15 BP, UCIAMS-198888)	Direct: IntCal20	0	0	0	0
+R51.SG	R51	jewish	Italy	Centocelle (Lazio, Rome)	F	1-400 CE	Context: Archaeological	0	0	0	0
+R6701.SG	R6701	jewish	Serbia	Sviloš-Kruševlje (West Bačka District, Sombor Municipality, Kruševlje)	M	236-331 calCE (1780±15 BP, UCIAMS-237801)	Direct: IntCal20	0	0	0	0
+R68.SG	R68	mediterranean	Italy	ANAS necropolis (Lazio, Rome, Acilia)	M	100-300 CE	Context: Archaeological	0	0	0	0
+R69.SG	R69	jewish	Italy	ANAS necropolis (Lazio, Rome, Acilia)	F	100-300 CE	Context: Archaeological	0	0	0	0
+R81.SG	R81	jewish	Italy	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	M	1-200 CE	Context: Archaeological	0	0	0	0
+R9673.SG	R9673	jewish	Serbia	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)	M	79-213 calCE (1900±20 BP, UCIAMS-237806)	Direct: IntCal20	0	0	0	0
+RISE407.SG	RISE407	lake_sevan	Armenia	Norabak (Gegharkunik Province, Vardenis Municipality)	F	1118-854 calBCE (2827±40 BP, UBA-27938)	Direct: IntCal20	0	0	0	0
+RISE408.SG	RISE408	lake_sevan	Armenia	Norabak (Gegharkunik Province, Vardenis Municipality)	M	1212-1010 calBCE (2908±32 BP, UBA-27939)	Direct: IntCal20	0	0	0	0
+RISE412.SG	RISE412	lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	F	1201-935 calBCE (2885±31 BP, UBA-27940)	Direct: IntCal20	0	0	0	0
+RISE423.SG	RISE423	lake_sevan	Armenia	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	M	1407-1211 calBCE (3038±32 BP, UBA-27944)	Direct: IntCal20	0	0	0	0
+RKC017.AG	RKC017	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	F	650-800 CE	Context: Direct dates on other individuals at site	1	1	1	0
+RKC029.AG	RKC029	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	F	650-900 CE	Context: Direct dates on other individuals at site	1	1	1	0
+RKF017.AG	RKF017	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	F	600-750 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	1	1	1	0
+RKF038.AG	RKF038	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	M	650-800 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	1	1	1	0
+RKF054.AG	RKF054	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	M	550-750 CE	Context: Archaeological	1	1	1	0
+RKF055.AG	RKF055	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	F	550-750 CE	Context: Archaeological	1	1	1	0
+RKF062.AG	RKF062	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	M	580-638 calCE	Direct: 68% CI (WARNING: calibration curve, lab code, and uncalibrated date unknown)	1	1	1	0
+RKF074.AG	RKF074	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	M	600-650 BCE	Context: Date from the same context	..	..	..	..
+RKF116.AG	RKF116	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	F	550-700 CE	Context: Direct dates on other individuals at site	1	1	1	0
+RKF117.AG	RKF117	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	M	550-750 CE	Context: Archaeological	1	1	1	0
+RKF124.AG	RKF124	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	M	550-700 CE	Context: Direct dates on other individuals at site	1	1	1	0
+RKF134.AG	RKF134	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	F	550-750 CE	Context: Archaeological	1	1	1	0
+RKF189.AG	RKF189	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	F	550-750 CE	Context: Archaeological	1	1	1	0
+RKF222.AG	RKF222	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	F	650-900 CE	Context: Direct dates on other individuals at site	1	1	1	0
+RKF226.AG	RKF226	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	M	600-750 CE	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	1	1	1	0
+RKF247.AG	RKF247	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	M	550-850 CE	Context: Archaeological	1	1	1	0
+RKO005.AG	RKO005	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	M	550-850 CE	Context: Archaeological	1	1	1	0
+RKO014.AG	RKO014	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	F	550-850 CE	Context: Archaeological	1	1	1	0
+RKO018.AG	RKO018	jewish	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	M	550-850 CE	Context: Archaeological	1	1	1	0
+ROQ13	ROQ13	jewish	Spain	Tarrega_LesRoquetes_FS54	F	1348 CE (July pogrom mass grave)	historical	0	0	1	0
+ROQ2	ROQ2	jewish	Spain	Tarrega_LesRoquetes_FS166	M	1348 CE (July pogrom mass grave)	historical	0	0	1	0
+ROQ3	ROQ3	jewish	Spain	Tarrega_LesRoquetes_FS164	F	1348 CE (July pogrom mass grave)	historical	0	0	1	0
+ROQ4	ROQ4	jewish	Spain	Tarrega_LesRoquetes_FS164	M	1348 CE (July pogrom mass grave)	historical	0	0	1	0
+ROQ5	ROQ5	jewish	Spain	Tarrega_LesRoquetes_FS164	F	1348 CE (July pogrom mass grave)	historical	0	0	1	0
+ROQ7	ROQ7	jewish	Spain	Tarrega_LesRoquetes_FS164	M	1348 CE (July pogrom mass grave)	historical	0	0	1	0
+SBL001.AG	SBL001	jewish	Kazakhstan	Sapibulak (Aqtöbe Region, Alğa District)	F	600-200 BCE	Context: Historical (Savromo-Sarmatian period)	0	0	0	0
+SFI-15.SG	SFI-15	jewish	Lebanon	Beirut	M	170 calBCE - 17 calCE (2067±33 BP, UBA-40967)	Direct: IntCal20	0	0	0	0
+SFI-50.SG	SFI-50	jewish	Lebanon	Beirut	F	550-300 BCE	Context: Archaeological	0	0	0	0
+SGZ001.AG	SGZ001	jewish	Kazakhstan	Segizsay (Aqtöbe Region, Oiyl District)	F	375-201 calBCE (2220±19 BP)	Direct: IntCal20 (WARNING: Missing lab code)	0	0	0	0
+SGZ002.AG	SGZ002	jewish	Kazakhstan	Segizsay (Aqtöbe Region, Oiyl District)	F	500-300 BCE	Context: Historical (Savromo-Sarmatian period)	0	0	0	0
+SHD001.AG	SHD001	jewish	Russia	Shadrinsk (Kurgan Oblast, Dalmatovsky District)	M	500-200 BCE	Context: Historical (Sargat horizon)	0	0	0	0
+SMV001.AG	SMV001	jewish	Russia	Shmakovo (Kurgan Oblast, Ketovsky District, Shmakovo Village)	M	401-231 calBCE (2288±22 BP)	Direct: IntCal20 (WARNING: Missing lab code)	0	0	0	0
+SMV002.AG	SMV002	jewish	Russia	Shmakovo (Kurgan Oblast, Ketovsky District, Shmakovo Village)	M	400-200 BCE	Context: Historical	0	0	0	0
+SSD-35.SG	SSD-35	jewish	Hungary	Sükösd-Ságod (Bács-Kiskun County, Jánoshalma)	F	652-773 calCE (1333±16 BP, DeA-26577)	Direct: IntCal20	1	1	1	0
+ST3037.SG	ST3037	jewish	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)	U	700-1000 CE	Context: Archaeological	1	1	1	1
+SZ15.SG	SZ15	jewish	Hungary	Szólád (Somogy County, Kaposvár)	M	400-650 CE	Context: Dates on contextual mateiral in same cemetery	1	1	1	0
+SZ2.SG	SZ2	jewish	Hungary	Szólád (Somogy County, Kaposvár)	M	400-650 CE	Context: Dates on contextual mateiral in same cemetery	1	1	1	0
+SZ23.AG	SZ23	jewish	Hungary	Szólád (Somogy County, Kaposvár)	M	400-650 CE	Context: Dates on contextual mateiral in same cemetery	1	1	1	0
+SZ43.SG	SZ43	jewish	Hungary	Szólád (Somogy County, Kaposvár)	M	438-605 calCE (1521±25 BP)	Direct (WARNING MISSING LAB CODE): IntCal20	0	0	1	0
+SZF-181.SG	SZF-181	jewish	Hungary	Szeged-Fehértó-A (Csongrád-Csanád County, Szeged)	F	651-773 calCE (1338±16 BP, DeA-26579)	Direct: IntCal20	1	1	1	0
+SZF-371.SG	SZF-371	jewish	Hungary	Szeged-Fehértó-A (Csongrád-Csanád County, Szeged)	F	650-700 CE	Context: Archaeological	1	1	1	0
+SZK-180.SG	SZK-180	jewish	Hungary	Szeged-Kundomb (Csongrád-Csanád County, Szeged)	U	650-700 CE	Context: Archaeological	1	1	1	0
+SZKT-311.SG	SZKT-311	jewish	Hungary	Székkutas-Kápolnadűlő (Csongrád-Csanád County, Hódmezővásárhely)	U	650-700 CE	Context: Archaeological	1	1	1	0
+SZRV-147.SG	SZRV-147	jewish	Hungary	Szarvas-Grexatéglagyár (Jász-Nagykun-Szolnok County, Mezőtúr)	U	650-700 CE	Context: Archaeological	1	1	1	0
+SZRV-67.SG	SZRV-67	jewish	Hungary	Szarvas-Grexatéglagyár (Jász-Nagykun-Szolnok County, Mezőtúr)	F	700-800 CE	Context: Archaeological	1	1	1	0
+TAQ002.AG	TAQ002	jewish	Italy	Tarquinia (Lazio, Viterbo)	M	99 calBCE - 72 calCE (2023±28 BP, MAMS-40624)	Direct: IntCal20	0	0	0	0
+TAQ004.AG	TAQ004	jewish	Italy	Tarquinia (Lazio, Viterbo)	M	400-1 BCE	Context: Archaeological	0	0	0	0
+TAQ018.AG	TAQ018	jewish	Italy	Tarquinia (Lazio, Viterbo)	M	400-1 BCE	Context: Kinship	0	0	0	0
+TGB023.AG	TGB023	jewish	Hungary	Tiszagyenda-Búszerző (Northern Great Plain)	U	400-600 CE	Context: Archaeological	0	0	1	0
+TGH015.AG	TGH015	jewish	Hungary	Tiszagyenda-Lakhatom (Northern Great Plain)	U	400-600 CE	Context: Archaeological	0	0	1	0
+TGH016.AG	TGH016	jewish	Hungary	Tiszagyenda-Lakhatom (Northern Great Plain)	U	400-600 CE	Context: Archaeological	0	0	1	0
+TGH058.AG	TGH058	jewish	Hungary	Tiszagyenda-Lakhatom (Northern Great Plain)	U	400-600 CE	Context: Archaeological	0	0	1	0
+TGH068.AG	TGH068	jewish	Hungary	Tiszagyenda-Lakhatom (Northern Great Plain)	U	400-600 CE	Context: Archaeological	0	0	1	0
+TMH-509.SG	TMH-509	jewish	Hungary	Tiszafüred-Majoros-halom (Borsod-Abaúj-Zemplén County, Mezőkövesd)	U	700-900 CE	Context: Archaeological	1	1	1	0
+UKR045.SG	UKR045	jewish	Ukraine	Lehedzyne (Cherkasy Oblast, Zvenyhorodka District, Talne Municipality)	F	300-400 CE	Context: Archaeological	0	0	0	0
+UKR051.SG	UKR051	jewish	Ukraine	Maslyny (Crimea, Crimea )	U	150-1 BCE	Context: Archaeological	0	0	0	0
+UKR090-I.SG	UKR090-I	jewish	Ukraine	Bilsk hillfort (Forest-steppe, Left bank of Dnipro, Poltava)	U	400-300 BCE	Context: Archaeological	0	0	0	0
+UKR132.SG	UKR132	jewish	Ukraine	Pisochyn (Forest-steppe, Siversky Donets basin, Kharkiv)	U	500-300 BCE	Context: Archaeological	0	0	0	0
+UKR152.SG	UKR152	jewish	Ukraine	Oleksandrivskyi necropolis (Left bank of Ingul, Mykolaiv)	U	392-206 calBCE (2253±29, UBA-48170)	Direct: IntCal20	0	0	0	0
+UKR174-I.SG	UKR174-I	jewish	Ukraine	Petrykiv (Ternopil)	U	359-104 calBCE (2169±29, UBA-48173)	Direct: IntCal20	0	0	0	0
+UN129.TW	UN129	jewish	France	Urville-Nacqueville (Normandie Region, Manche Department, Cherbourg-en-Cotentin Arrondissement)	M	150-50 BCE	Context: La Tène	0	0	0	0
+VEN013.AG	VEN013	jewish	Italy	Venosa (Basilicata, Potenza)	M	600-800 CE	Context: Archaeological - Layer Date: 651-774 calCE (1334±23 BP, MAMS-28366)	1	1	1	0
+VEN015.AG	VEN015	jewish,mediterranean	Italy	Venosa (Basilicata, Potenza)	F	600-800 CE	Context: Archaeological - Layer Date: 651-774 calCE (1334±23 BP, MAMS-28366)	1	1	1	0
+VK291.SG	VK291	jewish	Denmark	Bodkergarden (Langeland Region)	M	800-900 CE	Context: Archaeological	1	1	1	0
+VK482.SG	VK482	jewish	Estonia	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	M	700-800 CE	Context: Archaeological	1	1	1	0
+VK486.SG	VK486	jewish	Estonia	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	M	700-800 CE	Context: Archaeological	1	1	1	0
+VK492.SG	VK492	jewish	Estonia	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	M	700-800 CE	Context: Archaeological	1	1	1	0
+VK523.SG	VK523	jewish	Norway	Melem (Herstaen) (84/-) (Sør-Trøndelag, Bjugn)	F	1-1000 CE	Context: Archaeological	1	1	1	1
+VK529.SG	VK529	jewish	Norway	Leines (6/-) (Nordland, Steigen)	M	700-900 CE	Context: Archaeological	1	1	1	0
+VK532.SG	VK532	jewish	Denmark	Kragehave Odetofter (Zealand Region)	M	1-200 CE	Context: Archaeological	0	0	0	0
+WBK05.SG	WBK05	jewish	United Kingdom	Winterbourne Kingston (England, Dorset)	M	26-205 calCE (1927±26 BP, UBA-45875)	Direct: IntCal20	0	0	0	0
+WBK105.SG	WBK105	jewish	United Kingdom	Winterbourne Kingston (England, Dorset)	M	167 calBCE - 8 calCE (2069±28 BP, CIRAM-7947)	Direct: IntCal20	0	0	0	0
+WBK19.SG	WBK19	jewish	United Kingdom	Winterbourne Kingston (England, Dorset)	F	45 calBCE - 120 calCE (1984±32 BP, UBA-45889)	Direct: IntCal20	0	0	0	0
+WBK20.SG	WBK20	jewish	United Kingdom	Winterbourne Kingston (England, Dorset)	M	26-207 calCE (1924±27 BP, UBA-45890)	Direct: IntCal20	0	0	0	0
+WBK40.SG	WBK40	jewish	United Kingdom	Winterbourne Kingston (England, Dorset)	F	200 BCE - 50 CE	Context: Date from same context of 195 calBCE - 8 calCE (2083±33 BP)	0	0	0	0
+WBK43.SG	WBK43	jewish	United Kingdom	Winterbourne Kingston (England, Dorset)	M	160 calBCE - 20 calCE (2057±29 BP, CIRAM-7952)	Direct: IntCal20	0	0	0	0
+WC1.SG	WC1	middle_east	Iran	Wezmeh-Cave (Kermanshah, Kermanshah)	M	7461-7076 calBCE (8240±56 BP, UBA-25840)	Direct: IntCal20	0	0	0	0
+fra016_France.SG	fra016_France	jewish	France	Chémeré (Pays de la Loire Region, Chaumes-en-Retz commune)	M	600-700 CE	Context: Archaeological	1	1	1	0
+gun011.SG	gun011	jewish	Canary Islands	Tenerife (Canary Islands, Canarias, Santa Cruz de Tenerife)	M	704-887 calCE (1216±27 BP)	Direct (WARNING MISSING LAB CODE): IntCal20	1	1	1	0
+hvr009.SG	hvr009	jewish	Norway	Horvnes (Nordland, Alstahaug)	F	60-215 calCE	Direct: IntCal13 (WARNING: no unclibrated date, lab code)	0	0	0	0
+lau001.SG	lau001	jewish	Sweden	Gannor (Gotlands län, Gotland)	F	500-1050 CE	Context: Archaeological	1	1	1	1
+ldo054.SG	ldo054	jewish	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	F	500-1000 CE	Context: Archaeological	1	1	1	1
+ldo060.SG	ldo060	jewish	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	M	500-1000 CE	Context: Archaeological	1	1	1	1
+ldo254.SG	ldo254	jewish	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	F	500-1000 CE	Context: Archaeological	1	1	1	1
+sha003.SG	sha003	middle_east	Iran	Shah Tepe (Golestan Province, Gorgan Plain)	F	3200-3100 BCE	Context: Archaeological	0	0	0	0
+sha006.SG	sha006	middle_east	Iran	Shah Tepe (Golestan Province, Gorgan Plain)	F	3200-3100 BCE	Context: Archaeological	0	0	0	0
+sha007.SG	sha007	middle_east	Iran	Shah Tepe (Golestan Province, Gorgan Plain)	F	3369-3102 calBCE (4544±33 BP, Ua-70799)	Direct: IntCal20	0	0	0	0
+sha008.SG	sha008	middle_east	Iran	Shah Tepe (Golestan Province, Gorgan Plain)	F	3200-3100 BCE	Context: Archaeological	0	0	0	0
+sha009.SG	sha009	middle_east	Iran	Shah Tepe (Golestan Province, Gorgan Plain)	F	3346-3031 calBCE (4484±33 BP, Ua-70800)	Direct: IntCal20	0	0	0	0
+sha010.SG	sha010	middle_east	Iran	Shah Tepe (Golestan Province, Gorgan Plain)	F	3200-3100 BCE	Context: Archaeological	0	0	0	0
+snb018.SG	snb018	jewish	Sweden	Sandby Borg (Kalmar län, Mörbylånga)	F	450-500 CE	Context: Archaeological	0	0	1	0

@@ -92,6 +92,8 @@ The [Eastern Mediterranean extension](20_middle_east/mediterranean/README.md) sc
 
 - [Study 25. Northern Song burials at Xigao](25_northern_song/README.md) compared two maternal lineages with 763 historical people. Neither had an exact match among 572 usable calls. Five positions in the Hungarian candidate disagree with G2a5, though the control for the broader branch fell short. The Ashkelon candidate lacks coverage at the B4h positions. The Xigao alignments remain unavailable for genome-wide comparison.
 
+- [Study 26. Tang and Song burials at Chaocheng](26_chaocheng/README.md) compared three published lineages with the five historical networks. Nine men at Hasanlu and 46 elsewhere have more specific paternal assignments under CC_35's broad R1b branch. The published population comparisons pool CC_32 and CC_35 and show excess allele sharing with several Eurasian groups, including two from ancient Iran. GSA-Human lists the Chaocheng and Xigao alignments under controlled access.
+
 ### Proposed regional studies
 
 | Study | Proposed investigations |

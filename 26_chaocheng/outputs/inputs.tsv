@@ -1,0 +1,21 @@
+input_id	public_source_accession	size_bytes	sha256
+checksums.tsv	genetic-networks ac3643e7e47b3d867428e1a0465212121fae27806141b762c2bf128841db6175	7971	ac3643e7e47b3d867428e1a0465212121fae27806141b762c2bf128841db6175
+merged.jsonl	genetic-networks ac3643e7e47b3d867428e1a0465212121fae27806141b762c2bf128841db6175	969554	011fa7aac661179587bb12c59932c3cb00dd75b3a671a6bb324a131e82448cc3
+22_network_sweep/outputs/calendar.tsv	adna-cross-site-kinship f08fa8a	57427	c269c1d6451a6648694e2aa12300afecc3ff122710db4730a1a0c679cc3caa08
+24_beniamin_noratus/merged/outputs/people.tsv	adna-cross-site-kinship f08fa8a	303549	8214cc838a6b1528bc6616d942ce9348385cb7a302f991a250fb99ab7c9badce
+21_lineage_branches/outputs/projection.jsonl	adna-cross-site-kinship f08fa8a	93363	46444df248d05b4492c80dcf46a9c8b5bf25cac8f83f1986bb33808cb5e7b377
+21_lineage_branches/outputs/coverage.tsv	adna-cross-site-kinship f08fa8a	105656	e502efb8a217be08dc8f04e9dbaf90a168ef29385d89069766cccd620ab2c155
+v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+v66.p1_2M_compatibility.aadr.patch.PUB.ind	AADR v66.p1 doi:10.7910/DVN/FFIDCW	1017856	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b
+1-s2.0-S2211124726012015-mmc2.xlsx	https://ars.els-cdn.com/content/image/1-s2.0-S2211124726012015-mmc2.xlsx	16669	3d09c241c39e2b264f50bc3c5e46b1740badfc1d2b4aee1143604eb3a6abff86
+1-s2.0-S2211124726012015-mmc3.xlsx	https://ars.els-cdn.com/content/image/1-s2.0-S2211124726012015-mmc3.xlsx	35249	462a7219532e3a2371b958492bf2c4f5b25a1868b72aa4a58138d0c32903a770
+1-s2.0-S2211124726012015-mmc4.xlsx	https://ars.els-cdn.com/content/image/1-s2.0-S2211124726012015-mmc4.xlsx	247564	5f305c12791817fed5ea773b57172ca31a0fda9efa459cd9b5bd59dc826bff22
+1-s2.0-S2211124726012015-mmc5.xlsx	https://ars.els-cdn.com/content/image/1-s2.0-S2211124726012015-mmc5.xlsx	107226	050910d9a5c99a6ec2c213d643575a5979cdb659acf29742090deecf799d8b15
+1-s2.0-S2211124726012015-mmc14.xlsx	https://ars.els-cdn.com/content/image/1-s2.0-S2211124726012015-mmc14.xlsx	46439	1413d976983b7c7c2d18b3e388227c7e8420978695f6349cc4e8e9029ac4fd64
+1-s2.0-S2211124726012015-mmc15.xlsx	https://ars.els-cdn.com/content/image/1-s2.0-S2211124726012015-mmc15.xlsx	13482	621f401d3e38786f109d3c4a7bc6090836d7e83c2a49c31218a0263e8bd630d1
+y.json	https://raw.githubusercontent.com/genid/Yleaf/eaf7b30fd50ec015360f2e0d64b23be7e0929d2f/yleaf/data/hg_prediction_tables/tree.json	1187394	b8d6da25c4061cffbb276c3839369a2e046d9677a70b06214642ce460132ce86
+mt.xml	https://raw.githubusercontent.com/genepi/phylotree-rsrs-17/0e79ddf1b78f7a1b81fb5d607bc31a6ddea7b18b/src/tree.xml	1881773	6f517e79d3148abee3cb670017caa919f507d531d0493b6bd7f3f83140294de8
+markers.txt	https://raw.githubusercontent.com/genid/Yleaf/eaf7b30fd50ec015360f2e0d64b23be7e0929d2f/yleaf/data/hg19/new_positions.txt	9548973	1c259a8a093fbe11a604ad971c5002d5bf1e7b579fec9fa0b641c2979ef96af0
+HRA021148.xlsx	https://ngdc.cncb.ac.cn/gsa-human/browse/HRA021148	13242	00446ec0dcbc5f43ceb4586c8727df18ab23276a738eeaecee3ce007f6a285f1
+HRA021148.canonical	https://ngdc.cncb.ac.cn/gsa-human/browse/HRA021148	25800	09e3562c54a029d170a9226f2681a7a9183c836358ce99886a131f3d83621141
+41598_2025_99743_MOESM1_ESM.xlsx	https://pmc-oa-opendata.s3.amazonaws.com/PMC12075576.1/41598_2025_99743_MOESM1_ESM.xlsx	804595	45441d27df10282a5b81ba2e4976f8b149a63099a383bba524c97dd330bfc8b4

@@ -10,10 +10,11 @@ Neither comparison establishes a connection between families.
 
 The [study design](DESIGN.md) separates these maternal comparisons from
 genome-wide kinship. **Genome-wide comparisons remain unmeasured.**
-[Qin et al.](https://doi.org/10.1016/j.celrep.2026.118122) report public
-alignments under [GSA-Human HRA021148](https://ngdc.cncb.ac.cn/gsa-human/browse/HRA021148).
-We could retrieve the publication tables but could not retrieve the
-Xigao alignments. The two are absent from the public archive version used
+[Qin et al.](https://doi.org/10.1016/j.celrep.2026.118122) report the
+release of the alignments. [GSA-Human HRA021148](https://ngdc.cncb.ac.cn/gsa-human/browse/HRA021148)
+lists them under controlled access. The [public catalogue](../26_chaocheng/outputs/archive.tsv)
+identifies LX_8 as run HRR3547250 and LX_9 as HRR3547251.
+Both are absent from the public archive version used
 in the network. All 1,526 cross-study pairs therefore lack a direct
 autosomal score in this study. The registry remains unchanged.
 
@@ -35,7 +36,8 @@ The authors could not assign LX_9 a Y branch. Their
 and LX_9 as unrelated on 5,735 shared markers. Those data describe
 the pair at Xigao. The two people with a reported Central Asian or
 West Eurasian component, CC_32 and CC_35, came from Chaocheng and
-carry the broader Tang and Song designation. Neither enters this study.
+carry the broader Tang and Song designation. [Study 26](../26_chaocheng/README.md)
+examines them separately.
 
 Of 763 distinct people in the five primary networks, [37 burial ranges](outputs/overlap.tsv)
 overlap 960–1127 CE. Twenty-two come from Soqotra, four from Guam and

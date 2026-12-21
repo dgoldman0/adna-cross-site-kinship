@@ -1,0 +1,5 @@
+a	b	system	exact	tree	shared
+I21108	I20702	mt	same_label	same_branch	U1a1
+I24581	I24531	mt	different_label	descendant	E2
+I20694	I20695	Y	different_label	descendant	J-M205
+I20695	I20691	Y	different_label	ancestor	J-M205
