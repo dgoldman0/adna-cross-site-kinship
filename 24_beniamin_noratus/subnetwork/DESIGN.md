@@ -111,3 +111,33 @@ near-leading model fits. Do not infer a specimen swap from an improvement
 after reassignment. Report compatible intervals as limits, not estimates
 of the actual dates. No change to regional decisions, public records,
 the shared registry or the underlying toolkit follows from this test.
+
+## Exploratory extension after the main fits
+
+The registered catalogue produced no fit to either set of recorded
+death dates for Tomb 19 under the broad limits when A–B
+retained the published second or third degree and A–C was second
+degree. One may ask whether the eight-bit cap caused that result.
+A subsequent calendar calculation, made before scoring any extra
+histories, showed that it matters for the archive dates.
+
+Keep all original tests and results. In a separate sensitivity check,
+fix A as the full aunt of C, the only simple second-degree relationship
+that could span the published gap in the broad scenario. Link B to
+one of the two shared parents of A and her sibling through each of the
+eight first- or second-degree relationships in the pair study. This
+includes three histories beyond the cap, one of which places B as a
+great-uncle of A. That history missed the published dates by 6.5 years
+in a preliminary calendar calculation. The archive dates allowed it.
+This is a targeted check of an explanation suggested by the data.
+Other configurations of related parents or intermarriage remain open.
+
+Apply the same identities, controls, markers, exclusions, masking,
+settings and replay to the Tomb 19 calls. Check that the five repeated
+trees reproduce their original values. Compare the eight trees with
+the original scores on identical positions, retaining every loss or
+improvement. Report projection limits and age constraints under both
+sets of dates, with both interpretations of the dated carbon. Check
+one date at a time with the other two fixed. Do not replace the original
+catalogue, alter the two-unit convention or extend this targeted test to
+unrelated questions.
