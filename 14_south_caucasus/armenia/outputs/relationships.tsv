@@ -1,0 +1,21 @@
+a	b	group	recorded	parent	support	family_rows	source_row_a	source_row_b
+I14065	I14617	outside	2.5d	unknown	Southern_Arc_family	134,143	144	131
+I14065	I14619	outside	1.0d brothers	unknown	Southern_Arc_family	134,143	144	137
+I14065	I16216	lower	1.0d father-son	unknown	Southern_Arc_family	134,143	144	135
+I14066	I16216	lower	1.0d mother-son	unknown	Southern_Arc_family	134,143	143	135
+I14617	I14619	outside	1.0d son-father	I14619	Southern_Arc_family	134,143	131	137
+I14617	I16216	lower	2.5d	unknown	Southern_Arc_family	134,143	131	135
+I14618	I14621	outside	1.0d son-mother	I14621	Southern_Arc_family	126,136	126	136
+I14619	I16216	lower	2.5d	unknown	Southern_Arc_family	134,143	137	135
+I15731	I18166	sevan	1.0d son-mother	I18166	Southern_Arc_family	78,81	81	78
+I15733	I15749	sevan	2.5d	unknown	Southern_Arc_family	50,90	50	90
+I16536	I16546	outside	1.0d son-father	I16546	Southern_Arc_family	151,153,156	156	153
+I16536	I16553	lower	2.5d	unknown	Southern_Arc_family	151,153,156	156	151
+I16546	I16553	lower	1.0d brothers	unknown	Southern_Arc_family	151,153,156	153	151
+I18276	I18483	sevan	1.0d son-mother	I18483	Southern_Arc_family	68,86,87	68	87
+I18276	I19326	sevan	2.5d	unknown	Southern_Arc_family	68,86,87	68	86
+I18467	I19323	sevan	2.5d	unknown	Southern_Arc_family	46,63	63	46
+I18467	R11536	between	2.0d	unknown	archive_only	..	63	62
+I18470	I19321	sevan	2.5d	unknown	Southern_Arc_family	116,118	118	116
+I18470	R11675	between	2.5d	unknown	archive_only	..	118	87
+I19329	I20440	sevan	2.5d	unknown	Southern_Arc_family	84,92	84	92

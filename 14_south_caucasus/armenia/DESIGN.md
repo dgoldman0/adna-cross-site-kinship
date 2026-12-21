@@ -31,7 +31,7 @@ below informed selection. None of the new pairs has been scored here.
    within-site pairs. Inspect the two Beniamin–Noratus annotations as
    tests of a claim. Keep tentative labels and conflicting dates visible.
    Revisit the unlisted I18470–I18481 Tomb 1 lead, including the prior
-   chromosome 10 interval. Review all pairs among the four men at Beniamin,
+   chromosome 10 interval. Review all pairs among the four people at Beniamin,
    the five people I18467, I19323, I18470, I19321 and I18481 at Noratus
    and the two men I15732 and I15733 at Nerkin Getashen. These comparisons
    are selected in advance because of their records. They cannot provide
@@ -104,7 +104,7 @@ The [catalogue](https://ftdnastat.github.io/en/c/armenia/ancient/) places
 R11675 with I15732 and I15733 on E-FTD267. The earlier [marker counts](../../23_levant_sevan/hazor/outputs/comparison_markers.tsv)
 are known. Check FTD267–270 individually against the same GRCh37
 coordinates, substitutions and masking flags in the public Beniamin
-alignments. Use the three other men as local comparisons where retrievable.
+alignments. Use the two other men as local comparisons where retrievable.
 Check header, sample, index, reference length, byte ranges and Y counts.
 Retain primary, mapped, nonduplicate, quality-passing fragments at mapping
 quality 30–254, base quality at least 30 and three bases from either end.
@@ -134,3 +134,16 @@ each master ID once. Withhold new active links for unresolved multi-
 skeleton assignments. The five Lernakert individuals have ten pair
 comparisons in each of two published methods. Retain those classifications
 for comparison without treating a reported absence of kinship as proof.
+
+The Beniamin sample consists of three males and one female. The archive
+and Supplementary file 2 agree on all four. This corrects the count of
+males in the initial design before reading any genotypes. R11545, a
+female, remains in every applicable autosomal comparison. Only R11536
+and R11668 are male controls for R11675.
+
+The archived Lake Sevan segment routine also retains the unlinked
+Noratus Tomb 4 endpoints as a baseline check. In the Southern Arc table
+the two entries that describe the six-member Bagheri-Tchala pedigree are
+rows 134 and 143. Several other relatives' own cells say no relatives were
+detected. Keep the family description rows separate from each individual's
+own row number. I14603 fails archive quality and contributes no genotype.
