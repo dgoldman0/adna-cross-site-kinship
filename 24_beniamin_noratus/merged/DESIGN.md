@@ -99,3 +99,18 @@ replay of measurements. Use lightweight local checks, low-priority
 compute runs with at most 12 workers and one numerical thread each,
 and the existing archive. Allow about 4–12 machine minutes for both
 runs, with no sequence downloads and under 5 GB of temporary disk.
+
+## Identity review before genetic scoring
+
+The first pooled identity checks stopped on 11 Pacific pairs. All are
+within Guam or within Saipan. All have different specimen codes and are
+listed as first-degree relatives in the archive and in [Liu et al.,
+Table S33](../../02_pacific/network/outputs/relationships.tsv). In the
+[island-specific comparison](../../02_pacific/network/outputs/identity.tsv)
+the largest chromosome ratios for these pairs range from 0.799 to 0.871.
+The [same pairs](identity_review.tsv) had maxima of 0.589–0.645 against
+the mixed reference. No requested comparison involved one of these
+pairs. Keep the 11 comparisons on hold in the pooled identity screen
+and retain both distinct people as individual targets. Require exact
+reproduction of all 11 alerts and stop on any change. This review leaves
+the genetic criteria, case roster and original Pacific results intact.
