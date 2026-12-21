@@ -21,6 +21,8 @@ In both fits, **only the Qornet pair qualified among the 66 original comparisons
 
 Rows overlap. Among the mixed-period comparisons, 267 pairs lacked sufficient jointly observed markers and 68 involved a damage-restricted assay. The local fit uses only the 68 Bronze Age people. The pooled fit uses all 424. No cross-site lead emerged among the 1,738 Bronze Age pairs scored across sites in the pooled fit either. In the local fit, 751 of 754 comparisons at least 10 km apart with overlapping date ranges could be scored. Only 45 pairs had direct dates for both people. The results place little constraint on distant ancestry or unsampled connections.
 
+The [comparison with the Middle East](../../../20_middle_east/mediterranean/README.md) also tested 578 Bronze Age pairs with overlapping dates and 120 with burial ranges 1–50 years apart. None produced a genome-wide lead.
+
 ## A weak resemblance beyond the Lebanese family
 
 Dobrić, Venosa and İznik had each ranked a member of the Qornet family first in the [earlier searches](../../network/outputs/first.tsv). All three show more allele sharing with the Bronze Age sample relative to a fixed Balkan reference than their six previously matched peers do. Zeytinliada, whose first choice was at Osijek, shows the opposite sign. These directions persist on transversions, the marker subset less susceptible to common ancient DNA damage. The Qornet relatives themselves change sign when compared as one family with five other Lebanese people from 1–700 CE.

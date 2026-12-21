@@ -78,6 +78,8 @@ The [recorded-family check](18_joint_families/transversions/validation/README.md
 
 - [Study 20. Families in Iran, Iraq and Arabia](20_middle_east/README.md) found 25 genome-wide leads among 137 people, all within burial sites. Sixteen pairs have reproducible segments in the [Middle East network](20_middle_east/outputs/panel.jsonl). None of 410 comparisons between people with overlapping dates at sites at least 10 km apart qualified. At Zaflah on Soqotra, adding a fourth relative favored the published grandparent relationship over half siblings. At [Hajji Firuz](20_middle_east/hajji_firuz/README.md), a lower-coverage comparison with one member of a known family survived both changes of reference population. It remains a genome-wide lead without a reproducible segment.
 
+The [Eastern Mediterranean extension](20_middle_east/mediterranean/README.md) scored 2,471 additional pairs, including 185 Levantine pairs with date ranges up to 50 years apart. None qualified. Rechecking the 797 Levantine pairs with overlapping dates also yielded no lead.
+
 ### Proposed regional studies
 
 | Study | Proposed investigations |

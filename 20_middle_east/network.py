@@ -61,7 +61,8 @@ def build(src, out, builder):
                  toolkit=PIN, inputs=digest(src/"inputs.tsv"), measurements=digest(src/"main.tsv"),
                  protocol="study20-22-autosomes-recorded-12cm-v1")]
     for k,p in people.items():
-        review = [p["assessment"]]
+        # Archive quality and outstanding review flags have separate meanings.
+        review = [] if p["assessment"] == "Pass" else [p["assessment"]]
         if p["warnings"] not in ("",".."):
             review.append("archive warning")
         if k in TWINS:
@@ -69,7 +70,8 @@ def build(src, out, builder):
         if k == "BOE001":
             review.append("BOE002 excluded for identity review")
         rows.append(dict(kind="person", id=ids[k], master_id=k, date=p["date"], mean_ce=p["mean_ce"],
-                         site=p["locality"], assay=p["assay"], review=", ".join(review), root=True, reserved=False))
+                         site=p["locality"], assay=p["assay"], archive_assessment=p["assessment"],
+                         review=", ".join(review) or "none", root=True, reserved=False))
     links, extra = [], []
     for (a,b), recorded, w in exportable(src):
         c,x,y = w["window"].split(":")

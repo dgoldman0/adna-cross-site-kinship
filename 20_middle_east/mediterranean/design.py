@@ -24,7 +24,7 @@ def inputs():
              LEVANT/"people.tsv", LEVANT/"controls.tsv", *PRIOR]
     for f in files:
         rows.append(dict(input_id=str(f.relative_to(ROOT)),public_source_accession="adna-cross-site-kinship "+REVISION,
-                         size_bytes=f.stat().st_size,sha256=digest(f)))
+                         size_bytes=str(f.stat().st_size),sha256=digest(f)))
     return rows
 
 

@@ -113,6 +113,10 @@ def roster():
 def screen(name, people, held):
     src = OUT if name in FITS else LOCAL
     selected, targets = (comparison if name in FITS else selection)(people, name)
+    check_screen(name, selected, targets, held, src, omit18=name=="neighbors")
+
+
+def check_screen(name, selected, targets, held, src, *, omit18):
     fit = table(name+"_fit",src)
     require(len(fit) == 6 and all(int(r["people"]) == len(set(selected)-{"BOE002"}) and r["stable"]=="1"
             for r in fit) and {(int(r["held"]),r["markers"]) for r in fit} ==
@@ -125,14 +129,15 @@ def screen(name, people, held):
         index = int(repeat["draw"])
         spans = decode(repeat["intervals"])
         require(repeat["study"] == name and index not in draws[label] and bool(spans) == bool(int(repeat["joint"]))
-                and (name != "neighbors" or all(c != 18 for c,_,_ in spans)), "Repeated interval")
+                and (not omit18 or all(c != 18 for c,_,_ in spans)), "Repeated interval")
         draws[label][index] = (spans, repeat["all_n"], repeat["tv_n"])
     windows = {pair(r):r for r in table(name+"_windows",src)}
     for r in rows:
-        a,b = (people[k] for k in pair(r))
+        a,b = (selected[k] for k in pair(r))
         excluded = "BOE002" in pair(r)
         expected = ("identity_hold" if excluded or pair(r) in held else
-                    "low_overlap" if int(r["overlap"]) < 3000 or int(r["tv"]) < 600 else "scored")
+                    "low_overlap" if int(r["overlap"]) < 3000 or int(r["tv"]) < 600 else
+                    "damage" if any(p.get("damage")=="1" for p in (a,b)) else "scored")
         require(r["status"] == expected and (r["overlap"] == r["tv"] == "NA") == excluded, "Disposition "+name)
         if expected != "scored":
             require(r["trigger"] == r["original"] == r["joint"] == "NA", "Withheld pair")
@@ -142,7 +147,7 @@ def screen(name, people, held):
                 "Threshold or identity check")
         anchor = decode(r["baseline"])
         require(bool(anchor) == bool(int(r["joint"])) and
-                (name != "neighbors" or all(c != 18 for c,_,_ in anchor)), "Marker mask")
+                (not omit18 or all(c != 18 for c,_,_ in anchor)), "Marker mask")
         if not anchor:
             require(r["priority_votes"] == r["density_votes"] == "NA", "Unexpected votes")
             continue
@@ -227,6 +232,11 @@ def panel(people):
     require(len(data)==154 and ids.keys()==profiles.keys() and all(r["root"] and not r["reserved"] and
             r["master_id"]==ids[x] and r["date"]==people[ids[x]]["date"] for x,r in profiles.items()),
             "Panel profiles")
+    for x,r in profiles.items():
+        p=people[ids[x]]
+        clear=p["assessment"]=="Pass" and p["warnings"] in ("","..") and ids[x] not in (*TWINS,"BOE001")
+        require(r["archive_assessment"]==p["assessment"] and (r["review"]=="none")==clear,
+                "Archive assessment and outstanding flags")
     links = {tuple(ids[x] for x in pair(r)):r["span"] for r in data if r["kind"]=="link"}
     require(len(links) == 16, "Panel links")
     for k,recorded,w in exportable(OUT):

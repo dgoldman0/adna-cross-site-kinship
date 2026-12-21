@@ -44,6 +44,8 @@ Of 8,577 scored pairs from different sites, 8,158 had disjoint date ranges. We u
 
 We also compared people with overlapping dates in the neighboring studies, excluding chromosome 18 because of its role in earlier searches. The [comparison](outputs/neighbors.tsv) included 578 pairs with the Bronze Age Levant, 219 with the historical Levant and 649 with [Lake Sevan](../14_south_caucasus/lake_sevan/README.md). None qualified. The same analysis recovered 15 of 16 controls from the neighboring studies, 13 with reproducible segments. No membership or link changed in either earlier network.
 
+The [wider Eastern Mediterranean comparison](mediterranean/README.md) scored 2,286 pairs with overlapping dates and 185 Levantine pairs whose burial ranges were 1–50 years apart. None qualified. Both genetic backgrounds recovered all 11 first-degree controls and seven of them with reproducible segments.
+
 ## What a fourth person added at Zaflah
 
 In Supplementary Note 10, [Sirak and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC11009077/) identify I20694 as father of I20695, who fathered I20691. The same rock cavity, F, also contained I20693, a daughter of I20694. We supplied the parent–child connections to [Genetic Kinship](https://github.com/dgoldman0/genetic-network-discovery/tree/08acf8cfe1549621cd51083ccb2c7f06ab7cd3c0/genetic_kinship) without their directions or the relationship labels for the people two steps apart. The model compared possible family structures using the genetic observations directly.
