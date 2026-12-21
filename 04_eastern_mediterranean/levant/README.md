@@ -1,6 +1,10 @@
 # The Levant
 
-The [roster](../outputs/people.tsv) contains 26 people from eight settlements. Twenty were buried in present-day Lebanon, four in Syria and two at Tell el-Hesi. Only 12 fall in the later comparison. A small number of families can therefore have a large effect on estimates of sharing in the region.
+The [historical roster](../outputs/people.tsv) contains 26 people from eight settlements. Twenty were buried in present-day Lebanon, four in Syria and two at Tell el-Hesi. Only 12 fall in the later comparison. A small number of families can therefore have a large effect on estimates of sharing in the region.
+
+## The Bronze Age sample
+
+The [Bronze Age study](bronze_age/README.md) covers 68 people at eight sites in present-day Israel, Jordan, Lebanon and Syria, selected by mean dates of 2000–1200 BCE. All 1,768 comparisons with the historical Levantines were measurable. None qualified as a family lead. Among the earlier burials, two pairs outside the published families passed both the genome-wide and repeated-segment checks in both reference samples. The Baq’ah pair had repeatable windows on four chromosomes. The two men at Tel Megiddo had one, and their direct date ranges are at least 191 years apart.
 
 ## Two burials at Tell Qarassa North
 

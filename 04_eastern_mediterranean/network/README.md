@@ -4,6 +4,12 @@ This is the working home for the Mediterranean investigation within Study 4. The
 
 [Portable panel](outputs/panel.jsonl) · [People](outputs/people.tsv) · [Family segments](outputs/segments.tsv) · [Open comparisons](outputs/pending.tsv) · [Next study](DESIGN.md)
 
+## Adding the Bronze Age Levant
+
+The [80-person comparison](../levant/bronze_age/README.md) adds 68 people at eight earlier sites. All 816 comparisons with the original profiles were measurable. None yielded a genome-wide lead or a reproducible segment. The Qornet pair remained the only qualifying pair among the original twelve. The [separate panel](../levant/bronze_age/outputs/panel.jsonl) adds four published pairs with reproducible segments at Tel Megiddo and Baq’ah.
+
+The three starting people whose earlier searches ranked a Qornet relative first show slightly more allele sharing with the Bronze Age sample than their matched peers do, relative to a Balkan reference. The fourth shows less. The [uncertainty in those differences](../levant/bronze_age/figures/contrasts.svg) leaves room for no excess. The earlier sample cannot resolve the question about other Lebanese families from the Qornet period.
+
 ## Where the evidence stands
 
 With chromosome 18 set aside and the same 1,212 earlier people available to each search, the [highest-ranked comparisons](outputs/first.tsv) were as follows.

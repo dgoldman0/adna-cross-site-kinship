@@ -1,12 +1,12 @@
 # Kinship across the eastern Mediterranean
 
-The [Mediterranean network investigation](network/README.md) now continues here alongside the earlier regional inventory. It includes the four independent searches, the Qornet ed-Deir family, the original evidence and the [next research question](network/DESIGN.md). The inventory below describes the earlier stage.
+The [Mediterranean network investigation](network/README.md) follows four searches that repeatedly led to one family at Qornet ed-Deir in Lebanon. The [Bronze Age Levant study](levant/bronze_age/README.md) added 68 people at eight sites to a separate comparison panel. None of the 816 comparisons with the original 12 profiles yielded a family lead. There is a weak resemblance between the earlier sample and the three starting people whose first choices came from Qornet. The most promising additional family comparison involves two people at Baq’ah in Jordan.
 
 ## Regional inventory
 
 Two men buried about 245 km apart at Gardun and Ščitarjevo in present-day Croatia are the first pair to check. Their radiocarbon ranges overlap in the sixth century CE. An earlier scan using one observed allele per person at each marker found a possible shared stretch of 30.5 centimorgans (cM). That gives us a place to look for a family connection across settlements. How often comparable people share such a stretch remains open.
 
-This study brings together earlier public results and defines the next comparisons. **No new genomes have been scored here.** The [review list](outputs/leads.tsv) distinguishes preliminary matches from cases already examined in the original sequencing reads.
+The original inventory brought together earlier public results without scoring new genomes. Its [review list](outputs/leads.tsv) distinguishes preliminary matches from cases already examined in the original sequencing reads.
 
 ## Where the search reached
 

@@ -1,0 +1,102 @@
+{"build":"GRCh37","inputs":"7dab14b233d7ea7e6d367d634c90753e3d9a29c15e1db6d0a81efaee43c13cbb","kind":"panel","min_cm":"4","name":"Mediterranean comparisons with the Bronze Age Levant","original":"52ccec6700a17689fdf3047f28e9a4c7394f52e96d25174ca08f409eb555828e","protocol":"registered-local-recorded-priority-no18-v1","schema":1,"toolkit":"08acf8cfe1549621cd51083ccb2c7f06ab7cd3c0"}
+{"assay":"Shotgun","date":"50-350 CE","id":"3DT26.SG","kind":"person","master_id":"3DT26","mean_ce":"200.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Driffield Terrace (England, Yorkshire)"}
+{"assay":"1240k","date":"1479-1635 calCE (340±20 BP, PSUAMS-6789)","id":"I14820.AG","kind":"person","master_id":"I14820","mean_ce":"1560.0","reserved":false,"review":"none","root":true,"site":"Zeytinliada (Balikesir, Erdek)"}
+{"assay":"1240k","date":"1490-1639 calCE (330±20 BP, PSUAMS-6832)","id":"I14844.AG","kind":"person","master_id":"I14844","mean_ce":"1564.0","reserved":false,"review":"none","root":true,"site":"İznik-Yenişehirkapı (Bursa, İznik)"}
+{"assay":"1240k","date":"300-600 CE","id":"I26709.AG","kind":"person","master_id":"I26709","mean_ce":"450.0","reserved":false,"review":"none","root":true,"site":"Trogir-Dobrić (Split-Dalmatia County, Općina Marina)"}
+{"assay":"1240k","date":"200-300 CE","id":"I26753.AG","kind":"person","master_id":"I26753","mean_ce":"250.0","reserved":false,"review":"none","root":false,"site":"Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)"}
+{"assay":"Twist1.4M","date":"398-228 calBCE (2275±20 BP, PSUAMS-14120)","id":"I35325.TW","kind":"person","master_id":"I35325","mean_ce":"-328.0","reserved":false,"review":"warning","root":false,"site":"Carthage (Tunis)"}
+{"assay":"Shotgun","date":"480 BCE","id":"I7221.SG","kind":"person","master_id":"I7221","mean_ce":"-480.0","reserved":false,"review":"mt_unknown,damage_unknown,warning","root":false,"site":"Himera (Sicily, Palermo, Termini Imerese)"}
+{"assay":"1240k","date":"66-332 calCE (1850±50, OxA-8246)","id":"NEV021.AG","kind":"person","master_id":"NEV021","mean_ce":"190.0","reserved":false,"review":"damage_unknown","root":false,"site":"NevalıÇori (Şanlıurfa Province)"}
+{"assay":"Shotgun","date":"250-416 calCE (1712±36 BP)","id":"QED-2.SG","kind":"person","master_id":"QED-2","mean_ce":"340.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)"}
+{"assay":"Shotgun","date":"246-405 calCE (1734±33 BP)","id":"QED-7.SG","kind":"person","master_id":"QED-7","mean_ce":"323.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)"}
+{"assay":"Shotgun","date":"100-300 CE","id":"R68.SG","kind":"person","master_id":"R68","mean_ce":"200.0","reserved":false,"review":"mt_unknown,damage_unknown","root":false,"site":"ANAS necropolis (Lazio, Rome, Acilia)"}
+{"assay":"1240k","date":"600-800 CE","id":"VEN015.AG","kind":"person","master_id":"VEN015","mean_ce":"700.0","reserved":false,"review":"mt_unknown,damage_unknown","root":true,"site":"Venosa (Basilicata, Potenza)"}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/1/19","span":[1,17919587,81947930,"37.04","109.86"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/2/21","span":[2,1626358,129838543,"1.89","148.07"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/2/22","span":[2,175348838,235779795,"190.15","253.21"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/3/23","span":[3,134818645,197792756,"145.96","223.24"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/4/24","span":[4,171241,70335074,"0.36","85.03"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/5/25","span":[4,165289018,190763591,"169.16","214.51"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/6/26","span":[5,4912310,66155324,"12.26","73.74"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/7/27","span":[7,112828,17525084,"0.13","31.58"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/8/27","span":[7,24587380,155676703,"42.22","180.67"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/9/28","span":[8,22433508,102488478,"46.87","114.18"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/10/28","span":[8,119594390,146225112,"126.52","167.98"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/12/29","span":[12,83188780,133684321,"98.85","174.67"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/13/30","span":[14,38179163,104807688,"35.97","114.54"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/14/31","span":[15,27980106,102249178,"31.34","141.3"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/16/32","span":[17,6323324,80943893,"15.81","128.34"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/17/33","span":[21,17561654,47995443,"5.99","62.74"]}
+{"a":"QED-2.SG","b":"QED-7.SG","kind":"link","ref":"QED/no18/18/34","span":[22,17838809,50913543,"5.04","73.55"]}
+{"assay":"1240k","date":"1614-1514 calBCE (3296±18 BP, MAMS-30689)","id":"ASH029.AG","kind":"person","master_id":"ASH029","mean_ce":"-1563.0","reserved":false,"review":"Pass","root":false,"site":"Ashkelon (Southern District, Ashkelon)"}
+{"assay":"1240k","date":"1745-1626 calBCE (3403±19 BP, MAMS-30691)","id":"ASH033.AG","kind":"person","master_id":"ASH033","mean_ce":"-1689.0","reserved":false,"review":"Pass","root":false,"site":"Ashkelon (Southern District, Ashkelon)"}
+{"assay":"1240k","date":"1700-1500 BCE","id":"ASH034.AG","kind":"person","master_id":"ASH034","mean_ce":"-1600.0","reserved":false,"review":"Pass","root":false,"site":"Ashkelon (Southern District, Ashkelon)"}
+{"assay":"1240k","date":"1383-1128 calBCE (3009±25 BP, MAMS-33792)","id":"ASH067.AG","kind":"person","master_id":"ASH067","mean_ce":"-1256.0","reserved":false,"review":"Pass","root":false,"site":"Ashkelon (Southern District, Ashkelon)"}
+{"assay":"1240k","date":"1370-1123 calBCE (2989±24 BP, MAMS-33790)","id":"ASH068.AG","kind":"person","master_id":"ASH068","mean_ce":"-1217.0","reserved":false,"review":"Pass","root":false,"site":"Ashkelon (Southern District, Ashkelon)"}
+{"assay":"1240k","date":"1381-1133 calBCE (3013±21 BP, MAMS-31617)","id":"ASH2-3.AG","kind":"person","master_id":"ASH2-3","mean_ce":"-1263.0","reserved":false,"review":"Pass","root":false,"site":"Ashkelon (Southern District, Ashkelon)"}
+{"assay":"Shotgun","date":"1900-1700 BCE","id":"ERS1790729.SG","kind":"person","master_id":"ERS1790729","mean_ce":"-1800.0","reserved":false,"review":"Pass","root":false,"site":"College Site (Sidon)"}
+{"assay":"Shotgun","date":"1800-1600 BCE","id":"ERS1790730.SG","kind":"person","master_id":"ERS1790730","mean_ce":"-1700.0","reserved":false,"review":"Pass","root":false,"site":"College Site (Sidon)"}
+{"assay":"Shotgun","date":"1900-1700 BCE","id":"ERS1790731.SG","kind":"person","master_id":"ERS1790731","mean_ce":"-1800.0","reserved":false,"review":"Pass","root":false,"site":"College Site (Sidon)"}
+{"assay":"1240k","date":"1900-1800 BCE","id":"ETM001.AG","kind":"person","master_id":"ETM001","mean_ce":"-1850.0","reserved":false,"review":"Pass","root":false,"site":"Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)"}
+{"assay":"1240k","date":"2000-1800 BCE","id":"ETM004.AG","kind":"person","master_id":"ETM004","mean_ce":"-1900.0","reserved":false,"review":"Pass","root":false,"site":"Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)"}
+{"assay":"1240k","date":"2000-1800 BCE","id":"ETM005.AG","kind":"person","master_id":"ETM005","mean_ce":"-1900.0","reserved":false,"review":"Pass","root":false,"site":"Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)"}
+{"assay":"1240k","date":"2000-1800 BCE","id":"ETM006.AG","kind":"person","master_id":"ETM006","mean_ce":"-1900.0","reserved":false,"review":"Pass","root":false,"site":"Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)"}
+{"assay":"1240k","date":"2000-1800 BCE","id":"ETM014.AG","kind":"person","master_id":"ETM014","mean_ce":"-1900.0","reserved":false,"review":"Pass","root":false,"site":"Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)"}
+{"assay":"1240k","date":"2030-1891 calBCE (3605±25 BP, MAMS-41116)","id":"ETM016.AG","kind":"person","master_id":"ETM016","mean_ce":"-1964.0","reserved":false,"review":"Pass","root":false,"site":"Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)"}
+{"assay":"1240k","date":"2000-1800 BCE","id":"ETM026.AG","kind":"person","master_id":"ETM026","mean_ce":"-1900.0","reserved":false,"review":"Pass","root":false,"site":"Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)"}
+{"assay":"1240k","date":"1900-1700 BCE","id":"I10092.AG","kind":"person","master_id":"I10092","mean_ce":"-1800.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1900-1700 BCE","id":"I10093.AG","kind":"person","master_id":"I10093","mean_ce":"-1800.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1600-1500 BCE","id":"I10097.AG","kind":"person","master_id":"I10097","mean_ce":"-1550.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1600-1500 BCE","id":"I10099.AG","kind":"person","master_id":"I10099","mean_ce":"-1550.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1686-1534 calBCE (3338±21 BP, RTK-7899)","id":"I10100.AG","kind":"person","master_id":"I10100","mean_ce":"-1598.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1600-1500 BCE","id":"I10101.AG","kind":"person","master_id":"I10101","mean_ce":"-1550.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1950-1800 BCE","id":"I10104.AG","kind":"person","master_id":"I10104","mean_ce":"-1875.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1700-1500 BCE","id":"I10106.AG","kind":"person","master_id":"I10106","mean_ce":"-1600.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1600-1500 BCE","id":"I10263.AG","kind":"person","master_id":"I10263","mean_ce":"-1550.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1881-1697 calBCE (3470±20 BP, OS-139224)","id":"I10264.AG","kind":"person","master_id":"I10264","mean_ce":"-1800.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1628-1406 calBCE (3240±55 BP, RTK-6765)","id":"I10266.AG","kind":"person","master_id":"I10266","mean_ce":"-1512.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"2010-1779 calBCE (3560±20 BP, OS-139225)","id":"I10268.AG","kind":"person","master_id":"I10268","mean_ce":"-1903.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1600-1500 BCE","id":"I10270.AG","kind":"person","master_id":"I10270","mean_ce":"-1550.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1614-1511 calBCE (3295±20 BP, PSUAMS-4852)","id":"I10359.AG","kind":"person","master_id":"I10359","mean_ce":"-1562.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1600-1500 BCE","id":"I10768.AG","kind":"person","master_id":"I10768","mean_ce":"-1550.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1550-1450 BCE","id":"I10769.AG","kind":"person","master_id":"I10769","mean_ce":"-1500.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1550-1450 BCE","id":"I10770.AG","kind":"person","master_id":"I10770","mean_ce":"-1500.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1650-1550 BCE","id":"I10771.AG","kind":"person","master_id":"I10771","mean_ce":"-1600.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"Shotgun","date":"1384-1112 calBCE (2990±35 BP, Poz-83506)","id":"I2062.SG","kind":"person","master_id":"I2062","mean_ce":"-1220.0","reserved":false,"review":"Pass","root":false,"site":"Tel Shadud (Northern Disctrict, Yizre'el)"}
+{"assay":"1240k","date":"1600-1500 BCE","id":"I2189.AG","kind":"person","master_id":"I2189","mean_ce":"-1550.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1506-1431 calBCE (3207±20 BP, RTK-7898)","id":"I2198.AG","kind":"person","master_id":"I2198","mean_ce":"-1470.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1600-1500 BCE","id":"I2200.AG","kind":"person","master_id":"I2200","mean_ce":"-1550.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1550-1150 BCE","id":"I3703.AG","kind":"person","master_id":"I3703","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1493-1304 calBCE (3130±25 BP, PSUAMS-1987)","id":"I3705.AG","kind":"person","master_id":"I3705","mean_ce":"-1394.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1425-1284 calBCE (3095±25 BP, PSUAMS-1990)","id":"I3706.AG","kind":"person","master_id":"I3706","mean_ce":"-1354.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1413-1264 calBCE (3070±25 BP, PSUAMS-1991)","id":"I3707.AG","kind":"person","master_id":"I3707","mean_ce":"-1336.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1450-1250 BCE","id":"I3832.AG","kind":"person","master_id":"I3832","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Hazor (Northern District, Yizre'el)"}
+{"assay":"1240k","date":"1800-1600 BCE","id":"I3965.AG","kind":"person","master_id":"I3965","mean_ce":"-1700.0","reserved":false,"review":"Pass","root":false,"site":"Hazor (Northern District, Yizre'el)"}
+{"assay":"1240k","date":"1800-1600 BCE","id":"I3966.AG","kind":"person","master_id":"I3966","mean_ce":"-1700.0","reserved":false,"review":"Pass","root":false,"site":"Hazor (Northern District, Yizre'el)"}
+{"assay":"1240k","date":"1415-1230 calBCE (3065±30 BP, PSUAMS-1992)","id":"I3985.AG","kind":"person","master_id":"I3985","mean_ce":"-1330.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1550-1150 BCE","id":"I3986.AG","kind":"person","master_id":"I3986","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1428-1290 calBCE (3100±25 BP, PSUAMS-1989)","id":"I3987.AG","kind":"person","master_id":"I3987","mean_ce":"-1359.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1550-1300 BCE","id":"I4518.AG","kind":"person","master_id":"I4518","mean_ce":"-1425.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1516-1436 calBCE (3220±20 BP, OS-139223)","id":"I4519.AG","kind":"person","master_id":"I4519","mean_ce":"-1475.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1600-1500 BCE","id":"I4525.AG","kind":"person","master_id":"I4525","mean_ce":"-1550.0","reserved":false,"review":"Pass","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"assay":"1240k","date":"1386-1212 calBCE (3025±20 BP, PSUAMS-3719)","id":"I6459.AG","kind":"person","master_id":"I6459","mean_ce":"-1284.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1550-1150 BCE","id":"I6460.AG","kind":"person","master_id":"I6460","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1450-1250 BCE","id":"I6461.AG","kind":"person","master_id":"I6461","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1550-1150 BCE","id":"I6462.AG","kind":"person","master_id":"I6462","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1550-1150 BCE","id":"I6464.AG","kind":"person","master_id":"I6464","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1550-1150 BCE","id":"I6564.AG","kind":"person","master_id":"I6564","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1550-1150 BCE","id":"I6565.AG","kind":"person","master_id":"I6565","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1550-1150 BCE","id":"I6566.AG","kind":"person","master_id":"I6566","mean_ce":"-1350.0","reserved":false,"review":"Pass with warning","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1550-1150 BCE","id":"I6567.AG","kind":"person","master_id":"I6567","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1550-1150 BCE","id":"I6569.AG","kind":"person","master_id":"I6569","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1550-1150 BCE","id":"I6570.AG","kind":"person","master_id":"I6570","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1497-1397 calBCE (3155±20 BP, PSUAMS-3720)","id":"I6571.AG","kind":"person","master_id":"I6571","mean_ce":"-1435.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"1550-1150 BCE","id":"I6572.AG","kind":"person","master_id":"I6572","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Baq'ah (Balqa, Ardhah)"}
+{"assay":"1240k","date":"2000-1550 BCE","id":"I6923.AG","kind":"person","master_id":"I6923","mean_ce":"-1775.0","reserved":false,"review":"Pass","root":false,"site":"Yehud (Central District, Petah Tiqwa)"}
+{"assay":"1240k","date":"2000-1550 BCE","id":"I7003.AG","kind":"person","master_id":"I7003","mean_ce":"-1775.0","reserved":false,"review":"Pass","root":false,"site":"Yehud (Central District, Petah Tiqwa)"}
+{"assay":"1240k","date":"2000-1550 BCE","id":"I7182.AG","kind":"person","master_id":"I7182","mean_ce":"-1775.0","reserved":false,"review":"Pass","root":false,"site":"Yehud (Central District, Petah Tiqwa)"}
+{"assay":"1240k","date":"1800-1650 BCE","id":"I8188.AG","kind":"person","master_id":"I8188","mean_ce":"-1725.0","reserved":false,"review":"Pass with warning","root":false,"site":"Tel Megiddo (Jezreel Valley)"}
+{"a":"I10769.AG","b":"I10770.AG","kind":"link","ref":"local_windows.tsv/I10769/I10770","span":[1,37575597,50509729,"62.32","74.32"]}
+{"a":"I2189.AG","b":"I2200.AG","kind":"link","ref":"local_windows.tsv/I2189/I2200","span":[1,37122851,48103027,"60.97","72.97"]}
+{"a":"I3703.AG","b":"I6464.AG","kind":"link","ref":"local_windows.tsv/I3703/I6464","span":[1,212827293,223294829,"222.19","234.19"]}
+{"a":"I3707.AG","b":"I6461.AG","kind":"link","ref":"local_windows.tsv/I3707/I6461","span":[1,204862644,213928014,"211.77","223.77"]}
