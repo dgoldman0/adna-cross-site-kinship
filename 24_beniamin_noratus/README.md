@@ -31,6 +31,13 @@ the Tomb 18 relative to have died by age 25 in addition to the two age
 constraints above. The original published dates exceed this tree's
 maximum span by 6.5 years. The precise relationships remain open.
 
+We then [searched the merged network](merged/README.md) with the full
+Armenian panel included. Neither pair had a path through other relatives
+among the 832 people. Direct tests against 704 people outside the Armenian
+panel yielded no new genome-wide lead. Both disputed matches persisted
+in all four reference groups. These comparisons reuse the same DNA and
+leave the date questions open.
+
 ## Which dates rest on the individuals themselves?
 
 Both Beniamin men had [direct radiocarbon measurements](outputs/beniamin.tsv).

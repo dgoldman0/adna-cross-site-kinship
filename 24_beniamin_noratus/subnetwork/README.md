@@ -35,6 +35,11 @@ The same [search](outputs/search.tsv) found exactly one route for a
 intermediary was the uncle's brother, the nephew's father. The identification
 of the family roles comes from the published study.
 
+The [wider search](../merged/README.md) extended this test to 830
+possible intermediaries per disputed pair. Neither pair gained a path.
+The separate tests below use observations from the three people in
+each family.
+
 ## What the underlying DNA adds
 
 The graph leaves out observations that fall below its threshold. We

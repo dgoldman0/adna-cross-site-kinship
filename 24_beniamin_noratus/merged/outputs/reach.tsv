@@ -1,0 +1,15 @@
+graph	person	neighbors	component	outside
+measured	I18467	I19323.AG	2	0
+measured	I18470	I19321.AG	2	0
+measured	I18481	..	1	0
+measured	I19321	I18470.AG	2	0
+measured	I19323	I18467.AG	2	0
+measured	R11536	..	1	0
+measured	R11675	..	1	0
+family	I18467	I19323.AG	2	0
+family	I18470	I19321.AG	2	0
+family	I18481	..	1	0
+family	I19321	I18470.AG	2	0
+family	I19323	I18467.AG	2	0
+family	R11536	..	1	0
+family	R11675	..	1	0

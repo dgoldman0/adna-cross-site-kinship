@@ -15,6 +15,8 @@ measurements remain in [Study 14](../14_south_caucasus/armenia/README.md).
 The [review of validation evidence](STANDARDS.md) draws on those
 measurements and the subsequent [three-person tests](subnetwork/REPRODUCE.md).
 The latter have a separate design, measurement tables and verifier.
+The [merged search](merged/REPRODUCE.md) checks the wider graph and
+the direct comparisons against people outside the Armenian panel.
 
 ## Source trail
 
