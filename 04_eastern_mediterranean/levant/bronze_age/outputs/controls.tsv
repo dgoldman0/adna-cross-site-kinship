@@ -1,0 +1,9 @@
+a	b	archive	family_number	row_a	row_b	degree
+I10101	I10270	1.0d	3	13	14	siblings
+I10101	I10359	2.5d	3	13	12	second_or_third
+I10270	I10359	2.5d	3	14	12	second_or_third
+I10769	I10770	1.0d brothers	5	18	19	siblings
+I2189	I2200	1.0d	4	16	17	siblings
+I3703	I6464	2.5d	7	60	61	second_or_third
+I3707	I3985	2.5d	6	59	58	second_or_third
+I3707	I6461	1.0d siblings	6	59	57	siblings

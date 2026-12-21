@@ -1,0 +1,10 @@
+input_id	public_source_accession	size_bytes	sha256
+v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+v66.p1_2M_compatibility.aadr.patch.PUB.ind	AADR v66.p1 doi:10.7910/DVN/FFIDCW	1017856	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b
+v66.p1_2M_compatibility.aadr.patch.PUB.snp	AADR v66.p1 doi:10.7910/DVN/FFIDCW	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+2M.geno.zst	AADR v66.p1 doi:10.7910/DVN/FFIDCW	3798700047	298918b354106031b568d552e5655219a7e919c05c7f15060c5c7eb447c1bd92
+1-s2.0-S0092867420304876-mmc2.xlsx	doi:10.1016/j.cell.2020.04.024 Table S1	48487	2936eb5a8accf09ad80ada2af86398724c751a619ab023628e49401ed35eaa64
+04_eastern_mediterranean/network/outputs/panel.jsonl	Study 4 at 4f9a783	4999	52ccec6700a17689fdf3047f28e9a4c7394f52e96d25174ca08f409eb555828e
+04_eastern_mediterranean/network/outputs/people.tsv	Study 4 at 4f9a783	2388	981cd70f759953081d7d6b0327cd4048d141f8bec46f4fcfa30b5f1dfd06ae4f
+04_eastern_mediterranean/outputs/people.tsv	Study 4 at 4f9a783	118112	14fd0c25c99f51a6a67b785707e8d71197c44203d17711560dd3f1207b8471cd
+04_eastern_mediterranean/network/baseline/eastern_mediterranean/14_independent_search/outputs/alternative/affinity.tsv	Study 4 at 4f9a783	14650	b8b644add7c248262f92ea9f6b05703d751e73b9c4bf5e9430c91cbe4472226e

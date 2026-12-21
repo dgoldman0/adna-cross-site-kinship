@@ -1,0 +1,30 @@
+genetic_id	master_id	site	date	markers	assessment	reason
+I1934.AG	I1934	Tel Shadud (Northern Disctrict, Yizre'el)	1400-1100 BCE	33006	Pass	coverage
+I10096.AG	I10096	Tel Megiddo (Jezreel Valley)	1600-1500 BCE	6205	Pass	coverage
+I10265.AG	I10265	Tel Megiddo (Jezreel Valley)	1950-1800 BCE	44234	Pass	coverage
+I10267.AG	I10267	Tel Megiddo (Jezreel Valley)	1736-1449 calBCE (3300±55 BP, RTK-6767)	6995	Pass	coverage
+I10269.AG	I10269	Tel Megiddo (Jezreel Valley)	1700-1600 BCE	4974	Questionable	assessment
+I10361.AG	I10361	Tel Megiddo (Jezreel Valley)	1600-1500 BCE	26621	Pass	coverage
+I2062.AG	I2062	Tel Shadud (Northern Disctrict, Yizre'el)	1384-1112 calBCE (2990±35 BP, Poz-83506)	626296	Questionable	assessment
+I2190.AG	I2190	Tel Megiddo (Jezreel Valley)	1497-1302 calBCE (3135±30 BP, Poz-83433)	302605	Questionable	assessment
+I2195.AG	I2195	Tel Megiddo (Jezreel Valley)	1532-1285 calBCE (3160±55 BP, RTK-6766)	231919	Questionable	assessment
+I6463.AG	I6463	Baq'ah (Balqa, Ardhah)	1550-1150 BCE	8373	Pass	coverage
+I6922.AG	I6922	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	27831	Pass	coverage
+I6924.AG	I6924	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	21774	Pass	coverage
+I6925.AG	I6925	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	9529	Pass	coverage
+I6928.AG	I6928	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	23758	Pass	coverage
+I6932.AG	I6932	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	5573	Pass	coverage
+I7002.AG	I7002	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	25292	Pass	coverage
+I7177.AG	I7177	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	5872	Questionable	assessment
+I7179.AG	I7179	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	4980	Questionable	assessment
+I7180.AG	I7180	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	14886	Questionable	assessment
+I7184.AG	I7184	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	15177	Pass	coverage
+I8187.AG	I8187	Tel Megiddo (Jezreel Valley)	1800-1650 BCE	432607	Questionable	assessment
+ASH066.AG	ASH066	Ashkelon (Southern District, Ashkelon)	1376-1127 calBCE (2998±23 BP, MAMS-33789)	160422	CRITICAL	assessment
+ERS1790732.SG	ERS1790732	College Site (Sidon)	1800-1600 BCE	809876	Questionable	assessment
+ETM015.AG	ETM015	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	2000-1800 BCE	9673	Pass	coverage
+ETM017.AG	ETM017	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	2000-1800 BCE	848	CRITICAL	assessment
+ETM021.AG	ETM021	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	1900-1800 BCE	3060	Questionable	assessment
+ETM025.AG	ETM025	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	1900-1800 BCE	922	CRITICAL	assessment
+ERS1790733.SG	ERS1790733	College Site (Sidon)	1950-1692 calBCE (3505±45 BP, VERA-3890)	748353	Questionable	assessment
+ERS1790733_d.SG	ERS1790733	College Site (Sidon)	1950-1692 calBCE (3505±45 BP, VERA-3890)	338293	Pass	damage
