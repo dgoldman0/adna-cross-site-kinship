@@ -35,7 +35,7 @@ def extract(folder, people):
     return stream_aadr(folder/GENO, n, m, order)
 
 
-def identity(p, people, out):
+def identity(p, people, out, *, expected_alerts=frozenset({("BOE001","BOE002"), ("IRN23","IRN25")})):
     """All chromosomes including 18. Use a different-family median for each."""
     n = len(people)
     i, j = np.triu_indices(n, 1)
@@ -64,8 +64,7 @@ def identity(p, people, out):
             for a, b, count, low, high, flag in zip(keys[i], keys[j], observed, minimum, maximum, hold, strict=True)]
     write(out, "identity", rows)
     write(out, "centers", centers)
-    require({pair(r) for r in rows if r["maximum"] <= .65} ==
-            {("BOE001", "BOE002"), ("IRN23", "IRN25")}, "Review possible duplicates")
+    require({pair(r) for r in rows if r["maximum"] <= .65} == expected_alerts, "Review possible duplicates")
     return {pair(r) for r in rows if r["status"] == "hold"}
 
 
@@ -97,11 +96,11 @@ def path_control(archive, people, out):
     write(out, "histories", scores)
 
 
-def screen(name, people, targets, held, raw, snp, tmp, out, workers, reverse):
+def screen(name, people, targets, held, raw, snp, tmp, out, workers, reverse, *, omit18=False):
     people = {k:p for k,p in people.items() if k != "BOE002"}
     write(tmp, name, people.values())
     p = load_panel(tmp/(name+".tsv"), pack(tmp, people, raw, snp), snp)
-    if name == "neighbors":
+    if name == "neighbors" or omit18:
         keep = p.chrom != 18
         p.g = np.ascontiguousarray(p.g[:, keep])
         for field in ("chrom", "cm", "tv", "freq", "hs", "bp"):
