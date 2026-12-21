@@ -12,8 +12,9 @@ They leave the genetic scores unchanged.
 The chronology study moved from the Armenian regional directory to
 Study 24 after `f219556`. The regional panel, source material and pair
 measurements remain in [Study 14](../14_south_caucasus/armenia/README.md).
-The [review of validation evidence](STANDARDS.md) uses those measurements.
-No new genetic fits enter the review.
+The [review of validation evidence](STANDARDS.md) draws on those
+measurements and the subsequent [three-person tests](subnetwork/REPRODUCE.md).
+The latter have a separate design, measurement tables and verifier.
 
 ## Source trail
 

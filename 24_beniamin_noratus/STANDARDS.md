@@ -56,6 +56,15 @@ shared ancestors through multiple lines.
 The likelihood ratio between the best fits for each degree cannot
 supply that error rate.
 
+The [three-person study](subnetwork/README.md) recovered the uncle and
+nephew through the father in the measured network. It also recovered
+the family structure from the DNA on both marker sets after removing
+every direct comparison between the uncle and nephew. Neither Beniamin
+pair has such a route in the measured network. The weaker observations
+outside that network consistently favor a link for Tomb 1 alone when
+the direct comparison is hidden. Neither family yielded a reliable
+degree in this test.
+
 ## Which genetic evidence could change the conclusion?
 
 The [regional segment analysis](../14_south_caucasus/armenia/outputs/measurements/measures.tsv)
@@ -66,7 +75,7 @@ individual stretches. The surviving marker sets overlap. Repeating the
 analysis on them tests sensitivity to damage and missing information.
 
 The [public sequence inventory](runs.tsv) identifies the original nuclear
-alignments. The following checks are available for a future test.
+alignments. Two checks using those alignments remain open.
 
 * **Recheck the DNA calls.** Compare the original reads against each
   person's archived alleles and the other individuals from the same sites.
@@ -87,17 +96,16 @@ alignments. The following checks are available for a future test.
   require a sensitivity test at the observed depth. The published
   benchmarks concern ancIBD. The regional segment analysis used a
   different method.
-* **Test a whole family.** I19323 in Tomb 18 is a published relative of
-  I18467. I19321 in Tomb 1 is a published relative of I18470. Include all
-  three comparisons in each trio and ask whether one history accounts
-  for the chromosome copies shared among all three people. Retain
-  histories that the available observations cannot separate. Even in
-  the [nearby Tomb 4 study](../14_south_caucasus/lake_sevan/tomb4/README.md),
-  477 of 512 simulated uncle–nephew pairs also fit half-brothers.
-  [Study 18](../18_joint_families/README.md) shows how a fourth relative
-  sometimes distinguishes relationships that fit three people equally well.
 
-All three checks reuse existing biological material. An independent DNA
+The [joint fits](subnetwork/outputs/near.tsv) now include I19323 in
+Tomb 18 with I18467, and I19321 in Tomb 1 with I18470. Multiple trees
+can account for the observed sharing. In the
+[nearby Tomb 4 study](../14_south_caucasus/lake_sevan/tomb4/README.md),
+477 of 512 simulated uncle–nephew pairs also fit half-brothers.
+[Study 18](../18_joint_families/README.md) shows how a fourth relative
+sometimes distinguishes relationships that fit three people equally well.
+
+These checks reuse existing biological material. An independent DNA
 sample from an identified skeleton would also test the connection between
 the physical remains and the archived sequence.
 
@@ -117,6 +125,14 @@ leave both gaps at or below 4.5 years. The cutoff comes from the hypothetical
 exchange. These assignments entail different changes to the records and
 have no assigned probabilities. **The calendar fit cannot establish a
 swap. Both published assignments stand.**
+
+The [joint calendars](subnetwork/outputs/date_pairs.tsv) ask a different
+question of the same 12 assignments. With parenthood at 12–60 years
+and deaths at 0–100 years, five assignments retain a close genetic fit
+for both trios on each marker set if the dates represent deaths. That
+count allows different trees on each marker set. The hypothetical
+exchange is one of the five. The original assignment falls outside
+the range of two natural log units from the best genetic fits.
 
 The decisive records would trace each skeleton through excavation,
 curation, DNA sampling and radiocarbon submission. At Noratus, match the

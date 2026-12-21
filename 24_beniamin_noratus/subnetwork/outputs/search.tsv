@@ -1,0 +1,12 @@
+sample	case	a	b	c	people	candidates	two_arms	one_arm	via_rank	ab	bc	next
+regional	tomb19	I18467.AG	I19323.AG	R11536.SG	121	119	0	1	1	measured	missing	check_BC
+regional	tomb1	I18470.AG	I19321.AG	R11675.SG	121	119	0	1	1	measured	missing	check_BC
+regional	tomb1_extra	I18470.AG	I18481.AG	R11675.SG	121	119	0	1	2	missing	missing	check_AB_BC
+regional	uncle	I14065.AG	I14619.AG	I14617.AG	121	119	1	0	1	measured	measured	compare_models
+regional	other19	I18467.AG	I19323.AG	R11675.SG	121	119	0	1	1	measured	missing	check_BC
+regional	other1	I18470.AG	I19321.AG	R11536.SG	121	119	0	1	1	measured	missing	check_BC
+case	tomb19	I18467.AG	I19323.AG	R11536.SG	7	5	0	1	1	measured	missing	check_BC
+case	tomb1	I18470.AG	I19321.AG	R11675.SG	7	5	0	1	1	measured	missing	check_BC
+case	tomb1_extra	I18470.AG	I18481.AG	R11675.SG	7	5	0	1	2	missing	missing	check_AB_BC
+case	other19	I18467.AG	I19323.AG	R11675.SG	7	5	0	1	1	measured	missing	check_BC
+case	other1	I18470.AG	I19321.AG	R11536.SG	7	5	0	1	1	measured	missing	check_BC

@@ -21,6 +21,16 @@ screen. It also explains why exchanging the Beniamin dates on paper
 cannot establish a sample mix-up. The [original regional study](../14_south_caucasus/armenia/README.md)
 retains both pairs for date review.
 
+We then [included one more relative from Noratus in each family](subnetwork/README.md).
+With the direct comparison hidden, only the Tomb 1 family consistently
+favored a relationship across sites. With the comparison restored,
+Tomb 19 remained second degree. One possible tree places the male from
+Tomb 18 as the great-uncle of I18467, herself an aunt of R11536. It fits
+the DNA closely. Under the broad limits, the archive death dates require
+the Tomb 18 relative to have died by age 25 in addition to the two age
+constraints above. The original published dates exceed this tree's
+maximum span by 6.5 years. The precise relationships remain open.
+
 ## Which dates rest on the individuals themselves?
 
 Both Beniamin men had [direct radiocarbon measurements](outputs/beniamin.tsv).

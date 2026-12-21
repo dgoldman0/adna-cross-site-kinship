@@ -1,0 +1,22 @@
+input_id	public_source_accession	size_bytes	sha256
+v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+v66.p1_2M_compatibility.aadr.patch.PUB.ind	AADR v66.p1 doi:10.7910/DVN/FFIDCW	1017856	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b
+v66.p1_2M_compatibility.aadr.patch.PUB.snp	AADR v66.p1 doi:10.7910/DVN/FFIDCW	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+2M.geno.zst	AADR v66.p1 doi:10.7910/DVN/FFIDCW	3798700047	298918b354106031b568d552e5655219a7e919c05c7f15060c5c7eb447c1bd92
+14_south_caucasus/armenia/outputs/people.tsv	Study 14 or 24 at 11caec8	51962	bd87f39be8df4a559beaf39a54dd890b001bf897a8aadb2cf94337eace6207a8
+14_south_caucasus/armenia/outputs/relationships.tsv	Study 14 or 24 at 11caec8	1523	1afd536847f0bc81ccd8be581bcf292b7b4d3098a4bf4ff5ba38f6ec8ff4882b
+14_south_caucasus/armenia/outputs/review.tsv	Study 14 or 24 at 11caec8	20923	6439899e1e65588b1ce76f98aeab75aecb40165e08c69bf8cf31ad3fbb0fd9c0
+14_south_caucasus/armenia/outputs/excluded.tsv	Study 14 or 24 at 11caec8	606	6ebccf3938d6ded342831d3632fddbb98617b3f73165af5c0a565b1ada7de9e2
+14_south_caucasus/armenia/outputs/dates.tsv	Study 14 or 24 at 11caec8	14867	7397ee01a0b28cb2e1b31f418de70a0a3bae5113fbf19ffec435b3c618081a37
+14_south_caucasus/armenia/outputs/panel.jsonl	Study 14 or 24 at 11caec8	69260	ec6e681f9d6f4e0156d17238262997766826cc40b83cdcfc67644f4ad55ff0cf
+14_south_caucasus/armenia/outputs/dependencies.tsv	Study 14 or 24 at 11caec8	12050	72cebf2e2eb1ec2e2e8048b95cd75e1b854772f8fd2418c29e0781b769013677
+14_south_caucasus/armenia/outputs/measurements/identity.tsv	Study 14 or 24 at 11caec8	344819	5d0f548a9670b4b8d1e3bcc72a423b851ebdd2ba340ca0d744baf628853d0814
+14_south_caucasus/armenia/outputs/measurements/centers.tsv	Study 14 or 24 at 11caec8	646	9fba93e2e98dc8a1cfe0daaecb3ce7b04c44704136622a68018cd300114f0523
+14_south_caucasus/armenia/outputs/measurements/segments.tsv	Study 14 or 24 at 11caec8	47245	c238605b7e60121e5a255f6f92e4a0bd7f78a4fbf9f504dd871979c81eed030d
+14_south_caucasus/armenia/outputs/measurements/main.tsv	Study 14 or 24 at 11caec8	1042414	b33d6a14ababaabaf306507ef98add165aa2192696eccb98979d59d20c5ec55e
+24_beniamin_noratus/outputs/date_assignments.tsv	Study 14 or 24 at 11caec8	872	f9c4633a840b889c10ecebd4a8d660596d5982115aa5a8fef1ed8d2727a1b0d1
+24_beniamin_noratus/outputs/kinship_code.tsv	Study 14 or 24 at 11caec8	1215	42f64c9770ce8545ed2bc6dc310ef14d16d81d6a52df2aab74af9f06af62e66f
+24_beniamin_noratus/outputs/inputs.tsv	Study 14 or 24 at 11caec8	1889	f4bf0d1cbe9adffccd2f9bdb112ab6b63a3356fcb3140094c120140dff1411ea
+24_beniamin_noratus/score_dates.py	Study 14 or 24 at 11caec8	7104	5f9592e667b07abe2d834b64bd93676ca3b423378f8a3a47448a89b6743d542b
+24_beniamin_noratus/families.py	Study 14 or 24 at 11caec8	4141	a90d5be6b11f8bc233950e8a5e5ecaae57f70903ae4c3e3b149ce90d7cf5eb94
+24_beniamin_noratus/limits.py	Study 14 or 24 at 11caec8	10399	7973ee05823a526210188b4eb5373f05c7faeb3b45db74acb7a3e1b29fd5bb93

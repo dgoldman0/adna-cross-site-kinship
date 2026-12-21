@@ -1,0 +1,33 @@
+{"baseline":"ec6e681f9d6f4e0156d17238262997766826cc40b83cdcfc67644f4ad55ff0cf","build":"GRCh37","inputs":"6b086917f552c1d12721bf2c39157dbd84c3669bd17b0197c92b15cc625ddb14","kind":"panel","measurements":"24ce381ee5a58bd33d387a7d4717ebad103ea280027428699f0c58f219cf82fe","min_cm":4,"name":"Noratus and Beniamin, seven-person case study","protocol":"study24-measured-subset-v1","schema":1,"toolkit":"9918977b19a82bdccd97ec60a1e3246dcb81660a"}
+{"assay":"I18467.AG","date":"1450-1250 BCE","id":"I18467.AG","kind":"person","master_id":"I18467","mean_ce":"-1350.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I18470.AG","date":"1550-1300 BCE","id":"I18470.AG","kind":"person","master_id":"I18470","mean_ce":"-1425.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I18481.AG","date":"1150-1050 BCE","id":"I18481.AG","kind":"person","master_id":"I18481","mean_ce":"-1100.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I19321.AG","date":"1150-1050 BCE","id":"I19321.AG","kind":"person","master_id":"I19321","mean_ce":"-1100.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"assay":"I19323.AG","date":"1500-1350 BCE","id":"I19323.AG","kind":"person","master_id":"I19323","mean_ce":"-1425.0","reserved":false,"review":"Pass","root":false,"site":"Noratus (Gegharkunik Province, Gavar Municipality)"}
+{"archive_assessment":"Pass","assay":"R11536.SG","date":"1047-926 calBCE (2835±15 BP, UCIAMS-237546)","id":"R11536.SG","kind":"person","master_id":"R11536","mean_ce":"-982.0","reserved":false,"review":"Pass","root":true,"site":"Beniamin (Shirak Province, Akhuryan Municipality)"}
+{"archive_assessment":"Pass","assay":"R11675.SG","date":"1492-1325 calBCE (3145±15 BP, UCIAMS-237549)","id":"R11675.SG","kind":"person","master_id":"R11675","mean_ce":"-1422.0","reserved":false,"review":"Pass","root":true,"site":"Beniamin (Shirak Province, Akhuryan Municipality)"}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/1","span":[2,101329810,165555207,"115.5","173.0"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/2","span":[3,43204692,131998259,"65.5","143.5"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/3","span":[4,181783240,190467123,"189.5","212.0"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/4","span":[5,26330,61029525,"0.0","71.5"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/5","span":[6,108012831,152421130,"114.0","160.0"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/6","span":[9,204201,19126476,"0.0","39.5"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/7","span":[9,76203946,124960216,"74.0","137.0"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/8","span":[11,14139686,120535893,"27.5","130.5"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/9","span":[12,96441877,133810286,"111.0","173.0"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/10","span":[15,36827619,54615628,"37.0","54.5"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/11","span":[20,11762966,60099391,"31.0","101.5"]}
+{"a":"I18467.AG","b":"I19323.AG","kind":"link","ref":"segments.tsv/I18467/I19323/all/12","span":[21,17830646,44481940,"8.0","57.5"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/1","span":[1,13932387,29631050,"26.5","50.5"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/2","span":[2,112651316,225719693,"126.5","232.5"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/3","span":[3,189533192,197669531,"208.5","224.5"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/4","span":[4,6369703,22750266,"12.5","36.5"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/5","span":[5,2308239,36649627,"4.5","56.0"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/6","span":[6,109653825,153349446,"116.0","161.5"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/7","span":[8,13002440,136103727,"30.0","154.5"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/8","span":[11,1896957,133017639,"3.5","155.0"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/9","span":[14,43324668,106199611,"38.5","115.5"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/10","span":[15,33686932,53611684,"30.5","53.0"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/11","span":[18,7384596,74710638,"23.5","112.0"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/12","span":[20,15691240,58580836,"37.5","97.0"]}
+{"a":"I18470.AG","b":"I19321.AG","kind":"link","ref":"segments.tsv/I18470/I19321/all/13","span":[21,18414479,42188033,"9.5","50.0"]}

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="704" viewBox="0 0 1140 704" role="img" aria-labelledby="title desc">
+<title id="title">A possible family across three Armenian burials</title>
+<desc id="desc">The Tomb 18 male is the brother of a grandparent of the Tomb 19 female. She is the full aunt of the Burial 17 man. The maximum gap between the deaths of the Tomb 18 and Burial 17 males is 328 years, compared with a minimum of 334.5 years in the publications and 303 in the archive.</desc>
+<style>
+text {font-family:"DejaVu Sans",sans-serif;fill:#172f41;font-size:19px}
+.heavy {font-weight:700}
+.head {font-size:33px;font-weight:700}
+.sub {font-size:22px;font-weight:700}
+.soft {fill:#41586b}
+.small {font-size:17px}
+.line {stroke:#677e8b;stroke-width:2.4;fill:none}
+.cold {fill:#006459}
+.warm {fill:#913618}
+</style>
+<rect width="1140" height="704" rx="16" fill="#f9f8f3"/>
+<text class="head" x="36" y="51">Can one family span all three burial dates?</text>
+<text x="38" y="88" class="soft">The three shaded boxes identify the sampled individuals. All lines of descent are hypothetical.</text>
+<path d="M36 112H1104 M548 140V599 M36 621H1104" stroke="#bcc8cb" stroke-width="1.5"/>
+<g text-anchor="middle">
+<path d="M268 166V185 M145 214V185H390V213 M390 235V297 M390 342V364H145V392 M390 364V397 M390 420V505" class="line"/>
+<rect x="170" y="128" width="196" height="42" rx="21" fill="#fff" stroke="#748c98" stroke-width="1.7"/>
+<text x="268" y="156">Shared parents</text>
+<rect x="36" y="213" width="218" height="73" rx="9" fill="#d5e7f2"/>
+<text class="heavy" x="145" y="242">Tomb 18</text>
+<text x="145" y="269">I19323</text>
+<circle cx="390" cy="224" r="11" stroke="#677e8b" stroke-width="2" fill="#fff"/>
+<rect x="301" y="246" width="178" height="31" fill="#f9f8f3"/>
+<text x="390" y="268">Grandparent</text>
+<rect x="293" y="297" width="194" height="45" rx="22" fill="#fff" stroke="#748c98" stroke-width="1.7"/>
+<text x="390" y="326">Shared parents</text>
+<rect x="36" y="392" width="218" height="73" rx="9" fill="#d5e7f2"/>
+<text x="145" y="421" class="heavy">Tomb 19</text>
+<text x="145" y="448">I18467</text>
+<circle cx="390" cy="408" r="11" stroke="#677e8b" stroke-width="2" fill="#fff"/>
+<rect x="330" y="430" width="120" height="32" fill="#f9f8f3"/>
+<text x="390" y="453">Sibling</text>
+<rect x="266" y="505" width="248" height="78" rx="9" fill="#cbe9df"/>
+<text x="390" y="535" class="heavy">Burial 17</text>
+<text x="390" y="563">R11536</text>
+<text x="145" y="319" class="small soft">Great-uncle of</text>
+<text x="145" y="342" class="small soft">I18467</text>
+<text x="145" y="501" class="small soft">Aunt of the man</text>
+<text x="145" y="524" class="small soft">in Burial 17</text>
+</g>
+<text x="580" y="161" class="sub">From Tomb 18 to Burial 17</text>
+<text x="580" y="195" class="soft">Minimum time between deaths, in years</text>
+<g transform="translate(580 0)">
+<text y="246" class="heavy">Published dates</text>
+<text x="517" y="246" text-anchor="end" class="heavy warm">334.5</text>
+<rect y="263" width="504" height="19" rx="3" fill="#e1e4e4"/>
+<rect y="263" width="468.3" height="19" rx="3" fill="#aa4723"/>
+<text y="311" class="warm">6.5 years beyond the limit</text>
+<text y="362" class="heavy">Archive dates</text>
+<text x="517" y="362" text-anchor="end" class="heavy cold">303</text>
+<rect y="379" width="504" height="19" rx="3" fill="#e1e4e4"/>
+<rect y="379" width="424.2" height="19" rx="3" fill="#007565"/>
+<text y="427" class="cold">25 years below the limit</text>
+<path d="M459.2 252V444" stroke="#172f41" stroke-width="2.6" stroke-dasharray="5 4"/>
+<text x="459.2" y="469" class="heavy" text-anchor="end">328 years maximum</text>
+<text y="519">The model allows siblings born 48 years</text>
+<text y="546">apart, then three generations of 60 years</text>
+<text y="573">each and a final lifespan of 100 years.</text>
+</g>
+<text x="36" y="656" class="heavy">If the archive dates mark deaths, this family requires ages of 0–25 years in Tomb 18,</text>
+<text x="36" y="683" class="heavy">0–5 in Tomb 19 and 95–100 in Burial 17. The three actual ages remain unknown.</text>
+</svg>

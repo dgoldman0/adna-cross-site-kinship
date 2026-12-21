@@ -1,0 +1,9 @@
+model	ab	bc	ac	bits	original	edges
+line1	2	3	2	6	F1174	U>A,V>A,U>D,V>D,D>C,U>B
+reverse1	2	3	2	5	F1175	U>A,V>A,U>D,V>D,D>C,B>U
+full1_1	2	3	2	9	..	U>A,V>A,U>D,V>D,D>C,kX>U,kX>B,kY>U,kY>B
+line2	3	4	2	7	F1176	U>A,V>A,U>D,V>D,D>C,U>ku1,ku1>B
+reverse2	3	4	2	6	F1177	U>A,V>A,U>D,V>D,D>C,B>ku1,ku1>U
+full1_2	3	4	2	10	..	U>A,V>A,U>D,V>D,D>C,kX>U,kX>kr1,kr1>B,kY>U,kY>kr1
+full2_1	3	4	2	10	..	U>A,V>A,U>D,V>D,D>C,kX>kl1,kl1>U,kX>B,kY>kl1,kY>B
+half1_1	3	4	2	7	F1178	U>A,V>A,U>D,V>D,D>C,kX>U,kX>B
