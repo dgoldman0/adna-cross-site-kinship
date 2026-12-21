@@ -1,0 +1,32 @@
+group	name	pairs	scored	unavailable	low_overlap	damage	balanced	trigger	lead	stable_lead	joint	recurrent	wider	mt_exact	mt_nested	Y_exact	Y_nested
+all	unique	4170	4127	30	8	5	183	0	0	0	0	0	4	1	139	1	35
+subset	Study 24	35	35	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+subset	alternate fits	2220	2213	0	7	0	155	0	0	0	0	0	9	0	62	0	23
+fit	jewish	1870	1835	30	0	5	164	0	0	0	0	0	1	0	67	0	13
+fit	local	350	349	0	1	0	0	0	0	0	0	0	0	0	22	0	20
+fit	mediterranean	665	663	0	2	0	5	0	0	0	0	0	2	0	16	0	1
+fit	middle_east	685	681	0	4	0	14	0	0	0	0	0	1	1	34	1	1
+fit	pacific	600	599	0	1	0	0	0	0	0	0	0	0	0	0	0	0
+band	1-100	225	224	0	1	0	1	0	0	0	0	0	0	0	11	0	5
+band	101-280	222	222	0	0	0	1	0	0	0	0	0	1	0	5	0	4
+band	over280	3239	3198	30	6	5	178	0	0	0	0	0	2	0	110	1	19
+band	overlap	484	483	0	1	0	3	0	0	0	0	0	1	1	13	0	7
+person	ASH008	836	829	6	0	1	36	0	0	0	0	0	0	0	0	0	35
+person	ASH087	836	829	6	0	1	72	0	0	0	0	0	2	0	19	1	0
+person	ASH135	836	821	6	8	1	5	0	0	0	0	0	1	0	93	0	0
+person	I2201	836	829	6	0	1	33	0	0	0	0	0	0	0	0	0	0
+person	I4517	836	829	6	0	1	37	0	0	0	0	0	1	1	27	0	0
+controls	local/second_or_third	4	4	0	0	0	3	2	2	1	1	1	3	0	0	0	0
+controls	local/siblings	4	4	0	0	0	4	4	4	3	3	3	4	0	0	0	0
+controls	mediterranean/first	6	6	0	0	0	6	6	6	6	6	6	6	0	0	0	0
+controls	mediterranean/held	2	2	0	0	0	2	2	2	2	2	2	2	0	0	0	0
+controls	mediterranean/second_third	6	6	0	0	0	6	6	6	6	6	6	6	0	0	0	0
+controls	middle_east/first	6	6	0	0	0	6	6	6	6	6	6	6	0	0	0	0
+controls	middle_east/held	2	2	0	0	0	2	2	2	2	2	2	2	0	0	0	0
+controls	middle_east/second_third	6	6	0	0	0	6	6	6	6	6	6	6	0	0	0	0
+controls	pacific/first	6	6	0	0	0	6	6	6	6	6	6	6	0	0	0	0
+controls	pacific/held	2	2	0	0	0	2	2	2	2	2	2	2	0	0	0	0
+controls	pacific/second_third	6	6	0	0	0	6	6	6	6	6	6	6	0	0	0	0
+controls	jewish/first	6	6	0	0	0	6	6	6	6	6	6	6	0	0	0	0
+controls	jewish/held	2	2	0	0	0	2	2	2	2	2	2	2	0	0	0	0
+controls	jewish/second_third	6	6	0	0	0	6	6	6	6	6	6	6	0	0	0	0

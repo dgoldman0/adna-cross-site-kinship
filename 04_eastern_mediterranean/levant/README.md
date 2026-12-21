@@ -6,6 +6,10 @@ The [historical roster](../outputs/people.tsv) contains 26 people from eight set
 
 The [Bronze Age study](bronze_age/README.md) covers 68 people at eight sites in present-day Israel, Jordan, Lebanon and Syria, selected by mean dates of 2000–1200 BCE. All 1,768 comparisons with the historical Levantines were measurable. None qualified as a family lead. Among the earlier burials, two pairs outside the published families passed both the genome-wide and repeated-segment checks in both reference samples. The Baq’ah pair had repeatable windows on four chromosomes. The two men at Tel Megiddo had one, and their direct date ranges are at least 191 years apart.
 
+## Extending the comparison through 900 BCE
+
+The [Iron Age study](iron_age/README.md) adds all five people who met the same archive rules in the next three centuries. They include the three later cemetery burials at Ashkelon. The [extended Eastern Mediterranean network](iron_age/outputs/mediterranean.jsonl) includes nine of the ten published Ashkelon individuals. None of the five additions yielded a new genome-wide lead. The earlier Ashkelon infant has too few mitochondrial reads to confirm a finer maternal match to the man in Noratus Tomb 1.
+
 ## Two burials at Tell Qarassa North
 
 The [excavation and genetic study](https://www.nature.com/articles/s42003-022-03508-4) places the graves in southern Syria. The archive locality and coordinates conflict with the excavation report. The roster follows the report and leaves the coordinates and distance unavailable. The calibrated dates for syr005 and syr013 are 666–768 CE and 665–766 CE. Their mean sequence depths were 0.16× and 6.15× respectively.

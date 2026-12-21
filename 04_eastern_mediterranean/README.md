@@ -2,6 +2,8 @@
 
 The [Mediterranean network investigation](network/README.md) follows four searches that repeatedly led to one family at Qornet ed-Deir in Lebanon. The [Bronze Age Levant study](levant/bronze_age/README.md) added 68 people at eight sites to a separate comparison panel. None of the 816 comparisons with the original 12 profiles yielded a family lead. There is a weak resemblance between the earlier sample and the three starting people whose first choices came from Qornet. The most promising additional family comparison involves two people at Baq’ah in Jordan.
 
+The [Iron Age extension](levant/iron_age/README.md) adds three people at Ashkelon, one at Megiddo and one at Abel-Beth-Maacah. The [85-person network](levant/iron_age/outputs/mediterranean.jsonl) retains all five previously linked pairs. No new comparison met the kinship threshold.
+
 ## Regional inventory
 
 Two men buried about 245 km apart at Gardun and Ščitarjevo in present-day Croatia are the first pair to check. Their radiocarbon ranges overlap in the sixth century CE. An earlier scan using one observed allele per person at each marker found a possible shared stretch of 30.5 centimorgans (cM). That gives us a place to look for a family connection across settlements. How often comparable people share such a stretch remains open.

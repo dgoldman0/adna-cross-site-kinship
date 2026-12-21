@@ -115,13 +115,21 @@ their chromosomes when the direct comparison is hidden.
 The [five maternal matches](outputs/matches.tsv) all involve the
 additional man from Tomb 1. All appeared in the [previous merged
 search](../../22_network_sweep/outputs/matches.tsv). Each outside
-label is a broader branch containing his mitochondrial lineage I1c1a.
+label is a broader branch containing his published mitochondrial lineage I1c1a.
 Only one person from Ashkelon (ASH2-3, I1) has a date range that overlaps
 his, from 1150 to 1133 BCE. That 17-year interval is the intersection
 of two ranges. It cannot establish that the two people were alive at
 the same time. Their 30,284 shared markers yielded 100.54% of expected
 mismatch. The closest branch label, I1c at Seh Gabi, comes from remains
 at least 2,648 years earlier.
+
+The [follow-up with public reads](../../04_eastern_mediterranean/levant/iron_age/README.md)
+supports I1c1 for I18481. Both captures of the Noratus specimen support
+6359G but retain G at 6267, where the reference tree expects A for I1c1a.
+The Ashkelon infant lacks a reliable call at any of the eight finer
+markers. All 35 comparisons between the seven people here and five
+additional Iron Age individuals from the Levant fell below the
+genome-wide threshold. The original network labels remain unchanged.
 
 There were no exact maternal matches or qualifying paternal matches to
 the outside panels. [Coverage varies by person](outputs/lineages.tsv).
