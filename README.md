@@ -84,6 +84,8 @@ The [Eastern Mediterranean extension](20_middle_east/mediterranean/README.md) sc
 
 - [Study 22. What connects the five historical networks?](22_network_sweep/README.md) found 1,850 pairs with matching paternal or maternal branches and no panel in common. Of 153 pairs whose possible birth years came within 180 years, 52 had earlier genome-wide scores and none passed. The Eastern Mediterranean and Lake Sevan account for 51 of the remaining 101 pairs. The [offline explorer](22_network_sweep/outputs/explorer.html) shows the source labels, dates and previous screening coverage. Rechecking continuous intervals through relatives on Guam and Saipan reproduced the three previously reported cases.
 
+- [Study 23. The Bronze Age Levant and Lake Sevan](23_levant_sevan/README.md) tested those 51 lineage matches and the other 3,485 pairs between the two samples. None passed the genome-wide screen or shared a qualifying segment. At the Y marker YP4759, two brothers from Tel Megiddo and a man from Hazor carry the derived form. Two men at Nerkin Getashen carry the ancestral form. The third man there lacks coverage at this position. The evidence for a finer common paternal branch is strongest within the Levant.
+
 ### Proposed regional studies
 
 | Study | Proposed investigations |

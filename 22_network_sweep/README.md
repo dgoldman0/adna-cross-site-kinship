@@ -7,6 +7,12 @@ genome-wide screens scored 52 of those pairs and advanced none. Of the
 and Lake Sevan. No pair across separate panels has a measured link or a
 path through relatives in the merged network.
 
+[Study 23](../23_levant_sevan/README.md) subsequently scored all 51
+Levant–Lake Sevan matches. None passed the genome-wide screen or shared
+a qualifying segment. That brings coverage to 103 of 153 pairs and
+leaves 50 unscored in these studies. The counts below and the explorer
+describe the original sweep.
+
 [Explore the matches offline](outputs/explorer.html) ·
 [Download the cross-panel pairs](outputs/cross_panel.tsv) ·
 [Read the design](DESIGN.md) · [Repeat the sweep](REPRODUCE.md)
