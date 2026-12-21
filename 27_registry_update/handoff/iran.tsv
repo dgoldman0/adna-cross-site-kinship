@@ -1,0 +1,4 @@
+person	master_id	site	date	sex	archive	libraries	mt	Y	marker	source	tables	status
+IRN02.TW.SG	IRN02	Vestemin	252-428 calCE	F	PROVISIONAL_PASS	IRNC02,IRNS02W	T2b34	NA	NA	https://doi.org/10.1038/s41598-025-99743-w	S1,S3,S4	review_only
+IRN31.SG	IRN31	Liarsang-Bon	60 calBCE-59 calCE	M	PROVISIONAL_PASS	IRNS31W	J1b6a	J1a2a2a~	J-FGC6142	https://doi.org/10.1038/s41598-025-99743-w	S1,S4	review_only
+IRN85.TW.SG	IRN85	Kalmakareh cave	1211-1269 calCE	F	PROVISIONAL_PASS	IRNC85,IRNGC85W	W3b	NA	NA	https://doi.org/10.1038/s41598-025-99743-w	S1,S3,S4	review_only
