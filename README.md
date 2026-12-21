@@ -90,6 +90,8 @@ The [Eastern Mediterranean extension](20_middle_east/mediterranean/README.md) sc
 
 - [Study 24. Beniamin and Noratus](24_beniamin_noratus/README.md) examines two families from the Armenian network. The strongest genetic comparison favors second-degree kinship even though the archive dates are at least 203 years apart. In a [three-person test](24_beniamin_noratus/subnetwork/README.md), only the other family consistently shows evidence of kinship when the direct comparison is hidden. A [published Armenian family](24_beniamin_noratus/STANDARDS.md) provides a control. The [merged search](24_beniamin_noratus/merged/README.md) found no intermediary among 832 people. Both direct matches persisted across four reference groups and remain under date review.
 
+- [Study 25. Northern Song burials at Xigao](25_northern_song/README.md) compared two maternal lineages with 763 historical people. Neither had an exact match among 572 usable calls. Five positions in the Hungarian candidate disagree with G2a5, though the control for the broader branch fell short. The Ashkelon candidate lacks coverage at the B4h positions. The Xigao alignments remain unavailable for genome-wide comparison.
+
 ### Proposed regional studies
 
 | Study | Proposed investigations |

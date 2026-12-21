@@ -1,0 +1,13 @@
+query	years	people	missing	flagged	literal_only	projected	exact	total
+LX_8	all	763	81	110	43	529	0	1
+LX_8	hold	2	1	0	0	1	0	0
+LX_8	overlap	37	8	5	0	24	0	0
+LX_8	1-100	46	3	6	0	37	0	0
+LX_8	101-280	207	15	29	14	149	0	0
+LX_8	over_280	471	54	70	29	318	0	1
+LX_9	all	763	81	110	43	529	0	1
+LX_9	hold	2	1	0	0	1	0	0
+LX_9	overlap	37	8	5	0	24	0	0
+LX_9	1-100	46	3	6	0	37	0	0
+LX_9	101-280	207	15	29	14	149	0	1
+LX_9	over_280	471	54	70	29	318	0	0

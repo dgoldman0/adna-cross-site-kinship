@@ -1,0 +1,38 @@
+person	master_id	panels	country	locality	sex	date	early	late	basis	gap_years	inside	mt	status
+ADN001.AG	ADN001	jewish	Germany	Anderten (Niedersachsen, Hannover, Hannover Region)	M	600-1000 CE	600	1000	Context: Historical	0	0	H56	mapped
+HAD012.AG	HAD012	jewish	United Kingdom	Hatherdene (England, Cambridgeshire)	F	400-1100 CE	400	1100	Context: Archaeological	0	0	..	missing
+I20691.AG	I20691	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	750-1050 CE	750	1050	Context: Date(s) from same family (I20692, I21108)	0	0	I5a2a	mapped
+I20693.AG	I20693	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	850-1100 CE	850	1100	Method: Radiocarbon dated close genetic relatives	0	0	N1a1a3	flagged
+I20694.AG	I20694	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	897-1025 calCE (1065±20 BP, PSUAMS-10363)	897	1025	Direct: IntCal20	0	0	R2c	mapped
+I20695.AG	I20695	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	850-1100 CE	850	1100	Method: Radiocarbon dated close genetic relatives	0	0	N1a1a3	mapped
+I20696.AG	I20696	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	750-1050 CE	750	1050	Context: Date(s) from same family (I20692, I21108)	0	0	J2a2	mapped
+I20698.AG	I20698	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	991-1036 calCE (1020±20 BP, PSUAMS-10364)	991	1036	Direct: IntCal20	0	1	J2a2	mapped
+I20699.AG	I20699	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	750-1050 CE	750	1050	Context: Date(s) from same family (I20692, I21108)	0	0	J2a2	mapped
+I20700.AG	I20700	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	1036-1159 calCE (940±20 BP, PSUAMS-12153)	1036	1159	Direct: IntCal20	0	0	K1a4b	mapped
+I20701.AG	I20701	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	1025-1152 calCE (975±15 BP, PSUAMS-12545)	1025	1152	Direct: IntCal20	0	0	L3h2	flagged
+I20702.AG	I20702	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	750-1050 CE	750	1050	Context: Date(s) from same family (I20692, I21108)	0	0	U1a1	mapped
+I20704.AG	I20704	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	900-1150 CE	900	1150	Method: Radiocarbon dated close genetic relatives	0	0	R2c	mapped
+I20705.AG	I20705	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	900-1150 CE	900	1150	Method: Radiocarbon dated close genetic relatives	0	0	R2c	mapped
+I20706.AG	I20706	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	750-1050 CE	750	1050	Context: Date(s) from same family (I20692, I21108)	0	0	J1b	mapped
+I20707.AG	I20707	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	750-1050 CE	750	1050	Context: Date(s) from same family (I20692, I21108)	0	0	J2a2	mapped
+I20708.AG	I20708	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	750-1050 CE	750	1050	Context: Date(s) from same family (I20692, I21108)	0	0	U2b2	mapped
+I20710.AG	I20710	middle_east	Yemen	Zaflah (Soqotra, Momi)	M	900-1150 CE	900	1150	Method: Radiocarbon dated close genetic relatives	0	0	R0a2	flagged
+I20723.AG	I20723	middle_east	Yemen	Sayiher Di Hadiboh (Soqotra, Qalansiyah)	F	950-1300 CE	950	1300	Context: Other individual from same site and context (I21117)	0	0	J1b	flagged
+I21107.AG	I21107	middle_east	Yemen	Wadi Asserho (Soqotra, Nouged)	F	1039-1158 calCE (940±15 BP, PSUAMS-9538)	1039	1158	Direct: IntCal20	0	0	I5a2a	flagged
+I21108.AG	I21108	middle_east	Yemen	Zaflah (Soqotra, Momi)	F	993-1030 calCE (1025±15 BP, PSUAMS-9539)	993	1030	Direct: IntCal20	0	1	U1a1	mapped
+I21113.AG	I21113	middle_east	Yemen	Wadi Asserho (Soqotra, Nouged)	F	1045-1211 calCE (950±20 BP, PSUAMS-12043)	1045	1211	Direct: IntCal20	0	0	R0a2	mapped
+I21117.AG	I21117	middle_east	Yemen	Sayiher Di Hadiboh (Soqotra, Qalansiyah)	M	1050-1220 calCE (885±20 BP, PSUAMS-10366)	1050	1220	Direct: IntCal20	0	0	J1b	mapped
+I21118.AG	I21118	middle_east	Yemen	Sayiher Di Hadiboh (Soqotra, Qalansiyah)	M	993-1149 calCE (995±15 BP, PSUAMS-12279)	993	1149	Direct: IntCal20	0	0	I5a2a	mapped
+I25187.AG	I25187	pacific	Guam	Haputo (Finegayan Station)	F	1000-1700 CE	1000	1700	Context: Archaeological	0	0	E2a	mapped
+I25188.AG	I25188	pacific	Guam	Haputo (Finegayan Station)	M	1000-1700 CE	1000	1700	Context: Archaeological	0	0	E2a	mapped
+I25190.AG	I25190	pacific	Guam	Haputo (Finegayan Station)	F	1000-1700 CE	1000	1700	Context: Archaeological	0	0	E2a	mapped
+I25191.AG	I25191	pacific	Guam	Haputo (Finegayan Station)	F	1000-1700 CE	1000	1700	Context: Archaeological	0	0	E2a	mapped
+LAK002.AG	LAK002	jewish	United Kingdom	Lakenheath (England, Suffolk)	M	400-1100 CE	400	1100	Context: Archaeological	0	0	..	missing
+OAI013.AG	OAI013	jewish	United Kingdom	Oakington (England, South Cambridgeshire)	M	400-1100 CE	400	1100	Context: Archaeological	0	0	..	missing
+POH003.AG	POH003	jewish	United Kingdom	Polhill (England, Kent)	M	400-1100 CE	400	1100	Context: Archaeological	0	0	..	missing
+ST3037.SG	ST3037	jewish	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)	U	700-1000 CE	700	1000	Context: Archaeological	0	0	..	missing
+VK523.SG	VK523	jewish	Norway	Melem (Herstaen) (84/-) (Sør-Trøndelag, Bjugn)	F	1-1000 CE	1	1000	Context: Archaeological	0	0	I1a1	mapped
+lau001.SG	lau001	jewish	Sweden	Gannor (Gotlands län, Gotland)	F	500-1050 CE	500	1050	Context: Archaeological	0	0	U5a1b1h	mapped
+ldo054.SG	ldo054	jewish	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	F	500-1000 CE	500	1000	Context: Archaeological	0	0	..	missing
+ldo060.SG	ldo060	jewish	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	M	500-1000 CE	500	1000	Context: Archaeological	0	0	..	missing
+ldo254.SG	ldo254	jewish	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	F	500-1000 CE	500	1000	Context: Archaeological	0	0	..	missing

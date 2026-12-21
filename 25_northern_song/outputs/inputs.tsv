@@ -1,0 +1,20 @@
+input_id	public_source_accession	size_bytes	sha256
+1-s2.0-S2211124726012015-mmc2.xlsx	https://ars.els-cdn.com/content/image/1-s2.0-S2211124726012015-mmc2.xlsx	16669	3d09c241c39e2b264f50bc3c5e46b1740badfc1d2b4aee1143604eb3a6abff86
+1-s2.0-S2211124726012015-mmc3.xlsx	https://ars.els-cdn.com/content/image/1-s2.0-S2211124726012015-mmc3.xlsx	35249	462a7219532e3a2371b958492bf2c4f5b25a1868b72aa4a58138d0c32903a770
+1-s2.0-S2211124726012015-mmc5.xlsx	https://ars.els-cdn.com/content/image/1-s2.0-S2211124726012015-mmc5.xlsx	107226	050910d9a5c99a6ec2c213d643575a5979cdb659acf29742090deecf799d8b15
+checksums.tsv	genetic-networks ac3643e7e47b3d867428e1a0465212121fae27806141b762c2bf128841db6175	7971	ac3643e7e47b3d867428e1a0465212121fae27806141b762c2bf128841db6175
+merged.jsonl	genetic-networks ac3643e7e47b3d867428e1a0465212121fae27806141b762c2bf128841db6175	969554	011fa7aac661179587bb12c59932c3cb00dd75b3a671a6bb324a131e82448cc3
+22_network_sweep/outputs/calendar.tsv	adna-cross-site-kinship f08fa8a	57427	c269c1d6451a6648694e2aa12300afecc3ff122710db4730a1a0c679cc3caa08
+24_beniamin_noratus/merged/outputs/people.tsv	adna-cross-site-kinship f08fa8a	303549	8214cc838a6b1528bc6616d942ce9348385cb7a302f991a250fb99ab7c9badce
+21_lineage_branches/outputs/projection.jsonl	adna-cross-site-kinship f08fa8a	93363	46444df248d05b4492c80dcf46a9c8b5bf25cac8f83f1986bb33808cb5e7b377
+21_lineage_branches/outputs/coverage.tsv	adna-cross-site-kinship f08fa8a	105656	e502efb8a217be08dc8f04e9dbaf90a168ef29385d89069766cccd620ab2c155
+v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+v66.p1_2M_compatibility.aadr.patch.PUB.ind	AADR v66.p1 doi:10.7910/DVN/FFIDCW	1017856	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b
+mt.xml	https://raw.githubusercontent.com/genepi/phylotree-rsrs-17/0e79ddf1b78f7a1b81fb5d607bc31a6ddea7b18b/src/tree.xml	1881773	6f517e79d3148abee3cb670017caa919f507d531d0493b6bd7f3f83140294de8
+rcrs.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012920.1&rettype=fasta&retmode=text	16864	fc392cde8e63b4d2e3a870bb97cc0626dea33d46dfb8abdebffada040f42ec92
+ash.tsv	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJEB31035&result=read_run&fields=run_accession,sample_accession,sample_alias,experiment_alias,library_name,submitted_ftp,submitted_md5,submitted_bytes&format=tsv	3514	45417b8a354bb9271c3b28066b0d637a044a9331c56bbc86a0d8bbdaaa1a4d9f
+KFJ036-ERR12669451.tsv	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=ERR12669451&result=read_run&fields=run_accession,sample_accession,sample_alias,library_name,experiment_alias,submitted_ftp,submitted_md5,submitted_bytes,bam_ftp,bam_md5,bam_bytes&format=tsv&limit=0	483	9205e78cf3e2047b69e33ecbd6b0c680e553fcccf6862ec39987673473a1213f
+KFJ036.header.part	https://ftp.sra.ebi.ac.uk/vol1/run/ERR126/ERR12669451/KFJ036.A0101.TF1_rmdup.bam bytes=0-99999	100000	7ff0bc5b9e852cd3d2e6bf4e9ca6f470b79d833809348d32f0b6cb1746826b1b
+KFJ036.MT.part	https://ftp.sra.ebi.ac.uk/vol1/run/ERR126/ERR12669451/KFJ036.A0101.TF1_rmdup.bam bytes=478009538-478169211	159674	1ae9751df352251b3f59220633a971997019b7b0135fda7a3f69febd20dcd1f0
+KFJ036.A0101.TF1_rmdup.bam.bai	https://ftp.sra.ebi.ac.uk/vol1/run/ERR126/ERR12669451/KFJ036.A0101.TF1_rmdup.bam.bai	5987024	3b26824688a6da224236bd7069f045b8ca78bdfed8138e1289f0352a6b003ba4
+ASH033.bam	https://ftp.sra.ebi.ac.uk/vol1/run/ERR313/ERR3134224/ASH033.bam	24999119	3b7d35890cd7b931753a52cb29a5e8b4e358c91cbe02dbe68c82c2ea5467077b

@@ -1,0 +1,6 @@
+query	person	mt_query	mt_target	eligibility	literal	tree	shared	match	gap_years	category	date	site	country
+LX_8	ASH033.AG	B4h	N	mapped	different_label	descendant	N	1	2586	compatible	1745-1626 calBCE (3403±19 BP, MAMS-30691)	Ashkelon (Southern District, Ashkelon)	Israel
+LX_8	I24505.AG	B4h	B4a1a1	mapped	different_label	unresolved	B4+16261	0	173	separate	1300-1800 CE	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	USA
+LX_9	I18743.AG	G2a5	G2a2	mapped	different_label	unresolved	G2a+152C! 	0	310	separate	600-650 CE	Albertirsa-Szentmártoni-ut (Pest County, Cegléd)	Hungary
+LX_9	KFJ036.AG	G2a5	G2a	mapped	different_label	descendant	G2a	1	110	compatible	650-850 CE	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	Hungary
+LX_9	RKF116.AG	G2a5	G2a3a	mapped	different_label	unresolved	G2a+152C! 	0	260	separate	550-700 CE	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	Hungary
