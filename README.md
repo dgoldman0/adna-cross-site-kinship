@@ -88,6 +88,8 @@ The [Eastern Mediterranean extension](20_middle_east/mediterranean/README.md) sc
 
 - [Study 23. The Bronze Age Levant and Lake Sevan](23_levant_sevan/README.md) tested those 51 lineage matches and the other 3,485 pairs between the two samples. None passed the genome-wide screen or shared a qualifying segment. At the Y marker YP4759, two brothers from Tel Megiddo and a man from Hazor carry the derived form. Two men at Nerkin Getashen carry the ancestral form. The third man there lacks coverage at this position. An [expanded Y comparison](23_levant_sevan/hazor/README.md) leaves E-PF6748 plausible for all three Levantine men. Two ancestral observations at S1896 weigh against placing the Hazor man on the brothers' reported E-FT178874 branch.
 
+- [Study 24. Beniamin and Noratus](24_beniamin_noratus/README.md) examines two families from the Armenian network. The strongest genetic comparison favors second-degree kinship even though the archive dates are at least 203 years apart. A [comparison with a published Armenian family](24_beniamin_noratus/STANDARDS.md) shows how much of that inference can be checked. Both links remain under date review.
+
 ### Proposed regional studies
 
 | Study | Proposed investigations |

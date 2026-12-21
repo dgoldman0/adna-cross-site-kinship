@@ -1,0 +1,21 @@
+a	b	role	recorded	source	rows	overlap	transversions	screen	action	deficit_pct_all	rank_all	deficit_pct_tv	rank_tv
+I14065	I14617	control	2.5d	Southern_Arc_family	134,143	333737	62486	segment	add	12.477	8	12.404	9
+I14065	I14619	control	1.0d brothers	Southern_Arc_family	134,143	331153	61860	segment	add	24.341	3	24.848	4
+I14065	I16216	lower	1.0d father-son	Southern_Arc_family	134,143	8678	1586	genome	sensitivity	25.323	..	27.502	..
+I14066	I16216	lower	1.0d mother-son	Southern_Arc_family	134,143	8788	1638	genome	sensitivity	26.730	..	24.056	..
+I14617	I14619	control	1.0d son-father	Southern_Arc_family	134,143	374768	70609	segment	add	24.615	2	24.929	3
+I14617	I16216	lower	2.5d	Southern_Arc_family	134,143	9285	1698	asymmetric	sensitivity	8.724	..	9.293	..
+I14618	I14621	control	1.0d son-mother	Southern_Arc_family	126,136	377791	71395	segment	add	24.046	5	24.230	6
+I14619	I16216	lower	2.5d	Southern_Arc_family	134,143	9262	1689	genome	sensitivity	13.342	..	12.089	..
+I15731	I18166	control	1.0d son-mother	Southern_Arc_family	78,81	105657	19508	segment	original	23.164	6	24.249	5
+I15733	I15749	control	2.5d	Southern_Arc_family	50,90	377442	71740	segment	original	7.393	11	7.720	12
+I16536	I16546	control	1.0d son-father	Southern_Arc_family	151,153,156	26853	4931	segment	add	24.059	4	25.972	1
+I16536	I16553	lower	2.5d	Southern_Arc_family	151,153,156	4090	702	asymmetric	sensitivity	12.208	..	13.775	..
+I16546	I16553	lower	1.0d brothers	Southern_Arc_family	151,153,156	3794	652	genome	sensitivity	19.994	..	24.466	..
+I18276	I18483	control	1.0d son-mother	Southern_Arc_family	68,86,87	349189	66092	segment	original	25.078	1	25.349	2
+I18276	I19326	control	2.5d	Southern_Arc_family	68,86,87	401724	76953	segment	original	12.120	9	12.545	8
+I18467	I19323	control	2.5d	Southern_Arc_family	46,63	244409	46360	segment	original	6.861	14	7.196	14
+I18467	R11536	target	2.0d	archive_only	..	162885	30628	segment	date_review	13.289	7	13.525	7
+I18470	I19321	control	2.5d	Southern_Arc_family	116,118	395818	75972	segment	original	7.078	12	7.482	13
+I18470	R11675	target	2.5d	archive_only	..	291177	55846	segment	date_review	8.431	10	8.756	11
+I19329	I20440	control	2.5d	Southern_Arc_family	84,92	259601	48511	segment	original	6.932	13	6.958	16

@@ -9,6 +9,12 @@ using possible skeletal ages, the calendar projections for related
 parents and the age represented by petrous bone are exploratory extensions.
 They leave the genetic scores unchanged.
 
+The chronology study moved from the Armenian regional directory to
+Study 24 after `f219556`. The regional panel, source material and pair
+measurements remain in [Study 14](../14_south_caucasus/armenia/README.md).
+The [review of validation evidence](STANDARDS.md) uses those measurements.
+No new genetic fits enter the review.
+
 ## Source trail
 
 The [input manifest](outputs/inputs.tsv) identifies the three versions of
@@ -21,7 +27,7 @@ across releases, checked sex and compared specimen codes. Twenty Noratus
 records have Southern Arc sample and library rows. The additional Noratus
 individual RISE412 is from another study. Of the 21 archive entries from
 Noratus and 18 from Beniamin, 19 and four entered the regional panel.
-The earlier [roster](../outputs/people.tsv) and [exclusions](../outputs/excluded.tsv)
+The earlier [roster](../14_south_caucasus/armenia/outputs/people.tsv) and [exclusions](../14_south_caucasus/armenia/outputs/excluded.tsv)
 govern selection. No DNA from outside that study entered these comparisons.
 
 The [release history](outputs/versions.tsv) labels the three metadata files
@@ -66,8 +72,9 @@ python3 -B verify.py
 Set `ARCHIVE` to the directory of the four public v66.p1 files and
 `BUILDER` to [Genetic Network Discovery](https://github.com/dgoldman0/genetic-network-discovery/tree/9918977b19a82bdccd97ec60a1e3246dcb81660a)
 at `9918977b19a82bdccd97ec60a1e3246dcb81660a`. The source check uses
-the original study's [supplement files](../REPRODUCE.md) in
-`../../lake_sevan/work/arc.zip` and `../work/supp2.zip` and `supp3.zip`.
+the original study's [supplement files](../14_south_caucasus/armenia/REPRODUCE.md)
+in `../14_south_caucasus/lake_sevan/work/arc.zip` and
+`../14_south_caucasus/armenia/work/` (both `supp2.zip` and `supp3.zip`).
 Use `--arc` and `--folder` to supply other locations. The earlier data
 files below contain only annotations. The manifest pins their SHA-256
 hashes. Both downloaded files matched the Dataverse MD5 checksums.
@@ -81,6 +88,45 @@ do
   curl -fsSL "https://dataverse.harvard.edu/api/access/datafile/$id" -o "$run/$id"
 done
 python3 -B verify.py --archive "$ARCHIVE" --old "$run" --builder "$BUILDER"
+```
+
+## Recheck the reference families and sequence inventory
+
+The offline verifier reconstructs [the recorded pairs](outputs/reference_pairs.tsv)
+from the [family records](../14_south_caucasus/armenia/outputs/relationships.tsv),
+[original review](../14_south_caucasus/armenia/outputs/review.tsv) and
+[primary comparisons](../14_south_caucasus/armenia/outputs/measurements/main.tsv).
+The deficit is 100 times one minus the ratio of observed to expected
+differences. Rank one is the smallest ratio among the 7,258 scored pairs,
+before the allele symmetry check. Two pairs lacked sufficient overlap.
+The six lower-coverage comparisons come from a separate fit and receive
+no rank. The [calendar diagnostic](outputs/date_assignments.tsv) uses
+published dates only. Positive numbers give gaps in years, negative
+numbers give the length of overlap, and zero means the ranges touch.
+The four dates come from the Beniamin panel, a subset of the 12 directly
+dated people at that site. Only the row marked `published` represents
+the laboratory assignments used in the study.
+
+The [ten alignment records](runs.tsv) combine Southern Arc Data S1
+(columns S and T), Antonio et al. supplementary file 2, the [Beniamin
+run selection](../14_south_caucasus/armenia/outputs/alignments.tsv)
+and the European Nucleotide Archive report for PRJEB54831.
+For capture data, match the sample alias and the nuclear library ending
+in `.1240K`. For shotgun data, match the alias and mapped experiment.
+Use only the submitted BAM, excluding its index. The two columns for
+site counts retain publication and archive values separately. Coverage
+refers to the published mean depth on capture targets or across the
+shotgun genome, respectively.
+
+The offline check verifies the SHA-256 digest of the selected records.
+The following optional check rebuilds that selection from the source
+tables and the public metadata report. It reads no alignments. File
+sizes and MD5 values are those provided by the archive. They have yet
+to be checked against downloaded sequence files for this study.
+
+```sh
+curl -fsSL 'https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJEB54831&result=read_run&fields=run_accession,sample_accession,sample_alias,experiment_alias,library_name,submitted_ftp,submitted_md5,submitted_bytes,fastq_bytes&format=tsv&limit=0' -o "$run/ena.tsv"
+python3 -B verify.py --runs "$run/ena.tsv"
 ```
 
 ## Genetic replay
@@ -139,7 +185,6 @@ the fits separately.
   columns omit the focal Noratus date. Extrema across distinct feasible
   graphs are outer limits, without weights or a claim about all
   intervening years.
-
 * The [petrous bone calculation](outputs/petrous_dates.tsv) adds a time
   for the carbon measured at Beniamin. The radiocarbon range constrains
   that time. Person C must have been alive then. In `during_life` the

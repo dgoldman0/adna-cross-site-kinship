@@ -7,6 +7,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from xml.etree import ElementTree
 from assessment import DEG, FILES, derive
+from evidence import ROLES, inventory
 from families import (
     OUT,
     BASE,
@@ -333,12 +334,71 @@ def genetic_checks():
         require(len(q) == 76 and set(q[:2]) == TESTS, "Between-site ranks")
 
 
-def verify(archive=None, builder=None, **paths):
+def reference_checks():
+    ref = {pair(r): r for r in table("reference_pairs")}
+    require(
+        Counter(r["role"] for r in ref.values()) == {"target": 2, "control": 12, "lower": 6},
+        "Reference set",
+    )
+    require({q for q, r in ref.items() if r["action"] == "date_review"} == TESTS, "Date holds")
+    for col in ["rank_all", "rank_tv"]:
+        require(
+            ref[COMPLEX][col] == "7"
+            and {
+                r[col]
+                for r in ref.values()
+                if r["role"] == "control" and r["recorded"].startswith("1.0d")
+            }
+            == set("123456"),
+            "Regional mismatch ranks",
+        )
+    require(
+        ref["I14617", "I16216"]["screen"] == "asymmetric"
+        and ref["I14617", "I16216"]["rank_all"] == "..",
+        "Lower-coverage cousin",
+    )
+    choices = table("date_assignments")
+    require(
+        len({(r["interval_for_burial17"], r["interval_for_burial7"]) for r in choices})
+        == len(choices)
+        == 12,
+        "Ordered dates",
+    )
+    for name, gaps in (("published", (204.5, 173.5)), ("exchanged", (-96.5, 4.5))):
+        (row,) = [r for r in choices if r["assignment"] == name]
+        require((float(row["tomb19_years"]), float(row["tomb1_years"])) == gaps, name)
+    require(
+        sum(max(float(r["tomb19_years"]), float(r["tomb1_years"])) <= 4.5 for r in choices) == 4,
+        "Nonunique fit",
+    )
+    files = OUT.parent / "runs.tsv"
+    require(
+        digest(files) == "8f361410c25c9fdf46c7c20a6331ed086e71096e51e975ab3e1e9ce8bff36138",
+        "Alignment metadata digest",
+    )
+    runs = read(files)
+    require(
+        len(runs) == len({r["run"] for r in runs}) == 10
+        and {r["person"]: r["role"] for r in runs} == ROLES,
+        "Public run identifiers",
+    )
+    p = roster()
+    for r in runs:
+        v = p[r["person"]]
+        require(
+            (r["specimen"], r["assay"], r["archive_sites"])
+            == (v["skeletal_code"], v["assay"], v["markers"]),
+            "Specimen identity",
+        )
+
+
+def verify(archive=None, builder=None, runs=None, **paths):
     require(__debug__, "Use normal assertions")
     provenance(builder)
     calendar_checks()
     check_petrous_dates()
     genetic_checks()
+    reference_checks()
     with TemporaryDirectory() as d:
         tmp = Path(d)
         if archive:
@@ -346,6 +406,12 @@ def verify(archive=None, builder=None, **paths):
         derive(OUT, tmp)
         for f in tmp.iterdir():
             require(f.read_bytes() == (OUT / f.name).read_bytes(), f.name)
+        if runs:
+            inventory(tmp, runs, **{k: v for k, v in paths.items() if k in ("arc", "folder")})
+            require(
+                (tmp / "runs.tsv").read_bytes() == (OUT.parent / "runs.tsv").read_bytes(),
+                "Run inventory",
+            )
     require(draw() == FIGURE.read_text(encoding="utf-8"), "Figure")
     ElementTree.parse(FIGURE)
     print(
@@ -357,10 +423,13 @@ def verify(archive=None, builder=None, **paths):
         )
     if builder:
         print("Verified the pinned study and toolkit code.")
+    print("Checked 20 recorded comparisons, 12 date assignments and 10 alignment records.")
+    if runs:
+        print("Rebuilt the metadata inventory from the publication tables and public run records.")
 
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    for key in ("archive", "builder", "folder", "old", "arc"):
+    for key in ("archive", "builder", "folder", "old", "arc", "runs"):
         cli.add_argument("--" + key, type=Path, default=argparse.SUPPRESS)
     verify(**vars(cli.parse_args()))

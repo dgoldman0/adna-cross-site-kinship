@@ -6,7 +6,8 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "outputs"
-sys.path.insert(0, str(HERE.parent))
+ARMENIA = HERE.parent / "14_south_caucasus" / "armenia"
+sys.path.insert(0, str(ARMENIA))
 from armenia import OUT as BASE, ROOT, BEN, TESTS, pair, read, require, digest, write  # noqa: E402, F401
 
 T1 = {"I18468", "I18470", "I18481", "I19321"}

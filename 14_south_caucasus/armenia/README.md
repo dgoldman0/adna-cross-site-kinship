@@ -6,8 +6,8 @@ Resource](https://doi.org/10.7910/DVN/FFIDCW) already lists both pairs. Their
 burial dates are difficult to reconcile with close kinship. **Neither pair
 has independent, overlapping dates.**
 
-A [follow-up comparing family trees without dates](chronology/README.md)
-consistently favors second-degree kinship for the pair involving Tomb 19.
+In [Study 24](../../24_beniamin_noratus/README.md), comparing family trees
+without dates consistently favored second-degree kinship for the Tomb 19 pair.
 Treating the archive ranges as death dates and allowing lifespans up to
 100 years and parenthood from 12 to 60, the 203-year gap requires an aunt
 who died by age five and a nephew who lived to at least 95. If the

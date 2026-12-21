@@ -6,7 +6,7 @@ from io import TextIOWrapper
 from pathlib import Path
 import re
 from zipfile import ZipFile
-from families import OUT, HERE, require, digest, write
+from families import ARMENIA, OUT, HERE, require, digest, write
 from armenia import ANNO, SEVAN, publication, check, pins, beniamin
 from families import roster
 
@@ -76,7 +76,7 @@ def tables(folder):
 
 
 def rebuild(
-    archive, out, old=HERE / "work", folder=HERE.parent / "work", arc=SEVAN.parent / "work/arc.zip"
+    archive, out, old=HERE / "work", folder=ARMENIA / "work", arc=SEVAN.parent / "work/arc.zip"
 ):
     inputs = pins()
     annotation = archive / ANNO

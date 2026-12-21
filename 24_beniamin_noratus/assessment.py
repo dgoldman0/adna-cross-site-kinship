@@ -20,6 +20,7 @@ from families import (
     contrasts,
 )
 from limits import project, SCENARIOS, conditional, overlap_dates, tissue_dates
+from evidence import review
 
 FILES = ("maps", "likelihoods", "chromosomes", "kinship_code")
 DEG = {n: d for n, d, _ in templates()}
@@ -199,6 +200,7 @@ def derive(src, out):
     overlap_dates(out)
     tissue_dates(out)
     summary(out)
+    review(src, out)
 
 
 if __name__ == "__main__":

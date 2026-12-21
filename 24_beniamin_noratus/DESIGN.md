@@ -3,7 +3,7 @@
 ## What a date can establish
 
 This follow-up begins at `2a6ac06897c43f6bf35ad1b6fc2115314da26fa9`.
-The [two genome-wide leads](../README.md), repeat windows, estimated segment
+The [two genome-wide leads](../14_south_caucasus/armenia/README.md), repeat windows, estimated segment
 lengths, family labels, earlier archaeological dates, changes in public metadata
 and a warning about homozygosity in I18467 are already known. This design precedes
 the new transmission fits. The purpose is to test the compatibility of specific
@@ -23,7 +23,7 @@ Treat R11655 (excluded for contamination) only as a documentary record.
 ## Genetic test without chronological information
 
 Use the existing 121 primary individuals, archive order, calls and control
-rules from the [Armenia design](../DESIGN.md). Reproduce the input hashes,
+rules from the [Armenia design](../14_south_caucasus/armenia/DESIGN.md). Reproduce the input hashes,
 assay membership, library guard and identity decisions on all 22 autosomes.
 Withhold results on an identity alert. Use the 76 comparisons between the
 four Beniamin and 19 Noratus people to show local background, including
@@ -104,3 +104,26 @@ Date envelopes depend on assumptions about generations, lifespan, specimen
 identity, calibration and burial. Do not infer migration, shared residence,
 novel kinship or a date correction. Budget up to ten minutes of low-priority
 compute for the two runs, with small public metadata downloads only.
+
+## Retrospective review of reference families and dates
+
+The original design is preserved in `cf0312e`. The results in `f219556`,
+the pair ranks, the Bagheri-Tchala uncle comparison and the effect of
+exchanging the two Beniamin dates were known before the separate case
+review. The tables below document those observations after selection.
+They add no fitted relationships.
+
+* Describe every recorded comparison in the Armenian study, separating
+  its 12 primary controls, two targets and six lower-coverage comparisons.
+  Rank the primary pairs by the ratio of observed to expected mismatches
+  among all scored primary pairs before the allele checks. Preserve the
+  original eligibility decisions, transversion results and date holds.
+* For the two Noratus burial periods show every ordered choice of two
+  different radiocarbon intervals from the four Beniamin panel members.
+  Preserve the published assignment as the sole observed one. Keep
+  relatives' dates out of this diagnostic. An alternative with a smaller
+  gap says nothing about the probability of a specimen error.
+* Identify public nuclear alignments and coverage for the two pairs,
+  the two published Noratus relatives, and the two fathers and sons at
+  Bagheri-Tchala. This is a metadata inventory. A further analysis of
+  the reads would require a separate design with matched controls.
