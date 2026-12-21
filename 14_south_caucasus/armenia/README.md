@@ -138,9 +138,10 @@ status, including I18470 and I19321. The 100-year gap rule applies to
 new links. The [network search](outputs/network.tsv) connects 20 people
 in nine groups through 12 active pairs. The only two-step suggestion
 remains the [Tomb 4 comparison](../lake_sevan/tomb4/README.md). The
-new panel includes the entire Lake Sevan panel. Count those 52 people
-once in any future integration. The original release and registry remain
-unchanged.
+new panel includes the entire Lake Sevan panel. The [expanded
+registry](../../27_registry_update/README.md) counts those 52 people
+once among the 121 Armenian profiles. It preserves the earlier panel
+in its archive and retains both date holds.
 
 ## Coverage and checks
 

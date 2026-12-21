@@ -27,6 +27,11 @@ The [comparison table](outputs/comparisons.tsv) retains the nine other genome-wi
 
 The choice of reference population mattered most on Soqotra. Fitting the background to the island alone recovered 12 of the 20 leads and six of the 12 segment-supported pairs. This also reduced the usable marker set from 654,465 to 239,095. The effects of family concentration, local population history and marker loss are difficult to separate. Fitting Iran and Iraq alone retained all five Iranian leads and the same four with segment support. Neither local fit added a lead.
 
+The [expanded registry](../27_registry_update/README.md) keeps all 137
+people and adds the [published lineage assignments](../27_registry_update/handoff/iran.tsv)
+for IRN02, IRN31 and IRN85 as review records. Their archive assessments
+remain provisional. The assignments enter no automatic matches.
+
 ## Where the cross-site test had evidence
 
 We assigned Iran, Iraq and Arabia to this study. The Levant and Anatolia remain in the [Eastern Mediterranean network](../04_eastern_mediterranean/README.md). The [country inventory](outputs/countries.tsv) counts 204 nonmodern assays in the public [Allen Ancient DNA Resource, version 66.p1](https://doi.org/10.7910/DVN/FFIDCW). After quality checks and selection of one assay per person, the main sample covers 25 localities. Each person has observations at 50,000 or more of the archive's targeted autosomal markers.

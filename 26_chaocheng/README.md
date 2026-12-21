@@ -94,14 +94,15 @@ burial at Ashkelon includes CC_35's F1c1a1. Neither is specific enough
 to identify a recent maternal connection.
 
 The only Iranian burial overlapping the dynasties is IRN85, an
-adolescent buried at Kalmakareh cave. Her maternal label is missing from the
-registry. The [source publication](https://doi.org/10.1038/s41598-025-99743-w)
+adolescent buried at Kalmakareh cave. Her maternal label was absent from
+the registry used here. The [source publication](https://doi.org/10.1038/s41598-025-99743-w)
 reports W3b in two sequencing tables. It lies on a separate branch
 from both Chaocheng maternal lineages.
 The [separate check](outputs/kalmakareh.tsv) retains the registry date
 of 1211–1269 CE and the authors' calibrated radiocarbon interval of
 1215–1270 CE. Both overlap the Song period. Neither changes the
-[registry comparison](outputs/summary.tsv).
+[registry comparison](outputs/summary.tsv). The [expanded registry](../27_registry_update/README.md)
+records W3b for review and keeps the provisional assignment outside automatic matching.
 
 ## How specific is the published signal to Iran?
 

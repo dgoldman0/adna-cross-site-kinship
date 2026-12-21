@@ -1,0 +1,16 @@
+scope	cohort	pairs	exact	nested_only	Y	mt	both
+all	previous	7785	3495	4290	2544	6053	812
+all	new	974	88	886	391	587	4
+all	combined	8759	3583	5176	2935	6640	816
+disjoint	previous	1850	101	1749	533	1327	10
+disjoint	new	765	46	719	246	520	1
+disjoint	combined	2615	147	2468	779	1847	11
+within180	previous	153	17	136	39	114	0
+within180	new	229	23	206	140	89	0
+within180	combined	382	40	342	179	203	0
+scored180	previous	104	11	93	26	78	0
+scored180	new	35	1	34	5	30	0
+scored180	combined	139	12	127	31	108	0
+unscored180	previous	49	6	43	13	36	0
+unscored180	new	194	22	172	135	59	0
+unscored180	combined	243	28	215	148	95	0

@@ -1,0 +1,8 @@
+view	pairs	exact	added	either	both	disjoint
+direct_measured	212	68	14	82	14	0
+direct_record_only	86	17	16	33	3	0
+all_direct	298	85	30	115	17	0
+measured_indirect	667	247	6	253	63	0
+measured_continuous	209	126	3	129	29	0
+family_indirect	838	254	30	284	65	0
+family_continuous	206	126	3	129	29	0

@@ -24,6 +24,8 @@ preparation, empirical calibration and registered studies remain here.
 
 ## Studies
 
+The [current five-panel network](27_registry_update/README.md) contains 837 distinct historical people. [Explore the lineage matches](27_registry_update/outputs/explorer.html) or inspect the [cross-panel comparisons awaiting genome-wide scores](27_registry_update/outputs/priority.tsv).
+
 - [`01_viking_age_pilot/`](01_viking_age_pilot/README.md) — **Pilot 1: Viking-Age North Sea, Baltic & North Atlantic Horizon (`600–1250 CE`)**. Cross-site and cross-study kinship screen across `1,090` primary ancient genomes (`535,547` tested cross-site pairs; `13` publications; `16` countries; `624` sub-`600k`-SNP genomes, of which `430` fall below typical capture/shotgun imputation floors). Manuscript: [`01_viking_age_pilot/paper/paper.pdf`](01_viking_age_pilot/paper/paper.pdf).
 
 - [`02_pacific/`](02_pacific/README.md) — **Pacific and Island Southeast Asia, 1–650 CE and 1242–1881 CE**. Independent screens of 79 early and 223 later people. Site review placed all three stronger later pairs below the 10 km threshold. Three weaker pairs remain unconfirmed. A [pooled calibration check](02_pacific/POOLED.md) flagged all 3,375 later Guam–Saipan comparisons. The [adaptive Pacific analyses](02_pacific/adaptive/README.md) include the period comparisons and read investigations.
@@ -93,6 +95,8 @@ The [Eastern Mediterranean extension](20_middle_east/mediterranean/README.md) sc
 - [Study 25. Northern Song burials at Xigao](25_northern_song/README.md) compared two maternal lineages with 763 historical people. Neither had an exact match among 572 usable calls. Five positions in the Hungarian candidate disagree with G2a5, though the control for the broader branch fell short. The Ashkelon candidate lacks coverage at the B4h positions. The Xigao alignments remain unavailable for genome-wide comparison.
 
 - [Study 26. Tang and Song burials at Chaocheng](26_chaocheng/README.md) compared three published lineages with the five historical networks. Nine men at Hasanlu and 46 elsewhere have more specific paternal assignments under CC_35's broad R1b branch. The published population comparisons pool CC_32 and CC_35 and show excess allele sharing with several Eurasian groups, including two from ancient Iran. GSA-Human lists the Chaocheng and Xigao alignments under controlled access.
+
+- [Study 27. Armenia, the Iron Age Levant and the five historical networks](27_registry_update/README.md) adds 69 Armenian and five Levantine profiles. Of 382 cross-panel lineage matches within 180 years of possible birth, 139 have prior genome-wide scores and none qualified. Among the remaining 243 pairs, 86 involve just 12 Armenian and nine Iranian men on the paternal branch R-M12149 or its descendants. [Comparing burial dates](27_registry_update/outputs/armenian_dates.tsv) identifies 23 of those pairs with overlapping direct radiocarbon ranges.
 
 ### Proposed regional studies
 

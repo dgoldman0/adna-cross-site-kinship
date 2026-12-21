@@ -10,13 +10,16 @@ burial dates acquire independent confirmation from these repetitions.
 ## How far the search reached
 
 The [earlier search](../subnetwork/README.md) covered seven people and
-then the 121 in the Armenian network. The registry lists that network
-separately. Its five main panels include the 52 people from Lake Sevan
-but omit the other 69, including both men from Beniamin. We added those
+then the 121 in the Armenian network. At the time of this comparison,
+the registry listed the wider network separately. Its five main panels
+included the 52 people from Lake Sevan and omitted the other 69,
+including both men from Beniamin. We added those
 69 to the 763 historical people in the merged network for this study.
 We checked all 146 shared intervals for seven Lake Sevan pairs and kept
 each once. Five people belong to two main panels. Each has one entry in
-the [832-person roster](outputs/people.tsv). The registry remains unchanged.
+the [832-person roster](outputs/people.tsv). The [later registry
+release](../../27_registry_update/README.md) includes the wider Armenian
+panel and five additional Levantine people.
 
 With each disputed link hidden in turn, we checked all 830 possible
 intermediaries for each pair. We also traced paths of any length through

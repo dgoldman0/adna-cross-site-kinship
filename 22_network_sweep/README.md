@@ -13,6 +13,11 @@ a qualifying segment. That brings coverage to 103 of 153 pairs and
 leaves 50 unscored in these studies. The counts below and the explorer
 describe the original sweep.
 
+The [Beniamin–Noratus comparison](../24_beniamin_noratus/merged/README.md)
+also scored DA134 and I18481, bringing the earlier total to 104 of 153.
+The [837-person sweep](../27_registry_update/README.md) retains the
+remaining 49 comparisons and identifies 194 more without a listed score.
+
 [Explore the matches offline](outputs/explorer.html) ·
 [Download the cross-panel pairs](outputs/cross_panel.tsv) ·
 [Read the design](DESIGN.md) · [Repeat the sweep](REPRODUCE.md)

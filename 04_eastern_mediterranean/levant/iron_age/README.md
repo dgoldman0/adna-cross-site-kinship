@@ -16,7 +16,8 @@ countries and eligibility rules and extending the mean dates through
 retains the original four starting people and all 21 measured intervals
 connecting five pairs. The [pedigree records](outputs/evidence.jsonl)
 and [maternal and paternal observations](outputs/lineages.jsonl) accompany
-this panel. The main registry still uses the earlier release.
+this panel. The [expanded registry](../../../27_registry_update/README.md)
+now uses all 85 people and preserves the earlier panel in its archive.
 
 | Person | Site | Archive range, BCE | Maternal label | Paternal label |
 |---|---|---:|---|---|

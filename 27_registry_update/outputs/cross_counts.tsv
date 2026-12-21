@@ -1,0 +1,11 @@
+panels_1	panels_2	matches	within180	scored	unscored
+jewish	lake_sevan	417	7	1	6
+jewish	mediterranean	876	21	21	0
+jewish	middle_east	491	19	1	18
+jewish,mediterranean	lake_sevan	19	0	0	0
+jewish,mediterranean	middle_east	16	0	0	0
+jewish,middle_east	mediterranean	5	0	0	0
+lake_sevan	mediterranean	236	161	74	87
+lake_sevan	middle_east	225	112	7	105
+mediterranean	middle_east	329	62	35	27
+mediterranean	pacific	1	0	0	0
