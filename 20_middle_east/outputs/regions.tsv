@@ -1,0 +1,11 @@
+a	b	km	overlap_dates	primary	primary_scored	primary_leads	pairs	scored	low_overlap	identity_hold	few_peers	iteration_limit	unstable_prediction	damage	threshold	asymmetric	lead	stable_lead	recurrent	wider
+Bahrain	Bahrain	NA	3	1	1	0	6	6	0	0	0	0	0	0	0	0	0	0	0	0
+Bahrain	Iran	NA	7	7	7	0	400	400	0	0	0	0	0	0	0	0	0	0	0	0
+Bahrain	Iraq	NA	0	0	0	0	16	16	0	0	0	0	0	0	0	0	0	0	0	0
+Bahrain	Yemen	NA	5	5	5	0	116	116	0	0	0	0	0	0	0	0	0	0	0	0
+Iran	Iran	NA	481	234	234	0	4950	4943	6	1	0	0	0	0	6	1	5	4	4	23
+Iran	Iraq	NA	47	47	45	0	400	392	8	0	0	0	0	0	0	0	0	0	0	2
+Iran	Yemen	NA	3	3	3	0	2900	2896	4	0	0	0	0	0	0	0	0	0	0	5
+Iraq	Iraq	NA	3	2	1	0	6	5	1	0	0	0	0	0	0	0	0	0	0	0
+Iraq	Yemen	NA	0	0	0	0	116	114	2	0	0	0	0	0	0	0	0	0	0	0
+Yemen	Yemen	NA	291	114	114	0	406	406	0	0	0	0	0	0	20	0	20	12	18	50

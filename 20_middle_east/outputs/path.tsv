@@ -1,0 +1,17 @@
+background	start	n	left	markers	sites	informative	fewest_calls	top	retained	status
+island_gulf	0	3	0	all	1	1	0	none	none	insufficient_data
+island_gulf	0	3	0	tv	0	0	0	none	none	insufficient_data
+island_gulf	0	4	0	all	1	1	0	none	none	insufficient_data
+island_gulf	0	4	0	tv	0	0	0	none	none	insufficient_data
+island_gulf	1	3	1	all	1	0	0	none	none	insufficient_data
+island_gulf	1	3	1	tv	0	0	0	none	none	insufficient_data
+island_gulf	1	4	0	all	1	1	0	none	none	insufficient_data
+island_gulf	1	4	0	tv	0	0	0	none	none	insufficient_data
+with_Levant	0	3	0	all	28441	21537	10471	full	full	review_only
+with_Levant	0	3	0	tv	12037	9070	4442	full	full	review_only
+with_Levant	0	4	0	all	28441	28441	9907	full	full	review_only
+with_Levant	0	4	0	tv	12037	12037	4139	full	full	review_only
+with_Levant	1	3	1	all	28441	16987	9004	half	grand,half	review_only
+with_Levant	1	3	1	tv	12037	7098	3711	half	grand,half	review_only
+with_Levant	1	4	0	all	28441	28441	9907	grand	grand	review_only
+with_Levant	1	4	0	tv	12037	12037	4139	grand	grand	review_only

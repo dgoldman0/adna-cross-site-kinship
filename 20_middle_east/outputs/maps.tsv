@@ -1,0 +1,3 @@
+background	refs	eligible	tv_eligible	selection	spacing_cm	all_sites	tv_sites	tv_in_all	tv_shared	all_indices_sha256	tv_indices_sha256	margin	tie_tolerance
+island_gulf	14	1	0	transversions_before_spacing	0.05	1	0	0	0	0ee20c0912879bca2f1793bca5d9a6a71117a03aa880de776a3141f2c98742de	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855	2.0	1e-05
+with_Levant	36	90901	17680	transversions_before_spacing	0.05	28441	12037	5555	5135	cc6fec4a2693981b197030d19b69dd31573164080cdd3c3a066d1393a55441bb	86ba37226388189ca311f227caba9cb5fcd746906ed3accca832ef595735c275	2.0	1e-05
