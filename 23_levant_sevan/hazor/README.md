@@ -121,4 +121,26 @@ gave no close-kin lead. The Y observations cannot date their common
 ancestor or establish a pedigree. The original labels and network
 remain unchanged.
 
+## Deferred question about the ruling families of Hazor and Megiddo
+
+Could the shared YP4759 variant in the Megiddo brothers and I3966 at
+Hazor reflect recent kinship between the two cities’ ruling families?
+An older paternal lineage shared more widely in the Levant could also
+explain the match.
+
+The [excavators of Tomb 45](https://doi.org/10.1371/journal.pone.0281020)
+infer high status for the Megiddo brothers from their burial near the
+palace and the quality of their grave goods. A [connection to the royal
+family](https://carmelab.huji.ac.il/Publications/AgranatTamir_Carmel_2025.pdf#page=12)
+remains possible. At Hazor, [I3966 was buried beside a monumental
+staircase](https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2020_AgranatTamir_Cell_Levant_Bronze_Age.pdf#page=17).
+His social standing is unknown.
+
+The brothers' [genome-wide ancestry](https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2020_AgranatTamir_Cell_Levant_Bronze_Age.pdf#page=10)
+raises a broader question. Did elite households in the Bronze Age Levant
+acquire ancestry from the northeast through the arrival of new paternal
+lines, intermarriage with established local families, or both? Even a confirmed
+match at E-PF6748 would leave the date of the shared ancestor and the
+origins of the brothers' other ancestors unresolved.
+
 [Public inputs and reproduction](REPRODUCE.md) · [Individual observations](outputs/observations.tsv) · [Exploratory positions](outputs/search.tsv)
