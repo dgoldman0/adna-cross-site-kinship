@@ -106,3 +106,24 @@ Compact source downloads should total about 20 MB. Allow 4–12 minutes
 of compute for the regional fits and replay with no more than 12
 low-priority workers, one numerical thread each, and under 5 GB of
 temporary space. The mitochondrial counts use streaming reads.
+
+## Follow-up after the primary mitochondrial counts
+
+In the dedicated Noratus mitochondrial alignment, 6359G met both
+quality checks but 6267 showed G, where the registered tree lists
+G6267A. The Ashkelon alignment had too few observations to call either
+site. Inspect the public nuclear capture of the same Noratus library
+(ERR10042921) for mitochondrial reads. Check the ENA index and byte
+ranges and require a complete count against its mitochondrial index.
+Use the same base, fragment and trimming rules for all eight target
+substitutions. Treat this as a technical check of the reported sequence.
+The captures may share molecules. Do not pool the observations. If no
+mitochondrial reads exist in this capture report that limitation.
+
+For reversions only, interpret the exclamation mark on the pinned
+tree as undoing the named mutation. Check against the
+[Build 17 mutation list](https://www.familytreedna.com/mtDNA-Haplogroup-Mutations.aspx).
+In particular the returned base is C at 16311 and G at 16391. This
+affects the upstream I1 and alternative I1d annotations. None of the
+eight target sites is a reversion. Keep the registered branch criteria
+unchanged.
