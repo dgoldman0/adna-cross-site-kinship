@@ -107,3 +107,39 @@ Run two sequential low-priority passes with 12 and nine workers, reversing
 task order in the second. Allow 3–6 minutes of machine time and less than
 3 GB of temporary storage. Compare every measurement table byte for byte.
 No new pedigree, network link or change to the registry follows automatically.
+
+## Supplemental Y read check
+
+The autosomal results are known at registration of this separate check.
+None of the 51 pairs qualified. For the nine E-branch comparisons specified
+above, ask what evidence the public reads contribute about the resolution
+of the reported labels. Freeze the [six alignment accessions and two
+indexes](outputs/alignments.tsv) from the European Nucleotide Archive
+before examining bases. Use the Yleaf GRCh37 marker and tree files
+[pinned by Study 21](../21_lineage_branches/outputs/inputs.tsv). Include
+all nodes on each reported path up to and including E-M84. Keep single
+base changes at unique branch and allele assignments between positions
+2,649,521 and 59,034,049. Collapse marker synonyms at the same position.
+
+Prefer whole-file size and MD5 verification for the small Levantine
+files. Use a verified index for the two indexed Armenian alignments.
+For large unindexed coordinate-sorted files permit a contiguous suffix
+through the file end starting before the first Y record. Require an
+intact header, verified byte offsets and total size, a preceding mapped
+chromosome, complete compressed blocks, nondecreasing reference order
+and an end marker. Check reference name and length, sample and library
+identifiers, retain SHA-256 for downloaded data, and distinguish partial
+retrieval from whole-file verification. Report any unavailable specimen
+separately. No partial Y coverage from an interrupted download qualifies.
+
+Use the Study 21 filters, requiring primary mapped reads without duplicate
+or quality flags, mapping quality at least 30 and below 255, base quality
+at least 30 and three aligned-read sequence positions clear of both ends.
+Count one observation per fragment name and position, keeping disagreements,
+other bases and absent data separate. Tabulate derived and ancestral states,
+jointly covered sites and differences for each pair, separately on
+transversions. Include the documented brothers as a consistency check.
+A single base and missing coverage cannot establish or exclude a finer
+lineage. The archive calls and alignment evidence can share the same
+underlying reads. Keep the original assignments and all autosomal
+decisions unchanged.
