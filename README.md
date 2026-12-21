@@ -82,6 +82,8 @@ The [Eastern Mediterranean extension](20_middle_east/mediterranean/README.md) sc
 
 - [Study 21. Comparing paternal and maternal branches](21_lineage_branches/README.md) recovered two documented father–son pairs on Soqotra and a mother–daughter pair on Guam that identical labels missed. The Eastern Mediterranean and Middle East panels shared 311 pairs under the branch comparison, up from 15. Of the 296 additions, 181 had burial ranges more than 1,000 years apart. The [Y chromosome reads](21_lineage_branches/README.md#what-the-y-reads-resolve) leave the finer relationship between the lineages at Yehud and Zaflah unresolved.
 
+- [Study 22. What connects the five historical networks?](22_network_sweep/README.md) found 1,850 pairs with matching paternal or maternal branches and no panel in common. Of 153 pairs whose possible birth years came within 180 years, 52 had earlier genome-wide scores and none passed. The Eastern Mediterranean and Lake Sevan account for 51 of the remaining 101 pairs. The [offline explorer](22_network_sweep/outputs/explorer.html) shows the source labels, dates and previous screening coverage. Rechecking continuous intervals through relatives on Guam and Saipan reproduced the three previously reported cases.
+
 ### Proposed regional studies
 
 | Study | Proposed investigations |

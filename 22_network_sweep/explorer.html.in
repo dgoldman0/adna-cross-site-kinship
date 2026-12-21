@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Y and mitochondrial matches · Five public networks</title>
+<style>
+:root{--ink:#152e38;--sub:#50656a;--rule:#d0dcd9;--green:#095c50;--cream:#f6f7f3;--gold:#8b4714}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.48 system-ui,sans-serif}
+main{max-width:1390px;padding:32px 4vw;margin:auto}header{border-top:5px solid var(--green);padding:20px 0 18px}
+h1{font:normal clamp(30px,3.6vw,49px)/1.15 Georgia,serif;letter-spacing:-.02em;margin:6px 0 10px}
+p{margin:5px 0;max-width:88ch}small,.hint{color:var(--sub)}.eyebrow{color:var(--green);font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:700}
+.filters{display:grid;grid-template-columns:2fr 1.35fr 1fr 1.16fr 1.2fr;gap:12px}
+label{font-size:13px;font-weight:650}input,select,button{font:inherit;color:var(--ink);background:#fff;border:1px solid #9ab0ae;border-radius:6px;padding:9px 10px}
+input,select{display:block;font-size:14px;font-weight:400;width:100%;min-width:0;height:43px;margin-top:4px}
+button{cursor:pointer;font-weight:580;font-size:13px;padding:7px 12px}button:hover{border-color:var(--green);color:var(--green);background:#f2f9f6}
+button:disabled{color:#798885;opacity:.62;cursor:default}button:focus-visible,input:focus,select:focus{outline:3px solid #6abca0;outline-offset:2px}
+.quick,.bar,.nav{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.quick{margin:15px 0 18px}.quick button{border-radius:18px;color:var(--green)}
+.bar{justify-content:space-between;padding:12px 0;border-top:1px solid var(--rule)}.bar strong{font-size:19px;font-variant-numeric:tabular-nums}.nav{font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:left;table-layout:fixed}
+thead{background:#163c40;color:#fff;position:sticky;top:0;z-index:1}th{padding:12px;font-size:13px;line-height:1.25}
+td{vertical-align:top;border-bottom:1px solid var(--rule);padding:13px 12px;overflow-wrap:anywhere}tbody{background:white}tr:hover td{background:#f0f8f4}
+td strong{font-size:15px;font-weight:620}td small{display:block;font-size:12px;margin-top:2px}td b{font:600 13px/1.35 ui-monospace,monospace;color:var(--green)}
+td i{font-style:normal;color:var(--gold);font-size:12px}.gap{font-variant-numeric:tabular-nums}.rule{padding:0 0 14px;font-size:13px;color:var(--sub)}footer{padding:18px 0;font-size:13px;color:var(--sub)}
+@media(max-width:980px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters label:first-child{grid-column:span 2}main{padding:18px 3%}th,td{padding:10px 7px}}
+@media(max-width:750px){table,tbody,tr{display:block}thead{display:none}tbody{background:transparent}
+tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0 0 14px;background:white;border:1px solid var(--rule);border-radius:7px}
+td{display:block;padding:12px}td:nth-last-child(-n+2){border-bottom:0}td::before{content:attr(data-name);display:block;color:var(--sub);font-size:11px;text-transform:uppercase;font-weight:650;margin-bottom:4px}
+input,select{font-size:14px;padding-left:5px}.quick{gap:6px}.nav{justify-content:space-between;width:100%}header{padding-top:14px}}
+</style></head>
+<body><main>
+<header><div class="eyebrow">Study 22 &nbsp; / &nbsp; Five public networks</div>
+<h1>Y and mitochondrial matches</h1>
+<p>Explore 7,785 pairs among 763 historical people. Labels can match exactly or at different depths on one branch. Both can persist for many generations, so a match alone cannot establish close kinship.</p></header>
+<div class="filters">
+<label>People, sites, labels or evidence<input type="search" id="search" placeholder="Try Yehud Soqotra" autocomplete="off"></label>
+<label>Panel membership<select id="scope"><option value="cross">No shared panel</option><option value="all">All pairs</option><option value="within">Shared panel</option></select></label>
+<label>Lineage<select id="system"><option value="either">Either</option><option value="Y">Y chromosome</option><option value="mt">Mitochondrial</option><option value="both">Both</option></select></label>
+<label>Pair first found by<select id="method"><option value="either">Either method</option><option value="exact">Exact labels</option><option value="added">Nested branches</option></select></label>
+<label>Birth windows<select id="time"><option value="any">Any gap</option><option value="near">Up to 180 years</option><option value="overlap">Overlap only</option><option value="far">Over 180 years</option><option value="missing">Unknown</option></select></label>
+</div>
+<div class="quick"><button id="reset">Reset</button><button id="both">Both lineages</button><button id="new">Added within 180 years</button><button id="missingScore">No listed score · ≤180 years</button><button id="levant">Megiddo and Nerkin-Getashen</button><button id="east">Eastern Med. and Middle East</button><button id="guam">Guam · shared intervals</button></div>
+<div class="bar"><strong id="count" aria-live="polite"></strong><div class="nav"><button id="prev">Previous</button><span id="page"></span><button id="next">Next</button></div></div>
+<div class="rule" id="legend"></div>
+<table><colgroup><col style="width:24%"><col style="width:24%"><col style="width:14%"><col style="width:13%"><col style="width:11%"><col style="width:14%"></colgroup>
+<thead><tr><th>First person</th><th>Second person</th><th>Y chromosome</th><th>Mitochondrial</th><th>Birth gap</th><th>Other evidence</th></tr></thead><tbody id="rows"></tbody></table>
+<footer>Source records and dates come from the five-panel registry. The search projects names onto Yleaf YFull v14 and PhyloTree Build 17. People may belong to two panels. Every pair appears once. The table runs locally in your browser.</footer>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const {people,pairs}=JSON.parse(document.getElementById("data").textContent);
+const el=id=>document.getElementById(id),controls=["search","scope","system","method","time"];
+const names={mediterranean:"Eastern Mediterranean",middle_east:"Middle East",lake_sevan:"Lake Sevan",pacific:"Pacific",jewish:"Jewish"};
+const panel=id=>people[id][2].map(n=>names[n]).join(" · ");
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const data=pairs.map(([a,b,y,m,gap,cross,status])=>({a,b,y,m,gap,cross,status,
+ exact:!!((y&&y[0]===y[1])||(m&&m[0]===m[1])),
+ keys:norm([a,b,people[a][0],people[b][0],panel(a),panel(b),status,...(y||[]),...(m||[])].join(" "))}));
+data.sort((x,y)=>(x.gap??Infinity)-(y.gap??Infinity)||x.a.localeCompare(y.a)||x.b.localeCompare(y.b));
+const size=25;
+let page=0, filtered=[];
+function add(parent,tag,txt){const n=document.createElement(tag);n.textContent=txt;parent.append(n);return n}
+function person(cell,id){const [site,date]=people[id];add(cell,"strong",site.split(" (")[0]);add(cell,"small",id+" · "+panel(id));add(cell,"small",date.split(" (")[0]);cell.title=site+" · "+date}
+function lineage(cell,labels){
+ if(!labels){add(cell,"small","—");return}
+ add(cell,"b",labels[0]);if(labels[1]!==labels[0]){add(cell,"br","");add(cell,"b",labels[1]);add(cell,"br","");add(cell,"i","Nested")}
+ else add(cell,"small","Exact")
+}
+function render(){
+ const start=page*size,rows=el("rows");rows.replaceChildren();
+ el("count").textContent=filtered.length.toLocaleString("en-US")+" matching "+(filtered.length===1?"pair":"pairs");
+ el("page").textContent=filtered.length?(start+1)+"–"+Math.min(start+size,filtered.length)+" of "+filtered.length:"No matches";
+ el("prev").disabled=page===0;el("next").disabled=start+size>=filtered.length;
+ const cols=Array.from(document.querySelectorAll("th"),t=>t.textContent);
+ for(const item of filtered.slice(start,start+size)){
+   const row=add(rows,"tr","");const cells=cols.map(n=>{const c=add(row,"td","");c.dataset.name=n;return c});
+   person(cells[0],item.a);person(cells[1],item.b);lineage(cells[2],item.y);lineage(cells[3],item.m);
+   add(cells[4],"span",item.gap===null?"Unknown":item.gap===0?"Overlap":item.gap.toLocaleString("en-US")+" yr").className="gap";
+   add(cells[5],"span",item.status);if(item.status==="Screened")add(cells[5],"small","Below threshold")
+ }
+ if(!filtered.length)add(add(rows,"tr",""),"td","No results. Broaden the filters or reset the table.").colSpan=6;
+}
+function update(){
+ page=0;
+ const [q,scope,sys,method,time]=controls.map(k=>el(k).value), terms=norm(q.trim()).split(/\s+/);
+ filtered=data.filter(x=>(scope==="all"||x.cross===(scope==="cross"))&&
+ (sys==="either"||(sys==="both"?x.y&&x.m:sys==="Y"?x.y:x.m))&&
+ (method==="either"||x.exact===(method==="exact"))&&
+ (time==="any"||(time==="missing"?x.gap===null:x.gap!==null&&(time==="near"?x.gap<=180:time==="far"?x.gap>180:x.gap===0)))&&terms.every(s=>x.keys.includes(s)));
+ el("legend").textContent="Sorted by minimum gap between possible births. The 180-year check uses broad date and age bounds. Nested labels follow person order. A dash includes missing or unresolved calls. "+
+ (scope!=="within"?"For pairs without a common panel, screening covers only the three archived comparisons from Studies 9 and 20. ":"")+
+ (scope!=="cross"?"For pairs with a common panel, a path can carry an interval without a measured link between the two people.":"");
+ render()
+}
+function preset(settings){controls.forEach(k=>{if(k==="search")el(k).value="";else el(k).selectedIndex=0});for(const [k,v] of Object.entries(settings))el(k).value=v;update()}
+controls.forEach(k=>el(k).addEventListener("input",update));
+el("reset").onclick=()=>preset({});el("both").onclick=()=>preset({system:"both"});el("new").onclick=()=>preset({method:"added",time:"near"});
+el("missingScore").onclick=()=>preset({search:"No score listed",time:"near"});
+el("east").onclick=()=>preset({search:"Mediterranean Middle East"});
+el("levant").onclick=()=>preset({system:"Y",search:"Megiddo Nerkin-Getashen E-"});el("guam").onclick=()=>preset({scope:"within",search:"I24531 overlap",method:"added"});
+el("prev").onclick=()=>{page--;render()};el("next").onclick=()=>{page++;render()};update();
+</script></body></html>
