@@ -29,6 +29,10 @@ Selecting transversions before spacing the positions kept about three
 times as many usable markers. With six observed people the correct
 relationship stood alone in 807 families, compared with 632 under the
 original order. Wrong single answers increased from six to nine.
+In the [recorded-family comparison](transversions/validation/README.md),
+the revised order improved agreement most at three and four people.
+At six it preserved all 24 positive degrees and introduced one
+disagreement among seven background comparisons.
 
 ## A grandmother, two sons and a granddaughter
 

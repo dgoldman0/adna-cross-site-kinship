@@ -138,8 +138,9 @@ A [subsequent marker calibration](../transversions/README.md) repeated
 these simulations while changing when the transversion filter ran.
 Applying it before the minimum spacing rule raised six-person balanced
 accuracy from 86.79% to 93.89%. Correct half-sibling classifications
-rose from 102 to 134 of 160. All results above use the original marker
-selection.
+rose from 102 to 134 of 160. The [paired Mödling check](../transversions/validation/README.md)
+reports how the revised selection affected agreement with recorded degrees.
+The results below retain the original marker selection.
 
 ## What could be checked at Mödling?
 

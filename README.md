@@ -67,6 +67,8 @@ The [extension to six people](18_joint_families/extension/README.md) followed 35
 
 In the [transversion calibration](18_joint_families/transversions/README.md), choosing transversions before applying the spacing rule preserved more than three times as many positions on average. Six-person balanced accuracy rose from 86.79% to 93.89% on the same simulated families. The experiment tested the joint family calculation. The Mödling segment scanner already selects transversions before spacing.
 
+The [recorded-family check](18_joint_families/transversions/validation/README.md) found that selecting transversions first improved agreement with recorded degrees from 19 to 22 of 24 for trios and from 22 to 24 for quartets on the longer Mödling paths. Both orders recovered all 24 at six people. The revised selection and the all-marker fit disagreed with one of seven background comparisons. In the separate set of shorter paths, both orders recovered all 17 recorded degrees.
+
 ### Proposed regional studies
 
 | Study | Proposed investigations |

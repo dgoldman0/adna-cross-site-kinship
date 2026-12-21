@@ -114,8 +114,14 @@ denser selection works with real damage, additional ancestral paths or
 populations outside these maps. Uncertainty intervals describe repeated
 simulations within the same 64 histories and four maps.
 
-The result supports testing the revised order on recorded families
-alongside the original calculation. The [Mödling segment scanner](../../03_adaptive_kinship/pedigree_model.py)
+A [paired check on recorded Mödling families](validation/README.md)
+subsequently compared both orders. Among 24 positive pairs with six-person
+paths, agreement with the recorded degree rose from 19 to 22 with three
+people and from 22 to 24 with four. Both orders recovered all 24 at six
+people. One of seven background comparisons changed to a second-degree
+fit that conflicts with an archived parental direction.
+
+The [Mödling segment scanner](../../03_adaptive_kinship/pedigree_model.py)
 already filters transversions before spacing and has separate continuity
 and score requirements. Its [missed parent–child segments](../../08_joint_pedigrees/moedling/README.md#finding-the-middle-person)
 remain a distinct calibration problem. The earlier results, toolkit
