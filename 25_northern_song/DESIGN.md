@@ -111,3 +111,27 @@ mixed results visible. A single repeated contradiction limits branch
 assignment even when two other sites support it. Check against an
 independent pileup. This is a test of branch compatibility, with no
 new haplogroup assignment from a partial sequence.
+
+## Calendar holds and the second broad assignment
+
+The range validation stopped on RKF074, whose recorded BCE endpoints
+run in reverse order and disagree with the CE mean. Preserve both
+[Study 22 holds](../22_network_sweep/REPRODUCE.md) in the primary
+calendar analysis, including GRO021, whose mean predates the stated
+interval. Keep both people in every genetic comparison. Report the
+effect of reading their date text literally.
+
+The first branch search also returned ASH033 from Ashkelon. The
+assignment N is much broader than LX_8's B4h. Check this candidate
+under the same fragment and quality rules before examining the
+[Ashkelon reads](https://www.ebi.ac.uk/ena/browser/view/ERR3134224).
+Report positions on the direct path from N through B4h including
+the two distinct substitutions 5093C and 13269G, and separately
+the reversion at 16129. Examine the nine-base deletion using reads
+anchored on both sides of the repeated motif. Allow equivalent
+placements of the gap in the repeat. Do not call a deletion absent
+from a read ending within the repeat. Require two stable N control
+sites and concordant support at both non-reversion B4h sites to
+support that specific placement. Report contradictions, uncertain
+states and absences individually. A handful of reads cannot refine
+a broad N call by exclusion.
