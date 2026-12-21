@@ -79,3 +79,21 @@ and replay both directions. Keep qualifying genome-wide leads separate
 from the subset with reproducible 12 cM segments. Check family records
 and published kinship tables before interpretation. The present data
 cannot measure either endpoint or identify a route or community.
+
+## Follow-up after the first search
+
+The first comparison found nine Hasanlu assignments below R1b and
+one Iranian burial overlapping the dynastic intervals. The latter,
+IRN85, lacks a maternal label in the registry. Inspection of the
+[Iranian supplement](https://doi.org/10.1038/s41598-025-99743-w)
+identified a published W3b assignment. Check the sample and library
+identities, sex, dating records and agreement of Tables S3 and S4.
+Test this label separately with the same maternal comparator, leaving
+the registry totals unchanged.
+
+We also inspected the distribution of R-P297 and finer branches after
+the search. Tabulate the descendants in the network that pass through
+each node on the paths from R1b to the Hasanlu labels. This describes
+how much the finer labels distinguish the comparison groups. Count
+people once per node and retain related people. These counts do not
+assign CC_35 to any additional branch or estimate population frequencies.
