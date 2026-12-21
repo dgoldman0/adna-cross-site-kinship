@@ -1,0 +1,7 @@
+group	marker_set	selected	replicated	contrast	contrast_tv	unmasked_contrast	unmasked_tv	eligible_three_way	eligible_derived
+all_three	all	1410	482	4	3	0	0	0	0
+all_three	outside_panel	1406	480	3	3	0	0	0	0
+brothers	all	802	208	2	1	0	0	0	0
+brothers	outside_panel	798	208	2	1	0	0	0	0
+Hazor_and_one	all	833	114	5	2	2	2	0	0
+Hazor_and_one	outside_panel	830	114	5	2	2	2	0	0

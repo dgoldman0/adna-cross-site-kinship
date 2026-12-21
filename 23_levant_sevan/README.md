@@ -15,6 +15,14 @@ at that position. Shared ancestry farther back on the paternal tree
 remains plausible. These data cannot date that ancestry or establish a
 movement between the regions.
 
+The [follow-up at Hazor and Megiddo](hazor/README.md) expanded the
+comparison from 97 to 3,088 Y positions. The three men still share only
+one observed change specific to E-PF6748 or a finer branch. At FT178874
+each brother has one fragment carrying the derived form, while the Hazor
+man has two carrying the ancestral form. The brothers' observations fall
+near fragment ends. Hazor also carries the ancestral form at S1896,
+an earlier step toward the brothers' reported branch.
+
 [Study design](DESIGN.md) · [All 51 comparisons](outputs/focus.tsv) ·
 [Marker counts by man](outputs/y_matrix.tsv) · [Reproduction](REPRODUCE.md)
 
@@ -45,8 +53,8 @@ at this site have distinct alignment boundaries within each person.
 | Nerkin Getashen, I15733 | 1434–1300, direct | E-Y6186 | G | 4 | 2 |
 | Nerkin Getashen, RISE423 | 1407–1211, direct | E-Y5413 | Unobserved | 0 | 0 |
 
-The [brothers](https://doi.org/10.1016/j.cell.2020.04.024) agree at
-all six callable positions they share. Of the two, I10770 has the
+In the original panel the [brothers](https://doi.org/10.1016/j.cell.2020.04.024)
+agree at all six callable positions they share. Of the two, I10770 has the
 broader reported label. One of his fragments also carries the derived
 base at PF6748 itself. **The evidence for a shared finer branch is strongest
 within the Levant.** After seeing YP4759, we compared Hazor with each

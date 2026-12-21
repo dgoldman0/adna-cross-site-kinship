@@ -1,0 +1,16 @@
+person	mode	passes_through	deepest_observation	ancestral_replicated
+I3966	primary	E-M34	E-PF6748	FT178874,S1896
+I3966	only_Yleaf	E-M34	E-PF6748	..
+I3966	ten_base_margin	E-M34	E-PF6748	S1896
+I3966	no_repeats_or_duplications	E-M34	E-M34	..
+I3966	without_YP4759	E-M34	E-M84	FT178874,S1896
+I10769	primary	E-PF6748	E-FT178874	..
+I10769	only_Yleaf	E-Y5427	E-PF6748	..
+I10769	ten_base_margin	E-Y5427	E-PF6748	..
+I10769	no_repeats_or_duplications	..	E-M84	..
+I10769	without_YP4759	E-M84	E-FT178874	..
+I10770	primary	E-PF6748	E-FT178874	..
+I10770	only_Yleaf	E-PF6748	E-PF6748	..
+I10770	ten_base_margin	E-PF6748	E-PF6748	..
+I10770	no_repeats_or_duplications	..	E-M84	..
+I10770	without_YP4759	E-M84	E-FT178874	..
