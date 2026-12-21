@@ -38,10 +38,12 @@ authors proposed two children with the same mother and fathers who
 were brothers. Our model cannot represent both relationships at once.
 
 The [joint pedigree command](../03_adaptive_kinship/joint/README.md)
-adopts the revised order for new observations and reports the all-marker
-fit alongside it. Use `--path` to compare the original trio with larger
-groups on a supplied chain of parent–child links. The scores describe
-alternatives within the simple model and require independent review.
+uses Genetic Kinship for new observations. The [package replay](transversions/validation/REPRODUCE.md#check-the-current-implementation)
+reproduced the revised transversion and all-marker fits for all 53 targets.
+The original measurement code remains here for the registered studies.
+Use `--path` to compare the original trio with larger groups on a supplied
+chain of parent–child links. The scores describe alternatives within the
+simple model and require independent review.
 
 ## A grandmother, two sons and a granddaughter
 

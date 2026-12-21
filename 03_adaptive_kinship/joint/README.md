@@ -1,10 +1,21 @@
 # Comparing inheritance through a third person
 
-Use this module after the network builder has identified a trio. Run from the `03_adaptive_kinship` directory with Python, NumPy and a C++17 compiler. Genetic Network Discovery 0.6 supplies the family definitions and release checks. The [worked study](../../08_joint_pedigrees/README.md) supplies a complete example using public ancient DNA.
+The [study command](__main__.py) passes each new fit to
+[Genetic Kinship](https://github.com/dgoldman0/genetic-network-discovery/tree/b8868d5ee831ca3d0697f9ed5e9914a58b2b1f31/genetic_kinship)
+in the Genetic Network Discovery repository. Kinship supplies marker selection,
+the joint likelihoods and the path comparisons. Discovery supplies the 70 trio
+histories, identity holds, roles and release checks. This study supplies the
+[archive adapter](markers.py), controls and [replay records](../../18_joint_families/transversions/validation/REPRODUCE.md#check-the-current-implementation).
+The [worked study](../../08_joint_pedigrees/README.md) uses public ancient DNA.
+
+Run from `03_adaptive_kinship` with Python 3.10 or later, NumPy and g++ with
+C++17. Set `BUILDER` to the root of a checkout containing both packages.
+The extraction was verified at `b8868d5ee831ca3d0697f9ed5e9914a58b2b1f31`.
+The historical study protocols continue to use their own recorded versions.
 
 ## Search before fitting
 
-Set `BUILDER` to the Genetic Network Discovery repository. The two files below also travel together as `pacific.jsonl` and `context/pacific/pedigrees.jsonl` in the portable collection.
+The two files below also travel together as `pacific.jsonl` and `context/pacific/pedigrees.jsonl` in the portable collection.
 
 ```sh
 PANEL=../02_pacific/network/outputs/panel.jsonl
@@ -18,7 +29,7 @@ Use `--via I24517.AG` instead of `--between` to list missing endpoint comparison
 
 ## Score one prepared comparison
 
-Supply observations **before marker spacing**. The [selector](markers.py) makes two passes over the same eligible positions. The first keeps all marker types. The second considers only transversions. Each pass accepts the first position on each chromosome and subsequent positions at least 0.05 centimorgans from the last accepted position. A transition at 10.00 can therefore contribute to the first fit while a transversion at 10.02 contributes to the second. The maps overlap and the fits share evidence. Never add their scores.
+Supply observations **before marker spacing**. The [selector](https://github.com/dgoldman0/genetic-network-discovery/blob/b8868d5ee831ca3d0697f9ed5e9914a58b2b1f31/genetic_kinship/markers.py) makes two passes over the same eligible positions. The first keeps all marker types. The second considers only transversions. Each pass accepts the first position on each chromosome and subsequent positions at least 0.05 centimorgans from the last accepted position. A transition at 10.00 can therefore contribute to the first fit while a transversion at 10.02 contributes to the second. The maps overlap and the fits share evidence. Never add their scores.
 
 The study supplying the observations checks identity, technical quality, allele coding, duplicate positions and reference selection. Keep the arrays in genomic order in a temporary NumPy archive loadable with `allow_pickle=False`.
 
@@ -33,7 +44,7 @@ The study supplying the observations checks identity, technical quality, allele 
 | `calls` | One row per marker and one column per person. Use integer allele codes 0 and 1, with 2 for a missing call |
 | `tv` | Boolean transversion mask of the same length as the map |
 
-The selector requires at least two observed people and the stated reference counts before spacing. For a decoded [Study 8 archive](../../08_joint_pedigrees/observations.py), use the following adapter with the panel, the ordered identifiers and the output file path. It removes the representative of each tested family once and preserves nearby sites. The archive adapter requires coverage on all 22 autosomes. For studies that reserve chromosomes to select the relatives, supply only the evaluation chromosomes in the scoring file.
+The selector requires at least two observed people and the stated reference counts before spacing. For Python imports, put the Discovery checkout on `PYTHONPATH` or install Genetic Kinship. For a decoded [Study 8 archive](../../08_joint_pedigrees/observations.py), use the following adapter with the panel, the ordered identifiers and the output file path. It removes the representative of each tested family once and preserves nearby sites. The archive adapter requires coverage on all 22 autosomes. For studies that reserve chromosomes to select the relatives, supply only the evaluation chromosomes in the scoring file.
 
 ```python
 import numpy as np
@@ -57,7 +68,17 @@ The summary records the input digest, spacing, counts and SHA-256 digests of the
 
 **Earlier files.** The original `Archive.observe` applied spacing before export. Rebuild those inputs from the decoded calls to recover discarded sites. Files without `marker_stage` produce a warning and an `unspecified` input stage. The command can select only among supplied rows. For exact replay of a previously spaced trio, use the same arguments with `python3 -B -m joint.legacy`. The [registered studies](../../18_joint_families/transversions/validation/README.md) retain their original measurements.
 
-For new Python analyses use `joint.markers.trio_scores` on unspaced data. The earlier `joint.inference.scores` reproduces the transversion subset of a single map.
+With both packages installed, use `python3 -m genetic_kinship network`
+in place of `python3 -m joint` and omit `--builder`. The separate `path`
+command fits an assumed parent–child path without a panel. That mode
+omits the panel's identity holds, roles and date checks. Use `network`
+for reviewed panel comparisons.
+
+In Python, `genetic_kinship.fit_trio(data, models=families())` takes the
+models from `genetic_network.pedigrees.families`. Without explicit models
+the function assumes two parent–child links and tests five histories.
+The earlier `joint.inference.scores` remains available for reproducing
+the transversion subset of a single spaced map.
 
 ## Add relatives along a parent–child path
 
@@ -69,7 +90,7 @@ OPENBLAS_NUM_THREADS=1 python3 -B -m joint "$PANEL" --builder "$BUILDER" \
   --observations "$FAMILY_NPZ" --out work/family
 ```
 
-The ordinary trio report still concerns B, C and D. The separate [path diagnostic](../../18_joint_families/extension/diagnostic.py) asks how B and D might be related given the parent–child links. It compares the trio, each adjacent quartet containing it and the complete path. Each view integrates the available calls once per marker. The two maps stay fixed across views, using eligibility across the complete path. The ordinary trio report selects positions using the trio alone with the same outside reference. Its marker counts can therefore differ. The path diagnostic uses all supplied chromosomes and performs no search for additional relatives.
+The ordinary trio report still concerns B, C and D. The separate [path diagnostic](https://github.com/dgoldman0/genetic-network-discovery/blob/b8868d5ee831ca3d0697f9ed5e9914a58b2b1f31/genetic_kinship/diagnostic.py) asks how B and D might be related given the parent–child links. It compares the trio, each adjacent quartet containing it and the complete path. Each view integrates the available calls once per marker. The two maps stay fixed across views, using eligibility across the complete path. The ordinary trio report selects positions using the trio alone with the same outside reference. Its marker counts can therefore differ. The path diagnostic uses all supplied chromosomes and performs no search for additional relatives.
 
 * `path_markers.tsv` records the two maps, the tie tolerance of 0.00001 and the descriptive margin of two natural log likelihood units.
 * `path_assessment.tsv` reports the leading and retained relationships for every window and marker set. The possibilities are full siblings, half siblings, grandparent and grandchild, or two parents of a common child. Each relationship takes the score of its best history. A view with no informative calls for a person reports insufficient data.
@@ -79,7 +100,7 @@ The path calculation hides parental direction, age and sex. Compare its alternat
 
 ## Check the command
 
-From `03_adaptive_kinship`, run the [synthetic checks](../../08_joint_pedigrees/test_markers.py) with the same network builder. They cover marker collisions, missing calls, reference exclusions, identity holds and the six-person command.
+From `03_adaptive_kinship`, run the [synthetic checks](../../08_joint_pedigrees/test_markers.py) with the same network builder. They compare the extracted trio and path calculations against the archived implementations and cover marker collisions, missing calls, reference exclusions, identity holds and the six-person command.
 
 ```sh
 OPENBLAS_NUM_THREADS=1 python3 -B ../08_joint_pedigrees/test_markers.py "$BUILDER"
@@ -119,6 +140,6 @@ Report the tie even when the search ranks B first. If dates or recorded parental
 
 ## Model
 
-For each autosome the [forward calculation](forward.cpp) sums over the two parental chromosome copies available at every informative transmission. At a genetic distance of d centimorgans the chance of switching copies is (1 − exp(−2d/100))/2. Transmissions reset between chromosomes. The [observation calculation](model.py) averages the eight possible choices of a sampled copy for each trio. These reduce to five possible partitions of the three sampled alleles by founder identity. For each partition it integrates a common allele frequency against the local beta posterior, allows a 0.5% symmetric error and marginalizes missing calls. Each marker enters once. A separate simulator transmits explicit chromosomes using Poisson crossover positions.
+For each autosome the [archived trio calculation](forward.cpp) sums over the two parental chromosome copies available at every informative transmission. At a genetic distance of d centimorgans the chance of switching copies is (1 − exp(−2d/100))/2. Transmissions reset between chromosomes. The [archived observation calculation](model.py) averages the eight possible choices of a sampled copy for each trio. These reduce to five possible partitions of the three sampled alleles by founder identity. For each partition it integrates a common allele frequency against the local beta posterior, allows a 0.5% symmetric error and marginalizes missing calls. Each marker enters once. A separate simulator transmits explicit chromosomes using Poisson crossover positions.
 
 A score is the natural log likelihood relative to unrelated founders under the same observation assumptions. The model treats founder alleles at distinct positions as conditionally independent. Residual linkage, population structure, ascertainment and repeated searches can exaggerate the preference. The score is useful for comparing hypotheses. It has no calibrated cutoff for claiming a relative. No model reports a resolved parental copy or automatically promotes an inferred relationship.

@@ -1,4 +1,4 @@
-"""Replay only the two adopted marker sets against the registered measurement tables."""
+"""Replay the extracted Genetic Kinship package against the registered measurements."""
 from argparse import ArgumentParser
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -7,8 +7,10 @@ import numpy as np
 
 import verify
 import score
-from diagnostic import fit_view
-from joint.markers import from_archive, select
+from genetic_kinship.diagnostic import fit_view
+from genetic_kinship.markers import select
+from genetic_kinship.pathmodel import engine
+from joint.markers import from_archive
 
 
 def check_default(args):
@@ -17,11 +19,13 @@ def check_default(args):
     verify.check(score.calibration.matches(score.inventory(args), verify.rows("inputs")), "Inputs")
     cases = score.cases()
     archive = score.rebuild(args, cases)
-    saved = score.previous.groups(verify.rows("chromosomes"), "trio", "mode", "n", "left")
+    keys = ("trio", "mode", "n", "left")
+    saved = score.previous.groups(verify.rows("chromosomes"), *keys)
+    assessments = score.previous.groups(verify.rows("assessment"), *keys)
     fits = histories = 0
     maximum = 0.
     with TemporaryDirectory() as tmp:
-        fn = score.model.pilot.engine(Path(tmp))
+        fn = engine(Path(tmp))
         for case in cases:
             ids = case["path"].split("-")
             data = from_archive(archive, ids)
@@ -36,7 +40,14 @@ def check_default(args):
                                  f"{case['trio']} {mode} {field}")
                 for n, left in enumerate(starts, 3):
                     key = case["trio"], legacy, str(n), str(left)
-                    _, details = fit_view(fn, data, idx, starts[0], n, left)
+                    summary, details = fit_view(fn, data, idx, starts[0], n, left)
+                    expected_fit, = assessments[key]
+                    kept = sorted(r["model"] for r in details if r["retained"])
+                    verify.check(summary["status"] == "review_only"
+                                 and summary["informative"] == int(expected_fit["informative"])
+                                 and summary["top"] == expected_fit["top_route"]
+                                 and summary["retained"] == expected_fit["routes"]
+                                 and ",".join(kept) == expected_fit["models"], f"Assessment {key}")
                     for row, expected in zip(details, saved[key], strict=True):
                         verify.check(row["model"] == expected["model"], "History")
                         delta = max(abs(float(row[c]) - float(expected[c])) for c in verify.CHROM)
@@ -44,7 +55,7 @@ def check_default(args):
                         maximum = max(maximum, delta)
                         histories += 1
                     fits += 1
-    verify.check(fits == 336, "Incomplete replay")
+    verify.check((len(cases), fits, histories) == (53, 336, 7506), "Incomplete replay")
     print(f"Matched both marker maps for {len(cases)} targets and {fits} fits "
           f"({histories} histories on 17 chromosomes, maximum absolute difference {maximum:g}).")
 

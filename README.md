@@ -7,6 +7,11 @@ Routine paleogenomic pipelines run kinship detection within single excavations a
 1. **Stage 1–2 (`AADR v66.p1` `2M` genotype screen, zero sequencing downloads):** Double-centered heterozygosity-normalized pairwise mismatch ($R_{\mathrm{dc}}$) and calibrated $Z$-scores ($Z_{\mathrm{all}}$, $Z_{\mathrm{tv}}$) across cross-site pairs, followed by a $0.75\,e_0$ two-state pseudo-haploid IBD1 hidden Markov model (all SNPs and transversions only) with derived-versus-reference allele-sharing symmetry checks.
 2. **Stage 3 (Targeted raw-BAM validation):** Full diploid `GLIMPSE2` imputation, phased `ancIBD v0.8`, `1000G EUR`-AF calibrated unphased GP-Cotterman IBD1/IBD2 calling, imputation-free two-BAM raw pileup checks, Mendelian trio phasing and family nesting, low-heterozygosity ROH window screens, male chromosome X read-mixture audits, and diploid Mendelian gene-dropping pedigree simulations on candidate pairs.
 
+The [joint pedigree command](03_adaptive_kinship/joint/README.md) uses the
+separately installable [Genetic Kinship package](https://github.com/dgoldman0/genetic-network-discovery/tree/b8868d5ee831ca3d0697f9ed5e9914a58b2b1f31/genetic_kinship)
+in the Discovery repository. The adaptive pair screen, public cohort
+preparation, empirical calibration and registered studies remain here.
+
 ## Interpreting a kinship search
 
 **The transversion-only segment scan can miss close relatives.** At [Mödling](08_joint_pedigrees/moedling/README.md#finding-the-middle-person), neither documented parent–child pair accumulated enough evidence in one continuous stretch to pass the scanner's threshold. The joint pedigree model recovered the three-generation structure using transversions across the genome. Pending [calibration](07_evidence_calibration/README.md), retain genome-wide leads that pass the quality, identity, duplicate and allele checks. Report the [subset with reproducible segments](03_adaptive_kinship/METHOD.md#reading-the-automatic-result) separately and give it priority for follow-up.

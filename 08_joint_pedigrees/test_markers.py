@@ -12,9 +12,13 @@ from study import BASE, read
 
 TOOL = BASE/"03_adaptive_kinship"
 BUILDER = BASE.parent/"genetic-network-discovery"
+if __name__ == "__main__" and len(sys.argv) > 1:
+    BUILDER = Path(sys.argv[1]).resolve()
+sys.path.insert(0, str(BUILDER))
 sys.path.insert(0, str(TOOL))
 from joint import markers, model
 from joint.inference import Observations, scores
+from genetic_kinship import diagnostic, model as current
 
 
 def example(n=3):
@@ -81,7 +85,6 @@ class Selection(unittest.TestCase):
 class Commands(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        sys.path.insert(0, str(BUILDER.resolve()))
         from genetic_network.pedigrees.families import families
         cls.models = tuple(families())
 
@@ -92,36 +95,38 @@ class Commands(unittest.TestCase):
 
     def test_all_trio_views_against_individually_selected_maps(self):
         fn = model.engine(self.tmp)
+        extracted = current.engine(self.tmp)
         data = example()
         data["calls"][[1, 4, 6], [1, 0, 2]] = 2
-        actual, _ = markers.trio_scores(fn, data, self.models)
+        actual, _ = markers.trio_scores(extracted, data, self.models)
         self.assertEqual(len(actual), 420)
         for name, indices in (("all", [0, 2, 4, 5, 6, 8, 10, 11]), ("tv", [1, 3, 4, 7, 9, 10])):
             obs = Observations(*(data[k][indices] for k in markers.FIELDS))
             expected = [r for r in scores(fn, obs, self.models) if r["markers"] == name]
             self.assertEqual([r for r in actual if r["markers"] == name], expected)
         data["tv"][:] = False
-        actual, _ = markers.trio_scores(fn, data, self.models)
+        actual, _ = markers.trio_scores(extracted, data, self.models)
         self.assertTrue(all(r["log_ratio"] == "NA" and r["sites"] == 0
                             for r in actual if r["markers"] == "tv"))
 
     def test_batched_lookup_preserves_marker_order_across_batches(self):
         self.addCleanup(setattr, sys, "path", sys.path.copy())
         sys.path.insert(0, str(BASE/"18_joint_families"/"extension"))
-        import diagnostic
+        import pathmodel as archived
         rng = np.random.default_rng(3107)
-        fn = diagnostic.model.pilot.engine(self.tmp)
+        fn = archived.pilot.engine(self.tmp)
+        extracted = diagnostic.model.engine(self.tmp)
         data = dict(chrom=np.repeat([4, 7], 36), cm=np.tile(np.arange(36)*.2, 2),
                     ones=rng.permutation(np.tile(np.arange(8, 44), 2)), zeros=np.full(72, 10))
         idx = np.arange(72)
         for n in range(3, 7):
             calls = rng.integers(0, 3, (72, n))
-            expected = diagnostic.model.kernel(n).fit(fn, data, calls, idx)
-            observed = diagnostic.likelihoods(fn, data, calls, idx)
+            expected = archived.kernel(n).fit(fn, data, calls, idx)
+            observed = diagnostic.likelihoods(extracted, data, calls, idx)
             np.testing.assert_allclose(observed, expected, rtol=0., atol=1e-10)
         data["calls"] = calls
         data["calls"][:, 5] = 2
-        result, rows = diagnostic.fit_view(fn, data, idx, 1, 6, 0)
+        result, rows = diagnostic.fit_view(extracted, data, idx, 1, 6, 0)
         self.assertEqual((result["status"], rows), ("insufficient_data", []))
 
     def test_family_command_and_evidence_guards(self):
@@ -173,6 +178,4 @@ class Commands(unittest.TestCase):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) > 1:
-        BUILDER = Path(sys.argv[1]).resolve()
     unittest.main(argv=[sys.argv[0]])

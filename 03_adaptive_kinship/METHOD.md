@@ -175,7 +175,7 @@ The [regional comparison](REGIONAL.md#reproduction-and-records) reuses those thr
 
 ## From two comparisons to a family
 
-The [joint pedigree calculation](joint/README.md) tests a proposed intermediary using single-allele observations from all three people. Supply the eligible observations before spacing. The command spaces all markers and transversions separately at 0.05 centimorgans and reports both fits, including ties. With a reviewed path of four to six people, the optional `--path` diagnostic shows how the alternatives change as additional relatives enter the fit. The pair scanner and its thresholds stay unchanged.
+The [joint pedigree command](joint/README.md) calls Genetic Kinship in the Discovery checkout. It tests a proposed intermediary using single-allele observations from all three people. Supply the eligible observations before spacing. The command spaces all markers and transversions separately at 0.05 centimorgans and reports both fits, including ties. With a reviewed path of four to six people, the optional `--path` diagnostic shows how the alternatives change as additional relatives enter the fit. The pair scanner and its thresholds stay unchanged.
 
 ## How a pair receives a score
 

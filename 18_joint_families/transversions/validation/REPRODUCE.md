@@ -58,22 +58,32 @@ These times exclude data acquisition, transfers and offline analysis.
 ## Check the current implementation
 
 The [regression check](check_default.py) uses the same inputs and fixed
-windows as the registered study. It compares the ordered coordinates,
-calls, marker types and reference counts from the current selector with
-the original `all` and `first` maps, then checks the chromosome scores
-for every history against the saved values within 0.000001 natural log
-units. It writes no study results.
+windows as the registered study. Set `BUILDER` to the Discovery checkout at
+`b8868d5ee831ca3d0697f9ed5e9914a58b2b1f31` containing
+[Genetic Kinship 0.1.0](https://github.com/dgoldman0/genetic-network-discovery/tree/b8868d5ee831ca3d0697f9ed5e9914a58b2b1f31/genetic_kinship).
+Only the numerical package is needed for this replay. The study prepares
+the observations and checks the input digests. The package selects the maps,
+compiles its own C++ recursion and calculates the scores.
+
+The script compares the ordered coordinates, calls, marker types and reference
+counts with the original `all` and `first` maps. It requires agreement
+on informative counts, leading relationships, retained alternatives and
+retained histories. Each chromosome score must match within 0.000001
+natural log units. The check writes no study results.
 
 ```sh
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 nice -n 15 python3 -B check_default.py \
+PYTHONPATH="$BUILDER" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 \
+  nice -n 15 python3 -B check_default.py \
   --archive "$ARCHIVE" --recovery "$RECOVERY"
 ```
 
 Both maps matched on all 53 targets. The 336 fits covered 7,506 history
 rows on 17 chromosomes with zero difference at the saved precision of
-ten decimal places. The single-process check took 73.80 seconds and
-453 MiB of peak resident memory on the study machine. Keeping the entire
-reference table in memory had taken 42.84 seconds and 2.1 GiB. Both
+ten decimal places. The leading and retained alternatives agreed throughout.
+The single-process replay from the extracted package took 73.81 seconds
+and 453 MiB of peak resident memory on the study machine. The same check
+before extraction took 73.80 seconds and 453 MiB. Keeping the entire
+reference table in memory had taken 42.84 seconds and 2.1 GiB. All three
 calculations gave the same scores.
 
 ## Check the published family
