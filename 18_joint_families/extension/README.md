@@ -134,6 +134,13 @@ while correct half-sibling classifications fell from 108 to 102 of 160.
 A smaller set of plausible answers can coexist with worse first choices
 for a particular relationship.
 
+A [subsequent marker calibration](../transversions/README.md) repeated
+these simulations while changing when the transversion filter ran.
+Applying it before the minimum spacing rule raised six-person balanced
+accuracy from 86.79% to 93.89%. Correct half-sibling classifications
+rose from 102 to 134 of 160. All results above use the original marker
+selection.
+
 ## What could be checked at Mödling?
 
 Of the pilot's 53 target pairs, [31 had an eligible six-person path](outputs/roster.tsv).

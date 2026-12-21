@@ -23,6 +23,13 @@ six-person fits left a single wrong answer. The published Mödling
 classifications allow us to check second degree but leave the distinction
 between these relationships open.
 
+A [marker calibration](transversions/README.md) on the same 1,024
+simulated families found that the order of two filters affected accuracy.
+Selecting transversions before spacing the positions kept about three
+times as many usable markers. With six observed people the correct
+relationship stood alone in 807 families, compared with 632 under the
+original order. Wrong single answers increased from six to nine.
+
 ## A grandmother, two sons and a granddaughter
 
 The [earlier three-person study](../08_joint_pedigrees/moedling/README.md)

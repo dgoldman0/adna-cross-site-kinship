@@ -1,0 +1,4 @@
+question	criterion	passed	n	test	base	metric	families	increased	decreased	change_pp	low_pp	high_pp
+similarity	interval_within_two_points	0	6	current	matched	balanced	1024	69.375	78.125	-1.325613	-2.960276	0.279821
+filter_order	gain_at_least_two_and_lower_positive	1	6	first	current	balanced	1024	97.0	26.0	7.101293	5.307112	8.922548
+filter_order	exclusion_rise_at_most_two	1	6	first	current	excluded	1024	8.0	5.0	0.292969	-0.292969	0.878906

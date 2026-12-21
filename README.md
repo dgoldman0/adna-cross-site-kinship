@@ -65,6 +65,8 @@ An [external test of the two rankings](11_collective_matching/validation/README.
 
 The [extension to six people](18_joint_families/extension/README.md) followed 350 initially ambiguous trios in 1,024 simulated families. With all markers, the correct relationship stood alone in 106 cases with four people, 192 with five and 228 with six. At six people, 118 comparisons remained ambiguous and four gave a single wrong answer. At Mödling, the 31 eligible comparisons came from two connected groups. The recorded degrees cannot distinguish half siblings from a grandparent and grandchild.
 
+In the [transversion calibration](18_joint_families/transversions/README.md), choosing transversions before applying the spacing rule preserved more than three times as many positions on average. Six-person balanced accuracy rose from 86.79% to 93.89% on the same simulated families. The experiment tested the joint family calculation. The Mödling segment scanner already selects transversions before spacing.
+
 ### Proposed regional studies
 
 | Study | Proposed investigations |
