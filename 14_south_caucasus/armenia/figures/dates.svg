@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="786" viewBox="0 0 1200 786" role="img" aria-labelledby="title detail">
+<title id="title">How the Noratus dates change three family comparisons</title>
+<desc id="detail">The relatives-based date for I18470 overlaps the Beniamin burial while the archaeological date agrees with the other man in Tomb 1. The Tomb 19 comparison has a gap in both records.</desc>
+<rect width="1200" height="786" fill="#ffffff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="32" y="43" fill="#172e45" text-anchor="start" font-size="30" font-weight="700">Which burials overlap in time?</text>
+<text x="32" y="76" fill="#496075" text-anchor="start" font-size="19" font-weight="400">Three genetic leads at Noratus compared using the archive and the original publications.</text>
+<text x="32" y="116" fill="#496075" text-anchor="start" font-size="16" font-weight="700">Burial dates in BCE</text>
+<text x="310.0" y="116" fill="#496075" text-anchor="middle" font-size="16" font-weight="400">1600</text>
+<text x="402.0" y="116" fill="#496075" text-anchor="middle" font-size="16" font-weight="400">1500</text>
+<text x="494.0" y="116" fill="#496075" text-anchor="middle" font-size="16" font-weight="400">1400</text>
+<text x="586.0" y="116" fill="#496075" text-anchor="middle" font-size="16" font-weight="400">1300</text>
+<text x="678.0" y="116" fill="#496075" text-anchor="middle" font-size="16" font-weight="400">1200</text>
+<text x="770.0" y="116" fill="#496075" text-anchor="middle" font-size="16" font-weight="400">1100</text>
+<text x="862.0" y="116" fill="#496075" text-anchor="middle" font-size="16" font-weight="400">1000</text>
+<text x="954.0" y="116" fill="#496075" text-anchor="middle" font-size="16" font-weight="400">900</text>
+<text x="1083" y="116" fill="#496075" text-anchor="middle" font-size="16" font-weight="700">Gap in years</text>
+<rect x="24" y="136" width="1152" height="37" rx="4" fill="#edf2f5"/>
+<text x="37" y="161" fill="#172e45" text-anchor="start" font-size="18" font-weight="700">Noratus Tomb 1 and Beniamin</text>
+<text x="1158" y="161" fill="#496075" text-anchor="end" font-size="16" font-weight="400">Archive relationship</text>
+<path d="M310.0 175v126" stroke="#d8e1e6"/>
+<path d="M402.0 175v126" stroke="#d8e1e6"/>
+<path d="M494.0 175v126" stroke="#d8e1e6"/>
+<path d="M586.0 175v126" stroke="#d8e1e6"/>
+<path d="M678.0 175v126" stroke="#d8e1e6"/>
+<path d="M770.0 175v126" stroke="#d8e1e6"/>
+<path d="M862.0 175v126" stroke="#d8e1e6"/>
+<path d="M954.0 175v126" stroke="#d8e1e6"/>
+<text x="37" y="212" fill="#496075" text-anchor="start" font-size="17" font-weight="400">Archive</text>
+<text x="173" y="199" fill="#166769" text-anchor="start" font-size="17" font-weight="700">I18470</text>
+<rect x="356.00" y="185" width="230.00" height="16" rx="3" fill="#166769"/>
+<text x="173" y="225" fill="#8f4832" text-anchor="start" font-size="17" font-weight="700">R11675</text>
+<rect x="409.36" y="211" width="153.64" height="16" rx="3" fill="#8f4832"/>
+<text x="1083" y="212" fill="#166769" text-anchor="middle" font-size="18" font-weight="700">Overlap</text>
+<text x="37" y="277" fill="#496075" text-anchor="start" font-size="17" font-weight="400">Published</text>
+<text x="173" y="264" fill="#166769" text-anchor="start" font-size="17" font-weight="700">I18470</text>
+<rect x="724.00" y="250" width="92.00" height="16" rx="3" fill="#166769"/>
+<text x="173" y="290" fill="#8f4832" text-anchor="start" font-size="17" font-weight="700">R11675</text>
+<rect x="410.74" y="276" width="153.64" height="16" rx="3" fill="#8f4832"/>
+<text x="1083" y="277" fill="#172e45" text-anchor="middle" font-size="18" font-weight="700">173.5</text>
+<rect x="24" y="319" width="1152" height="37" rx="4" fill="#edf2f5"/>
+<text x="37" y="344" fill="#172e45" text-anchor="start" font-size="18" font-weight="700">Noratus Tomb 19 and Beniamin</text>
+<text x="1158" y="344" fill="#496075" text-anchor="end" font-size="16" font-weight="400">Archive relationship</text>
+<path d="M310.0 358v126" stroke="#d8e1e6"/>
+<path d="M402.0 358v126" stroke="#d8e1e6"/>
+<path d="M494.0 358v126" stroke="#d8e1e6"/>
+<path d="M586.0 358v126" stroke="#d8e1e6"/>
+<path d="M678.0 358v126" stroke="#d8e1e6"/>
+<path d="M770.0 358v126" stroke="#d8e1e6"/>
+<path d="M862.0 358v126" stroke="#d8e1e6"/>
+<path d="M954.0 358v126" stroke="#d8e1e6"/>
+<text x="37" y="395" fill="#496075" text-anchor="start" font-size="17" font-weight="400">Archive</text>
+<text x="173" y="382" fill="#166769" text-anchor="start" font-size="17" font-weight="700">I18467</text>
+<rect x="448.00" y="368" width="184.00" height="16" rx="3" fill="#166769"/>
+<text x="173" y="408" fill="#8f4832" text-anchor="start" font-size="17" font-weight="700">R11536</text>
+<rect x="818.76" y="394" width="111.32" height="16" rx="3" fill="#8f4832"/>
+<text x="1083" y="395" fill="#172e45" text-anchor="middle" font-size="18" font-weight="700">203</text>
+<text x="37" y="460" fill="#496075" text-anchor="start" font-size="17" font-weight="400">Published</text>
+<text x="173" y="447" fill="#166769" text-anchor="start" font-size="17" font-weight="700">I18467</text>
+<rect x="475.60" y="433" width="156.40" height="16" rx="3" fill="#166769"/>
+<text x="173" y="473" fill="#8f4832" text-anchor="start" font-size="17" font-weight="700">R11536</text>
+<rect x="820.14" y="459" width="111.78" height="16" rx="3" fill="#8f4832"/>
+<text x="1083" y="460" fill="#172e45" text-anchor="middle" font-size="18" font-weight="700">204.5</text>
+<rect x="24" y="502" width="1152" height="37" rx="4" fill="#edf2f5"/>
+<text x="37" y="527" fill="#172e45" text-anchor="start" font-size="18" font-weight="700">Within Noratus Tomb 1</text>
+<text x="1158" y="527" fill="#496075" text-anchor="end" font-size="16" font-weight="400">Unlisted lead</text>
+<path d="M310.0 541v126" stroke="#d8e1e6"/>
+<path d="M402.0 541v126" stroke="#d8e1e6"/>
+<path d="M494.0 541v126" stroke="#d8e1e6"/>
+<path d="M586.0 541v126" stroke="#d8e1e6"/>
+<path d="M678.0 541v126" stroke="#d8e1e6"/>
+<path d="M770.0 541v126" stroke="#d8e1e6"/>
+<path d="M862.0 541v126" stroke="#d8e1e6"/>
+<path d="M954.0 541v126" stroke="#d8e1e6"/>
+<text x="37" y="578" fill="#496075" text-anchor="start" font-size="17" font-weight="400">Archive</text>
+<text x="173" y="565" fill="#166769" text-anchor="start" font-size="17" font-weight="700">I18470</text>
+<rect x="356.00" y="551" width="230.00" height="16" rx="3" fill="#166769"/>
+<text x="173" y="591" fill="#8f4832" text-anchor="start" font-size="17" font-weight="700">I18481</text>
+<rect x="724.00" y="577" width="92.00" height="16" rx="3" fill="#8f4832"/>
+<text x="1083" y="578" fill="#172e45" text-anchor="middle" font-size="18" font-weight="700">150</text>
+<text x="37" y="643" fill="#496075" text-anchor="start" font-size="17" font-weight="400">Published</text>
+<text x="173" y="630" fill="#166769" text-anchor="start" font-size="17" font-weight="700">I18470</text>
+<rect x="724.00" y="616" width="92.00" height="16" rx="3" fill="#166769"/>
+<text x="173" y="656" fill="#8f4832" text-anchor="start" font-size="17" font-weight="700">I18481</text>
+<rect x="724.00" y="642" width="92.00" height="16" rx="3" fill="#8f4832"/>
+<text x="1083" y="643" fill="#166769" text-anchor="middle" font-size="18" font-weight="700">Overlap</text>
+<path d="M32 693H1168" stroke="#bdcbd5"/>
+<text x="32" y="725" fill="#172e45" text-anchor="start" font-size="17" font-weight="400">The archive dates I18470 through relatives. That revision creates overlap with R11675 and a 150-year</text>
+<text x="32" y="750" fill="#172e45" text-anchor="start" font-size="17" font-weight="400">gap to I18481. Only the two Beniamin individuals in these comparisons have direct radiocarbon dates.</text>
+</g>
+</svg>

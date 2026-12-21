@@ -1,0 +1,13 @@
+person	pos	marker	ancestral	derived	allele	fragments	distinct	interior	state	replicated	repeat	dup
+R11536	13198571	FTD269	G	C	.	0	0	0	missing	0	0	1
+R11536	18926633	FTD268	G	C	G	1	1	1	ancestral	0	1	0
+R11536	21145449	FTD270	C	A	.	0	0	0	missing	0	1	0
+R11536	21269638	FTD267	A	T	A	1	1	0	ancestral	0	1	0
+R11668	13198571	FTD269	G	C	.	0	0	0	missing	0	0	1
+R11668	18926633	FTD268	G	C	.	0	0	0	missing	0	1	0
+R11668	21145449	FTD270	C	A	.	0	0	0	missing	0	1	0
+R11668	21269638	FTD267	A	T	.	0	0	0	missing	0	1	0
+R11675	13198571	FTD269	G	C	.	0	0	0	missing	0	0	1
+R11675	18926633	FTD268	G	C	C	1	1	1	derived	0	1	0
+R11675	21145449	FTD270	C	A	.	0	0	0	missing	0	1	0
+R11675	21269638	FTD267	A	T	.	0	0	0	missing	0	1	0

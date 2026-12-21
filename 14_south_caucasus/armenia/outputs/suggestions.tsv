@@ -1,0 +1,3 @@
+view	rank	a	b	c	ab	bc	measured	known	next	left	right	chrom	start_bp	end_bp	start_cm	end_cm
+measured	1	I18483.AG	I18276.AG	I19326.AG	measured	measured	2	2	compare_models	segments.tsv/I18276/I18483/all/10	segments.tsv/I18276/I19326/all/7	5	5141931	176499468	13.0	195.5
+recorded	1	I18483.AG	I18276.AG	I19326.AG	measured	measured	2	2	compare_models	segments.tsv/I18276/I18483/all/10	segments.tsv/I18276/I19326/all/7	5	5141931	176499468	13.0	195.5

@@ -101,7 +101,7 @@ def select(archive):
             "relative"
             if "relativ" in r[9].lower()
             else "direct"
-            if r[9].startswith("Direct:")
+            if r[9].partition(":")[0] == "Direct"
             else "context"
         )
         people[k] = dict(
@@ -139,11 +139,7 @@ def select(archive):
         require(early <= mean <= late and r[30] in ("F", "M") and r[3] not in ("", ".."), k)
         if k in old:
             require(
-                all(
-                    str(v) == old[k][key]
-                    for key, v in people[k].items()
-                    if key in old[k] and key != "basis"
-                ),
+                all(str(v) == old[k][key] for key, v in people[k].items() if key in old[k]),
                 k,
             )
         tally[group] += 1
@@ -495,6 +491,11 @@ def run(archive, folder, arc, ler, builder, out):
     rel = relationships(people, review, families)
     components(people, rel)
     plans = list(plan(people, rel, review))
+    overlaps = [r for r in plans if r["group"] == "between" and r["gap"] == 0]
+    require(
+        (len(overlaps), sum(r["direct_both"] for r in overlaps)) == (2148, 199),
+        "Date overlap denominators",
+    )
     for name in FITS:
         fit(people, plans, name)
     ena = read(folder / "ena.tsv")
