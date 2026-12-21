@@ -124,5 +124,6 @@ fit that conflicts with an archived parental direction.
 The [Mödling segment scanner](../../03_adaptive_kinship/pedigree_model.py)
 already filters transversions before spacing and has separate continuity
 and score requirements. Its [missed parent–child segments](../../08_joint_pedigrees/moedling/README.md#finding-the-middle-person)
-remain a distinct calibration problem. The earlier results, toolkit
-defaults and network rankings remain unchanged.
+remain a distinct calibration problem. The [joint pedigree command](../../03_adaptive_kinship/joint/README.md)
+now selects transversions before spacing and retains the all-marker fit.
+The earlier results and network rankings remain unchanged.

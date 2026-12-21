@@ -148,9 +148,10 @@ Of the pilot's 53 target pairs, [31 had an eligible six-person path](outputs/ros
 Nineteen allowed additions at both ends and twelve allowed additions at
 one end only. The 31 paths involved **33 people in two connected groups**,
 with 27 paths in the larger group. Several paths used the same people in
-different roles. The recorded relationships of ten full-sibling pairs and
-14 second-degree pairs permit a check of degree. The two second-degree
-explanations count together here.
+different roles. The registered labels comprise ten full-sibling pairs and
+14 second-degree pairs. The two second-degree explanations count together
+here. A later [comparison with the published pedigree](../transversions/validation/README.md#one-family-with-two-paths-of-descent)
+identified a more complex explanation for one of the sibling labels.
 
 | People observed | Recorded degree ranked first, all markers | Recorded degree ranked first, transversions | Recorded degree alone, transversions |
 |---:|---:|---:|---:|

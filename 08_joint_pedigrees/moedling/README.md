@@ -46,6 +46,13 @@ At eight generations the apparent gain disappeared with 10% of the positions, wh
 
 ## Reproduction
 
+This study uses the original spaced map and its transversion subset.
+The [archived trio command](../../03_adaptive_kinship/joint/legacy.py)
+preserves the exact bytes recorded under `joint/__main__.py` in the input
+ledger. Both measurement and verification resolve that entry to the
+archived file. For new calculations use the [current command](../../03_adaptive_kinship/joint/README.md)
+with unspaced observations.
+
 Use the completed [Vienna recovery inputs](../../06_kinship_benchmark/recovery/REPRODUCE.md), the public Pacific matrix and the [pinned network builder](outputs/inputs.tsv). Set `RECOVERY` to the original Vienna recovery directory containing `restricted`, `sources` and `coded`, `ARCHIVE` to the folder containing the public annotation and marker map, `PACIFIC` to the Pacific matrix file and `BUILDER` to Genetic Network Discovery at revision `9ee4489de5e950e2a5afd9d0a32fa46d65123c05`. No code-to-identity key or genotype observations are included in these results.
 
 From this directory run the saved audit with Python and NumPy. Adding the builder path regenerates all four rankings and the role constraints.

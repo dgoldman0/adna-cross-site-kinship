@@ -4,7 +4,7 @@ from collections import defaultdict
 from pathlib import Path
 import sys
 
-from control import HERE, REC, TRIO, A, C, PACK, require
+from control import HERE, REC, TRIO, A, C, PACK, require, study_input
 from study import BASE, digest, read, setup
 from run import summary
 
@@ -31,7 +31,8 @@ def verify(folder, builder):
         if name.startswith("genetic_network/") and builder:
             require(r["sha256"]==digest(builder/name),name)
         if name not in origin or name.startswith("02_pacific/"):
-            require(r["sha256"]==digest(BASE/name),name)
+            path = study_input(name)
+            require(r["sha256"]==digest(path) and int(r["size_bytes"])==path.stat().st_size,name)
     cases = get("selection")
     require(len(cases)==2 and cases[0]["ordered_people"]==" ".join(TRIO)
             and int(cases[0]["fewest_markers"])>int(cases[1]["fewest_markers"]),"Selection")

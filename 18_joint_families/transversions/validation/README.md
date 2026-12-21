@@ -34,10 +34,11 @@ six people. Each smaller view uses only the calls of those present.
 
 ## The 31 paths with six people
 
-Ten target pairs were recorded full siblings and 14 were second-degree
-relatives. The other seven pairs had a child in common under the
-background interpretation and no recorded close relationship to one
-another. We report these seven separately.
+The registered rule classified ten target pairs as full siblings and 14
+as second-degree relatives. The published pedigree complicates one of
+the ten sibling labels, as detailed below. The other seven pairs had a
+child in common under the background interpretation and no recorded
+close relationship to one another. We report these seven separately.
 
 | People observed | Recorded degree first, original transversions | Recorded degree first, revised transversions | Recorded degree first, all markers | Background agreement, original → revised |
 |---:|---:|---:|---:|---:|
@@ -90,8 +91,40 @@ of MGS323. The archive identifies MGS323 as the father of MGS289.
 The same history also makes MGS413 a parent of MGS478, reversing a
 second archive direction. The model had no access to those directions.
 The disagreement appeared when MGS478 entered as the fifth person and
-persisted at six. It leaves a conflict between the fit and the records.
-No new relationship is assigned.
+persisted at six.
+
+### One family with two paths of descent
+
+A subsequent review of [Wang et al., Extended Data Fig. 5a](https://pmc-oa-opendata.s3.amazonaws.com/PMC11864967.1/PMC11864967.1.pdf#page=16)
+identified a family structure outside the fitted set. In the authors'
+reconstruction, MGS413 had MGS289 with MGS323 and MGS478 with an inferred
+brother of MGS323. Under that reconstruction the two children were both
+maternal half siblings and paternal first cousins. The authors list the
+union as a possibility in [Supplementary Table 7, row 12](https://pmc-oa-opendata.s3.amazonaws.com/PMC11864967.1/41586_2024_8418_MOESM3_ESM.zip).
+The figure connects the grave numbers 490_A and 505_A in that table to
+the laboratory identifiers MGS413 and MGS323.
+
+The age evidence resolves one discrepancy. The figure identifies MGS478
+as a newborn and the son of MGS413. The [archive entry](../../outputs/source.tsv)
+places him as her father. The six-person fit agrees with the figure on
+this direction but places the young child MGS289 as a parent of the
+adult MGS323. Table S3B, row 65353, reports only one shared segment of
+8.29 centimorgans for MGS413 and MGS323. The 14 registered second-degree
+pairs on the longer paths shared totals of 1,416 to 2,066 centimorgans
+at the same eight-centimorgan threshold. The grandparent interpretation
+has little support from the pair's own DNA.
+
+The maternal relationship also warrants review. Table S1A reports
+different mitochondrial lineages for MGS413 (H13a1) and MGS289 (HV9+152),
+although the figure places them as mother and daughter. The proposed
+reconstruction remains provisional.
+
+The same six people supplied a second target, MGS478 and MGS289. Their
+full-sibling fit counted as a success under the registered archive and
+Table S4 rule. The reported **24 of 24** counts agreements with the
+registered labels. A single history can reproduce one label and conflict
+with another in the same family. We retain both targets in the original
+denominators. Neither observation establishes a new link.
 
 ## The 22 targets without a six-person path
 
@@ -123,5 +156,7 @@ The comparisons condition on the selected links and partly reuse the
 genetic evidence behind the source classifications. They support using
 the denser transversion fit as a check on ambiguous pedigrees. They do
 not establish a general accuracy rate or confirm the simulated gain for
-half siblings. The original results, toolkit behavior, public
-relationships and discovery rankings remain unchanged.
+half siblings. The [joint command](../../../03_adaptive_kinship/joint/README.md)
+now selects transversions before spacing alongside the all-marker
+calculation. The original tables, public relationships and discovery
+rankings remain unchanged.

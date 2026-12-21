@@ -24,6 +24,13 @@ def pair(a,b):
     return tuple(sorted((a,b)))
 
 
+def study_input(name):
+    """Study 8 recorded the original command under its then-current module name."""
+    if name == "03_adaptive_kinship/joint/__main__.py":
+        return BASE/"03_adaptive_kinship/joint/legacy.py"
+    return BASE/name
+
+
 def inventory(args):
     public = {r["input_id"]:r for r in read(REC/"outputs/inputs.tsv")}
     locked = {r["file"]:r["sha256"] for r in read(REC/"outputs/label_lock.tsv")}
@@ -45,9 +52,12 @@ def inventory(args):
             yield row
     for path in (REC/"sourcebook.py",BASE/"03_adaptive_kinship/pedigree.cpp",
                  BASE/"03_adaptive_kinship/pedigree_model.py",HERE.parent/"calibrate.py",
-                 HERE.parent/"diagnose.py",*sorted((BASE/"03_adaptive_kinship/joint").glob("*.py")),
+                 HERE.parent/"diagnose.py",*(BASE/"03_adaptive_kinship/joint"/name for name in
+                     ("__init__.py","__main__.py","inference.py","model.py","review.py")),
                  BASE/"03_adaptive_kinship/joint/forward.cpp"):
-        yield dict(input_id=str(path.relative_to(BASE)),public_source_accession="Study 8 at "+PARENT,
+        name = str(path.relative_to(BASE))
+        path = study_input(name)
+        yield dict(input_id=name,public_source_accession="Study 8 at "+PARENT,
                    size_bytes=path.stat().st_size,sha256=digest(path))
 
 

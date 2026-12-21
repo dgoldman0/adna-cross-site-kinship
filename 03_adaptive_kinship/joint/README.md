@@ -1,6 +1,6 @@
 # Comparing inheritance through a third person
 
-Use this module after the network builder has identified a trio. Run from the `03_adaptive_kinship` directory with Python, NumPy and a C++17 compiler. Genetic Network Discovery version 0.5 supplies the family definitions and release checks. The [worked study](../../08_joint_pedigrees/README.md) supplies a complete example using public ancient DNA.
+Use this module after the network builder has identified a trio. Run from the `03_adaptive_kinship` directory with Python, NumPy and a C++17 compiler. Genetic Network Discovery 0.6 supplies the family definitions and release checks. The [worked study](../../08_joint_pedigrees/README.md) supplies a complete example using public ancient DNA.
 
 ## Search before fitting
 
@@ -18,18 +18,33 @@ Use `--via I24517.AG` instead of `--between` to list missing endpoint comparison
 
 ## Score one prepared comparison
 
-The study supplying a trio checks identity, technical quality, allele coding and reference selection. Its [Pacific adapter](../../08_joint_pedigrees/observations.py) demonstrates family exclusion, marker spacing and missing calls. Store only temporary local observations in a NumPy archive loadable with `allow_pickle=False`. Supply these arrays in genomic order.
+Supply observations **before marker spacing**. The [selector](markers.py) makes two passes over the same eligible positions. The first keeps all marker types. The second considers only transversions. Each pass accepts the first position on each chromosome and subsequent positions at least 0.05 centimorgans from the last accepted position. A transition at 10.00 can therefore contribute to the first fit while a transversion at 10.02 contributes to the second. The maps overlap and the fits share evidence. Never add their scores.
+
+The study supplying the observations checks identity, technical quality, allele coding, duplicate positions and reference selection. Keep the arrays in genomic order in a temporary NumPy archive loadable with `allow_pickle=False`.
 
 | Name | Meaning |
 |---|---|
 | `release` | Scalar string with the canonical digest in the builder summary |
-| `people`, `assays` | Three strings each, exactly matching the panel records in A, B, C order |
-| `chrom`, `cm` | Autosomes 1 through 22 and genetic position in centimorgans, increasing within each chromosome |
+| `people`, `assays` | Ordered strings matching the panel records in trio order, or in complete path order with `--path` |
+| `marker_stage` | Scalar string `unspaced` for a new file |
+| `bp` | Optional positive integer positions, strictly increasing within chromosome |
+| `chrom`, `cm` | Integer autosomes 1 through 22 and genetic positions in centimorgans, nondecreasing within chromosome |
 | `ones`, `zeros` | Integer counts of the two alleles in a reference excluding all tested families, at least two of each and 14 combined |
-| `calls` | One row per marker with three single-allele calls, coded 0, 1 or 2 for missing. Require two or more observed people at each site |
+| `calls` | One row per marker and one column per person. Use integer allele codes 0 and 1, with 2 for a missing call |
 | `tv` | Boolean transversion mask of the same length as the map |
 
-For a prepared object `obs` of type `Observations`, write the array file with `np.savez(path, release=panel.digest, people=ids, assays=[panel.people[x]["assay"] for x in ids], **vars(obs))`. Use consistent reference counts, orientation and map coordinates. The current reader handles single observed alleles. Diploid dosages and phased calls need their own observation model.
+The selector requires at least two observed people and the stated reference counts before spacing. For a decoded [Study 8 archive](../../08_joint_pedigrees/observations.py), use the following adapter with the panel, the ordered identifiers and the output file path. It removes the representative of each tested family once and preserves nearby sites. The archive adapter requires coverage on all 22 autosomes. For studies that reserve chromosomes to select the relatives, supply only the evaluation chromosomes in the scoring file.
+
+```python
+import numpy as np
+from joint.markers import from_archive
+
+data = from_archive(archive, ids)
+np.savez(path, marker_stage="unspaced", release=panel.digest, people=ids,
+         assays=[panel.people[x]["assay"] for x in ids], **data)
+```
+
+Use single-allele observations throughout. Diploid dosages and phased calls need their own observation model. Set `TRIO_NPZ` to the resulting file for these three people.
 
 ```sh
 python3 -B -m joint "$PANEL" --builder "$BUILDER" --evidence "$EVIDENCE" \
@@ -37,6 +52,40 @@ python3 -B -m joint "$PANEL" --builder "$BUILDER" --evidence "$EVIDENCE" \
 ```
 
 The command hides the outer network link, checks the identities and reports the two arms, possible histories, marker counts and fit of each model. In `assessment.tsv`, compare the unrestricted winners with those possible under the recorded roles and birth ranges. A marker disagreement remains visible even if only one history fits the roles. The direct and joint views explicitly use outer observations. The masked view assigns each site to one arm only. A score tie describes histories the observations fail to separate. All results require review.
+
+The summary records the input digest, spacing, counts and SHA-256 digests of the selected zero-based row indices in little-endian signed 64-bit format. Of the `tv_sites` positions selected in the second pass, `tv_shared` also occur among the `tv_in_all` transversions on the first map. With no usable transversions the command preserves the all-marker scores and reports missing transversion scores.
+
+**Earlier files.** The original `Archive.observe` applied spacing before export. Rebuild those inputs from the decoded calls to recover discarded sites. Files without `marker_stage` produce a warning and an `unspecified` input stage. The command can select only among supplied rows. For exact replay of a previously spaced trio, use the same arguments with `python3 -B -m joint.legacy`. The [registered studies](../../18_joint_families/transversions/validation/README.md) retain their original measurements.
+
+For new Python analyses use `joint.markers.trio_scores` on unspaced data. The earlier `joint.inference.scores` reproduces the transversion subset of a single map.
+
+## Add relatives along a parent–child path
+
+For a reviewed path of four to six distinct people, add `--path` with the complete ordered list. The target trio must appear consecutively in that order. Each adjacent pair needs a `parent_child` record in the panel's evidence file. An identity hold between any two people blocks the calculation. For a five-person example, set the variables below to identifiers in your panel and supply a file with five columns of calls in the same order.
+
+```sh
+OPENBLAS_NUM_THREADS=1 python3 -B -m joint "$PANEL" --builder "$BUILDER" \
+  --evidence "$EVIDENCE" --trio "$B" "$C" "$D" --path "$A" "$B" "$C" "$D" "$E" \
+  --observations "$FAMILY_NPZ" --out work/family
+```
+
+The ordinary trio report still concerns B, C and D. The separate [path diagnostic](../../18_joint_families/extension/diagnostic.py) asks how B and D might be related given the parent–child links. It compares the trio, each adjacent quartet containing it and the complete path. Each view integrates the available calls once per marker. The two maps stay fixed across views, using eligibility across the complete path. The ordinary trio report selects positions using the trio alone with the same outside reference. Its marker counts can therefore differ. The path diagnostic uses all supplied chromosomes and performs no search for additional relatives.
+
+* `path_markers.tsv` records the two maps, the tie tolerance of 0.00001 and the descriptive margin of two natural log likelihood units.
+* `path_assessment.tsv` reports the leading and retained relationships for every window and marker set. The possibilities are full siblings, half siblings, grandparent and grandchild, or two parents of a common child. Each relationship takes the score of its best history. A view with no informative calls for a person reports insufficient data.
+* `path_histories.tsv` gives each [history](../../18_joint_families/extension/REPRODUCE.md#selection-measurement-and-controls), its score, loss from the best fit and contributions by chromosome. The `left` column is the zero-based start of a window of `n` people. Within that window, `0>1` means the first person is a parent of the second. Indices at or above `n` denote unsampled parents. Chromosomes without informative sites have value `NA`.
+
+The path calculation hides parental direction, age and sex. Compare its alternatives with the records before interpreting them. Its [simple family histories](../../18_joint_families/extension/outputs/histories.tsv) omit additional relationships between founders. The [Mödling family](../../18_joint_families/transversions/validation/README.md#one-family-with-two-paths-of-descent) illustrates the resulting risk. The calendar review below applies only to the ordinary trio. Neither calculation changes the network.
+
+## Check the command
+
+From `03_adaptive_kinship`, run the [synthetic checks](../../08_joint_pedigrees/test_markers.py) with the same network builder. They cover marker collisions, missing calls, reference exclusions, identity holds and the six-person command.
+
+```sh
+OPENBLAS_NUM_THREADS=1 python3 -B ../08_joint_pedigrees/test_markers.py "$BUILDER"
+```
+
+The path calculation evaluates at most 24 distinct pairs of reference counts at a time, then returns each marker to genomic order before modelling recombination. The [public data replay](../../18_joint_families/transversions/validation/REPRODUCE.md#check-the-current-implementation) checks the resulting maps and likelihoods against the registered measurements.
 
 ## Review a revised chronology
 

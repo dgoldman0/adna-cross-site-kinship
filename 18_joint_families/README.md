@@ -31,8 +31,17 @@ relationship stood alone in 807 families, compared with 632 under the
 original order. Wrong single answers increased from six to nine.
 In the [recorded-family comparison](transversions/validation/README.md),
 the revised order improved agreement most at three and four people.
-At six it preserved all 24 positive degrees and introduced one
-disagreement among seven background comparisons.
+At six it preserved all 24 positive labels and introduced one
+disagreement among seven background comparisons. The [published family](transversions/validation/README.md#one-family-with-two-paths-of-descent)
+behind that disagreement also accounts for one of the 24 labels. The
+authors proposed two children with the same mother and fathers who
+were brothers. Our model cannot represent both relationships at once.
+
+The [joint pedigree command](../03_adaptive_kinship/joint/README.md)
+adopts the revised order for new observations and reports the all-marker
+fit alongside it. Use `--path` to compare the original trio with larger
+groups on a supplied chain of parent–child links. The scores describe
+alternatives within the simple model and require independent review.
 
 ## A grandmother, two sons and a granddaughter
 

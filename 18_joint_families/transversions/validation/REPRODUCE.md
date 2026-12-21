@@ -55,6 +55,43 @@ The eight-worker run took 11.8 seconds. The four-worker repeat took
 16.9 seconds and reproduced all seven measurement tables byte for byte.
 These times exclude data acquisition, transfers and offline analysis.
 
+## Check the current implementation
+
+The [regression check](check_default.py) uses the same inputs and fixed
+windows as the registered study. It compares the ordered coordinates,
+calls, marker types and reference counts from the current selector with
+the original `all` and `first` maps, then checks the chromosome scores
+for every history against the saved values within 0.000001 natural log
+units. It writes no study results.
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 nice -n 15 python3 -B check_default.py \
+  --archive "$ARCHIVE" --recovery "$RECOVERY"
+```
+
+Both maps matched on all 53 targets. The 336 fits covered 7,506 history
+rows on 17 chromosomes with zero difference at the saved precision of
+ten decimal places. The single-process check took 73.80 seconds and
+453 MiB of peak resident memory on the study machine. Keeping the entire
+reference table in memory had taken 42.84 seconds and 2.1 GiB. Both
+calculations gave the same scores.
+
+## Check the published family
+
+The [source review](README.md#one-family-with-two-paths-of-descent)
+uses page 16 of [the paper](https://pmc-oa-opendata.s3.amazonaws.com/PMC11864967.1/PMC11864967.1.pdf#page=16)
+(8,840,482 bytes, SHA-256
+`caee452abc12e2cdf90b06541ac23fd224ff16b26f428cabdcc72a9dc7e8b8f1`).
+Use the age legend and the two parental unions in branch 2_1. In the
+supplementary ZIP already listed in [the input ledger](outputs/inputs.tsv),
+read Table S1A rows 467 and 591, Table S7 row 12 and Table S3B row 65353
+for MGS323 and MGS413. In Table S3B, take `sum_IBD.8` for the outer
+two IDs in each `trio` where
+`maximum=6` and `target=second` in [the roster](outputs/roster.tsv).
+Match either order after removing the assay suffix. Compare their range
+with the MGS323 and MGS413 entry. This review leaves the original scoring
+labels intact.
+
 ## Read the tables
 
 The [worker](score.py) reconstructs the original source records from the
