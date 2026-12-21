@@ -63,6 +63,8 @@ An [external test of the two rankings](11_collective_matching/validation/README.
 
 - [Study 18. What does a fourth relative add?](18_joint_families/README.md) tested 41 documented relative pairs and 12 background comparisons at Mödling. On transversions the trio recovered 36 of the 41 recorded degrees and the quartet recovered all 41. On all markers the trio recovered 41 and the quartet 40. Across 768 simulated families, balanced accuracy rose by 2.07 percentage points, below the registered five-point minimum. With three exact birth years supplied, the trio and quartet had the same median error for the missing year. The four-person model remains a research diagnostic.
 
+The [extension to six people](18_joint_families/extension/README.md) followed 350 initially ambiguous trios in 1,024 simulated families. With all markers, the correct relationship stood alone in 106 cases with four people, 192 with five and 228 with six. At six people, 118 comparisons remained ambiguous and four gave a single wrong answer. At Mödling, the 31 eligible comparisons came from two connected groups. The recorded degrees cannot distinguish half siblings from a grandparent and grandchild.
+
 ### Proposed regional studies
 
 | Study | Proposed investigations |

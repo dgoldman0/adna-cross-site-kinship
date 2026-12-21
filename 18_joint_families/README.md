@@ -15,6 +15,14 @@ and ranking rules remain unchanged.
 [Source comparisons](outputs/source.tsv) · [Individual results](outputs/assessment.tsv) ·
 [Decision tests](outputs/decisions.tsv) · [Reproduction](REPRODUCE.md)
 
+A [separate test with up to six people](extension/README.md) followed
+350 simulated trios in which both half siblings and grandparent–grandchild
+fit the all-marker evidence. The correct relationship stood alone in
+106 cases with four people, 192 with five and 228 with six. Four of the
+six-person fits left a single wrong answer. The published Mödling
+classifications allow us to check second degree but leave the distinction
+between these relationships open.
+
 ## A grandmother, two sons and a granddaughter
 
 The [earlier three-person study](../08_joint_pedigrees/moedling/README.md)

@@ -1,0 +1,7 @@
+test	n	mode	resolution_change_pp	exclusion_change_pp	sufficient	safe	passed
+size	6	all	65.142857	1.142857	1	1	1
+size	6	tv	38.351823	0.792393	1	1	1
+order	4	all	4.571429	0.0	1	1	1
+order	4	tv	5.071315	0.0	1	1	1
+order	5	all	0.857143	0.285714	0	1	0
+order	5	tv	1.10935	-0.158479	0	1	0
