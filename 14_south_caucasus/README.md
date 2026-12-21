@@ -10,4 +10,6 @@ The [original network](lake_sevan/outputs/panel.jsonl) and its [family records](
 
 The [wider study](armenia/README.md) adds 69 people at 16 sites. Among 3,588 comparisons with the original 52 people, two pairs passed the genome-wide screen. Both connect Beniamin and Noratus, about 118 km apart. The archive lists both relationships. The [dating comparison](armenia/figures/dates.svg) shows why neither can yet enter the network as an active link.
 
+In the [follow-up on both families](armenia/chronology/README.md), genetic comparisons without dates consistently favored a second-degree relationship for the pair involving Tomb 19. The [maximum time between relatives’ deaths](armenia/chronology/figures/separation.svg) shows how difficult it is to reconcile that finding with the dates. The pair involving Tomb 1 could be second- or third-degree relatives.
+
 The [combined network](armenia/outputs/panel.jsonl) and [family records](armenia/outputs/evidence.jsonl) preserve all original profiles and links and add five relationships within Bagheri-Tchala and Brardzryal. The two panels overlap by 52 people. Use the combined panel alone for the wider sample.

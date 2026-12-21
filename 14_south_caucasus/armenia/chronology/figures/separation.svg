@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="615" viewBox="0 0 1150 615" role="img" aria-labelledby="title description">
+<title id="title">How far apart could second-degree relatives die?</title>
+<desc id="description">With parental ages of 12 to 60 years and lifespans up to 100, only a full aunt or uncle relationship can fit either published gap. The Tomb 19 gap is 3.5 years short of the maximum.</desc>
+<rect width="1150" height="615" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="30" y="44" font-size="30" fill="#162c44" font-weight="700" text-anchor="start">How far apart could second-degree relatives die?</text>
+<text x="30" y="80" font-size="18" fill="#455e70" font-weight="400" text-anchor="start">Assume parents aged 12–60 at childbirth and lifespans up to 100 years. All bars use the same time scale.</text>
+<text x="30" y="129" font-size="17" fill="#455e70" font-weight="700" text-anchor="start">Separation in years</text>
+<path d="M324.0 142V469" stroke="#d8e2e6"/>
+<text x="324.0" y="129" font-size="16" fill="#455e70" font-weight="400" text-anchor="middle">0</text>
+<path d="M403.5 142V469" stroke="#d8e2e6"/>
+<text x="403.5" y="129" font-size="16" fill="#455e70" font-weight="400" text-anchor="middle">25</text>
+<path d="M483.0 142V469" stroke="#d8e2e6"/>
+<text x="483.0" y="129" font-size="16" fill="#455e70" font-weight="400" text-anchor="middle">50</text>
+<path d="M562.5 142V469" stroke="#d8e2e6"/>
+<text x="562.5" y="129" font-size="16" fill="#455e70" font-weight="400" text-anchor="middle">75</text>
+<path d="M642.0 142V469" stroke="#d8e2e6"/>
+<text x="642.0" y="129" font-size="16" fill="#455e70" font-weight="400" text-anchor="middle">100</text>
+<path d="M721.5 142V469" stroke="#d8e2e6"/>
+<text x="721.5" y="129" font-size="16" fill="#455e70" font-weight="400" text-anchor="middle">125</text>
+<path d="M801.0 142V469" stroke="#d8e2e6"/>
+<text x="801.0" y="129" font-size="16" fill="#455e70" font-weight="400" text-anchor="middle">150</text>
+<path d="M880.5 142V469" stroke="#d8e2e6"/>
+<text x="880.5" y="129" font-size="16" fill="#455e70" font-weight="400" text-anchor="middle">175</text>
+<path d="M960.0 142V469" stroke="#d8e2e6"/>
+<text x="960.0" y="129" font-size="16" fill="#455e70" font-weight="400" text-anchor="middle">200</text>
+<path d="M1039.5 142V469" stroke="#d8e2e6"/>
+<text x="1039.5" y="129" font-size="16" fill="#455e70" font-weight="400" text-anchor="middle">225</text>
+<text x="30" y="170" font-size="18" fill="#166c70" font-weight="700" text-anchor="start">Most years possible</text>
+<text x="30" y="212" font-size="17" fill="#162c44" font-weight="400" text-anchor="start">Half-siblings</text>
+<rect x="324" y="195" width="470.64" height="22" fill="#166c70" rx="3"/>
+<text x="805.6400000000001" y="212" font-size="18" fill="#166c70" font-weight="700" text-anchor="start">148</text>
+<text x="30" y="259" font-size="17" fill="#162c44" font-weight="400" text-anchor="start">Grandparent and grandchild</text>
+<rect x="324" y="242" width="508.80" height="22" fill="#166c70" rx="3"/>
+<text x="843.8" y="259" font-size="18" fill="#166c70" font-weight="700" text-anchor="start">160</text>
+<text x="30" y="306" font-size="17" fill="#162c44" font-weight="400" text-anchor="start">Aunt or uncle with nephew¹</text>
+<rect x="324" y="289" width="661.44" height="22" fill="#166c70" rx="3"/>
+<text x="996.44" y="306" font-size="18" fill="#166c70" font-weight="700" text-anchor="start">208</text>
+<text x="30" y="360" font-size="18" fill="#99472c" font-weight="700" text-anchor="start">Fewest years required</text>
+<text x="30" y="403" font-size="17" fill="#162c44" font-weight="400" text-anchor="start">Beniamin to Noratus Tomb 1</text>
+<rect x="324" y="386" width="551.73" height="22" fill="#99472c" rx="3"/>
+<text x="886.73" y="403" font-size="18" fill="#99472c" font-weight="700" text-anchor="start">173.5</text>
+<text x="30" y="450" font-size="17" fill="#162c44" font-weight="400" text-anchor="start">Noratus Tomb 19 to Beniamin</text>
+<rect x="324" y="433" width="650.31" height="22" fill="#99472c" rx="3"/>
+<text x="985.3100000000001" y="450" font-size="18" fill="#99472c" font-weight="700" text-anchor="start">204.5</text>
+<path d="M30 486H1120" stroke="#c5d2db"/>
+<text x="30" y="519" font-size="17" fill="#162c44" font-weight="400" text-anchor="start">The original burial ranges leave at least 204.5 years between I18467 and R11536. A separation that large</text>
+<text x="30" y="545" font-size="17" fill="#162c44" font-weight="400" text-anchor="start">requires an aunt who died by age 3½ and a nephew who lived to at least 96½ under these assumptions.</text>
+<text x="30" y="590" font-size="16" fill="#455e70" font-weight="400" text-anchor="start">¹ The aunt or uncle and the nephew’s parent can be full siblings born up to 48 years apart.</text>
+</g>
+</svg>

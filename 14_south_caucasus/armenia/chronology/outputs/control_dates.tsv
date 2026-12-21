@@ -1,0 +1,73 @@
+a	b	scenario	source	reported	compatible	models
+I14065	I14617	adult	publication	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I14065	I14619	adult	publication	1.0d brothers	1	full1_1
+I14617	I14619	adult	publication	1.0d son-father	1	reverse1
+I14618	I14621	adult	publication	1.0d son-mother	1	reverse1
+I15731	I18166	adult	publication	1.0d son-mother	1	reverse1
+I15733	I15749	adult	publication	2.5d	1	line2,full1_2,full2_1,half1_1,line3,full1_3,full2_2,half1_2,half2_1
+I16536	I16546	adult	publication	1.0d son-father	1	reverse1
+I18276	I18483	adult	publication	1.0d son-mother	1	reverse1
+I18276	I19326	adult	publication	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I18467	I19323	adult	publication	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I18470	I19321	adult	publication	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I19329	I20440	adult	publication	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I14065	I14617	adult	archive	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I14065	I14619	adult	archive	1.0d brothers	1	full1_1
+I14617	I14619	adult	archive	1.0d son-father	1	reverse1
+I14618	I14621	adult	archive	1.0d son-mother	1	reverse1
+I15731	I18166	adult	archive	1.0d son-mother	1	reverse1
+I15733	I15749	adult	archive	2.5d	1	line2,full1_2,full2_1,half1_1,line3,full1_3,full2_2,half1_2,half2_1
+I16536	I16546	adult	archive	1.0d son-father	1	reverse1
+I18276	I18483	adult	archive	1.0d son-mother	1	reverse1
+I18276	I19326	adult	archive	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I18467	I19323	adult	archive	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I18470	I19321	adult	archive	2.5d	1	line3,full1_3
+I19329	I20440	adult	archive	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I14065	I14617	broad	publication	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I14065	I14619	broad	publication	1.0d brothers	1	full1_1
+I14617	I14619	broad	publication	1.0d son-father	1	reverse1
+I14618	I14621	broad	publication	1.0d son-mother	1	reverse1
+I15731	I18166	broad	publication	1.0d son-mother	1	reverse1
+I15733	I15749	broad	publication	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I16536	I16546	broad	publication	1.0d son-father	1	reverse1
+I18276	I18483	broad	publication	1.0d son-mother	1	reverse1
+I18276	I19326	broad	publication	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I18467	I19323	broad	publication	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I18470	I19321	broad	publication	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I19329	I20440	broad	publication	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I14065	I14617	broad	archive	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I14065	I14619	broad	archive	1.0d brothers	1	full1_1
+I14617	I14619	broad	archive	1.0d son-father	1	reverse1
+I14618	I14621	broad	archive	1.0d son-mother	1	reverse1
+I15731	I18166	broad	archive	1.0d son-mother	1	reverse1
+I15733	I15749	broad	archive	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I16536	I16546	broad	archive	1.0d son-father	1	reverse1
+I18276	I18483	broad	archive	1.0d son-mother	1	reverse1
+I18276	I19326	broad	archive	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I18467	I19323	broad	archive	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I18470	I19321	broad	archive	2.5d	1	line2,full1_2,line3,full1_3,full2_2,half1_2
+I19329	I20440	broad	archive	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I14065	I14617	extreme	publication	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I14065	I14619	extreme	publication	1.0d brothers	1	full1_1
+I14617	I14619	extreme	publication	1.0d son-father	1	reverse1
+I14618	I14621	extreme	publication	1.0d son-mother	1	reverse1
+I15731	I18166	extreme	publication	1.0d son-mother	1	reverse1
+I15733	I15749	extreme	publication	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I16536	I16546	extreme	publication	1.0d son-father	1	reverse1
+I18276	I18483	extreme	publication	1.0d son-mother	1	reverse1
+I18276	I19326	extreme	publication	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I18467	I19323	extreme	publication	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I18470	I19321	extreme	publication	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I19329	I20440	extreme	publication	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I14065	I14617	extreme	archive	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I14065	I14619	extreme	archive	1.0d brothers	1	full1_1
+I14617	I14619	extreme	archive	1.0d son-father	1	reverse1
+I14618	I14621	extreme	archive	1.0d son-mother	1	reverse1
+I15731	I18166	extreme	archive	1.0d son-mother	1	reverse1
+I15733	I15749	extreme	archive	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I16536	I16546	extreme	archive	1.0d son-father	1	reverse1
+I18276	I18483	extreme	archive	1.0d son-mother	1	reverse1
+I18276	I19326	extreme	archive	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I18467	I19323	extreme	archive	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1
+I18470	I19321	extreme	archive	2.5d	1	line2,full1_2,full2_1,half1_1,line3,full1_3,full2_2,half1_2,half2_1
+I19329	I20440	extreme	archive	2.5d	1	line2,reverse2,full1_2,full2_1,half1_1,line3,reverse3,full1_3,full2_2,full3_1,half1_2,half2_1

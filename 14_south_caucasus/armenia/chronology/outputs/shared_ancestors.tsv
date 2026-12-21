@@ -1,0 +1,15 @@
+a	b	markers	model	score	change_vs_best_simple
+I18467	R11536	all	loop_unrelated	0.0	-321.712789
+I18467	R11536	all	loop_grandchild	323.037896	1.325107
+I18467	R11536	all	loop_half_sibling	324.9825327	3.2697437
+I18467	R11536	all	loop_parent_sibling	321.7138294	0.0010404
+I18467	R11536	all	loop_shared_ancestor	318.6703632	-3.0424258
+I18467	R11536	all	loop_great_uncle	317.6558359	-4.0569531
+I18467	R11536	all	loop_cousin	304.5708934	-17.1418956
+I18467	R11536	tv	loop_unrelated	0.0	-171.0655027
+I18467	R11536	tv	loop_grandchild	172.0785539	1.0130512
+I18467	R11536	tv	loop_half_sibling	171.9998176	0.9343149
+I18467	R11536	tv	loop_parent_sibling	170.9411725	-0.1243302
+I18467	R11536	tv	loop_shared_ancestor	171.2293608	0.1638581
+I18467	R11536	tv	loop_great_uncle	171.2385695	0.1730668
+I18467	R11536	tv	loop_cousin	159.8908037	-11.174699

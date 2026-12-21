@@ -1,0 +1,118 @@
+person	version	row	assay	sex	locality	code	method	date	roh20	family	assessment
+I18467	54	367	I18467	F	Noratus	P5778 Noratus; Tomb 19; LM culture; LBA-2	Context: Archaeological - Period	1420-1250 BCE	..	Armenia, Noratus Family B (2 members) (I18467-I19323 have a 2d or 3d relationship)	..
+I18467	62	9269	I18467.AG	F	Noratus (Gegharkunik Province, Gavar District)	P5778 (Burial 19(27);Tomb 19; LM culture; LBA-2)	Context: Archaeological	1420-1250 BCE	148.277686	no_column	..
+I18467	66	9667	I18467.AG	F	Noratus (Gegharkunik Province, Gavar Municipality)	bur 19(27) (P5778)	Context: Archaeological	1450-1250 BCE	148.574683	2.0d:I18467:R11536,2.5d:I18467:I19323,2.5d:I18467:R11655	Pass
+I18468	54	368	I18468	M	Noratus	P5779 Noratus; Tomb 1; LM culture, EIA-1	Context: Archaeological - Period	1150-1050 BCE	..	n/a (no relatives detected)	..
+I18468	62	9270	I18468.AG	M	Noratus (Gegharkunik Province, Gavar District)	P5779 (Burial 1/3;Tomb 1; LM culture, EIA-1 )	Context: Archaeological	1150-1050 BCE	0	no_column	..
+I18468	66	9668	I18468.AG	M	Noratus (Gegharkunik Province, Gavar Municipality)	bur 1/3 (P5779)	Context: Archaeological	1150-1050 BCE	0	..	Pass
+I18469	54	369	I18469	M	Noratus	P5780 Noratus; Tomb 10; EIA-2	Context: Archaeological - Period	1050-780 BCE	..	n/a (no relatives detected)	..
+I18469	62	9271	I18469.AG	M	Noratus (Gegharkunik Province, Gavar District)	P5780 (Burial 10;Tomb 10; EIA-2  )	Context: Archaeological	1050-780 BCE	0	no_column	..
+I18469	66	9669	I18469.AG	M	Noratus (Gegharkunik Province, Gavar Municipality)	bur 10 (P5780)	Context: Archaeological	1050-750 BCE	0	..	Pass
+I18470	54	370	I18470	M	Noratus	P5781 Noratus; Tomb 1; LM culture, EIA-1	Context: Archaeological - Period	1150-1050 BCE	..	Armenia, Noratus Family A (2 members) (I18470-I19321 have a 2d or 3d degree relationship)	..
+I18470	62	9272	I18470.AG	M	Noratus (Gegharkunik Province, Gavar District)	P5781 (Burial 1/3;Tomb 1; LM culture, EIA-1)	Context: Archaeological	1150-1050 BCE	0	no_column	..
+I18470	66	9670	I18470.AG	M	Noratus (Gegharkunik Province, Gavar Municipality)	bur 1/3 (P5781)	Method: Tethering to radiocarbon dated close genetic relatives drives down standard error of a non-radiocarbon date	1550-1300 BCE	0	2.5d:I18470:R11675,2.5d:I18470:I19321	Pass
+I18472	54	371	I18472	F	Noratus	P5783; Noratus; Tomb 21; LM culture; LBA-2	Context: Archaeological - Period	1420-1250 BCE	..	n/a (no relatives detected)	..
+I18472	62	9273	I18472.AG	F	Noratus (Gegharkunik Province, Gavar District)	P5783 (Burial 21/8;Tomb 21; LM culture; LBA-2)	Context: Archaeological	1420-1250 BCE	0	no_column	..
+I18472	66	9671	I18472.AG	F	Noratus (Gegharkunik Province, Gavar Municipality)	bur 21/8 (P5783)	Context: Archaeological	1450-1250 BCE	0	..	Pass
+I18478	54	372	I18478	M	Noratus	TWO CODES: (1) P5807; bur 21-7; (2) P5861; bur 15	Context: Archaeological - Period	1000-600 BCE	..	Noratus Family A (3 Members) (I18471, I18478/I19330 are brothers)	..
+I18478	62	10372	I18478.AG	M	Noratus (Gegharkunik Province, Gavar District)	TWO CODES: (1) P5807; bur 21-7; (2) P5861; bur 15	Context: Archaeological	1000-600 BCE	0	no_column	..
+I18478	66	11344	I18478.AG	M	Noratus (Gegharkunik Province, Gavar Municipality)	bur 21-7 (P5807)	Context: Archaeological	1000-600 BCE	0	..	Pass
+I18479	54	313	I18479	F	Noratus	P5808 Noratus; Tomb 24; LM culture; LBA-3	Context: Archaeological - Period	1250-1150 BCE	..	n/a (no relatives detected)	..
+I18479	62	9275	I18479.AG	F	Noratus (Gegharkunik Province, Gavar District)	P5808 ;Tomb 24; LM culture; LBA-3)	Context: Archaeological	1250-1150 BCE	0	no_column	..
+I18479	66	9673	I18479.AG	F	Noratus (Gegharkunik Province, Gavar Municipality)	24 (P5808)	Context: Archaeological	1250-1150 BCE	0	..	Pass
+I18481	54	373	I18481	M	Noratus	P5810; Noratus; Tomb 1; LM culture, EIA-1	Context: Archaeological - Period	1150-1050 BCE	..	n/a (no relatives detected)	..
+I18481	62	9276	I18481.AG	M	Noratus (Gegharkunik Province, Gavar District)	P5810 (Burial 1/4;Tomb 1; LM culture, EIA-1)	Context: Archaeological	1150-1050 BCE	0	no_column	..
+I18481	66	9674	I18481.AG	M	Noratus (Gegharkunik Province, Gavar Municipality)	bur 1/4 (P5810)	Context: Archaeological	1150-1050 BCE	0	..	Pass
+I18483	54	386	I18483	F	Noratus	P5812; Noratus; Tomb 4; LM culture; LBA-3	Context: Archaeological - Period	1250-1150 BCE	..	Armenia Cross-Site Family A (3 members) (I18483-I18276 have a mother-son relationship, I18276-I19326 have a 2d or 3d degree relationship; I18276 was located at Lhashen, whereas I18483-I19326 were located at Noratus)	..
+I18483	62	9277	I18483.AG	F	Noratus (Gegharkunik Province, Gavar District)	P5812 (Burial 4/5;Tomb 4; LM culture; LBA-3 )	Context: Archaeological	1250-1150 BCE	0	no_column	..
+I18483	66	9675	I18483.AG	F	Noratus (Gegharkunik Province, Gavar Municipality)	bur 4/5 (P5812)	Context: Archaeological	1250-1150 BCE	0	1.0d son-mother:I18276:I18483	Pass
+I18486	54	374	I18486	M	Noratus	P5815; Noratus; Tomb 19; LM culture; LBA-2	Context: Archaeological - Period	1420-1250 BCE	..	n/a (no relatives detected)	..
+I18486	62	9278	I18486.AG	M	Noratus (Gegharkunik Province, Gavar District)	P5815 (Burial .19/3;Tomb 19; LM culture; LBA-2)	Context: Archaeological	1420-1250 BCE	0	no_column	..
+I18486	66	9676	I18486.AG	M	Noratus (Gegharkunik Province, Gavar Municipality)	bur.19/3 (P5815)	Context: Archaeological	1450-1250 BCE	0	..	Pass
+I18487	54	375	I18487	F	Noratus	P5816; Noratus; Tomb 20; LM culture; LBA-1	Context: Archaeological - Period	1500-1380 BCE	..	n/a (no relatives detected)	..
+I18487	62	9279	I18487.AG	F	Noratus (Gegharkunik Province, Gavar District)	P5816 (Burial 20;Tomb 20; LM culture; LBA-1)	Context: Archaeological	1500-1380 BCE	0	no_column	..
+I18487	66	9677	I18487.AG	F	Noratus (Gegharkunik Province, Gavar Municipality)	bur 20 (P5816)	Context: Archaeological	1500-1350 BCE	0	..	Pass
+I19321	54	376	I19321	M	Noratus	P5852; Noratus; Tomb 1; LM culture, EIA-1	Context: Archaeological - Period	1150-1050 BCE	..	Armenia, Noratus Family A (2 members) (I18470-I19321 have a 2d or 3d degree relationship)	..
+I19321	62	9401	I19321.AG	M	Noratus (Gegharkunik Province, Gavar District)	P5852 (Burial 1/4;Tomb 1; LM culture, EIA-1)	Context: Archaeological	1150-1050 BCE	0	no_column	..
+I19321	66	9884	I19321.AG	M	Noratus (Gegharkunik Province, Gavar Municipality)	bur 1/4 (P5852)	Context: Archaeological	1150-1050 BCE	0	2.5d:I18470:I19321	Pass
+I19322	54	289	I19322	F	Noratus	P5853; Noratus;Tomb 3; LM culture, EIA-2	Direct: IntCal20	777-544 calBCE (2510±25 BP, PSUAMS-9004)	..	n/a (no relatives detected)	..
+I19322	62	9402	I19322.AG	F	Noratus (Gegharkunik Province, Gavar District)	P5853 (Burial 3/4;Tomb 3; LM culture, EIA-2 )	Direct: IntCal20	777-544 calBCE (2510±25 BP, PSUAMS-9004)	0	no_column	..
+I19322	66	9885	I19322.AG	F	Noratus (Gegharkunik Province, Gavar Municipality)	bur 3/4 (P5853)	Direct: IntCal20	777-544 calBCE (2510±25 BP, PSUAMS-9004)	0	..	Pass
+I19323	54	377	I19323	M	Noratus	P5854; Noratus; Tomb 18; LM culture; LBA-1	Context: Archaeological - Period	1500-1380 BCE	..	Armenia, Noratus Family B (2 members) (I18467-I19323 have a 2d or 3d relationship)	..
+I19323	62	9403	I19323.AG	M	Noratus (Gegharkunik Province, Gavar District)	P5854 (Burial 18/1;Tomb 18; LM culture; LBA-1)	Context: Archaeological	1500-1380 BCE	0	no_column	..
+I19323	66	9886	I19323.AG	M	Noratus (Gegharkunik Province, Gavar Municipality)	bur 18/1 (P5854)	Context: Archaeological	1500-1350 BCE	0	2.5d:I18467:I19323,2.5d:I19323:R11655	Pass
+I19324	54	378	I19324	F	Noratus	P5855; Noratus; Tomb 3; LM culture, EIA-2	Context: Archaeological - Period	1050-780 BCE	..	n/a (no relatives detected)	..
+I19324	62	9404	I19324.AG	F	Noratus (Gegharkunik Province, Gavar District)	P5855 (Burial 3/1;Tomb 3; LM culture, EIA-2 )	Context: Archaeological	1050-780 BCE	0	no_column	..
+I19324	66	9887	I19324.AG	F	Noratus (Gegharkunik Province, Gavar Municipality)	bur3/1 (P5855)	Context: Archaeological	1050-750 BCE	0	..	Pass
+I19325	54	379	I19325	M	Noratus	P5856; Noratus; Tomb 21; LM culture; LBA-2	Context: Archaeological - Period	1420-1250 BCE	..	n/a (no relatives detected)	..
+I19325	62	9405	I19325.AG	M	Noratus (Gegharkunik Province, Gavar District)	P5856 (Burial 21/2;Tomb 21; LM culture; LBA-2 )	Context: Archaeological	1420-1250 BCE	0	no_column	..
+I19325	66	9888	I19325.AG	M	Noratus (Gegharkunik Province, Gavar Municipality)	bur 21/2 (P5856)	Context: Archaeological	1450-1250 BCE	0	..	Pass
+I19326	54	380	I19326	M	Noratus	P5857; Noratus; Tomb 4; LM culture; LBA-3	Context: Archaeological - Period	1250-1150 BCE	..	Armenia Cross-Site Family A (3 members) (I18483-I18276 have a mother-son relationship, I18276-I19326 have a 2d or 3d degree relationship; I18276 was located at Lhashen, whereas I18483-I19326 were located at Noratus)	..
+I19326	62	9406	I19326.AG	M	Noratus (Gegharkunik Province, Gavar District)	P5857 (Burial 4/2;Tomb 4; LM culture; LBA-3 )	Context: Archaeological	1250-1150 BCE	0	no_column	..
+I19326	66	9889	I19326.AG	M	Noratus (Gegharkunik Province, Gavar Municipality)	bur 4/2 (P5857)	Context: Archaeological	1250-1150 BCE	0	2.5d:I18276:I19326	Pass
+I19327	54	299	I19327	M	Noratus	P5858; Noratus; Tomb 2; LM culture; LBA-3	Direct: IntCal20	370-197 calBCE (2210±20 BP, PSUAMS-9005)	..	n/a (no relatives detected)	..
+I19327	62	9407	I19327.AG	M	Noratus (Gegharkunik Province, Gavar District)	P5858 (Burial 2/4;Tomb 2; LM culture; LBA-3)	Direct: IntCal20	370-197 calBCE (2210±20 BP, PSUAMS-9005)	0	no_column	..
+I19327	66	9890	I19327.AG	M	Noratus (Gegharkunik Province, Gavar Municipality)	bur 2/4 (P5858)	Direct: IntCal20	370-197 calBCE (2210±20 BP, PSUAMS-9005)	0	..	Pass
+I19328	54	381	I19328	F	Noratus	P5859; Noratus; Tomb 21; LM culture; LBA-2	Direct: IntCal20	904-814 calBCE (2715±20 BP, PSUAMS-8888)	..	Armenia cross-site Family B (2 members) (3d: I19328-I24909)	..
+I19328	62	9408	I19328.AG	F	Noratus (Gegharkunik Province, Gavar District)	P5859 (Burial 21/3;Tomb 21; LM culture; LBA-2 )	Direct: IntCal20	904-814 calBCE (2715±20 BP, PSUAMS-8888)	0	no_column	..
+I19328	66	9891	I19328.AG	F	Noratus (Gegharkunik Province, Gavar Municipality)	bur 21/3 (P5859)	Direct	904-814 calBCE (2715±20 BP, PSUAMS-8888)	0	..	Pass
+I19329	54	314	I19329	M	Noratus	P5860; Noratus; Tomb 19; LM culture; LBA-2	Direct: IntCal20	1385-1131 calBCE (3015±25 BP, PSUAMS-9006)	..	Armenia, Cross-site family (Sarukhan-Noratus) Family A (2 members) (I20440-I19329 are 2nd or 3rd degree relatives)	..
+I19329	62	9409	I19329.AG	M	Noratus (Gegharkunik Province, Gavar District)	P5860 (Burial 19/1;Tomb 19; LM culture; LBA-2)	Direct: IntCal20	1385-1131 calBCE (3015±25 BP, PSUAMS-9006)	0	no_column	..
+I19329	66	9892	I19329.AG	M	Noratus (Gegharkunik Province, Gavar Municipality)	bur 19/1 (P5860)	Direct: IntCal20	1385-1131 calBCE (3015±25 BP, PSUAMS-9006)	0	2.5d:I19329:I20440	Pass
+R11535	54	15935	R11535.SG	M	ShirakProvince,Beniamin	Beniamin_bur.11	Direct: IntCal20	801-774 calBCE (2585±15 BP, UCIAMS-235909)	..	..	..
+R11535	62	2949	R11535.SG	M	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur.11	Direct: IntCal20	801-774 calBCE (2585±15 BP, UCIAMS-235909)	0	no_column	..
+R11535	66	3130	R11535.SG	M	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur.11	Direct: IntCal20	801-774 calBCE (2585±15 BP, UCIAMS-235909)	0	..	Pass
+R11536	54	15890	R11536.SG	M	Shirak Province, Beniamin	Beniamin_bur. 17 (right petrous)	Direct: IntCal20	1047-926 calBCE (2835±15 BP, UCIAMS-237546)	..	Beniamin Family A (2 Members) (1d: R11536-R11655)	..
+R11536	62	2950	R11536.SG	M	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur. 17 (right petrous)	Direct: IntCal20	1047-926 calBCE (2835±15 BP, UCIAMS-237546)	0	no_column	..
+R11536	66	3131	R11536.SG	M	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur. 17 (right petrous)	Direct: IntCal20	1047-926 calBCE (2835±15 BP, UCIAMS-237546)	0	2.0d:I18467:R11536	Pass
+R11538	54	15891	R11538.SG	F	Shirak Province, Beniamin	Beniamin_bur. 203	Direct: IntCal20	431-545 calCE (1580±15 BP, UCIAMS-235887)	..	..	..
+R11538	62	2951	R11538.SG	F	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur. 203	Direct: IntCal20	431-545 calCE (1580±15 BP, UCIAMS-235887)	0	no_column	..
+R11538	66	3132	R11538.SG	F	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur. 203	Direct: IntCal20	431-545 calCE (1580±15 BP, UCIAMS-235887)	0	..	Pass
+R11540	54	15916	R11540.SG	F	Shirak Province, Beniamin	Beniamin_bur. 36	Direct: IntCal20	405-380 calBCE (2315±15 BP, UCIAMS-237550)	..	..	..
+R11540	62	2952	R11540.SG	F	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur. 36	Direct: IntCal20	405-380 calBCE (2315±15 BP, UCIAMS-237550)	0	no_column	..
+R11540	66	3133	R11540.SG	F	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur. 36	Direct: IntCal20	405-380 calBCE (2315±15 BP, UCIAMS-237550)	0	..	Pass
+R11541	54	15917	R11541.SG	M	Shirak Province, Beniamin	Beniamin_bur. 47	Direct: IntCal20	44 calBCE - 61 calCE (2005±15 BP, UCIAMS-237551)	..	..	..
+R11541	62	2953	R11541.SG	M	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur. 47	Direct: IntCal20	44 calBCE - 61 calCE (2005±15 BP, UCIAMS-237551)	0	no_column	..
+R11541	66	3134	R11541.SG	M	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur. 47	Direct: IntCal20	44 calBCE - 61 calCE (2005±15 BP, UCIAMS-237551)	0	..	Pass
+R11542	54	15942	R11542.SG	M	Shirak Province, Beniamin	Beniamin_bur. 20/1	Direct: IntCal20	431-545 calCE (1580±15 BP, UCIAMS-237825)	..	..	..
+R11542	62	2954	R11542.SG	M	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur. 20/1	Direct: IntCal20	431-545 calCE (1580±15 BP, UCIAMS-237825)	0	no_column	..
+R11542	66	3135	R11542.SG	M	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur. 20/1	Direct: IntCal20	431-545 calCE (1580±15 BP, UCIAMS-237825)	0	..	Pass
+R11543	54	15943	R11543.SG	F	Shirak Province, Beniamin	Beniamin_bur.214	Direct: IntCal20	421-538 calCE (1600±15 BP, UCIAMS-237826)	..	..	..
+R11543	62	2955	R11543.SG	F	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur.214	Direct: IntCal20	421-538 calCE (1600±15 BP, UCIAMS-237826)	0	no_column	..
+R11543	66	3136	R11543.SG	F	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur.214	Direct: IntCal20	421-538 calCE (1600±15 BP, UCIAMS-237826)	0	..	Pass
+R11544	54	16046	R11544.SG	F	Shirak Province, Beniamin	Beniamin_bur. 30	Direct: IntCal20	419-538 calCE (1605±15 BP, UCIAMS-237554)	..	..	..
+R11544	62	2956	R11544.SG	F	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur. 30	Direct: IntCal20	419-538 calCE (1605±15 BP, UCIAMS-237554)	0	no_column	..
+R11544	66	3137	R11544.SG	F	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur. 30	Direct: IntCal20	419-538 calCE (1605±15 BP, UCIAMS-237554)	0	..	Pass
+R11545	54	16047	R11545.SG	F	Shirak Province, Beniamin	Beniamin_bur. 5/1	Direct: IntCal20	1398-1261 calBCE (3055±15 BP, UCIAMS-237547)	..	..	..
+R11545	62	2957	R11545.SG	F	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur. 5/1	Direct: IntCal20	1398-1261 calBCE (3055±15 BP, UCIAMS-237547)	0	no_column	..
+R11545	66	3138	R11545.SG	F	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur. 5/1	Direct: IntCal20	1398-1261 calBCE (3055±15 BP, UCIAMS-237547)	0	..	Pass
+R11546	54	15974	R11546.SG	M	Shirak Province, Beniamin	Beniamin_bur. 60	Direct: IntCal20	156-1 calBCE (2075±15 BP, UCIAMS-237555)	..	..	..
+R11546	62	2958	R11546.SG	M	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur. 60	Direct: IntCal20	156-1 calBCE (2075±15 BP, UCIAMS-237555)	0	no_column	..
+R11546	66	3139	R11546.SG	M	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur. 60	Direct: IntCal20	156-1 calBCE (2075±15 BP, UCIAMS-237555)	0	..	Pass
+R11651	54	15869	R11651.SG	M	Shirak Province, Beniamin	Beniamin_bur.130	Context: Direct dates at site	450 BCE - 550 CE	..	..	..
+R11651	62	2969	R11651.SG	M	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur.130	Context: Direct date(s) from site	450 BCE - 550 CE	0	no_column	..
+R11651	66	3150	R11651.SG	M	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur.130	Context: Direct date(s) from site	450 BCE - 550 CE	0	..	Pass
+R11653	54	15932	R11653.SG	M	Shirak Province, Beniamin	Beniamin_bur. 15/1	Context: Direct dates at site	450 BCE - 550 CE	..	..	..
+R11653	62	2970	R11653.SG	M	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur. 15/1	Context: Direct date(s) from site	450 BCE - 550 CE	0	no_column	..
+R11653	66	3151	R11653.SG	M	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur. 15/1	Context: Direct date(s) from site	450 BCE - 550 CE	0	..	Pass
+R11655	54	15933	R11655.SG	F	Shirak Province, Beniamin	Beniamin_bur. 17	Context: Direct dates at site	450 BCE - 550 CE	..	Beniamin Family A (2 Members) (1d: R11536-R11655)	..
+R11655	62	2971	R11655.SG	F	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur. 17	Context: Direct date(s) from site	450 BCE - 550 CE	0	no_column	..
+R11655	66	3152	R11655.SG	F	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur. 17	Context: Direct date(s) from site	450 BCE - 550 CE	0	2.5d:I19323:R11655,2.5d:I18467:R11655	Questionable
+R11668	54	15926	R11668.SG	M	Shirak Province, Beniamin	Beniamin_bur. 21	Direct: IntCal20	1213-1055 calBCE (2935±15 BP, UCIAMS-237548)	..	..	..
+R11668	62	2972	R11668.SG	M	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur. 21	Direct: IntCal20	1213-1055 calBCE (2935±15 BP, UCIAMS-237548)	n/a (<300K SNPs)	no_column	..
+R11668	66	3153	R11668.SG	M	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur. 21	Direct: IntCal20	1213-1055 calBCE (2935±15 BP, UCIAMS-237548)	n/a (<300K SNPs)	..	Pass
+R11675	54	15927	R11675.SG	M	Shirak Province, Beniamin	Beniamin_bur. 7	Direct: IntCal20	1492-1325 calBCE (3145±15 BP, UCIAMS-237549)	..	..	..
+R11675	62	2973	R11675.SG	M	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur. 7	Direct: IntCal20	1492-1325 calBCE (3145±15 BP, UCIAMS-237549)	0	no_column	..
+R11675	66	3154	R11675.SG	M	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur. 7	Direct: IntCal20	1492-1325 calBCE (3145±15 BP, UCIAMS-237549)	0	2.5d:I18470:R11675	Pass
+R11678	54	15964	R11678.SG	F	Shirak Province, Beniamin	Beniamin_bur.96	Context: Direct dates at site	450 BCE - 550 CE	..	..	..
+R11678	62	2974	R11678.SG	F	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur.96	Context: Direct date(s) from site	450 BCE - 550 CE	0	no_column	..
+R11678	66	3155	R11678.SG	F	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur.96	Context: Direct date(s) from site	450 BCE - 550 CE	0	..	Pass
+R11713	54	15965	R11713.SG	M	Shirak Province, Beniamin	Beniamin_bur. 1	Context: Direct dates at site	450 BCE - 550 CE	..	..	..
+R11713	62	2975	R11713.SG	M	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur. 1	Context: Direct date(s) from site	450 BCE - 550 CE	0	no_column	..
+R11713	66	3156	R11713.SG	M	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur. 1	Context: Direct date(s) from site	450 BCE - 550 CE	0	..	Pass
+R11714	54	15894	R11714.SG	F	Shirak Province, Beniamin	Beniamin_bur. ??/4	Context: Direct dates at site	450 BCE - 550 CE	..	..	..
+R11714	62	2976	R11714.SG	F	Beniamin (Shirak Province, Akhuryan District)	Beniamin_bur. ??/4	Context: Direct date(s) from site	450 BCE - 550 CE	0	no_column	..
+R11714	66	3157	R11714.SG	F	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin_bur. ??/4	Context: Direct date(s) from site	450 BCE - 550 CE	0	..	Pass
+RISE412	54	400	RISE412_noUDG.SG	F	Noratus	#10	Direct: IntCal20	1201-935 calBCE (2885±31 BP, UBA-27940)	..	n/a (no relatives detected)	..
+RISE412	62	7456	RISE412.SG	F	Noratus (Gegharkunik Province, Gavar District)	#10	Direct: IntCal20	1201-935 calBCE (2885±31 BP, UBA-27940)	n/a (<300K SNPs)	no_column	..
+RISE412	66	7575	RISE412.SG	F	Noratus (Gegharkunik Province, Gavar Municipality)	#10	Direct: IntCal20	1201-935 calBCE (2885±31 BP, UBA-27940)	n/a (<300K SNPs)	..	Pass

@@ -6,6 +6,15 @@ Resource](https://doi.org/10.7910/DVN/FFIDCW) already lists both pairs. Their
 burial dates are difficult to reconcile with close kinship. **Neither pair
 has independent, overlapping dates.**
 
+A [follow-up comparing family trees without dates](chronology/README.md)
+consistently favors second-degree kinship for the pair involving Tomb 19.
+Treating the archive ranges as death dates and allowing lifespans up to
+100 years and parenthood from 12 to 60, the 203-year gap requires an aunt
+who died by age five and a nephew who lived to at least 95. If the
+Beniamin radiocarbon date reflects early childhood, even this arrangement
+falls at least 90 years short. The Tomb 1 comparison remains consistent
+with either second or third degree.
+
 We added 69 people at 16 sites to the [52 around Lake Sevan](../lake_sevan/README.md).
 All 3,588 comparisons between the two groups had sufficient data. The two
 Beniamin pairs were the only ones to pass the genome-wide test. We found
