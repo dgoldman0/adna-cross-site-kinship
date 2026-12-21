@@ -26,9 +26,9 @@ td{display:block;padding:12px}td:nth-last-child(-n+2){border-bottom:0}td::before
 input,select{font-size:14px;padding-left:5px}.quick{gap:6px}.nav{justify-content:space-between;width:100%}header{padding-top:14px}}
 </style></head>
 <body><main>
-<header><div class="eyebrow">Study 22 &nbsp; / &nbsp; Five public networks</div>
+<header><div class="eyebrow">Study __STUDY__ &nbsp; / &nbsp; Five public networks</div>
 <h1>Y and mitochondrial matches</h1>
-<p>Explore 7,785 pairs among 763 historical people. Labels can match exactly or at different depths on one branch. Both can persist for many generations, so a match alone cannot establish close kinship.</p></header>
+<p>Explore __PAIRS__ pairs among __PEOPLE__ historical people. Labels can match exactly or at different depths on one branch. Both can persist for many generations, so a match alone cannot establish close kinship.</p></header>
 <div class="filters">
 <label>People, sites, labels or evidence<input type="search" id="search" placeholder="Try Yehud Soqotra" autocomplete="off"></label>
 <label>Panel membership<select id="scope"><option value="cross">No shared panel</option><option value="all">All pairs</option><option value="within">Shared panel</option></select></label>
@@ -48,7 +48,7 @@ input,select{font-size:14px;padding-left:5px}.quick{gap:6px}.nav{justify-content
 "use strict";
 const {people,pairs}=JSON.parse(document.getElementById("data").textContent);
 const el=id=>document.getElementById(id),controls=["search","scope","system","method","time"];
-const names={mediterranean:"Eastern Mediterranean",middle_east:"Middle East",lake_sevan:"Lake Sevan",pacific:"Pacific",jewish:"Jewish"};
+const names={mediterranean:"Eastern Mediterranean",middle_east:"Middle East",lake_sevan:"__ARMENIA__",pacific:"Pacific",jewish:"Jewish"};
 const panel=id=>people[id][2].map(n=>names[n]).join(" · ");
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 const data=pairs.map(([a,b,y,m,gap,cross,status])=>({a,b,y,m,gap,cross,status,
@@ -86,7 +86,7 @@ function update(){
  (method==="either"||x.exact===(method==="exact"))&&
  (time==="any"||(time==="missing"?x.gap===null:x.gap!==null&&(time==="near"?x.gap<=180:time==="far"?x.gap>180:x.gap===0)))&&terms.every(s=>x.keys.includes(s)));
  el("legend").textContent="Sorted by minimum gap between possible births. The 180-year check uses broad date and age bounds. Nested labels follow person order. A dash includes missing or unresolved calls. "+
- (scope!=="within"?"For pairs without a common panel, screening covers only the three archived comparisons from Studies 9 and 20. ":"")+
+ (scope!=="within"?"For pairs without a common panel, screening covers only __SCREENS__. ":"")+
  (scope!=="cross"?"For pairs with a common panel, a path can carry an interval without a measured link between the two people.":"");
  render()
 }

@@ -51,7 +51,11 @@ def disjoint(p, a, b):
 
 
 class Network:
-    def __init__(self, root):
+    def __init__(
+        self, root, *, release=RELEASE, panel=PANEL, projection=PROJECTION,
+        counts=(763, 178, 207, 2657, 1158, 1165, 854), holds=frozenset({HOLD}),
+    ):
+        people, roots, links, segments, observations, exports, places = counts
         self.root = root
         self.inputs = table(root / "inputs.tsv")
         for row in self.inputs:
@@ -59,8 +63,8 @@ class Network:
             check(f.stat().st_size == int(row["bytes"]) and sha(f) == row["sha256"], row["input"])
         folder = root / "release"
         check(
-            sha(folder / "checksums.tsv") == RELEASE
-            and sha(root / "projection.jsonl") == PROJECTION,
+            sha(folder / "checksums.tsv") == release
+            and sha(root / "projection.jsonl") == projection,
             "Release",
         )
         for row in table(folder / "checksums.tsv"):
@@ -90,13 +94,13 @@ class Network:
         self.bare = [r for r in self.records if r["kind"] == "birth" or r.get("evidence") == "hold"]
         self.times, self.audit = calendar(p.people, layer.births, (), p.digest)
         check(
-            p.digest == PANEL
+            p.digest == panel
             and not p.candidates
             and not p.reserved
             and p.minimum == 4
-            and len(p.people) == len({r["master_id"] for r in p.people.values()}) == 763
+            and len(p.people) == len({r["master_id"] for r in p.people.values()}) == people
             and (len(p.roots), len(p.modern), len(p.entries), len(layer.links), len(p.links))
-            == (178, 1916, 1566, 207, 2657),
+            == (roots, 1916, 1566, links, segments),
             "Panel snapshot",
         )
         shared = {r["id"]: r for r in table(folder / "identities.tsv")}
@@ -114,18 +118,18 @@ class Network:
                     w,
                 )
         check(
-            len(ev.calls) == len(ev.observations) == 1158
+            len(ev.calls) == len(ev.observations) == observations
             and all(len(v) == 1 for v in ev.calls.values())
-            and sum(map(len, ev.origins.values())) == 1165
+            and sum(map(len, ev.origins.values())) == exports
             and sum(len(v) == 2 for v in ev.origins.values()) == 7
-            and len(ev.projected) == 854
+            and len(ev.projected) == places
             and set(w for w, _ in ev.calls) == p.people.keys(),
             "Calls",
         )
         check(
-            ev.holds == {HOLD} == {k for k in layer.evidence if layer.held(k)}
-            and HOLD not in layer.links
-            and not any(pair(link.a, link.b) == HOLD for link in p.links),
+            ev.holds == holds == {k for k in layer.evidence if layer.held(k)}
+            and holds.isdisjoint(layer.links)
+            and not any(pair(link.a, link.b) in holds for link in p.links),
             "Hold",
         )
         for w in p.people:

@@ -8,7 +8,7 @@ from multiprocessing import get_context
 from pathlib import Path
 from time import monotonic
 
-from shared import HOLD, Network, check, pair, save, table
+from shared import Network, check, pair, save, table
 
 
 def open_data(root):
@@ -39,7 +39,7 @@ def direct(person):
         }
         check(
             not bundle["replicates"][0]
-            and all(pair(person, r["b"]) != HOLD for r in bundle["comparisons"][0]),
+            and all(pair(person, r["b"]) not in net.ev.holds for r in bundle["comparisons"][0]),
             person,
         )
         check(
@@ -81,7 +81,7 @@ def count_matches(observations):
     )
 
 
-def collect(root, out, results):
+def collect(root, out, results, previous_people=None):
     p = net.p
     check(results.keys() == p.people.keys(), "Missing starts")
     start_rows = []
@@ -91,20 +91,21 @@ def collect(root, out, results):
         for direction, subset in (("all", hits), ("backward", earlier)):
             start_rows.append(dict(person=a, direction=direction, **count_matches(subset)))
         for (b, s), (name, exact) in hits.items():
-            check(results[b][a, s] == (name, exact) and pair(a, b) != HOLD, "Reciprocity")
+            check(results[b][a, s] == (name, exact) and pair(a, b) not in net.ev.holds, "Reciprocity")
             if a < b:
                 matches.setdefault((a, b), {})[s] = (name, exact)
     previous = table(root / "summary.tsv")
+    before = {k: v for k, v in matches.items() if previous_people is None or set(k) <= previous_people}
     summary = next(r for r in previous if r["scope"] == "all" and r["system"] == "either")
     check(
-        len(matches) == int(summary["including_branches"])
-        and sum(any(exact for _, exact in hit.values()) for hit in matches.values())
+        len(before) == int(summary["including_branches"])
+        and sum(any(exact for _, exact in hit.values()) for hit in before.values())
         == int(summary["exact"]),
         "Study 21 total",
     )
     gained = {
         (a, b, s): name
-        for (a, b), hit in matches.items()
+        for (a, b), hit in before.items()
         for s, (name, exact) in hit.items()
         if not exact
     }
@@ -205,7 +206,7 @@ def trio(ids):
 def trios():
     for middle, adj in sorted(net.layer.adj.items()):
         for a, c in combinations(sorted(adj), 2):
-            if pair(a, c) != HOLD:
+            if pair(a, c) not in net.ev.holds:
                 yield a, middle, c
 
 

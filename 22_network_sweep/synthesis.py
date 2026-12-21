@@ -7,7 +7,6 @@ from pathlib import Path
 
 from shared import (
     HERE,
-    HOLD,
     PANELS,
     Network,
     check,
@@ -73,7 +72,7 @@ def panel_counts(net, matches, scores):
     scopes = ["all", "disjoint"] + ["/".join(k) for k in combinations(PANELS, 2)]
     counts = {s: Counter() for s in scopes}
     for a, b in combinations(sorted(p.people), 2):
-        if (a, b) == HOLD:
+        if (a, b) in net.ev.holds:
             continue
         r = matches.get((a, b))
         roles = members[a], members[b]
@@ -131,7 +130,7 @@ def three_panels(net, cross):
         triples = set()
         for center, arms in neighbors.items():
             for a, b in combinations(sorted(arms), 2):
-                if (a, b) != HOLD and disjoint(net.p, a, b) and gap(net.times, a, b) <= 180:
+                if (a, b) not in net.ev.holds and disjoint(net.p, a, b) and gap(net.times, a, b) <= 180:
                     triples.add(tuple(sorted((a, center, b))))
         for a, b, c in sorted(triples):
             people = (a, b, c)
@@ -157,11 +156,11 @@ def three_panels(net, cross):
             )
 
 
-def join(net, out, folder):
+def join(net, out, folder, *, scores=None):
     p = net.p
     matches = {(r["a"], r["b"]): r for r in table(out / "matches.tsv")}
-    family = (set(net.layer.links) | set(net.layer.evidence)) - {HOLD}
-    previous_scores = previous(folder, net)
+    family = (set(net.layer.links) | set(net.layer.evidence)) - net.ev.holds
+    previous_scores = previous(folder, net) if scores is None else scores
     measured, enhanced = [
         {(r["a"], r["b"]): r for r in table(out / (name + "_pairs.tsv"))}
         for name in ("measured", "family")

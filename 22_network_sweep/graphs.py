@@ -7,7 +7,7 @@ from decimal import Decimal
 from itertools import pairwise
 from pathlib import Path
 
-from shared import HOLD, Network, check, disjoint, save, sha
+from shared import Network, check, disjoint, save, sha
 
 
 def historical(net, out):
@@ -25,7 +25,7 @@ def historical(net, out):
         seen = set()
         for r in routes(p, {}, root=w):
             check(
-                set(HOLD) - set(r.people)
+                all(set(h) - set(r.people) for h in net.ev.holds)
                 and all(p.years[x] >= p.years[y] for x, y in pairwise(r.people)),
                 "Route",
             )
@@ -93,7 +93,7 @@ def modern(net, out):
         check(
             route.span.length >= p.minimum
             and route.span.start_bp < route.span.end_bp
-            and set(HOLD) - set(route.people)
+            and all(set(h) - set(route.people) for h in net.ev.holds)
             and not disjoint(p, e.origin, route.last)
             and all(ref.startswith("jewish/") for ref in route.references),
             "Placement source",
@@ -157,7 +157,7 @@ def graph(net, out, label, records):
     spans = defaultdict(list)
     for row in paths:
         route = json.loads(row["path"])
-        check(set(HOLD) - set(route), "Held path")
+        check(all(set(h) - set(route) for h in net.ev.holds), "Held path")
         spans[row["a"], row["b"]].append(Decimal(row["continuous_cm"]))
     via = list(layer.rank(via="*"))
     check(
@@ -215,7 +215,7 @@ def links(net, out):
     # Use the same full contact ranking as reconsider, without creating external method requests.
     contacts = signals(p.links, p.minimum, excluded=p.reserved)
     suggestions = []
-    for i, (a, b) in enumerate((k for k in ranked(contacts) if k != HOLD), 1):
+    for i, (a, b) in enumerate((k for k in ranked(contacts) if k not in net.ev.holds), 1):
         overlap, longest, n = strength(contacts[a, b])
         suggestions.append(dict(rank=i, a=a, b=b, overlap=overlap, longest_cm=longest, contacts=n))
     check(

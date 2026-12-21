@@ -8,7 +8,8 @@ from shared import HERE, Network, check, table
 from synthesis import gap, label
 
 
-def build(net, folder, target):
+def build(net, folder, target, *, study=22, armenia="Lake Sevan",
+          screens="the three archived comparisons from Studies 9 and 20"):
     p = net.p
     location = {
         r["person"]: r["locality"] for r in table(net.root / "release/context/pacific/people.tsv")
@@ -44,6 +45,13 @@ def build(net, folder, target):
         pairs.append([a, b, *names, gap(net.times, a, b), k in cross, status])
     data = json.dumps(dict(people=people, pairs=pairs), ensure_ascii=False, separators=(",", ":"))
     html = (HERE / "explorer.html.in").read_text()
+    for key, value in {
+        "STUDY": str(study), "PEOPLE": str(len(people)), "PAIRS": f"{len(pairs):,}",
+        "ARMENIA": armenia, "SCREENS": screens,
+    }.items():
+        marker = f"__{key}__"
+        check(html.count(marker) == 1, marker)
+        html = html.replace(marker, value)
     check(html.count("__DATA__") == 1, "Template")
     with target.open("x", encoding="utf-8") as f:
         f.write(html.replace("__DATA__", data.replace("<", "\\u003c")))
