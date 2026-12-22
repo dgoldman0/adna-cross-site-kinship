@@ -4,6 +4,8 @@ The adaptive screen learned a broad Pacific division and several smaller groups 
 
 This is a development test on public data. The [registered design](DESIGN.md) precedes scoring. The [consensus display and additional comparisons](DIAGNOSTICS.md) follow inspection of the results. Both earlier studies retain their original methods and findings.
 
+The [standalone package experiment](portability/README.md) isolates the scoring code from the Viking pilot and benchmark studies. It compares a test installation with the original implementation and leaves the study commands unchanged.
+
 The [Pacific analyses](../02_pacific/adaptive/README.md) cover the independent periods, the pooled hierarchy and three read investigations. The results below compare the pooled Pacific panel with the other benchmark populations.
 
 The [regional experiment](REGIONAL.md) adjusted ordinary sharing in 10-centimorgan intervals. It left pooled recovery at 93 of 128 and reduced later recovery from 72 to 68 of 114. When tested separately, removing the segment model's upper chromosome percentile adjustment reduced segment support between Guam and Saipan from 907 pairs to 19, and combining both changes left seven. The full screen flagged none of those pairs. The segment test still supported all nine pooled Fiji comparisons classified as unrelated.
