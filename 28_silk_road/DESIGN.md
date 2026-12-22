@@ -58,3 +58,34 @@ Documented AADR family clusters in reference panels are recorded in `relationshi
 6. **Portable Panel & Registry Policy:**
    - Emit a local portable `outputs/panel.jsonl` inside `28_silk_road/<site>/` **only** if at least one within-site pair passes the full genome-wide + reproducible-segment (`priority_votes >= 11/20`) + both-allele + identity criteria across reference fits (and satisfies chronological compatibility). Do not modify `genetic-networks/current/merged.jsonl` inside this study.
 7. **Verification (`verify.py`):** Standalone offline regression script verifying manifest SHA-256 digests, cohort/exclusion counts, positive-control recovery, internal table consistency, and negative/caveat reporting without requiring the raw genotype matrix.
+
+## Calendar correction and seven-panel replay
+
+This amendment follows the original 103 scores and precedes rescoring.
+Preserve the original results in Git at e2787ea. The five-panel comparison
+uses the registered 837-person release d59993f6. The later comparison uses
+the 1,000-person release dcf30796. Verify the manifest and every registry
+input. For both, use Discovery's calendar, giving reviewed birth bounds
+precedence and allowing ages 0–100 years for explicit burial bounds. Leave
+held or unknown dates outside temporal selection.
+
+Keep disjoint panel memberships with a Dulan or Xinjiang endpoint, with
+no identity hold and reported, unflagged calls. Match identical labels or
+direct ancestry on the pinned projection. Preserve identical unprojected
+names as label matches. Within 180 years include all exact matches, all
+Dulan–Xinjiang comparisons and nested Y matches at depth at least 27
+(root zero) with intersecting possible birth years. The corrected roster
+has 107 pairs. This amendment is retrospective and cannot validate the
+selection rule.
+
+Recompute the entire set with the original 60 highest-coverage Xinjiang
+non-target references and the original all-marker and transversion
+fits. Require a disposition for every target. Check the shared Himera
+comparison against the archived result and retain the underlying study's
+positive controls. These are exploratory comparisons with one common
+reference pool. Neither a compatible date nor a lineage label identifies
+a recent relative. Keep the results outside the exported network.
+
+For ordinary stability the two saved orders replay the same 20 marker
+draws. Require identical results under reversed pair scheduling. Only
+explicit thinning from opposite ends tests marker direction.
