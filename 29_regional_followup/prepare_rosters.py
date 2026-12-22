@@ -58,7 +58,7 @@ def prepare(registry, archive):
                     or r[47] not in ("Pass","PROVISIONAL_PASS","MERGE_PASS")):
                 raise ValueError(f"Unexpected historical membership {who}")
             t = times[who]
-            dates = calendar_bounds(person["date"])
+            dates = calendar_bounds(person["date"].replace("calBCE-", "calBCE - "))
             members[m] = dict(panel=name, genetic_id=who, master_id=m, source_row=indices[who],
                 group="focal", site=r[15].split(" (")[0], locality=r[15], lat=r[17], lon=r[18],
                 date=person["date"], early=dates[0] if dates else "NA", late=dates[1] if dates else "NA",

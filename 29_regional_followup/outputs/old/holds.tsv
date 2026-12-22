@@ -1,0 +1,4 @@
+panel	a	b	group_a	group_b	autosomes	minimum	maximum	status	prior
+lake_sevan	I18467	R11536	focal	focal	22	0.756006	1.02384	usable	1
+lake_sevan	I18470	R11675	focal	focal	22	0.783909	1.024399	usable	1
+middle_east	IRN23	IRN25	focal	focal	22	0.421426	0.602027	hold	1

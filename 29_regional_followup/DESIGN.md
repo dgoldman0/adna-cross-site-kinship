@@ -83,3 +83,17 @@ stable window only when at least 11 of 20 draws cover the same complete
 12 cM inside both baseline intersections. Do not pool the 40 draws.
 Changes across marker selection are sensitivity results. They cannot
 erase genome-wide leads or establish the false positive rate.
+
+## Additional check after the first review
+
+The initial five-panel run selected 116 unflagged comparisons and 83
+passed the four-track overlap check. That check alone says little
+about sensitivity to marker subsampling. Before interpreting the
+candidates, apply the same full-window priority test to **every**
+nomination in all nine main fits, including those without a common
+interval. Keep the primary four-track result, the genome-wide flags
+and the 11 previously specified replay fits. The two-direction vote
+test for nominations is a post hoc robustness check. Confirm that
+the repeated fits reproduce the original scores, controls and counts.
+Compare the Segizsay intervals at identical positions across the
+two panels. Their separate maxima need not occur on the same chromosome.
