@@ -1,0 +1,41 @@
+genetic_id	master_id	group	site	date	markers	assessment	reason
+ASZK-1_alt.SG	ASZK-1	jewish_anchor	Marosszentgyörgy-Kerekdomb (Mureș County, Gornești)	406-534 calCE (1648±18 BP) [R_Combine: (1648±18 BP, DeA-26539), (1616±19 BP, DeA-26559)]	905093	PROVISIONAL_PASS	alternate_assay
+I1116.DG	I1116	focal	Gomolava (Srem District, Sremska Mitrovica Municipality, Hrtkovci)	775-994 calCE (1125±26 BP, OxA-X-2648-37)	1119335	Pass	alternate_assay
+I1116.TW	I1116	focal	Gomolava (Srem District, Sremska Mitrovica Municipality, Hrtkovci)	775-994 calCE (1125±26 BP, OxA-X-2648-37)	1110269	Pass	alternate_assay
+I15485.AG	I15485	focal	Viminacium-Rit (Braničevo District, Požarevac Municipality, Kostolac)	100-300 CE	8434	CRITICAL	assessment
+I15491.AG	I15491	focal	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)	1-400 CE	45548	Pass	coverage
+I15493.AG	I15493	focal	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)	1-400 CE	9564	Pass	coverage
+I15496.AG	I15496	focal	Viminacium-Rit (Braničevo District, Požarevac Municipality, Kostolac)	200-300 CE	44492	Pass	coverage
+I15497.AG	I15497	focal	Viminacium-Rit (Braničevo District, Požarevac Municipality, Kostolac)	100-300 CE	5052	Pass	coverage
+I15498.AG	I15498	focal	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)	1-400 CE	15049	Pass	coverage
+I15499.AG	I15499	focal	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)	80-215 calCE (1895±20 BP, PSUAMS-8552)	43910	Pass	coverage
+I15501.AG	I15501	focal	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)	1-400 CE	12699	CRITICAL	assessment
+I15503.AG	I15503	focal	Viminacium-Vise-Grobalja (Braničevo District, Požarevac Municipality, Kostolac)	100-200 CE	28100	Questionable	assessment
+I15505.AG	I15505	focal	Viminacium-Rit (Braničevo District, Požarevac Municipality, Kostolac)	100-300 CE	3836	Questionable	assessment
+I15511.AG	I15511	focal	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)	1-400 CE	22037	Pass	coverage
+I15512.AG	I15512	focal	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)	1-400 CE	9349	Pass	coverage
+I15519.AG	I15519	focal	Viminacium-Rit (Braničevo District, Požarevac Municipality, Kostolac)	100-300 CE	4528	Questionable	assessment
+I15523.AG	I15523	focal	Viminacium-Vise-Grobalja (Braničevo District, Požarevac Municipality, Kostolac)	200-300 CE	22107	Pass	coverage
+I15530.AG	I15530	focal	Viminacium-Pécine (Braničevo District, Požarevac Municipality, Kostolac)	100-200 CE	8600	Pass	coverage
+I15536.AG	I15536	focal	Viminacium-Pécine (Braničevo District, Požarevac Municipality, Kostolac)	1-400 CE	10965	Pass	coverage
+I15538.AG	I15538	focal	Timacum-Minus-Kuline (Zaječar District, Knjaževac Municipality, Ravna)	892-989 calCE (1115±15 BP, PSUAMS-8592)	357402	Questionable	assessment
+I15547.AG	I15547	focal	Timacum-Minus-Slog (Zaječar District, Knjaževac Municipality, Ravna)	350-450 CE	42518	Pass	coverage
+I15550.AG	I15550	focal	Medijana (Nišava District, Niš Municipality, Medijana)	350-450 CE	17297	Pass	coverage
+I17623.AG	I17623	focal	Dukat (Vlorë County, Vlorë Municipality, Orikum)	800-1000 CE	5206	Pass	coverage
+I17642.AG	I17642	focal	Brăiliţa (Brăila, Vidin)	901-1029 calCE (1055±20 BP, PSUAMS-8307)	40055	Pass	coverage
+I19479.AG	I19479	focal	Kazanlak (Stara Zagora Province, Kazanlak Municipality)	300 BCE - 150 CE	2933	Questionable	assessment
+I19479.AG.TW	I19479	focal	Kazanlak (Stara Zagora Province, Kazanlak Municipality)	300 BCE - 150 CE	12928	Pass	coverage
+I19479.TW	I19479	focal	Kazanlak (Stara Zagora Province, Kazanlak Municipality)	300 BCE - 150 CE	10026	Pass	coverage
+I24343.AG	I24343	focal	Mala-Metaljka (Sisak-Moslavina County, Grad Glina)	433-578 calCE (1550±20 BP, UCIAMS-179779)	34042	PROVISIONAL_PASS	coverage
+I26776.AG	I26776	focal	Zadar-Poliklinika (Zadar County, Grad Zadar)	200-400 CE	683778	Questionable	assessment
+I28388.AG	I28388	focal	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	600-800 CE	842366	Pass	alternate_assay
+I28388.TW	I28388	focal	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	600-800 CE	1089870	Pass	alternate_assay
+I28394.AG	I28394	focal	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	700-900 CE	840762	Pass	alternate_assay
+I28394.TW	I28394	focal	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	700-900 CE	91703	Pass	alternate_assay
+I34287.TW	I34287	focal	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-500 CE	5922	Pass	coverage
+I34291.TW	I34291	focal	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-500 CE	2901	Questionable	assessment
+I35080.TW	I35080	focal	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-400 CE	3416	MERGE_QUESTIONABLE	assessment
+I4664.AG	I4664	focal	Lepenski-Vir (Bor District, Majdanpek Municipality, Boljetin)	130-320 calCE (1825±25 BP, OxA-25217)	21355	Pass	coverage
+I19991.AG	I19991	ref_iberia_ia	Monte Bernorio (Castilla y León, Palencia, Villarén de Valdivia)	200-1 BCE	407016	Pass	alternate_assay
+I8366.AG	I8366	ref_west_anatolia	İznik-Basilica (Marmara, Bursa, İznik)	500-700 CE	828254	Pass	alternate_assay
+I8366.TW	I8366	ref_west_anatolia	İznik-Basilica (Marmara, Bursa, İznik)	500-700 CE	1105174	Pass	alternate_assay

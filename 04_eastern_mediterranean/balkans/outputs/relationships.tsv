@@ -1,0 +1,18 @@
+a	b	group_a	group_b	archive_relation
+I15463	I15741	focal	focal	2.5d
+I15463	I15743	focal	focal	2.5d
+I15463	I15744	focal	focal	1.0d sisters
+I15741	I15743	focal	focal	2.5d
+I15741	I15744	focal	focal	2.5d
+I15743	I15744	focal	focal	2.5d
+I26702	I26708	focal	focal	1.0d siblings
+I26894	R3543	focal	focal	2.5d
+I28390	I34800	focal	focal	1.0d mother-son
+I33808	I33885	focal	focal	1.0d siblings
+I33808	I33888	focal	focal	2.5d
+I33809	I33893	jewish_anchor	jewish_anchor	2.5d
+I33810	I33886	focal	focal	2.0d
+I33885	I33888	focal	focal	2.5d
+I33886	I33888	focal	focal	2.0d
+I34290	I35082	focal	focal	2.5d
+I34292	I34297	focal	focal	1.0d

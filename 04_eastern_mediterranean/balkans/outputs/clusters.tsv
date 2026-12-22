@@ -1,0 +1,10 @@
+cluster_id	source	size	sites	cross_site	members
+BK_C01	ordinary	4	Trogir	0	I15463,I15741,I15743,I15744
+BK_C02	ordinary	2	Trogir-Dragulin	0	I26702,I26708
+BK_C03	ordinary	2	Gardun;Gardun-Tilurium	1	I26894,R3543
+BK_C04	ordinary	2	Nuštar	0	I28390,I34800
+BK_C05	ordinary	5	Hvar-Radošević	0	I33808,I33810,I33885,I33886,I33888
+BK_C06	ordinary	2	Hvar-Radošević	0	I33809,I33893
+BK_C07	ordinary	2	Hvar-Radošević	0	I34290,I35082
+BK_C08	ordinary	2	Hvar-Radošević	0	I34292,I34297
+BK_C09	augmented_with_distant	2	Sviloš-Kruševlje	0	R6693,R6701
