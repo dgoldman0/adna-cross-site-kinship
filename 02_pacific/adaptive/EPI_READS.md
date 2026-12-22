@@ -86,3 +86,41 @@ python3 -B epi_reads_figure.py
 python3 -B -m unittest -q
 python3 -B verify.py
 ```
+
+### Optional transfer of complete alignments with Globus
+
+The [ENA download guide](https://ena-docs.readthedocs.io/en/latest/retrieval/file-download.html#using-globus)
+links the EMBL-EBI Public Data collection. The [batch generator](ena_globus.py)
+maps each run URL in the [Epi inventory](outputs/epi_reads/inputs.tsv) to
+its collection path under `/vol1/run/`. It includes the archive MD5 for
+each of the four files, totaling 3,725,805,257 bytes. The same format
+works for the Saipan and Marianas inventories. Keep the range downloader
+for studies that require only part of an alignment.
+
+Use the [Globus CLI](https://docs.globus.org/cli/reference/transfer/) with
+a connected, private destination collection. Limit its writable paths to
+the public download directory and disable sharing. Set `DEST_ID` to the
+destination collection identifier and `DEST_DIR` to an empty directory
+on that collection. The example assumes the CLI runs on the receiving
+computer and the collection uses its absolute filesystem paths.
+
+```sh
+set -e
+manifest=outputs/epi_reads/inputs.tsv
+source_id=$(python3 -B ena_globus.py collection)
+mkdir -p work
+python3 -B ena_globus.py batch "$manifest" > work/epi.batch
+task=$(globus transfer "$source_id" "${DEST_ID:?}:${DEST_DIR:?}/" \
+    --batch work/epi.batch --verify-checksum --label "Epi public alignments PRJEB24938" \
+    --jmespath task_id --format UNIX)
+echo "$task"
+globus task wait --polling-interval 30 --timeout 3600 "$task"
+python3 -B ena_globus.py verify "$manifest" "$DEST_DIR"
+```
+
+If the one-hour wait expires or the terminal disconnects, use `globus task show` with the
+printed task identifier before submitting another transfer. Keep the
+receiving client online. Check the final byte counts, MD5 and SHA-256
+with the verification command above. The analysis reads from
+`work/epi_reads`. A transfer into a different directory leaves the study
+inputs and any existing partial downloads intact.
