@@ -97,3 +97,17 @@ test for nominations is a post hoc robustness check. Confirm that
 the repeated fits reproduce the original scores, controls and counts.
 Compare the Segizsay intervals at identical positions across the
 two panels. Their separate maxima need not occur on the same chromosome.
+
+## Local overlap in two observed triangles
+
+Inspection of the pairwise results found a chromosome 18 intersection
+at Bagheri-Tchala for I14601, I14617 and I14619, including the documented
+father and son. A second complete triangle at Baq’ah includes I3703,
+I6464 and I6567. These are selected examples. Before examining all
+qualifying starts, retain every baseline intersection at least 12 cM
+across the three pairs, two marker sets and two chromosome ends.
+For each direction and pair recover all starts supported by at least
+11 of 20 priority draws. Test for a common start inside the interval
+on the same chromosome in all six comparisons. This is a post hoc
+coordinate check. Shared coordinates need not reflect inheritance
+of the same parental copy. Do not assign a pedigree from this test.
