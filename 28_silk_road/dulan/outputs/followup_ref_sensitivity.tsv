@@ -1,0 +1,7 @@
+a	b	ref_panel	ref_n	markers	sites	best_model	lr_onlyAB_1	lr_onlyAB_2	lr_onlyAB_3	lr_onlyAB_4	margin_2_vs_1	margin_2_vs_3
+BB2005	BB2011	tibet_qinghai	97	all	12616	onlyAB_2	123.3898	169.528	156.4082	138.5815	46.1382	13.1198
+BB2005	BB2011	tibet_qinghai	97	tv	3748	onlyAB_2	42.5508	48.7553	39.6341	29.5401	6.2045	9.1212
+BB2005	BB2011	nepal_himalaya	24	all	10994	onlyAB_2	125.9122	174.2705	160.8145	142.9141	48.3583	13.456
+BB2005	BB2011	nepal_himalaya	24	tv	3316	onlyAB_2	39.5822	44.2591	34.5319	24.2921	4.6769	9.7272
+BB2005	BB2011	north_china	20	all	2697	onlyAB_1	47.5854	46.73	34.9734	23.6549	-0.8554	11.7567
+BB2005	BB2011	north_china	20	tv	717	onlyAB_1	11.384	10.4459	6.8232	3.9011	-0.9382	3.6226

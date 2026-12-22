@@ -1,0 +1,9 @@
+a	b	ref_panel	ref_n	markers	sites	best_model	lr_onlyAB_1	lr_onlyAB_2	lr_onlyAB_3	lr_onlyAB_4	pm_all_c10_total12	pm_all_c10_longest	pm_tv_c4_total12
+C388	C392	xinjiang_all95	95	all	33322	onlyAB_4	-449.79	22.3898	36.0973	39.0705	154.0	87.0	158.0
+C388	C392	xinjiang_all95	95	tv	17047	onlyAB_4	-219.9727	24.5661	34.8101	35.3987	154.0	87.0	158.0
+C388	C392	xinjiang_matched40	40	all	30955	onlyAB_4	-489.7826	22.684	36.4603	39.3318	201.0	87.5	58.5
+C388	C392	xinjiang_matched40	40	tv	14402	onlyAB_4	-231.3107	12.68	23.0774	24.2169	201.0	87.5	58.5
+C388	C392	central_asia100	100	all	33382	onlyAB_4	-409.6749	28.6279	42.0489	44.7057	248.0	87.0	137.0
+C388	C392	central_asia100	100	tv	17235	onlyAB_3	-201.6668	27.1116	36.3014	36.0762	248.0	87.0	137.0
+C388	C392	xinjiang_distant40	40	all	31764	onlyAB_4	-462.9834	29.7301	43.4565	46.0004	198.0	87.0	39.5
+C388	C392	xinjiang_distant40	40	tv	15380	onlyAB_4	-190.3337	25.7186	35.6749	36.046	198.0	87.0	39.5

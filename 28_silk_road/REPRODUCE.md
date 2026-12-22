@@ -8,15 +8,18 @@ Run from `28_silk_road/` using Python 3.10+:
 
 ```sh
 python3 -B verify.py --builder ../../genetic-network-discovery
+python3 -B xinjiang/verify.py --builder ../../genetic-network-discovery
 ```
 
-Omit `--builder` to run purely with the Python standard library (skipping `genetic_network.model.Panel` re-parse while still checking all JSON/TSV schemas, SHA-256 digests, control counts, and cross-table invariants).
+Omit `--builder` to run purely with the Python standard library (skipping `genetic_network.model.Panel` re-parse while still checking all JSON/TSV schemas, SHA-256 digests, control counts, follow-up invariants, and cross-table invariants).
 
 ## 2. Full replay from public `AADR v66.p1`
 
 Set `AADR` to a directory containing `v66.p1_1240K.aadr.PUB.anno`, `v66.p1_2M_compatibility.aadr.patch.PUB.ind`, `v66.p1_2M_compatibility.aadr.patch.PUB.snp`, and `2M.geno.zst` matching the SHA-256 digests in [`outputs/inputs.tsv`](outputs/inputs.tsv). Set `DISCOVERY` and `REGISTRY` to sibling checkouts of `genetic-network-discovery` and `genetic-networks`, and `REFS` to a directory containing YFull 14 (`y.json`) and PhyloTree RSRS 17.2 (`mt.xml`).
 
 ```sh
+# --- Substudies 28A (Dulan) & 28B (Hetian) ---
+
 # 1. Freeze rosters, exclusions, recorded AADR controls, and archive checksums
 python3 -B cohort.py --archive "$AADR"
 
@@ -30,9 +33,31 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
 OPENBLAS_NUM_THREADS=1 \
   python3 -B audit_and_export.py --archive "$AADR" --builder "$DISCOVERY"
 
-# 4. Run Discovery uniparental lineage & date comparison against genetic-networks/current (~2 s)
+# 4. Run deep follow-up robustness suite: 22-chr LOCO jackknife, multi-reference &
+#    ancestry-matched sensitivity, 6-class substitution audit, forward/reverse stability,
+#    and un-gated Stage-2 pHMM for Hetian C388 x C392 (~65 s at 12 workers)
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+  python3 -B followup.py --archive "$AADR" --builder "$DISCOVERY" --workers 12
+
+# --- Substudy 28C (Full Xinjiang, n = 153, 38 sites) ---
+
+# 5. Freeze Xinjiang roster, exclusions, controls, and archive checksums
+python3 -B xinjiang/cohort.py --archive "$AADR"
+
+# 6. Run identity audit, 3 era-stratified adaptive + forward/reverse stability fits,
+#    single-allele IBD spans, hub-centered 70-model trios, and panel export (~85 s at 12 workers)
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+  python3 -B xinjiang/score.py --archive "$AADR" --builder "$DISCOVERY" --workers 12
+
+# 7. Run era-stratified cross-site and trio third-edge audit (~15 s)
+OPENBLAS_NUM_THREADS=1 \
+  python3 -B xinjiang/audit.py --archive "$AADR" --builder "$DISCOVERY"
+
+# --- Shared Discovery lineage comparison & offline verification ---
+
+# 8. Run Discovery uniparental lineage & date comparison for Dulan, Hetian, and Xinjiang (~2 s)
 python3 -B lineages.py --registry "$REGISTRY" --builder "$DISCOVERY" --refs "$REFS"
 
-# 5. Verify all outputs
+# 9. Verify all Study 28 outputs (28A, 28B, and 28C)
 python3 -B verify.py --builder "$DISCOVERY"
 ```

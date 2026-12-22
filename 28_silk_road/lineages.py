@@ -143,9 +143,18 @@ def main():
             path=lineage_path(br, par_maps[sys_k]),
         ))
 
-    for site_name in ("dulan", "hetian"):
+    for site_name in ("dulan", "hetian", "xinjiang"):
         sout = HERE / site_name / "outputs"
-        focal = [r for r in read(sout / "people.tsv") if r["group"] == "focal"]
+        if site_name == "xinjiang":
+            clusters = read(sout / "clusters.tsv")
+            member_cluster = {}
+            for cl in clusters:
+                for m in cl["members"].split(","):
+                    member_cluster[m] = cl["cluster_id"]
+            focal = [r for r in read(sout / "people.tsv") if r["master_id"] in member_cluster]
+        else:
+            member_cluster = {}
+            focal = [r for r in read(sout / "people.tsv") if r["group"] == "focal"]
         matches = []
         for fp in focal:
             fe, fl = int(fp["early"]), int(fp["late"])
@@ -159,7 +168,7 @@ def main():
                     state, shared = compare_branches(norm_q, q_path, nc["norm_branch"], nc["path"])
                     if state != "none":
                         gap = min_birth_gap(fe, fl, nc["early"], nc["late"])
-                        matches.append(dict(
+                        row = dict(
                             focal_master=fp["master_id"],
                             focal_id=fp["genetic_id"],
                             focal_date=fp["date"],
@@ -174,14 +183,19 @@ def main():
                             shared_node=shared,
                             min_birth_gap_yr=gap,
                             within_180yr=int(gap <= 180),
-                        ))
+                        )
+                        if site_name == "xinjiang":
+                            row["cluster_id"] = member_cluster[fp["master_id"]]
+                            row["focal_site"] = fp["site"]
+                        matches.append(row)
         matches.sort(key=lambda r: (r["min_birth_gap_yr"], r["match_type"] != "exact", r["focal_master"], r["net_person"]))
-        write(
-            sout / "lineage_matches.tsv",
-            matches,
-            ["focal_master", "focal_id", "focal_date", "system", "focal_branch", "net_person", "net_panels",
-             "net_site", "net_date", "net_branch", "match_type", "shared_node", "min_birth_gap_yr", "within_180yr"],
-        )
+        cols = [
+            "focal_master", "focal_id", "focal_date", "system", "focal_branch", "net_person", "net_panels",
+            "net_site", "net_date", "net_branch", "match_type", "shared_node", "min_birth_gap_yr", "within_180yr",
+        ]
+        if site_name == "xinjiang":
+            cols = ["cluster_id", "focal_site"] + cols
+        write(sout / "lineage_matches.tsv", matches, cols)
         n180 = sum(r["within_180yr"] for r in matches)
         n_exact = sum(1 for r in matches if r["match_type"] == "exact")
         n_exact180 = sum(1 for r in matches if r["match_type"] == "exact" and r["within_180yr"])

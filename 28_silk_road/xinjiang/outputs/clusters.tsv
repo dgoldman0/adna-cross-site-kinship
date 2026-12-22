@@ -1,0 +1,16 @@
+cluster_id	size	sites	cross_site	members
+XJ_C01	2	Jierzankale	0	C1197,C1203
+XJ_C02	2	Jierzankale	0	C1220,C1227
+XJ_C03	3	Liushui;Wutulan	1	C1235,C1633,C1635
+XJ_C04	2	Jirentaigoukou	0	C1362,C1368
+XJ_C05	2	Kuokesuxi	0	C1673,C1675
+XJ_C06	2	Tuoganbai	0	C1699,C1703
+XJ_C07	2	Kalatasi	0	C1705,C1706
+XJ_C08	3	Chaganguole;Xianshuiquangucheng	1	C2032,C2043,C2045
+XJ_C09	2	Caishichang	0	C3314,C3315
+XJ_C10	3	Zhagunluke	0	C3671,C830,C833
+XJ_C11	2	Hetian	0	C390,C402
+XJ_C12	2	Abusanteer	0	C4127,C4132
+XJ_C13	2	Wulanbuluke	0	C4278,C4280
+XJ_C14	2	Tangbalesayi	0	C785,C787
+XJ_C15	3	Zhagunluke	0	C812,C814,C822

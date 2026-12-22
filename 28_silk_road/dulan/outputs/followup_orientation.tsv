@@ -1,0 +1,5 @@
+site	fit	a	b	direction	mode	z	z_tv	ratio	ratio_tv	original	joint	baseline	priority_passes	priority_votes	priority_window	density_votes
+dulan	main	BB2005	BB2011	forward	adaptive_stability	12.3601	6.3443	0.843696	0.842413	segment	1	11:32.99:115.59	19	19	11:33.23:45.23	20
+dulan	main	BB2005	BB2011	reverse	adaptive_stability	12.3601	6.3443	0.843696	0.842413	segment	1	11:32.99:115.59	19	19	11:33.23:45.23	20
+dulan	nepal	BB2005	BB2011	forward	adaptive_stability	12.9399	6.7228	0.845485	0.849531	segment	1	11:15.30:112.58	14	12	11:19.56:31.56	20
+dulan	nepal	BB2005	BB2011	reverse	adaptive_stability	12.9399	6.7228	0.845485	0.849531	segment	1	11:15.30:112.58	14	12	11:19.56:31.56	20

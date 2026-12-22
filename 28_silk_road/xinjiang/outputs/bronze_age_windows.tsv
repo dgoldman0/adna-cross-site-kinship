@@ -1,0 +1,2 @@
+a	b	window	start_bp	end_bp	all_sites	all_observed	all_expected	all_ratio	tv_sites	tv_observed	tv_expected	tv_ratio	r00_excess	r11_excess	both_alleles_excess	geography	priority_votes_fwd	priority_votes_rev
+C1699	C1703	7:95.31:107.31	80251586	93682253	1008	233.0	331.2796	0.7033	225	53.0	74.7234	0.7093	21.51	61.36	1	within_site	20	20

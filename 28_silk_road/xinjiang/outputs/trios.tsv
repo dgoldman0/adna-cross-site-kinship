@@ -1,0 +1,9 @@
+cluster_id	a	b	c	sites	markers	sites_n	best_model	best_log_ratio	models_within_2ll	n_models_within_2ll
+XJ_C03	C1235	C1633	C1635	Liushui;Wutulan	all	33597	separate_3_1	156.9854	separate_2_1,separate_3_1	2
+XJ_C03	C1235	C1633	C1635	Liushui;Wutulan	tv	16547	separate_3_1	101.2085	separate_2_1,separate_3_1	2
+XJ_C08	C2032	C2043	C2045	Chaganguole;Xianshuiquangucheng	all	33613	branches_2_3	44.8456	descent_2_3,reverse_2_3,branches_2_3	3
+XJ_C08	C2032	C2043	C2045	Chaganguole;Xianshuiquangucheng	tv	16177	separate_2_3	29.6089	separate_2_2,descent_2_3,reverse_2_3,separate_2_3,branches_2_3	5
+XJ_C10	C3671	C833	C830	Zhagunluke	all	44239	descent_2_3	497.9078	descent_2_3,reverse_2_3,branches_2_3	3
+XJ_C10	C3671	C833	C830	Zhagunluke	tv	30972	branches_2_3	322.0314	descent_2_3,reverse_2_3,branches_2_3	3
+XJ_C15	C814	C812	C822	Zhagunluke	all	25130	descent_2_1	331.7995	descent_2_1,reverse_2_1,separate_2_1,branches_2_1	4
+XJ_C15	C814	C812	C822	Zhagunluke	tv	9141	separate_2_1	112.9951	separate_2_1	1

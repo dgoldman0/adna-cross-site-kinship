@@ -1,0 +1,51 @@
+genetic_id	master_id	site	date	markers	assessment	reason
+AYIM22BY.AG	AYIM22BY	Ayituohan (Xinjiang, Aletai Region, Habahe County)	2844-2474 calBCE (4060±30 BP, Beta)	650562	Questionable	assessment
+C1194.AG	C1194	Jierzankale (Jirzankal) (Xinjiang, Kashi (Kashgar) Region, Tashikuergan (Taxkorgan) County)	750-350 BCE	563305	Questionable	assessment
+C1206.AG	C1206	Jierzankale (Jirzankal) (Xinjiang, Kashi (Kashgar) Region, Tashikuergan (Taxkorgan) County)	800-1 BCE	545963	Questionable	assessment
+C1221.AG	C1221	Jierzankale (Jirzankal) (Xinjiang, Kashi (Kashgar) Region, Tashikuergan (Taxkorgan) County)	750-350 BCE	511662	Questionable	assessment
+C1222.AG	C1222	Jierzankale (Jirzankal) (Xinjiang, Kashi (Kashgar) Region, Tashikuergan (Taxkorgan) County)	750-350 BCE	550816	Questionable	assessment
+C1229.AG	C1229	Jierzankale (Jirzankal) (Xinjiang, Kashi (Kashgar) Region, Tashikuergan (Taxkorgan) County)	750-350 BCE	582985	Questionable	assessment
+C1246.AG	C1246	Liushui (Xinjiang, Hetian(Hotan / Khotan) Region, Yutian (Keriya) County)	893-795 calBCE	316523	Questionable	assessment
+C1364.AG	C1364	Jirentaigoukou (Xinjiang, Yili Region, Nileke County)	400-100 BCE	452421	Questionable	assessment
+C1366.AG	C1366	Jirentaigoukou (Xinjiang, Yili Region, Nileke County)	400-100 BCE	478015	Questionable	assessment
+C1637.AG	C1637	Wutulan (Xinjiang, Yili Region, Nileke County)	349-57 calBCE	220796	Questionable	assessment
+C1653.AG	C1653	Junmachanyilian (Xinjiang, Yili Region, Tekesi County)	1308-1435 calCE	205676	Questionable	assessment
+C1658.AG	C1658	Ayousaigoukou (Xinjiang, Yili Region, Xinyuan County)	392-204 calBCE	449662	MERGE_QUESTIONABLE	assessment
+C1658_alt.AG	C1658	Ayousaigoukou (Xinjiang, Yili Region, Xinyuan County)	392-204 calBCE	522380	PROVISIONAL_CRITICAL	assessment
+C1658_d.AG	C1658	Ayousaigoukou (Xinjiang, Yili Region, Xinyuan County)	392-204 calBCE	27290	PROVISIONAL_PASS	damage_restricted
+C1660.AG	C1660	Ayousaigoukou (Xinjiang, Yili Region, Xinyuan County)	800-400 BCE	208380	CRITICAL	assessment
+C1664.AG	C1664	Kuokesuxi (Xinjiang, Yili Region, Tekesi County)	144-24 calBCE	529560	Questionable	assessment
+C1668.AG	C1668	Kuokesuxi (Xinjiang, Yili Region, Tekesi County)	350-58 calBCE	498708	Questionable	assessment
+C1672.AG	C1672	Kuokesuxi (Xinjiang, Yili Region, Tekesi County)	396-198 calBCE	319185	Questionable	assessment
+C1677.AG	C1677	Simutasi (Xinjiang, Yili Region, Zhaosu County)	993-1157 calCE	194598	Questionable	assessment
+C1700.AG	C1700	Tuoganbai (Xinjiang, Aletai Region, Habahe County)	2400-2100 BCE	775905	Questionable	assessment
+C1702.AG	C1702	Tuoganbai (Xinjiang, Aletai Region, Habahe County)	2400-2100 BCE	729189	Questionable	assessment
+C1704.AG	C1704	Tuoganbai (Xinjiang, Aletai Region, Habahe County)	2400-2100 BCE	636545	Questionable	assessment
+C1711.AG	C1711	Dongtalede (Xinjiang, Aletai Region, Habahe County)	800-400 BCE	885273	PROVISIONAL_QUESTIONABLE	assessment
+C1712.AG	C1712	Dongtalede (Xinjiang, Aletai Region, Habahe County)	892-993 calCE	455289	Questionable	assessment
+C2046.AG	C2046	Chaganguole (Chagangole) (Xinjiang, Aletai Region, Qinghe County)	2198-1977 calBCE	377178	Questionable	assessment
+C2057.AG	C2057	Sandaohaizi (Xinjiang, Aletai Region, Qinghe County)	800-1 BCE	4823	CRITICAL	assessment
+C3316.AG	C3316	Guanjingtai (Xinjiang, Yili Region, Nileke County)	200 BCE - 50 CE	812468	Questionable	assessment
+C3319.AG	C3319	Caishichang (Xinjiang, Yili Region, Nileke County)	800-1 BCE	544558	CRITICAL	assessment
+C3324.AG	C3324	G218 (Xinjiang, Yili Region, Nileke County)	386-203 calBCE	817992	Questionable	assessment
+C3324_d.AG	C3324	G218 (Xinjiang, Yili Region, Nileke County)	386-203 calBCE	9380	Pass	damage_restricted
+C3325.AG	C3325	G218 (Xinjiang, Yili Region, Nileke County)	200 BCE - 50 CE	689951	Questionable	assessment
+C3341.AG	C3341	G218 (Xinjiang, Yili Region, Nileke County)	2865-2576 calBCE	464658	Questionable	assessment
+C3359.AG	C3359	Zeketai (Xinjiang, Yili Region, Xinyuan County)	200 BCE - 50 CE	510601	Questionable	assessment
+C3363.AG	C3363	Axile (Xinjiang, Yili Region, Xinyuan County)	397-209 calBCE	694344	Questionable	assessment
+C3625.AG	C3625	Shanpula (Sampula) (Xinjiang, Hetian Region, Luopu County)	50-250 BCE	199123	CRITICAL	assessment
+C3666.AG	C3666	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	200 BCE - 50 CE	496841	Questionable	assessment
+C390_alt1.AG	C390	Hetian (Xinjiang, Hetian Region, Luopu County)	200-400 CE	560000	MERGE_PASS	alternate_assay
+C390_alt2.AG	C390	Hetian (Xinjiang, Hetian Region, Luopu County)	200-400 CE	734581	PROVISIONAL_CRITICAL	assessment
+C390_d.AG	C390	Hetian (Xinjiang, Hetian Region, Luopu County)	200-400 CE	177962	PROVISIONAL_PASS	damage_restricted
+C627.AG.SG	C627	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	400-50 BCE	229347	Pass	alternate_assay
+C627_alt.AG	C627	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	400-50 BCE	439924	Pass	alternate_assay
+C628.AG	C628	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	355-114 calBCE	236046	CRITICAL	assessment
+C629.AG	C629	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	950-1050 BCE	361582	PROVISIONAL_QUESTIONABLE	assessment
+C783.AG	C783	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	950-1050 BCE	166203	CRITICAL	assessment
+C785.AG.SG	C785	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	400-50 BCE	811612	MERGE_PASS	alternate_assay
+C792.AG	C792	Dongmaili (Xinjiang, Yili Region, Nileke County)	750-350 BCE	325272	Questionable	assessment
+C794.AG	C794	Habahe (Xinjiang, Aletai Region, Habahe County)	2624-2472 calBCE	176200	Questionable	assessment
+C818.AG	C818	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	550 BCE - 100 CE	279869	Questionable	assessment
+C836.AG	C836	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	550 BCE - 100 CE	454933	Questionable	assessment
+G218M5-2.AG	G218M5-2	G218 (Xinjiang, Yili Region, Nileke County)	2910-2697 calBCE (4230±30 BP, Beta)	375934	Questionable	assessment

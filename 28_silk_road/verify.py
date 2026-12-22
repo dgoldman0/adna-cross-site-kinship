@@ -114,6 +114,35 @@ def verify_dulan(builder=None):
         require(abs(float(r["obs1"]) - float(r["exp1"])) <= 6 * float(r["se1"]) + 1e-6, "Dulan transmission 1")
         require(abs(float(r["obs2"]) - float(r["exp2"])) <= 6 * float(r["se2"]) + 1e-6, "Dulan transmission 2")
 
+    # Deep follow-up checks (LOCO, 3-ref sensitivity, 6-class substitutions, fwd/rev orientation)
+    d_loco = read_tsv(sout / "followup_loco.tsv")
+    require(len(d_loco) == 46, "Dulan LOCO row count")
+    for r in d_loco:
+        if int(r["omitted_chr"]) > 0:
+            require(r["best_model"] == "onlyAB_2", f"Dulan LOCO expected onlyAB_2 at omit={r['omitted_chr']}/{r['markers']}")
+            require(float(r["margin_2_vs_1"]) > 1.0 and float(r["margin_2_vs_3"]) > 7.0, "Dulan LOCO margins")
+
+    d_ref = {(r["ref_panel"], r["markers"]): r for r in read_tsv(sout / "followup_ref_sensitivity.tsv")}
+    require(len(d_ref) == 6, "Dulan ref sensitivity row count")
+    for rp in ("tibet_qinghai", "nepal_himalaya"):
+        for mk in ("all", "tv"):
+            require(d_ref[(rp, mk)]["best_model"] == "onlyAB_2", f"Dulan ref {rp}/{mk} onlyAB_2")
+
+    d_sub = read_tsv(sout / "followup_substitutions.tsv")
+    require(len(d_sub) == 18, f"Expected 18 Dulan substitution rows (3 regions x 6 classes), got {len(d_sub)}")
+    for reg in ("genome_wide", "chr11", "non_chr11"):
+        cls_set = {r["sub_class"] for r in d_sub if r["region"] == reg}
+        require(cls_set == {"C/T", "A/G", "A/C", "A/T", "C/G", "G/T"}, f"Missing sub classes in Dulan {reg}")
+    for r in d_sub:
+        if r["region"] == "chr11" and r["is_tv"] == "1":
+            require(float(r["ratio"]) < 0.65 and r["both_alleles"] == "1", f"Dulan chr11 TV {r['sub_class']}")
+
+    d_ori = {(r["fit"], r["direction"]): r for r in read_tsv(sout / "followup_orientation.tsv")}
+    require(len(d_ori) == 4, "Dulan orientation row count")
+    for fn in ("main", "nepal"):
+        require(d_ori[(fn, "forward")]["priority_votes"] == d_ori[(fn, "reverse")]["priority_votes"], f"Dulan {fn} fwd==rev votes")
+        require(d_ori[(fn, "forward")]["priority_window"] == d_ori[(fn, "reverse")]["priority_window"], f"Dulan {fn} fwd==rev window")
+
     # Portable panel validation
     panel_lines = [json.loads(line) for line in (sout / "panel.jsonl").read_text(encoding="utf-8").splitlines() if line.strip()]
     persons = [r for r in panel_lines if r["kind"] == "person"]
@@ -195,6 +224,41 @@ def verify_hetian():
         require(abs(float(r["obs1"]) - float(r["exp1"])) <= 6 * float(r["se1"]) + 1e-6, "Hetian transmission 1")
         require(abs(float(r["obs2"]) - float(r["exp2"])) <= 6 * float(r["se2"]) + 1e-6, "Hetian transmission 2")
 
+    # Deep follow-up checks (ancestry profile, 4-ref sensitivity, 22-chr LOCO, 6-class ss.minus, un-gated pHMM)
+    h_anc = read_tsv(sout / "followup_hetian_ancestry.tsv")
+    require(len(h_anc) == 8, "Hetian ancestry profile 8 burials")
+
+    h_ref = {(r["ref_panel"], r["markers"]): r for r in read_tsv(sout / "followup_ref_sensitivity.tsv")}
+    require(len(h_ref) == 8, "Hetian 4-ref sensitivity row count")
+    require(h_ref[("xinjiang_matched40", "all")]["best_model"] == "onlyAB_4" and float(h_ref[("xinjiang_matched40", "all")]["lr_onlyAB_4"]) > 39.0, "Hetian matched40 all")
+    require(h_ref[("xinjiang_matched40", "tv")]["best_model"] == "onlyAB_4" and float(h_ref[("xinjiang_matched40", "tv")]["lr_onlyAB_4"]) > 24.0, "Hetian matched40 tv")
+
+    h_loco = read_tsv(sout / "followup_loco.tsv")
+    require(len(h_loco) == 92, "Hetian LOCO row count")
+    for r in h_loco:
+        require(r["best_model"] == "onlyAB_4", f"Hetian LOCO expected onlyAB_4 at {r['ref_panel']}/{r['omitted_chr']}/{r['markers']}")
+        require(float(r["lr_onlyAB_4"]) > 10.0, f"Hetian LOCO LLR floor at {r['ref_panel']}/{r['omitted_chr']}/{r['markers']}")
+
+    h_sub = read_tsv(sout / "followup_substitutions.tsv")
+    require(len(h_sub) == 24, f"Expected 24 Hetian substitution rows (4 regions x 6 classes), got {len(h_sub)}")
+    for reg in ("chr5_3.5_90.5cM", "chr8_48_119cM", "six_candidate_chrs", "other_16_chrs"):
+        cls_set = {r["sub_class"] for r in h_sub if r["region"] == reg}
+        require(cls_set == {"C/T", "A/G", "A/C", "A/T", "C/G", "G/T"}, f"Missing sub classes in Hetian {reg}")
+    chr5_sub = {r["sub_class"]: r for r in h_sub if r["region"] == "chr5_3.5_90.5cM"}
+    for cls, row in chr5_sub.items():
+        require(float(row["ratio"]) < 0.78 and row["both_alleles"] == "1", f"Hetian chr5 {cls} check")
+    max_tv_chr5 = max(float(chr5_sub[c]["ratio"]) for c in ("A/C", "A/T", "C/G", "G/T"))
+    min_ts_chr5 = min(float(chr5_sub[c]["ratio"]) for c in ("C/T", "A/G"))
+    require(max_tv_chr5 < min_ts_chr5, "Hetian chr5 TV mismatch ratio must sit below transitions")
+
+    h_ug = read_tsv(sout / "followup_ungated_phmm.tsv")
+    require(len(h_ug) == 21, f"Expected 21 un-gated pHMM rows, got {len(h_ug)}")
+    for fn in ("main", "central_asia"):
+        for mk in ("all", "tv"):
+            for dr in ("forward", "reverse"):
+                c5 = [r for r in h_ug if r["fit"] == fn and r["mode"] == mk and r["direction"] == dr and r["chrom"] == "5"]
+                require(len(c5) == 1 and float(c5[0]["span_cm"]) >= 87.0 and float(c5[0]["llr"]) >= 10.0, f"Hetian ungated chr5 {fn}/{mk}/{dr}")
+
     # No premature automatic panel.jsonl in Hetian
     require(not (sout / "panel.jsonl").exists(), "Hetian should not emit automatic panel.jsonl")
 
@@ -217,7 +281,13 @@ def main():
     verify_dulan(args.builder)
     verify_hetian()
     verify_summary_and_lineages()
-    print("Study 28 (28_silk_road) verification passed: all inputs, controls, Dulan panel, Hetian audits, trios, and lineage tables verified.")
+    sys.path.insert(0, str(HERE / "xinjiang"))
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("xinjiang_verify", HERE / "xinjiang/verify.py")
+    xj_mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(xj_mod)
+    xj_mod.verify_xinjiang(args.builder)
+    print("Study 28 (28_silk_road: Dulan, Hetian, Xinjiang) verification passed: all inputs, controls, follow-ups, panels, trios, targeted audits, and lineage tables verified.")
 
 
 if __name__ == "__main__":

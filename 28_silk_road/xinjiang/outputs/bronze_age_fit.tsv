@@ -1,0 +1,7 @@
+fit	people	floor	sites	tv	held	train	validate	markers	pairs	flat_rmse	adaptive_rmse	leaves	stable
+bronze_age	27	8	435885	88585	0	1	2	all	347	0.0206183	0.0198627	2	1
+bronze_age	27	8	435885	88585	0	1	2	tv	347	0.0381608	0.0376631	2	1
+bronze_age	27	8	435885	88585	1	2	0	all	347	0.0208264	0.0206529	2	1
+bronze_age	27	8	435885	88585	1	2	0	tv	344	0.0412147	0.0416627	2	1
+bronze_age	27	8	435885	88585	2	0	1	all	344	0.0197359	0.0192321	2	1
+bronze_age	27	8	435885	88585	2	0	1	tv	343	0.0378513	0.037568	2	1
