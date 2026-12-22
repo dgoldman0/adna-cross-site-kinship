@@ -108,6 +108,8 @@ The [Study 28 follow-up](03_adaptive_kinship/followup/README.md) compared 152 po
 
 - [Study 30. Family-based haplotype search](30_family_haplotypes/README.md) tested whether a parent and child help identify a third person carrying the transmitted chromosome copy. Joint ranking and the sum of the two pair scores each recovered seven of ten scorable recorded triples. At Bagheri-Tchala in Armenia, two adjacent windows on chromosome 8 favored a shared copy in four men. Physical gaps and changes in support across the chromosome leave the endpoints and age unresolved. The ranking remains experimental.
 
+- [Study 31. Searching by chromosome position](31_inverted_search/README.md) ranked possible shared copies by how well their surrounding markers could distinguish two ancestral ages. The ranking improved on random selection by 15–16 percentage points under stress. None of the 164 distinct combinations of people and location reviewed met the dating standard. The experiment supports a read-only inventory of leads. The dating score remains experimental.
+
 ### Proposed regional studies
 
 | Study | Proposed investigations |

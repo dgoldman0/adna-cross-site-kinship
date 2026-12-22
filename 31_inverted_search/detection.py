@@ -11,7 +11,7 @@ def bank(calls):
     return z, o, (o + .5)/(z + o + 1), (z >= 2) & (o >= 2) & (z+o >= 14)
 
 
-def screen(x, marker, mid, pairs, triples, table):
+def screen(x, marker, mid, pairs, triples, table, gates=None):
     # x is person by replicate by marker, with any value >=2 missing.
     n = x.shape[1]
     measurable = np.ones(n, bool)
@@ -24,8 +24,11 @@ def screen(x, marker, mid, pairs, triples, table):
         same = x[a] == x[b]
         count = (both & ~marker).sum(axis=1)
         differences = (both & ~same & ~marker).sum(axis=1)
-        direct &= ((count >= 120) & (background > 0) & (background < 1)
-                   & (count*background - differences >= 3.75*np.sqrt(count*background*(1-background))))
+        flag = ((count >= 120) & (background > 0) & (background < 1)
+                & (count*background - differences >= 3.75*np.sqrt(count*background*(1-background))))
+        direct &= flag
+        if gates is not None:
+            gates[a,b] = flag
         live = both & valid
         measurable &= ((live & marker).sum(axis=1) >= 35) & ((live & ~marker).sum(axis=1) >= 120)
         p = np.where(x[a] == 1, freq, 1-freq)
@@ -52,7 +55,7 @@ def screen(x, marker, mid, pairs, triples, table):
     return measurable, support & measurable, direct, strict, weakest
 
 
-def check_core(g, s, data, counts, table, members, bounds, item):
+def check_core(g, s, data, counts, table, members, bounds, item, trace=None):
     chrom, lo, mid, hi = bounds
     tv = s.tv[lo:hi]
     people = range(len(members))
@@ -73,8 +76,8 @@ def check_core(g, s, data, counts, table, members, bounds, item):
     for three in combinations(people, 3):
         z, o, _, valid = frequencies(three)
         triples[three] = z, o, valid
-    def assess(x):
-        return screen(x, tv, mid-lo, pairs, triples, table)
+    def assess(x, gates=None):
+        return screen(x, tv, mid-lo, pairs, triples, table, gates)
 
     ok, passed, blind, strict, value = assess(observed[:, None, :])
     require(ok[0] and passed[0] and int(blind[0]) == int(item["direct"]), "Original core")
@@ -106,11 +109,21 @@ def check_core(g, s, data, counts, table, members, bounds, item):
             inherit = (rng.random(size, dtype=np.float32) < .5) & shared
             calls = np.where(inherit, founder, rng.random(size, dtype=np.float32) < freq)
             x[i] = np.where(observed[i] < 2, calls, 2)
-        good, match, hit, *_ = assess(x)
+        gates = {}
+        good, match, hit, *_ = assess(x, gates)
         require(good.all(), "Changed masks")
         name = "insert" if shared else "background"
         info[name + "_checked"] = int(match.sum())
         info[name + "_direct"] = int((match & hit).sum())
+        if trace is not None:
+            connected = np.zeros((len(people), REPS), bool)
+            connected[0] = True
+            for _ in range(len(people)-1):
+                for (a, b), flag in gates.items():
+                    connected[b] |= flag & connected[a]
+                    connected[a] |= flag & connected[b]
+            trace[name+"_any"] = int((match & np.logical_or.reduce(list(gates.values()))).sum())
+            trace[name+"_connected"] = int((match & connected.all(axis=0)).sum())
         if shared:
             detected = match & hit
     return info, detected

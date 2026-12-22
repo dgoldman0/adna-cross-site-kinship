@@ -179,5 +179,5 @@ from a possible family, it can show which local inheritance assignments
 fit, where the preferred assignment changes and how much support remains
 on either side of a gap. The [four-person table](outputs/joint_summary.tsv)
 and [separate sides](outputs/flanks.tsv) illustrate the output. The
-seven-of-ten result concerns relative retrieval alone. [Study 31](../31_inverted_search/DESIGN.md)
+seven-of-ten result concerns relative retrieval alone. [Study 31](../31_inverted_search/README.md)
 starts from chromosome regions and evaluates the prospects for dating.

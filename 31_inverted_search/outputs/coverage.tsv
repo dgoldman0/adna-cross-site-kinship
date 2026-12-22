@@ -1,0 +1,7 @@
+policy	group	records	linked_pairs	intervals	searchable_intervals	searchable_pairs	covered_intervals	covered_pairs	nominated_intervals	nominated_pairs	recovered_intervals	recovered_pairs
+regional	all	NA	248	2817	2383	223	2361	204	1393	152	1338	149
+regional	parent_child	21	18	414	145	10	143	8	6	4	6	4
+regional	outside	NA	56	85	85	56	85	56	36	29	34	28
+pooled	all	NA	248	2817	2383	223	2364	206	1393	152	1385	150
+pooled	parent_child	21	18	414	145	10	143	8	6	4	6	4
+pooled	outside	NA	56	85	85	56	85	56	36	29	34	28
