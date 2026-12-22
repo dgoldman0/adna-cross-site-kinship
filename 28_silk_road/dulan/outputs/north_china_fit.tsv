@@ -1,0 +1,7 @@
+fit	people	floor	sites	tv	held	train	validate	markers	pairs	flat_rmse	adaptive_rmse	leaves	stable
+north_china	30	8	485360	103696	0	1	2	all	419	0.0209953	0.0200376	2	1
+north_china	30	8	485360	103696	0	1	2	tv	421	0.0420172	0.0411099	2	1
+north_china	30	8	485360	103696	1	2	0	all	419	0.0205113	0.0195774	2	1
+north_china	30	8	485360	103696	1	2	0	tv	419	0.0378016	0.0378783	2	1
+north_china	30	8	485360	103696	2	0	1	all	416	0.0214138	0.0198777	2	1
+north_china	30	8	485360	103696	2	0	1	tv	419	0.0412458	0.0407485	2	1

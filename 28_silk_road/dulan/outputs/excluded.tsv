@@ -1,0 +1,26 @@
+genetic_id	master_id	group	site	date	markers	assessment	reason
+C2.AG	C2	nepal_himalaya	Chokhopani Tomb (Mustang District, bank of Kali Gandaki river)	850-700 BCE	2004	CRITICAL	assessment
+C205.AG	C205	tibet_qinghai	Zongri (Qinghai)	2150-1900 BCE	910615	PROVISIONAL_CRITICAL	assessment
+C3427.AG	C3427	tibet_qinghai	Latuotanggu (Tibet, Shigatse)	750-1450 CE	1100749	Pass	alternate_assay
+C404.AG	C404	tibet_qinghai	Sila (Tibet, Shigatse)	772-476 calBCE (2480±30 BP)	161483	Questionable	assessment
+C4563.AG	C4563	tibet_qinghai	Piyangjiweng (Tibet, Ngari)	400-200 BCE	162229	CRITICAL	assessment
+C4565.AG	C4565	tibet_qinghai	Piyangjiweng (Tibet, Ngari)	398-208 calBCE (2270±30 BP)	822114	PROVISIONAL_CRITICAL	assessment
+CSP132.AG	CSP132	tibet_qinghai	Chaxiutang (Tibet, Nagqu)	772-988 calCE (1170±40 BP)	622060	Pass	alternate_assay
+CSP133.AG	CSP133	tibet_qinghai	Pukagongma (Qinghai, Yushu)	912-811 calBCE (2720±25 BP)	266003	Pass	alternate_assay
+CSP144.AG	CSP144	tibet_qinghai	Butaxiongqu (Tibet, Nagqu)	734-403 calBCE (2415±25 BP)	666564	Pass	alternate_assay
+GBSL11_alt1.AG	GBSL11	tibet_qinghai	Gebusailu (Tibet, Ngari Prefecture)	800-400 BCE	942822	MERGE_PASS	alternate_assay
+GBSL11_alt2.AG	GBSL11	tibet_qinghai	Gebusailu (Tibet, Ngari Prefecture)	800-400 BCE	429688	MERGE_PASS	alternate_assay
+GBSL13_alt1.AG	GBSL13	tibet_qinghai	Gebusailu (Tibet, Ngari Prefecture)	800-400 BCE	879781	MERGE_PASS	alternate_assay
+GBSL13_alt2.AG	GBSL13	tibet_qinghai	Gebusailu (Tibet, Ngari Prefecture)	800-400 BCE	543765	MERGE_PASS	alternate_assay
+GBSL13_alt3.AG	GBSL13	tibet_qinghai	Gebusailu (Tibet, Ngari Prefecture)	800-400 BCE	184973	MERGE_PASS	alternate_assay
+GBSL7_alt1.AG	GBSL7	tibet_qinghai	Gebusailu (Tibet, Ngari Prefecture)	800-400 BCE	721337	MERGE_PASS	alternate_assay
+GBSL7_alt2.AG	GBSL7	tibet_qinghai	Gebusailu (Tibet, Ngari Prefecture)	800-400 BCE	419874	MERGE_PASS	alternate_assay
+LJM4.SG	LJM4	tibet_qinghai	Lajia site (Qinghai, Minhe County, Lajia Village)	2050-1850 BCE	40275	Questionable	assessment
+M240.SG	M240	nepal_himalaya	Mebrak Tomb (Mustang District)	450 BCE - 100 CE	17517	Questionable	assessment
+M354.AG	M354	nepal_himalaya	Mebrak Tomb (Mustang District)	800 BCE - 150 CE	924942	Questionable	assessment
+M354_d.AG	M354	nepal_himalaya	Mebrak Tomb (Mustang District)	800 BCE - 150 CE	184432	Pass	damage_restricted
+M63_M339_M359.SG	M63_M339_M359	nepal_himalaya	Mebrak Tomb (Mustang District)	450 BCE - 100 CE	698954	Pass	alternate_assay
+R5.AG	R5	nepal_himalaya	Rhirhi (Mustang District)	850-550 BCE	198811	Questionable	assessment
+S153_S183.AG	S153_S183	nepal_himalaya	Samdzong Tomb (Mustang District)	350-1000 CE	1018872	Questionable	assessment
+S153_S183_d.AG	S153_S183	nepal_himalaya	Samdzong Tomb (Mustang District)	350-1000 CE	456630	Pass	damage_restricted
+S41.SG	S41	nepal_himalaya	Samdzong Tomb (Mustang District)	200-700 CE	967235	Questionable	assessment

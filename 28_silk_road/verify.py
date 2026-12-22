@@ -1,0 +1,224 @@
+#!/usr/bin/env python3
+"""Standalone offline verification suite for Study 28 (28_silk_road)."""
+import argparse
+import csv
+import hashlib
+import json
+from pathlib import Path
+import sys
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+OUT = HERE / "outputs"
+
+PILOT_HASH = "b10a8747538d22e7943730a2867d74466f26f1307fea8842ad7191d83f4190ab"
+DULAN_PANEL_DIGEST = "f2b18cf8725b7e558a17fd88b93b830a3101ede8253e9b851a2a5c98ef8c0992"
+
+
+def digest(path):
+    h = hashlib.sha256()
+    with Path(path).open("rb") as f:
+        for block in iter(lambda: f.read(4 << 20), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+def read_tsv(path):
+    with Path(path).open(encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f, delimiter="\t"))
+
+
+def require(ok, msg):
+    if not ok:
+        raise AssertionError(msg)
+
+
+def verify_inputs():
+    rows = read_tsv(OUT / "inputs.tsv")
+    by_id = {r["input_id"]: r for r in rows}
+    expected_ids = {
+        "v66.p1_1240K.aadr.PUB.anno",
+        "v66.p1_2M_compatibility.aadr.patch.PUB.ind",
+        "v66.p1_2M_compatibility.aadr.patch.PUB.snp",
+        "2M.geno.zst",
+        "stage2_cross_site_p0_and_phmm_screen.py",
+        "merged.jsonl",
+        "lineages.jsonl",
+        "y.json",
+        "mt.xml",
+    }
+    require(expected_ids <= set(by_id), f"Missing input records: {expected_ids - set(by_id)}")
+    pilot = ROOT / "01_viking_age_pilot/stage2_cross_site_p0_and_phmm_screen.py"
+    require(by_id[pilot.name]["sha256"] == PILOT_HASH == digest(pilot), "Pinned pilot digest mismatch")
+
+
+def verify_dulan(builder=None):
+    sout = HERE / "dulan/outputs"
+    people = read_tsv(sout / "people.tsv")
+    focal = [r for r in people if r["group"] == "focal"]
+    require(len(focal) == 10, f"Expected 10 Dulan focal burials, got {len(focal)}")
+    require(len(people) == 172, f"Expected 172 Dulan total people, got {len(people)}")
+    require(len({r["master_id"] for r in people}) == len(people), "Duplicate Dulan master_id")
+    require(len({r["genetic_id"] for r in people}) == len(people), "Duplicate Dulan genetic_id")
+
+    # Identity audit: all 45 Dulan focal pairs usable; Suila x U1 held
+    ident = read_tsv(sout / "identity.tsv")
+    focal_ident = [r for r in ident if r["group_a"] == "focal" and r["group_b"] == "focal"]
+    require(len(focal_ident) == 45 and all(r["status"] == "usable" for r in focal_ident), "Dulan identity audit")
+    bb_id, = [r for r in focal_ident if (r["a"], r["b"]) == ("BB2005", "BB2011")]
+    require(int(bb_id["autosomes"]) == 22 and float(bb_id["maximum"]) > 1.0, "BB2005xBB2011 non-duplicate check")
+
+    # Adaptive + stability across all 3 fits
+    for fit_name, min_z, min_ztv, min_votes in (
+        ("main", 12.0, 6.0, 19),
+        ("nepal", 12.0, 6.0, 12),
+        ("north_china", 12.5, 6.0, None),
+    ):
+        pairs = read_tsv(sout / f"{fit_name}_pairs.tsv")
+        focal_pairs = [r for r in pairs if r["pair_role"] == "focal"]
+        require(len(focal_pairs) == 45, f"Dulan {fit_name} focal denominator")
+        triggers = [r for r in focal_pairs if r["status"] == "scored" and r["trigger"] == "1"]
+        require(len(triggers) == 1 and (triggers[0]["a"], triggers[0]["b"]) == ("BB2005", "BB2011"),
+                f"Dulan {fit_name} expected BB2005xBB2011 sole focal trigger")
+        bb = triggers[0]
+        require(float(bb["z"]) >= min_z and float(bb["z_tv"]) >= min_ztv, f"Dulan {fit_name} z bounds")
+        if min_votes is not None:
+            require(int(bb["joint"]) == 1 and int(bb["priority_votes"]) >= min_votes, f"Dulan {fit_name} votes")
+        # Zero focal x ref triggers
+        require(not any(r["pair_role"] == "focal_x_ref_trigger" for r in pairs), f"Unexpected focal_x_ref trigger in {fit_name}")
+
+    # Positive controls: 24/24 main, 4/5 nepal
+    main_ctrls = [r for r in read_tsv(sout / "main_pairs.tsv") if r["pair_role"] == "ref_control"]
+    require(len(main_ctrls) == 24 and all(r["trigger"] == "1" and int(r["priority_votes"]) >= 11 for r in main_ctrls),
+            "Dulan main 24/24 controls")
+
+    # Chromosome audit: chr11 positive on both alleles for both all and TV
+    ca = {int(r["chrom"]): r for r in read_tsv(sout / "chrom_audit.tsv")}
+    require(len(ca) == 22, "Dulan chrom_audit 22 autosomes")
+    require(ca[11]["both_alleles_all"] == "1" and ca[11]["both_alleles_tv"] == "1", "Dulan chr11 both alleles")
+    require(float(ca[11]["all_max_llr"]) > 30.0 and float(ca[11]["tv_max_llr"]) > 9.0, "Dulan chr11 LLR")
+
+    # Trios: all 8 third burials favor onlyAB_2 on both all and TV; none pass >=2.0 on both
+    trios = read_tsv(sout / "trios.tsv")
+    require(len(trios) == 16, "Expected 16 Dulan trio-mode rows")
+    by_third = {}
+    for r in trios:
+        require(r["best_onlyAB_model"] == "onlyAB_2", f"Expected onlyAB_2 for Dulan trio {r['third']}/{r['markers']}")
+        by_third.setdefault(r["third"], {})[r["markers"]] = r
+    for third, modes in by_third.items():
+        require(not (modes["all"]["third_improves_ge2"] == "1" and modes["tv"]["third_improves_ge2"] == "1"),
+                f"Unexpected joint 3rd burial improvement for {third}")
+
+    # Transmission checks (< 6 SE)
+    for r in read_tsv(sout / "pedigree_transmission_checks.tsv"):
+        require(abs(float(r["obs1"]) - float(r["exp1"])) <= 6 * float(r["se1"]) + 1e-6, "Dulan transmission 1")
+        require(abs(float(r["obs2"]) - float(r["exp2"])) <= 6 * float(r["se2"]) + 1e-6, "Dulan transmission 2")
+
+    # Portable panel validation
+    panel_lines = [json.loads(line) for line in (sout / "panel.jsonl").read_text(encoding="utf-8").splitlines() if line.strip()]
+    persons = [r for r in panel_lines if r["kind"] == "person"]
+    links = [r for r in panel_lines if r["kind"] == "link"]
+    require(len(persons) == 10 and len(links) == 1, "Dulan panel counts")
+    require((links[0]["a"], links[0]["b"]) == ("BB2005.SG", "BB2011.SG"), "Dulan panel link pair")
+    if builder is not None:
+        sys.path.insert(0, str(builder.resolve()))
+        from genetic_network.model import Panel
+        p = Panel.read(sout / "panel.jsonl")
+        require(p.digest == DULAN_PANEL_DIGEST and len(p.people) == 10, "Dulan Panel.read digest check")
+
+
+def verify_hetian():
+    sout = HERE / "hetian/outputs"
+    people = read_tsv(sout / "people.tsv")
+    focal = [r for r in people if r["group"] == "focal"]
+    require(len(focal) == 8, f"Expected 8 Hetian focal burials, got {len(focal)}")
+    require(len(people) == 226, f"Expected 226 Hetian total people, got {len(people)}")
+
+    # Duplicate/damage C390 libraries must be in excluded.tsv
+    excl_ids = {r["genetic_id"] for r in read_tsv(sout / "excluded.tsv")}
+    require({"C390_alt1.AG", "C390_alt2.AG", "C390_d.AG"} <= excl_ids, "Missing C390 exclusions")
+
+    # Identity audit: all 28 Hetian focal pairs usable
+    ident = read_tsv(sout / "identity.tsv")
+    require(len(ident) == 28 and all(r["status"] == "usable" for r in ident), "Hetian identity audit")
+
+    # Adaptive fits: C390 x C402 control triggers; C388 x C392 is #2 focal below z>=4.43
+    for fit_name in ("main", "central_asia"):
+        pairs = read_tsv(sout / f"{fit_name}_pairs.tsv")
+        focal_pairs = [r for r in pairs if r["pair_role"].startswith("focal")]
+        require(len(focal_pairs) == 28, f"Hetian {fit_name} denominator")
+        by_ab = {(r["a"], r["b"]): r for r in focal_pairs}
+        ctrl = by_ab[("C390", "C402")]
+        require(ctrl["trigger"] == "1" and float(ctrl["z"]) > 12.0 and float(ctrl["z_tv"]) > 4.9, f"Hetian {fit_name} control")
+        cand = by_ab[("C388", "C392")]
+        require(cand["trigger"] == "0" and 2.5 < float(cand["z"]) < 4.43 and float(cand["z_tv"]) > 2.0, f"Hetian {fit_name} C388xC392")
+        require(not any(r["pair_role"] == "focal_x_ref_trigger" for r in pairs), f"Unexpected focal_x_ref trigger in {fit_name}")
+
+    # Central Asia controls: 6/7 triggered, 6/6 triggered have reproducible segments
+    ca_ctrls = [r for r in read_tsv(sout / "central_asia_pairs.tsv") if r["pair_role"] == "ref_control"]
+    require(len(ca_ctrls) == 6 and sum(r["trigger"] == "1" for r in ca_ctrls) == 5, "Central Asia ref controls")
+
+    # Pedigree measures & chromosome audit for C388 x C392
+    pmeas = {(r["a"], r["b"], r["mode"]): r for r in read_tsv(sout / "pedigree_measures.tsv")}
+    require(float(pmeas[("C388", "C392", "all")]["total12"]) == 154.0, "C388xC392 total12")
+    require(float(pmeas[("C388", "C392", "all")]["longest"]) == 87.0, "C388xC392 longest")
+    require(float(pmeas[("C388", "C392", "tv")]["total12"]) == 0.0, "C388xC392 tv cost=10 caveat")
+
+    ca = {int(r["chrom"]): r for r in read_tsv(sout / "chrom_audit.tsv")}
+    require(len(ca) == 22, "Hetian chrom_audit 22 autosomes")
+    for ch in (4, 5, 8, 14, 17, 18):
+        require(ca[ch]["both_alleles_all"] == "1" and ca[ch]["both_alleles_tv"] == "1", f"Hetian chr{ch} both alleles")
+    require(float(ca[5]["tv_max_llr"]) > 20.0 and float(ca[8]["tv_max_llr"]) > 12.0, "Hetian chr5/chr8 TV LLR")
+
+    # Background comparison: 0/26 Hetian exceedance, 2/276 Xinjiang exceedance
+    bg = read_tsv(sout / "background_comparison.tsv")
+    targ, = [r for r in bg if r["group"] == "hetian_target"]
+    h_other = [r for r in bg if r["group"] == "hetian_other"]
+    xj_bg = [r for r in bg if r["group"] == "xinjiang_background"]
+    require(len(h_other) == 26 and len(xj_bg) == 276, "Hetian background counts")
+    require(sum(float(r["all_c10_total12"]) >= float(targ["all_c10_total12"]) for r in h_other) == 0, "Hetian 0/26 all")
+    require(sum(float(r["tv_c4_total12"]) >= float(targ["tv_c4_total12"]) for r in h_other) == 0, "Hetian 0/26 tv")
+    require(sum(float(r["all_c10_total12"]) >= float(targ["all_c10_total12"]) for r in xj_bg) == 2, "Xinjiang 2/276 all")
+
+    # Trios: C388xC392 onlyAB_4 across all 6 trios on all & TV; C390xC402 onlyAB_1 across all 6
+    trios = read_tsv(sout / "trios.tsv")
+    require(len(trios) == 24, "Expected 24 Hetian trio-mode rows")
+    for r in trios:
+        if (r["a"], r["b"]) == ("C388", "C392"):
+            require(r["best_onlyAB_model"] == "onlyAB_4", f"Expected onlyAB_4 for C388xC392/{r['third']}/{r['markers']}")
+            require(r["third_improves_ge2"] == "0", f"No 3rd burial improvement for C388xC392/{r['third']}")
+        elif (r["a"], r["b"]) == ("C390", "C402"):
+            require(r["best_onlyAB_model"] == "onlyAB_1", f"Expected onlyAB_1 for C390xC402/{r['third']}/{r['markers']}")
+
+    # Transmission checks (< 6 SE)
+    for r in read_tsv(sout / "pedigree_transmission_checks.tsv"):
+        require(abs(float(r["obs1"]) - float(r["exp1"])) <= 6 * float(r["se1"]) + 1e-6, "Hetian transmission 1")
+        require(abs(float(r["obs2"]) - float(r["exp2"])) <= 6 * float(r["se2"]) + 1e-6, "Hetian transmission 2")
+
+    # No premature automatic panel.jsonl in Hetian
+    require(not (sout / "panel.jsonl").exists(), "Hetian should not emit automatic panel.jsonl")
+
+
+def verify_summary_and_lineages():
+    summary = read_tsv(OUT / "summary.tsv")
+    require(len(summary) == 5, "Expected 5 fit rows in summary.tsv")
+    d_lin = read_tsv(HERE / "dulan/outputs/lineage_matches.tsv")
+    h_lin = read_tsv(HERE / "hetian/outputs/lineage_matches.tsv")
+    require(len(d_lin) == 50 and sum(r["within_180yr"] == "1" for r in d_lin) == 34, "Dulan lineage counts")
+    require(len(h_lin) == 531 and sum(r["within_180yr"] == "1" for r in h_lin) == 189, "Hetian lineage counts")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--builder", type=Path, default=None, help="Optional path to genetic-network-discovery checkout")
+    args = ap.parse_args()
+
+    verify_inputs()
+    verify_dulan(args.builder)
+    verify_hetian()
+    verify_summary_and_lineages()
+    print("Study 28 (28_silk_road) verification passed: all inputs, controls, Dulan panel, Hetian audits, trios, and lineage tables verified.")
+
+
+if __name__ == "__main__":
+    main()

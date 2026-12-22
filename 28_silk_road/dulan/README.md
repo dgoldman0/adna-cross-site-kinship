@@ -1,0 +1,54 @@
+# Dulan Wayan Reservoir, Qinghai (`28_silk_road/dulan/`)
+
+**`BB2005.SG` (`658–775 calCE`, male, `Y = O-F20067`, `mt = D4j1b`) and `BB2011.SG` (`605–665 calCE`, female, `mt = M9a1b1`) exhibit consistent second-degree kinship across all three independent reference panels, 20-seed marker-priority stability checks, per-chromosome transversion both-allele audits, and all eight three-person `genetic_kinship.fit_trio` tests.** Neither `AADR v66.p1` (`Family relations = ..`) nor the original publication (*Zhu et al. 2022, iScience*, `doi:10.1016/j.isci.2022.105636`, which ran `lcMLkin` and reported no relationships closer than second-degree) annotated this pair.
+
+[People](outputs/people.tsv) · [Excluded](outputs/excluded.tsv) · [Recorded controls](outputs/relationships.tsv) · [Identity check](outputs/identity.tsv) · [Main pairs](outputs/main_pairs.tsv) · [Nepal pairs](outputs/nepal_pairs.tsv) · [North China pairs](outputs/north_china_pairs.tsv) · [Chromosome audit](outputs/chrom_audit.tsv) · [Trios](outputs/trios.tsv) · [Portable panel](outputs/panel.jsonl)
+
+## Sample & identity audit
+
+All 10 published Tubo-period Wayan Reservoir burials (`BB2004.SG`–`BB2013.SG`, `17,041–562,875` SNPs on 1240K, all `Pass` with no archive warnings) entered the primary screen (`45` within-site pairs), paired separately with three independent public reference panels:
+- `main`: `113` ancient Tibetan Plateau & Qinghai genomes (`China_Tibet_*`, `China_Qinghai_*`, excluding Dulan; `24` documented AADR positive-control pairs).
+- `nepal`: `29` ancient Himalayan Nepal genomes (`5` documented AADR positive-control pairs).
+- `north_china`: `20` ancient Northern China / Yellow River genomes (`0` internal controls).
+
+On the 22-autosome identity audit ([`outputs/identity.tsv`](outputs/identity.tsv)), all 45 Dulan pairs were `usable`. For **`BB2005 × BB2011`**, all 22 autosomes were observed with per-chromosome normalized ratios spanning **`0.661` to `1.074`**—weighing against a duplicate or re-sequenced skeleton. Among references, the identity check flagged one Nepal pair (`Suila × U1`, `min = 0.435`, `max = 0.522` across all 22 autosomes) and placed it on `identity_hold`.
+
+## Adaptive screen, positive controls & 20-seed stability
+
+| Fit | Controls triggered / scored | Controls reproducible (`>= 11/20`) | `BB2005 × BB2011` overlap (all / TV) | Ratio (all / TV) | `z` / `z_tv` | Rank by `z` | Baseline coincident span | Priority votes (`>= 11/20`) | Density votes | Disposition |
+|---|---:|---:|---:|---:|---:|---:|---|---:|---:|---|
+| `main` (`tibet_qinghai`) | **24 / 24** | **24 / 24** | `21,962 / 4,438` | `0.8437 / 0.8424` | `12.36 / 6.34` | 24 / 7,472 | `chr11:32.99–115.59 cM` | **19 / 20** (`chr11:33.23–45.23`) | 20 / 20 | `segment` (`stable`) |
+| `nepal` (`nepal_himalaya`) | **4 / 5** (`L1×L2` `z=4.29`) | **4 / 5** | `22,216 / 4,739` | `0.8455 / 0.8495` | `12.94 / 6.72` | 6 / 728 | `chr11:15.30–112.58 cM` | **12 / 20** (`chr11:19.56–31.56`) | 20 / 20 | `segment` (`stable`) |
+| `north_china` | — | — | `19,781 / 4,361` | `0.8435 / 0.8557` | `13.14 / 6.40` | **1 / 418** | none | NA | NA | `genome` |
+
+No other Dulan pair (`44/45`) and no Dulan × reference pair triggered the adaptive screen in any fit (next highest Dulan pair: `BB2009 × BB2012` at `z = 3.06 / z_tv = 2.30` on `4,400` shared SNPs).
+
+## Per-chromosome single-allele & both-allele audit
+
+At `~15k` thinned single-allele markers (`0.02 cM` spacing), `pedigree_model.infer` at its default `cost = 10` per segment (calibrated for ~500k-SNP Pacific genomes) called `0` segments ([`outputs/pedigree_measures.tsv`](outputs/pedigree_measures.tsv)), consistent with Study 7's coverage floor. Direct per-chromosome single-allele LLR and reference/alternate excess matching against the `97` single-allele Tibetan/Qinghai reference representatives ([`outputs/chrom_audit.tsv`](outputs/chrom_audit.tsv)) show strong, mosaic excess sharing on **both alleles** across **both all markers and transversions**:
+
+| Chromosome | Best ALL span (`cM`) | `ALL maxLLR` | `all d00 / d11` | `TV maxLLR` | `tv d00 / d11` |
+|---:|---|---:|---|---:|---|
+| `chr11` | `0.0–135.5` (`n = 1,959`) | **+36.57** | `+57.4 / +37.3` | **+9.96** | `+12.9 / +15.2` |
+| `chr01` | `4.0–259.0` (`n = 3,474`) | **+32.27** | `+54.6 / +52.0` | **+5.26** | `+7.1 / +21.8` |
+| `chr12` | `14.0–172.0` (`n = 1,961`) | **+25.71** | `+41.5 / +55.9` | **+5.53** | `+6.0 / +5.0` |
+| `chr08` | `43.5–165.0` (`n = 1,952`) | **+22.74** | `+30.6 / +30.3` | **+4.08** | `+2.9 / +4.8` |
+| `chr03` | `26.5–140.5` (`n = 1,701`) | **+22.08** | `+35.2 / +30.9` | **+12.82** | `+14.0 / +2.6` |
+| `chr10` | `10.5–116.5` (`n = 1,435`) | **+19.68** | `+15.9 / +31.2` | **+5.39** | `+2.2 / +11.8` |
+| `chr22` | `1.5–73.5` (`n = 812`) | **+15.81** | `+18.0 / +13.1` | **+6.18** | `+9.3 / +2.7` |
+
+*(Note: in the narrow `60`-site consensus slice `chr11:33.23–45.23 cM` in [`outputs/main_windows.tsv`](outputs/main_windows.tsv), `all_observed = 9.0 < 15.04` and `tv_observed = 2.0 < 4.05`, while `r11` sat `-0.31` below panel-wide expectation; both the adjacent `96`-site `nepal` consensus window `chr11:19.56–31.56 cM` [`r00 = +1.41, r11 = +4.71`] and the full `chr11` span [`+57.4 / +37.3` all; `+12.9 / +15.2` TV] show positive excess on both alleles.)*
+
+## Joint three-person pedigree check (`genetic_kinship.fit_trio`)
+
+Testing all eight remaining Dulan burials alongside `(BB2005, BB2011)` across all 70 trio histories ([`outputs/trios.tsv`](outputs/trios.tsv)):
+- **`onlyAB_2` (second-degree kinship between `BB2005` and `BB2011`)** wins or ties as the best `onlyAB` history in **8 of 8** trios on both marker maps: `LLR = +63.38` to `+168.49` on all markers (`0.05 cM` spaced) and **`LLR = +30.89` to `+48.88`** on transversions-before-spacing.
+- **No third burial joins the family consistently:** `BB2004`, `BB2009`, and `BB2012` exceed `+2.0` over `onlyAB_2` on all markers only (`0.0–0.4` on TV), while `BB2006` exceeds `+2.0` on TV only (`0.0` on all markers).
+
+## Genealogical & archaeological interpretation
+
+`BB2011.SG` (`605–665 calCE`, female, `mt = M9a1b1`) and `BB2005.SG` (`658–775 calCE`, male, `Y = O-F20067`, `mt = D4j1b`) carry distinct mitochondrial haplogroups, which weighs against mother–son, full siblings, and maternal grandmother–grandson. Together with the `~60–75` year offset between their calibrated radiocarbon midpoints (`642 CE` vs. `718 CE`), the evidence favors a **paternal grandmother–grandson** relationship, while leaving **paternal aunt–nephew** or **paternal half-siblings** open under overlapping tails of their radiocarbon intervals.
+
+## Registry lineage comparison & portable panel
+
+Against the 837-person `genetic-networks/current` release ([`outputs/lineage_matches.tsv`](outputs/lineage_matches.tsv)), `50` compatible uniparental matches emerged (`34` within `180` years; `2` exact within `180` years, both basal `mt = D4` in `BB2004.SG` matching Austrian Early Medieval Avar burials `LEO020.AG` and `LEO139.AG` carrying `D4+195`). Because `BB2005.SG × BB2011.SG` passed every pre-registered requirement across highland reference fits, a standalone portable panel ([`outputs/panel.jsonl`](outputs/panel.jsonl)) and companion evidence record ([`outputs/evidence.jsonl`](outputs/evidence.jsonl)) are exported here without modifying `genetic-networks/current`.

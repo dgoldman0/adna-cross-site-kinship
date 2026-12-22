@@ -1,0 +1,6 @@
+site	fit	focal_pairs	focal_triggered	focal_reproducible_segments	controls_total	controls_scored	controls_triggered	controls_reproducible_segments
+dulan	main	45	1	1	24	24	24	24
+dulan	nepal	45	1	1	5	5	4	4
+dulan	north_china	45	1	0	0	0	0	0
+hetian	main	28	1	0	1	1	1	0
+hetian	central_asia	28	1	0	7	7	6	6

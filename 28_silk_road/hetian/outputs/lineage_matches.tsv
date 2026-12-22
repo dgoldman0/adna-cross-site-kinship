@@ -1,0 +1,532 @@
+focal_master	focal_id	focal_date	system	focal_branch	net_person	net_panels	net_site	net_date	net_branch	match_type	shared_node	min_birth_gap_yr	within_180yr
+C389	C389.AG	200-400 CE	mt	U5b1b	I34292.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-500 CE	U5b1b	exact	U5b1b	0	1
+C393	C393.AG	200-400 CE	mt	T1a1	SZ2.SG	jewish	Szólád (Somogy County, Kaposvár)	400-650 CE	T1a1	exact	T1a1	0	1
+C401	C401.AG	200-400 CE	mt	U4a2	I19910.AG	jewish	East Kent Access Road (England, Kent, Ramsgate)	172-405 calCE (1844±25 BP, SUERC-132757)	U4a2	exact	U4a2	0	1
+C389	C389.AG	200-400 CE	mt	U5b1b	WBK05.SG	jewish	Winterbourne Kingston (England, Dorset)	26-205 calCE (1927±26 BP, UBA-45875)	U5b1+16189+@16192+93G+15607G+15928T+16362C	descendant_of_net	U5b1	0	1
+C389	C389.AG	200-400 CE	mt	U5b1b	WBK19.SG	jewish	Winterbourne Kingston (England, Dorset)	45 calBCE - 120 calCE (1984±32 BP, UBA-45889)	U5b1+16189+@16192+93G+15607G+15928T+16362C	descendant_of_net	U5b1	0	1
+C390	C390.AG	200-400 CE	mt	N	3DT26.SG	mediterranean	Driffield Terrace (England, Yorkshire)	50-350 CE	H5	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	A181015.AG	jewish	Kecskemét-Mindszenti-dűlő-2 (Bács-Kiskun County, Kecskemét)	400-500 CE	U2e1h	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	A181024.AG	jewish	Hajdúnánás-Fürj-halom-dűlő-2-M3 / 40A (Hajdú-Bihar County, Hajdúnánás)	350-450 CE	J1c3	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	A181025.AG	jewish	Hajdúnánás-Fürj-halom-dűlő-2-M3 / 40A (Hajdú-Bihar County, Hajdúnánás)	350-450 CE	T2b	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	A181029.AG	jewish	Árpás-Dombiföld-Szérűskert (Győr-Moson-Sopron County, Tét)	400-500 CE	H5	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	AS_EMT.SG	middle_east	Abu Saiba (Northern Governorate)	200 BCE - 300 CE	J1c15a1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	BOL002_antiquity.AG	jewish	Bolshoye-Davydovskoye-2 (Ivanovo Oblast, Gavrilovo-Posadsky District, Bolshoye Davydovskoye Village)	130-235 calCE (1853±17 BP, MAMS35353)	U4c1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	BOL007.AG	jewish	Bolshoye-Davydovskoye-2 (Ivanovo Oblast, Gavrilovo-Posadsky District, Bolshoye Davydovskoye Village)	261-420 calCE (1680±21 BP, MAMS35358)	H5	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	BOL008.AG	jewish	Bolshoye-Davydovskoye-2 (Ivanovo Oblast, Gavrilovo-Posadsky District, Bolshoye Davydovskoye Village)	235-335 calCE (1780±17 BP, MAMS35359)	H13a2b2a	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	CL102.AG	jewish	Collegno (Piedmont, Turin)	550-650 CE	H1i2	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	CL121.AG	jewish	Collegno (Piedmont, Turin)	550-650 CE	T2b	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I0773.AG	jewish	Oakington (England, South Cambridgeshire)	406-543 calCE (1620±30 BP, Beta-397732)	H1g1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I12031.AG	jewish	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	416-700 CE	H1e2	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I12927.AG	jewish	Cleevelands (England, Gloucestershire, Tewkesbury, Bishop's Cleeve)	50-200 CE	U5b3b1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I14534.AG	jewish	Rookery Hill (England, Sussex, Bishopstone)	500-700 CE	J1c3	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I14542.AG	jewish	Rookery Hill (England, Sussex, Bishopstone)	500-700 CE	W1c	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I14824.AG	jewish	Zeytinliada (Balikesir, Erdek)	432-561 calCE (1565±20 BP, PSUAMS-6791)	HV4a2b	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I15520.AG	jewish	Viminacium-Vise-Grobalja (Braničevo District, Požarevac Municipality, Kostolac)	207-326 calCE (1810±20 BP, PSUAMS-9559)	U5b2b	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I15552.AG	jewish	Timacum-Minus-Slog (Zaječar District, Knjaževac Municipality, Ravna)	350-450 CE	H1c	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I1639.AG	jewish	Aghitu (Syunik Province, Sisian Municipality)	33 calBCE - 201 calCE (1947±26 BP, OxA-3163)	T2h	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I19110.AG	jewish	Bartym (Bashkortostan, Karaidelsky District, Bartym Village)	400-600 CE	U4d2	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I19910.AG	jewish	East Kent Access Road (England, Kent, Ramsgate)	172-405 calCE (1844±25 BP, SUERC-132757)	U4a2	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I20668.AG	jewish	West Heslerton (England, North Yorkshire, Vale of Pickering)	400-600 CE	V+@16298	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I26707.AG	jewish	Trogir-Dragulin (Split-Dalmatia County, Grad Trogir)	1-200 CE	H	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I26709.AG	jewish,mediterranean	Trogir-Dobrić (Split-Dalmatia County, Općina Marina)	300-600 CE	H15a1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I26752.AG	jewish	Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)	200-300 CE	K1b1a1a	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I26753.AG	jewish,mediterranean	Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)	200-300 CE	H	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I26762.AG	jewish	Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)	300-450 CE	N1a2	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I26764.AG	jewish	Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)	300-450 CE	U1a1a	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I28447.AG	jewish	Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)	300-450 CE	T2c1d1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I28448.AG	jewish	Sisak-Pogorelec (Sisak-Moslavina County, Grad Sisak)	300-450 CE	H13b1b	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I32629.TW	jewish	Turaevo-1 (Tatarstan Republic of, Mendeleevsky District, Turaevo Village)	200-350 CE	U4a1a	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I33809.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-500 CE	HV12b1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I33810.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-400 CE	HV	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I33812.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-500 CE	U1a3	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I33886.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-500 CE	HV	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I33888.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-500 CE	H9a	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I33889.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-500 CE	H35	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I33890.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-500 CE	R0a	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I33893.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-500 CE	H5a3a2	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I34292.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-500 CE	U5b1b	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I34294.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-500 CE	W3a1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I4530.AG	jewish	Cedit (Samsun, İlkadım)	241-362 calCE (1755±20 BP, PSUAMS-4141)	U3a2a1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I4613.AG	jewish	Aktaş-Mevki (Mardin, Midyat)	500-700 CE	X2+225+@153	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I7833.AG	jewish	Vranas Marathon (Attica, East Attica, Marathonas)	252-412 calCE (1715±25 BP, PSUAMS-3469)	H	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	I8475.AG	jewish	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	100-200 CE	T2b	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	MDM002.SG	jewish	Midlum (Friesland)	420-565 calCE	J1c3	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	MH1_LT.SG	middle_east	Madinat Hamad (Northern Governorate)	432-561 calCE	R2	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	MH2_LT.SG	middle_east	Madinat Hamad (Northern Governorate)	300-650 CE	T2b	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	MLE001.AG	jewish	Mödling-Lerchengasse (Lower Austria, Mödling District)	350-400 CE	H5a1n	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	NEV021.AG	mediterranean	NevalıÇori (Şanlıurfa Province)	66-332 calCE (1850±50, OxA-8246)	J2b2	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	PCA0059.SG	jewish	Kowalewko (Greater Poland Province, Oborniki County)	47-74 calCE	K2a	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	PCA0100.SG	jewish	Masłomęcz (Lublin Province, Hrubieszów County, Hrubieszów)	128-258 calCE	HV0f	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	QED-2.SG	mediterranean	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	250-416 calCE (1712±36 BP)	T1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	QED-7.SG	jewish,mediterranean	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	246-405 calCE (1734±33 BP)	HV1b	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	R105.SG	jewish	Crypta Balbi (Lazio, Rome)	400-600 CE	T1a	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	R110.SG	jewish	Crypta Balbi (Lazio, Rome)	400-600 CE	H1e	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	R132.SG	jewish	Marcellino & Pietro (Lazio, Rome)	215-338 calCE (1790±25 BP, UCIAMS-213630)	R0a2j	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	R1545.SG	jewish	Mazzano Romano (Lazio, Rome)	1-400 CE	H8c	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	R1548.SG	jewish	Monterotondo (Lazio, Rome)	27 BCE - 300 CE	H2a	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	R1550.SG	jewish	Monterotondo (Lazio, Rome)	27 BCE - 300 CE	T2c1c	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	R32.SG	jewish	Mausoleo di Augusto (Lazio, Rome)	300-700 CE	H2a1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	R38.SG	jewish	Isola Sacra (Lazio, Rome)	1-400 CE	T2d2	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	R42.SG	jewish	Isola Sacra (Lazio, Rome)	26-126 calCE (1940±15 BP, UCIAMS-198587)	U1a1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	R436.SG	jewish	Palestrina Antina (Lazio, Rome)	1-200 CE	U5b3a	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	R50.SG	jewish	Centocelle (Lazio, Rome)	211-320 calCE (1810±15 BP, UCIAMS-198888)	H5	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	R51.SG	jewish	Centocelle (Lazio, Rome)	1-400 CE	U3b1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	R68.SG	mediterranean	ANAS necropolis (Lazio, Rome, Acilia)	100-300 CE	U7a4a1a	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	R69.SG	jewish	ANAS necropolis (Lazio, Rome, Acilia)	100-300 CE	X2l	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	R81.SG	jewish	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	1-200 CE	K1b1c	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	RKF247.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	550-850 CE	U4a	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	RKO014.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	550-850 CE	J1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	SZ15.SG	jewish	Szólád (Somogy County, Kaposvár)	400-650 CE	H1c1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	SZ2.SG	jewish	Szólád (Somogy County, Kaposvár)	400-650 CE	T1a1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	SZ23.AG	jewish	Szólád (Somogy County, Kaposvár)	400-650 CE	H13a1a2	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	SZ43.SG	jewish	Szólád (Somogy County, Kaposvár)	438-605 calCE (1521±25 BP)	H1e	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	UKR045.SG	jewish	Lehedzyne (Cherkasy Oblast, Zvenyhorodka District, Talne Municipality)	300-400 CE	U4c1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	VK523.SG	jewish	Melem (Herstaen) (84/-) (Sør-Trøndelag, Bjugn)	1-1000 CE	I1a1	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	VK532.SG	jewish	Kragehave Odetofter (Zealand Region)	1-200 CE	U2e2a1a	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	WBK05.SG	jewish	Winterbourne Kingston (England, Dorset)	26-205 calCE (1927±26 BP, UBA-45875)	U5b1+16189+@16192+93G+15607G+15928T+16362C	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	WBK19.SG	jewish	Winterbourne Kingston (England, Dorset)	45 calBCE - 120 calCE (1984±32 BP, UBA-45889)	U5b1+16189+@16192+93G+15607G+15928T+16362C	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	WBK20.SG	jewish	Winterbourne Kingston (England, Dorset)	26-207 calCE (1924±27 BP, UBA-45890)	J2a1a1d	ancestor_of_net	N	0	1
+C390	C390.AG	200-400 CE	mt	N	snb018.SG	jewish	Sandby Borg (Kalmar län, Mörbylånga)	450-500 CE	J1c7a	ancestor_of_net	N	0	1
+C392	C392.AG	200-400 CE	mt	J1b1a1	RKO014.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	550-850 CE	J1	descendant_of_net	J1	0	1
+C393	C393.AG	200-400 CE	mt	T1a1	QED-2.SG	mediterranean	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	250-416 calCE (1712±36 BP)	T1	descendant_of_net	T1	0	1
+C393	C393.AG	200-400 CE	mt	T1a1	R105.SG	jewish	Crypta Balbi (Lazio, Rome)	400-600 CE	T1a	descendant_of_net	T1a	0	1
+C401	C401.AG	200-400 CE	mt	U4a2	RKF247.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	550-850 CE	U4a	descendant_of_net	U4a	0	1
+C402	C402.AG	200-400 CE	mt	C4a1a+195	RKF062.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	580-638 calCE	M8	descendant_of_net	M8	9	1
+C390	C390.AG	200-400 CE	mt	N	TAQ002.AG	jewish	Tarquinia (Lazio, Viterbo)	99 calBCE - 72 calCE (2023±28 BP, MAMS-40624)	H	ancestor_of_net	N	10	1
+C390	C390.AG	200-400 CE	mt	N	I16644.AG	jewish	Starokirgizovo (Bashkortostan, Ilishevsky District, Starokirgizovo Village)	94 calBCE - 58 calCE (2030±20 BP, PSUAMS-10313)	H2b	ancestor_of_net	N	17	1
+C390	C390.AG	200-400 CE	mt	N	A1824.AG	jewish	Kölked-Feketekapu (Baranya County, Mohács)	600-650 CE	K1a17a	ancestor_of_net	N	25	1
+C390	C390.AG	200-400 CE	mt	N	I16744.AG	jewish	Hajdúböszörmény-Homokbánya-4 (Hajdú-Bihar County, Hajdúböszörmény)	600-650 CE	I4a	ancestor_of_net	N	25	1
+C390	C390.AG	200-400 CE	mt	N	KUP026.AG	jewish	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	550-700 CE	B4c1b2	ancestor_of_net	N	25	1
+C390	C390.AG	200-400 CE	mt	N	I21850.AG	jewish	Caserma Tukory (Sicily, Palermo)	144 calBCE - 15 calCE (2052±16 BP) [R_Combine: (2030±20 BP, PSUAMS-9200), (2080±23 BP, RTD-11157)]	H3w	ancestor_of_net	N	46	1
+C390	C390.AG	200-400 CE	mt	N	I24554.AG	jewish	Birgi (Sicily, Trapani, Marsala)	149 calBCE - 18 calCE (2052±19 BP) [R_Combine: (2041±42 BP, RTD-11183), (2055±20 BP, PSUAMS-9226)]	I1b	ancestor_of_net	N	48	1
+C389	C389.AG	200-400 CE	mt	U5b1b	RKF117.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	550-750 CE	U5b1b1+@16192	ancestor_of_net	U5b1b	50	1
+C390	C390.AG	200-400 CE	mt	N	A1812.AG	jewish	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	600-700 CE	F1b1f	ancestor_of_net	N	50	1
+C390	C390.AG	200-400 CE	mt	N	RKF054.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	550-750 CE	T1a4	ancestor_of_net	N	50	1
+C390	C390.AG	200-400 CE	mt	N	RKF055.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	550-750 CE	K1a19	ancestor_of_net	N	50	1
+C390	C390.AG	200-400 CE	mt	N	RKF117.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	550-750 CE	U5b1b1+@16192	ancestor_of_net	N	50	1
+C390	C390.AG	200-400 CE	mt	N	RKF134.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	550-750 CE	T2b	ancestor_of_net	N	50	1
+C390	C390.AG	200-400 CE	mt	N	WBK43.SG	jewish	Winterbourne Kingston (England, Dorset)	160 calBCE - 20 calCE (2057±29 BP, CIRAM-7952)	H2a1	ancestor_of_net	N	61	1
+C390	C390.AG	200-400 CE	mt	N	I16508.AG	jewish	Wolverton (England, Buckinghamshire)	607-774 calCE (1360±30 BP, SUERC-31585)	J1c5	ancestor_of_net	N	74	1
+C389	C389.AG	200-400 CE	mt	U5b1b	WBK40.SG	jewish	Winterbourne Kingston (England, Dorset)	200 BCE - 50 CE	U5b1+16189+@16192+93G+15607G+15928T+16362C	descendant_of_net	U5b1	75	1
+C390	C390.AG	200-400 CE	mt	N	I14106.AG	jewish	Pocklington (England, East Yorkshire)	200 BCE - 50 CE	K1c1a	ancestor_of_net	N	75	1
+C390	C390.AG	200-400 CE	mt	N	RKF226.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	600-750 CE	J2a2a	ancestor_of_net	N	75	1
+C390	C390.AG	200-400 CE	mt	N	SZF-371.SG	jewish	Szeged-Fehértó-A (Csongrád-Csanád County, Szeged)	650-700 CE	Y1a1	ancestor_of_net	N	75	1
+C390	C390.AG	200-400 CE	mt	N	WBK40.SG	jewish	Winterbourne Kingston (England, Dorset)	200 BCE - 50 CE	U5b1+16189+@16192+93G+15607G+15928T+16362C	ancestor_of_net	N	75	1
+C390	C390.AG	200-400 CE	mt	N	MH3_LT.SG	middle_east	Madinat Hamad (Northern Governorate)	577-647 calCE	U8b1a2a	ancestor_of_net	N	77	1
+C389	C389.AG	200-400 CE	mt	U5b1b	WBK105.SG	jewish	Winterbourne Kingston (England, Dorset)	167 calBCE - 8 calCE (2069±28 BP, CIRAM-7947)	U5b1+16189+@16192+93G+15607G+15928T+16362C	descendant_of_net	U5b1	79	1
+C390	C390.AG	200-400 CE	mt	N	WBK105.SG	jewish	Winterbourne Kingston (England, Dorset)	167 calBCE - 8 calCE (2069±28 BP, CIRAM-7947)	U5b1+16189+@16192+93G+15607G+15928T+16362C	ancestor_of_net	N	79	1
+C390	C390.AG	200-400 CE	mt	N	SZF-181.SG	jewish	Szeged-Fehértó-A (Csongrád-Csanád County, Szeged)	651-773 calCE (1338±16 BP, DeA-26579)	X2d	ancestor_of_net	N	83	1
+C390	C390.AG	200-400 CE	mt	N	SSD-35.SG	jewish	Sükösd-Ságod (Bács-Kiskun County, Jánoshalma)	652-773 calCE (1333±16 BP, DeA-26577)	K1b1a1+199	ancestor_of_net	N	91	1
+C390	C390.AG	200-400 CE	mt	N	CSK025.AG	jewish	Csokorgasse (Vienna)	600-800 CE	H11a1	ancestor_of_net	N	100	1
+C390	C390.AG	200-400 CE	mt	N	HNJ003.AG	jewish	Hajdúnánás (Hajdú-Bihar County, Hajdúnánás)	650-750 CE	H1ba	ancestor_of_net	N	100	1
+C390	C390.AG	200-400 CE	mt	N	HNJ015.AG	jewish	Hajdúnánás (Hajdú-Bihar County, Hajdúnánás)	650-750 CE	H2a1+146	ancestor_of_net	N	100	1
+C390	C390.AG	200-400 CE	mt	N	I20697.AG	middle_east	Zaflah (Soqotra, Momi)	600-850 CE	R2c	ancestor_of_net	N	100	1
+C390	C390.AG	200-400 CE	mt	N	I32376.TW	jewish	Brusyany (Samara Oblast, Stavropolsky District, Brusyany Village)	650-750 CE	H74	ancestor_of_net	N	100	1
+C390	C390.AG	200-400 CE	mt	N	UN129.TW	jewish	Urville-Nacqueville (Normandie Region, Manche Department, Cherbourg-en-Cotentin Arrondissement)	150-50 BCE	K1a1b1c	ancestor_of_net	N	100	1
+C390	C390.AG	200-400 CE	mt	N	VEN015.AG	jewish,mediterranean	Venosa (Basilicata, Potenza)	600-800 CE	H1	ancestor_of_net	N	100	1
+C390	C390.AG	200-400 CE	mt	N	I16641.AG	jewish	Starokirgizovo (Bashkortostan, Ilishevsky District, Starokirgizovo Village)	200-1 BCE	H	ancestor_of_net	N	101	1
+C390	C390.AG	200-400 CE	mt	N	I16645.AG	jewish	Starokirgizovo (Bashkortostan, Ilishevsky District, Starokirgizovo Village)	200-1 BCE	K2a9	ancestor_of_net	N	101	1
+C390	C390.AG	200-400 CE	mt	N	I19991.AG.TW	jewish	Monte Bernorio (Castilla y León, Palencia, Villarén de Valdivia)	200-1 BCE	U5b1g	ancestor_of_net	N	101	1
+C390	C390.AG	200-400 CE	mt	N	I21964.AG	jewish	Tharros (Sardinia, Oristano, Cabras)	174-49 calBCE (2105±20 BP, PSUAMS-9207)	H	ancestor_of_net	N	115	1
+C390	C390.AG	200-400 CE	mt	N	ARK-38.SG	jewish	Árkus-Homokbánya (Hajdú-Bihar County, Balmazújváros)	657-775 calCE (1309±26 BP, DeA-22535)	U5a2b	ancestor_of_net	N	118	1
+C390	C390.AG	200-400 CE	mt	N	I15742.AG	jewish	Trogir (Split-Dalmatia County, Grad Trogir, Matije Gupca 15)	661-775 calCE (1311±16 BP, MAMS-38382)	H3h6	ancestor_of_net	N	118	1
+C390	C390.AG	200-400 CE	mt	N	I4475.AG	jewish	Dara (Mardin, Artuklu)	675-774 calCE (1275±15 BP, PSUAMS-4140)	W6	ancestor_of_net	N	122	1
+C393	C393.AG	200-400 CE	mt	T1a1	MGS055.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	T1a1	exact	T1a1	125	1
+C387	C387.AG	200-400 CE	mt	U4b1a4	MGS407.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	U4b	descendant_of_net	U4b	125	1
+C390	C390.AG	200-400 CE	mt	N	LEO054.AG	jewish	Leobersdorf (Lower Austria, Baden District)	650-800 CE	H13b1a	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	LEO098.AG	jewish	Leobersdorf (Lower Austria, Baden District)	650-800 CE	J1c5a	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	LEO104.AG	jewish	Leobersdorf (Lower Austria, Baden District)	650-800 CE	K1a1a	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	LEO153.AG	jewish	Leobersdorf (Lower Austria, Baden District)	650-800 CE	B4b1a3a	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS001.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H13a1b	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS030.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	W1i	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS039.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H5e1	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS055.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	T1a1	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS110.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	U2e2a1d	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS115.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H5	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS142.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	U5a1a1b	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS143.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H1c+152	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS150.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H36	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS151.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H56	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS174.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H+152	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS206.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	I1a1c	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS215.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H13a2a	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS248.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	J2a1a1a	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS263.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H2a1c	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS286.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS292.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H3h6	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS305.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H1b2	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS307.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS315.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	X2+225+@16223	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS316.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	X2+225+@16223	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	MGS407.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	U4b	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	RKC017.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	650-800 CE	H3af	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	RKF038.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	650-800 CE	K1a1a2	ancestor_of_net	N	125	1
+C390	C390.AG	200-400 CE	mt	N	I4532.SG	jewish	Dara (Mardin, Artuklu)	672-820 calCE (1265±20 BP, PSUAMS-3061)	N1a3a	ancestor_of_net	N	128	1
+C390	C390.AG	200-400 CE	mt	N	I10430.AG	jewish	Ilıpınar (Bursa, Orhangazi)	679-823 calCE (1255±15 BP, PSUAMS-4781)	W6	ancestor_of_net	N	132	1
+C390	C390.AG	200-400 CE	mt	N	I21116.AG	jewish,middle_east	Jaher Di Aberho (Soqotra, Qalansiyah)	645-759 calCE (1355±20 BP, PSUAMS-12099)	R0a2	ancestor_of_net	N	145	1
+C389	C389.AG	200-400 CE	mt	U5b1b	A1810.AG	jewish	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	700-800 CE	U5b1b	exact	U5b1b	150	1
+C393	C393.AG	200-400 CE	mt	T1a1	KD-29.SG	jewish	Orosháza-Béketsz-Homokbánya (Békés County, Orosháza)	700-800 CE	T1a1	exact	T1a1	150	1
+C390	C390.AG	200-400 CE	mt	N	A1810.AG	jewish	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	700-800 CE	U5b1b	ancestor_of_net	N	150	1
+C390	C390.AG	200-400 CE	mt	N	I16751.AG	jewish	Visonta-Nagycsapás (Heves County, Gyöngyös)	700-800 CE	T2a1a1	ancestor_of_net	N	150	1
+C390	C390.AG	200-400 CE	mt	N	I20703.AG	middle_east	Zaflah (Soqotra, Momi)	650-773 calCE (1340±20 BP, PSUAMS-12154)	R0a2	ancestor_of_net	N	150	1
+C390	C390.AG	200-400 CE	mt	N	KD-29.SG	jewish	Orosháza-Béketsz-Homokbánya (Békés County, Orosháza)	700-800 CE	T1a1	ancestor_of_net	N	150	1
+C390	C390.AG	200-400 CE	mt	N	SZRV-67.SG	jewish	Szarvas-Grexatéglagyár (Jász-Nagykun-Szolnok County, Mezőtúr)	700-800 CE	N1a1a1	ancestor_of_net	N	150	1
+C390	C390.AG	200-400 CE	mt	N	VK482.SG	jewish	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	700-800 CE	H1a	ancestor_of_net	N	150	1
+C390	C390.AG	200-400 CE	mt	N	VK486.SG	jewish	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	700-800 CE	U4a2a	ancestor_of_net	N	150	1
+C390	C390.AG	200-400 CE	mt	N	VK492.SG	jewish	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	700-800 CE	H1b5	ancestor_of_net	N	150	1
+C401	C401.AG	200-400 CE	mt	U4a2	VK486.SG	jewish	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	700-800 CE	U4a2a	ancestor_of_net	U4a2	150	1
+C390	C390.AG	200-400 CE	mt	N	I17263.AG	jewish	Danebury (England, Hampshire, Nether Wallop)	346-52 calBCE (2133±26 BP, OxA-25958)	J1c1c	ancestor_of_net	N	164	1
+C390	C390.AG	200-400 CE	mt	N	I21310.AG	jewish	Battlesbury Bowl (England, Wiltshire)	386 calBCE - 58 calCE (2127±85 BP, NZA-13632)	U4c1	ancestor_of_net	N	165	1
+C390	C390.AG	200-400 CE	mt	N	I11991.AG	jewish	Worlebury (England, North Somerset)	349-50 calBCE (2133±30 BP, SUERC-94962)	H3b+16129	ancestor_of_net	N	166	1
+C393	C393.AG	200-400 CE	mt	T1a1	A1814.AG	jewish	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	750-800 CE	T1a1+@152	exact	T1a1	175	1
+C390	C390.AG	200-400 CE	mt	N	A1814.AG	jewish	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	750-800 CE	T1a1+@152	ancestor_of_net	N	175	1
+C390	C390.AG	200-400 CE	mt	N	I35081.TW	jewish	Cepinski-Martinci (Osijek-Baranja County, Općina Čepin)	650-900 CE	U4a3a	ancestor_of_net	N	175	1
+C390	C390.AG	200-400 CE	mt	N	KK2-429.SG	jewish	Kiskundorozsma-Kettőshatár-2 (Csongrád-Csanád County, Szeged)	750-800 CE	H+152	ancestor_of_net	N	175	1
+C390	C390.AG	200-400 CE	mt	N	KUP011.AG	jewish	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	700-850 CE	H1e2	ancestor_of_net	N	175	1
+C390	C390.AG	200-400 CE	mt	N	KUP016.AG	jewish	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	700-850 CE	U5a1b1c1	ancestor_of_net	N	175	1
+C390	C390.AG	200-400 CE	mt	N	RKC029.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	650-900 CE	U1a1a	ancestor_of_net	N	175	1
+C390	C390.AG	200-400 CE	mt	N	RKF222.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	650-900 CE	T2c1d1	ancestor_of_net	N	175	1
+C390	C390.AG	200-400 CE	mt	N	lau001.SG	jewish	Gannor (Gotlands län, Gotland)	500-1050 CE	U5a1b1h	ancestor_of_net	N	175	1
+C390	C390.AG	200-400 CE	mt	N	I4472.AG	jewish	Cedit (Samsun, İlkadım)	350-1 BCE	N1a3	ancestor_of_net	N	176	1
+C393	C393.AG	200-400 CE	mt	T1a1	ALT-596.SG	jewish	Alattyán-Tulát (Jász-Nagykun-Szolnok County, Jászapáti)	700-900 CE	T1a1	exact	T1a1	200	0
+C390	C390.AG	200-400 CE	mt	N	ADN001.AG	jewish	Anderten (Niedersachsen, Hannover, Hannover Region)	600-1000 CE	H56	ancestor_of_net	N	200	0
+C390	C390.AG	200-400 CE	mt	N	ALT-596.SG	jewish	Alattyán-Tulát (Jász-Nagykun-Szolnok County, Jászapáti)	700-900 CE	T1a1	ancestor_of_net	N	200	0
+C390	C390.AG	200-400 CE	mt	N	I28392.AG	jewish	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	700-900 CE	H7a1a	ancestor_of_net	N	200	0
+C390	C390.AG	200-400 CE	mt	N	I28397.AG	jewish	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	700-900 CE	J1c1b1a	ancestor_of_net	N	200	0
+C390	C390.AG	200-400 CE	mt	N	VK529.SG	jewish	Leines (6/-) (Nordland, Steigen)	700-900 CE	H7	ancestor_of_net	N	200	0
+C402	C402.AG	200-400 CE	mt	C4a1a+195	I19104.AG	jewish	Novinki (Samara Region, Volzhsky District, Novinki Village)	700-900 CE	C4a1a6	ancestor_of_net	C4a1a	200	0
+C390	C390.AG	200-400 CE	mt	N	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	H	ancestor_of_net	N	201	0
+C390	C390.AG	200-400 CE	mt	N	TAQ018.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	W6a	ancestor_of_net	N	201	0
+C390	C390.AG	200-400 CE	mt	N	gun011.SG	jewish	Tenerife (Canary Islands, Canarias, Santa Cruz de Tenerife)	704-887 calCE (1216±27 BP)	T2c1d2	ancestor_of_net	N	213	0
+C390	C390.AG	200-400 CE	mt	N	I12991.AG	jewish	Blatné (Bratislava Region, Senec District)	709-880 calCE (1220±15 BP, PSUAMS-9770)	H4a1a1a	ancestor_of_net	N	217	0
+C390	C390.AG	200-400 CE	mt	N	I20989.AG	jewish	Danebury (England, Hampshire, Nether Wallop)	354-59 calBCE (2157±26 BP, OxA-25955)	K1c1	ancestor_of_net	N	223	0
+C390	C390.AG	200-400 CE	mt	N	GRO021.TW	jewish	Martinikerkhof (Groningen)	850-1000 CE	J1c2	ancestor_of_net	N	225	0
+C390	C390.AG	200-400 CE	mt	N	I20983.AG	jewish	Suddern Farm (England, Hampshire, Middle Wallop)	450-1 BCE	H3b+16129	ancestor_of_net	N	226	0
+C390	C390.AG	200-400 CE	mt	N	COR002.AG	jewish	Corona Moltana/ Zarau (Sardinia, Sassari, Bonnanaro)	772-943 calCE (1182±21 BP, MAMS-38279)	K1b1a1	ancestor_of_net	N	244	0
+C390	C390.AG	200-400 CE	mt	N	UKR174-I.SG	jewish	Petrykiv (Ternopil)	359-104 calBCE (2169±29, UBA-48173)	HV2	ancestor_of_net	N	244	0
+C392	C392.AG	200-400 CE	mt	J1b1a1	I27019.AG	jewish	Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)	400-100 BCE	J1b1a1	exact	J1b1a1	250	0
+C390	C390.AG	200-400 CE	mt	N	I12793.AG	jewish	Tregunnel (England, Cornwall, Newquay)	400-100 BCE	H2a1	ancestor_of_net	N	250	0
+C390	C390.AG	200-400 CE	mt	N	I19500.AG	jewish	Rozovo (Stara Zagora Province, Kazanlak Municipality)	300-200 BCE	HV9	ancestor_of_net	N	250	0
+C390	C390.AG	200-400 CE	mt	N	I20691.AG	middle_east	Zaflah (Soqotra, Momi)	750-1050 CE	I5a2a	ancestor_of_net	N	250	0
+C390	C390.AG	200-400 CE	mt	N	I20696.AG	middle_east	Zaflah (Soqotra, Momi)	750-1050 CE	J2a2	ancestor_of_net	N	250	0
+C390	C390.AG	200-400 CE	mt	N	I20699.AG	middle_east	Zaflah (Soqotra, Momi)	750-1050 CE	J2a2	ancestor_of_net	N	250	0
+C390	C390.AG	200-400 CE	mt	N	I20702.AG	middle_east	Zaflah (Soqotra, Momi)	750-1050 CE	U1a1	ancestor_of_net	N	250	0
+C390	C390.AG	200-400 CE	mt	N	I20706.AG	middle_east	Zaflah (Soqotra, Momi)	750-1050 CE	J1b	ancestor_of_net	N	250	0
+C390	C390.AG	200-400 CE	mt	N	I20707.AG	middle_east	Zaflah (Soqotra, Momi)	750-1050 CE	J2a2	ancestor_of_net	N	250	0
+C390	C390.AG	200-400 CE	mt	N	I20708.AG	middle_east	Zaflah (Soqotra, Momi)	750-1050 CE	U2b2	ancestor_of_net	N	250	0
+C390	C390.AG	200-400 CE	mt	N	I27017.AG	jewish	Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)	400-100 BCE	U5b2b	ancestor_of_net	N	250	0
+C390	C390.AG	200-400 CE	mt	N	I27018.AG	jewish	Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)	400-100 BCE	H2a1e1	ancestor_of_net	N	250	0
+C390	C390.AG	200-400 CE	mt	N	I27019.AG	jewish	Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)	400-100 BCE	J1b1a1	ancestor_of_net	N	250	0
+C390	C390.AG	200-400 CE	mt	N	I27117.AG	jewish	Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)	400-100 BCE	U4a1d	ancestor_of_net	N	250	0
+C390	C390.AG	200-400 CE	mt	N	VK291.SG	jewish	Bodkergarden (Langeland Region)	800-900 CE	U5a1a2b	ancestor_of_net	N	250	0
+C392	C392.AG	200-400 CE	mt	J1b1a1	I20706.AG	middle_east	Zaflah (Soqotra, Momi)	750-1050 CE	J1b	descendant_of_net	J1b	250	0
+C390	C390.AG	200-400 CE	mt	N	I5506.AG	jewish	Pocklington (England, East Yorkshire)	358-111 calBCE (2171±25 BP, SUERC-83079)	K1c1a	ancestor_of_net	N	252	0
+C390	C390.AG	200-400 CE	mt	N	I18193.AG	jewish	Villaricos (Andalusia, Almería, Cuevas del Almazora)	357-167 calBCE (2180±20 BP, PSUAMS-7844)	U5b1e	ancestor_of_net	N	268	0
+C390	C390.AG	200-400 CE	mt	N	I20709.AG	middle_east	Zaflah (Soqotra, Momi)	772-893 calCE (1185±20 BP, PSUAMS-12155)	R2c	ancestor_of_net	N	272	0
+C390	C390.AG	200-400 CE	mt	N	I19327.AG	jewish	Noratus (Gegharkunik Province, Gavar Municipality)	370-197 calBCE (2210±20 BP, PSUAMS-9005)	K1a19	ancestor_of_net	N	275	0
+C390	C390.AG	200-400 CE	mt	N	I22119.AG	jewish	Tharros (Sardinia, Oristano, Cabras)	361-177 calBCE (2200±20 BP, PSUAMS-8838)	J1b1a3	ancestor_of_net	N	275	0
+C389	C389.AG	200-400 CE	mt	U5b1b	I3758.SG	jewish	La Hoya (Basque Country, Álava, Laguardia)	373-199 calBCE (2215±20 BP, PSUAMS-3466)	U5b1+16189+@16192	descendant_of_net	U5b1	276	0
+C390	C390.AG	200-400 CE	mt	N	I17016.AG	jewish	Dibbles Farm (England, Somerset, Christon)	377-178 calBCE (2210±30 BP, SUERC-94984)	U2e1a1	ancestor_of_net	N	276	0
+C390	C390.AG	200-400 CE	mt	N	I35327.TW	jewish	Carthage (Tunis)	376-201 calBCE (2220±20 BP, PSUAMS-14130)	T2b37	ancestor_of_net	N	276	0
+C390	C390.AG	200-400 CE	mt	N	I3758.SG	jewish	La Hoya (Basque Country, Álava, Laguardia)	373-199 calBCE (2215±20 BP, PSUAMS-3466)	U5b1+16189+@16192	ancestor_of_net	N	276	0
+C390	C390.AG	200-400 CE	mt	N	SGZ001.AG	jewish	Segizsay (Aqtöbe Region, Oiyl District)	375-201 calBCE (2220±19 BP)	K1b1a	ancestor_of_net	N	276	0
+C390	C390.AG	200-400 CE	mt	N	I21276.AG	jewish	Gravelly Guy (England, Oxfordshire, Stanton Harcourt)	381-201 calBCE (2224±24 BP, SUERC-104569)	K1a4a1	ancestor_of_net	N	279	0
+C390	C390.AG	200-400 CE	mt	N	I12778.AG	jewish	Carsington Pasture Cave (England, Derbyshire, Brassington)	381-203 calBCE (2230±20 BP, PSUAMS-8289)	H4a1a2	ancestor_of_net	N	280	0
+C390	C390.AG	200-400 CE	mt	N	I26932.AG	jewish	Calle Mármoles (Andalusia, Málaga)	383-201 calBCE (2225±25 BP, PSUAMS-9814)	HV0+195	ancestor_of_net	N	280	0
+C390	C390.AG	200-400 CE	mt	N	I21114.AG	middle_east	Wadi Asserho (Soqotra, Nouged)	783-880 calCE (1210±15 BP, PSUAMS-12278)	K1a4b	ancestor_of_net	N	283	0
+C390	C390.AG	200-400 CE	mt	N	I24555.AG	jewish	Birgi (Sicily, Trapani, Marsala)	386-207 calBCE (2244±18 BP) [R_Combine: (2255±20 BP, PSUAMS-9227), (2202±39 BP, RTD-11184)]	H	ancestor_of_net	N	288	0
+C390	C390.AG	200-400 CE	mt	N	I3916.AG	jewish	Gordion (Central, Ankara)	389-208 calBCE (2250±20 BP, PSUAMS-14619)	X2n	ancestor_of_net	N	294	0
+C390	C390.AG	200-400 CE	mt	N	UKR152.SG	jewish	Oleksandrivskyi necropolis (Left bank of Ingul, Mykolaiv)	392-206 calBCE (2253±29, UBA-48170)	HV1b	ancestor_of_net	N	295	0
+C390	C390.AG	200-400 CE	mt	N	I0574.AG	jewish	Pokrovka-2 (Orenburg Oblast, Novosergiyevsky District, Pokrovka Village)	400-200 BCE	U2e2a1a2	ancestor_of_net	N	300	0
+C390	C390.AG	200-400 CE	mt	N	I14986.AG	jewish	Radovesice-1 (Ústecký Region, Litoměřice District)	350-250 BCE	H73	ancestor_of_net	N	300	0
+C390	C390.AG	200-400 CE	mt	N	I16268.AG	jewish	Praha-Jinonice (Prague Region, Prague District, Prague-5)	400-200 BCE	K2a6	ancestor_of_net	N	300	0
+C390	C390.AG	200-400 CE	mt	N	I21182.AG	jewish	Yarnton (England, Oxfordshire)	400-200 BCE	J1c2	ancestor_of_net	N	300	0
+C390	C390.AG	200-400 CE	mt	N	I31735.TW	jewish	Carthage (Tunis)	450-150 BCE	J2a2d	ancestor_of_net	N	300	0
+C390	C390.AG	200-400 CE	mt	N	R437.SG	jewish	Palestrina Selciata (Lazio, Rome)	400-200 BCE	H10	ancestor_of_net	N	300	0
+C390	C390.AG	200-400 CE	mt	N	SMV002.AG	jewish	Shmakovo (Kurgan Oblast, Ketovsky District, Shmakovo Village)	400-200 BCE	T2d1b2	ancestor_of_net	N	300	0
+C390	C390.AG	200-400 CE	mt	N	I20752.AG	jewish	Köröm-Kápolnadomb (Jász-Nagykun-Szolnok County, Szolnok)	394-208 calBCE (2260±20 BP, PSUAMS-10202)	J1c5	ancestor_of_net	N	306	0
+C390	C390.AG	200-400 CE	mt	N	I13685.AG	jewish	Dibbles Farm (England, Somerset, Christon)	400-208 calBCE (2276±30 BP, SUERC-94980)	U5a1b1e	ancestor_of_net	N	315	0
+C390	C390.AG	200-400 CE	mt	N	I5696.SG	jewish	Obrežje (jesenice na Dolenjskem)	401-208 calBCE (2281±29 BP, SUERC-69438)	H4a1c1a	ancestor_of_net	N	322	0
+C390	C390.AG	200-400 CE	mt	N	I15049.AG	jewish	Radovesice-2 (Ústecký Region, Litoměřice District)	400-250 BCE	W1+119	ancestor_of_net	N	325	0
+C390	C390.AG	200-400 CE	mt	N	I35344.TW	jewish	Carthage (Tunis)	450-200 BCE	V15	ancestor_of_net	N	325	0
+C390	C390.AG	200-400 CE	mt	N	I12848.AG	jewish	Lilybaeum-Tribunale (Sicily, Trapani, Marsala)	396-232 calBCE (2277±16 BP) [R_combine: (2255±20 BP, PSUAMS-6371), (2310±25 BP, 75.01±0.24 pMC, RTD-10617)]	R0a	ancestor_of_net	N	340	0
+C390	C390.AG	200-400 CE	mt	N	I18226.AG	jewish	Tiszavasvári-Városföldje (Szabolcs-Szatmár-Bereg County, Tiszavasvári)	400-232 calBCE (2285±20 BP, PSUAMS-10135)	H5a3a	ancestor_of_net	N	345	0
+C390	C390.AG	200-400 CE	mt	N	SMV001.AG	jewish	Shmakovo (Kurgan Oblast, Ketovsky District, Shmakovo Village)	401-231 calBCE (2288±22 BP)	U4b1b1	ancestor_of_net	N	345	0
+C387	C387.AG	200-400 CE	mt	U4b1a4	DA143.SG	jewish	Nesvetay-4 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	U4b1a4	exact	U4b1a4	350	0
+C390	C390.AG	200-400 CE	mt	N	DA134.SG	jewish	Chebotarev-5 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	I1	ancestor_of_net	N	350	0
+C390	C390.AG	200-400 CE	mt	N	DA136.SG	jewish	Nesvetay-2 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	A+152+16362	ancestor_of_net	N	350	0
+C390	C390.AG	200-400 CE	mt	N	DA143.SG	jewish	Nesvetay-4 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	U4b1a4	ancestor_of_net	N	350	0
+C390	C390.AG	200-400 CE	mt	N	I20695.AG	middle_east	Zaflah (Soqotra, Momi)	850-1100 CE	N1a1a3	ancestor_of_net	N	350	0
+C390	C390.AG	200-400 CE	mt	N	SHD001.AG	jewish	Shadrinsk (Kurgan Oblast, Dalmatovsky District)	500-200 BCE	H1	ancestor_of_net	N	350	0
+C390	C390.AG	200-400 CE	mt	N	UKR090-I.SG	jewish	Bilsk hillfort (Forest-steppe, Left bank of Dnipro, Poltava)	400-300 BCE	H11a1	ancestor_of_net	N	350	0
+C390	C390.AG	200-400 CE	mt	N	I16441.AG	jewish	Harlyn Bay (England, Cornwall, Padstow, Harlyn)	800 BCE - 43 CE	J1c2e	ancestor_of_net	N	379	0
+C390	C390.AG	200-400 CE	mt	N	I20694.AG	middle_east	Zaflah (Soqotra, Momi)	897-1025 calCE (1065±20 BP, PSUAMS-10363)	R2c	ancestor_of_net	N	397	0
+C390	C390.AG	200-400 CE	mt	N	CSN013.AG	jewish	Casenovole (Tuscany, Grosseto)	600-200 BCE	H4a1a	ancestor_of_net	N	400	0
+C390	C390.AG	200-400 CE	mt	N	I20704.AG	middle_east	Zaflah (Soqotra, Momi)	900-1150 CE	R2c	ancestor_of_net	N	400	0
+C390	C390.AG	200-400 CE	mt	N	I20705.AG	middle_east	Zaflah (Soqotra, Momi)	900-1150 CE	R2c	ancestor_of_net	N	400	0
+C390	C390.AG	200-400 CE	mt	N	SBL001.AG	jewish	Sapibulak (Aqtöbe Region, Alğa District)	600-200 BCE	X2b4a	ancestor_of_net	N	400	0
+C390	C390.AG	200-400 CE	mt	N	SGZ002.AG	jewish	Segizsay (Aqtöbe Region, Oiyl District)	500-300 BCE	A	ancestor_of_net	N	400	0
+C390	C390.AG	200-400 CE	mt	N	UKR132.SG	jewish	Pisochyn (Forest-steppe, Siversky Donets basin, Kharkiv)	500-300 BCE	X2f	ancestor_of_net	N	400	0
+C390	C390.AG	200-400 CE	mt	N	I24213.AG	jewish	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	515-392 calBCE (2370±20 BP, PSUAMS-11778)	H41a	ancestor_of_net	N	431	0
+C390	C390.AG	200-400 CE	mt	N	I24208.AG	jewish	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	538-399 calBCE (2390±20 BP, PSUAMS-11777)	H1e6	ancestor_of_net	N	457	0
+C390	C390.AG	200-400 CE	mt	N	I5726.AG	jewish	Sveti-Križ-Brdovečki (Zagreb County, Općina Marija Gorica)	538-399 calBCE (2390±20 BP, PSUAMS-2868)	T1a2a	ancestor_of_net	N	457	0
+C390	C390.AG	200-400 CE	mt	N	I22122.AG	jewish	Tharros (Sardinia, Oristano, Cabras)	541-402 calBCE (2400±20 BP, PSUAMS-9238)	H30a	ancestor_of_net	N	469	0
+C390	C390.AG	200-400 CE	mt	N	I10944.AG	jewish	Himera (Sicily, Palermo, Termini Imerese)	480 BCE	N1a1a1a	ancestor_of_net	N	480	0
+C390	C390.AG	200-400 CE	mt	N	I10947.AG	jewish	Himera (Sicily, Palermo, Termini Imerese)	480 BCE	A6a	ancestor_of_net	N	480	0
+C390	C390.AG	200-400 CE	mt	N	I7218.AG	jewish	Himera (Sicily, Palermo, Termini Imerese)	480 BCE	H5+709	ancestor_of_net	N	480	0
+C390	C390.AG	200-400 CE	mt	N	I20698.AG	middle_east	Zaflah (Soqotra, Momi)	991-1036 calCE (1020±20 BP, PSUAMS-10364)	J2a2	ancestor_of_net	N	491	0
+C390	C390.AG	200-400 CE	mt	N	I21108.AG	middle_east	Zaflah (Soqotra, Momi)	993-1030 calCE (1025±15 BP, PSUAMS-9539)	U1a1	ancestor_of_net	N	493	0
+C390	C390.AG	200-400 CE	mt	N	I21118.AG	middle_east	Sayiher Di Hadiboh (Soqotra, Qalansiyah)	993-1149 calCE (995±15 BP, PSUAMS-12279)	I5a2a	ancestor_of_net	N	493	0
+C390	C390.AG	200-400 CE	mt	N	I14688.AG	jewish	Çinamak (Northern Albania, Kukës County, Kukës Municipality, Surroj)	600-400 BCE	T2b	ancestor_of_net	N	500	0
+C390	C390.AG	200-400 CE	mt	N	I20700.AG	middle_east	Zaflah (Soqotra, Momi)	1036-1159 calCE (940±20 BP, PSUAMS-12153)	K1a4b	ancestor_of_net	N	536	0
+C390	C390.AG	200-400 CE	mt	N	I21113.AG	middle_east	Wadi Asserho (Soqotra, Nouged)	1045-1211 calCE (950±20 BP, PSUAMS-12043)	R0a2	ancestor_of_net	N	545	0
+C390	C390.AG	200-400 CE	mt	N	I21117.AG	middle_east	Sayiher Di Hadiboh (Soqotra, Qalansiyah)	1050-1220 calCE (885±20 BP, PSUAMS-10366)	J1b	ancestor_of_net	N	550	0
+C392	C392.AG	200-400 CE	mt	J1b1a1	I21117.AG	middle_east	Sayiher Di Hadiboh (Soqotra, Qalansiyah)	1050-1220 calCE (885±20 BP, PSUAMS-10366)	J1b	descendant_of_net	J1b	550	0
+C390	C390.AG	200-400 CE	mt	N	I4338.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	761-479 calBCE (2470±20 BP, PSUAMS-2984)	T2d2	ancestor_of_net	N	579	0
+C390	C390.AG	200-400 CE	mt	N	I13864.AG	jewish	Erfurt (Thuringia, Erfurt, Ackerhof)	1250-1400 CE	H3p	ancestor_of_net	N	750	0
+C390	C390.AG	200-400 CE	mt	N	I13866.AG	jewish	Erfurt (Thuringia, Erfurt, Ackerhof)	1250-1400 CE	K1a1b1a	ancestor_of_net	N	750	0
+C390	C390.AG	200-400 CE	mt	N	I13867.AG	jewish	Erfurt (Thuringia, Erfurt, Ackerhof)	1250-1400 CE	K1a1b1a	ancestor_of_net	N	750	0
+C390	C390.AG	200-400 CE	mt	N	I13868.AG	jewish	Erfurt (Thuringia, Erfurt, Ackerhof)	1250-1400 CE	H1as2	ancestor_of_net	N	750	0
+C390	C390.AG	200-400 CE	mt	N	I14901.AG	jewish	Erfurt (Thuringia, Erfurt, Ackerhof)	1250-1400 CE	HV1b2	ancestor_of_net	N	750	0
+C390	C390.AG	200-400 CE	mt	N	I14903.AG	jewish	Erfurt (Thuringia, Erfurt, Ackerhof)	1250-1400 CE	K1a1b1a	ancestor_of_net	N	750	0
+C390	C390.AG	200-400 CE	mt	N	I13869.AG	jewish	Erfurt (Thuringia, Erfurt, Ackerhof)	1276-1377 calCE (699±13 BP) [R_combine: (725±20 BP, PSUAMS-9126), (685±15 BP, PSUAMS-10329)]	H11b1	ancestor_of_net	N	776	0
+C390	C390.AG	200-400 CE	mt	N	I14898.AG	jewish	Erfurt (Thuringia, Erfurt, Ackerhof)	1282-1389 calCE (665±20 BP, PSUAMS-9125)	U1b1	ancestor_of_net	N	782	0
+C390	C390.AG	200-400 CE	mt	N	I14741.AG.TW	jewish	Erfurt (Thuringia, Erfurt, Ackerhof)	1285-1389 calCE (660±15 BP, PSUAMS-7670)	K1a1b1a	ancestor_of_net	N	785	0
+C390	C390.AG	200-400 CE	mt	N	I14897.AG.TW	jewish	Erfurt (Thuringia, Erfurt, Ackerhof)	1295-1394 calCE (640±15 BP, PSUAMS-7677)	J1c1	ancestor_of_net	N	795	0
+C390	C390.AG	200-400 CE	mt	N	I14904.AG	jewish	Erfurt (Thuringia, Erfurt, Ackerhof)	1296-1390 calCE (643±11 BP) [R_combine: (655±15 BP, PSUAMS-9127), (630±15 BP, PSUAMS-10333)]	T1a1b	ancestor_of_net	N	796	0
+C393	C393.AG	200-400 CE	mt	T1a1	I14904.AG	jewish	Erfurt (Thuringia, Erfurt, Ackerhof)	1296-1390 calCE (643±11 BP) [R_combine: (655±15 BP, PSUAMS-9127), (630±15 BP, PSUAMS-10333)]	T1a1b	ancestor_of_net	T1a1	796	0
+C390	C390.AG	200-400 CE	mt	N	I24505.AG	pacific		1300-1800 CE	B4a1a1	ancestor_of_net	N	800	0
+C401	C401.AG	200-400 CE	mt	U4a2	ROQ2	jewish	Tarrega_LesRoquetes_FS166	1348 CE (July pogrom mass grave)	U4a2	exact	U4a2	848	0
+C390	C390.AG	200-400 CE	mt	N	ROQ13	jewish	Tarrega_LesRoquetes_FS54	1348 CE (July pogrom mass grave)	H1bo	ancestor_of_net	N	848	0
+C390	C390.AG	200-400 CE	mt	N	ROQ2	jewish	Tarrega_LesRoquetes_FS166	1348 CE (July pogrom mass grave)	U4a2	ancestor_of_net	N	848	0
+C390	C390.AG	200-400 CE	mt	N	ROQ3	jewish	Tarrega_LesRoquetes_FS164	1348 CE (July pogrom mass grave)	J1c1f	ancestor_of_net	N	848	0
+C390	C390.AG	200-400 CE	mt	N	ROQ7	jewish	Tarrega_LesRoquetes_FS164	1348 CE (July pogrom mass grave)	R0a4	ancestor_of_net	N	848	0
+C390	C390.AG	200-400 CE	mt	N	I16546.AG	lake_sevan	Brardzryal (Lori Province, Vanadzor)	950-750 BCE	K1a4c	ancestor_of_net	N	850	0
+C390	C390.AG	200-400 CE	mt	N	I4280.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	805-773 calBCE (2590±20 BP, PSUAMS-3003)	X2d	ancestor_of_net	N	873	0
+C390	C390.AG	200-400 CE	mt	N	I20571.AG	jewish	Çapalıbağ (Aegean, Muğla, Yatağan )	1444-1618 calCE (400±20 BP, PSUAMS-8836)	K1a12a1a	ancestor_of_net	N	886	0
+C390	C390.AG	200-400 CE	mt	N	I4269.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	823-787 calBCE (2635±20 BP, PSUAMS-3001)	H+195	ancestor_of_net	N	887	0
+C390	C390.AG	200-400 CE	mt	N	I13031.AG	lake_sevan	Karmir Blur (Yerevan, Shengavit District, Teishebaini)	891-793 calBCE (2655±20 BP, PSUAMS-6166)	U1a1a1	ancestor_of_net	N	893	0
+C390	C390.AG	200-400 CE	mt	N	I16536.AG	lake_sevan	Brardzryal (Lori Province, Vanadzor)	897-798 calBCE (2670±20 BP, PSUAMS-7932)	H2a	ancestor_of_net	N	898	0
+C390	C390.AG	200-400 CE	mt	N	I14065.AG	lake_sevan	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	1050-800 BCE	I2	ancestor_of_net	N	900	0
+C390	C390.AG	200-400 CE	mt	N	I14066.AG	lake_sevan	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	1050-800 BCE	H	ancestor_of_net	N	900	0
+C390	C390.AG	200-400 CE	mt	N	I14588.AG	lake_sevan	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	1150-800 BCE	U5b2a1a1	ancestor_of_net	N	900	0
+C390	C390.AG	200-400 CE	mt	N	I14601.AG	lake_sevan	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	1150-800 BCE	W5	ancestor_of_net	N	900	0
+C390	C390.AG	200-400 CE	mt	N	I14606.AG	lake_sevan	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	1150-800 BCE	X4	ancestor_of_net	N	900	0
+C390	C390.AG	200-400 CE	mt	N	I14621.AG	lake_sevan	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	1050-800 BCE	H8a1	ancestor_of_net	N	900	0
+C390	C390.AG	200-400 CE	mt	N	I20441.AG	lake_sevan	Sarukhan (Gegharkunik Province, Gavar Municipality)	900-805 calBCE (2690±20 BP, PSUAMS-9012)	U2+152	ancestor_of_net	N	905	0
+C390	C390.AG	200-400 CE	mt	N	I11853.AG	lake_sevan	Karmir Blur (Yerevan, Shengavit District, Teishebaini)	900-809 calBCE (2700±20 BP, PSUAMS-6155)	T2c1d+152	ancestor_of_net	N	909	0
+C390	C390.AG	200-400 CE	mt	N	I11855.AG	lake_sevan	Karmir Blur (Yerevan, Shengavit District, Teishebaini)	902-812 calBCE (2710±20 BP, PSUAMS-6156)	I	ancestor_of_net	N	912	0
+C390	C390.AG	200-400 CE	mt	N	I4233.SG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	902-812 calBCE (2710±20 BP, PSUAMS-2982)	H14a	ancestor_of_net	N	912	0
+C390	C390.AG	200-400 CE	mt	N	I16707.AG	lake_sevan	Karnut (Shirak Province, Akhuryan Municipality)	931-816 calBCE (2740±25 BP, PSUAMS-7829)	R1a1a	ancestor_of_net	N	916	0
+C390	C390.AG	200-400 CE	mt	N	I4357.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	925-826 calBCE (2740±20 BP, PSUAMS-2959)	H13a	ancestor_of_net	N	926	0
+C390	C390.AG	200-400 CE	mt	N	I4232.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	928-827 calBCE (2745±20 BP, PSUAMS-3181)	H13a2c	ancestor_of_net	N	927	0
+C390	C390.AG	200-400 CE	mt	N	F38.SG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	971-828 calBCE (2753±21 BP, MAMS-22352)	N1a3a	ancestor_of_net	N	928	0
+C390	C390.AG	200-400 CE	mt	N	I20443.AG	lake_sevan	Sarukhan (Gegharkunik Province, Gavar Municipality)	1013-846 calBCE (2795±25 BP, PSUAMS-9013)	H2a	ancestor_of_net	N	946	0
+C390	C390.AG	200-400 CE	mt	N	I14619.AG	lake_sevan	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	1000-850 BCE	I2	ancestor_of_net	N	950	0
+C390	C390.AG	200-400 CE	mt	N	RISE407.SG	lake_sevan	Norabak (Gegharkunik Province, Vardenis Municipality)	1118-854 calBCE (2827±40 BP, UBA-27938)	H8a	ancestor_of_net	N	954	0
+C390	C390.AG	200-400 CE	mt	N	I4237.AG	middle_east	Dinkha Tepe (West Azerbaijan, Ashnavieh)	1011-860 calBCE (2795±20 BP, PSUAMS-2621)	K1a12a	ancestor_of_net	N	960	0
+C389	C389.AG	200-400 CE	mt	U5b1b	I14820.AG	mediterranean	Zeytinliada (Balikesir, Erdek)	1479-1635 calCE (340±20 BP, PSUAMS-6789)	U5b1b1+@16192	ancestor_of_net	U5b1b	979	0
+C390	C390.AG	200-400 CE	mt	N	I14820.AG	mediterranean	Zeytinliada (Balikesir, Erdek)	1479-1635 calCE (340±20 BP, PSUAMS-6789)	U5b1b1+@16192	ancestor_of_net	N	979	0
+C390	C390.AG	200-400 CE	mt	N	I1955.AG	middle_east	Ganj Dareh (Hamadan Province, Tuyserkan)	1480-1640 calCE (330±30 BP, Beta-432801)	U1a1a3	ancestor_of_net	N	980	0
+C387	C387.AG	200-400 CE	Y	O-M1706	I24299.AG	pacific		1490-1639 calCE (330±20 BP, PSUAMS-11956)	O-P164	descendant_of_net	O-P164	990	0
+C390	C390.AG	200-400 CE	mt	N	I14844.AG	mediterranean	İznik-Yenişehirkapı (Bursa, İznik)	1490-1639 calCE (330±20 BP, PSUAMS-6832)	H47a	ancestor_of_net	N	990	0
+C390	C390.AG	200-400 CE	Y	O-CTS1642	I24299.AG	pacific		1490-1639 calCE (330±20 BP, PSUAMS-11956)	O-P164	descendant_of_net	O-P164	990	0
+C401	C401.AG	200-400 CE	Y	O-CTS1642	I24299.AG	pacific		1490-1639 calCE (330±20 BP, PSUAMS-11956)	O-P164	descendant_of_net	O-P164	990	0
+C402	C402.AG	200-400 CE	Y	O-M1706	I24299.AG	pacific		1490-1639 calCE (330±20 BP, PSUAMS-11956)	O-P164	descendant_of_net	O-P164	990	0
+C390	C390.AG	200-400 CE	mt	N	I19335.AG	lake_sevan	Karashamb (Kotayk Province, Nor Hachn Municipality)	1400-900 BCE	K1a23	ancestor_of_net	N	1000	0
+C390	C390.AG	200-400 CE	mt	N	I19337.AG	lake_sevan	Karashamb (Kotayk Province, Nor Hachn Municipality)	1400-900 BCE	W3a1a1	ancestor_of_net	N	1000	0
+C390	C390.AG	200-400 CE	mt	N	I19340.AG	lake_sevan	Karashamb (Kotayk Province, Nor Hachn Municipality)	1400-900 BCE	U1a1a1a	ancestor_of_net	N	1000	0
+C390	C390.AG	200-400 CE	mt	N	I19342.AG	lake_sevan	Karashamb (Kotayk Province, Nor Hachn Municipality)	1400-900 BCE	R1a1a	ancestor_of_net	N	1000	0
+C390	C390.AG	200-400 CE	mt	N	I19344.AG	lake_sevan	Karashamb (Kotayk Province, Nor Hachn Municipality)	1400-900 BCE	H4	ancestor_of_net	N	1000	0
+C390	C390.AG	200-400 CE	mt	N	I19347.AG	lake_sevan	Karashamb (Kotayk Province, Nor Hachn Municipality)	1400-900 BCE	J1b1b1	ancestor_of_net	N	1000	0
+C390	C390.AG	200-400 CE	mt	N	I19350.AG	lake_sevan	Karashamb (Kotayk Province, Nor Hachn Municipality)	1400-900 BCE	T2i1	ancestor_of_net	N	1000	0
+C390	C390.AG	200-400 CE	mt	N	I19351.AG	lake_sevan	Karashamb (Kotayk Province, Nor Hachn Municipality)	1400-900 BCE	I1c1a	ancestor_of_net	N	1000	0
+C390	C390.AG	200-400 CE	mt	N	I6429.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	1011-904 calBCE (2805±20 BP, PSUAMS-2618)	J1b1a3	ancestor_of_net	N	1004	0
+C393	C393.AG	200-400 CE	mt	T1a1	I14620.AG	lake_sevan	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	1042-906 calBCE (2815±20 BP, PSUAMS-7158)	T1a1	exact	T1a1	1006	0
+C390	C390.AG	200-400 CE	mt	N	I14617.AG	lake_sevan	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	1042-906 calBCE (2815±20 BP, UCIAMS-226539, PSUG-5445)	H29	ancestor_of_net	N	1006	0
+C390	C390.AG	200-400 CE	mt	N	I14620.AG	lake_sevan	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	1042-906 calBCE (2815±20 BP, PSUAMS-7158)	T1a1	ancestor_of_net	N	1006	0
+C390	C390.AG	200-400 CE	mt	N	I20439.AG	lake_sevan	Sarukhan (Gegharkunik Province, Gavar Municipality)	1012-906 calBCE (2810±20 BP, PSUAMS-8889)	X2e2a2	ancestor_of_net	N	1006	0
+C390	C390.AG	200-400 CE	mt	N	I4100.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	1012-906 calBCE (2810±20 BP, PSUAMS-1946)	U5a2b	ancestor_of_net	N	1006	0
+C390	C390.AG	200-400 CE	mt	N	I3944.AG	lake_sevan	Karmir Blur (Yerevan, Shengavit District, Teishebaini)	1051-919 calBCE (2835±20 BP, PSUAMS-3060)	H7c5	ancestor_of_net	N	1019	0
+C390	C390.AG	200-400 CE	mt	N	I4517.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1109-923 calBCE (2845±25 BP, PSUAMS-2166)	K1a	ancestor_of_net	N	1023	0
+C390	C390.AG	200-400 CE	mt	N	I14618.AG	lake_sevan	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	1122-931 calBCE (2865±25 BP, UCIAMS-226540, PSUG-5446)	H8a1	ancestor_of_net	N	1031	0
+C390	C390.AG	200-400 CE	mt	N	I4273.AG	middle_east	Dinkha Tepe (West Azerbaijan, Ashnavieh)	1111-931 calBCE (2855±20 BP, PSUAMS-2983)	T2d2	ancestor_of_net	N	1031	0
+C390	C390.AG	200-400 CE	mt	N	I4356.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	1111-931 calBCE (2855±20 BP, PSUAMS-2773)	U3b3	ancestor_of_net	N	1031	0
+C390	C390.AG	200-400 CE	mt	N	I6428.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	1115-932 calBCE (2860±20 BP, PSUAMS-2617)	K1a	ancestor_of_net	N	1032	0
+C390	C390.AG	200-400 CE	mt	N	RISE396.SG	lake_sevan	Kapan (Syunik Province, Kapan Municipality)	1196-932 calBCE (2879±31 BP, OxA-31001)	H6b	ancestor_of_net	N	1032	0
+C390	C390.AG	200-400 CE	mt	N	I19353.AG	lake_sevan	Karashamb (Kotayk Province, Nor Hachn Municipality)	1117-935 calBCE (2865±20 BP, PSUAMS-9008)	N1b1a2	ancestor_of_net	N	1035	0
+C390	C390.AG	200-400 CE	mt	N	RISE412.SG	lake_sevan	Noratus (Gegharkunik Province, Gavar Municipality)	1201-935 calBCE (2885±31 BP, UBA-27940)	U4c1a	ancestor_of_net	N	1035	0
+C390	C390.AG	200-400 CE	mt	N	I3938.AG	lake_sevan	Karmir Blur (Yerevan, Shengavit District, Teishebaini)	1124-939 calBCE (2875±20 BP, PSUAMS-3059)	H28	ancestor_of_net	N	1039	0
+C390	C390.AG	200-400 CE	mt	N	I20436.AG	lake_sevan	Sarukhan (Gegharkunik Province, Gavar Municipality)	1199-989 calBCE (2890±25 BP, PSUAMS-11923)	N1b1a5	ancestor_of_net	N	1089	0
+C390	C390.AG	200-400 CE	mt	N	I6388.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	1190-999 calBCE (2885±20 BP, PSUAMS-2813)	J1d1b1	ancestor_of_net	N	1099	0
+C390	C390.AG	200-400 CE	mt	N	I4236.AG	middle_east	Dinkha Tepe (West Azerbaijan, Ashnavieh)	2000-1000 BCE	H2a1	ancestor_of_net	N	1100	0
+C390	C390.AG	200-400 CE	mt	N	I6431.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	1192-1005 calBCE (2890±20 BP, PSUAMS-2619)	H2a	ancestor_of_net	N	1105	0
+C390	C390.AG	200-400 CE	mt	N	I3914.AG	middle_east	Dinkha Tepe (West Azerbaijan, Ashnavieh)	1192-1008 calBCE (2895±20 BP, PSUAMS-2107)	J1b6	ancestor_of_net	N	1108	0
+C390	C390.AG	200-400 CE	mt	N	RISE408.SG	lake_sevan	Norabak (Gegharkunik Province, Vardenis Municipality)	1212-1010 calBCE (2908±32 BP, UBA-27939)	I5c	ancestor_of_net	N	1110	0
+C390	C390.AG	200-400 CE	mt	N	I2327.AG	middle_east	Hajji Firuz (West Azerbaijan Province, Naqadeh County)	1201-1015 calBCE (2910±20 BP, PSUAMS-4413)	K1a17	ancestor_of_net	N	1115	0
+C390	C390.AG	200-400 CE	mt	N	I19338.AG	lake_sevan	Karashamb (Kotayk Province, Nor Hachn Municipality)	1212-1018 calBCE (2920±25 BP, PSUAMS-9007)	I1	ancestor_of_net	N	1118	0
+C390	C390.AG	200-400 CE	mt	N	ASH008.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1259-1020 calBCE (2941±31 BP, MAMS-30688)	H2c	ancestor_of_net	N	1120	0
+C390	C390.AG	200-400 CE	mt	N	I16116.AG	lake_sevan	Bover II Cemetery (Lori Province, Gyulagarak Municipality, Hobardzi)	1150-1050 BCE	H14a	ancestor_of_net	N	1150	0
+C390	C390.AG	200-400 CE	mt	N	I18468.AG	lake_sevan	Noratus (Gegharkunik Province, Gavar Municipality)	1150-1050 BCE	HV18	ancestor_of_net	N	1150	0
+C390	C390.AG	200-400 CE	mt	N	I18481.AG	lake_sevan	Noratus (Gegharkunik Province, Gavar Municipality)	1150-1050 BCE	I1c1a	ancestor_of_net	N	1150	0
+C390	C390.AG	200-400 CE	mt	N	I13948.AG	lake_sevan	Lori-Berd (Lori Province, Lori Berd Municipality)	1267-1056 calBCE (2965±25 BP, PSUAMS-7157)	U4a2c	ancestor_of_net	N	1156	0
+C390	C390.AG	200-400 CE	mt	N	I4238.AG	middle_east	Dinkha Tepe (West Azerbaijan, Ashnavieh)	1224-1056 calBCE (2950±15 BP, PSUAMS-2770)	U3b3	ancestor_of_net	N	1156	0
+C401	C401.AG	200-400 CE	mt	U4a2	I13948.AG	lake_sevan	Lori-Berd (Lori Province, Lori Berd Municipality)	1267-1056 calBCE (2965±25 BP, PSUAMS-7157)	U4a2c	ancestor_of_net	U4a2	1156	0
+C390	C390.AG	200-400 CE	mt	N	ASH087.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1200-1100 BCE	H4a1c	ancestor_of_net	N	1200	0
+C390	C390.AG	200-400 CE	mt	N	ASH135.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1200-1100 BCE	JT	ancestor_of_net	N	1200	0
+C390	C390.AG	200-400 CE	mt	N	I18248.AG	lake_sevan	Black-Fortress (Shirak Province, Akhuryan District, Gyumri)	1250-1100 BCE	X2+225+@153	ancestor_of_net	N	1200	0
+C392	C392.AG	200-400 CE	mt	J1b1a1	ASH135.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1200-1100 BCE	JT	descendant_of_net	JT	1200	0
+C393	C393.AG	200-400 CE	mt	T1a1	ASH135.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1200-1100 BCE	JT	descendant_of_net	JT	1200	0
+C390	C390.AG	200-400 CE	mt	N	I6432.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	1262-1116 calBCE (2965±20 BP, PSUAMS-2620)	J1d3a	ancestor_of_net	N	1216	0
+C390	C390.AG	200-400 CE	mt	N	I4099.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	1369-1117 calBCE (2980±25 BP, PSUAMS-1947)	T1a10	ancestor_of_net	N	1217	0
+C390	C390.AG	200-400 CE	mt	N	I20440.AG	lake_sevan	Sarukhan (Gegharkunik Province, Gavar Municipality)	1263-1121 calBCE (2970±20 BP, PSUAMS-9011)	W6b	ancestor_of_net	N	1221	0
+C393	C393.AG	200-400 CE	mt	T1a1	ASH068.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1370-1123 calBCE (2989±24 BP, MAMS-33790)	T1a1	exact	T1a1	1223	0
+C390	C390.AG	200-400 CE	mt	N	ASH068.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1370-1123 calBCE (2989±24 BP, MAMS-33790)	T1a1	ancestor_of_net	N	1223	0
+C390	C390.AG	200-400 CE	mt	N	ASH067.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1383-1128 calBCE (3009±25 BP, MAMS-33792)	H92	ancestor_of_net	N	1228	0
+C390	C390.AG	200-400 CE	mt	N	I6426.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	1377-1130 calBCE (3005±20 BP, PSUAMS-2814)	U2d1	ancestor_of_net	N	1230	0
+C390	C390.AG	200-400 CE	mt	N	ASH2-3.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1381-1133 calBCE (3013±21 BP, MAMS-31617)	I1	ancestor_of_net	N	1233	0
+C392	C392.AG	200-400 CE	mt	J1b1a1	DA35.SG	lake_sevan	Lchashen (Gegharkunik Province, Sevan Municipality)	1421-1134 calBCE (3050±42 BP, UBA-33655)	J1b1a1+146	exact	J1b1a1	1234	0
+C390	C390.AG	200-400 CE	mt	N	DA35.SG	lake_sevan	Lchashen (Gegharkunik Province, Sevan Municipality)	1421-1134 calBCE (3050±42 BP, UBA-33655)	J1b1a1+146	ancestor_of_net	N	1234	0
+C390	C390.AG	200-400 CE	mt	N	I15729.AG	lake_sevan	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	1250-1150 BCE	W3a1	ancestor_of_net	N	1250	0
+C390	C390.AG	200-400 CE	mt	N	I15749.AG	lake_sevan	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	1250-1150 BCE	U8b1a2b	ancestor_of_net	N	1250	0
+C390	C390.AG	200-400 CE	mt	N	I18274.AG	lake_sevan	Lchashen (Gegharkunik Province, Sevan Municipality)	1250-1150 BCE	H4a1a1a	ancestor_of_net	N	1250	0
+C390	C390.AG	200-400 CE	mt	N	I3703.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1550-1150 BCE	U3b3	ancestor_of_net	N	1250	0
+C390	C390.AG	200-400 CE	mt	N	I3986.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1550-1150 BCE	U3a2a	ancestor_of_net	N	1250	0
+C390	C390.AG	200-400 CE	mt	N	I6460.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1550-1150 BCE	U4a	ancestor_of_net	N	1250	0
+C390	C390.AG	200-400 CE	mt	N	I6462.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1550-1150 BCE	U3a3	ancestor_of_net	N	1250	0
+C390	C390.AG	200-400 CE	mt	N	I6464.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1550-1150 BCE	U3b1a	ancestor_of_net	N	1250	0
+C390	C390.AG	200-400 CE	mt	N	I6564.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1550-1150 BCE	U3b3	ancestor_of_net	N	1250	0
+C390	C390.AG	200-400 CE	mt	N	I6565.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1550-1150 BCE	H1+152	ancestor_of_net	N	1250	0
+C390	C390.AG	200-400 CE	mt	N	I6567.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1550-1150 BCE	H	ancestor_of_net	N	1250	0
+C390	C390.AG	200-400 CE	mt	N	I6569.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1550-1150 BCE	T2c1a	ancestor_of_net	N	1250	0
+C390	C390.AG	200-400 CE	mt	N	I6570.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1550-1150 BCE	T2c1a	ancestor_of_net	N	1250	0
+C401	C401.AG	200-400 CE	mt	U4a2	I6460.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1550-1150 BCE	U4a	descendant_of_net	U4a	1250	0
+C390	C390.AG	200-400 CE	mt	N	RISE423.SG	lake_sevan	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	1407-1211 calBCE (3038±32 BP, UBA-27944)	T2a	ancestor_of_net	N	1311	0
+C393	C393.AG	200-400 CE	mt	T1a1	I6459.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1386-1212 calBCE (3025±20 BP, PSUAMS-3719)	T1a1	exact	T1a1	1312	0
+C390	C390.AG	200-400 CE	mt	N	I6459.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1386-1212 calBCE (3025±20 BP, PSUAMS-3719)	T1a1	ancestor_of_net	N	1312	0
+C390	C390.AG	200-400 CE	mt	N	I4239.AG	middle_east	Dinkha Tepe (West Azerbaijan, Ashnavieh)	1391-1221 calBCE (3040±20 BP, PSUAMS-2162)	T2	ancestor_of_net	N	1321	0
+C390	C390.AG	200-400 CE	mt	N	I3985.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1415-1230 calBCE (3065±30 BP, PSUAMS-1992)	N1b1a2	ancestor_of_net	N	1330	0
+C390	C390.AG	200-400 CE	mt	N	I15731.AG	lake_sevan	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	1450-1250 BCE	X2	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	I15748.AG	lake_sevan	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	1450-1250 BCE	U5a2+16362	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	I15750.AG	lake_sevan	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	1450-1250 BCE	W3b	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	I18168.AG	lake_sevan	Lchashen (Gegharkunik Province, Sevan Municipality)	1450-1250 BCE	H2a	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	I18267.AG	lake_sevan	Lchashen (Gegharkunik Province, Sevan Municipality)	1450-1250 BCE	H3+152	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	I18269.AG	lake_sevan	Lchashen (Gegharkunik Province, Sevan Municipality)	1450-1250 BCE	H13a2c1	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	I18271.AG	lake_sevan	Lchashen (Gegharkunik Province, Sevan Municipality)	1450-1250 BCE	W1+119	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	I18272.AG	lake_sevan	Lchashen (Gegharkunik Province, Sevan Municipality)	1450-1250 BCE	N1b1a3	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	I18273.AG	lake_sevan	Lchashen (Gegharkunik Province, Sevan Municipality)	1450-1250 BCE	H+152	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	I18275.AG	lake_sevan	Lchashen (Gegharkunik Province, Sevan Municipality)	1450-1250 BCE	T2h	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	I18276.AG	lake_sevan	Lchashen (Gegharkunik Province, Sevan Municipality)	1450-1250 BCE	N1b1a3	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	I18277.AG	lake_sevan	Lchashen (Gegharkunik Province, Sevan Municipality)	1450-1250 BCE	H13a1a2	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	I18278.AG	lake_sevan	Lchashen (Gegharkunik Province, Sevan Municipality)	1450-1250 BCE	T2h	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	I18279.AG	lake_sevan	Lchashen (Gegharkunik Province, Sevan Municipality)	1450-1250 BCE	J1b1b1	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	I18280.AG	lake_sevan	Lchashen (Gegharkunik Province, Sevan Municipality)	1450-1250 BCE	U2e2a1	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	I18472.AG	lake_sevan	Noratus (Gegharkunik Province, Gavar Municipality)	1450-1250 BCE	K1a1b1e	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	I3832.AG	mediterranean	Hazor (Northern District, Yizre'el)	1450-1250 BCE	N1b1a2	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	I6461.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1450-1250 BCE	N1b1a	ancestor_of_net	N	1350	0
+C390	C390.AG	200-400 CE	mt	N	LER003.AG	lake_sevan	Lernakert-Veri Berd (Shirak Province, Artik Municipality)	1398-1263 calBCE (3058±15 BP, MAMS-66473)	U4b1a1a	ancestor_of_net	N	1363	0
+C390	C390.AG	200-400 CE	mt	N	I3707.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1413-1264 calBCE (3070±25 BP, PSUAMS-1991)	N1b1a	ancestor_of_net	N	1364	0
+C390	C390.AG	200-400 CE	mt	N	LER001.AG	lake_sevan	Lernakert-Veri Berd (Shirak Province, Artik Municipality)	1398-1266 calBCE (3061±15 BP, MAMS-66472)	HV18	ancestor_of_net	N	1366	0
+C390	C390.AG	200-400 CE	mt	N	I4340.AG	middle_east	Dinkha Tepe (West Azerbaijan, Ashnavieh)	1411-1274 calBCE (3075±20 BP, PSUAMS-2958)	T2c1c	ancestor_of_net	N	1374	0
+C390	C390.AG	200-400 CE	mt	N	LER004.AG	lake_sevan	Lernakert-Veri Berd (Shirak Province, Artik Municipality)	1403-1274 calBCE (3068±15 BP, MAMS-66462)	J2a2c	ancestor_of_net	N	1374	0
+C390	C390.AG	200-400 CE	mt	N	LER002.AG	lake_sevan	Lernakert-Veri Berd (Shirak Province, Artik Municipality)	1408-1282 calBCE (3074±15 BP, MAMS-66471)	H14a	ancestor_of_net	N	1382	0
+C390	C390.AG	200-400 CE	mt	N	I4097.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	1425-1284 calBCE (3095±25 BP, PSUAMS-1948)	R2+13500	ancestor_of_net	N	1384	0
+C390	C390.AG	200-400 CE	mt	N	I3987.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1428-1290 calBCE (3100±25 BP, PSUAMS-1989)	N2a1	ancestor_of_net	N	1390	0
+C390	C390.AG	200-400 CE	mt	N	I15732.AG	lake_sevan	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	1439-1293 calBCE (3110±25 BP, PSUAMS-7162)	K1a1	ancestor_of_net	N	1393	0
+C390	C390.AG	200-400 CE	mt	N	I15733.AG	lake_sevan	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	1434-1300 calBCE (3110±20 BP, UCIAMS-226541, PSUG-5449)	J1c	ancestor_of_net	N	1400	0
+C390	C390.AG	200-400 CE	mt	N	I18470.AG	lake_sevan	Noratus (Gegharkunik Province, Gavar Municipality)	1550-1300 BCE	N1a1a+152	ancestor_of_net	N	1400	0
+C390	C390.AG	200-400 CE	mt	N	I4518.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1550-1300 BCE	HV2a1	ancestor_of_net	N	1400	0
+C390	C390.AG	200-400 CE	mt	N	I15734.AG	lake_sevan	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	1438-1302 calBCE (3115±20 BP, PSUAMS-7201)	T1a2	ancestor_of_net	N	1402	0
+C390	C390.AG	200-400 CE	mt	N	I3705.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1493-1304 calBCE (3130±25 BP, PSUAMS-1987)	J1b2	ancestor_of_net	N	1404	0
+C390	C390.AG	200-400 CE	mt	N	I4098.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	1496-1323 calBCE (3150±20 BP, PSUAMS-3118)	W6	ancestor_of_net	N	1423	0
+C390	C390.AG	200-400 CE	mt	N	I16120.AG	lake_sevan	Dzori-Gekh (Lori Province, Pambak Municipality))	1500-1350 BCE	T2g1a	ancestor_of_net	N	1450	0
+C390	C390.AG	200-400 CE	mt	N	I6571.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1497-1397 calBCE (3155±20 BP, PSUAMS-3720)	I5	ancestor_of_net	N	1497	0
+C390	C390.AG	200-400 CE	mt	N	I1656.AG	lake_sevan	Katnaghbiur-1 (Aragatsotn Province, Talin Muncipality)	1502-1402 calBCE (3168±27 BP, OxA-31674)	T1a2	ancestor_of_net	N	1502	0
+C390	C390.AG	200-400 CE	mt	N	I2198.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1506-1431 calBCE (3207±20 BP, RTK-7898)	H5'36	ancestor_of_net	N	1531	0
+C390	C390.AG	200-400 CE	mt	N	I4519.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1516-1436 calBCE (3220±20 BP, OS-139223)	H+152	ancestor_of_net	N	1536	0
+C390	C390.AG	200-400 CE	mt	N	I10769.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1550-1450 BCE	T2c1+146	ancestor_of_net	N	1550	0
+C390	C390.AG	200-400 CE	mt	N	I10770.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1550-1450 BCE	T2c1+146	ancestor_of_net	N	1550	0
+C390	C390.AG	200-400 CE	mt	N	ASH034.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1700-1500 BCE	U3b1a	ancestor_of_net	N	1600	0
+C390	C390.AG	200-400 CE	mt	N	I10097.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1600-1500 BCE	T1a	ancestor_of_net	N	1600	0
+C390	C390.AG	200-400 CE	mt	N	I10099.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1600-1500 BCE	T2c1a	ancestor_of_net	N	1600	0
+C390	C390.AG	200-400 CE	mt	N	I10101.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1600-1500 BCE	U2e1b	ancestor_of_net	N	1600	0
+C390	C390.AG	200-400 CE	mt	N	I10106.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1700-1500 BCE	T2b7a	ancestor_of_net	N	1600	0
+C390	C390.AG	200-400 CE	mt	N	I10270.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1600-1500 BCE	U2e1b	ancestor_of_net	N	1600	0
+C390	C390.AG	200-400 CE	mt	N	I10768.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1600-1500 BCE	J2a2a2	ancestor_of_net	N	1600	0
+C390	C390.AG	200-400 CE	mt	N	I2189.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1600-1500 BCE	U3b	ancestor_of_net	N	1600	0
+C390	C390.AG	200-400 CE	mt	N	I2200.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1600-1500 BCE	U3b	ancestor_of_net	N	1600	0
+C390	C390.AG	200-400 CE	mt	N	I4525.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1600-1500 BCE	K1a18	ancestor_of_net	N	1600	0
+C393	C393.AG	200-400 CE	mt	T1a1	I10097.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1600-1500 BCE	T1a	descendant_of_net	T1a	1600	0
+C390	C390.AG	200-400 CE	mt	N	I10359.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1614-1511 calBCE (3295±20 BP, PSUAMS-4852)	J1d1a1	ancestor_of_net	N	1611	0
+C390	C390.AG	200-400 CE	mt	N	ASH029.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1614-1514 calBCE (3296±18 BP, MAMS-30689)	H66	ancestor_of_net	N	1614	0
+C390	C390.AG	200-400 CE	mt	N	I10100.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1686-1534 calBCE (3338±21 BP, RTK-7899)	T2	ancestor_of_net	N	1634	0
+C390	C390.AG	200-400 CE	mt	N	I10771.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1650-1550 BCE	U1a1a3	ancestor_of_net	N	1650	0
+C390	C390.AG	200-400 CE	mt	N	I7003.AG	mediterranean	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	N1b1a2	ancestor_of_net	N	1650	0
+C390	C390.AG	200-400 CE	mt	N	I7182.AG	mediterranean	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	T1a2	ancestor_of_net	N	1650	0
+C390	C390.AG	200-400 CE	mt	N	ERS1790730.SG	mediterranean	College Site (Sidon)	1800-1600 BCE	K1a2	ancestor_of_net	N	1700	0
+C390	C390.AG	200-400 CE	mt	N	I3965.AG	mediterranean	Hazor (Northern District, Yizre'el)	1800-1600 BCE	HV1b3	ancestor_of_net	N	1700	0
+C390	C390.AG	200-400 CE	mt	N	I3966.AG	mediterranean	Hazor (Northern District, Yizre'el)	1800-1600 BCE	R0a2	ancestor_of_net	N	1700	0
+C390	C390.AG	200-400 CE	mt	N	ASH033.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1745-1626 calBCE (3403±19 BP, MAMS-30691)	N	exact	N	1726	0
+C387	C387.AG	200-400 CE	mt	U4b1a4	ASH033.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1745-1626 calBCE (3403±19 BP, MAMS-30691)	N	descendant_of_net	N	1726	0
+C389	C389.AG	200-400 CE	mt	U5b1b	ASH033.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1745-1626 calBCE (3403±19 BP, MAMS-30691)	N	descendant_of_net	N	1726	0
+C392	C392.AG	200-400 CE	mt	J1b1a1	ASH033.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1745-1626 calBCE (3403±19 BP, MAMS-30691)	N	descendant_of_net	N	1726	0
+C393	C393.AG	200-400 CE	mt	T1a1	ASH033.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1745-1626 calBCE (3403±19 BP, MAMS-30691)	N	descendant_of_net	N	1726	0
+C401	C401.AG	200-400 CE	mt	U4a2	ASH033.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1745-1626 calBCE (3403±19 BP, MAMS-30691)	N	descendant_of_net	N	1726	0
+C390	C390.AG	200-400 CE	mt	N	I3912.AG	middle_east	Dinkha Tepe (West Azerbaijan, Ashnavieh)	1881-1693 calBCE (3465±25 BP, PSUAMS-1943)	J1d6	ancestor_of_net	N	1793	0
+C390	C390.AG	200-400 CE	mt	N	I10264.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1881-1697 calBCE (3470±20 BP, OS-139224)	T1a	ancestor_of_net	N	1797	0
+C393	C393.AG	200-400 CE	mt	T1a1	I10264.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1881-1697 calBCE (3470±20 BP, OS-139224)	T1a	descendant_of_net	T1a	1797	0
+C390	C390.AG	200-400 CE	mt	N	ERS1790729.SG	mediterranean	College Site (Sidon)	1900-1700 BCE	H1bc	ancestor_of_net	N	1800	0
+C390	C390.AG	200-400 CE	mt	N	ERS1790731.SG	mediterranean	College Site (Sidon)	1900-1700 BCE	R2	ancestor_of_net	N	1800	0
+C390	C390.AG	200-400 CE	mt	N	I10092.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1900-1700 BCE	N1b1a2	ancestor_of_net	N	1800	0
+C390	C390.AG	200-400 CE	mt	N	I10093.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1900-1700 BCE	N1b1	ancestor_of_net	N	1800	0
+C390	C390.AG	200-400 CE	mt	N	I4341.AG	middle_east	Dinkha Tepe (West Azerbaijan, Ashnavieh)	1919-1747 calBCE (3510±25 BP, PSUAMS-2985)	U2e2	ancestor_of_net	N	1847	0
+C390	C390.AG	200-400 CE	mt	N	I4272.AG	middle_east	Dinkha Tepe (West Azerbaijan, Ashnavieh)	1895-1749 calBCE (3510±20 BP, PSUAMS-2957)	U7a4	ancestor_of_net	N	1849	0
+C390	C390.AG	200-400 CE	mt	N	I3913.AG	middle_east	Dinkha Tepe (West Azerbaijan, Ashnavieh)	2012-1775 calBCE (3555±25 BP, PSUAMS-1944)	U2d	ancestor_of_net	N	1875	0
+C390	C390.AG	200-400 CE	mt	N	I10268.AG	mediterranean	Tel Megiddo (Jezreel Valley)	2010-1779 calBCE (3560±20 BP, OS-139225)	K	ancestor_of_net	N	1879	0
+C390	C390.AG	200-400 CE	mt	N	ETM014.AG	mediterranean	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	2000-1800 BCE	U3b2a1	ancestor_of_net	N	1900	0
+C390	C390.AG	200-400 CE	mt	N	ETM026.AG	mediterranean	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	2000-1800 BCE	K1a4	ancestor_of_net	N	1900	0
+C390	C390.AG	200-400 CE	mt	N	I10104.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1950-1800 BCE	T2e	ancestor_of_net	N	1900	0
+C390	C390.AG	200-400 CE	mt	N	ETM016.AG	mediterranean	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	2030-1891 calBCE (3605±25 BP, MAMS-41116)	U8b1a2b	ancestor_of_net	N	1991	0
+C390	C390.AG	200-400 CE	mt	N	I11478.AG	middle_east	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	3200-1900 BCE	U1a1c1d	ancestor_of_net	N	2000	0
+C390	C390.AG	200-400 CE	mt	N	I2922.AG	middle_east	Tepe Hissar (Semnan Province, Damghan)	2198-1985 calBCE (3705±25 BP, PSUAMS-2227)	W3b	ancestor_of_net	N	2085	0
+C390	C390.AG	200-400 CE	mt	N	I11476.AG	middle_east	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	3200-2100 BCE	T1a3	ancestor_of_net	N	2200	0
+C390	C390.AG	200-400 CE	mt	N	I2514.SG	middle_east	Tepe Hissar (Semnan Province, Damghan)	2471-2299 calBCE (3915±25 BP, PSUAMS-1918)	W3b	ancestor_of_net	N	2399	0
+C390	C390.AG	200-400 CE	mt	N	I2927.AG	middle_east	Tepe Hissar (Semnan Province, Damghan)	2575-2350 calBCE (3970±30 BP, PSUAMS-1916)	T2h2	ancestor_of_net	N	2450	0
+C390	C390.AG	200-400 CE	mt	N	BOE001.AG	middle_east	Bozoodpey-Ghal-e Ben (Mazandaran, Babol, Bozroodpey Tepe)	2861-2489 calBCE (4080±35 BP, Poz-151232)	HV19	ancestor_of_net	N	2589	0
+C390	C390.AG	200-400 CE	mt	N	I11456.AG	middle_east	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	2600-2500 BCE	W3a1b	ancestor_of_net	N	2600	0
+C390	C390.AG	200-400 CE	mt	N	I2928.AG	middle_east	Tepe Hissar (Semnan Province, Damghan)	2857-2501 calBCE (4095±25 BP, PSUAMS-1917)	U7a	ancestor_of_net	N	2601	0
+C390	C390.AG	200-400 CE	mt	N	I11474.AG	middle_east	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	2700-2600 BCE	R5a2b	ancestor_of_net	N	2700	0
+C390	C390.AG	200-400 CE	mt	N	BOE003.AG	middle_east	Bozoodpey-Ghal-e Ben (Mazandaran, Babol, Bozroodpey Tepe)	2881-2623 calBCE (4155±35 BP, Poz-151233)	U7a	ancestor_of_net	N	2723	0
+C390	C390.AG	200-400 CE	mt	N	I11459.AG	middle_east	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	2874-2630 calBCE (4150±25 BP, PSUAMS-5715)	W3a1	ancestor_of_net	N	2730	0
+C390	C390.AG	200-400 CE	mt	N	I2923.AG	middle_east	Tepe Hissar (Semnan Province, Damghan)	2879-2632 calBCE (4160±25 BP, PSUAMS-1915)	W3b	ancestor_of_net	N	2732	0
+C390	C390.AG	200-400 CE	mt	N	I2924.AG	middle_east	Tepe Hissar (Semnan Province, Damghan)	2882-2636 calBCE (4170±25 BP, PSUAMS-2262)	U5b2	ancestor_of_net	N	2736	0
+C390	C390.AG	200-400 CE	mt	N	I2925.AG	middle_east	Tepe Hissar (Semnan Province, Damghan)	2882-2636 calBCE (4170±25 BP, PSUAMS-1913)	X2p	ancestor_of_net	N	2736	0
+C390	C390.AG	200-400 CE	mt	N	I11479.AG	middle_east	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	2901-2706 calBCE (4228±18 BP) [R_combine: (4210±25 BP, PSUAMS-5716), (4245±25 BP, PSUAMS-4779)]	R30b	ancestor_of_net	N	2806	0
+C390	C390.AG	200-400 CE	mt	N	I2512.AG	middle_east	Tepe Hissar (Semnan Province, Damghan)	2917-2786 calBCE (4265±25 BP, PSUAMS-1914)	HV	ancestor_of_net	N	2886	0
+C390	C390.AG	200-400 CE	mt	N	I11483.AG	middle_east	Shahr-i Sokhta (Sistan and Baluchestan Province, Hamun)	3092-2915 calBCE (4385±25 BP, PSUAMS-5717)	U1a1a	ancestor_of_net	N	3015	0
+C390	C390.AG	200-400 CE	mt	N	sha009.SG	middle_east	Shah Tepe (Golestan Province, Gorgan Plain)	3346-3031 calBCE (4484±33 BP, Ua-70800)	U5a2+16294	ancestor_of_net	N	3131	0
+C390	C390.AG	200-400 CE	mt	N	sha003.SG	middle_east	Shah Tepe (Golestan Province, Gorgan Plain)	3200-3100 BCE	H14	ancestor_of_net	N	3200	0
+C390	C390.AG	200-400 CE	mt	N	sha006.SG	middle_east	Shah Tepe (Golestan Province, Gorgan Plain)	3200-3100 BCE	J1b1b1	ancestor_of_net	N	3200	0
+C390	C390.AG	200-400 CE	mt	N	sha008.SG	middle_east	Shah Tepe (Golestan Province, Gorgan Plain)	3200-3100 BCE	K1a12a	ancestor_of_net	N	3200	0
+C390	C390.AG	200-400 CE	mt	N	sha010.SG	middle_east	Shah Tepe (Golestan Province, Gorgan Plain)	3200-3100 BCE	HV2	ancestor_of_net	N	3200	0
+C390	C390.AG	200-400 CE	mt	N	sha007.SG	middle_east	Shah Tepe (Golestan Province, Gorgan Plain)	3369-3102 calBCE (4544±33 BP, Ua-70799)	HV13b	ancestor_of_net	N	3202	0
+C390	C390.AG	200-400 CE	mt	N	I2921.AG	middle_east	Tepe Hissar (Semnan Province, Damghan)	3648-3528 calBCE (4820±30 BP, PSUAMS-1912)	J1d	ancestor_of_net	N	3628	0
+C390	C390.AG	200-400 CE	mt	N	I1665.AG	middle_east	Seh Gabi (Kermanshah Province, Kangavar County)	3957-3792 calBCE (5070±30 BP, Poz-81106)	U7a	ancestor_of_net	N	3892	0
+C390	C390.AG	200-400 CE	mt	N	I1674.AG.TW	middle_east	Seh Gabi (Kermanshah Province, Kangavar County)	3978-3798 calBCE (5105±35 BP, Poz-81108)	I1c	ancestor_of_net	N	3898	0
+C390	C390.AG	200-400 CE	mt	N	I1661.AG	middle_east	Seh Gabi (Kermanshah Province, Kangavar County)	4700-4461 calBCE (5740±40 BP, Poz-81104)	H29	ancestor_of_net	N	4561	0
+C390	C390.AG	200-400 CE	mt	N	I1662.AG	middle_east	Seh Gabi (Kermanshah Province, Kangavar County)	4836-4610 calBCE (5860±40 BP, Poz-81105)	K1a12a	ancestor_of_net	N	4710	0
+C390	C390.AG	200-400 CE	mt	N	I1670.AG	middle_east	Seh Gabi (Kermanshah Province, Kangavar County)	4840-4615 calBCE (5870±40 BP, Poz-81107)	U3a'c	ancestor_of_net	N	4715	0
+C390	C390.AG	200-400 CE	mt	N	I2323.AG	middle_east	Hajji Firuz (West Azerbaijan Province, Naqadeh County)	6064-5846 calBCE (7090±50 BP, Poz-81115)	K1a19	ancestor_of_net	N	5946	0
+C390	C390.AG	200-400 CE	mt	N	I4351.AG	middle_east	Hajji Firuz (West Azerbaijan Province, Naqadeh County)	6065-5889 calBCE (7100±45 BP, PSUAMS-2151)	HV	ancestor_of_net	N	5989	0
+C390	C390.AG	200-400 CE	mt	N	I4241.SG	middle_east	Hajji Firuz (West Azerbaijan Province, Naqadeh County)	6021-5891 calBCE (7080±30 BP, PSUAMS-2163)	K1a3	ancestor_of_net	N	5991	0
+C390	C390.AG	200-400 CE	mt	N	WC1.SG	middle_east	Wezmeh-Cave (Kermanshah, Kermanshah)	7461-7076 calBCE (8240±56 BP, UBA-25840)	J1d6	ancestor_of_net	N	7176	0
+C390	C390.AG	200-400 CE	mt	N	NEO819.SG	middle_east	Tepe Guran (Luristan)	7486-7195 calBCE (8309±26 BP, OxA-39346; OxA-39347; UBA-40115)	U7a	ancestor_of_net	N	7295	0
+C390	C390.AG	200-400 CE	mt	N	NEO816.SG	middle_east	Tepe Guran (Luristan)	7400-7200 BCE	R2	ancestor_of_net	N	7300	0
+C390	C390.AG	200-400 CE	mt	N	I1290.AG.BY	middle_east	Ganj Dareh (Hamadan Province, Tuyserkan)	8170-7606 calBCE (8780±50 BP, Poz-81100)	X1'2'3	ancestor_of_net	N	7706	0
+C390	C390.AG	200-400 CE	mt	N	AH1.SG	middle_east	Tepe-Abdul-Hosein (Hamadan, Nahavand)	8250-7700 BCE	R2	ancestor_of_net	N	7800	0
+C390	C390.AG	200-400 CE	mt	N	I1944.AG	middle_east	Ganj Dareh (Hamadan Province, Tuyserkan)	8000-7700 BCE	R2+13500	ancestor_of_net	N	7800	0
+C390	C390.AG	200-400 CE	mt	N	AH4.SG	middle_east	Tepe-Abdul-Hosein (Hamadan, Nahavand)	8201-7751 calBCE (8832±41 BP, MAMS-25473)	T2c	ancestor_of_net	N	7851	0
+C390	C390.AG	200-400 CE	mt	N	AH2.SG	middle_east	Tepe-Abdul-Hosein (Hamadan, Nahavand)	8202-7752 calBCE (8833±41 BP, MAMS-25472)	R2	ancestor_of_net	N	7852	0
+C390	C390.AG	200-400 CE	mt	N	I1947.AG	middle_east	Ganj Dareh (Hamadan Province, Tuyserkan)	8211-7827 calBCE (8860±30 BP, Beta-432800)	R2b	ancestor_of_net	N	7927	0
+C390	C390.AG	200-400 CE	mt	N	I1946.AG	middle_east	Ganj Dareh (Hamadan Province, Tuyserkan)	8200-7850 BCE	U7	ancestor_of_net	N	7950	0
+C390	C390.AG	200-400 CE	mt	N	I3882.AG	middle_east	Shanidar (Mergasur District, Erbil Governorate, Shanadar)	8288-7967 calBCE (8980±40 BP, PSUAMS-9800)	N1a1b	ancestor_of_net	N	8067	0

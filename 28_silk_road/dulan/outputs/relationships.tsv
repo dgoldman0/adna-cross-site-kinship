@@ -1,0 +1,30 @@
+a	b	group_a	group_b	archive_relation
+C3426	C3428	tibet_qinghai	tibet_qinghai	1.0d father-son
+C3426	C5171	tibet_qinghai	tibet_qinghai	1.0d brothers
+C3428	C5171	tibet_qinghai	tibet_qinghai	2.0d
+C5163	C5164	tibet_qinghai	tibet_qinghai	1.0d siblings
+GBSL1	GBSL3	tibet_qinghai	tibet_qinghai	2.5d
+GBSL18	GBSL6	tibet_qinghai	tibet_qinghai	1.0d
+GBSL18	GBSL7	tibet_qinghai	tibet_qinghai	1.0d father-son(orderUnknown)
+GBSL6	GBSL7	tibet_qinghai	tibet_qinghai	1.0d brothers
+KM4	KS8	nepal_himalaya	nepal_himalaya	1.0d brothers
+L1	L2	nepal_himalaya	nepal_himalaya	2.5d
+LJM3	LJM5	tibet_qinghai	tibet_qinghai	1.0d
+M4681	M63_M339_M359	nepal_himalaya	nepal_himalaya	2.0d
+PLDW11	PLDW12	tibet_qinghai	tibet_qinghai	2.0d
+PLDW2	PLDW3	tibet_qinghai	tibet_qinghai	2.0d
+QLSZ1	QLSZ2	tibet_qinghai	tibet_qinghai	1.0d
+QLSZ10	QLSZ13	tibet_qinghai	tibet_qinghai	1.0d sisters
+QLSZ10	QLSZ3	tibet_qinghai	tibet_qinghai	1.0d
+QLSZ10	QLSZ7	tibet_qinghai	tibet_qinghai	1.0d siblings
+QLSZ10	QLSZ8	tibet_qinghai	tibet_qinghai	2.5d
+QLSZ12	QLSZ2	tibet_qinghai	tibet_qinghai	1.0d
+QLSZ13	QLSZ3	tibet_qinghai	tibet_qinghai	1.0d
+QLSZ13	QLSZ7	tibet_qinghai	tibet_qinghai	1.0d siblings
+QLSZ13	QLSZ8	tibet_qinghai	tibet_qinghai	2.0d
+QLSZ3	QLSZ7	tibet_qinghai	tibet_qinghai	1.0d
+QLSZ3	QLSZ8	tibet_qinghai	tibet_qinghai	2.0d
+QLSZ7	QLSZ8	tibet_qinghai	tibet_qinghai	2.0d
+R2_R7	R8	nepal_himalaya	nepal_himalaya	2.0d
+SDLG1	SDLG5	tibet_qinghai	tibet_qinghai	2.0d
+U1	U2	nepal_himalaya	nepal_himalaya	1.0d

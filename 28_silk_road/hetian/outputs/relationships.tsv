@@ -1,0 +1,8 @@
+a	b	group_a	group_b	archive_relation
+BRE003	BRE009	central_asia	central_asia	2.5d
+BRE005	BRE009	central_asia	central_asia	2.5d
+BRE006	BRE007	central_asia	central_asia	2.5d
+C390	C402	focal	focal	1.0d
+DA104	DA105	central_asia	central_asia	1.0d mother-son
+DA385	DA71	central_asia	central_asia	1.0d father-daughter
+DA55	DA56	central_asia	central_asia	2.0d
