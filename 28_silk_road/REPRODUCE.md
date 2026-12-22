@@ -1,6 +1,6 @@
 # Reproducing Study 28 (`28_silk_road/`)
 
-All analyses read public `AADR v66.p1` files (`doi:10.7910/DVN/FFIDCW`), pinned `03_adaptive_kinship` code, pinned `genetic-network-discovery` (`9918977b19a82bdccd97ec60a1e3246dcb81660a`), and the pinned `837`-person archived registry release (`d59993f6d77ef741a91fb700c0747d34860d5278f9ede1f77550eba7f4d290c5`) read-only with zero sequencing downloads.
+The original within-site studies and five-panel comparison read public `AADR v66.p1` files (`doi:10.7910/DVN/FFIDCW`), pinned `03_adaptive_kinship` code, pinned `genetic-network-discovery` (`9918977b19a82bdccd97ec60a1e3246dcb81660a`), and the pinned `837`-person archived registry release (`d59993f6d77ef741a91fb700c0747d34860d5278f9ede1f77550eba7f4d290c5`) read-only with zero sequencing downloads.
 
 ## 1. Offline verification (tracked tables only)
 
@@ -70,6 +70,8 @@ python3 -B verify.py --builder "$DISCOVERY"
 
 ## Corrected calendar and seven-panel comparison
 
+The corrected calendar uses the `genetic_network` package in Discovery
+9d142de. The package is identical at 9918977 and 9d142de.
 The lineage commands resolve the exact archives under `releases/` and
 check their manifests. In the original five-panel input list the hashes
 matched 7cc79ffb although the label named d59993f6. The two releases
