@@ -1,0 +1,8 @@
+cluster_id	source	size	sites	cross_site	members
+IT_C01	ordinary	10	Collegno	0	CL102,CL145,CL146,CL151,CL83,CL84,CL87,CL92,CL93,CL97
+IT_C02	ordinary	3	Collegno	0	CL47,CL53,CL57
+IT_C03	ordinary	2	Corona Moltana/ Zarau	0	COR001,COR002
+IT_C04	ordinary	2	Lilybaeum-Necropoli Monumentale	0	I22000,I22001
+IT_C05	ordinary	3	Sant' Imbenia	0	R11833,R11834,R11836
+IT_C06	ordinary	2	Venosa	0	VEN005,VEN009
+IT_C07	ordinary	2	Venosa	0	VEN010,VEN016

@@ -1,0 +1,49 @@
+genetic_id	master_id	group	site	date	markers	assessment	reason
+CL110.AG	CL110	focal	Collegno (Piedmont, Turin)	550-650 CE	24319	Pass	coverage
+CL31.AG	CL31	focal	Collegno (Piedmont, Turin)	550-650 CE	816869	CRITICAL	assessment
+CL49.AG	CL49	focal	Collegno (Piedmont, Turin)	550-650 CE	315573	Questionable	assessment
+ETR004.AG	ETR004	focal	Chiusi (Tuscany, Siena)	700-1200 CE	22674	Pass	coverage
+ETR012.AG	ETR012	focal	Chiusi (Tuscany, Siena)	700-1200 CE	32084	Pass	coverage
+F4_I.SG	F4_I	focal	Casal Bertole (Lazio, Rome)	1-300 CE	296842	Questionable	assessment
+F9_new.SG	F9_new	focal	Casal Bertole (Lazio, Rome)	1-300 CE	6393	Questionable	assessment
+I3686.AG	I3686	focal	Pompeii (Campania, Naples)	79 CE	63780	CRITICAL	assessment
+I8577.AG	I8577	focal	Lilybaeum-Via Berta (Sicily, Trapani, Marsala)	342-54 calBCE (2130±20 BP, PSUAMS-5522)	943574	Questionable	assessment
+MAS001.AG	MAS001	focal	Marsiliana d'Albegna (Tuscany, Grosseto)	348-56 calBCE (2142±22 BP, MAMS-36114)	426401	CRITICAL	assessment
+ORD011.SG	ORD011	focal	Herdonia (Apulia, Foggia, Ordona)	800 BCE - 1200 CE	108479	Questionable	assessment
+ORD019.SG	ORD019	focal	Herdonia (Apulia, Foggia, Ordona)	800 BCE - 1200 CE	51580	Questionable	assessment
+PF10.SG	PF10	focal	Pesaro (Marche, Pesaro e Urbino)	500-700 CE	28074	Pass	coverage
+PF16.SG	PF16	focal	Pesaro (Marche, Pesaro e Urbino)	500-700 CE	14449	Pass	coverage
+PF17.SG	PF17	focal	Pesaro (Marche, Pesaro e Urbino)	500-700 CE	4713	Pass	coverage
+PF20.SG	PF20	focal	Pesaro (Marche, Pesaro e Urbino)	500-700 CE	21361	Pass	coverage
+PF26.SG	PF26	focal	Pesaro (Marche, Pesaro e Urbino)	500-700 CE	18452	Pass	coverage
+PF5.SG	PF5	focal	Pesaro (Marche, Pesaro e Urbino)	500-700 CE	21945	Pass	coverage
+PF7.SG	PF7	focal	Pesaro (Marche, Pesaro e Urbino)	500-700 CE	10523	Pass	coverage
+PF9.SG	PF9	focal	Pesaro (Marche, Pesaro e Urbino)	500-700 CE	3373	Pass	coverage
+R33.SG	R33	focal	Mausoleo di Augusto (Lazio, Rome)	300-700 CE	969394	Questionable	assessment
+R47.SG	R47	focal	Centocelle (Lazio, Rome)	241-341 calCE (1765±15 BP, UCIAMS-198588)	857680	Questionable	assessment
+R835.SG	R835	focal	Civitanova Marche (Marche, Macerata)	27 BCE - 300 CE	577817	Questionable	assessment
+SGR001.SG	SGR001	focal	San Giovanni Rotondo (Apulia, Foggia)	668-774 calCE (1285±23 BP, UBA-45181)	43965	Questionable	assessment
+VEN001.AG	VEN001	focal	Venosa (Basilicata, Potenza)	650-800 CE	609296	CRITICAL	assessment
+VEN002.AG	VEN002	focal	Venosa (Basilicata, Potenza)	650-800 CE	42328	Pass	coverage
+VEN006.AG	VEN006	focal	Venosa (Basilicata, Potenza)	600-800 CE	464644	Questionable	assessment
+VEN012.AG	VEN012	focal	Venosa (Basilicata, Potenza)	600-800 CE	192153	Questionable	assessment
+VEN014.AG	VEN014	focal	Venosa (Basilicata, Potenza)	600-800 CE	47782	Pass	coverage
+VEN017.AG	VEN017	focal	Venosa (Basilicata, Potenza)	600-800 CE	33649	Pass	coverage
+VEN021.AG	VEN021	focal	Venosa (Basilicata, Potenza)	600-800 CE	42683	Pass	coverage
+VEN022.AG	VEN022	focal	Venosa (Basilicata, Potenza)	600-800 CE	31231	Pass	coverage
+BES1249.SG	BES1249	ref_gaul	La Monédière (Occitanie Region, Hérault Department, Béziers Arrondissement, Bessan)	150-50 BCE	84177	Questionable	assessment
+CGG_2_023635.SG	CGG_2_023635	ref_gaul	Vix_tumulus_3 (Bourgogne_Franche_Compt)	566-640 calCE (1347±37 BP, UCIAMS-222835)	40288	PROVISIONAL_PASS	coverage
+GLN29-A.SG	GLN29-A	ref_gaul	Gurgy Les Noisats (Bourgogne-Franche-Comté Region, Yonne Department, Auxerre Arrondissement)	300-100 BCE	101550	Questionable	assessment
+I19991.AG	I19991	ref_iberia_ia	Monte Bernorio (Castilla y León, Palencia, Villarén de Valdivia)	200-1 BCE	407016	Pass	alternate_assay
+I8366.AG	I8366	ref_west_anatolia	İznik-Basilica (Marmara, Bursa, İznik)	500-700 CE	828254	Pass	alternate_assay
+I8366.TW	I8366	ref_west_anatolia	İznik-Basilica (Marmara, Bursa, İznik)	500-700 CE	1105174	Pass	alternate_assay
+R11553.SG	R11553	ref_gaul	Marxberg Necropolis (Grand Est Region, Moselle Department, Sarrebourg Arrondissement, Pons Saravi)	100-450 CE	934449	Questionable	assessment
+UN129.SG	UN129	ref_gaul	Urville-Nacqueville (Normandie Region, Manche Department, Cherbourg-en-Cotentin Arrondissement)	150-50 BCE	166882	Pass	alternate_assay
+fra004_France.SG	fra004_France	ref_gaul	Saint Lupien Rezé (Pays de la Loire)	414-553 calCE	272172	Questionable	assessment
+fra004_France_d.SG	fra004_France	ref_gaul	Saint Lupien Rezé (Pays de la Loire)	414-553 calCE	27102	Pass	damage_restricted
+fra008_France.SG	fra008_France	ref_gaul	Chaussé Saint Pierre (Pays de la Loire, Maine-et-Loire, Angers)	900-1050 CE	98572	CRITICAL	assessment
+fra008_France_d.SG	fra008_France	ref_gaul	Chaussé Saint Pierre (Pays de la Loire, Maine-et-Loire, Angers)	900-1050 CE	17022	Pass	damage_restricted
+fra009_France.SG	fra009_France	ref_gaul	Chaussé Saint Pierre (Pays de la Loire, Maine-et-Loire, Angers)	400-550 CE	277767	Questionable	assessment
+fra009_France_d.SG	fra009_France	ref_gaul	Chaussé Saint Pierre (Pays de la Loire, Maine-et-Loire, Angers)	400-550 CE	53897	Pass	damage_restricted
+fra017_France.SG	fra017_France	ref_gaul	Chémeré (Pays de la Loire Region, Chaumes-en-Retz commune)	600-700 CE	143239	CRITICAL	assessment
+fra017_France_d.SG	fra017_France	ref_gaul	Chémeré (Pays de la Loire Region, Chaumes-en-Retz commune)	600-700 CE	9769	Pass	damage_restricted

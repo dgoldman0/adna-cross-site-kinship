@@ -1,0 +1,3 @@
+fit	people	focal_people	focal_triggered	focal_reproducible	focal_within_site	focal_cross_site	focal_controls	focal_controls_triggered	focal_controls_reproducible
+main	265	187	25	23	25	0	25	24	22
+focal_only	189	187	26	22	26	0	25	24	22

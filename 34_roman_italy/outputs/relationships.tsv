@@ -1,0 +1,26 @@
+a	b	group_a	group_b	archive_relation
+CL102	CL83	focal	focal	2.5d
+CL102	CL84	focal	focal	2.5d
+CL102	CL87	focal	focal	1.0d mother-daughter
+CL145	CL146	focal	focal	1.0d brothers
+CL145	CL151	focal	focal	1.0d son-mother
+CL145	CL92	focal	focal	2.5d
+CL145	CL93	focal	focal	2.5d
+CL146	CL151	focal	focal	1.0d son-mother
+CL146	CL92	focal	focal	2.5d
+CL146	CL93	focal	focal	2.5d
+CL47	CL53	focal	focal	1.0d siblings
+CL47	CL57	focal	focal	2.5d
+CL53	CL57	focal	focal	2.5d
+CL83	CL84	focal	focal	1.0d siblings
+CL83	CL87	focal	focal	1.0d daughter-mother
+CL83	CL97	focal	focal	2.5d
+CL84	CL87	focal	focal	1.0d son-mother
+CL84	CL97	focal	focal	2.5d
+CL92	CL93	focal	focal	1.0d son-father
+COR001	COR002	focal	focal	1.0d
+I22000	I22001	focal	focal	3.0d
+R11833	R11836	focal	focal	2.5d
+R11834	R11836	focal	focal	2.5d
+VEN005	VEN009	focal	focal	2.0d
+VEN010	VEN016	focal	focal	2.0d

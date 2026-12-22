@@ -1,0 +1,76 @@
+a	b	site_a	site_b	mode	refs	markers	segments	total8	total12	n12	longest
+CL83	CL84	Collegno	Collegno	all	100	65523	36	2571.5	2571.5	36	156.0
+CL83	CL84	Collegno	Collegno	ts	100	61331	33	2398.0	2398.0	33	156.0
+CL83	CL84	Collegno	Collegno	tv	100	31587	30	1624.0	1624.0	30	127.0
+COR001	COR002	Corona Moltana/ Zarau	Corona Moltana/ Zarau	all	100	67632	38	2479.5	2479.5	38	141.0
+COR001	COR002	Corona Moltana/ Zarau	Corona Moltana/ Zarau	ts	100	63438	37	2417.5	2406.0	36	136.0
+COR001	COR002	Corona Moltana/ Zarau	Corona Moltana/ Zarau	tv	100	32943	34	1736.0	1736.0	34	116.5
+CL146	CL151	Collegno	Collegno	all	100	67763	35	3224.0	3224.0	35	224.5
+CL146	CL151	Collegno	Collegno	ts	100	63516	33	3199.0	3199.0	33	223.0
+CL146	CL151	Collegno	Collegno	tv	100	32963	26	1749.0	1738.0	25	146.5
+CL145	CL151	Collegno	Collegno	all	100	67568	33	3164.0	3155.0	32	211.5
+CL145	CL151	Collegno	Collegno	ts	100	63347	32	3139.5	3139.5	32	211.5
+CL145	CL151	Collegno	Collegno	tv	100	32636	24	1546.5	1546.5	24	134.5
+CL84	CL87	Collegno	Collegno	all	100	70298	32	3142.5	3142.5	32	221.0
+CL84	CL87	Collegno	Collegno	ts	100	66077	31	3171.0	3171.0	31	220.5
+CL84	CL87	Collegno	Collegno	tv	100	35635	27	2042.0	2042.0	27	196.0
+CL92	CL93	Collegno	Collegno	all	100	67183	32	3125.0	3125.0	32	217.0
+CL92	CL93	Collegno	Collegno	ts	100	62982	32	3081.5	3081.5	32	219.5
+CL92	CL93	Collegno	Collegno	tv	100	32279	26	1534.5	1534.5	26	128.0
+CL83	CL87	Collegno	Collegno	all	100	66741	33	3109.0	3099.0	32	223.0
+CL83	CL87	Collegno	Collegno	ts	100	62546	31	3075.0	3064.5	30	223.0
+CL83	CL87	Collegno	Collegno	tv	100	32488	21	1483.5	1483.5	21	155.5
+CL102	CL87	Collegno	Collegno	all	100	54745	32	2893.5	2893.5	32	221.0
+CL102	CL87	Collegno	Collegno	ts	100	50380	30	2693.5	2693.5	30	223.0
+CL102	CL87	Collegno	Collegno	tv	100	22665	6	270.0	270.0	6	64.5
+CL47	CL53	Collegno	Collegno	all	100	48922	36	2144.0	2133.0	35	149.0
+CL47	CL53	Collegno	Collegno	ts	100	44698	38	2063.5	2053.5	37	153.0
+CL47	CL53	Collegno	Collegno	tv	100	18147	4	100.0	100.0	4	27.0
+CL145	CL146	Collegno	Collegno	all	100	70115	35	2239.0	2239.0	35	201.5
+CL145	CL146	Collegno	Collegno	ts	100	65925	34	2120.0	2111.0	33	220.0
+CL145	CL146	Collegno	Collegno	tv	100	35290	26	1271.0	1261.0	25	175.0
+CL84	CL97	Collegno	Collegno	all	100	23994	9	373.0	373.0	9	62.5
+CL84	CL97	Collegno	Collegno	ts	100	20862	2	108.5	108.5	2	81.5
+CL84	CL97	Collegno	Collegno	tv	100	6480	0	0.0	0.0	0	0.0
+CL83	CL97	Collegno	Collegno	all	100	21746	3	84.0	84.0	3	37.5
+CL83	CL97	Collegno	Collegno	ts	100	18786	0	0.0	0.0	0	0.0
+CL83	CL97	Collegno	Collegno	tv	100	5710	0	0.0	0.0	0	0.0
+CL102	CL84	Collegno	Collegno	all	100	53435	28	1605.5	1605.5	28	125.0
+CL102	CL84	Collegno	Collegno	ts	100	49110	29	1539.0	1539.0	29	94.0
+CL102	CL84	Collegno	Collegno	tv	100	21795	3	147.0	147.0	3	54.5
+CL102	CL83	Collegno	Collegno	all	100	50256	23	1417.5	1417.5	23	119.0
+CL102	CL83	Collegno	Collegno	ts	100	46018	23	1273.0	1273.0	23	117.5
+CL102	CL83	Collegno	Collegno	tv	100	19614	2	81.5	81.5	2	54.5
+CL145	CL93	Collegno	Collegno	all	100	68958	27	1358.0	1346.5	26	150.0
+CL145	CL93	Collegno	Collegno	ts	100	64765	26	1348.5	1348.5	26	149.0
+CL145	CL93	Collegno	Collegno	tv	100	34011	13	755.0	755.0	13	97.0
+CL146	CL93	Collegno	Collegno	all	100	69184	25	1310.5	1310.5	25	166.5
+CL146	CL93	Collegno	Collegno	ts	100	64931	24	1331.0	1331.0	24	216.5
+CL146	CL93	Collegno	Collegno	tv	100	34326	11	632.0	632.0	11	108.5
+R11834	R11836	Sant' Imbenia	Sant' Imbenia	all	100	65188	21	1187.0	1187.0	21	178.5
+R11834	R11836	Sant' Imbenia	Sant' Imbenia	ts	100	60466	21	1220.0	1220.0	21	187.0
+R11834	R11836	Sant' Imbenia	Sant' Imbenia	tv	100	32808	11	602.0	602.0	11	133.0
+CL53	CL57	Collegno	Collegno	all	100	48483	15	1182.0	1182.0	15	151.0
+CL53	CL57	Collegno	Collegno	ts	100	44243	15	1189.0	1189.0	15	144.0
+CL53	CL57	Collegno	Collegno	tv	100	18041	0	0.0	0.0	0	0.0
+I22000	I22001	Lilybaeum-Necropoli Monumentale	Lilybaeum-Necropoli Monumentale	all	100	69769	20	808.5	808.5	20	92.0
+I22000	I22001	Lilybaeum-Necropoli Monumentale	Lilybaeum-Necropoli Monumentale	ts	100	65529	21	817.5	817.5	21	92.5
+I22000	I22001	Lilybaeum-Necropoli Monumentale	Lilybaeum-Necropoli Monumentale	tv	100	34615	8	431.5	431.5	8	127.5
+R11833	R11836	Sant' Imbenia	Sant' Imbenia	all	100	64215	13	762.5	762.5	13	122.0
+R11833	R11836	Sant' Imbenia	Sant' Imbenia	ts	100	59452	11	689.0	689.0	11	126.0
+R11833	R11836	Sant' Imbenia	Sant' Imbenia	tv	100	31890	8	390.5	390.5	8	75.0
+CL47	CL57	Collegno	Collegno	all	100	67424	15	593.5	593.5	15	62.0
+CL47	CL57	Collegno	Collegno	ts	100	63192	17	671.5	660.5	16	80.5
+CL47	CL57	Collegno	Collegno	tv	100	33199	3	124.5	124.5	3	60.0
+CL146	CL92	Collegno	Collegno	all	100	68358	13	494.0	483.0	12	80.0
+CL146	CL92	Collegno	Collegno	ts	100	64126	12	459.5	459.5	12	80.0
+CL146	CL92	Collegno	Collegno	tv	100	33478	4	162.5	162.5	4	58.0
+VEN010	VEN016	Venosa	Venosa	all	100	18629	0	0.0	0.0	0	0.0
+VEN010	VEN016	Venosa	Venosa	ts	100	16051	0	0.0	0.0	0	0.0
+VEN010	VEN016	Venosa	Venosa	tv	100	4416	0	0.0	0.0	0	0.0
+VEN005	VEN009	Venosa	Venosa	all	100	11365	0	0.0	0.0	0	0.0
+VEN005	VEN009	Venosa	Venosa	ts	100	9649	0	0.0	0.0	0	0.0
+VEN005	VEN009	Venosa	Venosa	tv	100	2418	0	0.0	0.0	0	0.0
+CL93	CL97	Collegno	Collegno	all	100	23420	0	0.0	0.0	0	0.0
+CL93	CL97	Collegno	Collegno	ts	100	20380	0	0.0	0.0	0	0.0
+CL93	CL97	Collegno	Collegno	tv	100	6203	0	0.0	0.0	0	0.0
