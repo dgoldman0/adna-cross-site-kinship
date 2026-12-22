@@ -1,0 +1,13 @@
+cluster_id	members	sites	markers	sites_n	refs	peak_ll	top_templates	n_within_2ll	centres_within_2ll	within_2ll_models	gain_over_single_pair
+KZ_C01	AKB001,KSH001,KSH003	Akbeit-1;Karashoky-1	all	42158	64	1942.583	siblings	1	none	siblings	724.0415
+KZ_C01	AKB001,KSH001,KSH003	Akbeit-1;Karashoky-1	tv	27694	64	1287.3208	siblings	1	none	siblings	461.6113
+KZ_C01	AKB001,KSH001,NUR002	Akbeit-1;Karashoky-1;Nurken-2	all	42041	64	1083.3669	AKB001:branches_2_2	1	AKB001	AKB001:branches_2_2	383.2928
+KZ_C01	AKB001,KSH001,NUR002	Akbeit-1;Karashoky-1;Nurken-2	tv	27587	64	703.0045	AKB001:branches_2_2	1	AKB001	AKB001:branches_2_2	240.1752
+KZ_C01	AKB001,KSH003,NUR002	Akbeit-1;Karashoky-1;Nurken-2	all	41649	64	1153.6334	AKB001:branches_2_2	1	AKB001	AKB001:branches_2_2	437.2218
+KZ_C01	AKB001,KSH003,NUR002	Akbeit-1;Karashoky-1;Nurken-2	tv	26968	64	722.0556	AKB001:branches_2_2	1	AKB001	AKB001:branches_2_2	251.1498
+KZ_C01	KSH001,KSH003,NUR002	Karashoky-1;Nurken-2	all	41541	64	1349.4968	siblings	1	none	siblings	7.1144
+KZ_C01	KSH001,KSH003,NUR002	Karashoky-1;Nurken-2	tv	26735	64	882.0691	siblingsAB	1	none	siblingsAB	0.0
+KZ_C02	BRE003,BRE005,BRE009	Berel	all	42241	64	270.2482	BRE009:branches_3_3	4	BRE009	BRE009:branches_3_3,BRE009:descent_3_3,BRE009:reverse_3_3,BRE009:separate_3_3	122.2606
+KZ_C02	BRE003,BRE005,BRE009	Berel	tv	27692	64	192.7573	BRE009:branches_3_3	5	BRE009	BRE009:branches_3_3,BRE009:descent_3_3,BRE009:reverse_3_3,BRE009:separate_3_3,BRE009:branches_3_2	73.9484
+KZ_C05	DA13,MJ-51,TAL003	Taldy-2	all	40790	64	1349.8851	DA13:parent_siblings	1	DA13	DA13:parent_siblings	406.6379
+KZ_C05	DA13,MJ-51,TAL003	Taldy-2	tv	26018	64	890.5701	DA13:parent_siblings	1	DA13	DA13:parent_siblings	272.9411

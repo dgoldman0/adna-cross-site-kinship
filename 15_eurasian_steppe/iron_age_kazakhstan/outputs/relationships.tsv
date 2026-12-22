@@ -1,0 +1,16 @@
+a	b	group_a	group_b	archive_relation
+AKB001	KSH001	focal	focal	2.0d
+AKB001	KSH003	focal	focal	2.0d
+AKB001	NUR002	focal	focal	1.0d
+BRE003	BRE009	focal	focal	2.5d
+BRE005	BRE009	focal	focal	2.5d
+BSB001	BSB003	focal	focal	1.0d siblings
+CSP003	CSP004	focal	focal	2.5d
+DA13	MJ-51	focal	focal	1.0d father-son(orderUnknown)
+DA13	TAL003	focal	focal	1.0d father-son(orderUnknown)
+DA55	DA56	external_steppe	external_steppe	2.0d
+ESZ001	ESZ003	focal	focal	1.0d siblings
+KSH001	KSH003	focal	focal	1.0d siblings
+KSH001	NUR002	focal	focal	2.5d
+KSH003	NUR002	focal	focal	2.5d
+KZL001	KZL003	focal	focal	1.0d

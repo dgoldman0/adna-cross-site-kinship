@@ -1,0 +1,21 @@
+genetic_id	master_id	group	site	date	markers	assessment	reason
+CHN003_alt.AG	CHN003	focal	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	356-172 calBCE (2186±16 BP) [R_Combine: (2155±20 BP, PSUAMS-3877), (2231±24 BP, MAMS-41123)]	390792	MERGE_PASS	alternate_assay
+CHN004_alt.AG	CHN004	focal	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	361-170 calBCE (2190±25 BP, PSUAMS-7270)	36248	MERGE_PASS	alternate_assay
+CHN007.AG	CHN007	focal	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	500-150 BCE	753704	Questionable	assessment
+DA41.SG	DA41	focal	Unknown, IKh-Uul (Khövsgöl Province, IKh-Uul District)	351-54 calBCE (2147±27 BP, UBA-31154)	649295	CRITICAL	assessment
+DA41_d.SG	DA41	focal	Unknown, IKh-Uul (Khövsgöl Province, IKh-Uul District)	351-54 calBCE (2147±27 BP, UBA-31154)	257582	Pass	damage_restricted
+DA43.SG	DA43	focal	Omnogobi (Ömnögovi Province, Nomgon District)	400 BCE - 100 CE	925610	Questionable	assessment
+DA43_d.SG	DA43	focal	Omnogobi (Ömnögovi Province, Nomgon District)	400 BCE - 100 CE	279258	Pass	damage_restricted
+DA45.SG	DA45	focal	Omnogobi (Ömnögovi Province, Nomgon District)	172 calBCE - 3 calCE (2083±27 BP, UBA-31155)	1148752	Questionable	assessment
+DA45_d.SG	DA45	focal	Omnogobi (Ömnögovi Province, Nomgon District)	172 calBCE - 3 calCE (2083±27 BP, UBA-31155)	896919	Pass	damage_restricted
+I6225.AG	I6225	focal	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	400-150 BCE	430532	Questionable	assessment
+I6230.AG	I6230	focal	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	346-57 calBCE (2140±20 BP, PSUAMS-7396)	799010	Questionable	assessment
+I6230_d.AG	I6230	focal	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	346-57 calBCE (2140±20 BP, PSUAMS-7396)	86981	Pass	damage_restricted
+I6231.AG	I6231	focal	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	357-167 calBCE (2180±20 BP, PSUAMS-7397)	548786	Questionable	assessment
+KHO006.AG	KHO006	focal	Tarvagatain-Am (Khovd Province, Mankhan District)	1150 BCE - 1300 CE	535815	Questionable	assessment
+NAI002.AG	NAI002	focal	Naimaa-Tolgoi (Arkhangai Province, Khairkhan District)	200 BCE - 100 CE	880002	Questionable	assessment
+SKT012.AG	SKT012	focal	Salkhityn-Am (Khövsgöl Province, Rashaant District)	200-1 BCE	629659	Questionable	assessment
+TAV011.AG	TAV011	focal	Tavan-Tolgoi (Sükhbaatar Province, Ongon District)	200 BCE - 1500 CE	912761	Questionable	assessment
+TAV011_d.AG	TAV011	focal	Tavan-Tolgoi (Sükhbaatar Province, Ongon District)	200 BCE - 1500 CE	89416	Pass	damage_restricted
+UGU002_alt1.AG	UGU002	focal	Uguumur-Uul (Selenge Province, Sant District)	41 calBCE - 106 calCE (1990±16 BP, GrM-12989)	41709	MERGE_PASS	alternate_assay
+UGU002_alt2.AG	UGU002	focal	Uguumur-Uul (Selenge Province, Sant District)	41 calBCE - 106 calCE (1990±16 BP, GrM-12989)	108382	PROVISIONAL_CRITICAL	assessment

@@ -1,0 +1,22 @@
+a	b	group_a	group_b	archive_relation
+AST001	SKT003	focal	focal	2.0d
+AST001	SKT010	focal	focal	2.0d
+BUR003	TMI001	focal	focal	1.0d
+CHN016	I7028	focal	focal	1.5d
+IMA002	IMA003	external_altai	external_altai	2.0d
+IMA002	IMA005	external_altai	external_altai	1.0d mother-son
+IMA003	IMA005	external_altai	external_altai	2.5d
+JAA001	JAG001	focal	focal	1.0d
+OLN001	OLN007	wider_mongolia	wider_mongolia	2.5d
+OLN001	OLN008	wider_mongolia	wider_mongolia	2.5d
+OLN001	OLN009	wider_mongolia	wider_mongolia	2.5d
+OLN002	OLN003	wider_mongolia	wider_mongolia	1.0d
+OLN002	OLN011	wider_mongolia	wider_mongolia	2.0d
+OLN003	OLN011	wider_mongolia	wider_mongolia	2.0d
+OLN007	OLN008	wider_mongolia	wider_mongolia	2.5d
+OLN009	OLN010	wider_mongolia	wider_mongolia	2.0d
+SKT002	SKT006	focal	focal	1.0d
+SKT003	SKT009	focal	focal	2.5d
+SKT003	SKT010	focal	focal	2.0d
+SKT009	SKT010	focal	focal	2.0d
+TUH001	TUH002	focal	focal	2.5d

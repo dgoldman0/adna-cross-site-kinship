@@ -1,0 +1,9 @@
+cluster_id	source	size	sites	cross_site	members
+MN_C01	ordinary	4	Atsyn-Gol;Salkhityn-Am	1	AST001,SKT003,SKT009,SKT010
+MN_C02	ordinary	2	Burkhan-Tolgoi	0	BUR003,TMI001
+MN_C03	ordinary	3	Ulaangom	0	CHN016,I6232,I7028
+MN_C04	augmented_with_distant	2	Ulaangom	0	I6356,I7022
+MN_C05	ordinary	2	Jargalantyn-Khondii	0	JAA001,JAG001
+MN_C06	ordinary	2	Salkhityn-Am	0	SKT002,SKT006
+MN_C07	ordinary	2	Burkhan-Tolgoi	0	TUH001,TUH002
+MN_C08	augmented_with_distant	3	Ulaanzuukh	0	ULN006,ULN007,ULN010

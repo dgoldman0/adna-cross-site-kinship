@@ -1,0 +1,22 @@
+genetic_id	master_id	group	site	date	markers	assessment	reason
+CLK001.AG	CLK001	focal	Chelkar (West Kazakhstan Region, Terekti District)	600-300 BCE	143887	CRITICAL	assessment
+DA13.AG	DA13	focal	Taldy-2 (Karaganda Region, Qarqaralı District)	767-422 calBCE (2471±31 BP, UBA-31138)	905946	Pass	alternate_assay
+DA14.SG	DA14	focal	Karashoky-1 (Karaganda Region, Qarqaralı District)	767-419 calBCE (2468±39 BP, UBA-31139)	559975	Pass	alternate_assay
+DA15.SG	DA15	focal	Karashoky-6 (Karaganda Region, Aqtoğay District)	769-418 calBCE (2470±43 BP, UBA-31140)	280935	Pass	alternate_assay
+DA202.SG	DA202	focal	Tengiz (Atyrau Region, Zhylyoi District)	769-236 calBCE (2384±71 BP, UBA-33608)	363196	Pass	alternate_assay
+DA30.SG	DA30	focal	Naurzum (Kostanay Region, Nauyrzym District)	96 calBCE - 114 calCE (2013±32 BP, UBA-31152)	852101	Questionable	assessment
+DA30_d.SG	DA30	focal	Naurzum (Kostanay Region, Nauyrzym District)	96 calBCE - 114 calCE (2013±32 BP, UBA-31152)	331412	Pass	damage_restricted
+DA92.SG	DA92	focal	Kenjekol' (Pavlodar Region, Pavlodar Municipality)	51 calBCE - 204 calCE (1972±47 BP, UBA-31207)	376530	CRITICAL	assessment
+I4785.AG	I4785	focal	Myrzhyk (Pavlodar Region, Terengkol District)	810-551 calBCE (2570±35 BP, PSUAMS-7609)	3661	CRITICAL	assessment
+BGD002.AG	BGD002	external_steppe	Bogdanovka (Bashkortostan, Zianchurinsky District)	200-1 BCE	308823	Questionable	assessment
+BIY001.AG	BIY001	external_steppe	Bitiya (Omsk Oblast, Sargatsky District, Uval'naya Bitiya Village)	404-232 calBCE (2295±22 BP)	118204	CRITICAL	assessment
+BIY003.AG	BIY003	external_steppe	Bitiya (Omsk Oblast, Sargatsky District, Uval'naya Bitiya Village)	383-202 calBCE (2227±23 BP)	578631	Questionable	assessment
+DA144.SG	DA144	external_steppe	Chebotarev-5 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	343785	CRITICAL	assessment
+DA144_d.SG	DA144	external_steppe	Chebotarev-5 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	79388	Pass	damage_restricted
+DA59.SG	DA59	external_steppe	Kuibysheva 2 (Tian Shan, Central Steppe, Naryn Region, Naryn)	354-53 calBCE (2148±32 BP, UBA-31168)	607624	Questionable	assessment
+I0247.SG	I0247	external_steppe	Nadezhdinka (Saratov Oblast, Pugachyovsky District, Nadezhdinka Village)	385-197 calBCE (2220±30 BP, Beta-392493)	706601	Pass	alternate_assay
+KEN003.AG	KEN003	external_steppe	Ken-Su #556 (Issyk-Kul Region, Ken-Su Village)	400-1 BCE	315748	Questionable	assessment
+L5138.AG	L5138	external_steppe	Rabat (Surxondaryo Region, Boysun District, Boysun City)	200-1 BCE	779274	PROVISIONAL_CRITICAL	assessment
+L5138_d.AG	L5138	external_steppe	Rabat (Surxondaryo Region, Boysun District, Boysun City)	200-1 BCE	279158	PROVISIONAL_CRITICAL	assessment
+L6299.AG	L6299	external_steppe	Rabat (Surxondaryo Region, Boysun District, Boysun City)	150 BCE - 50 CE	4624	Questionable	assessment
+MJ-39.SG	MJ-39	external_steppe	Ivanovka-1 (Bashkortostan, Khaybullinsky District)	387-200 calBCE (2230±30 BP, Poz-)	120714	Questionable	assessment

@@ -1,0 +1,13 @@
+cluster_id	members	sites	markers	sites_n	refs	peak_ll	top_templates	n_within_2ll	centres_within_2ll	within_2ll_models	gain_over_single_pair
+MN_C01	AST001,SKT003,SKT009	Atsyn-Gol;Salkhityn-Am	all	38103	57	671.0855	SKT003:branches_1_2	3	SKT003	SKT003:branches_1_2,SKT003:descent_1_2,SKT003:reverse_1_2	363.1306
+MN_C01	AST001,SKT003,SKT009	Atsyn-Gol;Salkhityn-Am	tv	21955	57	374.7878	SKT003:descent_1_2,SKT003:reverse_1_2	2	SKT003	SKT003:descent_1_2,SKT003:reverse_1_2	207.8527
+MN_C01	AST001,SKT003,SKT010	Atsyn-Gol;Salkhityn-Am	all	31481	57	895.5335	AST001:parent_siblings	1	AST001	AST001:parent_siblings	385.87
+MN_C01	AST001,SKT003,SKT010	Atsyn-Gol;Salkhityn-Am	tv	14433	57	404.7436	AST001:parent_siblings	1	AST001	AST001:parent_siblings	154.7667
+MN_C01	AST001,SKT009,SKT010	Atsyn-Gol;Salkhityn-Am	all	36313	57	583.9415	SKT010:branches_1_1	1	SKT010	SKT010:branches_1_1	334.6924
+MN_C01	AST001,SKT009,SKT010	Atsyn-Gol;Salkhityn-Am	tv	19768	57	340.8024	SKT010:branches_1_1	3	SKT010	SKT010:branches_1_1,SKT010:descent_1_1,SKT010:reverse_1_1	183.2771
+MN_C01	SKT003,SKT009,SKT010	Salkhityn-Am	all	35887	57	571.1618	SKT010:branches_1_1	1	SKT010	SKT010:branches_1_1	327.9409
+MN_C01	SKT003,SKT009,SKT010	Salkhityn-Am	tv	19167	57	373.3319	SKT010:branches_1_1	1	SKT010	SKT010:branches_1_1	209.2741
+MN_C03	CHN016,I6232,I7028	Ulaangom	all	40642	57	167.1643	CHN016:branches_3_1	4	CHN016	CHN016:branches_3_1,CHN016:descent_3_1,CHN016:reverse_3_1,CHN016:separate_3_1	33.4885
+MN_C03	CHN016,I6232,I7028	Ulaangom	tv	25385	57	155.9438	I7028:branches_1_2	6	CHN016,I7028	I7028:branches_1_2,CHN016:descent_3_1,CHN016:reverse_3_1,I7028:descent_1_2,I7028:reverse_1_2,CHN016:branches_3_1	24.8356
+MN_C08	ULN006,ULN007,ULN010	Ulaanzuukh	all	40943	57	57.9633	ULN010:branches_4_4	4	ULN010	ULN010:branches_4_4,ULN010:descent_4_4,ULN010:reverse_4_4,ULN010:separate_4_4	12.1515
+MN_C08	ULN006,ULN007,ULN010	Ulaanzuukh	tv	25776	57	32.6384	ULN007:branches_3_3	7	ULN007	ULN007:branches_3_3,ULN007:descent_3_3,ULN007:reverse_3_3,ULN007:branches_4_4,ULN007:descent_4_4,ULN007:reverse_4_4,ULN007:separate_4_4	10.5825
