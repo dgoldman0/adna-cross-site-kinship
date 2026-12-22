@@ -4,7 +4,7 @@ The adaptive screen learned a broad Pacific division and several smaller groups 
 
 This is a development test on public data. The [registered design](DESIGN.md) precedes scoring. The [consensus display and additional comparisons](DIAGNOSTICS.md) follow inspection of the results. Both earlier studies retain their original methods and findings.
 
-The [standalone package experiment](portability/README.md) isolates the scoring code from the Viking pilot and benchmark studies. It compares a test installation with the original implementation and leaves the study commands unchanged.
+The Genetic Network Discovery toolkit now includes Adaptive Kinship 0.1.0 as a separate package. The [migration checks](portability/README.md) repeated all five genotype fits with the installed package and recovered the archived scores, intervals and marker votes. The study commands retain their original implementations.
 
 The [Pacific analyses](../02_pacific/adaptive/README.md) cover the independent periods, the pooled hierarchy and three read investigations. The results below compare the pooled Pacific panel with the other benchmark populations.
 

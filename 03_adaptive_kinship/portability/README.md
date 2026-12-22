@@ -1,13 +1,102 @@
-# Can Adaptive Kinship run outside the study repository?
+# Adaptive Kinship in Genetic Network Discovery
 
-**Yes.** The [extraction experiment](prepare.py) builds a small Python
-package that screens a prepared panel without the Viking pilot, benchmark
-directories, study results or a Discovery installation. The installed
-package reproduced the original results on a synthetic panel and the
-stability decisions recorded in five benchmark fits. The study commands
-still use their original code.
+Adaptive Kinship 0.1.0 runs independently of the Viking pilot, the study
+directories and the two other toolkit packages. It accepts a prepared
+panel and provides `screen`, `stability` and `background` commands. The
+original study commands still use their historical code. The [extraction
+experiment](prepare.py) below preserves the first comparison with that code.
 
-## Which parts depend on the studies?
+## What changed in the five fits?
+
+The installed package reproduced the original results from the public
+genotypes. The [replay](replay.py) checked each roster, packed archive
+and marker map against the [input register](../outputs/stability/inputs.tsv).
+It recomputed chromosome statistics, group memberships, screen decisions
+and regional corrections. All 60 screen tables and five regional window
+tables matched byte for byte. For all 612,823 scored comparisons, the
+eligible pair indices, regional factors, ratios, standardized scores and
+trigger flags matched the saved arrays exactly. The pooled Pacific fit
+and its two period fits include some of the same people and pairs.
+
+| Fit | Possible pairs | Scored pairs | Previously qualifying pairs retested | Stable |
+|---|---:|---:|---:|---:|
+| Pooled Pacific | 45,451 | 41,642 | 179 | 162 |
+| Early Pacific | 3,081 | 2,712 | 30 | 29 |
+| Late Pacific | 24,753 | 22,718 | 126 | 113 |
+| Medieval | 630 | 594 | 5 | 5 |
+| Viking | 593,505 | 545,157 | 65 | 62 |
+| Total across fits | 667,420 | 612,823 | 405 | 371 |
+
+The [original qualifying comparisons](../outputs/location/positives.tsv)
+from the combined regional model include direct controls outside the
+automatic screen. Retesting these pairs in reverse order reproduced all six
+[stability tables](../outputs/stability) byte for byte. These include
+16,200 marker draws, 8,924 rows of interval support and 34 unstable results.
+The counts describe agreement on development data. They provide no
+independent estimate of the method's accuracy in a new population.
+
+## Did the background comparisons change?
+
+The separate [background check](replay.py) supplied the toolkit with
+identifiers, roles, damage restrictions and the registered pair exclusions.
+It withheld geographic labels, study-only diagnostic pairs and read counts.
+The package repeated the measurements for 41,642 pooled Pacific comparisons
+and 594 medieval comparisons. It excluded 128 and seven pairs, respectively,
+from the corresponding reference samples.
+
+All 1,100 automatic Pacific results and all 36 medieval results agreed
+with the [archived measurements and ranks](../outputs/background/pairs.tsv).
+For the 266 pairs with joint segment support, the [ordered reference
+lists](../outputs/background/audit.tsv) matched under all three comparison
+methods. The test compared the reference pool summaries and the lists for
+those shared targets. The full matrices also contain diagnostic pairs in
+the study version, so their file digests are outside this comparison.
+This check covers two of the five background panels. The migration tests
+did not repeat the original read extraction or pedigree simulations.
+
+## Reproduce the toolkit comparison
+
+The tested source is Genetic Network Discovery revision
+`b63a7d817705132adc9fe55aa152e98bd26c5470`. The SHA-256 digest of
+`adaptive_kinship/implementation.tsv` is
+`37a8fe9fe0d5e855cbcf1f618c542b4caabebd0619110ff7cfc5282b44f99000`.
+The benchmark installation and the final distribution contained identical
+Python and native sources. The benchmark wheel had SHA-256 digest
+`76b9a1d53f54023d40a0808fd2c451c5a0d1980a571b6fe46efd95747616f271`.
+Only the package description and wheel file register changed in the
+final wheel, which has SHA-256 digest
+`f618a57c3dc42501059ea33084541a61095a3866dfe3203a652d32a4fb47f002`.
+The wheel check also repeated the synthetic comparison, study controls and
+recount of saved Dulan draws described below.
+
+From this directory, set `wheel` to the path of the toolkit's
+`adaptive_kinship-0.1.0-py3-none-any.whl`. The first command installs
+the supplied wheel in temporary storage and needs no genotype archives.
+The genotype checks require the [prepared public panels](../METHOD.md#reproduce-the-three-studies),
+the [two period panels](../../02_pacific/adaptive/PERIODS.md#reproduction)
+and the [original regional arrays](../REGIONAL.md#reproduction-and-records)
+in the study work directories. Install the wheel in a dedicated environment
+for those checks. Use fresh output directories.
+
+```sh
+python3 -B -S verify.py --wheel "$wheel"
+python3 -m pip install "$wheel"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+root=../..
+map="$root/02_pacific/work/v66.p1_2M_compatibility.aadr.patch.PUB.snp"
+nice -n 15 python3 -IB replay.py --root "$root" --snp "$map" \
+    --workers 6 --out ../work/toolkit-fits
+nice -n 15 python3 -IB replay.py --root "$root" --snp "$map" \
+    --workers 8 --background --out ../work/toolkit-background
+```
+
+The five fits and marker checks took 268 seconds with six workers. The
+two background checks took 219 seconds with eight workers. Both used
+Python 3.13, NumPy 2.5.5 and SciPy 1.18.1.
+The comparison reads the saved regional arrays only after computing the new
+fit. It writes fresh moments and tables beneath the requested directory.
+
+## Which parts of the historical code depend on the studies?
 
 [The genome-wide fit](../adaptive.py) learns the background from the
 supplied people and markers. The regional calculation uses those same
@@ -15,7 +104,7 @@ people to estimate corrections in 10-centimorgan windows. Neither
 calculation needs a Viking reference population. Two implementation
 details account for most of the coupling.
 
-1. For a segment check, the current screen verifies the digest of the
+1. For a segment check, the study screen verifies the digest of the
    [Viking Stage 2 script](../../01_viking_age_pilot/stage2_cross_site_p0_and_phmm_screen.py),
    copies and executes the script, then calls two functions. Its
    [regional adapter](../regional_segments.py) also reads the source of
@@ -28,7 +117,7 @@ details account for most of the coupling.
    input arrays and caller-supplied paths. The study names, published
    controls, tables and figures belong to the corresponding studies.
 
-The candidate extracts the original C model and four Python functions
+The extraction experiment collects the original C model and four Python functions
 for compilation, allele balance, joining neighboring intervals and
 scoring a pair. The ordinary call takes an array of marker expectations
 and uses the original thinning rule. The regional call can supply a
@@ -41,12 +130,10 @@ the original calculation.
 The [one-time preparation script](prepare.py) selects definitions and
 makes checked edits against a single Git revision. The staged package
 consists of ordinary source files. It performs no source inspection,
-text substitution or execution of a study script at run time. For a
-permanent package, maintain the staged modules directly in the toolkit.
-Keep this extraction recipe here as a reproducible comparison with the
-original code.
+text substitution or execution of a study script at run time. The
+toolkit now maintains those modules directly.
 
-## Evidence from the test installation
+## Evidence from the original extraction experiment
 
 The [verification command](verify.py) builds a wheel offline, installs it
 under a temporary directory and checks the digests of 17 Python modules
@@ -102,14 +189,11 @@ package needs only its own code, NumPy, SciPy, the native compilers and
 the supplied panel. Its version is `0.0.0+rehearsal`. It exposes Python
 functions for testing and has no release command-line interface.
 
-## Proposed transfer to Genetic Network Discovery
+## Responsibilities after the transfer
 
-Keep Adaptive Kinship independently installable alongside Genetic
-Kinship. This keeps NumPy, SciPy and the native compilers optional for
-people who only search existing networks. Retain the pairwise model
-with the screen for the initial comparison. The existing Genetic
-Kinship package already supplies the joint models for three to six
-people.
+People who only search existing networks can continue to use Discovery
+with the Python standard library. Adaptive Kinship includes the pairwise
+model. Genetic Kinship supplies joint models for three to six people.
 
 | Destination | Responsibilities |
 |---|---|
@@ -119,7 +203,7 @@ people.
 
 The old Viking archive uses object arrays for its IDs and roles. The
 [study loader](../panels.py) permits them only for one exact archive
-digest. The candidate always disables pickle loading. The existing
+digest. The toolkit always disables pickle loading. The existing
 [public panel preparation](../prepare_public.py) already writes string
 IDs and a marker-map digest, which supplies the portable input format.
 Keep legacy conversion on the study side.
@@ -129,7 +213,7 @@ can import the modules from `adaptive_kinship`, remove the pilot argument
 from `stability.execute` and record the package manifest alongside the
 input checksums. The [cohort preparation](../../28_silk_road/cohort.py)
 also records the pilot and needs the same provenance change. Keep the
-historical revision intact. Before switching active studies, repeat the
+historical revision intact. Before switching an active study, repeat its
 original genotype fits with the same numerical environment and compare
 pair eligibility, scores, intervals, votes and reference exclusions.
 Investigate any difference in scientific results separately from changes

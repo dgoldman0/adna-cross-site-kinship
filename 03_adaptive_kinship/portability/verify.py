@@ -45,17 +45,25 @@ def reference(folder):
     return folder / STUDY
 
 
-def install(work, run):
-    candidate = work / "candidate"
-    prepare(candidate)
+def install(work, run, wheel=None):
+    rehearsal = wheel is None
     pip = ("-m", "pip", "--isolated", "--disable-pip-version-check", "--no-cache-dir")
-    run(*pip, "wheel", "--no-deps", "--no-index", "--no-build-isolation",
-        "--wheel-dir", work / "wheels", candidate)
-    wheel, = (work / "wheels").glob("*.whl")
+    if rehearsal:
+        candidate = work / "candidate"
+        prepare(candidate)
+        run(*pip, "wheel", "--no-deps", "--no-index", "--no-build-isolation",
+            "--wheel-dir", work / "wheels", candidate)
+        wheel, = (work / "wheels").glob("*.whl")
+    else:
+        wheel = wheel.resolve(strict=True)
+        print("Toolkit wheel", wheel.name, digest(wheel))
     site = work / "installed"
     run(*pip, "install", "--no-index", "--no-deps", "--no-compile", "--target", site, wheel)
     package = site / PACKAGE
-    check(digest(package / "implementation.tsv") == MANIFEST, "Changed implementation manifest")
+    implementation = digest(package / "implementation.tsv")
+    if rehearsal:
+        check(implementation == MANIFEST, "Changed implementation manifest")
+    print("Implementation", implementation)
     check(not (site / STUDY).exists() and not (site / "01_viking_age_pilot").exists(),
           "Study directory in installation")
     files = {r["file"]: r["sha256"] for r in tsv(package / "implementation.tsv")}
@@ -134,7 +142,7 @@ def compare(left, right, site):
     print("Verified provenance change, separate cache, all three dispositions and both quality holds.")
 
 
-def verify(work):
+def verify(work, wheel=None):
     env = {k: v for k, v in os.environ.items()
            if not k.startswith(("PYTHON", "AADR_", "VIKING_", "PIP_"))}
     env.update(OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1", MKL_NUM_THREADS="1")
@@ -151,7 +159,7 @@ def verify(work):
             print(result.stdout.strip())
 
     baseline = reference(work / "reference")
-    site = install(work, run)
+    site = install(work, run, wheel)
     unit_tests(work, site, run)
     run(Path(__file__).resolve().with_name("saved.py"), site, show=True)
     probe = work / "probe.py"
@@ -164,11 +172,12 @@ def verify(work):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--wheel", type=Path, help="Test an Adaptive Kinship wheel built by the toolkit")
     p.add_argument("--out", type=Path, help="Keep the unpacked experiment in a new directory")
     a = p.parse_args()
     if a.out:
         a.out.mkdir(parents=True)
-        verify(a.out.resolve())
+        verify(a.out.resolve(), a.wheel)
     else:
         with TemporaryDirectory() as tmp:
-            verify(Path(tmp).resolve())
+            verify(Path(tmp).resolve(), a.wheel)
