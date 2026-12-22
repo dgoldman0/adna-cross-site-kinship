@@ -110,3 +110,41 @@ Count neither the inferred allele nor a second pairwise endpoint as an
 independent carrier. Report no age, migration, pedigree extension or
 new network edge. Consider a dating study only after resolving copy
 identity and independent branches with appropriate data.
+
+## Exploratory extension after the retrieval comparison
+
+The family and summed pair rankings each recovered seven distinct checked
+triples. For the Armenian comparison both chose 60–72 cM on chromosome 11.
+One of the earlier son–I14601 scans lacked a chromosome 11 segment.
+Keep the original decisions. Test this new window separately alongside
+the selected 12 and 48.81 cM intervals on chromosome 18.
+
+First check all four quarters separately, reporting scores by marker
+class without assuming continuous phase. A positive total can hide a
+reversal inside the interval. Then search for a **fourth** person in
+the same nine-panel release. Merge historical memberships by genetic
+identifier, require a unique master and no repeated known skeleton at
+the same locality, and keep the same assay eligibility rules. Exclude
+both members of every merged identity hold. Check every candidate against
+each of the three query people across the 22 autosomes using Study 29's
+Armenian mismatch centers. Hold any missing autosome or maximum ratio
+at most 0.65. No comparison creates a connection or changes a release.
+
+At sites jointly observed in all four, use frequencies from Armenia
+outside the four people. Require 120 transitions and 35 transversions
+for 12 cM, or 480 and 140 for 48.81 cM. Separately score sharing with
+the transmitted allele and a direct pair match to I14601. On each
+marker class require both scores above background and the transmission
+score above the three other copy models. Record partial matches too.
+Order by the smallest of the four scores against background, each
+divided by the square root of its own marker count. The two comparisons
+share data and their scores cannot be multiplied as independent tests.
+
+For context, repeat this fourth-person check over all full, disjoint
+windows of equal width from zero on autosomes other than 11 and 18.
+Report the number of locations searched, the strongest result at each,
+and the number of additional candidates. Compare like thresholds.
+These locations were not selected for sharing by the three people.
+Their maxima are a diagnostic of background patterns, not calibrated
+significance levels. This search can find possible carriers. It cannot
+establish the absence of the copy, independent branches or a date.
