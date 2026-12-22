@@ -171,3 +171,14 @@ preference identifies a candidate for follow-up. Assuming one assignment
 for the whole interval does not test for every possible change of copy.
 The four men include close relatives, and a copy carried by all four
 would still lack independent dated branches for a recombination clock.
+
+## Physical coverage check
+
+The independent score audit found gaps longer than three million bases
+in the chromosome 8 union and the chromosome 11 peak. For each of
+these two intervals, split the marker sets at the midpoint of the
+largest physical gap among panel transitions. Verify that no other
+marker set supplies observations across the midpoint. Report both
+sides under the same models and both reference groups. Keep any
+side below 120 transitions or 35 transversions visible as sparse.
+This exploratory check cannot bridge the unobserved sequence.
