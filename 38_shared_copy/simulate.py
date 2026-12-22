@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 
 from likelihood import METHODS, loss, score, Scores
-from prepare import pedigree, read, require, save
+from prepare import pedigree, require, save
 
 SEED = 38038
 CAL = ("JPT","TSI")
@@ -64,7 +64,7 @@ def dosage(haps,d,coins,missing,flips):
     return out
 
 
-def draw_case(n,case,rep,width,group,wi):
+def observations(n,case,rep,width,group,wi):
     popnum = (CAL+TEST).index(group)
     ix = CASES[n].index(case)
     seed = [SEED,popnum,width,n,ix,rep]
@@ -98,6 +98,11 @@ def draw_case(n,case,rep,width,group,wi):
             block = (modern["cm"][pick]>=start+.4*width)&(modern["cm"][pick]<start+.6*width)
             core[block,-1,1] = core[block,0,1]
         obs = dosage(core,n-2,coins,cover>(.55 if stress else .80),errors<(.02 if stress else .01))
+        yield key,seed,sites,quarter,held,obs,freq,h
+
+
+def draw_case(n,case,rep,width,group,wi):
+    for key,seed,sites,quarter,held,obs,freq,h in observations(n,case,rep,width,group,wi):
         k = len(sites)
         result = score(obs[:k],n-2,freq[:k],modern["tv"][sites],quarter,
                        np.random.default_rng(seed+[99]))
@@ -142,10 +147,10 @@ def calibration(rows):
     return result
 
 
-def run(args):
+def setup(inputs,panel):
     global modern, hap, pools, frequencies, pooled, win
-    people,independent,pop,_ = pedigree(args.inputs)
-    with np.load(args.panel/"modern.npz") as z:
+    _,independent,pop,_ = pedigree(inputs)
+    with np.load(panel/"modern.npz") as z:
         modern = {k:z[k] for k in ("cm","pos","tv")}
         names = z["names"].tolist()
         hap = z["hap"]
@@ -160,6 +165,11 @@ def run(args):
         frequencies[group] = frequency(hap,ind[:40])
         counts.append(dict(pop=group,part="calibration" if group in CAL else "test",
                            frequency_people=40,donors=len(ind)-40))
+    return counts
+
+
+def run(args):
+    counts = setup(args.inputs,args.panel)
     print(counts,flush=True)
     for n in (3,4):
         for d in (0,n-2):

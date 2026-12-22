@@ -3,7 +3,6 @@ from pathlib import Path
 import argparse
 import csv
 import hashlib
-import sys
 
 import numpy as np
 
@@ -163,7 +162,6 @@ def main():
     parser.add_argument("out",type=Path)
     parser.add_argument("--archive",type=Path,required=True)
     parser.add_argument("--snp",type=Path,required=True)
-    parser.add_argument("--modern-cache",action="store_true")
     args = parser.parse_args()
     args.out.mkdir(exist_ok=True,parents=True)
     files = []
@@ -172,8 +170,7 @@ def main():
         require(digest(p)==sha,name)
         files.append(dict(file=name,source=RELEASE if name!="population.tsv" else "1000 Genomes Phase 3, 20130502",
                           bytes=p.stat().st_size,sha256=sha))
-    if not args.modern_cache:
-        modern(args.inputs,args.out)
+    modern(args.inputs,args.out)
     files.extend(ancient(args.archive,args.snp,args.out))
     for p in [HERE.parent/"13_parental_transmission/outputs"/f for f in ("identity.tsv","inputs.tsv")]:
         files.append(dict(file="study13_"+p.name,source="Study 13",bytes=p.stat().st_size,sha256=digest(p)))

@@ -1,0 +1,9 @@
+condition	n	length	precision_ok	sensitivity_ok	gain_single	gain_pairs	gain_ok	all_ok
+ordinary	3	10	1	1	0.1	0.76375	1	1
+ordinary	3	5	1	0	0.19625	0.46	1	0
+ordinary	4	10	1	1	0.33625	0.055	0	0
+ordinary	4	5	1	1	0.2975	0.115	1	1
+stress	3	10	0	1	0.0675	0.61875	0	0
+stress	3	5	0	0	0.0975	0.22125	0	0
+stress	4	10	0	1	0.325	0.10625	1	0
+stress	4	5	0	0	0.14375	0.1275	1	0

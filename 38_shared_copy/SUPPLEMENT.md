@@ -45,3 +45,33 @@ accuracy at 90% confidence and transversion replication. Different children
 can share their other copy. Use the existing extra-sharing simulations to
 measure the consequences of treating the other copies as independent.
 This is a post hoc mechanism check on the same samples.
+
+## Uncertainty about the other copy
+
+At sites where the diploid person has two different alleles, additional
+sharing between the two single-allele carriers reduced the accuracy of
+confident predictions. Test whether allowing for this dependence helps.
+This comparison follows inspection of both the primary and the masking
+results. Leave their decisions unchanged.
+
+In the positive triples condition on a copy A shared by all three people.
+Give equal initial weight to AB/AC/AD and AB/AC/AC. Update their relative
+weight with the complete detection markers, then with each prediction
+marker separately. Compare full marker weight and one quarter weight for
+the detection log likelihood ratio to assess sensitivity to linked sites.
+With no detection evidence retain equal initial weights. At the prediction
+marker integrate over each unobserved founder once. Compare both mixtures
+with the independent model and, in simulation, with the imposed history
+known. Additional sharing in the stress block can violate both models.
+
+Use the same positive simulations and family windows as the masking
+test, irrespective of the interval decision. For the two sparse carriers
+report all simulated prediction sites and the matching hidden homozygous
+parent check in simulation and families. In simulation also score all three
+people together at complete prediction sites with a heterozygous first
+person. Report mean squared error and the yield and accuracy at 90%
+confidence, separately for both marker sets. Use the previously specified
+eligibility and missingness rules for the corresponding prediction tasks.
+No choice of weight will be promoted on these data. This analysis cannot
+identify the shared span or distinguish which of two copies shared by
+siblings came from a given parent without further information.

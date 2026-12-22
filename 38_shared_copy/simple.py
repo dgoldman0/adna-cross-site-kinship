@@ -22,7 +22,7 @@ def compare(y, f, t):
                 joint_hits=hits(p),simple_hits=hits(simple))
 
 
-def run(inputs,panel,out):
+def family_data(inputs,panel,out):
     _,pool,pop,_ = pedigree(inputs)
     with np.load(panel/"modern.npz") as z:
         names = z["names"].tolist()
@@ -30,7 +30,6 @@ def run(inputs,panel,out):
         mod = {k:z[k] for k in ("cm","pos","tv")}
     old = read(out/"siblings.tsv")
     reference = {}
-    rows = []
     for who in read(out/"families.tsv"):
         unit,chrom = int(who["unit"]),int(who["chrom"])
         if who["source"]=="IGSR":
@@ -41,29 +40,36 @@ def run(inputs,panel,out):
             freq = reference[group]
             ids = [names.index(who[k]) for k in ("father","mother","first","second")]
             g = h[:,ids,:].sum(axis=2,dtype=np.int8)
-            first = one(g[:,2:],np.random.default_rng([SEED,2,unit-1]),.8)[:,0]
+            children = one(g[:,2:],np.random.default_rng([SEED,2,unit-1]),.8)
         else:
             with np.load(panel/f"ancient{chrom}.npz") as z:
                 data = dict(z)
             g, first, freq = (data[k] for k in ("g","observed","freq"))
+            children = np.column_stack((first,one(g[:,3],np.random.default_rng([SEED,4,chrom]),1.)))
         win = windows(data)
         for r in old:
             if int(r["unit"])!=unit or int(r["chrom"])!=chrom:
                 continue
             arm = int(r["parent"]=="mother")
             ix, = [w[-1] for w in win[int(r["length"])] if w[0]==int(r["start"])]
-            t,_ = transmitted(g[ix,3],g[ix,1-arm])
-            y = np.column_stack((g[ix,arm],first[ix]))
-            mask = (y>=0).all(axis=1)&(t>=0)
-            for view in ("all","tv","het","het_tv"):
-                keep = mask.copy()
-                if view.startswith("het"):
-                    keep &= y[:,0]==1
-                if view.endswith("tv"):
-                    keep &= data["tv"][ix]
-                key = {k:r[k] for k in ("source","family","chrom","reference","unit","length","start","parent")}
-                rows.append(dict(**key,view=view,**compare(y[keep],freq[ix][keep],t[keep])))
-    require(len(rows)==len(old)*4,"all family windows")
+            yield r,g[ix],children[ix],arm,freq[ix],data["tv"][ix]
+
+
+def run(inputs,panel,out):
+    rows = []
+    for r,g,children,arm,freq,tv in family_data(inputs,panel,out):
+        t,_ = transmitted(g[:,3],g[:,1-arm])
+        y = np.column_stack((g[:,arm],children[:,0]))
+        mask = (y>=0).all(axis=1)&(t>=0)
+        for view in ("all","tv","het","het_tv"):
+            keep = mask.copy()
+            if view.startswith("het"):
+                keep &= y[:,0]==1
+            if view.endswith("tv"):
+                keep &= tv
+            key = {k:r[k] for k in ("source","family","chrom","reference","unit","length","start","parent")}
+            rows.append(dict(**key,view=view,**compare(y[keep],freq[keep],t[keep])))
+    require(len(rows)==len(read(out/"siblings.tsv"))*4,"all family windows")
     save(out/"simple.tsv",rows)
 
 
