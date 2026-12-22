@@ -1,0 +1,4471 @@
+a	b	group_a	group_b	archive_relation
+A181014	A181019	focal	focal	1.0d
+A1813	A1814	focal	focal	2.5d
+A1819	KFP-7	focal	focal	2.5d
+A1820	KUP001	focal	focal	2.5d
+A1820	KUP026	focal	focal	2.5d
+A1820	KUP027	focal	focal	2.0d
+A1821	KFJ008	focal	focal	2.5d
+A1821	KFJ009	focal	focal	2.5d
+A1821	KFJ012	focal	focal	2.5d
+A1821	KFJ017	focal	focal	2.5d
+A1821	KFJ018	focal	focal	2.5d
+A1821	KFJ030	focal	focal	2.5d
+A1821	KFJ032	focal	focal	2.5d
+A1821	KFJ033	focal	focal	2.5d
+A1821	KFJ036	focal	focal	2.5d
+A1821	KFJ038	focal	focal	2.5d
+A1821	KFJ039	focal	focal	2.5d
+A1821	KFJ043	focal	focal	2.5d
+A1821	KFP-30a	focal	focal	2.5d
+A1821	KUP001	focal	focal	2.5d
+A1821	KUP004	focal	focal	2.5d
+A1821	KUP022	focal	focal	2.5d
+A1821	KUP024	focal	focal	2.5d
+A1821	KUP026	focal	focal	2.5d
+A1821	KUP027	focal	focal	2.0d
+A1821	RKF039	focal	focal	2.5d
+A1822	KFJ008	focal	focal	2.5d
+A1822	KFJ009	focal	focal	2.5d
+A1822	KFJ017	focal	focal	2.5d
+A1822	KFJ018	focal	focal	2.5d
+A1822	KFJ032	focal	focal	2.5d
+A1822	KFJ033	focal	focal	2.5d
+A1822	KFJ036	focal	focal	2.5d
+A1822	KFJ038	focal	focal	2.5d
+A1822	KFJ039	focal	focal	2.5d
+A1822	KFJ040	focal	focal	2.5d
+A1822	KFJ043	focal	focal	2.5d
+A1822	KFJ045	focal	focal	2.5d
+A1822	KFP-30a	focal	focal	2.5d
+A1822	KUP001	focal	focal	2.0d
+A1822	KUP004	focal	focal	2.5d
+A1822	KUP022	focal	focal	2.5d
+A1822	KUP024	focal	focal	2.5d
+A1822	KUP026	focal	focal	2.5d
+A1822	KUP027	focal	focal	1.0d
+A1822	RKF039	focal	focal	2.5d
+A1822	RKF044	focal	focal	2.5d
+ADN001	ADN003	focal	focal	1.0d father-daughter
+ADN001	ADN005	focal	focal	1.0d father-son
+ADN001	ADN009	focal	focal	1.0d father-son
+ADN003	ADN005	focal	focal	1.0d siblings
+ADN003	ADN009	focal	focal	1.0d siblings
+ADN005	ADN009	focal	focal	1.0d brothers
+AHPS139	AHPS154	focal	focal	2.0d
+AHPS143	AHPS144	focal	focal	1.0d
+AHPS190W	AHPS195W	focal	focal	1.0d
+AHPS194W	AHPS202W	focal	focal	2.0d
+AHPS204W	AHPS206W	focal	focal	1.0d
+AHPS207W	AHPS208W	focal	focal	1.0d
+ARK-16	ARK-24	focal	focal	1.0d
+ARK-16	ARK-6	focal	focal	2.0d
+ARK-20	ARK-29	focal	focal	2.0d
+ARK-24	ARK-36	focal	focal	2.5d
+ASZK-1	PTL013	focal	focal	3.0d
+ASZK-1	TGH058	focal	focal	3.0d
+AV1	AV2	focal	focal	1.0d daughter-mother
+Anapa-10	Anapa-11	steppe_bridge	steppe_bridge	1.0d
+CSK001	CSK002	focal	focal	2.0d
+CSK001	CSK003	focal	focal	2.0d
+CSK001	CSK028	focal	focal	3.0d
+CSK001	CSK050	focal	focal	3.0d
+CSK002	CSK003	focal	focal	1.0d brothers
+CSK002	CSK028	focal	focal	2.0d
+CSK002	CSK032	focal	focal	3.0d
+CSK002	CSK050	focal	focal	3.0d
+CSK002	MGS465	focal	focal	2.0d
+CSK003	CSK028	focal	focal	1.0d father-daughter
+CSK003	CSK032	focal	focal	3.0d
+CSK003	CSK050	focal	focal	3.0d
+CSK003	MGS465	focal	focal	3.0d
+CSK004	CSK008	focal	focal	2.0d
+CSK004	CSK016	focal	focal	1.0d father-son(orderUnknown)
+CSK004	CSK032	focal	focal	3.0d
+CSK004	CSK036	focal	focal	3.0d
+CSK004	CSK043	focal	focal	2.0d
+CSK004	CSK044	focal	focal	2.0d
+CSK005	CSK008	focal	focal	2.0d
+CSK005	CSK016	focal	focal	1.0d mother-son
+CSK005	CSK055	focal	focal	3.0d
+CSK005	MGS203	focal	focal	3.0d
+CSK007	CSK037	focal	focal	3.0d
+CSK008	CSK016	focal	focal	2.0d
+CSK008	CSK044	focal	focal	3.0d
+CSK009	CSK010	focal	focal	2.0d
+CSK009	CSK021	focal	focal	1.0d sisters
+CSK009	CSK041	focal	focal	3.0d
+CSK010	CSK021	focal	focal	2.0d
+CSK010	CSK051	focal	focal	3.0d
+CSK011	CSK018	focal	focal	1.0d mother-daughter(orderUnknown)
+CSK011	MGS082	focal	focal	3.0d
+CSK012	CSK032	focal	focal	2.0d
+CSK012	CSK049	focal	focal	3.0d
+CSK012	CSK050	focal	focal	3.0d
+CSK013	CSK020	focal	focal	2.0d
+CSK013	CSK026	focal	focal	2.0d
+CSK013	CSK040	focal	focal	3.0d
+CSK015	MGS480	focal	focal	3.0d
+CSK016	CSK043	focal	focal	2.0d
+CSK016	CSK044	focal	focal	2.0d
+CSK019	CSK036	focal	focal	3.0d
+CSK019	CSK062	focal	focal	3.0d
+CSK019	CSK080	focal	focal	2.0d
+CSK021	CSK041	focal	focal	3.0d
+CSK025	CSK032	focal	focal	3.0d
+CSK026	CSK040	focal	focal	2.0d
+CSK026	CSK049	focal	focal	3.0d
+CSK028	CSK050	focal	focal	3.0d
+CSK030	CSK062	focal	focal	3.0d
+CSK032	CSK046	focal	focal	3.0d
+CSK032	CSK050	focal	focal	1.0d father-son(orderUnknown)
+CSK032	MGS331	focal	focal	3.0d
+CSK035	CSK039	focal	focal	2.0d
+CSK035	CSK041	focal	focal	2.0d
+CSK035	CSK049	focal	focal	3.0d
+CSK035	MGS097	focal	focal	2.0d
+CSK035	MGS308	focal	focal	3.0d
+CSK036	CSK043	focal	focal	3.0d
+CSK036	CSK044	focal	focal	2.0d
+CSK036	CSK062	focal	focal	3.0d
+CSK036	MGS293	focal	focal	2.0d
+CSK036	MGS299	focal	focal	3.0d
+CSK037	MGS308	focal	focal	3.0d
+CSK037	MGS407	focal	focal	3.0d
+CSK039	MGS097	focal	focal	1.0d siblings
+CSK040	CSK049	focal	focal	2.0d
+CSK042	CSK052	focal	focal	2.0d
+CSK042	CSK064	focal	focal	3.0d
+CSK042	CSK067	focal	focal	2.0d
+CSK042	CSK073	focal	focal	3.0d
+CSK042	CSK077	focal	focal	3.0d
+CSK043	CSK044	focal	focal	1.0d father-son(orderUnknown)
+CSK043	CSK048	focal	focal	2.0d
+CSK043	MGS407	focal	focal	3.0d
+CSK044	CSK048	focal	focal	3.0d
+CSK044	MGS293	focal	focal	2.0d
+CSK044	MGS299	focal	focal	3.0d
+CSK046	CSK050	focal	focal	2.0d
+CSK046	MGS007	focal	focal	3.0d
+CSK049	MGS473	focal	focal	3.0d
+CSK050	MGS007	focal	focal	2.0d
+CSK050	MGS331	focal	focal	3.0d
+CSK052	CSK064	focal	focal	3.0d
+CSK052	CSK065	focal	focal	3.0d
+CSK052	CSK067	focal	focal	1.0d brothers
+CSK052	CSK073	focal	focal	2.0d
+CSK052	CSK077	focal	focal	3.0d
+CSK052	CSK079	focal	focal	2.0d
+CSK052	MGS480	focal	focal	3.0d
+CSK053	CSK057	focal	focal	3.0d
+CSK053	CSK061	focal	focal	3.0d
+CSK055	CSK057	focal	focal	2.0d
+CSK055	MGS172	focal	focal	3.0d
+CSK055	MGS385	focal	focal	3.0d
+CSK055	MGS417	focal	focal	3.0d
+CSK055	MGS423	focal	focal	3.0d
+CSK055	MGS446	focal	focal	3.0d
+CSK055	MGS483	focal	focal	3.0d
+CSK057	CSK058	focal	focal	2.0d
+CSK057	CSK061	focal	focal	3.0d
+CSK060	CSK061	focal	focal	3.0d
+CSK064	CSK065	focal	focal	3.0d
+CSK064	CSK067	focal	focal	2.0d
+CSK064	CSK071	focal	focal	3.0d
+CSK064	CSK077	focal	focal	1.0d siblings
+CSK064	MGS480	focal	focal	3.0d
+CSK065	CSK067	focal	focal	2.0d
+CSK065	CSK071	focal	focal	3.0d
+CSK065	CSK075	focal	focal	1.0d son-mother
+CSK065	CSK077	focal	focal	2.0d
+CSK065	MGS480	focal	focal	3.0d
+CSK067	CSK071	focal	focal	3.0d
+CSK067	CSK073	focal	focal	2.0d
+CSK067	CSK077	focal	focal	2.0d
+CSK067	CSK079	focal	focal	2.0d
+CSK067	CSK080	focal	focal	3.0d
+CSK067	MGS480	focal	focal	3.0d
+CSK071	CSK077	focal	focal	3.0d
+CSK073	CSK079	focal	focal	3.0d
+CSK073	MGS066	focal	focal	2.0d
+CSK076	MGS489	focal	focal	3.0d
+CSK077	MGS480	focal	focal	3.0d
+CSPF-114	CSPF-213	focal	focal	2.0d
+DRU015	DRU018	focal	focal	2.5d
+HNF016	HNF052	focal	focal	3.0d
+HNF016	HNF054	focal	focal	2.0d
+HNF052	HNF054	focal	focal	2.0d
+HNJ003	HNJ006	focal	focal	2.5d
+HNJ003	HNJ025	focal	focal	1.0d father-daughter
+HNJ006	HNJ025	focal	focal	1.0d
+HNJ008	HNJ011	focal	focal	1.0d
+HNJ008	HNJ012	focal	focal	2.5d
+HNJ008	HNJ015	focal	focal	1.0d
+HNJ008	HNJ026	focal	focal	1.0d
+HNJ010	HNJ012	focal	focal	1.0d mother-son
+HNJ010	HNJ013	focal	focal	1.0d sisters
+HNJ011	HNJ012	focal	focal	1.0d father-son
+HNJ011	HNJ014	focal	focal	2.5d
+HNJ011	HNJ015	focal	focal	1.0d siblings
+HNJ011	HNJ016	focal	focal	1.0d father-son
+HNJ011	HNJ026	focal	focal	1.0d siblings
+HNJ012	HNJ013	focal	focal	2.0d
+HNJ012	HNJ014	focal	focal	2.5d
+HNJ012	HNJ015	focal	focal	2.5d
+HNJ012	HNJ016	focal	focal	2.0d
+HNJ012	HNJ026	focal	focal	2.0d
+HNJ014	HNJ015	focal	focal	2.0d
+HNJ014	HNJ016	focal	focal	1.0d father-son
+HNJ014	HNJ026	focal	focal	2.0d
+HNJ015	HNJ016	focal	focal	1.0d father-daughter
+HNJ015	HNJ026	focal	focal	1.0d sisters
+HNJ016	HNJ026	focal	focal	1.0d father-daughter
+I15463	I15741	balkan_anchor	balkan_anchor	2.5d
+I15463	I15743	balkan_anchor	balkan_anchor	2.5d
+I15463	I15744	balkan_anchor	balkan_anchor	1.0d sisters
+I15741	I15743	balkan_anchor	balkan_anchor	2.5d
+I15741	I15744	balkan_anchor	balkan_anchor	2.5d
+I15743	I15744	balkan_anchor	balkan_anchor	2.5d
+I19105	I19108	steppe_bridge	steppe_bridge	2.5d
+I19106	I19107	steppe_bridge	steppe_bridge	2.5d
+I26894	R3543	balkan_anchor	balkan_anchor	2.5d
+I28390	I34800	balkan_anchor	balkan_anchor	1.0d mother-son
+I32375	I32663	steppe_bridge	steppe_bridge	1.0d daughter-father
+I33808	I33885	balkan_anchor	balkan_anchor	1.0d siblings
+I33808	I33888	balkan_anchor	balkan_anchor	2.5d
+I33809	I33893	jewish_anchor	jewish_anchor	2.5d
+I33885	I33888	balkan_anchor	balkan_anchor	2.5d
+I33886	I33888	balkan_anchor	balkan_anchor	2.0d
+I34292	I34297	balkan_anchor	balkan_anchor	1.0d
+I34980	I35012	focal	focal	1.0d
+IND001	IND008	focal	focal	1.0d father-son(orderUnknown)
+KBS18	TCS-18	focal	focal	1.0d
+KFJ001	KFJ007	focal	focal	2.5d
+KFJ001	KFJ010	focal	focal	2.5d
+KFJ001	KFJ012	focal	focal	2.5d
+KFJ001	KFJ013	focal	focal	2.5d
+KFJ001	KFJ016	focal	focal	2.0d
+KFJ001	KFJ017	focal	focal	2.5d
+KFJ001	KFJ018	focal	focal	2.5d
+KFJ001	KFJ020	focal	focal	2.0d
+KFJ001	KFJ022	focal	focal	2.5d
+KFJ001	KFJ023	focal	focal	2.5d
+KFJ001	KFJ026	focal	focal	2.5d
+KFJ001	KFJ037	focal	focal	2.5d
+KFJ001	KFJ040	focal	focal	2.5d
+KFJ001	KFJ042	focal	focal	2.0d
+KFJ001	KFJ043	focal	focal	2.0d
+KFJ001	KFJ045	focal	focal	2.5d
+KFJ005	KFJ006	focal	focal	1.0d mother-daughter
+KFJ006	KFJ007	focal	focal	1.0d father-daughter
+KFJ006	KFJ011	focal	focal	2.0d
+KFJ006	KFJ012	focal	focal	2.5d
+KFJ006	KFJ016	focal	focal	2.5d
+KFJ006	KFJ017	focal	focal	2.5d
+KFJ006	KFJ018	focal	focal	2.5d
+KFJ006	KFJ020	focal	focal	2.0d
+KFJ006	KFJ022	focal	focal	2.5d
+KFJ006	KFJ037	focal	focal	2.5d
+KFJ006	KFJ040	focal	focal	2.5d
+KFJ006	KFJ043	focal	focal	2.0d
+KFJ006	KFJ045	focal	focal	2.5d
+KFJ007	KFJ010	focal	focal	2.5d
+KFJ007	KFJ011	focal	focal	1.0d mother-son
+KFJ007	KFJ012	focal	focal	2.0d
+KFJ007	KFJ013	focal	focal	2.5d
+KFJ007	KFJ016	focal	focal	2.0d
+KFJ007	KFJ017	focal	focal	2.0d
+KFJ007	KFJ018	focal	focal	2.0d
+KFJ007	KFJ020	focal	focal	1.0d father-son
+KFJ007	KFJ022	focal	focal	2.0d
+KFJ007	KFJ023	focal	focal	2.5d
+KFJ007	KFJ026	focal	focal	2.5d
+KFJ007	KFJ037	focal	focal	2.0d
+KFJ007	KFJ040	focal	focal	2.0d
+KFJ007	KFJ042	focal	focal	2.0d
+KFJ007	KFJ043	focal	focal	2.0d
+KFJ007	KFJ045	focal	focal	2.0d
+KFJ007	KFJ053	focal	focal	2.5d
+KFJ007	KUP022	focal	focal	2.5d
+KFJ007	KUP026	focal	focal	2.5d
+KFJ008	KFJ032	focal	focal	2.5d
+KFJ008	KFJ033	focal	focal	2.5d
+KFJ008	KFJ036	focal	focal	2.5d
+KFJ008	KFJ038	focal	focal	2.5d
+KFJ008	KFJ043	focal	focal	2.5d
+KFJ008	KFP-30a	focal	focal	2.5d
+KFJ008	KUP001	focal	focal	2.5d
+KFJ008	KUP004	focal	focal	2.5d
+KFJ008	KUP022	focal	focal	2.5d
+KFJ008	KUP024	focal	focal	2.5d
+KFJ008	KUP026	focal	focal	2.5d
+KFJ008	KUP027	focal	focal	2.5d
+KFJ009	KFJ010	focal	focal	1.0d mother-son
+KFJ009	KFJ012	focal	focal	1.0d mother-son
+KFJ009	KFJ017	focal	focal	1.0d mother-son
+KFJ009	KFJ018	focal	focal	2.0d
+KFJ009	KFJ019	focal	focal	2.5d
+KFJ009	KFJ021	focal	focal	2.0d
+KFJ009	KFJ022	focal	focal	1.0d mother-daughter
+KFJ009	KFJ025	focal	focal	2.0d
+KFJ009	KFJ026	focal	focal	2.0d
+KFJ009	KFJ030	focal	focal	2.0d
+KFJ009	KFJ032	focal	focal	2.5d
+KFJ009	KFJ033	focal	focal	2.5d
+KFJ009	KFJ036	focal	focal	2.5d
+KFJ009	KFJ038	focal	focal	2.5d
+KFJ009	KFJ040	focal	focal	1.0d mother-son
+KFJ009	KFJ047	focal	focal	2.5d
+KFJ009	KFJ048	focal	focal	2.0d
+KFJ009	KFJ049	focal	focal	2.5d
+KFJ009	KFJ050	focal	focal	2.5d
+KFJ009	KFJ051	focal	focal	2.5d
+KFJ009	KFJ053	focal	focal	2.0d
+KFJ009	KUP001	focal	focal	2.5d
+KFJ009	KUP004	focal	focal	2.5d
+KFJ009	KUP022	focal	focal	2.5d
+KFJ009	KUP024	focal	focal	2.5d
+KFJ009	KUP026	focal	focal	2.5d
+KFJ009	KUP027	focal	focal	2.5d
+KFJ010	KFJ012	focal	focal	1.0d brothers
+KFJ010	KFJ013	focal	focal	2.5d
+KFJ010	KFJ016	focal	focal	2.0d
+KFJ010	KFJ017	focal	focal	2.0d
+KFJ010	KFJ018	focal	focal	2.0d
+KFJ010	KFJ019	focal	focal	2.5d
+KFJ010	KFJ020	focal	focal	2.0d
+KFJ010	KFJ021	focal	focal	1.0d father-son
+KFJ010	KFJ022	focal	focal	1.0d
+KFJ010	KFJ023	focal	focal	2.5d
+KFJ010	KFJ024	focal	focal	2.5d
+KFJ010	KFJ025	focal	focal	2.0d
+KFJ010	KFJ026	focal	focal	2.0d
+KFJ010	KFJ029	focal	focal	2.5d
+KFJ010	KFJ030	focal	focal	2.0d
+KFJ010	KFJ037	focal	focal	2.5d
+KFJ010	KFJ040	focal	focal	1.0d
+KFJ010	KFJ042	focal	focal	2.0d
+KFJ010	KFJ044	focal	focal	2.5d
+KFJ010	KFJ045	focal	focal	2.5d
+KFJ010	KFJ047	focal	focal	2.5d
+KFJ010	KFJ048	focal	focal	2.0d
+KFJ010	KFJ049	focal	focal	2.5d
+KFJ010	KFJ050	focal	focal	2.5d
+KFJ010	KFJ051	focal	focal	2.5d
+KFJ010	KFJ053	focal	focal	2.0d
+KFJ010	KUP001	focal	focal	2.5d
+KFJ011	KUP026	focal	focal	2.5d
+KFJ012	KFJ013	focal	focal	2.5d
+KFJ012	KFJ016	focal	focal	2.0d
+KFJ012	KFJ017	focal	focal	1.0d brothers
+KFJ012	KFJ018	focal	focal	2.0d
+KFJ012	KFJ019	focal	focal	2.5d
+KFJ012	KFJ020	focal	focal	1.0d father-son
+KFJ012	KFJ021	focal	focal	2.5d
+KFJ012	KFJ022	focal	focal	1.0d siblings
+KFJ012	KFJ023	focal	focal	2.5d
+KFJ012	KFJ024	focal	focal	2.5d
+KFJ012	KFJ025	focal	focal	2.0d
+KFJ012	KFJ026	focal	focal	2.0d
+KFJ012	KFJ029	focal	focal	2.5d
+KFJ012	KFJ030	focal	focal	2.0d
+KFJ012	KFJ033	focal	focal	2.5d
+KFJ012	KFJ036	focal	focal	2.5d
+KFJ012	KFJ037	focal	focal	2.0d
+KFJ012	KFJ038	focal	focal	2.5d
+KFJ012	KFJ040	focal	focal	1.0d brothers
+KFJ012	KFJ042	focal	focal	2.0d
+KFJ012	KFJ043	focal	focal	2.0d
+KFJ012	KFJ044	focal	focal	2.5d
+KFJ012	KFJ045	focal	focal	2.0d
+KFJ012	KFJ047	focal	focal	2.5d
+KFJ012	KFJ048	focal	focal	2.0d
+KFJ012	KFJ049	focal	focal	2.5d
+KFJ012	KFJ050	focal	focal	2.5d
+KFJ012	KFJ051	focal	focal	2.5d
+KFJ012	KFJ053	focal	focal	2.0d
+KFJ012	KUP001	focal	focal	2.5d
+KFJ012	KUP004	focal	focal	2.5d
+KFJ012	KUP022	focal	focal	2.5d
+KFJ012	KUP024	focal	focal	2.5d
+KFJ012	KUP026	focal	focal	2.5d
+KFJ013	KFJ016	focal	focal	1.0d father-son
+KFJ013	KFJ017	focal	focal	2.5d
+KFJ013	KFJ018	focal	focal	2.5d
+KFJ013	KFJ020	focal	focal	2.0d
+KFJ013	KFJ022	focal	focal	2.5d
+KFJ013	KFJ023	focal	focal	1.0d siblings
+KFJ013	KFJ025	focal	focal	2.5d
+KFJ013	KFJ026	focal	focal	2.5d
+KFJ013	KFJ037	focal	focal	2.5d
+KFJ013	KFJ040	focal	focal	2.5d
+KFJ013	KFJ042	focal	focal	2.0d
+KFJ013	KFJ043	focal	focal	2.0d
+KFJ013	KFJ045	focal	focal	2.5d
+KFJ013	KFJ048	focal	focal	2.5d
+KFJ013	KFJ053	focal	focal	2.5d
+KFJ013	KUP024	focal	focal	2.5d
+KFJ013	KUP026	focal	focal	2.5d
+KFJ016	KFJ017	focal	focal	2.0d
+KFJ016	KFJ018	focal	focal	2.5d
+KFJ016	KFJ020	focal	focal	1.0d
+KFJ016	KFJ022	focal	focal	2.0d
+KFJ016	KFJ023	focal	focal	1.0d
+KFJ016	KFJ024	focal	focal	2.5d
+KFJ016	KFJ025	focal	focal	2.5d
+KFJ016	KFJ026	focal	focal	2.5d
+KFJ016	KFJ029	focal	focal	2.5d
+KFJ016	KFJ030	focal	focal	2.5d
+KFJ016	KFJ037	focal	focal	2.0d
+KFJ016	KFJ040	focal	focal	2.0d
+KFJ016	KFJ042	focal	focal	2.0d
+KFJ016	KFJ043	focal	focal	1.0d
+KFJ016	KFJ045	focal	focal	2.0d
+KFJ016	KFJ048	focal	focal	2.5d
+KFJ016	KFJ053	focal	focal	2.5d
+KFJ017	KFJ018	focal	focal	1.0d father-son
+KFJ017	KFJ019	focal	focal	2.5d
+KFJ017	KFJ020	focal	focal	1.0d father-son
+KFJ017	KFJ021	focal	focal	2.5d
+KFJ017	KFJ022	focal	focal	1.0d siblings
+KFJ017	KFJ023	focal	focal	2.5d
+KFJ017	KFJ025	focal	focal	2.0d
+KFJ017	KFJ026	focal	focal	2.0d
+KFJ017	KFJ030	focal	focal	2.0d
+KFJ017	KFJ032	focal	focal	2.5d
+KFJ017	KFJ033	focal	focal	2.5d
+KFJ017	KFJ036	focal	focal	2.5d
+KFJ017	KFJ037	focal	focal	2.0d
+KFJ017	KFJ038	focal	focal	2.5d
+KFJ017	KFJ040	focal	focal	1.0d brothers
+KFJ017	KFJ042	focal	focal	2.0d
+KFJ017	KFJ043	focal	focal	1.0d father-son
+KFJ017	KFJ045	focal	focal	2.0d
+KFJ017	KFJ047	focal	focal	2.5d
+KFJ017	KFJ048	focal	focal	2.0d
+KFJ017	KFJ049	focal	focal	2.5d
+KFJ017	KFJ050	focal	focal	2.5d
+KFJ017	KFJ051	focal	focal	2.5d
+KFJ017	KFJ053	focal	focal	2.0d
+KFJ017	KFP-30a	focal	focal	2.5d
+KFJ017	KUP001	focal	focal	2.5d
+KFJ017	KUP004	focal	focal	2.5d
+KFJ017	KUP022	focal	focal	2.5d
+KFJ017	KUP024	focal	focal	2.5d
+KFJ017	KUP026	focal	focal	2.5d
+KFJ017	KUP027	focal	focal	2.5d
+KFJ018	KFJ019	focal	focal	2.5d
+KFJ018	KFJ020	focal	focal	2.0d
+KFJ018	KFJ022	focal	focal	2.0d
+KFJ018	KFJ023	focal	focal	2.5d
+KFJ018	KFJ025	focal	focal	2.5d
+KFJ018	KFJ026	focal	focal	2.0d
+KFJ018	KFJ030	focal	focal	2.5d
+KFJ018	KFJ032	focal	focal	2.5d
+KFJ018	KFJ033	focal	focal	2.5d
+KFJ018	KFJ036	focal	focal	2.5d
+KFJ018	KFJ037	focal	focal	2.5d
+KFJ018	KFJ038	focal	focal	2.5d
+KFJ018	KFJ040	focal	focal	2.0d
+KFJ018	KFJ042	focal	focal	2.5d
+KFJ018	KFJ043	focal	focal	2.0d
+KFJ018	KFJ045	focal	focal	2.0d
+KFJ018	KFJ047	focal	focal	2.5d
+KFJ018	KFJ048	focal	focal	2.5d
+KFJ018	KFJ053	focal	focal	2.5d
+KFJ018	KUP001	focal	focal	2.5d
+KFJ018	KUP004	focal	focal	2.5d
+KFJ018	KUP022	focal	focal	2.5d
+KFJ018	KUP024	focal	focal	2.5d
+KFJ018	KUP026	focal	focal	2.5d
+KFJ018	KUP027	focal	focal	2.5d
+KFJ019	KFJ020	focal	focal	2.5d
+KFJ019	KFJ022	focal	focal	2.5d
+KFJ019	KFJ026	focal	focal	2.0d
+KFJ019	KFJ040	focal	focal	2.5d
+KFJ020	KFJ022	focal	focal	1.0d father-daughter
+KFJ020	KFJ023	focal	focal	2.0d
+KFJ020	KFJ024	focal	focal	2.5d
+KFJ020	KFJ025	focal	focal	2.5d
+KFJ020	KFJ026	focal	focal	2.0d
+KFJ020	KFJ029	focal	focal	2.5d
+KFJ020	KFJ030	focal	focal	2.5d
+KFJ020	KFJ036	focal	focal	2.5d
+KFJ020	KFJ037	focal	focal	1.0d father-daughter
+KFJ020	KFJ038	focal	focal	2.5d
+KFJ020	KFJ040	focal	focal	1.0d father-son
+KFJ020	KFJ042	focal	focal	1.0d siblings
+KFJ020	KFJ043	focal	focal	1.0d mother-son
+KFJ020	KFJ044	focal	focal	2.5d
+KFJ020	KFJ045	focal	focal	1.0d father-daughter
+KFJ020	KFJ047	focal	focal	2.5d
+KFJ020	KFJ048	focal	focal	2.0d
+KFJ020	KFJ049	focal	focal	2.5d
+KFJ020	KFJ050	focal	focal	2.5d
+KFJ020	KFJ051	focal	focal	2.5d
+KFJ020	KFJ053	focal	focal	2.0d
+KFJ020	KUP001	focal	focal	2.5d
+KFJ021	KFJ022	focal	focal	2.5d
+KFJ021	KFJ040	focal	focal	2.5d
+KFJ021	KFJ048	focal	focal	2.5d
+KFJ021	KFJ053	focal	focal	2.5d
+KFJ022	KFJ023	focal	focal	2.5d
+KFJ022	KFJ025	focal	focal	2.0d
+KFJ022	KFJ026	focal	focal	2.0d
+KFJ022	KFJ029	focal	focal	2.5d
+KFJ022	KFJ030	focal	focal	2.0d
+KFJ022	KFJ036	focal	focal	2.5d
+KFJ022	KFJ037	focal	focal	2.0d
+KFJ022	KFJ038	focal	focal	2.5d
+KFJ022	KFJ040	focal	focal	1.0d siblings
+KFJ022	KFJ042	focal	focal	2.5d
+KFJ022	KFJ043	focal	focal	2.0d
+KFJ022	KFJ044	focal	focal	2.5d
+KFJ022	KFJ045	focal	focal	2.0d
+KFJ022	KFJ047	focal	focal	2.5d
+KFJ022	KFJ048	focal	focal	2.0d
+KFJ022	KFJ049	focal	focal	2.5d
+KFJ022	KFJ050	focal	focal	2.5d
+KFJ022	KFJ051	focal	focal	2.5d
+KFJ022	KFJ053	focal	focal	2.0d
+KFJ022	KUP001	focal	focal	2.5d
+KFJ022	KUP024	focal	focal	2.5d
+KFJ022	KUP026	focal	focal	2.5d
+KFJ023	KFJ037	focal	focal	2.5d
+KFJ023	KFJ040	focal	focal	2.5d
+KFJ023	KFJ042	focal	focal	2.5d
+KFJ023	KFJ043	focal	focal	2.0d
+KFJ023	KFJ045	focal	focal	2.5d
+KFJ023	KFJ053	focal	focal	2.5d
+KFJ024	KFJ028	focal	focal	1.0d mother-son
+KFJ024	KFJ029	focal	focal	2.0d
+KFJ024	KFJ030	focal	focal	2.5d
+KFJ024	KFJ034	focal	focal	2.5d
+KFJ024	KFJ040	focal	focal	2.5d
+KFJ024	KFJ042	focal	focal	2.5d
+KFJ024	KFJ044	focal	focal	2.0d
+KFJ024	KFJ045	focal	focal	2.5d
+KFJ024	KFJ048	focal	focal	2.5d
+KFJ024	KFJ053	focal	focal	2.5d
+KFJ025	KFJ026	focal	focal	2.5d
+KFJ025	KFJ030	focal	focal	1.0d brothers
+KFJ025	KFJ040	focal	focal	2.0d
+KFJ025	KFJ042	focal	focal	2.5d
+KFJ025	KFJ047	focal	focal	2.0d
+KFJ025	KFJ048	focal	focal	1.0d brothers
+KFJ025	KFJ049	focal	focal	2.0d
+KFJ025	KFJ050	focal	focal	2.0d
+KFJ025	KFJ051	focal	focal	2.0d
+KFJ025	KFJ053	focal	focal	1.0d siblings
+KFJ026	KFJ030	focal	focal	2.5d
+KFJ026	KFJ037	focal	focal	2.5d
+KFJ026	KFJ040	focal	focal	2.0d
+KFJ026	KFJ043	focal	focal	2.5d
+KFJ026	KFJ045	focal	focal	2.5d
+KFJ026	KFJ048	focal	focal	2.5d
+KFJ027	KFJ032	focal	focal	2.5d
+KFJ027	KFJ036	focal	focal	2.5d
+KFJ027	KFJ038	focal	focal	2.5d
+KFJ027	KUP004	focal	focal	2.5d
+KFJ027	KUP022	focal	focal	2.5d
+KFJ027	KUP024	focal	focal	2.5d
+KFJ027	KUP026	focal	focal	2.5d
+KFJ028	KFJ033	focal	focal	2.5d
+KFJ028	KUP022	focal	focal	2.5d
+KFJ028	KUP026	focal	focal	2.5d
+KFJ029	KFJ034	focal	focal	2.0d
+KFJ029	KFJ039	focal	focal	1.0d mother-daughter
+KFJ029	KFJ040	focal	focal	2.5d
+KFJ029	KFJ044	focal	focal	1.0d
+KFJ029	KFJ045	focal	focal	2.5d
+KFJ030	KFJ032	focal	focal	2.5d
+KFJ030	KFJ033	focal	focal	2.5d
+KFJ030	KFJ036	focal	focal	2.5d
+KFJ030	KFJ038	focal	focal	2.5d
+KFJ030	KFJ040	focal	focal	2.0d
+KFJ030	KFJ042	focal	focal	2.5d
+KFJ030	KFJ045	focal	focal	2.5d
+KFJ030	KFJ047	focal	focal	2.0d
+KFJ030	KFJ048	focal	focal	1.0d brothers
+KFJ030	KFJ049	focal	focal	2.0d
+KFJ030	KFJ050	focal	focal	2.0d
+KFJ030	KFJ051	focal	focal	2.0d
+KFJ030	KFJ053	focal	focal	1.0d siblings
+KFJ030	KFP-30a	focal	focal	2.5d
+KFJ030	KUP001	focal	focal	2.5d
+KFJ030	KUP004	focal	focal	2.5d
+KFJ030	KUP022	focal	focal	2.5d
+KFJ030	KUP024	focal	focal	2.5d
+KFJ030	KUP026	focal	focal	2.5d
+KFJ030	KUP027	focal	focal	2.5d
+KFJ032	KFJ033	focal	focal	2.5d
+KFJ032	KFJ036	focal	focal	2.5d
+KFJ032	KFJ038	focal	focal	2.5d
+KFJ032	KFJ039	focal	focal	2.5d
+KFJ032	KFJ040	focal	focal	2.5d
+KFJ032	KFJ041	focal	focal	2.5d
+KFJ032	KFJ043	focal	focal	2.5d
+KFJ032	KFJ045	focal	focal	2.5d
+KFJ032	KFP-30a	focal	focal	2.5d
+KFJ032	KUP001	focal	focal	2.5d
+KFJ032	KUP004	focal	focal	2.5d
+KFJ032	KUP022	focal	focal	2.5d
+KFJ032	KUP024	focal	focal	2.5d
+KFJ032	KUP026	focal	focal	2.5d
+KFJ032	KUP027	focal	focal	2.5d
+KFJ032	RKF039	focal	focal	2.5d
+KFJ032	RKF044	focal	focal	2.5d
+KFJ033	KFJ036	focal	focal	2.0d
+KFJ033	KFJ038	focal	focal	2.0d
+KFJ033	KFJ039	focal	focal	2.5d
+KFJ033	KFJ040	focal	focal	2.5d
+KFJ033	KFJ041	focal	focal	2.5d
+KFJ033	KFJ043	focal	focal	2.5d
+KFJ033	KFJ045	focal	focal	2.5d
+KFJ033	KFJ053	focal	focal	2.5d
+KFJ033	KFP-30a	focal	focal	2.5d
+KFJ033	KUP001	focal	focal	2.5d
+KFJ033	KUP004	focal	focal	2.5d
+KFJ033	KUP022	focal	focal	2.5d
+KFJ033	KUP024	focal	focal	2.5d
+KFJ033	KUP026	focal	focal	2.0d
+KFJ033	KUP027	focal	focal	2.5d
+KFJ033	RKF039	focal	focal	2.5d
+KFJ033	RKF044	focal	focal	2.5d
+KFJ034	KFJ044	focal	focal	2.5d
+KFJ036	KFJ038	focal	focal	2.0d
+KFJ036	KFJ039	focal	focal	2.5d
+KFJ036	KFJ040	focal	focal	2.5d
+KFJ036	KFJ041	focal	focal	2.5d
+KFJ036	KFJ043	focal	focal	2.5d
+KFJ036	KFJ045	focal	focal	2.5d
+KFJ036	KFP-30a	focal	focal	2.5d
+KFJ036	KUP001	focal	focal	2.5d
+KFJ036	KUP004	focal	focal	2.5d
+KFJ036	KUP022	focal	focal	2.5d
+KFJ036	KUP024	focal	focal	2.5d
+KFJ036	KUP026	focal	focal	2.5d
+KFJ036	KUP027	focal	focal	2.5d
+KFJ036	RKF039	focal	focal	2.5d
+KFJ036	RKF044	focal	focal	2.5d
+KFJ037	KFJ040	focal	focal	2.0d
+KFJ037	KFJ041	focal	focal	1.0d mother-daughter
+KFJ037	KFJ042	focal	focal	2.0d
+KFJ037	KFJ043	focal	focal	2.0d
+KFJ037	KFJ045	focal	focal	1.0d sisters
+KFJ037	KFJ048	focal	focal	2.5d
+KFJ037	KFJ053	focal	focal	2.5d
+KFJ038	KFJ039	focal	focal	2.5d
+KFJ038	KFJ040	focal	focal	2.5d
+KFJ038	KFJ041	focal	focal	2.5d
+KFJ038	KFJ043	focal	focal	2.5d
+KFJ038	KFJ045	focal	focal	2.5d
+KFJ038	KFP-30a	focal	focal	2.5d
+KFJ038	KUP001	focal	focal	2.5d
+KFJ038	KUP004	focal	focal	2.5d
+KFJ038	KUP022	focal	focal	2.5d
+KFJ038	KUP024	focal	focal	2.5d
+KFJ038	KUP026	focal	focal	2.5d
+KFJ038	KUP027	focal	focal	2.5d
+KFJ038	RKF039	focal	focal	2.5d
+KFJ038	RKF044	focal	focal	2.5d
+KFJ039	KFJ044	focal	focal	1.0d
+KFJ039	KUP001	focal	focal	2.5d
+KFJ039	KUP004	focal	focal	2.5d
+KFJ039	KUP022	focal	focal	2.5d
+KFJ039	KUP024	focal	focal	2.5d
+KFJ039	KUP026	focal	focal	2.5d
+KFJ039	KUP027	focal	focal	2.5d
+KFJ040	KFJ042	focal	focal	2.0d
+KFJ040	KFJ043	focal	focal	2.0d
+KFJ040	KFJ045	focal	focal	2.0d
+KFJ040	KFJ047	focal	focal	2.5d
+KFJ040	KFJ048	focal	focal	2.0d
+KFJ040	KFJ049	focal	focal	2.5d
+KFJ040	KFJ050	focal	focal	2.5d
+KFJ040	KFJ051	focal	focal	2.5d
+KFJ040	KFJ053	focal	focal	2.5d
+KFJ040	KUP001	focal	focal	2.5d
+KFJ040	KUP004	focal	focal	2.5d
+KFJ040	KUP022	focal	focal	2.5d
+KFJ040	KUP024	focal	focal	2.5d
+KFJ040	KUP026	focal	focal	2.5d
+KFJ040	KUP027	focal	focal	2.5d
+KFJ041	KFJ045	focal	focal	1.0d mother-daughter
+KFJ041	KUP001	focal	focal	2.5d
+KFJ041	KUP004	focal	focal	2.5d
+KFJ041	KUP022	focal	focal	2.5d
+KFJ041	KUP024	focal	focal	2.5d
+KFJ041	KUP026	focal	focal	2.5d
+KFJ041	KUP027	focal	focal	2.5d
+KFJ042	KFJ043	focal	focal	1.0d daughter-mother
+KFJ042	KFJ045	focal	focal	2.0d
+KFJ042	KFJ048	focal	focal	2.5d
+KFJ042	KFJ053	focal	focal	2.5d
+KFJ043	KFJ045	focal	focal	2.0d
+KFJ043	KFP-30a	focal	focal	2.5d
+KFJ043	KUP001	focal	focal	2.5d
+KFJ043	KUP004	focal	focal	2.5d
+KFJ043	KUP022	focal	focal	2.5d
+KFJ043	KUP024	focal	focal	2.5d
+KFJ043	KUP026	focal	focal	2.5d
+KFJ043	KUP027	focal	focal	2.5d
+KFJ045	KFJ053	focal	focal	2.5d
+KFJ045	KUP001	focal	focal	2.5d
+KFJ045	KUP004	focal	focal	2.5d
+KFJ045	KUP022	focal	focal	2.5d
+KFJ045	KUP024	focal	focal	2.5d
+KFJ045	KUP026	focal	focal	2.5d
+KFJ045	KUP027	focal	focal	2.5d
+KFJ047	KFJ048	focal	focal	2.0d
+KFJ047	KFJ049	focal	focal	1.0d sisters
+KFJ047	KFJ050	focal	focal	1.0d siblings
+KFJ047	KFJ051	focal	focal	1.0d sisters
+KFJ047	KFJ053	focal	focal	2.0d
+KFJ047	KFJ054	focal	focal	1.0d
+KFJ048	KFJ049	focal	focal	2.0d
+KFJ048	KFJ050	focal	focal	2.0d
+KFJ048	KFJ051	focal	focal	2.0d
+KFJ048	KFJ053	focal	focal	1.0d siblings
+KFJ048	KUP024	focal	focal	2.5d
+KFJ049	KFJ050	focal	focal	1.0d siblings
+KFJ049	KFJ051	focal	focal	1.0d sisters
+KFJ049	KFJ053	focal	focal	2.0d
+KFJ049	KFJ054	focal	focal	1.0d
+KFJ050	KFJ051	focal	focal	1.0d siblings
+KFJ050	KFJ053	focal	focal	2.0d
+KFJ050	KFJ054	focal	focal	1.0d
+KFJ051	KFJ053	focal	focal	2.0d
+KFJ051	KFJ054	focal	focal	1.0d
+KFJ053	KUP001	focal	focal	2.5d
+KFJ053	KUP024	focal	focal	2.5d
+KFJ053	KUP026	focal	focal	2.5d
+KFP-30a	KUP001	focal	focal	2.5d
+KFP-30a	KUP004	focal	focal	2.5d
+KFP-30a	KUP022	focal	focal	2.5d
+KFP-30a	KUP024	focal	focal	2.5d
+KFP-30a	KUP026	focal	focal	2.5d
+KFP-30a	KUP027	focal	focal	2.5d
+KFP-6	KUP027	focal	focal	2.5d
+KK1-251	KK1-252	focal	focal	2.5d
+KK1-251	KK1-541	focal	focal	2.5d
+KUP001	KUP004	focal	focal	2.5d
+KUP001	KUP022	focal	focal	2.5d
+KUP001	KUP024	focal	focal	2.5d
+KUP001	KUP026	focal	focal	2.5d
+KUP001	KUP027	focal	focal	2.0d
+KUP001	RKF039	focal	focal	2.5d
+KUP001	RKF044	focal	focal	2.5d
+KUP004	KUP022	focal	focal	2.5d
+KUP004	KUP024	focal	focal	2.5d
+KUP004	KUP026	focal	focal	2.5d
+KUP004	KUP027	focal	focal	2.5d
+KUP004	RKF039	focal	focal	2.5d
+KUP004	RKF044	focal	focal	2.5d
+KUP007	KUP023	focal	focal	1.0d mother-daughter
+KUP009	KUP018	focal	focal	1.0d son-mother
+KUP010	KUP011	focal	focal	1.0d brothers
+KUP010	KUP012	focal	focal	1.0d father-son
+KUP010	KUP023	focal	focal	1.0d father-daughter
+KUP011	KUP012	focal	focal	1.0d father-son
+KUP011	KUP023	focal	focal	2.0d
+KUP012	KUP023	focal	focal	2.5d
+KUP017	KUP019	focal	focal	1.0d mother-daughter
+KUP022	KUP024	focal	focal	1.0d father-daughter
+KUP022	KUP026	focal	focal	1.0d father-son
+KUP022	KUP027	focal	focal	2.5d
+KUP022	RKF039	focal	focal	2.5d
+KUP022	RKF044	focal	focal	2.5d
+KUP024	KUP026	focal	focal	1.0d siblings
+KUP024	KUP027	focal	focal	2.5d
+KUP024	RKF039	focal	focal	2.5d
+KUP024	RKF044	focal	focal	2.5d
+KUP026	KUP027	focal	focal	2.5d
+KUP026	RKF039	focal	focal	2.5d
+KUP026	RKF044	focal	focal	2.5d
+KUP027	RKF039	focal	focal	2.5d
+KUP027	RKF044	focal	focal	2.5d
+LEO004	LEO007	focal	focal	3.0d
+LEO004	LEO008	focal	focal	3.0d
+LEO004	LEO015	focal	focal	2.0d
+LEO004	LEO019	focal	focal	1.0d sisters
+LEO004	LEO020	focal	focal	3.0d
+LEO004	LEO022	focal	focal	3.0d
+LEO004	LEO023	focal	focal	3.0d
+LEO004	LEO029	focal	focal	2.0d
+LEO004	LEO036	focal	focal	3.0d
+LEO004	LEO044	focal	focal	3.0d
+LEO004	LEO045	focal	focal	3.0d
+LEO004	LEO049	focal	focal	2.0d
+LEO004	LEO050	focal	focal	3.0d
+LEO004	LEO051	focal	focal	3.0d
+LEO004	LEO056	focal	focal	3.0d
+LEO004	LEO058	focal	focal	3.0d
+LEO004	LEO060	focal	focal	3.0d
+LEO004	LEO062	focal	focal	3.0d
+LEO004	LEO066	focal	focal	3.0d
+LEO004	LEO067	focal	focal	1.0d siblings
+LEO004	LEO068	focal	focal	3.0d
+LEO004	LEO081	focal	focal	2.0d
+LEO004	LEO085	focal	focal	3.0d
+LEO004	LEO087	focal	focal	2.0d
+LEO004	LEO088	focal	focal	3.0d
+LEO004	LEO093	focal	focal	2.0d
+LEO004	LEO094	focal	focal	3.0d
+LEO004	LEO095	focal	focal	3.0d
+LEO004	LEO097	focal	focal	2.0d
+LEO004	LEO098	focal	focal	3.0d
+LEO004	LEO100	focal	focal	3.0d
+LEO004	LEO102	focal	focal	3.0d
+LEO004	LEO109	focal	focal	3.0d
+LEO004	LEO117	focal	focal	3.0d
+LEO004	LEO121	focal	focal	3.0d
+LEO004	LEO128	focal	focal	3.0d
+LEO004	LEO133	focal	focal	3.0d
+LEO004	LEO137	focal	focal	3.0d
+LEO004	LEO138	focal	focal	3.0d
+LEO004	LEO139	focal	focal	3.0d
+LEO004	LEO141	focal	focal	2.0d
+LEO004	LEO144	focal	focal	2.0d
+LEO004	LEO148	focal	focal	2.0d
+LEO007	LEO008	focal	focal	1.0d siblings
+LEO007	LEO013	focal	focal	3.0d
+LEO007	LEO020	focal	focal	3.0d
+LEO007	LEO022	focal	focal	3.0d
+LEO007	LEO023	focal	focal	3.0d
+LEO007	LEO029	focal	focal	3.0d
+LEO007	LEO039	focal	focal	2.0d
+LEO007	LEO045	focal	focal	3.0d
+LEO007	LEO049	focal	focal	3.0d
+LEO007	LEO051	focal	focal	3.0d
+LEO007	LEO052	focal	focal	3.0d
+LEO007	LEO053	focal	focal	3.0d
+LEO007	LEO056	focal	focal	3.0d
+LEO007	LEO062	focal	focal	3.0d
+LEO007	LEO066	focal	focal	3.0d
+LEO007	LEO071	focal	focal	3.0d
+LEO007	LEO072	focal	focal	3.0d
+LEO007	LEO074	focal	focal	2.0d
+LEO007	LEO075	focal	focal	3.0d
+LEO007	LEO080	focal	focal	2.0d
+LEO007	LEO094	focal	focal	3.0d
+LEO007	LEO095	focal	focal	3.0d
+LEO007	LEO099	focal	focal	1.0d siblings
+LEO007	LEO100	focal	focal	3.0d
+LEO007	LEO103	focal	focal	3.0d
+LEO007	LEO108	focal	focal	3.0d
+LEO007	LEO109	focal	focal	3.0d
+LEO007	LEO114	focal	focal	3.0d
+LEO007	LEO117	focal	focal	3.0d
+LEO007	LEO128	focal	focal	3.0d
+LEO007	LEO133	focal	focal	1.0d
+LEO007	LEO137	focal	focal	3.0d
+LEO007	LEO139	focal	focal	3.0d
+LEO007	LEO141	focal	focal	3.0d
+LEO007	LEO144	focal	focal	3.0d
+LEO007	LEO153	focal	focal	3.0d
+LEO008	LEO020	focal	focal	3.0d
+LEO008	LEO022	focal	focal	3.0d
+LEO008	LEO023	focal	focal	3.0d
+LEO008	LEO034	focal	focal	3.0d
+LEO008	LEO039	focal	focal	3.0d
+LEO008	LEO045	focal	focal	3.0d
+LEO008	LEO049	focal	focal	3.0d
+LEO008	LEO051	focal	focal	3.0d
+LEO008	LEO052	focal	focal	3.0d
+LEO008	LEO053	focal	focal	3.0d
+LEO008	LEO056	focal	focal	3.0d
+LEO008	LEO062	focal	focal	3.0d
+LEO008	LEO067	focal	focal	3.0d
+LEO008	LEO071	focal	focal	3.0d
+LEO008	LEO072	focal	focal	3.0d
+LEO008	LEO074	focal	focal	3.0d
+LEO008	LEO075	focal	focal	2.0d
+LEO008	LEO080	focal	focal	2.0d
+LEO008	LEO081	focal	focal	3.0d
+LEO008	LEO082	focal	focal	3.0d
+LEO008	LEO094	focal	focal	3.0d
+LEO008	LEO095	focal	focal	3.0d
+LEO008	LEO099	focal	focal	1.0d brothers
+LEO008	LEO100	focal	focal	3.0d
+LEO008	LEO108	focal	focal	3.0d
+LEO008	LEO109	focal	focal	3.0d
+LEO008	LEO112	focal	focal	3.0d
+LEO008	LEO114	focal	focal	3.0d
+LEO008	LEO115	focal	focal	3.0d
+LEO008	LEO117	focal	focal	3.0d
+LEO008	LEO128	focal	focal	3.0d
+LEO008	LEO133	focal	focal	1.0d father-son(orderUnknown)
+LEO008	LEO137	focal	focal	3.0d
+LEO008	LEO139	focal	focal	3.0d
+LEO008	LEO141	focal	focal	3.0d
+LEO008	LEO144	focal	focal	3.0d
+LEO008	LEO153	focal	focal	3.0d
+LEO010	LEO022	focal	focal	3.0d
+LEO010	LEO051	focal	focal	3.0d
+LEO010	LEO109	focal	focal	3.0d
+LEO010	LEO137	focal	focal	3.0d
+LEO013	LEO015	focal	focal	3.0d
+LEO013	LEO019	focal	focal	3.0d
+LEO013	LEO020	focal	focal	2.0d
+LEO013	LEO022	focal	focal	3.0d
+LEO013	LEO029	focal	focal	3.0d
+LEO013	LEO034	focal	focal	3.0d
+LEO013	LEO036	focal	focal	2.0d
+LEO013	LEO038	focal	focal	3.0d
+LEO013	LEO039	focal	focal	3.0d
+LEO013	LEO044	focal	focal	3.0d
+LEO013	LEO045	focal	focal	2.0d
+LEO013	LEO050	focal	focal	3.0d
+LEO013	LEO051	focal	focal	3.0d
+LEO013	LEO052	focal	focal	3.0d
+LEO013	LEO053	focal	focal	3.0d
+LEO013	LEO055	focal	focal	3.0d
+LEO013	LEO056	focal	focal	2.0d
+LEO013	LEO067	focal	focal	3.0d
+LEO013	LEO068	focal	focal	3.0d
+LEO013	LEO069	focal	focal	3.0d
+LEO013	LEO070	focal	focal	2.0d
+LEO013	LEO071	focal	focal	3.0d
+LEO013	LEO072	focal	focal	3.0d
+LEO013	LEO080	focal	focal	3.0d
+LEO013	LEO082	focal	focal	3.0d
+LEO013	LEO085	focal	focal	3.0d
+LEO013	LEO087	focal	focal	3.0d
+LEO013	LEO088	focal	focal	3.0d
+LEO013	LEO089	focal	focal	3.0d
+LEO013	LEO090	focal	focal	3.0d
+LEO013	LEO094	focal	focal	3.0d
+LEO013	LEO095	focal	focal	2.0d
+LEO013	LEO096	focal	focal	2.0d
+LEO013	LEO097	focal	focal	3.0d
+LEO013	LEO100	focal	focal	2.0d
+LEO013	LEO102	focal	focal	3.0d
+LEO013	LEO103	focal	focal	3.0d
+LEO013	LEO104	focal	focal	3.0d
+LEO013	LEO106	focal	focal	3.0d
+LEO013	LEO108	focal	focal	3.0d
+LEO013	LEO112	focal	focal	3.0d
+LEO013	LEO117	focal	focal	3.0d
+LEO013	LEO118	focal	focal	1.0d mother-daughter(orderUnknown)
+LEO013	LEO128	focal	focal	3.0d
+LEO013	LEO137	focal	focal	3.0d
+LEO013	LEO138	focal	focal	2.0d
+LEO013	LEO139	focal	focal	2.0d
+LEO013	LEO141	focal	focal	3.0d
+LEO013	LEO144	focal	focal	3.0d
+LEO014	LEO020	focal	focal	3.0d
+LEO014	LEO022	focal	focal	3.0d
+LEO014	LEO045	focal	focal	3.0d
+LEO014	LEO051	focal	focal	3.0d
+LEO014	LEO056	focal	focal	3.0d
+LEO014	LEO095	focal	focal	3.0d
+LEO014	LEO100	focal	focal	3.0d
+LEO014	LEO109	focal	focal	3.0d
+LEO014	LEO117	focal	focal	3.0d
+LEO014	LEO128	focal	focal	3.0d
+LEO014	LEO137	focal	focal	3.0d
+LEO014	LEO139	focal	focal	3.0d
+LEO015	LEO019	focal	focal	3.0d
+LEO015	LEO020	focal	focal	3.0d
+LEO015	LEO022	focal	focal	3.0d
+LEO015	LEO029	focal	focal	3.0d
+LEO015	LEO031	focal	focal	3.0d
+LEO015	LEO034	focal	focal	3.0d
+LEO015	LEO036	focal	focal	3.0d
+LEO015	LEO038	focal	focal	3.0d
+LEO015	LEO044	focal	focal	3.0d
+LEO015	LEO045	focal	focal	3.0d
+LEO015	LEO049	focal	focal	2.0d
+LEO015	LEO050	focal	focal	3.0d
+LEO015	LEO051	focal	focal	3.0d
+LEO015	LEO053	focal	focal	3.0d
+LEO015	LEO056	focal	focal	3.0d
+LEO015	LEO058	focal	focal	2.0d
+LEO015	LEO060	focal	focal	3.0d
+LEO015	LEO062	focal	focal	3.0d
+LEO015	LEO066	focal	focal	3.0d
+LEO015	LEO067	focal	focal	2.0d
+LEO015	LEO068	focal	focal	3.0d
+LEO015	LEO072	focal	focal	3.0d
+LEO015	LEO081	focal	focal	3.0d
+LEO015	LEO083	focal	focal	3.0d
+LEO015	LEO085	focal	focal	1.0d brothers
+LEO015	LEO087	focal	focal	1.0d brothers
+LEO015	LEO088	focal	focal	2.0d
+LEO015	LEO092	focal	focal	3.0d
+LEO015	LEO093	focal	focal	3.0d
+LEO015	LEO094	focal	focal	3.0d
+LEO015	LEO095	focal	focal	3.0d
+LEO015	LEO097	focal	focal	1.0d brothers
+LEO015	LEO098	focal	focal	2.0d
+LEO015	LEO100	focal	focal	3.0d
+LEO015	LEO108	focal	focal	3.0d
+LEO015	LEO109	focal	focal	3.0d
+LEO015	LEO117	focal	focal	3.0d
+LEO015	LEO121	focal	focal	3.0d
+LEO015	LEO128	focal	focal	3.0d
+LEO015	LEO137	focal	focal	3.0d
+LEO015	LEO138	focal	focal	3.0d
+LEO015	LEO139	focal	focal	3.0d
+LEO015	LEO141	focal	focal	2.0d
+LEO015	LEO144	focal	focal	2.0d
+LEO015	LEO148	focal	focal	3.0d
+LEO019	LEO020	focal	focal	3.0d
+LEO019	LEO022	focal	focal	3.0d
+LEO019	LEO029	focal	focal	3.0d
+LEO019	LEO036	focal	focal	3.0d
+LEO019	LEO045	focal	focal	3.0d
+LEO019	LEO049	focal	focal	2.0d
+LEO019	LEO050	focal	focal	3.0d
+LEO019	LEO051	focal	focal	3.0d
+LEO019	LEO053	focal	focal	3.0d
+LEO019	LEO056	focal	focal	3.0d
+LEO019	LEO058	focal	focal	3.0d
+LEO019	LEO066	focal	focal	3.0d
+LEO019	LEO067	focal	focal	1.0d siblings
+LEO019	LEO068	focal	focal	3.0d
+LEO019	LEO072	focal	focal	3.0d
+LEO019	LEO081	focal	focal	2.0d
+LEO019	LEO085	focal	focal	3.0d
+LEO019	LEO087	focal	focal	3.0d
+LEO019	LEO088	focal	focal	3.0d
+LEO019	LEO092	focal	focal	3.0d
+LEO019	LEO093	focal	focal	2.0d
+LEO019	LEO094	focal	focal	3.0d
+LEO019	LEO095	focal	focal	3.0d
+LEO019	LEO097	focal	focal	3.0d
+LEO019	LEO098	focal	focal	3.0d
+LEO019	LEO100	focal	focal	3.0d
+LEO019	LEO109	focal	focal	3.0d
+LEO019	LEO117	focal	focal	3.0d
+LEO019	LEO121	focal	focal	3.0d
+LEO019	LEO128	focal	focal	3.0d
+LEO019	LEO133	focal	focal	3.0d
+LEO019	LEO137	focal	focal	3.0d
+LEO019	LEO138	focal	focal	3.0d
+LEO019	LEO139	focal	focal	3.0d
+LEO019	LEO141	focal	focal	2.0d
+LEO019	LEO144	focal	focal	2.0d
+LEO019	LEO148	focal	focal	2.0d
+LEO020	LEO022	focal	focal	3.0d
+LEO020	LEO023	focal	focal	3.0d
+LEO020	LEO029	focal	focal	3.0d
+LEO020	LEO030	focal	focal	3.0d
+LEO020	LEO031	focal	focal	3.0d
+LEO020	LEO033	focal	focal	3.0d
+LEO020	LEO034	focal	focal	3.0d
+LEO020	LEO036	focal	focal	1.0d father-son(orderUnknown)
+LEO020	LEO038	focal	focal	3.0d
+LEO020	LEO039	focal	focal	3.0d
+LEO020	LEO044	focal	focal	3.0d
+LEO020	LEO045	focal	focal	2.0d
+LEO020	LEO048	focal	focal	3.0d
+LEO020	LEO049	focal	focal	3.0d
+LEO020	LEO050	focal	focal	3.0d
+LEO020	LEO051	focal	focal	3.0d
+LEO020	LEO052	focal	focal	3.0d
+LEO020	LEO053	focal	focal	3.0d
+LEO020	LEO055	focal	focal	3.0d
+LEO020	LEO056	focal	focal	2.0d
+LEO020	LEO058	focal	focal	3.0d
+LEO020	LEO062	focal	focal	3.0d
+LEO020	LEO067	focal	focal	3.0d
+LEO020	LEO068	focal	focal	3.0d
+LEO020	LEO072	focal	focal	3.0d
+LEO020	LEO073	focal	focal	3.0d
+LEO020	LEO074	focal	focal	3.0d
+LEO020	LEO075	focal	focal	3.0d
+LEO020	LEO080	focal	focal	3.0d
+LEO020	LEO081	focal	focal	3.0d
+LEO020	LEO082	focal	focal	3.0d
+LEO020	LEO083	focal	focal	3.0d
+LEO020	LEO085	focal	focal	3.0d
+LEO020	LEO087	focal	focal	3.0d
+LEO020	LEO088	focal	focal	3.0d
+LEO020	LEO089	focal	focal	3.0d
+LEO020	LEO090	focal	focal	3.0d
+LEO020	LEO092	focal	focal	3.0d
+LEO020	LEO093	focal	focal	3.0d
+LEO020	LEO094	focal	focal	3.0d
+LEO020	LEO095	focal	focal	2.0d
+LEO020	LEO096	focal	focal	3.0d
+LEO020	LEO097	focal	focal	3.0d
+LEO020	LEO098	focal	focal	3.0d
+LEO020	LEO100	focal	focal	2.0d
+LEO020	LEO102	focal	focal	3.0d
+LEO020	LEO103	focal	focal	3.0d
+LEO020	LEO104	focal	focal	3.0d
+LEO020	LEO106	focal	focal	2.0d
+LEO020	LEO108	focal	focal	3.0d
+LEO020	LEO109	focal	focal	3.0d
+LEO020	LEO112	focal	focal	3.0d
+LEO020	LEO117	focal	focal	3.0d
+LEO020	LEO121	focal	focal	3.0d
+LEO020	LEO124	focal	focal	2.0d
+LEO020	LEO128	focal	focal	3.0d
+LEO020	LEO133	focal	focal	3.0d
+LEO020	LEO137	focal	focal	3.0d
+LEO020	LEO138	focal	focal	2.0d
+LEO020	LEO139	focal	focal	1.0d brothers
+LEO020	LEO141	focal	focal	3.0d
+LEO020	LEO144	focal	focal	3.0d
+LEO020	LEO153	focal	focal	3.0d
+LEO022	LEO023	focal	focal	3.0d
+LEO022	LEO030	focal	focal	3.0d
+LEO022	LEO033	focal	focal	3.0d
+LEO022	LEO034	focal	focal	3.0d
+LEO022	LEO035	focal	focal	3.0d
+LEO022	LEO036	focal	focal	3.0d
+LEO022	LEO038	focal	focal	3.0d
+LEO022	LEO039	focal	focal	3.0d
+LEO022	LEO044	focal	focal	3.0d
+LEO022	LEO045	focal	focal	3.0d
+LEO022	LEO047	focal	focal	3.0d
+LEO022	LEO049	focal	focal	3.0d
+LEO022	LEO051	focal	focal	3.0d
+LEO022	LEO052	focal	focal	3.0d
+LEO022	LEO053	focal	focal	3.0d
+LEO022	LEO055	focal	focal	3.0d
+LEO022	LEO056	focal	focal	3.0d
+LEO022	LEO059	focal	focal	3.0d
+LEO022	LEO060	focal	focal	3.0d
+LEO022	LEO062	focal	focal	1.0d mother-son
+LEO022	LEO066	focal	focal	3.0d
+LEO022	LEO067	focal	focal	3.0d
+LEO022	LEO068	focal	focal	3.0d
+LEO022	LEO069	focal	focal	2.0d
+LEO022	LEO071	focal	focal	3.0d
+LEO022	LEO074	focal	focal	3.0d
+LEO022	LEO075	focal	focal	3.0d
+LEO022	LEO080	focal	focal	3.0d
+LEO022	LEO081	focal	focal	3.0d
+LEO022	LEO082	focal	focal	3.0d
+LEO022	LEO085	focal	focal	3.0d
+LEO022	LEO087	focal	focal	3.0d
+LEO022	LEO088	focal	focal	3.0d
+LEO022	LEO089	focal	focal	3.0d
+LEO022	LEO090	focal	focal	3.0d
+LEO022	LEO092	focal	focal	3.0d
+LEO022	LEO093	focal	focal	3.0d
+LEO022	LEO095	focal	focal	3.0d
+LEO022	LEO096	focal	focal	3.0d
+LEO022	LEO097	focal	focal	3.0d
+LEO022	LEO098	focal	focal	3.0d
+LEO022	LEO099	focal	focal	3.0d
+LEO022	LEO100	focal	focal	3.0d
+LEO022	LEO102	focal	focal	3.0d
+LEO022	LEO103	focal	focal	3.0d
+LEO022	LEO108	focal	focal	3.0d
+LEO022	LEO109	focal	focal	3.0d
+LEO022	LEO112	focal	focal	3.0d
+LEO022	LEO113	focal	focal	3.0d
+LEO022	LEO115	focal	focal	3.0d
+LEO022	LEO117	focal	focal	1.0d sisters
+LEO022	LEO121	focal	focal	3.0d
+LEO022	LEO128	focal	focal	1.0d mother-son
+LEO022	LEO131	focal	focal	3.0d
+LEO022	LEO137	focal	focal	3.0d
+LEO022	LEO139	focal	focal	3.0d
+LEO022	LEO141	focal	focal	3.0d
+LEO022	LEO142	focal	focal	3.0d
+LEO022	LEO144	focal	focal	3.0d
+LEO022	LEO152	focal	focal	2.0d
+LEO022	LEO153	focal	focal	3.0d
+LEO023	LEO029	focal	focal	3.0d
+LEO023	LEO034	focal	focal	3.0d
+LEO023	LEO036	focal	focal	3.0d
+LEO023	LEO045	focal	focal	3.0d
+LEO023	LEO049	focal	focal	3.0d
+LEO023	LEO050	focal	focal	2.0d
+LEO023	LEO051	focal	focal	3.0d
+LEO023	LEO052	focal	focal	3.0d
+LEO023	LEO053	focal	focal	2.0d
+LEO023	LEO056	focal	focal	3.0d
+LEO023	LEO062	focal	focal	1.0d father-son(orderUnknown)
+LEO023	LEO067	focal	focal	3.0d
+LEO023	LEO068	focal	focal	3.0d
+LEO023	LEO069	focal	focal	3.0d
+LEO023	LEO071	focal	focal	3.0d
+LEO023	LEO072	focal	focal	1.0d brothers
+LEO023	LEO074	focal	focal	3.0d
+LEO023	LEO075	focal	focal	3.0d
+LEO023	LEO080	focal	focal	3.0d
+LEO023	LEO094	focal	focal	1.0d brothers
+LEO023	LEO095	focal	focal	3.0d
+LEO023	LEO096	focal	focal	3.0d
+LEO023	LEO097	focal	focal	3.0d
+LEO023	LEO099	focal	focal	3.0d
+LEO023	LEO100	focal	focal	3.0d
+LEO023	LEO109	focal	focal	3.0d
+LEO023	LEO111	focal	focal	3.0d
+LEO023	LEO114	focal	focal	3.0d
+LEO023	LEO117	focal	focal	3.0d
+LEO023	LEO128	focal	focal	1.0d father-son(orderUnknown)
+LEO023	LEO133	focal	focal	2.0d
+LEO023	LEO137	focal	focal	3.0d
+LEO023	LEO138	focal	focal	3.0d
+LEO023	LEO139	focal	focal	3.0d
+LEO023	LEO141	focal	focal	3.0d
+LEO023	LEO144	focal	focal	3.0d
+LEO023	LEO152	focal	focal	2.0d
+LEO023	LEO153	focal	focal	3.0d
+LEO026	LEO034	focal	focal	2.0d
+LEO026	LEO036	focal	focal	3.0d
+LEO026	LEO038	focal	focal	3.0d
+LEO026	LEO044	focal	focal	2.0d
+LEO026	LEO046	focal	focal	1.0d son-mother
+LEO026	LEO047	focal	focal	1.0d brothers
+LEO026	LEO048	focal	focal	1.0d siblings
+LEO026	LEO051	focal	focal	3.0d
+LEO026	LEO056	focal	focal	3.0d
+LEO026	LEO068	focal	focal	3.0d
+LEO026	LEO073	focal	focal	1.0d father-son(orderUnknown)
+LEO026	LEO083	focal	focal	3.0d
+LEO026	LEO108	focal	focal	3.0d
+LEO026	LEO133	focal	focal	3.0d
+LEO026	LEO139	focal	focal	3.0d
+LEO029	LEO031	focal	focal	3.0d
+LEO029	LEO034	focal	focal	3.0d
+LEO029	LEO036	focal	focal	2.0d
+LEO029	LEO038	focal	focal	3.0d
+LEO029	LEO045	focal	focal	3.0d
+LEO029	LEO049	focal	focal	2.0d
+LEO029	LEO050	focal	focal	1.0d siblings
+LEO029	LEO051	focal	focal	3.0d
+LEO029	LEO052	focal	focal	3.0d
+LEO029	LEO053	focal	focal	3.0d
+LEO029	LEO056	focal	focal	3.0d
+LEO029	LEO058	focal	focal	3.0d
+LEO029	LEO062	focal	focal	3.0d
+LEO029	LEO066	focal	focal	3.0d
+LEO029	LEO067	focal	focal	3.0d
+LEO029	LEO068	focal	focal	3.0d
+LEO029	LEO072	focal	focal	3.0d
+LEO029	LEO081	focal	focal	3.0d
+LEO029	LEO083	focal	focal	3.0d
+LEO029	LEO085	focal	focal	3.0d
+LEO029	LEO087	focal	focal	2.0d
+LEO029	LEO088	focal	focal	3.0d
+LEO029	LEO089	focal	focal	3.0d
+LEO029	LEO092	focal	focal	3.0d
+LEO029	LEO093	focal	focal	3.0d
+LEO029	LEO094	focal	focal	3.0d
+LEO029	LEO095	focal	focal	3.0d
+LEO029	LEO096	focal	focal	3.0d
+LEO029	LEO097	focal	focal	3.0d
+LEO029	LEO098	focal	focal	3.0d
+LEO029	LEO100	focal	focal	3.0d
+LEO029	LEO102	focal	focal	3.0d
+LEO029	LEO104	focal	focal	3.0d
+LEO029	LEO108	focal	focal	3.0d
+LEO029	LEO109	focal	focal	3.0d
+LEO029	LEO121	focal	focal	2.0d
+LEO029	LEO128	focal	focal	3.0d
+LEO029	LEO133	focal	focal	3.0d
+LEO029	LEO137	focal	focal	3.0d
+LEO029	LEO138	focal	focal	3.0d
+LEO029	LEO139	focal	focal	3.0d
+LEO029	LEO141	focal	focal	2.0d
+LEO029	LEO144	focal	focal	2.0d
+LEO030	LEO045	focal	focal	3.0d
+LEO030	LEO051	focal	focal	3.0d
+LEO030	LEO056	focal	focal	3.0d
+LEO030	LEO082	focal	focal	3.0d
+LEO030	LEO095	focal	focal	3.0d
+LEO030	LEO100	focal	focal	3.0d
+LEO030	LEO108	focal	focal	3.0d
+LEO030	LEO109	focal	focal	3.0d
+LEO030	LEO112	focal	focal	3.0d
+LEO030	LEO117	focal	focal	3.0d
+LEO030	LEO128	focal	focal	3.0d
+LEO030	LEO137	focal	focal	3.0d
+LEO031	LEO034	focal	focal	3.0d
+LEO031	LEO036	focal	focal	3.0d
+LEO031	LEO050	focal	focal	3.0d
+LEO031	LEO051	focal	focal	3.0d
+LEO031	LEO056	focal	focal	3.0d
+LEO031	LEO072	focal	focal	3.0d
+LEO031	LEO092	focal	focal	3.0d
+LEO031	LEO094	focal	focal	3.0d
+LEO031	LEO100	focal	focal	3.0d
+LEO031	LEO108	focal	focal	3.0d
+LEO031	LEO117	focal	focal	3.0d
+LEO031	LEO137	focal	focal	3.0d
+LEO031	LEO138	focal	focal	3.0d
+LEO031	LEO141	focal	focal	3.0d
+LEO031	LEO144	focal	focal	3.0d
+LEO033	LEO045	focal	focal	3.0d
+LEO033	LEO051	focal	focal	3.0d
+LEO033	LEO056	focal	focal	3.0d
+LEO033	LEO062	focal	focal	3.0d
+LEO033	LEO069	focal	focal	3.0d
+LEO033	LEO095	focal	focal	3.0d
+LEO033	LEO100	focal	focal	3.0d
+LEO033	LEO103	focal	focal	2.0d
+LEO033	LEO108	focal	focal	3.0d
+LEO033	LEO109	focal	focal	3.0d
+LEO033	LEO117	focal	focal	3.0d
+LEO033	LEO128	focal	focal	3.0d
+LEO033	LEO139	focal	focal	3.0d
+LEO033	LEO153	focal	focal	3.0d
+LEO034	LEO036	focal	focal	2.0d
+LEO034	LEO038	focal	focal	2.0d
+LEO034	LEO044	focal	focal	2.0d
+LEO034	LEO045	focal	focal	3.0d
+LEO034	LEO047	focal	focal	2.0d
+LEO034	LEO048	focal	focal	2.0d
+LEO034	LEO050	focal	focal	3.0d
+LEO034	LEO056	focal	focal	2.0d
+LEO034	LEO062	focal	focal	3.0d
+LEO034	LEO068	focal	focal	2.0d
+LEO034	LEO072	focal	focal	3.0d
+LEO034	LEO073	focal	focal	2.0d
+LEO034	LEO083	focal	focal	2.0d
+LEO034	LEO085	focal	focal	3.0d
+LEO034	LEO087	focal	focal	3.0d
+LEO034	LEO089	focal	focal	3.0d
+LEO034	LEO092	focal	focal	2.0d
+LEO034	LEO094	focal	focal	3.0d
+LEO034	LEO095	focal	focal	3.0d
+LEO034	LEO096	focal	focal	3.0d
+LEO034	LEO097	focal	focal	3.0d
+LEO034	LEO100	focal	focal	3.0d
+LEO034	LEO102	focal	focal	3.0d
+LEO034	LEO103	focal	focal	2.0d
+LEO034	LEO108	focal	focal	3.0d
+LEO034	LEO109	focal	focal	3.0d
+LEO034	LEO112	focal	focal	3.0d
+LEO034	LEO128	focal	focal	3.0d
+LEO034	LEO133	focal	focal	3.0d
+LEO034	LEO138	focal	focal	3.0d
+LEO034	LEO139	focal	focal	3.0d
+LEO034	LEO141	focal	focal	3.0d
+LEO034	LEO144	focal	focal	3.0d
+LEO035	LEO044	focal	focal	3.0d
+LEO035	LEO051	focal	focal	3.0d
+LEO035	LEO052	focal	focal	2.0d
+LEO035	LEO056	focal	focal	3.0d
+LEO035	LEO071	focal	focal	2.0d
+LEO035	LEO082	focal	focal	3.0d
+LEO035	LEO095	focal	focal	3.0d
+LEO035	LEO103	focal	focal	3.0d
+LEO035	LEO113	focal	focal	2.0d
+LEO035	LEO117	focal	focal	3.0d
+LEO035	LEO128	focal	focal	3.0d
+LEO035	LEO137	focal	focal	3.0d
+LEO035	LEO139	focal	focal	3.0d
+LEO035	LEO153	focal	focal	3.0d
+LEO036	LEO038	focal	focal	3.0d
+LEO036	LEO039	focal	focal	2.0d
+LEO036	LEO045	focal	focal	2.0d
+LEO036	LEO047	focal	focal	3.0d
+LEO036	LEO048	focal	focal	3.0d
+LEO036	LEO049	focal	focal	3.0d
+LEO036	LEO050	focal	focal	3.0d
+LEO036	LEO051	focal	focal	3.0d
+LEO036	LEO052	focal	focal	3.0d
+LEO036	LEO053	focal	focal	3.0d
+LEO036	LEO056	focal	focal	1.0d brothers
+LEO036	LEO062	focal	focal	3.0d
+LEO036	LEO067	focal	focal	3.0d
+LEO036	LEO068	focal	focal	3.0d
+LEO036	LEO072	focal	focal	3.0d
+LEO036	LEO073	focal	focal	3.0d
+LEO036	LEO081	focal	focal	3.0d
+LEO036	LEO083	focal	focal	3.0d
+LEO036	LEO085	focal	focal	3.0d
+LEO036	LEO087	focal	focal	3.0d
+LEO036	LEO089	focal	focal	2.0d
+LEO036	LEO090	focal	focal	3.0d
+LEO036	LEO092	focal	focal	3.0d
+LEO036	LEO093	focal	focal	3.0d
+LEO036	LEO094	focal	focal	3.0d
+LEO036	LEO095	focal	focal	2.0d
+LEO036	LEO096	focal	focal	2.0d
+LEO036	LEO097	focal	focal	3.0d
+LEO036	LEO100	focal	focal	2.0d
+LEO036	LEO102	focal	focal	3.0d
+LEO036	LEO104	focal	focal	2.0d
+LEO036	LEO106	focal	focal	2.0d
+LEO036	LEO109	focal	focal	3.0d
+LEO036	LEO121	focal	focal	3.0d
+LEO036	LEO124	focal	focal	2.0d
+LEO036	LEO128	focal	focal	3.0d
+LEO036	LEO133	focal	focal	3.0d
+LEO036	LEO137	focal	focal	3.0d
+LEO036	LEO138	focal	focal	1.0d brothers
+LEO036	LEO139	focal	focal	1.0d father-son(orderUnknown)
+LEO036	LEO141	focal	focal	3.0d
+LEO036	LEO144	focal	focal	3.0d
+LEO038	LEO044	focal	focal	3.0d
+LEO038	LEO045	focal	focal	3.0d
+LEO038	LEO047	focal	focal	3.0d
+LEO038	LEO048	focal	focal	3.0d
+LEO038	LEO050	focal	focal	3.0d
+LEO038	LEO051	focal	focal	3.0d
+LEO038	LEO056	focal	focal	3.0d
+LEO038	LEO068	focal	focal	2.0d
+LEO038	LEO072	focal	focal	3.0d
+LEO038	LEO073	focal	focal	3.0d
+LEO038	LEO083	focal	focal	1.0d brothers
+LEO038	LEO092	focal	focal	1.0d brothers
+LEO038	LEO095	focal	focal	3.0d
+LEO038	LEO100	focal	focal	3.0d
+LEO038	LEO103	focal	focal	3.0d
+LEO038	LEO108	focal	focal	2.0d
+LEO038	LEO112	focal	focal	3.0d
+LEO038	LEO117	focal	focal	3.0d
+LEO038	LEO133	focal	focal	3.0d
+LEO038	LEO137	focal	focal	3.0d
+LEO038	LEO138	focal	focal	3.0d
+LEO038	LEO139	focal	focal	3.0d
+LEO038	LEO141	focal	focal	3.0d
+LEO038	LEO144	focal	focal	3.0d
+LEO039	LEO045	focal	focal	3.0d
+LEO039	LEO050	focal	focal	3.0d
+LEO039	LEO051	focal	focal	3.0d
+LEO039	LEO056	focal	focal	3.0d
+LEO039	LEO068	focal	focal	3.0d
+LEO039	LEO081	focal	focal	3.0d
+LEO039	LEO082	focal	focal	3.0d
+LEO039	LEO089	focal	focal	3.0d
+LEO039	LEO090	focal	focal	3.0d
+LEO039	LEO095	focal	focal	3.0d
+LEO039	LEO096	focal	focal	3.0d
+LEO039	LEO099	focal	focal	2.0d
+LEO039	LEO100	focal	focal	3.0d
+LEO039	LEO102	focal	focal	3.0d
+LEO039	LEO104	focal	focal	3.0d
+LEO039	LEO108	focal	focal	3.0d
+LEO039	LEO109	focal	focal	3.0d
+LEO039	LEO112	focal	focal	3.0d
+LEO039	LEO117	focal	focal	3.0d
+LEO039	LEO128	focal	focal	3.0d
+LEO039	LEO133	focal	focal	3.0d
+LEO039	LEO137	focal	focal	3.0d
+LEO039	LEO138	focal	focal	2.0d
+LEO039	LEO139	focal	focal	3.0d
+LEO039	LEO141	focal	focal	3.0d
+LEO039	LEO144	focal	focal	3.0d
+LEO044	LEO045	focal	focal	3.0d
+LEO044	LEO047	focal	focal	2.0d
+LEO044	LEO048	focal	focal	2.0d
+LEO044	LEO056	focal	focal	3.0d
+LEO044	LEO068	focal	focal	3.0d
+LEO044	LEO073	focal	focal	1.0d brothers
+LEO044	LEO083	focal	focal	3.0d
+LEO044	LEO092	focal	focal	3.0d
+LEO044	LEO100	focal	focal	3.0d
+LEO044	LEO102	focal	focal	3.0d
+LEO044	LEO103	focal	focal	3.0d
+LEO044	LEO108	focal	focal	3.0d
+LEO044	LEO112	focal	focal	3.0d
+LEO044	LEO117	focal	focal	3.0d
+LEO044	LEO128	focal	focal	3.0d
+LEO044	LEO139	focal	focal	3.0d
+LEO045	LEO049	focal	focal	3.0d
+LEO045	LEO050	focal	focal	3.0d
+LEO045	LEO051	focal	focal	3.0d
+LEO045	LEO052	focal	focal	3.0d
+LEO045	LEO053	focal	focal	3.0d
+LEO045	LEO055	focal	focal	3.0d
+LEO045	LEO056	focal	focal	2.0d
+LEO045	LEO062	focal	focal	3.0d
+LEO045	LEO066	focal	focal	3.0d
+LEO045	LEO067	focal	focal	3.0d
+LEO045	LEO068	focal	focal	3.0d
+LEO045	LEO072	focal	focal	3.0d
+LEO045	LEO081	focal	focal	3.0d
+LEO045	LEO082	focal	focal	3.0d
+LEO045	LEO083	focal	focal	3.0d
+LEO045	LEO085	focal	focal	3.0d
+LEO045	LEO087	focal	focal	3.0d
+LEO045	LEO088	focal	focal	3.0d
+LEO045	LEO089	focal	focal	3.0d
+LEO045	LEO090	focal	focal	3.0d
+LEO045	LEO093	focal	focal	3.0d
+LEO045	LEO094	focal	focal	3.0d
+LEO045	LEO095	focal	focal	2.0d
+LEO045	LEO096	focal	focal	2.0d
+LEO045	LEO097	focal	focal	3.0d
+LEO045	LEO100	focal	focal	2.0d
+LEO045	LEO102	focal	focal	3.0d
+LEO045	LEO104	focal	focal	3.0d
+LEO045	LEO108	focal	focal	3.0d
+LEO045	LEO109	focal	focal	3.0d
+LEO045	LEO112	focal	focal	3.0d
+LEO045	LEO117	focal	focal	3.0d
+LEO045	LEO128	focal	focal	3.0d
+LEO045	LEO131	focal	focal	1.0d father-daughter
+LEO045	LEO137	focal	focal	3.0d
+LEO045	LEO138	focal	focal	2.0d
+LEO045	LEO139	focal	focal	3.0d
+LEO045	LEO141	focal	focal	3.0d
+LEO045	LEO144	focal	focal	3.0d
+LEO045	LEO153	focal	focal	3.0d
+LEO046	LEO047	focal	focal	1.0d mother-son
+LEO046	LEO048	focal	focal	1.0d mother-daughter(orderUnknown)
+LEO047	LEO048	focal	focal	1.0d siblings
+LEO047	LEO051	focal	focal	3.0d
+LEO047	LEO053	focal	focal	3.0d
+LEO047	LEO056	focal	focal	3.0d
+LEO047	LEO068	focal	focal	3.0d
+LEO047	LEO073	focal	focal	1.0d father-son(orderUnknown)
+LEO047	LEO083	focal	focal	3.0d
+LEO047	LEO100	focal	focal	3.0d
+LEO047	LEO102	focal	focal	3.0d
+LEO047	LEO108	focal	focal	3.0d
+LEO047	LEO112	focal	focal	3.0d
+LEO047	LEO128	focal	focal	3.0d
+LEO047	LEO137	focal	focal	3.0d
+LEO047	LEO139	focal	focal	3.0d
+LEO048	LEO056	focal	focal	3.0d
+LEO048	LEO068	focal	focal	3.0d
+LEO048	LEO073	focal	focal	1.0d daughter-father
+LEO048	LEO083	focal	focal	3.0d
+LEO048	LEO092	focal	focal	3.0d
+LEO048	LEO108	focal	focal	3.0d
+LEO048	LEO139	focal	focal	3.0d
+LEO049	LEO050	focal	focal	1.0d father-son(orderUnknown)
+LEO049	LEO051	focal	focal	3.0d
+LEO049	LEO053	focal	focal	3.0d
+LEO049	LEO056	focal	focal	3.0d
+LEO049	LEO058	focal	focal	3.0d
+LEO049	LEO060	focal	focal	2.0d
+LEO049	LEO062	focal	focal	3.0d
+LEO049	LEO066	focal	focal	2.0d
+LEO049	LEO067	focal	focal	2.0d
+LEO049	LEO072	focal	focal	3.0d
+LEO049	LEO081	focal	focal	3.0d
+LEO049	LEO082	focal	focal	3.0d
+LEO049	LEO085	focal	focal	2.0d
+LEO049	LEO087	focal	focal	2.0d
+LEO049	LEO088	focal	focal	3.0d
+LEO049	LEO090	focal	focal	3.0d
+LEO049	LEO093	focal	focal	3.0d
+LEO049	LEO094	focal	focal	3.0d
+LEO049	LEO095	focal	focal	3.0d
+LEO049	LEO097	focal	focal	2.0d
+LEO049	LEO098	focal	focal	2.0d
+LEO049	LEO100	focal	focal	3.0d
+LEO049	LEO102	focal	focal	3.0d
+LEO049	LEO103	focal	focal	3.0d
+LEO049	LEO109	focal	focal	3.0d
+LEO049	LEO117	focal	focal	3.0d
+LEO049	LEO121	focal	focal	2.0d
+LEO049	LEO128	focal	focal	3.0d
+LEO049	LEO133	focal	focal	3.0d
+LEO049	LEO137	focal	focal	2.0d
+LEO049	LEO138	focal	focal	3.0d
+LEO049	LEO139	focal	focal	3.0d
+LEO049	LEO141	focal	focal	1.0d
+LEO049	LEO144	focal	focal	1.0d brothers
+LEO049	LEO148	focal	focal	3.0d
+LEO049	LEO153	focal	focal	3.0d
+LEO050	LEO053	focal	focal	3.0d
+LEO050	LEO056	focal	focal	3.0d
+LEO050	LEO058	focal	focal	3.0d
+LEO050	LEO060	focal	focal	3.0d
+LEO050	LEO062	focal	focal	3.0d
+LEO050	LEO066	focal	focal	3.0d
+LEO050	LEO067	focal	focal	3.0d
+LEO050	LEO068	focal	focal	3.0d
+LEO050	LEO072	focal	focal	3.0d
+LEO050	LEO081	focal	focal	3.0d
+LEO050	LEO085	focal	focal	3.0d
+LEO050	LEO087	focal	focal	3.0d
+LEO050	LEO088	focal	focal	3.0d
+LEO050	LEO093	focal	focal	3.0d
+LEO050	LEO094	focal	focal	3.0d
+LEO050	LEO095	focal	focal	3.0d
+LEO050	LEO097	focal	focal	2.0d
+LEO050	LEO098	focal	focal	3.0d
+LEO050	LEO100	focal	focal	3.0d
+LEO050	LEO108	focal	focal	3.0d
+LEO050	LEO109	focal	focal	3.0d
+LEO050	LEO121	focal	focal	1.0d father-son(orderUnknown)
+LEO050	LEO128	focal	focal	3.0d
+LEO050	LEO133	focal	focal	3.0d
+LEO050	LEO137	focal	focal	3.0d
+LEO050	LEO138	focal	focal	3.0d
+LEO050	LEO139	focal	focal	3.0d
+LEO050	LEO141	focal	focal	2.0d
+LEO050	LEO144	focal	focal	2.0d
+LEO051	LEO052	focal	focal	3.0d
+LEO051	LEO053	focal	focal	3.0d
+LEO051	LEO055	focal	focal	3.0d
+LEO051	LEO056	focal	focal	3.0d
+LEO051	LEO058	focal	focal	3.0d
+LEO051	LEO062	focal	focal	3.0d
+LEO051	LEO066	focal	focal	3.0d
+LEO051	LEO067	focal	focal	3.0d
+LEO051	LEO068	focal	focal	3.0d
+LEO051	LEO069	focal	focal	3.0d
+LEO051	LEO072	focal	focal	3.0d
+LEO051	LEO074	focal	focal	3.0d
+LEO051	LEO075	focal	focal	3.0d
+LEO051	LEO081	focal	focal	3.0d
+LEO051	LEO082	focal	focal	3.0d
+LEO051	LEO087	focal	focal	3.0d
+LEO051	LEO088	focal	focal	3.0d
+LEO051	LEO089	focal	focal	3.0d
+LEO051	LEO090	focal	focal	3.0d
+LEO051	LEO093	focal	focal	3.0d
+LEO051	LEO095	focal	focal	3.0d
+LEO051	LEO096	focal	focal	3.0d
+LEO051	LEO097	focal	focal	3.0d
+LEO051	LEO098	focal	focal	3.0d
+LEO051	LEO099	focal	focal	3.0d
+LEO051	LEO100	focal	focal	3.0d
+LEO051	LEO102	focal	focal	3.0d
+LEO051	LEO103	focal	focal	3.0d
+LEO051	LEO108	focal	focal	3.0d
+LEO051	LEO109	focal	focal	3.0d
+LEO051	LEO112	focal	focal	3.0d
+LEO051	LEO113	focal	focal	3.0d
+LEO051	LEO117	focal	focal	3.0d
+LEO051	LEO121	focal	focal	3.0d
+LEO051	LEO128	focal	focal	3.0d
+LEO051	LEO131	focal	focal	3.0d
+LEO051	LEO133	focal	focal	3.0d
+LEO051	LEO137	focal	focal	3.0d
+LEO051	LEO139	focal	focal	3.0d
+LEO051	LEO142	focal	focal	3.0d
+LEO051	LEO153	focal	focal	3.0d
+LEO052	LEO053	focal	focal	3.0d
+LEO052	LEO055	focal	focal	3.0d
+LEO052	LEO056	focal	focal	3.0d
+LEO052	LEO062	focal	focal	3.0d
+LEO052	LEO071	focal	focal	1.0d siblings
+LEO052	LEO072	focal	focal	2.0d
+LEO052	LEO074	focal	focal	3.0d
+LEO052	LEO075	focal	focal	3.0d
+LEO052	LEO094	focal	focal	3.0d
+LEO052	LEO095	focal	focal	3.0d
+LEO052	LEO096	focal	focal	3.0d
+LEO052	LEO100	focal	focal	3.0d
+LEO052	LEO102	focal	focal	3.0d
+LEO052	LEO111	focal	focal	3.0d
+LEO052	LEO113	focal	focal	1.0d mother-daughter(orderUnknown)
+LEO052	LEO114	focal	focal	3.0d
+LEO052	LEO128	focal	focal	3.0d
+LEO052	LEO133	focal	focal	2.0d
+LEO052	LEO137	focal	focal	3.0d
+LEO052	LEO139	focal	focal	3.0d
+LEO052	LEO144	focal	focal	3.0d
+LEO053	LEO056	focal	focal	2.0d
+LEO053	LEO062	focal	focal	2.0d
+LEO053	LEO067	focal	focal	3.0d
+LEO053	LEO071	focal	focal	3.0d
+LEO053	LEO072	focal	focal	1.0d father-son(orderUnknown)
+LEO053	LEO074	focal	focal	3.0d
+LEO053	LEO075	focal	focal	3.0d
+LEO053	LEO080	focal	focal	3.0d
+LEO053	LEO081	focal	focal	3.0d
+LEO053	LEO085	focal	focal	3.0d
+LEO053	LEO089	focal	focal	3.0d
+LEO053	LEO092	focal	focal	3.0d
+LEO053	LEO093	focal	focal	3.0d
+LEO053	LEO094	focal	focal	2.0d
+LEO053	LEO095	focal	focal	3.0d
+LEO053	LEO096	focal	focal	3.0d
+LEO053	LEO099	focal	focal	3.0d
+LEO053	LEO100	focal	focal	3.0d
+LEO053	LEO102	focal	focal	3.0d
+LEO053	LEO109	focal	focal	3.0d
+LEO053	LEO117	focal	focal	3.0d
+LEO053	LEO128	focal	focal	2.0d
+LEO053	LEO133	focal	focal	3.0d
+LEO053	LEO137	focal	focal	3.0d
+LEO053	LEO139	focal	focal	3.0d
+LEO053	LEO141	focal	focal	3.0d
+LEO053	LEO144	focal	focal	3.0d
+LEO053	LEO153	focal	focal	3.0d
+LEO055	LEO056	focal	focal	1.0d siblings
+LEO055	LEO071	focal	focal	2.0d
+LEO055	LEO074	focal	focal	2.0d
+LEO055	LEO075	focal	focal	2.0d
+LEO055	LEO080	focal	focal	2.0d
+LEO055	LEO095	focal	focal	3.0d
+LEO055	LEO096	focal	focal	1.0d mother-son
+LEO055	LEO100	focal	focal	1.0d mother-son
+LEO055	LEO102	focal	focal	2.0d
+LEO055	LEO108	focal	focal	3.0d
+LEO055	LEO109	focal	focal	3.0d
+LEO055	LEO114	focal	focal	2.0d
+LEO055	LEO117	focal	focal	3.0d
+LEO055	LEO137	focal	focal	3.0d
+LEO056	LEO058	focal	focal	3.0d
+LEO056	LEO060	focal	focal	3.0d
+LEO056	LEO062	focal	focal	3.0d
+LEO056	LEO066	focal	focal	3.0d
+LEO056	LEO067	focal	focal	3.0d
+LEO056	LEO068	focal	focal	3.0d
+LEO056	LEO071	focal	focal	3.0d
+LEO056	LEO072	focal	focal	3.0d
+LEO056	LEO073	focal	focal	3.0d
+LEO056	LEO074	focal	focal	3.0d
+LEO056	LEO075	focal	focal	3.0d
+LEO056	LEO080	focal	focal	3.0d
+LEO056	LEO081	focal	focal	3.0d
+LEO056	LEO082	focal	focal	3.0d
+LEO056	LEO083	focal	focal	3.0d
+LEO056	LEO085	focal	focal	3.0d
+LEO056	LEO087	focal	focal	3.0d
+LEO056	LEO088	focal	focal	3.0d
+LEO056	LEO089	focal	focal	2.0d
+LEO056	LEO090	focal	focal	2.0d
+LEO056	LEO092	focal	focal	3.0d
+LEO056	LEO093	focal	focal	3.0d
+LEO056	LEO094	focal	focal	3.0d
+LEO056	LEO095	focal	focal	1.0d father-son(orderUnknown)
+LEO056	LEO096	focal	focal	1.0d father-son(orderUnknown)
+LEO056	LEO097	focal	focal	3.0d
+LEO056	LEO098	focal	focal	3.0d
+LEO056	LEO099	focal	focal	3.0d
+LEO056	LEO100	focal	focal	1.0d father-son(orderUnknown)
+LEO056	LEO102	focal	focal	2.0d
+LEO056	LEO103	focal	focal	3.0d
+LEO056	LEO104	focal	focal	2.0d
+LEO056	LEO106	focal	focal	2.0d
+LEO056	LEO108	focal	focal	3.0d
+LEO056	LEO109	focal	focal	3.0d
+LEO056	LEO112	focal	focal	3.0d
+LEO056	LEO114	focal	focal	3.0d
+LEO056	LEO117	focal	focal	3.0d
+LEO056	LEO121	focal	focal	3.0d
+LEO056	LEO124	focal	focal	3.0d
+LEO056	LEO128	focal	focal	3.0d
+LEO056	LEO131	focal	focal	3.0d
+LEO056	LEO133	focal	focal	3.0d
+LEO056	LEO137	focal	focal	3.0d
+LEO056	LEO138	focal	focal	1.0d brothers
+LEO056	LEO139	focal	focal	2.0d
+LEO056	LEO141	focal	focal	3.0d
+LEO056	LEO142	focal	focal	3.0d
+LEO056	LEO144	focal	focal	3.0d
+LEO056	LEO153	focal	focal	3.0d
+LEO058	LEO066	focal	focal	3.0d
+LEO058	LEO067	focal	focal	3.0d
+LEO058	LEO081	focal	focal	3.0d
+LEO058	LEO085	focal	focal	2.0d
+LEO058	LEO087	focal	focal	2.0d
+LEO058	LEO088	focal	focal	3.0d
+LEO058	LEO095	focal	focal	3.0d
+LEO058	LEO097	focal	focal	1.0d father-son(orderUnknown)
+LEO058	LEO098	focal	focal	1.0d brothers
+LEO058	LEO109	focal	focal	3.0d
+LEO058	LEO128	focal	focal	3.0d
+LEO058	LEO137	focal	focal	3.0d
+LEO058	LEO141	focal	focal	3.0d
+LEO058	LEO144	focal	focal	3.0d
+LEO059	LEO060	focal	focal	1.0d mother-daughter(orderUnknown)
+LEO059	LEO066	focal	focal	1.0d mother-son
+LEO060	LEO066	focal	focal	1.0d siblings
+LEO060	LEO067	focal	focal	3.0d
+LEO060	LEO097	focal	focal	3.0d
+LEO060	LEO098	focal	focal	3.0d
+LEO060	LEO107	focal	focal	2.0d
+LEO060	LEO109	focal	focal	3.0d
+LEO060	LEO137	focal	focal	3.0d
+LEO060	LEO141	focal	focal	3.0d
+LEO060	LEO144	focal	focal	3.0d
+LEO062	LEO066	focal	focal	3.0d
+LEO062	LEO067	focal	focal	3.0d
+LEO062	LEO069	focal	focal	2.0d
+LEO062	LEO071	focal	focal	3.0d
+LEO062	LEO072	focal	focal	2.0d
+LEO062	LEO074	focal	focal	3.0d
+LEO062	LEO075	focal	focal	3.0d
+LEO062	LEO080	focal	focal	3.0d
+LEO062	LEO082	focal	focal	3.0d
+LEO062	LEO085	focal	focal	3.0d
+LEO062	LEO087	focal	focal	3.0d
+LEO062	LEO094	focal	focal	2.0d
+LEO062	LEO095	focal	focal	3.0d
+LEO062	LEO096	focal	focal	3.0d
+LEO062	LEO097	focal	focal	3.0d
+LEO062	LEO098	focal	focal	3.0d
+LEO062	LEO099	focal	focal	3.0d
+LEO062	LEO100	focal	focal	3.0d
+LEO062	LEO108	focal	focal	3.0d
+LEO062	LEO109	focal	focal	3.0d
+LEO062	LEO112	focal	focal	3.0d
+LEO062	LEO117	focal	focal	2.0d
+LEO062	LEO121	focal	focal	3.0d
+LEO062	LEO128	focal	focal	1.0d brothers
+LEO062	LEO133	focal	focal	2.0d
+LEO062	LEO137	focal	focal	3.0d
+LEO062	LEO138	focal	focal	3.0d
+LEO062	LEO139	focal	focal	3.0d
+LEO062	LEO141	focal	focal	3.0d
+LEO062	LEO144	focal	focal	3.0d
+LEO062	LEO152	focal	focal	2.0d
+LEO062	LEO153	focal	focal	3.0d
+LEO066	LEO067	focal	focal	3.0d
+LEO066	LEO085	focal	focal	3.0d
+LEO066	LEO087	focal	focal	3.0d
+LEO066	LEO095	focal	focal	3.0d
+LEO066	LEO097	focal	focal	3.0d
+LEO066	LEO098	focal	focal	3.0d
+LEO066	LEO100	focal	focal	3.0d
+LEO066	LEO102	focal	focal	3.0d
+LEO066	LEO107	focal	focal	2.0d
+LEO066	LEO109	focal	focal	3.0d
+LEO066	LEO117	focal	focal	3.0d
+LEO066	LEO121	focal	focal	3.0d
+LEO066	LEO128	focal	focal	3.0d
+LEO066	LEO137	focal	focal	3.0d
+LEO066	LEO141	focal	focal	3.0d
+LEO066	LEO144	focal	focal	3.0d
+LEO067	LEO072	focal	focal	3.0d
+LEO067	LEO081	focal	focal	2.0d
+LEO067	LEO085	focal	focal	2.0d
+LEO067	LEO087	focal	focal	3.0d
+LEO067	LEO088	focal	focal	3.0d
+LEO067	LEO093	focal	focal	1.0d father-son(orderUnknown)
+LEO067	LEO094	focal	focal	3.0d
+LEO067	LEO095	focal	focal	3.0d
+LEO067	LEO097	focal	focal	2.0d
+LEO067	LEO098	focal	focal	3.0d
+LEO067	LEO100	focal	focal	3.0d
+LEO067	LEO109	focal	focal	3.0d
+LEO067	LEO117	focal	focal	3.0d
+LEO067	LEO128	focal	focal	3.0d
+LEO067	LEO133	focal	focal	3.0d
+LEO067	LEO137	focal	focal	3.0d
+LEO067	LEO138	focal	focal	3.0d
+LEO067	LEO139	focal	focal	3.0d
+LEO067	LEO141	focal	focal	1.5d
+LEO067	LEO144	focal	focal	2.0d
+LEO067	LEO148	focal	focal	2.0d
+LEO068	LEO072	focal	focal	3.0d
+LEO068	LEO073	focal	focal	3.0d
+LEO068	LEO081	focal	focal	3.0d
+LEO068	LEO083	focal	focal	2.0d
+LEO068	LEO085	focal	focal	3.0d
+LEO068	LEO087	focal	focal	3.0d
+LEO068	LEO092	focal	focal	2.0d
+LEO068	LEO093	focal	focal	3.0d
+LEO068	LEO094	focal	focal	3.0d
+LEO068	LEO095	focal	focal	3.0d
+LEO068	LEO096	focal	focal	3.0d
+LEO068	LEO100	focal	focal	3.0d
+LEO068	LEO102	focal	focal	3.0d
+LEO068	LEO103	focal	focal	3.0d
+LEO068	LEO105	focal	focal	2.0d
+LEO068	LEO108	focal	focal	1.0d father-son(orderUnknown)
+LEO068	LEO109	focal	focal	3.0d
+LEO068	LEO112	focal	focal	2.0d
+LEO068	LEO121	focal	focal	3.0d
+LEO068	LEO128	focal	focal	3.0d
+LEO068	LEO133	focal	focal	3.0d
+LEO068	LEO137	focal	focal	3.0d
+LEO068	LEO138	focal	focal	3.0d
+LEO068	LEO139	focal	focal	3.0d
+LEO068	LEO141	focal	focal	3.0d
+LEO068	LEO144	focal	focal	3.0d
+LEO069	LEO070	focal	focal	2.0d
+LEO069	LEO109	focal	focal	3.0d
+LEO069	LEO117	focal	focal	3.0d
+LEO069	LEO118	focal	focal	3.0d
+LEO069	LEO128	focal	focal	3.0d
+LEO069	LEO137	focal	focal	3.0d
+LEO070	LEO118	focal	focal	1.0d sisters
+LEO071	LEO072	focal	focal	3.0d
+LEO071	LEO074	focal	focal	3.0d
+LEO071	LEO075	focal	focal	3.0d
+LEO071	LEO080	focal	focal	3.0d
+LEO071	LEO094	focal	focal	3.0d
+LEO071	LEO095	focal	focal	3.0d
+LEO071	LEO096	focal	focal	3.0d
+LEO071	LEO100	focal	focal	3.0d
+LEO071	LEO102	focal	focal	3.0d
+LEO071	LEO109	focal	focal	3.0d
+LEO071	LEO113	focal	focal	1.0d son-mother
+LEO071	LEO114	focal	focal	3.0d
+LEO071	LEO128	focal	focal	3.0d
+LEO071	LEO133	focal	focal	3.0d
+LEO071	LEO137	focal	focal	3.0d
+LEO072	LEO073	focal	focal	3.0d
+LEO072	LEO074	focal	focal	3.0d
+LEO072	LEO075	focal	focal	3.0d
+LEO072	LEO080	focal	focal	3.0d
+LEO072	LEO081	focal	focal	3.0d
+LEO072	LEO085	focal	focal	3.0d
+LEO072	LEO087	focal	focal	3.0d
+LEO072	LEO092	focal	focal	3.0d
+LEO072	LEO093	focal	focal	3.0d
+LEO072	LEO094	focal	focal	1.0d brothers
+LEO072	LEO095	focal	focal	3.0d
+LEO072	LEO096	focal	focal	3.0d
+LEO072	LEO099	focal	focal	3.0d
+LEO072	LEO100	focal	focal	3.0d
+LEO072	LEO111	focal	focal	3.0d
+LEO072	LEO128	focal	focal	2.0d
+LEO072	LEO133	focal	focal	2.0d
+LEO072	LEO137	focal	focal	3.0d
+LEO072	LEO138	focal	focal	3.0d
+LEO072	LEO139	focal	focal	3.0d
+LEO072	LEO141	focal	focal	3.0d
+LEO072	LEO144	focal	focal	3.0d
+LEO073	LEO083	focal	focal	3.0d
+LEO073	LEO092	focal	focal	3.0d
+LEO073	LEO100	focal	focal	3.0d
+LEO073	LEO108	focal	focal	3.0d
+LEO074	LEO075	focal	focal	1.0d brothers
+LEO074	LEO080	focal	focal	1.0d siblings
+LEO074	LEO082	focal	focal	3.0d
+LEO074	LEO094	focal	focal	3.0d
+LEO074	LEO095	focal	focal	3.0d
+LEO074	LEO096	focal	focal	3.0d
+LEO074	LEO099	focal	focal	3.0d
+LEO074	LEO100	focal	focal	3.0d
+LEO074	LEO102	focal	focal	3.0d
+LEO074	LEO109	focal	focal	3.0d
+LEO074	LEO114	focal	focal	1.0d brothers
+LEO074	LEO117	focal	focal	3.0d
+LEO074	LEO128	focal	focal	3.0d
+LEO074	LEO133	focal	focal	2.0d
+LEO074	LEO137	focal	focal	3.0d
+LEO075	LEO080	focal	focal	1.0d siblings
+LEO075	LEO095	focal	focal	3.0d
+LEO075	LEO096	focal	focal	3.0d
+LEO075	LEO099	focal	focal	3.0d
+LEO075	LEO100	focal	focal	3.0d
+LEO075	LEO102	focal	focal	3.0d
+LEO075	LEO109	focal	focal	3.0d
+LEO075	LEO114	focal	focal	1.0d brothers
+LEO075	LEO128	focal	focal	3.0d
+LEO075	LEO133	focal	focal	2.0d
+LEO075	LEO137	focal	focal	3.0d
+LEO079	LEO111	focal	focal	2.0d
+LEO080	LEO095	focal	focal	3.0d
+LEO080	LEO096	focal	focal	3.0d
+LEO080	LEO099	focal	focal	2.0d
+LEO080	LEO100	focal	focal	3.0d
+LEO080	LEO102	focal	focal	3.0d
+LEO080	LEO114	focal	focal	1.0d siblings
+LEO080	LEO117	focal	focal	3.0d
+LEO080	LEO128	focal	focal	3.0d
+LEO080	LEO133	focal	focal	2.0d
+LEO081	LEO082	focal	focal	2.0d
+LEO081	LEO085	focal	focal	3.0d
+LEO081	LEO087	focal	focal	3.0d
+LEO081	LEO090	focal	focal	3.0d
+LEO081	LEO093	focal	focal	3.0d
+LEO081	LEO095	focal	focal	3.0d
+LEO081	LEO096	focal	focal	3.0d
+LEO081	LEO097	focal	focal	3.0d
+LEO081	LEO100	focal	focal	3.0d
+LEO081	LEO102	focal	focal	3.0d
+LEO081	LEO108	focal	focal	3.0d
+LEO081	LEO109	focal	focal	3.0d
+LEO081	LEO112	focal	focal	3.0d
+LEO081	LEO117	focal	focal	3.0d
+LEO081	LEO128	focal	focal	3.0d
+LEO081	LEO133	focal	focal	3.0d
+LEO081	LEO137	focal	focal	3.0d
+LEO081	LEO139	focal	focal	3.0d
+LEO081	LEO141	focal	focal	2.0d
+LEO081	LEO144	focal	focal	2.0d
+LEO081	LEO148	focal	focal	2.0d
+LEO081	LEO153	focal	focal	2.0d
+LEO082	LEO089	focal	focal	3.0d
+LEO082	LEO090	focal	focal	3.0d
+LEO082	LEO095	focal	focal	3.0d
+LEO082	LEO100	focal	focal	3.0d
+LEO082	LEO102	focal	focal	3.0d
+LEO082	LEO108	focal	focal	3.0d
+LEO082	LEO109	focal	focal	3.0d
+LEO082	LEO112	focal	focal	1.0d mother-daughter(orderUnknown)
+LEO082	LEO117	focal	focal	3.0d
+LEO082	LEO121	focal	focal	3.0d
+LEO082	LEO128	focal	focal	3.0d
+LEO082	LEO133	focal	focal	3.0d
+LEO082	LEO137	focal	focal	3.0d
+LEO082	LEO139	focal	focal	3.0d
+LEO082	LEO142	focal	focal	3.0d
+LEO082	LEO153	focal	focal	2.0d
+LEO083	LEO092	focal	focal	1.0d brothers
+LEO083	LEO095	focal	focal	3.0d
+LEO083	LEO100	focal	focal	3.0d
+LEO083	LEO108	focal	focal	2.0d
+LEO083	LEO112	focal	focal	3.0d
+LEO083	LEO138	focal	focal	3.0d
+LEO083	LEO144	focal	focal	3.0d
+LEO085	LEO087	focal	focal	1.0d brothers
+LEO085	LEO088	focal	focal	2.0d
+LEO085	LEO093	focal	focal	3.0d
+LEO085	LEO094	focal	focal	3.0d
+LEO085	LEO095	focal	focal	3.0d
+LEO085	LEO097	focal	focal	1.0d brothers
+LEO085	LEO098	focal	focal	2.0d
+LEO085	LEO100	focal	focal	3.0d
+LEO085	LEO108	focal	focal	3.0d
+LEO085	LEO109	focal	focal	3.0d
+LEO085	LEO117	focal	focal	3.0d
+LEO085	LEO121	focal	focal	3.0d
+LEO085	LEO128	focal	focal	3.0d
+LEO085	LEO137	focal	focal	3.0d
+LEO085	LEO139	focal	focal	3.0d
+LEO085	LEO141	focal	focal	2.0d
+LEO085	LEO144	focal	focal	2.0d
+LEO085	LEO148	focal	focal	3.0d
+LEO086	LEO104	focal	focal	3.0d
+LEO086	LEO106	focal	focal	1.0d daughter-father
+LEO087	LEO088	focal	focal	1.0d father-son(orderUnknown)
+LEO087	LEO093	focal	focal	3.0d
+LEO087	LEO094	focal	focal	3.0d
+LEO087	LEO095	focal	focal	3.0d
+LEO087	LEO096	focal	focal	3.0d
+LEO087	LEO097	focal	focal	1.0d brothers
+LEO087	LEO098	focal	focal	2.0d
+LEO087	LEO100	focal	focal	3.0d
+LEO087	LEO108	focal	focal	3.0d
+LEO087	LEO109	focal	focal	3.0d
+LEO087	LEO117	focal	focal	3.0d
+LEO087	LEO128	focal	focal	3.0d
+LEO087	LEO137	focal	focal	3.0d
+LEO087	LEO138	focal	focal	3.0d
+LEO087	LEO139	focal	focal	3.0d
+LEO087	LEO141	focal	focal	2.0d
+LEO087	LEO144	focal	focal	2.0d
+LEO087	LEO148	focal	focal	3.0d
+LEO088	LEO095	focal	focal	3.0d
+LEO088	LEO097	focal	focal	2.0d
+LEO088	LEO098	focal	focal	3.0d
+LEO088	LEO100	focal	focal	3.0d
+LEO088	LEO108	focal	focal	3.0d
+LEO088	LEO109	focal	focal	3.0d
+LEO088	LEO128	focal	focal	3.0d
+LEO088	LEO137	focal	focal	3.0d
+LEO088	LEO139	focal	focal	3.0d
+LEO088	LEO141	focal	focal	3.0d
+LEO088	LEO144	focal	focal	2.0d
+LEO089	LEO090	focal	focal	1.0d siblings
+LEO089	LEO095	focal	focal	1.0d father-son(orderUnknown)
+LEO089	LEO096	focal	focal	3.0d
+LEO089	LEO100	focal	focal	2.0d
+LEO089	LEO102	focal	focal	3.0d
+LEO089	LEO117	focal	focal	3.0d
+LEO089	LEO128	focal	focal	3.0d
+LEO089	LEO133	focal	focal	3.0d
+LEO089	LEO138	focal	focal	3.0d
+LEO089	LEO139	focal	focal	3.0d
+LEO089	LEO141	focal	focal	3.0d
+LEO089	LEO144	focal	focal	3.0d
+LEO089	LEO153	focal	focal	3.0d
+LEO090	LEO095	focal	focal	1.0d daughter-father
+LEO090	LEO096	focal	focal	3.0d
+LEO090	LEO100	focal	focal	2.0d
+LEO090	LEO102	focal	focal	3.0d
+LEO090	LEO109	focal	focal	3.0d
+LEO090	LEO117	focal	focal	3.0d
+LEO090	LEO128	focal	focal	3.0d
+LEO090	LEO133	focal	focal	3.0d
+LEO090	LEO137	focal	focal	3.0d
+LEO090	LEO138	focal	focal	3.0d
+LEO090	LEO139	focal	focal	3.0d
+LEO090	LEO141	focal	focal	3.0d
+LEO090	LEO144	focal	focal	3.0d
+LEO090	LEO153	focal	focal	3.0d
+LEO092	LEO102	focal	focal	3.0d
+LEO092	LEO108	focal	focal	3.0d
+LEO092	LEO112	focal	focal	3.0d
+LEO092	LEO137	focal	focal	3.0d
+LEO092	LEO138	focal	focal	3.0d
+LEO093	LEO094	focal	focal	3.0d
+LEO093	LEO097	focal	focal	3.0d
+LEO093	LEO098	focal	focal	3.0d
+LEO093	LEO100	focal	focal	3.0d
+LEO093	LEO108	focal	focal	3.0d
+LEO093	LEO109	focal	focal	3.0d
+LEO093	LEO128	focal	focal	3.0d
+LEO093	LEO133	focal	focal	3.0d
+LEO093	LEO137	focal	focal	3.0d
+LEO093	LEO141	focal	focal	2.0d
+LEO093	LEO144	focal	focal	3.0d
+LEO093	LEO148	focal	focal	3.0d
+LEO094	LEO095	focal	focal	3.0d
+LEO094	LEO096	focal	focal	3.0d
+LEO094	LEO097	focal	focal	3.0d
+LEO094	LEO099	focal	focal	3.0d
+LEO094	LEO100	focal	focal	3.0d
+LEO094	LEO109	focal	focal	3.0d
+LEO094	LEO111	focal	focal	2.0d
+LEO094	LEO128	focal	focal	2.0d
+LEO094	LEO133	focal	focal	2.0d
+LEO094	LEO137	focal	focal	3.0d
+LEO094	LEO138	focal	focal	3.0d
+LEO094	LEO139	focal	focal	3.0d
+LEO094	LEO141	focal	focal	2.0d
+LEO094	LEO144	focal	focal	3.0d
+LEO094	LEO152	focal	focal	3.0d
+LEO095	LEO096	focal	focal	2.0d
+LEO095	LEO097	focal	focal	3.0d
+LEO095	LEO099	focal	focal	3.0d
+LEO095	LEO100	focal	focal	2.0d
+LEO095	LEO102	focal	focal	2.0d
+LEO095	LEO103	focal	focal	3.0d
+LEO095	LEO104	focal	focal	3.0d
+LEO095	LEO106	focal	focal	3.0d
+LEO095	LEO108	focal	focal	3.0d
+LEO095	LEO109	focal	focal	3.0d
+LEO095	LEO111	focal	focal	3.0d
+LEO095	LEO112	focal	focal	3.0d
+LEO095	LEO117	focal	focal	3.0d
+LEO095	LEO121	focal	focal	3.0d
+LEO095	LEO124	focal	focal	3.0d
+LEO095	LEO128	focal	focal	3.0d
+LEO095	LEO133	focal	focal	3.0d
+LEO095	LEO137	focal	focal	3.0d
+LEO095	LEO138	focal	focal	2.0d
+LEO095	LEO139	focal	focal	2.0d
+LEO095	LEO141	focal	focal	3.0d
+LEO095	LEO144	focal	focal	3.0d
+LEO095	LEO153	focal	focal	3.0d
+LEO096	LEO100	focal	focal	1.0d brothers
+LEO096	LEO102	focal	focal	2.0d
+LEO096	LEO104	focal	focal	3.0d
+LEO096	LEO106	focal	focal	3.0d
+LEO096	LEO108	focal	focal	3.0d
+LEO096	LEO109	focal	focal	3.0d
+LEO096	LEO114	focal	focal	3.0d
+LEO096	LEO117	focal	focal	3.0d
+LEO096	LEO128	focal	focal	3.0d
+LEO096	LEO137	focal	focal	3.0d
+LEO096	LEO138	focal	focal	2.0d
+LEO096	LEO139	focal	focal	2.0d
+LEO096	LEO141	focal	focal	3.0d
+LEO096	LEO144	focal	focal	3.0d
+LEO097	LEO098	focal	focal	1.0d father-son(orderUnknown)
+LEO097	LEO100	focal	focal	3.0d
+LEO097	LEO109	focal	focal	3.0d
+LEO097	LEO117	focal	focal	3.0d
+LEO097	LEO128	focal	focal	3.0d
+LEO097	LEO137	focal	focal	3.0d
+LEO097	LEO138	focal	focal	3.0d
+LEO097	LEO139	focal	focal	3.0d
+LEO097	LEO141	focal	focal	2.0d
+LEO097	LEO144	focal	focal	2.0d
+LEO097	LEO148	focal	focal	3.0d
+LEO098	LEO100	focal	focal	3.0d
+LEO098	LEO108	focal	focal	3.0d
+LEO098	LEO117	focal	focal	3.0d
+LEO098	LEO128	focal	focal	3.0d
+LEO098	LEO137	focal	focal	3.0d
+LEO098	LEO141	focal	focal	2.0d
+LEO098	LEO144	focal	focal	3.0d
+LEO099	LEO112	focal	focal	3.0d
+LEO099	LEO114	focal	focal	3.0d
+LEO099	LEO117	focal	focal	3.0d
+LEO099	LEO128	focal	focal	3.0d
+LEO099	LEO133	focal	focal	1.0d father-son(orderUnknown)
+LEO099	LEO137	focal	focal	3.0d
+LEO100	LEO102	focal	focal	1.0d father-son(orderUnknown)
+LEO100	LEO103	focal	focal	3.0d
+LEO100	LEO104	focal	focal	3.0d
+LEO100	LEO108	focal	focal	3.0d
+LEO100	LEO109	focal	focal	3.0d
+LEO100	LEO112	focal	focal	3.0d
+LEO100	LEO114	focal	focal	3.0d
+LEO100	LEO115	focal	focal	3.0d
+LEO100	LEO117	focal	focal	3.0d
+LEO100	LEO121	focal	focal	3.0d
+LEO100	LEO128	focal	focal	3.0d
+LEO100	LEO133	focal	focal	3.0d
+LEO100	LEO137	focal	focal	3.0d
+LEO100	LEO138	focal	focal	2.0d
+LEO100	LEO139	focal	focal	2.0d
+LEO100	LEO141	focal	focal	3.0d
+LEO100	LEO144	focal	focal	3.0d
+LEO100	LEO153	focal	focal	3.0d
+LEO102	LEO108	focal	focal	3.0d
+LEO102	LEO109	focal	focal	3.0d
+LEO102	LEO114	focal	focal	3.0d
+LEO102	LEO117	focal	focal	3.0d
+LEO102	LEO128	focal	focal	3.0d
+LEO102	LEO133	focal	focal	3.0d
+LEO102	LEO137	focal	focal	3.0d
+LEO102	LEO138	focal	focal	3.0d
+LEO102	LEO139	focal	focal	3.0d
+LEO102	LEO141	focal	focal	3.0d
+LEO102	LEO144	focal	focal	3.0d
+LEO103	LEO108	focal	focal	3.0d
+LEO103	LEO109	focal	focal	3.0d
+LEO103	LEO117	focal	focal	3.0d
+LEO103	LEO128	focal	focal	3.0d
+LEO103	LEO139	focal	focal	3.0d
+LEO103	LEO144	focal	focal	3.0d
+LEO104	LEO106	focal	focal	3.0d
+LEO104	LEO138	focal	focal	2.0d
+LEO105	LEO108	focal	focal	2.0d
+LEO105	LEO112	focal	focal	2.0d
+LEO105	LEO124	focal	focal	3.0d
+LEO105	LEO127	focal	focal	2.0d
+LEO106	LEO124	focal	focal	3.0d
+LEO106	LEO138	focal	focal	3.0d
+LEO106	LEO139	focal	focal	2.0d
+LEO108	LEO109	focal	focal	3.0d
+LEO108	LEO112	focal	focal	2.0d
+LEO108	LEO117	focal	focal	3.0d
+LEO108	LEO121	focal	focal	3.0d
+LEO108	LEO128	focal	focal	3.0d
+LEO108	LEO133	focal	focal	3.0d
+LEO108	LEO137	focal	focal	3.0d
+LEO108	LEO139	focal	focal	3.0d
+LEO108	LEO141	focal	focal	3.0d
+LEO108	LEO144	focal	focal	3.0d
+LEO108	LEO153	focal	focal	3.0d
+LEO109	LEO112	focal	focal	3.0d
+LEO109	LEO117	focal	focal	3.0d
+LEO109	LEO121	focal	focal	3.0d
+LEO109	LEO128	focal	focal	3.0d
+LEO109	LEO133	focal	focal	3.0d
+LEO109	LEO137	focal	focal	1.0d brothers
+LEO109	LEO139	focal	focal	3.0d
+LEO109	LEO141	focal	focal	3.0d
+LEO109	LEO142	focal	focal	3.0d
+LEO109	LEO144	focal	focal	2.0d
+LEO111	LEO128	focal	focal	3.0d
+LEO111	LEO133	focal	focal	3.0d
+LEO112	LEO117	focal	focal	3.0d
+LEO112	LEO128	focal	focal	3.0d
+LEO112	LEO133	focal	focal	3.0d
+LEO112	LEO137	focal	focal	3.0d
+LEO112	LEO139	focal	focal	3.0d
+LEO112	LEO144	focal	focal	3.0d
+LEO112	LEO153	focal	focal	2.0d
+LEO114	LEO128	focal	focal	3.0d
+LEO114	LEO133	focal	focal	2.0d
+LEO115	LEO117	focal	focal	3.0d
+LEO115	LEO128	focal	focal	3.0d
+LEO115	LEO137	focal	focal	3.0d
+LEO117	LEO121	focal	focal	3.0d
+LEO117	LEO128	focal	focal	2.0d
+LEO117	LEO131	focal	focal	3.0d
+LEO117	LEO137	focal	focal	3.0d
+LEO117	LEO139	focal	focal	3.0d
+LEO117	LEO141	focal	focal	3.0d
+LEO117	LEO142	focal	focal	3.0d
+LEO117	LEO144	focal	focal	3.0d
+LEO117	LEO153	focal	focal	3.0d
+LEO121	LEO128	focal	focal	3.0d
+LEO121	LEO137	focal	focal	3.0d
+LEO121	LEO139	focal	focal	3.0d
+LEO121	LEO141	focal	focal	3.0d
+LEO121	LEO144	focal	focal	3.0d
+LEO121	LEO153	focal	focal	3.0d
+LEO124	LEO127	focal	focal	1.0d mother-daughter(orderUnknown)
+LEO124	LEO139	focal	focal	2.0d
+LEO127	MGS460	focal	focal	2.0d
+LEO128	LEO133	focal	focal	3.0d
+LEO128	LEO137	focal	focal	3.0d
+LEO128	LEO138	focal	focal	3.0d
+LEO128	LEO139	focal	focal	3.0d
+LEO128	LEO141	focal	focal	3.0d
+LEO128	LEO142	focal	focal	3.0d
+LEO128	LEO144	focal	focal	3.0d
+LEO128	LEO152	focal	focal	2.0d
+LEO128	LEO153	focal	focal	3.0d
+LEO133	LEO137	focal	focal	3.0d
+LEO133	LEO139	focal	focal	3.0d
+LEO133	LEO141	focal	focal	3.0d
+LEO133	LEO153	focal	focal	3.0d
+LEO137	LEO138	focal	focal	3.0d
+LEO137	LEO139	focal	focal	3.0d
+LEO137	LEO141	focal	focal	2.0d
+LEO137	LEO144	focal	focal	2.0d
+LEO137	LEO148	focal	focal	3.0d
+LEO137	LEO153	focal	focal	3.0d
+LEO138	LEO139	focal	focal	2.0d
+LEO138	LEO141	focal	focal	3.0d
+LEO138	LEO144	focal	focal	3.0d
+LEO139	LEO141	focal	focal	3.0d
+LEO139	LEO142	focal	focal	3.0d
+LEO139	LEO144	focal	focal	3.0d
+LEO139	LEO153	focal	focal	3.0d
+LEO141	LEO144	focal	focal	1.0d brothers
+LEO141	LEO148	focal	focal	2.0d
+LEO141	LEO153	focal	focal	3.0d
+LEO144	LEO148	focal	focal	3.0d
+LEO144	LEO153	focal	focal	3.0d
+MGS001	MGS003	focal	focal	2.0d
+MGS001	MGS013	focal	focal	2.0d
+MGS001	MGS014	focal	focal	2.0d
+MGS001	MGS426	focal	focal	1.0d mother-son
+MGS001	MGS432	focal	focal	3.0d
+MGS002	MGS022	focal	focal	3.0d
+MGS002	MGS052	focal	focal	3.0d
+MGS002	MGS171	focal	focal	3.0d
+MGS002	MGS173	focal	focal	3.0d
+MGS002	MGS306	focal	focal	3.0d
+MGS002	MGS328	focal	focal	3.0d
+MGS002	MGS417	focal	focal	3.0d
+MGS002	MGS482	focal	focal	3.0d
+MGS003	MGS005	focal	focal	2.0d
+MGS003	MGS008	focal	focal	3.0d
+MGS003	MGS009	focal	focal	3.0d
+MGS003	MGS013	focal	focal	3.0d
+MGS003	MGS014	focal	focal	3.0d
+MGS003	MGS055	focal	focal	3.0d
+MGS003	MGS172	focal	focal	3.0d
+MGS003	MGS333	focal	focal	3.0d
+MGS003	MGS426	focal	focal	2.0d
+MGS003	MGS483	focal	focal	1.0d
+MGS005	MGS009	focal	focal	3.0d
+MGS005	MGS218	focal	focal	3.0d
+MGS005	MGS333	focal	focal	3.0d
+MGS005	MGS426	focal	focal	3.0d
+MGS005	MGS483	focal	focal	2.0d
+MGS006	MGS094	focal	focal	1.0d brothers
+MGS006	MGS233	focal	focal	2.0d
+MGS007	MGS327	focal	focal	3.0d
+MGS008	MGS009	focal	focal	1.0d siblings
+MGS008	MGS013	focal	focal	3.0d
+MGS008	MGS014	focal	focal	3.0d
+MGS008	MGS055	focal	focal	1.0d sisters
+MGS008	MGS060	focal	focal	2.0d
+MGS008	MGS080	focal	focal	3.0d
+MGS008	MGS230	focal	focal	2.0d
+MGS008	MGS288	focal	focal	2.0d
+MGS008	MGS332	focal	focal	2.0d
+MGS008	MGS333	focal	focal	2.0d
+MGS008	MGS363	focal	focal	2.0d
+MGS008	MGS421	focal	focal	2.0d
+MGS008	MGS426	focal	focal	3.0d
+MGS008	MGS432	focal	focal	3.0d
+MGS009	MGS013	focal	focal	3.0d
+MGS009	MGS014	focal	focal	3.0d
+MGS009	MGS019	focal	focal	3.0d
+MGS009	MGS055	focal	focal	1.0d siblings
+MGS009	MGS060	focal	focal	2.0d
+MGS009	MGS080	focal	focal	3.0d
+MGS009	MGS186	focal	focal	3.0d
+MGS009	MGS207	focal	focal	2.0d
+MGS009	MGS230	focal	focal	2.0d
+MGS009	MGS288	focal	focal	1.0d father-son(orderUnknown)
+MGS009	MGS332	focal	focal	2.0d
+MGS009	MGS333	focal	focal	1.5d
+MGS009	MGS363	focal	focal	2.0d
+MGS009	MGS421	focal	focal	2.0d
+MGS009	MGS426	focal	focal	2.0d
+MGS010	MGS012	focal	focal	1.0d father-son(orderUnknown)
+MGS010	MGS030	focal	focal	2.0d
+MGS010	MGS165	focal	focal	1.0d father-daughter
+MGS010	MGS320	focal	focal	2.0d
+MGS010	MGS424	focal	focal	2.0d
+MGS012	MGS030	focal	focal	3.0d
+MGS012	MGS165	focal	focal	3.0d
+MGS012	MGS320	focal	focal	2.0d
+MGS012	MGS424	focal	focal	3.0d
+MGS013	MGS014	focal	focal	1.0d siblings
+MGS013	MGS055	focal	focal	2.0d
+MGS013	MGS060	focal	focal	3.0d
+MGS013	MGS135	focal	focal	3.0d
+MGS013	MGS363	focal	focal	3.0d
+MGS013	MGS421	focal	focal	3.0d
+MGS013	MGS426	focal	focal	1.0d father-son(orderUnknown)
+MGS014	MGS055	focal	focal	2.0d
+MGS014	MGS060	focal	focal	3.0d
+MGS014	MGS135	focal	focal	3.0d
+MGS014	MGS138	focal	focal	3.0d
+MGS014	MGS363	focal	focal	3.0d
+MGS014	MGS421	focal	focal	3.0d
+MGS014	MGS426	focal	focal	1.0d daughter-father
+MGS015	MGS016	focal	focal	3.0d
+MGS015	MGS022	focal	focal	2.0d
+MGS015	MGS036	focal	focal	3.0d
+MGS015	MGS040	focal	focal	3.0d
+MGS015	MGS171	focal	focal	3.0d
+MGS015	MGS189	focal	focal	3.0d
+MGS015	MGS190	focal	focal	3.0d
+MGS015	MGS192	focal	focal	3.0d
+MGS015	MGS306	focal	focal	3.0d
+MGS015	MGS314	focal	focal	3.0d
+MGS015	MGS328	focal	focal	3.0d
+MGS015	MGS335	focal	focal	3.0d
+MGS015	MGS417	focal	focal	3.0d
+MGS015	MGS446	focal	focal	3.0d
+MGS015	MGS482	focal	focal	3.0d
+MGS016	MGS018	focal	focal	2.0d
+MGS016	MGS040	focal	focal	1.0d mother-son
+MGS016	MGS142	focal	focal	3.0d
+MGS016	MGS149	focal	focal	3.0d
+MGS016	MGS187	focal	focal	3.0d
+MGS016	MGS189	focal	focal	3.0d
+MGS016	MGS190	focal	focal	3.0d
+MGS016	MGS192	focal	focal	3.0d
+MGS016	MGS197	focal	focal	3.0d
+MGS016	MGS314	focal	focal	1.0d daughter-father
+MGS016	MGS341	focal	focal	2.0d
+MGS016	MGS453	focal	focal	3.0d
+MGS016	MGS457	focal	focal	2.0d
+MGS017	MGS047	focal	focal	2.0d
+MGS017	MGS059	focal	focal	2.0d
+MGS017	MGS082	focal	focal	1.0d father-daughter
+MGS017	MGS172	focal	focal	3.0d
+MGS017	MGS218	focal	focal	3.0d
+MGS017	MGS242	focal	focal	3.0d
+MGS017	MGS243	focal	focal	3.0d
+MGS017	MGS244	focal	focal	3.0d
+MGS017	MGS245	focal	focal	2.0d
+MGS017	MGS247	focal	focal	2.0d
+MGS017	MGS249	focal	focal	3.0d
+MGS017	MGS306	focal	focal	3.0d
+MGS017	MGS315	focal	focal	2.0d
+MGS017	MGS316	focal	focal	2.0d
+MGS017	MGS328	focal	focal	3.0d
+MGS017	MGS355	focal	focal	2.0d
+MGS017	MGS365	focal	focal	1.0d son-mother
+MGS017	MGS385	focal	focal	1.0d father-son(orderUnknown)
+MGS017	MGS417	focal	focal	2.0d
+MGS017	MGS446	focal	focal	2.0d
+MGS017	MGS482	focal	focal	3.0d
+MGS018	MGS036	focal	focal	2.0d
+MGS018	MGS040	focal	focal	2.0d
+MGS018	MGS067	focal	focal	3.0d
+MGS018	MGS138	focal	focal	3.0d
+MGS018	MGS197	focal	focal	1.0d father-son(orderUnknown)
+MGS018	MGS314	focal	focal	2.0d
+MGS018	MGS341	focal	focal	1.0d
+MGS019	MGS055	focal	focal	3.0d
+MGS019	MGS069	focal	focal	2.0d
+MGS019	MGS071	focal	focal	3.0d
+MGS019	MGS126	focal	focal	3.0d
+MGS019	MGS132	focal	focal	3.0d
+MGS019	MGS134	focal	focal	3.0d
+MGS019	MGS155	focal	focal	3.0d
+MGS019	MGS158	focal	focal	3.0d
+MGS019	MGS186	focal	focal	2.0d
+MGS019	MGS207	focal	focal	3.0d
+MGS019	MGS288	focal	focal	2.0d
+MGS019	MGS332	focal	focal	3.0d
+MGS019	MGS333	focal	focal	3.0d
+MGS020	MGS029	focal	focal	3.0d
+MGS020	MGS030	focal	focal	3.0d
+MGS020	MGS034	focal	focal	1.0d father-son(orderUnknown)
+MGS020	MGS096	focal	focal	3.0d
+MGS020	MGS139	focal	focal	3.0d
+MGS020	MGS202	focal	focal	3.0d
+MGS020	MGS363	focal	focal	1.0d father-son(orderUnknown)
+MGS020	MGS420	focal	focal	3.0d
+MGS020	MGS421	focal	focal	1.0d father-son(orderUnknown)
+MGS020	MGS424	focal	focal	3.0d
+MGS022	MGS171	focal	focal	1.0d son-mother
+MGS022	MGS172	focal	focal	3.0d
+MGS022	MGS173	focal	focal	2.0d
+MGS022	MGS223	focal	focal	3.0d
+MGS022	MGS306	focal	focal	1.0d brothers
+MGS022	MGS328	focal	focal	1.0d brothers
+MGS022	MGS417	focal	focal	1.0d
+MGS022	MGS423	focal	focal	1.0d father-daughter
+MGS022	MGS446	focal	focal	2.0d
+MGS022	MGS482	focal	focal	2.0d
+MGS027	MGS107	focal	focal	3.0d
+MGS028	MGS029	focal	focal	1.0d brothers
+MGS028	MGS030	focal	focal	2.0d
+MGS028	MGS031	focal	focal	2.0d
+MGS028	MGS035	focal	focal	1.0d son-mother
+MGS028	MGS038	focal	focal	3.0d
+MGS028	MGS139	focal	focal	1.0d father-son(orderUnknown)
+MGS028	MGS140	focal	focal	3.0d
+MGS028	MGS143	focal	focal	3.0d
+MGS028	MGS174	focal	focal	3.0d
+MGS028	MGS175	focal	focal	1.0d brothers
+MGS028	MGS186	focal	focal	2.0d
+MGS028	MGS188	focal	focal	3.0d
+MGS028	MGS202	focal	focal	1.0d brothers
+MGS029	MGS030	focal	focal	1.0d father-son(orderUnknown)
+MGS029	MGS031	focal	focal	2.0d
+MGS029	MGS035	focal	focal	1.0d son-mother
+MGS029	MGS038	focal	focal	3.0d
+MGS029	MGS139	focal	focal	1.0d father-son(orderUnknown)
+MGS029	MGS140	focal	focal	3.0d
+MGS029	MGS143	focal	focal	3.0d
+MGS029	MGS174	focal	focal	3.0d
+MGS029	MGS175	focal	focal	1.0d brothers
+MGS029	MGS186	focal	focal	2.0d
+MGS029	MGS188	focal	focal	3.0d
+MGS029	MGS202	focal	focal	1.0d brothers
+MGS030	MGS031	focal	focal	3.0d
+MGS030	MGS035	focal	focal	2.0d
+MGS030	MGS105	focal	focal	3.0d
+MGS030	MGS139	focal	focal	2.0d
+MGS030	MGS165	focal	focal	1.0d son-mother
+MGS030	MGS175	focal	focal	2.0d
+MGS030	MGS186	focal	focal	2.0d
+MGS030	MGS202	focal	focal	2.0d
+MGS030	MGS320	focal	focal	3.0d
+MGS030	MGS370	focal	focal	3.0d
+MGS030	MGS424	focal	focal	3.0d
+MGS031	MGS035	focal	focal	2.0d
+MGS031	MGS139	focal	focal	2.0d
+MGS031	MGS175	focal	focal	2.0d
+MGS031	MGS186	focal	focal	3.0d
+MGS031	MGS202	focal	focal	2.0d
+MGS032	MGS091	focal	focal	3.0d
+MGS032	MGS335	focal	focal	2.0d
+MGS033	MGS174	focal	focal	3.0d
+MGS033	MGS203	focal	focal	1.0d son-mother
+MGS033	MGS284	focal	focal	3.0d
+MGS034	MGS363	focal	focal	2.0d
+MGS034	MGS421	focal	focal	2.0d
+MGS035	MGS140	focal	focal	2.0d
+MGS035	MGS143	focal	focal	3.0d
+MGS035	MGS174	focal	focal	3.0d
+MGS035	MGS175	focal	focal	1.0d daughter-father
+MGS035	MGS186	focal	focal	2.0d
+MGS035	MGS202	focal	focal	1.0d daughter-father
+MGS036	MGS037	focal	focal	1.0d son-mother
+MGS036	MGS039	focal	focal	3.0d
+MGS036	MGS040	focal	focal	1.0d father-son(orderUnknown)
+MGS036	MGS044	focal	focal	2.0d
+MGS036	MGS047	focal	focal	3.0d
+MGS036	MGS059	focal	focal	3.0d
+MGS036	MGS062	focal	focal	3.0d
+MGS036	MGS067	focal	focal	1.0d siblings
+MGS036	MGS077	focal	focal	3.0d
+MGS036	MGS101	focal	focal	3.0d
+MGS036	MGS116	focal	focal	2.0d
+MGS036	MGS138	focal	focal	3.0d
+MGS036	MGS142	focal	focal	3.0d
+MGS036	MGS145	focal	focal	3.0d
+MGS036	MGS149	focal	focal	3.0d
+MGS036	MGS189	focal	focal	3.0d
+MGS036	MGS190	focal	focal	3.0d
+MGS036	MGS192	focal	focal	3.0d
+MGS036	MGS197	focal	focal	3.0d
+MGS036	MGS206	focal	focal	3.0d
+MGS036	MGS238	focal	focal	3.0d
+MGS036	MGS241	focal	focal	3.0d
+MGS036	MGS245	focal	focal	3.0d
+MGS036	MGS253	focal	focal	2.0d
+MGS036	MGS295	focal	focal	3.0d
+MGS036	MGS299	focal	focal	3.0d
+MGS036	MGS314	focal	focal	1.0d father-son(orderUnknown)
+MGS036	MGS315	focal	focal	3.0d
+MGS036	MGS316	focal	focal	3.0d
+MGS036	MGS341	focal	focal	2.0d
+MGS036	MGS345	focal	focal	3.0d
+MGS036	MGS353	focal	focal	1.0d siblings
+MGS036	MGS355	focal	focal	3.0d
+MGS036	MGS357	focal	focal	3.0d
+MGS036	MGS396	focal	focal	2.0d
+MGS036	MGS453	focal	focal	3.0d
+MGS036	MGS457	focal	focal	2.0d
+MGS037	MGS039	focal	focal	3.0d
+MGS037	MGS040	focal	focal	2.0d
+MGS037	MGS044	focal	focal	2.0d
+MGS037	MGS047	focal	focal	3.0d
+MGS037	MGS059	focal	focal	3.0d
+MGS037	MGS062	focal	focal	3.0d
+MGS037	MGS067	focal	focal	1.0d mother-daughter(orderUnknown)
+MGS037	MGS077	focal	focal	3.0d
+MGS037	MGS079	focal	focal	3.0d
+MGS037	MGS101	focal	focal	3.0d
+MGS037	MGS116	focal	focal	2.0d
+MGS037	MGS145	focal	focal	3.0d
+MGS037	MGS189	focal	focal	3.0d
+MGS037	MGS206	focal	focal	3.0d
+MGS037	MGS238	focal	focal	3.0d
+MGS037	MGS245	focal	focal	3.0d
+MGS037	MGS246	focal	focal	3.0d
+MGS037	MGS247	focal	focal	3.0d
+MGS037	MGS253	focal	focal	2.0d
+MGS037	MGS299	focal	focal	3.0d
+MGS037	MGS314	focal	focal	2.0d
+MGS037	MGS315	focal	focal	3.0d
+MGS037	MGS316	focal	focal	3.0d
+MGS037	MGS341	focal	focal	3.0d
+MGS037	MGS345	focal	focal	3.0d
+MGS037	MGS353	focal	focal	1.0d mother-daughter(orderUnknown)
+MGS037	MGS355	focal	focal	3.0d
+MGS037	MGS357	focal	focal	3.0d
+MGS037	MGS396	focal	focal	2.0d
+MGS037	MGS457	focal	focal	3.0d
+MGS038	MGS139	focal	focal	2.0d
+MGS038	MGS157	focal	focal	3.0d
+MGS038	MGS175	focal	focal	3.0d
+MGS038	MGS185	focal	focal	1.0d mother-daughter(orderUnknown)
+MGS038	MGS188	focal	focal	1.0d siblings
+MGS038	MGS202	focal	focal	3.0d
+MGS038	MGS392	focal	focal	2.0d
+MGS039	MGS044	focal	focal	3.0d
+MGS039	MGS047	focal	focal	3.0d
+MGS039	MGS053	focal	focal	1.0d daughter-father
+MGS039	MGS059	focal	focal	3.0d
+MGS039	MGS062	focal	focal	1.0d siblings
+MGS039	MGS067	focal	focal	3.0d
+MGS039	MGS077	focal	focal	1.0d siblings
+MGS039	MGS079	focal	focal	3.0d
+MGS039	MGS101	focal	focal	3.0d
+MGS039	MGS122	focal	focal	2.0d
+MGS039	MGS240	focal	focal	3.0d
+MGS039	MGS245	focal	focal	2.0d
+MGS039	MGS247	focal	focal	3.0d
+MGS039	MGS253	focal	focal	2.0d
+MGS039	MGS307	focal	focal	3.0d
+MGS039	MGS315	focal	focal	3.0d
+MGS039	MGS316	focal	focal	3.0d
+MGS039	MGS345	focal	focal	3.0d
+MGS039	MGS355	focal	focal	2.0d
+MGS039	MGS396	focal	focal	3.0d
+MGS039	MGS463	focal	focal	3.0d
+MGS040	MGS044	focal	focal	3.0d
+MGS040	MGS067	focal	focal	2.0d
+MGS040	MGS077	focal	focal	3.0d
+MGS040	MGS101	focal	focal	3.0d
+MGS040	MGS116	focal	focal	3.0d
+MGS040	MGS138	focal	focal	3.0d
+MGS040	MGS142	focal	focal	3.0d
+MGS040	MGS145	focal	focal	3.0d
+MGS040	MGS149	focal	focal	3.0d
+MGS040	MGS189	focal	focal	3.0d
+MGS040	MGS190	focal	focal	3.0d
+MGS040	MGS192	focal	focal	3.0d
+MGS040	MGS197	focal	focal	3.0d
+MGS040	MGS206	focal	focal	3.0d
+MGS040	MGS295	focal	focal	3.0d
+MGS040	MGS314	focal	focal	1.0d brothers
+MGS040	MGS341	focal	focal	2.0d
+MGS040	MGS353	focal	focal	2.0d
+MGS040	MGS355	focal	focal	3.0d
+MGS040	MGS396	focal	focal	3.0d
+MGS040	MGS453	focal	focal	3.0d
+MGS040	MGS457	focal	focal	2.0d
+MGS044	MGS047	focal	focal	3.0d
+MGS044	MGS053	focal	focal	2.0d
+MGS044	MGS059	focal	focal	2.0d
+MGS044	MGS062	focal	focal	2.0d
+MGS044	MGS067	focal	focal	1.0d mother-daughter(orderUnknown)
+MGS044	MGS077	focal	focal	2.0d
+MGS044	MGS079	focal	focal	3.0d
+MGS044	MGS086	focal	focal	3.0d
+MGS044	MGS101	focal	focal	2.0d
+MGS044	MGS106	focal	focal	3.0d
+MGS044	MGS116	focal	focal	3.0d
+MGS044	MGS122	focal	focal	1.0d daughter-father
+MGS044	MGS126	focal	focal	3.0d
+MGS044	MGS238	focal	focal	2.0d
+MGS044	MGS239	focal	focal	3.0d
+MGS044	MGS241	focal	focal	3.0d
+MGS044	MGS242	focal	focal	3.0d
+MGS044	MGS243	focal	focal	3.0d
+MGS044	MGS245	focal	focal	2.0d
+MGS044	MGS246	focal	focal	3.0d
+MGS044	MGS247	focal	focal	2.0d
+MGS044	MGS253	focal	focal	1.5d
+MGS044	MGS307	focal	focal	3.0d
+MGS044	MGS315	focal	focal	3.0d
+MGS044	MGS316	focal	focal	3.0d
+MGS044	MGS345	focal	focal	2.0d
+MGS044	MGS353	focal	focal	2.0d
+MGS044	MGS355	focal	focal	3.0d
+MGS044	MGS357	focal	focal	2.0d
+MGS044	MGS396	focal	focal	3.0d
+MGS044	MGS490	focal	focal	3.0d
+MGS046	MGS274	focal	focal	2.0d
+MGS047	MGS053	focal	focal	2.0d
+MGS047	MGS059	focal	focal	1.0d
+MGS047	MGS062	focal	focal	3.0d
+MGS047	MGS067	focal	focal	2.0d
+MGS047	MGS077	focal	focal	2.0d
+MGS047	MGS079	focal	focal	2.0d
+MGS047	MGS082	focal	focal	1.0d
+MGS047	MGS101	focal	focal	3.0d
+MGS047	MGS122	focal	focal	2.0d
+MGS047	MGS240	focal	focal	2.0d
+MGS047	MGS242	focal	focal	3.0d
+MGS047	MGS243	focal	focal	2.0d
+MGS047	MGS244	focal	focal	2.0d
+MGS047	MGS245	focal	focal	1.0d siblings
+MGS047	MGS246	focal	focal	3.0d
+MGS047	MGS247	focal	focal	1.0d siblings
+MGS047	MGS248	focal	focal	3.0d
+MGS047	MGS249	focal	focal	2.0d
+MGS047	MGS253	focal	focal	1.0d
+MGS047	MGS307	focal	focal	2.0d
+MGS047	MGS315	focal	focal	1.0d siblings
+MGS047	MGS316	focal	focal	1.0d siblings
+MGS047	MGS345	focal	focal	3.0d
+MGS047	MGS353	focal	focal	3.0d
+MGS047	MGS355	focal	focal	1.0d siblings
+MGS047	MGS357	focal	focal	3.0d
+MGS047	MGS365	focal	focal	3.0d
+MGS047	MGS385	focal	focal	2.0d
+MGS047	MGS463	focal	focal	3.0d
+MGS051	MGS060	focal	focal	1.0d father-son(orderUnknown)
+MGS051	MGS080	focal	focal	2.0d
+MGS051	MGS230	focal	focal	1.0d father-son(orderUnknown)
+MGS052	MGS173	focal	focal	3.0d
+MGS053	MGS059	focal	focal	2.0d
+MGS053	MGS062	focal	focal	1.0d father-son(orderUnknown)
+MGS053	MGS077	focal	focal	1.0d father-son(orderUnknown)
+MGS053	MGS079	focal	focal	2.0d
+MGS053	MGS101	focal	focal	3.0d
+MGS053	MGS106	focal	focal	3.0d
+MGS053	MGS122	focal	focal	1.0d brothers
+MGS053	MGS238	focal	focal	3.0d
+MGS053	MGS240	focal	focal	3.0d
+MGS053	MGS244	focal	focal	3.0d
+MGS053	MGS245	focal	focal	2.0d
+MGS053	MGS246	focal	focal	3.0d
+MGS053	MGS247	focal	focal	3.0d
+MGS053	MGS249	focal	focal	3.0d
+MGS053	MGS253	focal	focal	1.0d father-son(orderUnknown)
+MGS053	MGS307	focal	focal	2.0d
+MGS053	MGS315	focal	focal	2.0d
+MGS053	MGS316	focal	focal	2.0d
+MGS053	MGS345	focal	focal	3.0d
+MGS053	MGS355	focal	focal	2.0d
+MGS053	MGS357	focal	focal	3.0d
+MGS053	MGS463	focal	focal	2.0d
+MGS053	MGS490	focal	focal	3.0d
+MGS055	MGS060	focal	focal	1.0d mother-son
+MGS055	MGS080	focal	focal	2.0d
+MGS055	MGS186	focal	focal	3.0d
+MGS055	MGS207	focal	focal	3.0d
+MGS055	MGS230	focal	focal	1.0d mother-son
+MGS055	MGS288	focal	focal	2.0d
+MGS055	MGS332	focal	focal	3.0d
+MGS055	MGS333	focal	focal	3.0d
+MGS055	MGS363	focal	focal	2.0d
+MGS055	MGS421	focal	focal	2.0d
+MGS055	MGS426	focal	focal	2.0d
+MGS059	MGS062	focal	focal	2.0d
+MGS059	MGS067	focal	focal	2.0d
+MGS059	MGS077	focal	focal	2.0d
+MGS059	MGS079	focal	focal	2.0d
+MGS059	MGS082	focal	focal	1.0d
+MGS059	MGS101	focal	focal	3.0d
+MGS059	MGS106	focal	focal	3.0d
+MGS059	MGS122	focal	focal	2.0d
+MGS059	MGS238	focal	focal	3.0d
+MGS059	MGS240	focal	focal	2.0d
+MGS059	MGS241	focal	focal	3.0d
+MGS059	MGS242	focal	focal	3.0d
+MGS059	MGS243	focal	focal	3.0d
+MGS059	MGS244	focal	focal	2.0d
+MGS059	MGS245	focal	focal	1.0d brothers
+MGS059	MGS246	focal	focal	3.0d
+MGS059	MGS247	focal	focal	1.0d brothers
+MGS059	MGS248	focal	focal	2.0d
+MGS059	MGS249	focal	focal	2.0d
+MGS059	MGS253	focal	focal	1.0d
+MGS059	MGS307	focal	focal	2.0d
+MGS059	MGS308	focal	focal	3.0d
+MGS059	MGS315	focal	focal	1.0d brothers
+MGS059	MGS316	focal	focal	1.0d brothers
+MGS059	MGS324	focal	focal	3.0d
+MGS059	MGS345	focal	focal	3.0d
+MGS059	MGS355	focal	focal	1.0d brothers
+MGS059	MGS357	focal	focal	3.0d
+MGS059	MGS385	focal	focal	2.0d
+MGS059	MGS446	focal	focal	3.0d
+MGS059	MGS463	focal	focal	3.0d
+MGS059	MGS490	focal	focal	3.0d
+MGS060	MGS080	focal	focal	1.0d father-daughter
+MGS060	MGS230	focal	focal	1.0d brothers
+MGS060	MGS288	focal	focal	3.0d
+MGS060	MGS332	focal	focal	3.0d
+MGS060	MGS333	focal	focal	3.0d
+MGS060	MGS363	focal	focal	3.0d
+MGS060	MGS421	focal	focal	3.0d
+MGS060	MGS426	focal	focal	3.0d
+MGS062	MGS067	focal	focal	3.0d
+MGS062	MGS077	focal	focal	1.0d brothers
+MGS062	MGS079	focal	focal	3.0d
+MGS062	MGS101	focal	focal	3.0d
+MGS062	MGS106	focal	focal	3.0d
+MGS062	MGS122	focal	focal	2.0d
+MGS062	MGS127	focal	focal	3.0d
+MGS062	MGS238	focal	focal	3.0d
+MGS062	MGS245	focal	focal	3.0d
+MGS062	MGS246	focal	focal	3.0d
+MGS062	MGS247	focal	focal	3.0d
+MGS062	MGS307	focal	focal	3.0d
+MGS062	MGS315	focal	focal	3.0d
+MGS062	MGS316	focal	focal	3.0d
+MGS062	MGS345	focal	focal	3.0d
+MGS062	MGS463	focal	focal	3.0d
+MGS062	MGS490	focal	focal	3.0d
+MGS064	MGS085	focal	focal	2.0d
+MGS066	MGS070	focal	focal	3.0d
+MGS066	MGS345	focal	focal	3.0d
+MGS067	MGS077	focal	focal	3.0d
+MGS067	MGS079	focal	focal	3.0d
+MGS067	MGS086	focal	focal	3.0d
+MGS067	MGS101	focal	focal	2.0d
+MGS067	MGS106	focal	focal	3.0d
+MGS067	MGS116	focal	focal	2.0d
+MGS067	MGS126	focal	focal	3.0d
+MGS067	MGS206	focal	focal	3.0d
+MGS067	MGS238	focal	focal	2.0d
+MGS067	MGS239	focal	focal	3.0d
+MGS067	MGS240	focal	focal	3.0d
+MGS067	MGS241	focal	focal	3.0d
+MGS067	MGS242	focal	focal	3.0d
+MGS067	MGS243	focal	focal	3.0d
+MGS067	MGS244	focal	focal	3.0d
+MGS067	MGS245	focal	focal	2.0d
+MGS067	MGS246	focal	focal	3.0d
+MGS067	MGS247	focal	focal	2.0d
+MGS067	MGS248	focal	focal	3.0d
+MGS067	MGS249	focal	focal	3.0d
+MGS067	MGS253	focal	focal	1.0d daughter-father
+MGS067	MGS299	focal	focal	3.0d
+MGS067	MGS307	focal	focal	3.0d
+MGS067	MGS314	focal	focal	2.0d
+MGS067	MGS315	focal	focal	2.0d
+MGS067	MGS316	focal	focal	2.0d
+MGS067	MGS345	focal	focal	2.0d
+MGS067	MGS353	focal	focal	1.0d sisters
+MGS067	MGS355	focal	focal	2.0d
+MGS067	MGS357	focal	focal	2.0d
+MGS067	MGS396	focal	focal	2.0d
+MGS067	MGS490	focal	focal	3.0d
+MGS069	MGS071	focal	focal	2.0d
+MGS069	MGS126	focal	focal	1.0d father-daughter
+MGS069	MGS132	focal	focal	2.0d
+MGS069	MGS134	focal	focal	2.0d
+MGS069	MGS155	focal	focal	2.0d
+MGS069	MGS158	focal	focal	2.0d
+MGS069	MGS186	focal	focal	3.0d
+MGS070	MGS246	focal	focal	3.0d
+MGS070	MGS313	focal	focal	3.0d
+MGS070	MGS345	focal	focal	3.0d
+MGS071	MGS126	focal	focal	3.0d
+MGS071	MGS132	focal	focal	1.0d
+MGS071	MGS134	focal	focal	3.0d
+MGS071	MGS155	focal	focal	3.0d
+MGS071	MGS158	focal	focal	3.0d
+MGS073	MGS125	focal	focal	2.0d
+MGS075	MGS148	focal	focal	1.0d father-son(orderUnknown)
+MGS075	MGS167	focal	focal	2.0d
+MGS075	MGS169	focal	focal	2.0d
+MGS075	MGS176	focal	focal	3.0d
+MGS075	MGS308	focal	focal	2.0d
+MGS075	MGS310	focal	focal	2.0d
+MGS075	MGS311	focal	focal	2.0d
+MGS075	MGS312	focal	focal	1.0d father-daughter
+MGS075	MGS313	focal	focal	2.0d
+MGS075	MGS386	focal	focal	3.0d
+MGS075	MGS447	focal	focal	3.0d
+MGS075	MGS449	focal	focal	2.0d
+MGS076	MGS126	focal	focal	3.0d
+MGS076	MGS146	focal	focal	3.0d
+MGS076	MGS147	focal	focal	3.0d
+MGS076	MGS167	focal	focal	3.0d
+MGS076	MGS176	focal	focal	2.0d
+MGS076	MGS308	focal	focal	3.0d
+MGS076	MGS312	focal	focal	3.0d
+MGS076	MGS386	focal	focal	2.0d
+MGS076	MGS389	focal	focal	2.0d
+MGS076	MGS449	focal	focal	3.0d
+MGS077	MGS079	focal	focal	2.0d
+MGS077	MGS101	focal	focal	3.0d
+MGS077	MGS106	focal	focal	3.0d
+MGS077	MGS122	focal	focal	2.0d
+MGS077	MGS240	focal	focal	3.0d
+MGS077	MGS245	focal	focal	2.0d
+MGS077	MGS247	focal	focal	3.0d
+MGS077	MGS253	focal	focal	1.5d
+MGS077	MGS307	focal	focal	2.0d
+MGS077	MGS315	focal	focal	3.0d
+MGS077	MGS316	focal	focal	3.0d
+MGS077	MGS345	focal	focal	3.0d
+MGS077	MGS353	focal	focal	3.0d
+MGS077	MGS355	focal	focal	2.0d
+MGS077	MGS396	focal	focal	3.0d
+MGS077	MGS463	focal	focal	3.0d
+MGS079	MGS101	focal	focal	3.0d
+MGS079	MGS107	focal	focal	1.0d son-mother
+MGS079	MGS122	focal	focal	3.0d
+MGS079	MGS240	focal	focal	3.0d
+MGS079	MGS244	focal	focal	3.0d
+MGS079	MGS245	focal	focal	2.0d
+MGS079	MGS246	focal	focal	3.0d
+MGS079	MGS247	focal	focal	3.0d
+MGS079	MGS249	focal	focal	3.0d
+MGS079	MGS253	focal	focal	1.0d father-son(orderUnknown)
+MGS079	MGS307	focal	focal	2.0d
+MGS079	MGS315	focal	focal	2.0d
+MGS079	MGS316	focal	focal	2.0d
+MGS079	MGS345	focal	focal	3.0d
+MGS079	MGS353	focal	focal	3.0d
+MGS079	MGS355	focal	focal	2.0d
+MGS079	MGS463	focal	focal	1.0d father-son(orderUnknown)
+MGS080	MGS144	focal	focal	2.0d
+MGS080	MGS230	focal	focal	2.0d
+MGS080	MGS363	focal	focal	3.0d
+MGS082	MGS240	focal	focal	2.0d
+MGS082	MGS242	focal	focal	2.0d
+MGS082	MGS243	focal	focal	2.0d
+MGS082	MGS244	focal	focal	2.0d
+MGS082	MGS245	focal	focal	1.0d daughter-father
+MGS082	MGS247	focal	focal	1.0d daughter-father
+MGS082	MGS248	focal	focal	2.0d
+MGS082	MGS249	focal	focal	2.0d
+MGS082	MGS273	focal	focal	3.0d
+MGS082	MGS315	focal	focal	1.0d daughter-father
+MGS082	MGS316	focal	focal	1.0d daughter-father
+MGS082	MGS355	focal	focal	1.0d
+MGS082	MGS385	focal	focal	1.0d
+MGS082	MGS417	focal	focal	3.0d
+MGS083	MGS286	focal	focal	2.0d
+MGS083	MGS344	focal	focal	2.0d
+MGS086	MGS090	focal	focal	3.0d
+MGS086	MGS101	focal	focal	2.0d
+MGS086	MGS102	focal	focal	3.0d
+MGS086	MGS122	focal	focal	3.0d
+MGS086	MGS237	focal	focal	2.0d
+MGS086	MGS238	focal	focal	2.0d
+MGS086	MGS239	focal	focal	3.0d
+MGS086	MGS241	focal	focal	3.0d
+MGS086	MGS253	focal	focal	3.0d
+MGS086	MGS307	focal	focal	3.0d
+MGS086	MGS321	focal	focal	2.0d
+MGS086	MGS322	focal	focal	3.0d
+MGS086	MGS355	focal	focal	3.0d
+MGS086	MGS357	focal	focal	1.0d daughter-father
+MGS086	MGS490	focal	focal	2.0d
+MGS089	MGS090	focal	focal	3.0d
+MGS089	MGS102	focal	focal	3.0d
+MGS089	MGS199	focal	focal	2.0d
+MGS089	MGS224	focal	focal	3.0d
+MGS089	MGS233	focal	focal	3.0d
+MGS089	MGS234	focal	focal	2.0d
+MGS089	MGS235	focal	focal	2.0d
+MGS089	MGS289	focal	focal	3.0d
+MGS089	MGS295	focal	focal	3.0d
+MGS089	MGS320	focal	focal	2.0d
+MGS089	MGS323	focal	focal	3.0d
+MGS089	MGS325	focal	focal	2.0d
+MGS089	MGS394	focal	focal	3.0d
+MGS089	MGS414	focal	focal	2.0d
+MGS089	MGS478	focal	focal	3.0d
+MGS089	MGS480	focal	focal	3.0d
+MGS090	MGS102	focal	focal	1.0d brothers
+MGS090	MGS199	focal	focal	2.0d
+MGS090	MGS224	focal	focal	3.0d
+MGS090	MGS233	focal	focal	3.0d
+MGS090	MGS234	focal	focal	3.0d
+MGS090	MGS235	focal	focal	2.0d
+MGS090	MGS320	focal	focal	3.0d
+MGS090	MGS321	focal	focal	2.0d
+MGS090	MGS322	focal	focal	3.0d
+MGS091	MGS142	focal	focal	3.0d
+MGS091	MGS165	focal	focal	3.0d
+MGS091	MGS335	focal	focal	2.0d
+MGS091	MGS370	focal	focal	1.0d mother-daughter(orderUnknown)
+MGS094	MGS233	focal	focal	2.0d
+MGS096	MGS139	focal	focal	3.0d
+MGS096	MGS326	focal	focal	2.0d
+MGS096	MGS363	focal	focal	3.0d
+MGS096	MGS420	focal	focal	1.0d brothers
+MGS098	MGS211	focal	focal	2.0d
+MGS098	MGS272	focal	focal	1.5d
+MGS098	MGS274	focal	focal	3.0d
+MGS098	MGS275	focal	focal	1.0d brothers
+MGS098	MGS280	focal	focal	2.0d
+MGS099	MGS178	focal	focal	2.0d
+MGS099	MGS194	focal	focal	3.0d
+MGS099	MGS258	focal	focal	3.0d
+MGS099	MGS260	focal	focal	3.0d
+MGS099	MGS264	focal	focal	3.0d
+MGS099	MGS265	focal	focal	2.0d
+MGS099	MGS266	focal	focal	2.0d
+MGS099	MGS267	focal	focal	2.0d
+MGS099	MGS268	focal	focal	3.0d
+MGS099	MGS269	focal	focal	2.0d
+MGS099	MGS270	focal	focal	1.0d
+MGS099	MGS272	focal	focal	3.0d
+MGS099	MGS292	focal	focal	2.0d
+MGS099	MGS303	focal	focal	3.0d
+MGS099	MGS308	focal	focal	3.0d
+MGS099	MGS317	focal	focal	3.0d
+MGS099	MGS323	focal	focal	3.0d
+MGS099	MGS324	focal	focal	2.0d
+MGS099	MGS432	focal	focal	3.0d
+MGS099	MGS480	focal	focal	3.0d
+MGS100	MGS261	focal	focal	3.0d
+MGS100	MGS301	focal	focal	3.0d
+MGS100	MGS410	focal	focal	1.0d mother-son
+MGS101	MGS106	focal	focal	3.0d
+MGS101	MGS116	focal	focal	3.0d
+MGS101	MGS122	focal	focal	2.0d
+MGS101	MGS138	focal	focal	3.0d
+MGS101	MGS237	focal	focal	1.0d mother-daughter(orderUnknown)
+MGS101	MGS238	focal	focal	1.0d siblings
+MGS101	MGS239	focal	focal	2.0d
+MGS101	MGS241	focal	focal	2.0d
+MGS101	MGS242	focal	focal	3.0d
+MGS101	MGS243	focal	focal	3.0d
+MGS101	MGS245	focal	focal	3.0d
+MGS101	MGS246	focal	focal	3.0d
+MGS101	MGS247	focal	focal	3.0d
+MGS101	MGS253	focal	focal	2.0d
+MGS101	MGS307	focal	focal	2.0d
+MGS101	MGS315	focal	focal	3.0d
+MGS101	MGS316	focal	focal	3.0d
+MGS101	MGS345	focal	focal	3.0d
+MGS101	MGS353	focal	focal	3.0d
+MGS101	MGS355	focal	focal	3.0d
+MGS101	MGS357	focal	focal	1.0d siblings
+MGS101	MGS490	focal	focal	1.0d
+MGS102	MGS199	focal	focal	2.0d
+MGS102	MGS233	focal	focal	3.0d
+MGS102	MGS234	focal	focal	3.0d
+MGS102	MGS235	focal	focal	2.0d
+MGS102	MGS320	focal	focal	3.0d
+MGS102	MGS321	focal	focal	2.0d
+MGS102	MGS322	focal	focal	3.0d
+MGS105	MGS165	focal	focal	3.0d
+MGS106	MGS122	focal	focal	2.0d
+MGS106	MGS242	focal	focal	3.0d
+MGS106	MGS243	focal	focal	3.0d
+MGS106	MGS246	focal	focal	3.0d
+MGS106	MGS247	focal	focal	2.0d
+MGS106	MGS253	focal	focal	3.0d
+MGS106	MGS345	focal	focal	1.0d father-son(orderUnknown)
+MGS106	MGS355	focal	focal	3.0d
+MGS107	MGS463	focal	focal	2.0d
+MGS110	MGS115	focal	focal	1.0d father-daughter
+MGS110	MGS281	focal	focal	2.0d
+MGS115	MGS167	focal	focal	2.0d
+MGS115	MGS176	focal	focal	3.0d
+MGS115	MGS281	focal	focal	2.0d
+MGS115	MGS312	focal	focal	2.0d
+MGS115	MGS386	focal	focal	3.0d
+MGS116	MGS118	focal	focal	2.0d
+MGS116	MGS119	focal	focal	2.0d
+MGS116	MGS157	focal	focal	3.0d
+MGS116	MGS183	focal	focal	2.0d
+MGS116	MGS253	focal	focal	3.0d
+MGS116	MGS314	focal	focal	3.0d
+MGS116	MGS341	focal	focal	3.0d
+MGS116	MGS353	focal	focal	1.0d mother-daughter(orderUnknown)
+MGS116	MGS396	focal	focal	3.0d
+MGS118	MGS119	focal	focal	2.0d
+MGS118	MGS183	focal	focal	2.0d
+MGS119	MGS183	focal	focal	1.0d siblings
+MGS120	MGS124	focal	focal	2.0d
+MGS120	MGS134	focal	focal	3.0d
+MGS120	MGS156	focal	focal	3.0d
+MGS120	MGS157	focal	focal	1.0d siblings
+MGS120	MGS159	focal	focal	3.0d
+MGS120	MGS185	focal	focal	3.0d
+MGS120	MGS188	focal	focal	2.0d
+MGS120	MGS439	focal	focal	2.0d
+MGS122	MGS126	focal	focal	3.0d
+MGS122	MGS238	focal	focal	2.0d
+MGS122	MGS239	focal	focal	3.0d
+MGS122	MGS241	focal	focal	2.0d
+MGS122	MGS242	focal	focal	3.0d
+MGS122	MGS243	focal	focal	3.0d
+MGS122	MGS245	focal	focal	2.0d
+MGS122	MGS246	focal	focal	2.0d
+MGS122	MGS247	focal	focal	2.0d
+MGS122	MGS248	focal	focal	3.0d
+MGS122	MGS253	focal	focal	2.0d
+MGS122	MGS307	focal	focal	3.0d
+MGS122	MGS315	focal	focal	3.0d
+MGS122	MGS316	focal	focal	3.0d
+MGS122	MGS345	focal	focal	2.0d
+MGS122	MGS355	focal	focal	2.0d
+MGS122	MGS357	focal	focal	2.0d
+MGS122	MGS463	focal	focal	3.0d
+MGS122	MGS490	focal	focal	2.0d
+MGS123	MGS124	focal	focal	3.0d
+MGS123	MGS134	focal	focal	2.0d
+MGS123	MGS156	focal	focal	1.0d father-son(orderUnknown)
+MGS123	MGS159	focal	focal	2.0d
+MGS123	MGS439	focal	focal	2.0d
+MGS123	MGS489	focal	focal	1.0d son-mother
+MGS124	MGS134	focal	focal	3.0d
+MGS124	MGS156	focal	focal	2.0d
+MGS124	MGS157	focal	focal	2.0d
+MGS124	MGS159	focal	focal	3.0d
+MGS124	MGS439	focal	focal	1.0d
+MGS125	MGS172	focal	focal	3.0d
+MGS125	MGS218	focal	focal	2.0d
+MGS125	MGS417	focal	focal	3.0d
+MGS125	MGS423	focal	focal	3.0d
+MGS125	MGS446	focal	focal	2.0d
+MGS126	MGS132	focal	focal	3.0d
+MGS126	MGS134	focal	focal	3.0d
+MGS126	MGS155	focal	focal	3.0d
+MGS126	MGS158	focal	focal	3.0d
+MGS126	MGS176	focal	focal	3.0d
+MGS126	MGS253	focal	focal	3.0d
+MGS126	MGS312	focal	focal	3.0d
+MGS126	MGS386	focal	focal	3.0d
+MGS126	MGS389	focal	focal	3.0d
+MGS127	MGS158	focal	focal	1.0d mother-daughter(orderUnknown)
+MGS128	MGS129	focal	focal	1.0d sisters
+MGS128	MGS171	focal	focal	3.0d
+MGS128	MGS192	focal	focal	3.0d
+MGS128	MGS301	focal	focal	2.0d
+MGS128	MGS306	focal	focal	3.0d
+MGS128	MGS328	focal	focal	3.0d
+MGS128	MGS417	focal	focal	3.0d
+MGS129	MGS192	focal	focal	3.0d
+MGS129	MGS301	focal	focal	2.0d
+MGS129	MGS306	focal	focal	3.0d
+MGS129	MGS328	focal	focal	3.0d
+MGS129	MGS417	focal	focal	3.0d
+MGS132	MGS134	focal	focal	3.0d
+MGS132	MGS155	focal	focal	3.0d
+MGS132	MGS158	focal	focal	2.0d
+MGS134	MGS155	focal	focal	3.0d
+MGS134	MGS156	focal	focal	1.0d father-son(orderUnknown)
+MGS134	MGS157	focal	focal	3.0d
+MGS134	MGS158	focal	focal	3.0d
+MGS134	MGS159	focal	focal	2.0d
+MGS134	MGS439	focal	focal	2.0d
+MGS137	MGS459	focal	focal	3.0d
+MGS138	MGS142	focal	focal	3.0d
+MGS138	MGS149	focal	focal	3.0d
+MGS138	MGS331	focal	focal	3.0d
+MGS138	MGS335	focal	focal	3.0d
+MGS138	MGS426	focal	focal	3.0d
+MGS139	MGS140	focal	focal	3.0d
+MGS139	MGS143	focal	focal	3.0d
+MGS139	MGS174	focal	focal	3.0d
+MGS139	MGS175	focal	focal	1.0d father-son(orderUnknown)
+MGS139	MGS186	focal	focal	2.0d
+MGS139	MGS188	focal	focal	2.0d
+MGS139	MGS202	focal	focal	1.0d father-son(orderUnknown)
+MGS139	MGS363	focal	focal	3.0d
+MGS139	MGS392	focal	focal	3.0d
+MGS139	MGS420	focal	focal	3.0d
+MGS140	MGS143	focal	focal	1.0d brothers
+MGS140	MGS175	focal	focal	3.0d
+MGS140	MGS202	focal	focal	3.0d
+MGS142	MGS149	focal	focal	1.0d brothers
+MGS142	MGS314	focal	focal	3.0d
+MGS142	MGS335	focal	focal	3.0d
+MGS143	MGS202	focal	focal	3.0d
+MGS145	MGS457	focal	focal	3.0d
+MGS145	MGS460	focal	focal	2.0d
+MGS146	MGS147	focal	focal	1.0d brothers
+MGS146	MGS167	focal	focal	2.0d
+MGS146	MGS176	focal	focal	2.0d
+MGS146	MGS312	focal	focal	2.0d
+MGS146	MGS386	focal	focal	2.0d
+MGS146	MGS389	focal	focal	1.0d siblings
+MGS147	MGS167	focal	focal	2.0d
+MGS147	MGS176	focal	focal	2.0d
+MGS147	MGS308	focal	focal	3.0d
+MGS147	MGS312	focal	focal	3.0d
+MGS147	MGS313	focal	focal	3.0d
+MGS147	MGS386	focal	focal	2.0d
+MGS147	MGS389	focal	focal	1.0d siblings
+MGS147	MGS450	focal	focal	3.0d
+MGS148	MGS169	focal	focal	2.0d
+MGS148	MGS308	focal	focal	2.0d
+MGS148	MGS310	focal	focal	2.0d
+MGS148	MGS311	focal	focal	2.0d
+MGS148	MGS313	focal	focal	2.0d
+MGS148	MGS447	focal	focal	3.0d
+MGS149	MGS314	focal	focal	3.0d
+MGS149	MGS335	focal	focal	3.0d
+MGS155	MGS158	focal	focal	3.0d
+MGS156	MGS157	focal	focal	3.0d
+MGS156	MGS159	focal	focal	1.0d father-son(orderUnknown)
+MGS156	MGS439	focal	focal	1.0d father-daughter
+MGS157	MGS159	focal	focal	3.0d
+MGS157	MGS185	focal	focal	3.0d
+MGS157	MGS188	focal	focal	2.0d
+MGS157	MGS396	focal	focal	3.0d
+MGS157	MGS403	focal	focal	3.0d
+MGS157	MGS439	focal	focal	2.0d
+MGS159	MGS439	focal	focal	2.0d
+MGS163	MGS172	focal	focal	2.0d
+MGS163	MGS218	focal	focal	3.0d
+MGS163	MGS417	focal	focal	3.0d
+MGS163	MGS423	focal	focal	3.0d
+MGS163	MGS446	focal	focal	2.0d
+MGS163	MGS483	focal	focal	3.0d
+MGS165	MGS320	focal	focal	3.0d
+MGS165	MGS370	focal	focal	2.0d
+MGS165	MGS424	focal	focal	2.0d
+MGS167	MGS169	focal	focal	3.0d
+MGS167	MGS176	focal	focal	2.0d
+MGS167	MGS281	focal	focal	3.0d
+MGS167	MGS308	focal	focal	3.0d
+MGS167	MGS309	focal	focal	3.0d
+MGS167	MGS310	focal	focal	3.0d
+MGS167	MGS311	focal	focal	3.0d
+MGS167	MGS312	focal	focal	1.0d mother-daughter(orderUnknown)
+MGS167	MGS313	focal	focal	3.0d
+MGS167	MGS386	focal	focal	2.0d
+MGS167	MGS389	focal	focal	3.0d
+MGS169	MGS176	focal	focal	3.0d
+MGS169	MGS180	focal	focal	1.0d mother-daughter(orderUnknown)
+MGS169	MGS308	focal	focal	2.0d
+MGS169	MGS310	focal	focal	3.0d
+MGS169	MGS311	focal	focal	3.0d
+MGS169	MGS312	focal	focal	2.0d
+MGS169	MGS313	focal	focal	3.0d
+MGS169	MGS386	focal	focal	3.0d
+MGS169	MGS447	focal	focal	3.0d
+MGS169	MGS449	focal	focal	3.0d
+MGS171	MGS173	focal	focal	2.0d
+MGS171	MGS306	focal	focal	1.0d daughter-father
+MGS171	MGS328	focal	focal	1.0d daughter-father
+MGS171	MGS482	focal	focal	2.0d
+MGS172	MGS218	focal	focal	3.0d
+MGS172	MGS223	focal	focal	3.0d
+MGS172	MGS328	focal	focal	3.0d
+MGS172	MGS365	focal	focal	3.0d
+MGS172	MGS417	focal	focal	2.0d
+MGS172	MGS423	focal	focal	2.0d
+MGS172	MGS446	focal	focal	2.0d
+MGS172	MGS483	focal	focal	2.0d
+MGS173	MGS283	focal	focal	3.0d
+MGS173	MGS306	focal	focal	2.0d
+MGS173	MGS328	focal	focal	2.0d
+MGS173	MGS417	focal	focal	2.0d
+MGS173	MGS423	focal	focal	3.0d
+MGS173	MGS446	focal	focal	3.0d
+MGS173	MGS482	focal	focal	3.0d
+MGS174	MGS175	focal	focal	2.0d
+MGS174	MGS202	focal	focal	3.0d
+MGS174	MGS203	focal	focal	2.0d
+MGS175	MGS186	focal	focal	2.0d
+MGS175	MGS202	focal	focal	1.0d brothers
+MGS175	MGS363	focal	focal	3.0d
+MGS176	MGS308	focal	focal	3.0d
+MGS176	MGS312	focal	focal	2.0d
+MGS176	MGS313	focal	focal	3.0d
+MGS176	MGS386	focal	focal	1.0d brothers
+MGS176	MGS389	focal	focal	2.0d
+MGS176	MGS449	focal	focal	2.0d
+MGS178	MGS194	focal	focal	1.0d mother-son
+MGS178	MGS260	focal	focal	2.0d
+MGS178	MGS264	focal	focal	3.0d
+MGS178	MGS266	focal	focal	2.0d
+MGS178	MGS267	focal	focal	3.0d
+MGS178	MGS269	focal	focal	3.0d
+MGS178	MGS270	focal	focal	2.0d
+MGS178	MGS292	focal	focal	1.0d siblings
+MGS178	MGS295	focal	focal	3.0d
+MGS178	MGS303	focal	focal	1.0d daughter-father
+MGS178	MGS317	focal	focal	2.0d
+MGS178	MGS324	focal	focal	3.0d
+MGS178	MGS432	focal	focal	2.0d
+MGS182	MGS310	focal	focal	1.0d daughter-father
+MGS182	MGS311	focal	focal	1.0d daughter-father
+MGS184	MGS424	focal	focal	2.0d
+MGS185	MGS188	focal	focal	1.0d mother-son
+MGS185	MGS392	focal	focal	2.0d
+MGS186	MGS202	focal	focal	2.0d
+MGS186	MGS288	focal	focal	3.0d
+MGS186	MGS333	focal	focal	3.0d
+MGS187	MGS190	focal	focal	1.0d sisters
+MGS187	MGS192	focal	focal	2.0d
+MGS187	MGS335	focal	focal	3.0d
+MGS188	MGS202	focal	focal	3.0d
+MGS188	MGS392	focal	focal	1.0d father-son(orderUnknown)
+MGS189	MGS190	focal	focal	3.0d
+MGS189	MGS192	focal	focal	3.0d
+MGS189	MGS314	focal	focal	3.0d
+MGS189	MGS335	focal	focal	3.0d
+MGS189	MGS353	focal	focal	3.0d
+MGS189	MGS385	focal	focal	3.0d
+MGS189	MGS446	focal	focal	3.0d
+MGS190	MGS192	focal	focal	3.0d
+MGS190	MGS194	focal	focal	3.0d
+MGS190	MGS335	focal	focal	3.0d
+MGS191	MGS194	focal	focal	2.0d
+MGS191	MGS303	focal	focal	2.0d
+MGS191	MGS305	focal	focal	2.0d
+MGS192	MGS194	focal	focal	3.0d
+MGS192	MGS303	focal	focal	3.0d
+MGS192	MGS314	focal	focal	3.0d
+MGS192	MGS335	focal	focal	3.0d
+MGS194	MGS260	focal	focal	3.0d
+MGS194	MGS266	focal	focal	3.0d
+MGS194	MGS270	focal	focal	3.0d
+MGS194	MGS292	focal	focal	2.0d
+MGS194	MGS303	focal	focal	1.0d brothers
+MGS194	MGS317	focal	focal	3.0d
+MGS194	MGS335	focal	focal	3.0d
+MGS194	MGS432	focal	focal	3.0d
+MGS197	MGS341	focal	focal	2.0d
+MGS197	MGS355	focal	focal	3.0d
+MGS197	MGS463	focal	focal	3.0d
+MGS198	MGS200	focal	focal	3.0d
+MGS198	MGS213	focal	focal	1.0d son-mother
+MGS199	MGS224	focal	focal	2.0d
+MGS199	MGS233	focal	focal	2.0d
+MGS199	MGS234	focal	focal	2.0d
+MGS199	MGS235	focal	focal	1.0d siblings
+MGS199	MGS320	focal	focal	2.0d
+MGS199	MGS321	focal	focal	3.0d
+MGS200	MGS213	focal	focal	2.0d
+MGS201	MGS207	focal	focal	1.0d mother-daughter(orderUnknown)
+MGS201	MGS335	focal	focal	2.0d
+MGS206	MGS299	focal	focal	3.0d
+MGS206	MGS353	focal	focal	3.0d
+MGS206	MGS396	focal	focal	2.0d
+MGS206	MGS403	focal	focal	2.0d
+MGS207	MGS288	focal	focal	1.0d daughter-father
+MGS207	MGS332	focal	focal	3.0d
+MGS207	MGS333	focal	focal	3.0d
+MGS207	MGS335	focal	focal	3.0d
+MGS211	MGS272	focal	focal	3.0d
+MGS211	MGS275	focal	focal	2.0d
+MGS212	MGS213	focal	focal	3.0d
+MGS212	MGS274	focal	focal	3.0d
+MGS215	MGS222	focal	focal	1.0d siblings
+MGS215	MGS226	focal	focal	2.0d
+MGS218	MGS306	focal	focal	3.0d
+MGS218	MGS328	focal	focal	3.0d
+MGS218	MGS365	focal	focal	3.0d
+MGS218	MGS385	focal	focal	3.0d
+MGS218	MGS417	focal	focal	2.0d
+MGS218	MGS423	focal	focal	2.0d
+MGS218	MGS446	focal	focal	1.0d father-son(orderUnknown)
+MGS219	MGS220	focal	focal	1.0d father-son(orderUnknown)
+MGS222	MGS226	focal	focal	2.0d
+MGS223	MGS306	focal	focal	3.0d
+MGS223	MGS328	focal	focal	3.0d
+MGS223	MGS417	focal	focal	2.0d
+MGS223	MGS423	focal	focal	1.0d siblings
+MGS223	MGS446	focal	focal	2.0d
+MGS224	MGS233	focal	focal	3.0d
+MGS224	MGS234	focal	focal	1.0d
+MGS224	MGS235	focal	focal	2.0d
+MGS224	MGS319	focal	focal	1.0d daughter-father
+MGS224	MGS320	focal	focal	2.0d
+MGS225	MGS226	focal	focal	3.0d
+MGS225	MGS229	focal	focal	2.0d
+MGS225	MGS465	focal	focal	3.0d
+MGS226	MGS229	focal	focal	2.0d
+MGS229	MGS465	focal	focal	3.0d
+MGS230	MGS288	focal	focal	3.0d
+MGS230	MGS333	focal	focal	3.0d
+MGS230	MGS363	focal	focal	3.0d
+MGS230	MGS421	focal	focal	3.0d
+MGS230	MGS426	focal	focal	3.0d
+MGS233	MGS234	focal	focal	3.0d
+MGS233	MGS235	focal	focal	1.0d daughter-father
+MGS233	MGS320	focal	focal	3.0d
+MGS234	MGS235	focal	focal	2.0d
+MGS234	MGS319	focal	focal	1.0d daughter-father
+MGS234	MGS320	focal	focal	2.0d
+MGS235	MGS320	focal	focal	2.0d
+MGS235	MGS321	focal	focal	3.0d
+MGS235	MGS322	focal	focal	3.0d
+MGS237	MGS238	focal	focal	1.0d mother-son
+MGS237	MGS239	focal	focal	2.0d
+MGS237	MGS241	focal	focal	3.0d
+MGS237	MGS307	focal	focal	1.0d daughter-father
+MGS237	MGS357	focal	focal	1.0d daughter-father
+MGS237	MGS490	focal	focal	1.0d daughter-father
+MGS238	MGS239	focal	focal	1.0d father-son(orderUnknown)
+MGS238	MGS241	focal	focal	1.0d father-son(orderUnknown)
+MGS238	MGS245	focal	focal	3.0d
+MGS238	MGS247	focal	focal	3.0d
+MGS238	MGS253	focal	focal	2.0d
+MGS238	MGS307	focal	focal	2.0d
+MGS238	MGS345	focal	focal	3.0d
+MGS238	MGS353	focal	focal	3.0d
+MGS238	MGS355	focal	focal	3.0d
+MGS238	MGS357	focal	focal	1.0d brothers
+MGS238	MGS490	focal	focal	1.0d brothers
+MGS239	MGS241	focal	focal	1.0d brothers
+MGS239	MGS253	focal	focal	3.0d
+MGS239	MGS307	focal	focal	3.0d
+MGS239	MGS355	focal	focal	3.0d
+MGS239	MGS357	focal	focal	2.0d
+MGS239	MGS490	focal	focal	3.0d
+MGS240	MGS244	focal	focal	3.0d
+MGS240	MGS245	focal	focal	2.0d
+MGS240	MGS247	focal	focal	3.0d
+MGS240	MGS249	focal	focal	3.0d
+MGS240	MGS253	focal	focal	2.0d
+MGS240	MGS307	focal	focal	3.0d
+MGS240	MGS315	focal	focal	1.0d father-son(orderUnknown)
+MGS240	MGS316	focal	focal	2.0d
+MGS240	MGS355	focal	focal	2.0d
+MGS240	MGS385	focal	focal	3.0d
+MGS240	MGS463	focal	focal	3.0d
+MGS241	MGS247	focal	focal	3.0d
+MGS241	MGS253	focal	focal	3.0d
+MGS241	MGS307	focal	focal	3.0d
+MGS241	MGS345	focal	focal	3.0d
+MGS241	MGS353	focal	focal	3.0d
+MGS241	MGS355	focal	focal	3.0d
+MGS241	MGS357	focal	focal	2.0d
+MGS241	MGS490	focal	focal	3.0d
+MGS242	MGS243	focal	focal	1.0d brothers
+MGS242	MGS245	focal	focal	3.0d
+MGS242	MGS247	focal	focal	2.0d
+MGS242	MGS248	focal	focal	3.0d
+MGS242	MGS253	focal	focal	3.0d
+MGS242	MGS315	focal	focal	3.0d
+MGS242	MGS316	focal	focal	3.0d
+MGS242	MGS345	focal	focal	2.0d
+MGS242	MGS355	focal	focal	3.0d
+MGS242	MGS385	focal	focal	3.0d
+MGS242	MGS490	focal	focal	3.0d
+MGS243	MGS245	focal	focal	3.0d
+MGS243	MGS247	focal	focal	2.0d
+MGS243	MGS248	focal	focal	3.0d
+MGS243	MGS253	focal	focal	3.0d
+MGS243	MGS315	focal	focal	3.0d
+MGS243	MGS316	focal	focal	3.0d
+MGS243	MGS345	focal	focal	2.0d
+MGS243	MGS355	focal	focal	3.0d
+MGS243	MGS385	focal	focal	3.0d
+MGS244	MGS245	focal	focal	2.0d
+MGS244	MGS247	focal	focal	3.0d
+MGS244	MGS248	focal	focal	3.0d
+MGS244	MGS249	focal	focal	1.0d siblings
+MGS244	MGS253	focal	focal	2.0d
+MGS244	MGS307	focal	focal	3.0d
+MGS244	MGS315	focal	focal	2.0d
+MGS244	MGS316	focal	focal	1.0d father-son(orderUnknown)
+MGS244	MGS355	focal	focal	2.0d
+MGS244	MGS385	focal	focal	3.0d
+MGS245	MGS246	focal	focal	3.0d
+MGS245	MGS247	focal	focal	1.0d brothers
+MGS245	MGS248	focal	focal	2.0d
+MGS245	MGS249	focal	focal	2.0d
+MGS245	MGS253	focal	focal	1.0d father-son(orderUnknown)
+MGS245	MGS307	focal	focal	2.0d
+MGS245	MGS315	focal	focal	1.0d
+MGS245	MGS316	focal	focal	1.0d brothers
+MGS245	MGS345	focal	focal	3.0d
+MGS245	MGS353	focal	focal	3.0d
+MGS245	MGS355	focal	focal	1.0d brothers
+MGS245	MGS357	focal	focal	3.0d
+MGS245	MGS365	focal	focal	3.0d
+MGS245	MGS385	focal	focal	2.0d
+MGS245	MGS463	focal	focal	3.0d
+MGS246	MGS247	focal	focal	3.0d
+MGS246	MGS253	focal	focal	3.0d
+MGS246	MGS276	focal	focal	3.0d
+MGS246	MGS315	focal	focal	3.0d
+MGS246	MGS345	focal	focal	2.0d
+MGS246	MGS355	focal	focal	3.0d
+MGS246	MGS357	focal	focal	3.0d
+MGS246	MGS490	focal	focal	3.0d
+MGS247	MGS248	focal	focal	1.0d father-daughter
+MGS247	MGS249	focal	focal	3.0d
+MGS247	MGS253	focal	focal	2.0d
+MGS247	MGS307	focal	focal	3.0d
+MGS247	MGS315	focal	focal	1.5d
+MGS247	MGS316	focal	focal	2.0d
+MGS247	MGS345	focal	focal	2.0d
+MGS247	MGS353	focal	focal	3.0d
+MGS247	MGS355	focal	focal	1.0d brothers
+MGS247	MGS357	focal	focal	3.0d
+MGS247	MGS365	focal	focal	3.0d
+MGS247	MGS385	focal	focal	2.0d
+MGS247	MGS490	focal	focal	3.0d
+MGS248	MGS249	focal	focal	3.0d
+MGS248	MGS315	focal	focal	3.0d
+MGS248	MGS316	focal	focal	3.0d
+MGS248	MGS345	focal	focal	3.0d
+MGS248	MGS355	focal	focal	2.0d
+MGS248	MGS385	focal	focal	2.0d
+MGS249	MGS253	focal	focal	2.0d
+MGS249	MGS307	focal	focal	3.0d
+MGS249	MGS315	focal	focal	2.0d
+MGS249	MGS316	focal	focal	1.0d daughter-father
+MGS249	MGS355	focal	focal	2.0d
+MGS249	MGS385	focal	focal	3.0d
+MGS253	MGS307	focal	focal	1.0d father-son(orderUnknown)
+MGS253	MGS314	focal	focal	3.0d
+MGS253	MGS315	focal	focal	1.0d father-son(orderUnknown)
+MGS253	MGS316	focal	focal	1.0d father-son(orderUnknown)
+MGS253	MGS345	focal	focal	2.0d
+MGS253	MGS355	focal	focal	1.0d
+MGS253	MGS357	focal	focal	2.0d
+MGS253	MGS463	focal	focal	2.0d
+MGS253	MGS490	focal	focal	3.0d
+MGS258	MGS267	focal	focal	2.0d
+MGS258	MGS268	focal	focal	3.0d
+MGS258	MGS269	focal	focal	2.0d
+MGS258	MGS270	focal	focal	3.0d
+MGS258	MGS323	focal	focal	3.0d
+MGS258	MGS324	focal	focal	2.0d
+MGS260	MGS266	focal	focal	3.0d
+MGS260	MGS270	focal	focal	3.0d
+MGS260	MGS292	focal	focal	2.0d
+MGS260	MGS303	focal	focal	3.0d
+MGS260	MGS317	focal	focal	1.0d brothers
+MGS260	MGS318	focal	focal	1.0d father-daughter
+MGS260	MGS432	focal	focal	3.0d
+MGS261	MGS410	focal	focal	2.0d
+MGS261	MGS414	focal	focal	3.0d
+MGS262	MGS273	focal	focal	1.0d mother-son
+MGS262	MGS407	focal	focal	2.0d
+MGS263	MGS474	focal	focal	2.0d
+MGS264	MGS265	focal	focal	1.0d siblings
+MGS264	MGS266	focal	focal	2.0d
+MGS264	MGS270	focal	focal	3.0d
+MGS264	MGS292	focal	focal	3.0d
+MGS264	MGS324	focal	focal	3.0d
+MGS265	MGS266	focal	focal	2.0d
+MGS265	MGS270	focal	focal	3.0d
+MGS265	MGS292	focal	focal	3.0d
+MGS265	MGS324	focal	focal	3.0d
+MGS266	MGS267	focal	focal	3.0d
+MGS266	MGS269	focal	focal	3.0d
+MGS266	MGS270	focal	focal	2.0d
+MGS266	MGS292	focal	focal	2.0d
+MGS266	MGS303	focal	focal	3.0d
+MGS266	MGS317	focal	focal	3.0d
+MGS266	MGS324	focal	focal	3.0d
+MGS266	MGS432	focal	focal	3.0d
+MGS267	MGS268	focal	focal	2.0d
+MGS267	MGS269	focal	focal	1.0d siblings
+MGS267	MGS270	focal	focal	2.0d
+MGS267	MGS289	focal	focal	3.0d
+MGS267	MGS292	focal	focal	3.0d
+MGS267	MGS323	focal	focal	2.0d
+MGS267	MGS324	focal	focal	1.0d sisters
+MGS267	MGS478	focal	focal	3.0d
+MGS267	MGS480	focal	focal	3.0d
+MGS268	MGS269	focal	focal	2.0d
+MGS268	MGS270	focal	focal	3.0d
+MGS268	MGS323	focal	focal	3.0d
+MGS268	MGS324	focal	focal	2.0d
+MGS269	MGS270	focal	focal	2.0d
+MGS269	MGS289	focal	focal	3.0d
+MGS269	MGS292	focal	focal	3.0d
+MGS269	MGS323	focal	focal	2.0d
+MGS269	MGS324	focal	focal	1.0d siblings
+MGS269	MGS478	focal	focal	3.0d
+MGS269	MGS480	focal	focal	3.0d
+MGS270	MGS289	focal	focal	3.0d
+MGS270	MGS292	focal	focal	2.0d
+MGS270	MGS317	focal	focal	3.0d
+MGS270	MGS323	focal	focal	3.0d
+MGS270	MGS324	focal	focal	2.0d
+MGS270	MGS432	focal	focal	3.0d
+MGS270	MGS480	focal	focal	3.0d
+MGS272	MGS274	focal	focal	2.0d
+MGS272	MGS275	focal	focal	1.0d
+MGS272	MGS280	focal	focal	2.0d
+MGS272	MGS312	focal	focal	3.0d
+MGS273	MGS308	focal	focal	3.0d
+MGS273	MGS407	focal	focal	2.0d
+MGS274	MGS275	focal	focal	3.0d
+MGS275	MGS280	focal	focal	2.0d
+MGS276	MGS277	focal	focal	1.0d mother-daughter(orderUnknown)
+MGS277	MGS332	focal	focal	3.0d
+MGS277	MGS333	focal	focal	3.0d
+MGS281	MGS291	focal	focal	2.0d
+MGS281	MGS312	focal	focal	3.0d
+MGS281	MGS386	focal	focal	3.0d
+MGS281	MGS411	focal	focal	2.0d
+MGS283	MGS291	focal	focal	3.0d
+MGS286	MGS344	focal	focal	1.0d father-son(orderUnknown)
+MGS288	MGS332	focal	focal	2.0d
+MGS288	MGS333	focal	focal	2.0d
+MGS288	MGS421	focal	focal	3.0d
+MGS288	MGS482	focal	focal	3.0d
+MGS289	MGS323	focal	focal	1.0d daughter-father
+MGS289	MGS324	focal	focal	2.0d
+MGS289	MGS325	focal	focal	3.0d
+MGS289	MGS410	focal	focal	3.0d
+MGS289	MGS413	focal	focal	1.0d mother-daughter(orderUnknown)
+MGS289	MGS414	focal	focal	2.0d
+MGS289	MGS478	focal	focal	1.0d siblings
+MGS289	MGS480	focal	focal	3.0d
+MGS291	MGS411	focal	focal	1.0d daughter-father
+MGS292	MGS303	focal	focal	2.0d
+MGS292	MGS317	focal	focal	2.0d
+MGS292	MGS324	focal	focal	3.0d
+MGS292	MGS432	focal	focal	1.0d father-daughter
+MGS293	MGS299	focal	focal	1.0d mother-daughter(orderUnknown)
+MGS293	MGS462	focal	focal	2.0d
+MGS295	MGS314	focal	focal	2.0d
+MGS295	MGS325	focal	focal	3.0d
+MGS295	MGS414	focal	focal	3.0d
+MGS295	MGS460	focal	focal	3.0d
+MGS299	MGS353	focal	focal	3.0d
+MGS299	MGS396	focal	focal	1.0d
+MGS299	MGS403	focal	focal	2.0d
+MGS299	MGS462	focal	focal	2.0d
+MGS303	MGS317	focal	focal	3.0d
+MGS303	MGS335	focal	focal	3.0d
+MGS303	MGS432	focal	focal	3.0d
+MGS306	MGS328	focal	focal	1.0d brothers
+MGS306	MGS417	focal	focal	1.0d
+MGS306	MGS423	focal	focal	2.0d
+MGS306	MGS446	focal	focal	2.0d
+MGS306	MGS482	focal	focal	2.0d
+MGS307	MGS315	focal	focal	2.0d
+MGS307	MGS316	focal	focal	2.0d
+MGS307	MGS345	focal	focal	3.0d
+MGS307	MGS355	focal	focal	2.0d
+MGS307	MGS357	focal	focal	2.0d
+MGS307	MGS463	focal	focal	3.0d
+MGS307	MGS490	focal	focal	2.0d
+MGS308	MGS310	focal	focal	3.0d
+MGS308	MGS311	focal	focal	2.0d
+MGS308	MGS312	focal	focal	2.0d
+MGS308	MGS313	focal	focal	2.0d
+MGS308	MGS386	focal	focal	3.0d
+MGS308	MGS389	focal	focal	3.0d
+MGS308	MGS447	focal	focal	1.0d mother-son
+MGS308	MGS449	focal	focal	3.0d
+MGS309	MGS312	focal	focal	3.0d
+MGS310	MGS311	focal	focal	1.0d brothers
+MGS310	MGS312	focal	focal	2.0d
+MGS310	MGS313	focal	focal	3.0d
+MGS310	MGS449	focal	focal	3.0d
+MGS311	MGS312	focal	focal	2.0d
+MGS311	MGS313	focal	focal	3.0d
+MGS311	MGS449	focal	focal	3.0d
+MGS312	MGS313	focal	focal	2.0d
+MGS312	MGS386	focal	focal	2.0d
+MGS312	MGS389	focal	focal	3.0d
+MGS312	MGS449	focal	focal	1.0d daughter-father
+MGS312	MGS450	focal	focal	3.0d
+MGS313	MGS386	focal	focal	3.0d
+MGS313	MGS449	focal	focal	3.0d
+MGS314	MGS341	focal	focal	3.0d
+MGS314	MGS353	focal	focal	2.0d
+MGS314	MGS396	focal	focal	3.0d
+MGS314	MGS457	focal	focal	2.0d
+MGS315	MGS316	focal	focal	1.0d brothers
+MGS315	MGS345	focal	focal	3.0d
+MGS315	MGS353	focal	focal	3.0d
+MGS315	MGS355	focal	focal	1.0d brothers
+MGS315	MGS357	focal	focal	3.0d
+MGS315	MGS365	focal	focal	3.0d
+MGS315	MGS385	focal	focal	2.0d
+MGS315	MGS463	focal	focal	3.0d
+MGS316	MGS345	focal	focal	3.0d
+MGS316	MGS353	focal	focal	3.0d
+MGS316	MGS355	focal	focal	1.0d brothers
+MGS316	MGS365	focal	focal	3.0d
+MGS316	MGS385	focal	focal	2.0d
+MGS316	MGS463	focal	focal	3.0d
+MGS317	MGS318	focal	focal	1.0d father-daughter
+MGS321	MGS322	focal	focal	1.0d father-son(orderUnknown)
+MGS323	MGS324	focal	focal	1.0d father-daughter
+MGS323	MGS325	focal	focal	2.0d
+MGS323	MGS410	focal	focal	2.0d
+MGS323	MGS414	focal	focal	1.0d father-son(orderUnknown)
+MGS323	MGS478	focal	focal	2.0d
+MGS323	MGS480	focal	focal	2.0d
+MGS324	MGS478	focal	focal	2.0d
+MGS324	MGS480	focal	focal	2.0d
+MGS325	MGS410	focal	focal	2.0d
+MGS325	MGS414	focal	focal	1.0d brothers
+MGS325	MGS478	focal	focal	3.0d
+MGS325	MGS480	focal	focal	3.0d
+MGS326	MGS332	focal	focal	3.0d
+MGS326	MGS333	focal	focal	3.0d
+MGS326	MGS420	focal	focal	2.0d
+MGS328	MGS385	focal	focal	3.0d
+MGS328	MGS417	focal	focal	1.0d father-son(orderUnknown)
+MGS328	MGS423	focal	focal	2.0d
+MGS328	MGS446	focal	focal	2.0d
+MGS328	MGS482	focal	focal	2.0d
+MGS331	MGS333	focal	focal	3.0d
+MGS332	MGS333	focal	focal	1.0d
+MGS333	MGS417	focal	focal	3.0d
+MGS333	MGS421	focal	focal	3.0d
+MGS333	MGS426	focal	focal	3.0d
+MGS335	MGS385	focal	focal	3.0d
+MGS341	MGS457	focal	focal	3.0d
+MGS345	MGS353	focal	focal	3.0d
+MGS345	MGS355	focal	focal	3.0d
+MGS345	MGS357	focal	focal	3.0d
+MGS345	MGS396	focal	focal	3.0d
+MGS345	MGS463	focal	focal	3.0d
+MGS345	MGS490	focal	focal	3.0d
+MGS353	MGS457	focal	focal	3.0d
+MGS355	MGS357	focal	focal	3.0d
+MGS355	MGS365	focal	focal	2.0d
+MGS355	MGS385	focal	focal	2.0d
+MGS355	MGS417	focal	focal	3.0d
+MGS355	MGS446	focal	focal	3.0d
+MGS355	MGS463	focal	focal	3.0d
+MGS355	MGS490	focal	focal	3.0d
+MGS357	MGS490	focal	focal	1.0d brothers
+MGS361	MGS413	focal	focal	3.0d
+MGS363	MGS421	focal	focal	1.0d brothers
+MGS363	MGS426	focal	focal	3.0d
+MGS365	MGS385	focal	focal	2.0d
+MGS365	MGS446	focal	focal	2.0d
+MGS370	MGS424	focal	focal	3.0d
+MGS385	MGS417	focal	focal	3.0d
+MGS385	MGS446	focal	focal	3.0d
+MGS386	MGS389	focal	focal	2.0d
+MGS386	MGS449	focal	focal	2.0d
+MGS389	MGS449	focal	focal	3.0d
+MGS389	MGS450	focal	focal	3.0d
+MGS396	MGS403	focal	focal	1.0d
+MGS396	MGS462	focal	focal	2.0d
+MGS403	MGS462	focal	focal	3.0d
+MGS410	MGS414	focal	focal	1.0d father-son(orderUnknown)
+MGS410	MGS478	focal	focal	3.0d
+MGS410	MGS480	focal	focal	3.0d
+MGS413	MGS478	focal	focal	1.0d daughter-father
+MGS414	MGS478	focal	focal	2.0d
+MGS414	MGS480	focal	focal	2.0d
+MGS417	MGS423	focal	focal	1.0d
+MGS417	MGS446	focal	focal	1.0d brothers
+MGS417	MGS482	focal	focal	2.0d
+MGS421	MGS424	focal	focal	2.0d
+MGS421	MGS426	focal	focal	3.0d
+MGS423	MGS446	focal	focal	1.0d mother-son
+MGS423	MGS482	focal	focal	3.0d
+MGS426	MGS432	focal	focal	3.0d
+MGS446	MGS482	focal	focal	3.0d
+MGS449	MGS450	focal	focal	3.0d
+MGS453	MGS457	focal	focal	1.0d daughter-father
+MGS453	MGS460	focal	focal	2.0d
+MGS457	MGS460	focal	focal	1.0d
+MGS478	MGS480	focal	focal	3.0d
+MS-43	MS-45	focal	focal	1.0d
+NIEcap1	NIEcap3a	focal	focal	1.0d brothers
+NIEcap1	NIEcap6	focal	focal	1.0d father-son
+NIEcap1	NIEcap9	focal	focal	1.0d son-father
+NIEcap12b	NIEcap9	focal	focal	1.0d brothers
+NIEcap3a	NIEcap6	focal	focal	2.5d
+NIEcap3a	NIEcap9	focal	focal	1.0d son-father
+NIEcap6	NIEcap9	focal	focal	2.5d
+OBT-3	OBT-56	focal	focal	1.0d
+PTL002	PTL003	focal	focal	1.0d Parent-offspring(orderUnknown)
+PTL002	PTL004	focal	focal	2.0d
+PTL013	TGH058	focal	focal	3.0d
+R10665	R10666	focal	focal	2.5d
+RKC002	RKC030	focal	focal	1.0d brothers
+RKC002	RKC031	focal	focal	1.0d brothers
+RKC002	RKC033	focal	focal	1.0d father-son
+RKC002	RKC035	focal	focal	2.5d
+RKC002	RKC036	focal	focal	2.5d
+RKC002	RKC038	focal	focal	2.0d
+RKC002	RKC039	focal	focal	2.5d
+RKC002	RKC042	focal	focal	2.0d
+RKC002	RKC046	focal	focal	2.5d
+RKC002	RKC047	focal	focal	2.0d
+RKC002	RKF238	focal	focal	2.5d
+RKC005	RKC012	focal	focal	1.0d father-son
+RKC005	RKC024	focal	focal	2.5d
+RKC007	RKC008	focal	focal	1.0d daughter-mother
+RKC007	RKC009	focal	focal	1.0d son-mother
+RKC007	RKC017	focal	focal	1.0d sisters
+RKC008	RKC009	focal	focal	2.0d
+RKC008	RKC017	focal	focal	2.5d
+RKC008	RKC018	focal	focal	2.0d
+RKC008	RKC021	focal	focal	1.0d father-daughter
+RKC008	RKF088	focal	focal	2.5d
+RKC009	RKC017	focal	focal	2.5d
+RKC009	RKC018	focal	focal	1.0d father-son
+RKC009	RKC021	focal	focal	2.5d
+RKC010	RKC027	focal	focal	1.0d mother-son
+RKC010	RKF187	focal	focal	2.0d
+RKC011	RKC012	focal	focal	2.5d
+RKC011	RKC024	focal	focal	2.0d
+RKC011	RKC027	focal	focal	1.0d father-son
+RKC011	RKC028	focal	focal	1.0d father-son
+RKC011	RKC029	focal	focal	1.0d father-daughter
+RKC011	RKC038	focal	focal	2.5d
+RKC011	RKC043	focal	focal	2.0d
+RKC011	RKC044	focal	focal	1.0d mother-son
+RKC011	RKF014	focal	focal	2.5d
+RKC012	RKC024	focal	focal	1.0d father-daughter
+RKC012	RKC028	focal	focal	2.0d
+RKC012	RKC039	focal	focal	2.0d
+RKC012	RKC047	focal	focal	2.5d
+RKC012	RKF014	focal	focal	2.5d
+RKC013	RKC029	focal	focal	1.0d mother-daughter
+RKC015	RKC019	focal	focal	2.5d
+RKC018	RKC021	focal	focal	1.0d father-son
+RKC018	RKF088	focal	focal	2.5d
+RKC019	RKC020	focal	focal	1.0d father-daughter
+RKC019	RKC023	focal	focal	1.0d mother-daughter
+RKC020	RKC023	focal	focal	1.0d siblings
+RKC020	RKF002	focal	focal	2.5d
+RKC020	RKF014	focal	focal	2.5d
+RKC020	RKF016	focal	focal	2.0d
+RKC020	RKF042	focal	focal	2.5d
+RKC020	RKF100	focal	focal	2.5d
+RKC020	RKF140	focal	focal	2.0d
+RKC020	RKF142	focal	focal	1.0d father-son
+RKC020	RKF199	focal	focal	2.0d
+RKC020	RKF209	focal	focal	2.5d
+RKC021	RKC039	focal	focal	2.0d
+RKC021	RKF088	focal	focal	1.0d son-father
+RKC023	RKF002	focal	focal	2.5d
+RKC023	RKF014	focal	focal	2.5d
+RKC023	RKF016	focal	focal	2.0d
+RKC023	RKF042	focal	focal	2.5d
+RKC023	RKF100	focal	focal	2.5d
+RKC023	RKF140	focal	focal	2.0d
+RKC023	RKF142	focal	focal	1.0d father-daughter
+RKC023	RKF199	focal	focal	2.5d
+RKC023	RKF209	focal	focal	2.0d
+RKC023	RKF238	focal	focal	2.5d
+RKC024	RKC028	focal	focal	1.0d mother-son
+RKC024	RKF014	focal	focal	2.0d
+RKC025	RKC038	focal	focal	2.5d
+RKC025	RKC040	focal	focal	2.0d
+RKC025	RKC043	focal	focal	2.5d
+RKC025	RKC045	focal	focal	2.0d
+RKC027	RKC028	focal	focal	2.5d
+RKC027	RKC029	focal	focal	2.5d
+RKC027	RKC043	focal	focal	2.5d
+RKC027	RKC044	focal	focal	2.0d
+RKC028	RKC029	focal	focal	2.0d
+RKC028	RKC033	focal	focal	2.5d
+RKC028	RKC036	focal	focal	2.0d
+RKC028	RKC038	focal	focal	1.0d son-father
+RKC028	RKF014	focal	focal	1.0d daughter-father
+RKC029	RKC043	focal	focal	2.5d
+RKC029	RKC044	focal	focal	2.5d
+RKC030	RKC031	focal	focal	1.0d brothers
+RKC030	RKC033	focal	focal	1.0d father-son
+RKC030	RKC035	focal	focal	2.0d
+RKC030	RKC036	focal	focal	2.0d
+RKC030	RKC038	focal	focal	2.5d
+RKC030	RKC039	focal	focal	2.5d
+RKC030	RKC042	focal	focal	2.5d
+RKC030	RKC046	focal	focal	2.5d
+RKC030	RKC047	focal	focal	2.5d
+RKC030	RKF238	focal	focal	2.5d
+RKC031	RKC033	focal	focal	1.0d father-son
+RKC031	RKC035	focal	focal	1.0d son-father
+RKC031	RKC036	focal	focal	2.0d
+RKC031	RKC038	focal	focal	2.0d
+RKC031	RKC039	focal	focal	2.5d
+RKC031	RKC042	focal	focal	2.0d
+RKC031	RKC046	focal	focal	2.0d
+RKC031	RKC047	focal	focal	2.5d
+RKC031	RKC050	focal	focal	2.5d
+RKC031	RKF238	focal	focal	1.0d father-daughter
+RKC032	RKC035	focal	focal	1.0d mother-son
+RKC032	RKC046	focal	focal	2.5d
+RKC032	RKC050	focal	focal	2.0d
+RKC033	RKC035	focal	focal	2.5d
+RKC033	RKC036	focal	focal	1.0d father-son
+RKC033	RKC038	focal	focal	1.0d father-son
+RKC033	RKC039	focal	focal	2.0d
+RKC033	RKC042	focal	focal	1.0d father-son
+RKC033	RKC046	focal	focal	2.5d
+RKC033	RKC047	focal	focal	1.0d brothers
+RKC033	RKF238	focal	focal	2.5d
+RKC034	RKC045	focal	focal	1.0d mother-son
+RKC035	RKC042	focal	focal	2.5d
+RKC035	RKC046	focal	focal	2.0d
+RKC035	RKC050	focal	focal	2.0d
+RKC035	RKF238	focal	focal	2.0d
+RKC036	RKC038	focal	focal	1.0d brothers
+RKC036	RKC042	focal	focal	2.5d
+RKC036	RKC047	focal	focal	2.5d
+RKC038	RKC039	focal	focal	2.5d
+RKC038	RKC042	focal	focal	2.0d
+RKC038	RKC043	focal	focal	2.0d
+RKC038	RKC045	focal	focal	2.5d
+RKC038	RKC047	focal	focal	2.5d
+RKC038	RKF014	focal	focal	2.0d
+RKC039	RKC047	focal	focal	1.0d father-son
+RKC040	RKC043	focal	focal	2.5d
+RKC040	RKC045	focal	focal	2.0d
+RKC042	RKC047	focal	focal	2.5d
+RKC042	RKF238	focal	focal	2.5d
+RKC043	RKC044	focal	focal	1.0d
+RKC043	RKC045	focal	focal	2.5d
+RKC044	RKF150	focal	focal	2.0d
+RKC046	RKC050	focal	focal	1.0d brothers
+RKC051	RKC052	focal	focal	1.0d brothers
+RKF002	RKF010	focal	focal	2.5d
+RKF002	RKF016	focal	focal	2.0d
+RKF002	RKF042	focal	focal	2.0d
+RKF002	RKF047	focal	focal	2.5d
+RKF002	RKF140	focal	focal	2.5d
+RKF002	RKF142	focal	focal	1.0d father-daughter
+RKF002	RKF199	focal	focal	1.0d siblings
+RKF002	RKF209	focal	focal	2.0d
+RKF002	RKF218	focal	focal	2.5d
+RKF004	RKF139	focal	focal	1.0d son-mother
+RKF005	RKF162	focal	focal	1.0d mother-daughter
+RKF010	RKF012	focal	focal	2.5d
+RKF010	RKF013	focal	focal	2.5d
+RKF010	RKF016	focal	focal	2.0d
+RKF010	RKF020	focal	focal	2.0d
+RKF010	RKF023	focal	focal	2.5d
+RKF010	RKF028	focal	focal	1.0d
+RKF010	RKF042	focal	focal	1.0d father-son
+RKF010	RKF047	focal	focal	2.5d
+RKF010	RKF127	focal	focal	2.5d
+RKF010	RKF142	focal	focal	2.0d
+RKF010	RKF152	focal	focal	2.5d
+RKF010	RKF184	focal	focal	2.5d
+RKF010	RKF198	focal	focal	2.5d
+RKF010	RKF209	focal	focal	2.5d
+RKF010	RKF218	focal	focal	1.0d brothers
+RKF011	RKF099	focal	focal	1.0d
+RKF011	RKF191	focal	focal	1.0d mother-son
+RKF012	RKF013	focal	focal	1.0d father-son
+RKF012	RKF015	focal	focal	2.5d
+RKF012	RKF016	focal	focal	2.5d
+RKF012	RKF019	focal	focal	1.0d
+RKF012	RKF042	focal	focal	1.0d father-son
+RKF012	RKF047	focal	focal	2.0d
+RKF012	RKF100	focal	focal	1.0d father-son
+RKF012	RKF142	focal	focal	2.0d
+RKF012	RKF144	focal	focal	1.0d father-daughter
+RKF012	RKF160	focal	focal	2.5d
+RKF012	RKF191	focal	focal	2.5d
+RKF012	RKF209	focal	focal	2.5d
+RKF012	RKF218	focal	focal	2.5d
+RKF012	RKF231	focal	focal	2.5d
+RKF013	RKF015	focal	focal	2.0d
+RKF013	RKF017	focal	focal	1.0d mother-son
+RKF013	RKF019	focal	focal	1.0d brothers
+RKF013	RKF042	focal	focal	2.0d
+RKF013	RKF100	focal	focal	2.0d
+RKF013	RKF127	focal	focal	2.0d
+RKF013	RKF142	focal	focal	2.5d
+RKF013	RKF144	focal	focal	2.5d
+RKF013	RKF152	focal	focal	2.5d
+RKF013	RKF231	focal	focal	2.5d
+RKF014	RKF016	focal	focal	2.0d
+RKF014	RKF100	focal	focal	2.0d
+RKF014	RKF140	focal	focal	1.0d mother-daughter
+RKF014	RKF142	focal	focal	2.0d
+RKF014	RKF199	focal	focal	2.5d
+RKF014	RKF209	focal	focal	2.5d
+RKF014	RKF238	focal	focal	2.0d
+RKF015	RKF017	focal	focal	2.0d
+RKF015	RKF019	focal	focal	1.0d father-son
+RKF015	RKF023	focal	focal	2.0d
+RKF015	RKF120	focal	focal	1.0d
+RKF015	RKF144	focal	focal	2.5d
+RKF015	RKF231	focal	focal	1.0d brothers
+RKF016	RKF037	focal	focal	2.5d
+RKF016	RKF042	focal	focal	1.0d father-son
+RKF016	RKF047	focal	focal	2.0d
+RKF016	RKF100	focal	focal	2.0d
+RKF016	RKF140	focal	focal	1.0d mother-son
+RKF016	RKF142	focal	focal	1.0d brothers
+RKF016	RKF152	focal	focal	2.5d
+RKF016	RKF199	focal	focal	2.0d
+RKF016	RKF209	focal	focal	1.0d siblings
+RKF016	RKF218	focal	focal	2.0d
+RKF016	RKF238	focal	focal	2.0d
+RKF017	RKF019	focal	focal	1.0d mother-son
+RKF017	RKF127	focal	focal	1.0d mother-son
+RKF017	RKF231	focal	focal	2.0d
+RKF018	RKF020	focal	focal	1.0d mother-son
+RKF018	RKF184	focal	focal	1.0d
+RKF019	RKF042	focal	focal	2.5d
+RKF019	RKF100	focal	focal	2.5d
+RKF019	RKF127	focal	focal	2.0d
+RKF019	RKF144	focal	focal	2.0d
+RKF019	RKF231	focal	focal	1.0d father-son
+RKF020	RKF028	focal	focal	2.0d
+RKF020	RKF042	focal	focal	2.5d
+RKF020	RKF127	focal	focal	2.5d
+RKF020	RKF184	focal	focal	1.0d brothers
+RKF020	RKF198	focal	focal	2.5d
+RKF020	RKF218	focal	focal	1.0d father-son
+RKF023	RKF120	focal	focal	1.0d
+RKF023	RKF231	focal	focal	2.5d
+RKF025	RKF090	focal	focal	1.0d
+RKF025	RKF092	focal	focal	1.0d siblings
+RKF025	RKF095	focal	focal	1.0d siblings
+RKF026	RKF027	focal	focal	1.0d father-son
+RKF028	RKF127	focal	focal	2.0d
+RKF028	RKF184	focal	focal	2.0d
+RKF028	RKF198	focal	focal	2.5d
+RKF028	RKF218	focal	focal	1.0d mother-son
+RKF029	RKF031	focal	focal	1.0d brothers
+RKF029	RKF032	focal	focal	2.0d
+RKF029	RKF033	focal	focal	2.0d
+RKF029	RKF034	focal	focal	2.0d
+RKF029	RKF036	focal	focal	2.5d
+RKF029	RKF040	focal	focal	1.0d brothers
+RKF029	RKF041	focal	focal	2.5d
+RKF029	RKF046	focal	focal	2.0d
+RKF029	RKF047	focal	focal	2.5d
+RKF029	RKF139	focal	focal	2.0d
+RKF029	RKF141	focal	focal	1.0d brothers
+RKF029	RKF155	focal	focal	2.0d
+RKF029	RKF157	focal	focal	1.0d brothers
+RKF029	RKF158	focal	focal	2.5d
+RKF029	RKF170	focal	focal	2.0d
+RKF029	RKF210	focal	focal	2.0d
+RKF029	RKF213	focal	focal	1.0d brothers
+RKF029	RKF219	focal	focal	2.0d
+RKF031	RKF032	focal	focal	2.5d
+RKF031	RKF033	focal	focal	2.0d
+RKF031	RKF034	focal	focal	2.0d
+RKF031	RKF036	focal	focal	1.0d son-father
+RKF031	RKF040	focal	focal	2.0d
+RKF031	RKF041	focal	focal	2.5d
+RKF031	RKF046	focal	focal	2.0d
+RKF031	RKF139	focal	focal	2.0d
+RKF031	RKF141	focal	focal	1.0d brothers
+RKF031	RKF155	focal	focal	1.0d son-father
+RKF031	RKF157	focal	focal	1.0d brothers
+RKF031	RKF158	focal	focal	2.0d
+RKF031	RKF170	focal	focal	2.0d
+RKF031	RKF210	focal	focal	2.0d
+RKF031	RKF213	focal	focal	1.0d brothers
+RKF031	RKF219	focal	focal	1.0d son-father
+RKF032	RKF040	focal	focal	1.0d father-son
+RKF032	RKF041	focal	focal	1.0d brothers
+RKF032	RKF046	focal	focal	2.0d
+RKF032	RKF141	focal	focal	2.0d
+RKF032	RKF157	focal	focal	2.5d
+RKF032	RKF210	focal	focal	2.5d
+RKF032	RKF212	focal	focal	1.0d mother-son
+RKF032	RKF213	focal	focal	2.5d
+RKF033	RKF034	focal	focal	1.0d brothers
+RKF033	RKF040	focal	focal	2.5d
+RKF033	RKF139	focal	focal	2.5d
+RKF033	RKF141	focal	focal	2.0d
+RKF033	RKF143	focal	focal	1.0d mother-son
+RKF033	RKF155	focal	focal	2.5d
+RKF033	RKF157	focal	focal	2.0d
+RKF033	RKF170	focal	focal	1.0d brothers
+RKF033	RKF210	focal	focal	2.5d
+RKF033	RKF213	focal	focal	1.0d father-son
+RKF033	RKF219	focal	focal	2.5d
+RKF034	RKF040	focal	focal	2.5d
+RKF034	RKF139	focal	focal	2.5d
+RKF034	RKF141	focal	focal	2.5d
+RKF034	RKF143	focal	focal	1.0d mother-son
+RKF034	RKF157	focal	focal	2.0d
+RKF034	RKF170	focal	focal	1.0d brothers
+RKF034	RKF210	focal	focal	2.5d
+RKF034	RKF213	focal	focal	1.0d father-son
+RKF036	RKF040	focal	focal	2.5d
+RKF036	RKF141	focal	focal	2.0d
+RKF036	RKF153	focal	focal	1.0d mother-son
+RKF036	RKF155	focal	focal	1.0d brothers
+RKF036	RKF157	focal	focal	2.0d
+RKF036	RKF158	focal	focal	2.0d
+RKF036	RKF210	focal	focal	2.5d
+RKF036	RKF213	focal	focal	2.0d
+RKF036	RKF219	focal	focal	1.0d brothers
+RKF037	RKF042	focal	focal	2.0d
+RKF037	RKF047	focal	focal	1.0d father-daughter
+RKF037	RKF160	focal	focal	1.0d siblings
+RKF037	RKF211	focal	focal	1.0d mother-daughter
+RKF038	RKF042	focal	focal	2.0d
+RKF038	RKF099	focal	focal	2.5d
+RKF038	RKF118	focal	focal	1.0d brothers
+RKF038	RKF152	focal	focal	1.0d
+RKF038	RKF156	focal	focal	1.0d brothers
+RKF038	RKF162	focal	focal	2.5d
+RKF038	RKF191	focal	focal	2.5d
+RKF038	RKF209	focal	focal	2.5d
+RKF038	RKF235	focal	focal	1.0d father-son
+RKF040	RKF041	focal	focal	1.0d son-father
+RKF040	RKF046	focal	focal	1.0d son-father
+RKF040	RKF047	focal	focal	2.5d
+RKF040	RKF139	focal	focal	2.5d
+RKF040	RKF141	focal	focal	1.0d brothers
+RKF040	RKF155	focal	focal	2.5d
+RKF040	RKF157	focal	focal	2.0d
+RKF040	RKF170	focal	focal	2.5d
+RKF040	RKF210	focal	focal	2.0d
+RKF040	RKF213	focal	focal	1.0d brothers
+RKF040	RKF219	focal	focal	2.5d
+RKF041	RKF046	focal	focal	2.5d
+RKF041	RKF141	focal	focal	2.0d
+RKF041	RKF157	focal	focal	2.5d
+RKF041	RKF212	focal	focal	1.0d mother-son
+RKF041	RKF213	focal	focal	2.5d
+RKF042	RKF047	focal	focal	1.0d brothers
+RKF042	RKF099	focal	focal	2.5d
+RKF042	RKF100	focal	focal	2.5d
+RKF042	RKF118	focal	focal	2.5d
+RKF042	RKF127	focal	focal	2.5d
+RKF042	RKF142	focal	focal	1.0d son-father
+RKF042	RKF152	focal	focal	1.0d
+RKF042	RKF156	focal	focal	2.0d
+RKF042	RKF157	focal	focal	2.5d
+RKF042	RKF160	focal	focal	2.0d
+RKF042	RKF184	focal	focal	2.5d
+RKF042	RKF191	focal	focal	2.0d
+RKF042	RKF198	focal	focal	2.0d
+RKF042	RKF199	focal	focal	2.5d
+RKF042	RKF209	focal	focal	1.0d father-daughter
+RKF042	RKF218	focal	focal	1.0d son-father
+RKF043	RKF046	focal	focal	1.0d son-mother
+RKF046	RKF141	focal	focal	2.0d
+RKF046	RKF157	focal	focal	2.5d
+RKF046	RKF213	focal	focal	2.0d
+RKF047	RKF141	focal	focal	2.5d
+RKF047	RKF142	focal	focal	2.0d
+RKF047	RKF152	focal	focal	2.0d
+RKF047	RKF157	focal	focal	2.5d
+RKF047	RKF160	focal	focal	1.0d son-father
+RKF047	RKF209	focal	focal	2.5d
+RKF047	RKF213	focal	focal	2.5d
+RKF047	RKF218	focal	focal	2.0d
+RKF050	RKF087	focal	focal	2.5d
+RKF050	RKF172	focal	focal	2.0d
+RKF050	RKF175	focal	focal	1.0d father-son
+RKF052	RKF087	focal	focal	2.5d
+RKF052	RKF172	focal	focal	1.0d father-son
+RKF052	RKF173	focal	focal	1.0d brothers
+RKF052	RKF175	focal	focal	2.0d
+RKF053	RKF077	focal	focal	1.0d
+RKF053	RKF110	focal	focal	2.0d
+RKF053	RKF121	focal	focal	2.0d
+RKF053	RKF124	focal	focal	1.0d brothers
+RKF053	RKF126	focal	focal	1.0d brothers
+RKF053	RKF194	focal	focal	2.5d
+RKF053	RKF195	focal	focal	2.0d
+RKF053	RKF196	focal	focal	1.0d brothers
+RKF055	RKF122	focal	focal	1.0d
+RKF060	RKF076	focal	focal	1.0d father-son
+RKF060	RKF080	focal	focal	2.5d
+RKF060	RKF114	focal	focal	2.5d
+RKF060	RKF178	focal	focal	1.0d siblings
+RKF060	RKF186	focal	focal	1.0d
+RKF060	RKF193	focal	focal	1.0d son-father
+RKF061	RKF081	focal	focal	1.0d mother-daughter
+RKF061	RKF088	focal	focal	2.5d
+RKF061	RKF098	focal	focal	2.5d
+RKF061	RKF104	focal	focal	2.5d
+RKF061	RKF131	focal	focal	2.5d
+RKF061	RKF145	focal	focal	1.0d mother-son
+RKF062	RKF067	focal	focal	2.0d
+RKF062	RKF129	focal	focal	2.0d
+RKF062	RKF174	focal	focal	1.0d father-daughter
+RKF062	RKF176	focal	focal	1.0d brothers
+RKF062	RKF201	focal	focal	2.5d
+RKF064	RKF079	focal	focal	1.0d father-son
+RKF064	RKF136	focal	focal	2.0d
+RKF064	RKF147	focal	focal	1.0d son-father
+RKF064	RKF148	focal	focal	2.0d
+RKF064	RKF207	focal	focal	2.5d
+RKF064	RKF226	focal	focal	2.0d
+RKF064	RKF237	focal	focal	2.0d
+RKF067	RKF129	focal	focal	1.0d mother-son
+RKF067	RKF176	focal	focal	2.0d
+RKF067	RKF201	focal	focal	2.0d
+RKF071	RKF172	focal	focal	2.5d
+RKF074	RKF227	focal	focal	1.0d
+RKF076	RKF080	focal	focal	2.0d
+RKF076	RKF178	focal	focal	1.0d
+RKF076	RKF186	focal	focal	1.0d father-son
+RKF076	RKF193	focal	focal	2.5d
+RKF076	RKF234	focal	focal	2.5d
+RKF077	RKF110	focal	focal	2.5d
+RKF077	RKF121	focal	focal	2.0d
+RKF077	RKF124	focal	focal	1.0d
+RKF077	RKF126	focal	focal	1.0d
+RKF077	RKF182	focal	focal	2.5d
+RKF077	RKF194	focal	focal	2.0d
+RKF077	RKF195	focal	focal	2.5d
+RKF077	RKF196	focal	focal	1.0d
+RKF078	RKF114	focal	focal	2.5d
+RKF078	RKF193	focal	focal	1.0d son-mother
+RKF079	RKF136	focal	focal	2.5d
+RKF079	RKF147	focal	focal	2.5d
+RKF080	RKF178	focal	focal	2.0d
+RKF080	RKF186	focal	focal	2.0d
+RKF080	RKF220	focal	focal	2.0d
+RKF080	RKF228	focal	focal	2.0d
+RKF080	RKF234	focal	focal	2.0d
+RKF081	RKF088	focal	focal	2.5d
+RKF081	RKF098	focal	focal	2.0d
+RKF081	RKF131	focal	focal	2.0d
+RKF081	RKF145	focal	focal	1.0d siblings
+RKF081	RKF164	focal	focal	2.5d
+RKF081	RKF180	focal	focal	1.0d
+RKF083	RKF114	focal	focal	1.0d mother-son
+RKF084	RKF228	focal	focal	1.0d mother-daughter
+RKF087	RKF172	focal	focal	1.0d brothers
+RKF087	RKF173	focal	focal	2.0d
+RKF087	RKF175	focal	focal	2.0d
+RKF088	RKF145	focal	focal	2.5d
+RKF088	RKF180	focal	focal	2.5d
+RKF088	RKF230	focal	focal	2.5d
+RKF089	RKF093	focal	focal	1.0d mother-daughter
+RKF089	RKF230	focal	focal	2.0d
+RKF090	RKF092	focal	focal	1.0d
+RKF090	RKF095	focal	focal	1.0d
+RKF092	RKF095	focal	focal	1.0d brothers
+RKF093	RKF230	focal	focal	1.0d
+RKF094	RKF187	focal	focal	2.0d
+RKF094	RKF217	focal	focal	2.0d
+RKF098	RKF104	focal	focal	2.0d
+RKF098	RKF131	focal	focal	1.0d brothers
+RKF098	RKF145	focal	focal	2.5d
+RKF098	RKF180	focal	focal	2.0d
+RKF098	RKF192	focal	focal	2.5d
+RKF099	RKF118	focal	focal	2.0d
+RKF099	RKF152	focal	focal	1.0d
+RKF099	RKF156	focal	focal	2.5d
+RKF099	RKF162	focal	focal	2.5d
+RKF099	RKF191	focal	focal	1.0d brothers
+RKF100	RKF140	focal	focal	1.0d
+RKF100	RKF142	focal	focal	2.0d
+RKF100	RKF144	focal	focal	2.0d
+RKF100	RKF199	focal	focal	2.5d
+RKF100	RKF209	focal	focal	2.0d
+RKF100	RKF238	focal	focal	2.0d
+RKF103	RKF107	focal	focal	1.0d father-daughter
+RKF104	RKF108	focal	focal	1.0d
+RKF104	RKF131	focal	focal	2.5d
+RKF104	RKF192	focal	focal	1.0d brothers
+RKF105	RKF109	focal	focal	1.0d mother-son
+RKF105	RKF117	focal	focal	1.0d mother-son
+RKF105	RKF122	focal	focal	2.0d
+RKF105	RKF203	focal	focal	2.0d
+RKF106	RKF183	focal	focal	2.0d
+RKF108	RKF192	focal	focal	1.0d
+RKF109	RKF117	focal	focal	1.0d brothers
+RKF109	RKF122	focal	focal	2.0d
+RKF109	RKF133	focal	focal	2.5d
+RKF109	RKF203	focal	focal	2.0d
+RKF110	RKF124	focal	focal	2.0d
+RKF110	RKF126	focal	focal	1.0d son-father
+RKF110	RKF196	focal	focal	2.0d
+RKF113	RKF116	focal	focal	1.0d mother-daughter
+RKF113	RKF121	focal	focal	2.5d
+RKF113	RKF194	focal	focal	2.5d
+RKF113	RKF195	focal	focal	2.0d
+RKF113	RKF196	focal	focal	2.5d
+RKF114	RKF193	focal	focal	1.0d son-father
+RKF115	RKF200	focal	focal	2.0d
+RKF117	RKF122	focal	focal	2.5d
+RKF117	RKF133	focal	focal	2.0d
+RKF117	RKF203	focal	focal	2.0d
+RKF118	RKF152	focal	focal	1.0d
+RKF118	RKF156	focal	focal	1.0d brothers
+RKF118	RKF162	focal	focal	1.0d father-daughter
+RKF118	RKF191	focal	focal	2.0d
+RKF118	RKF235	focal	focal	1.0d father-daughter
+RKF120	RKF231	focal	focal	1.0d mother-son
+RKF121	RKF124	focal	focal	2.0d
+RKF121	RKF126	focal	focal	2.0d
+RKF121	RKF194	focal	focal	1.0d brothers
+RKF121	RKF195	focal	focal	1.0d siblings
+RKF121	RKF196	focal	focal	1.0d father-son
+RKF122	RKF203	focal	focal	2.5d
+RKF124	RKF126	focal	focal	1.0d brothers
+RKF124	RKF194	focal	focal	2.0d
+RKF124	RKF195	focal	focal	2.0d
+RKF124	RKF196	focal	focal	1.0d brothers
+RKF126	RKF194	focal	focal	2.5d
+RKF126	RKF195	focal	focal	2.5d
+RKF126	RKF196	focal	focal	1.0d brothers
+RKF127	RKF184	focal	focal	2.0d
+RKF127	RKF198	focal	focal	2.5d
+RKF127	RKF218	focal	focal	1.0d father-son
+RKF129	RKF176	focal	focal	2.0d
+RKF129	RKF201	focal	focal	1.0d father-son
+RKF131	RKF145	focal	focal	2.5d
+RKF131	RKF180	focal	focal	2.0d
+RKF131	RKF192	focal	focal	2.5d
+RKF136	RKF147	focal	focal	2.0d
+RKF136	RKF148	focal	focal	2.5d
+RKF136	RKF207	focal	focal	2.0d
+RKF136	RKF226	focal	focal	2.0d
+RKF136	RKF237	focal	focal	1.0d father-daughter
+RKF139	RKF141	focal	focal	2.0d
+RKF139	RKF157	focal	focal	1.0d father-son
+RKF139	RKF170	focal	focal	2.5d
+RKF139	RKF213	focal	focal	2.0d
+RKF139	RKF219	focal	focal	2.5d
+RKF140	RKF142	focal	focal	1.0d son-mother
+RKF140	RKF199	focal	focal	2.0d
+RKF140	RKF209	focal	focal	1.0d mother-daughter
+RKF140	RKF238	focal	focal	1.0d mother-daughter
+RKF141	RKF155	focal	focal	2.0d
+RKF141	RKF157	focal	focal	1.0d brothers
+RKF141	RKF158	focal	focal	2.5d
+RKF141	RKF170	focal	focal	2.5d
+RKF141	RKF210	focal	focal	2.0d
+RKF141	RKF213	focal	focal	1.0d brothers
+RKF141	RKF219	focal	focal	2.0d
+RKF142	RKF152	focal	focal	2.5d
+RKF142	RKF160	focal	focal	2.5d
+RKF142	RKF199	focal	focal	1.0d father-son
+RKF142	RKF209	focal	focal	1.0d siblings
+RKF142	RKF218	focal	focal	2.0d
+RKF142	RKF238	focal	focal	2.5d
+RKF143	RKF170	focal	focal	1.0d son-mother
+RKF144	RKF231	focal	focal	2.5d
+RKF145	RKF164	focal	focal	2.5d
+RKF145	RKF180	focal	focal	1.0d
+RKF145	RKF181	focal	focal	2.5d
+RKF147	RKF148	focal	focal	1.0d son-father
+RKF147	RKF164	focal	focal	2.5d
+RKF147	RKF182	focal	focal	2.0d
+RKF147	RKF185	focal	focal	2.0d
+RKF147	RKF207	focal	focal	1.0d son-mother
+RKF147	RKF226	focal	focal	1.0d brothers
+RKF147	RKF237	focal	focal	1.0d brothers
+RKF148	RKF163	focal	focal	2.5d
+RKF148	RKF164	focal	focal	2.0d
+RKF148	RKF182	focal	focal	1.0d father-son
+RKF148	RKF185	focal	focal	1.0d mother-son
+RKF148	RKF226	focal	focal	1.0d father-son
+RKF148	RKF237	focal	focal	1.0d father-son
+RKF151	RKF158	focal	focal	1.0d mother-daughter
+RKF151	RKF221	focal	focal	1.0d mother-daughter
+RKF152	RKF156	focal	focal	1.0d
+RKF152	RKF162	focal	focal	2.0d
+RKF152	RKF191	focal	focal	1.0d
+RKF152	RKF209	focal	focal	2.5d
+RKF152	RKF218	focal	focal	2.5d
+RKF153	RKF155	focal	focal	1.0d son-mother
+RKF153	RKF158	focal	focal	2.5d
+RKF153	RKF219	focal	focal	1.0d son-mother
+RKF155	RKF157	focal	focal	2.0d
+RKF155	RKF158	focal	focal	2.0d
+RKF155	RKF210	focal	focal	2.5d
+RKF155	RKF213	focal	focal	2.0d
+RKF155	RKF219	focal	focal	1.0d brothers
+RKF156	RKF162	focal	focal	2.0d
+RKF156	RKF191	focal	focal	2.0d
+RKF156	RKF209	focal	focal	2.5d
+RKF156	RKF235	focal	focal	1.0d
+RKF157	RKF158	focal	focal	2.5d
+RKF157	RKF170	focal	focal	2.0d
+RKF157	RKF210	focal	focal	2.0d
+RKF157	RKF213	focal	focal	1.0d brothers
+RKF157	RKF219	focal	focal	2.0d
+RKF158	RKF213	focal	focal	2.5d
+RKF158	RKF219	focal	focal	1.0d father-daughter
+RKF158	RKF221	focal	focal	2.5d
+RKF160	RKF211	focal	focal	1.0d
+RKF160	RKF218	focal	focal	2.5d
+RKF162	RKF191	focal	focal	2.5d
+RKF162	RKF235	focal	focal	2.5d
+RKF163	RKF164	focal	focal	1.0d son-father
+RKF163	RKF180	focal	focal	2.0d
+RKF163	RKF181	focal	focal	1.0d brothers
+RKF163	RKF185	focal	focal	2.5d
+RKF164	RKF180	focal	focal	1.0d
+RKF164	RKF181	focal	focal	1.0d father-son
+RKF164	RKF185	focal	focal	1.0d mother-son
+RKF164	RKF226	focal	focal	2.5d
+RKF165	RKF271	focal	focal	1.0d siblings
+RKF165	RKO016	focal	focal	2.5d
+RKF170	RKF210	focal	focal	2.5d
+RKF170	RKF213	focal	focal	1.0d father-son
+RKF172	RKF173	focal	focal	1.0d father-son
+RKF172	RKF175	focal	focal	1.0d father-son
+RKF173	RKF175	focal	focal	2.0d
+RKF174	RKF176	focal	focal	1.0d
+RKF176	RKF201	focal	focal	2.5d
+RKF178	RKF186	focal	focal	1.0d siblings
+RKF178	RKF193	focal	focal	2.5d
+RKF179	RKF201	focal	focal	1.0d
+RKF180	RKF181	focal	focal	2.0d
+RKF180	RKF182	focal	focal	2.5d
+RKF181	RKF185	focal	focal	2.5d
+RKF182	RKF226	focal	focal	2.5d
+RKF182	RKF237	focal	focal	2.5d
+RKF184	RKF198	focal	focal	2.0d
+RKF184	RKF218	focal	focal	1.0d father-son
+RKF185	RKF226	focal	focal	2.0d
+RKF185	RKF237	focal	focal	2.0d
+RKF186	RKF193	focal	focal	2.5d
+RKF186	RKF220	focal	focal	2.5d
+RKF186	RKF234	focal	focal	2.5d
+RKF190	RKF198	focal	focal	1.0d mother-son
+RKF194	RKF195	focal	focal	1.0d siblings
+RKF194	RKF196	focal	focal	1.0d father-son
+RKF195	RKF196	focal	focal	1.0d father-daughter
+RKF198	RKF218	focal	focal	1.0d father-son
+RKF199	RKF209	focal	focal	2.0d
+RKF207	RKF226	focal	focal	1.0d mother-son
+RKF207	RKF237	focal	focal	1.0d mother-son
+RKF209	RKF218	focal	focal	2.5d
+RKF209	RKF238	focal	focal	2.5d
+RKF210	RKF213	focal	focal	1.0d father-son
+RKF210	RKF219	focal	focal	2.5d
+RKF213	RKF219	focal	focal	2.0d
+RKF220	RKF228	focal	focal	2.5d
+RKF220	RKF234	focal	focal	2.5d
+RKF226	RKF237	focal	focal	1.0d brothers
+RKF228	RKF234	focal	focal	2.0d
+RKF240	RKF244	focal	focal	1.0d
+RKF240	RKF246	focal	focal	2.5d
+RKF240	RKF249	focal	focal	1.0d mother-daughter
+RKF240	RKF250	focal	focal	2.0d
+RKF240	RKF251	focal	focal	1.0d mother-daughter
+RKF240	RKF268	focal	focal	2.0d
+RKF240	RKF273	focal	focal	1.0d
+RKF242	RKF243	focal	focal	2.0d
+RKF242	RKF249	focal	focal	2.5d
+RKF242	RKF251	focal	focal	2.5d
+RKF242	RKF267	focal	focal	1.0d
+RKF243	RKF267	focal	focal	1.0d
+RKF244	RKF246	focal	focal	2.0d
+RKF244	RKF249	focal	focal	1.0d siblings
+RKF244	RKF250	focal	focal	2.0d
+RKF244	RKF251	focal	focal	1.0d siblings
+RKF244	RKF268	focal	focal	2.0d
+RKF244	RKF273	focal	focal	1.0d brothers
+RKF246	RKF249	focal	focal	2.0d
+RKF246	RKF250	focal	focal	2.5d
+RKF246	RKF251	focal	focal	2.0d
+RKF246	RKF268	focal	focal	2.5d
+RKF246	RKF273	focal	focal	2.0d
+RKF249	RKF250	focal	focal	2.0d
+RKF249	RKF251	focal	focal	1.0d sisters
+RKF249	RKF267	focal	focal	2.5d
+RKF249	RKF268	focal	focal	2.0d
+RKF249	RKF273	focal	focal	1.0d siblings
+RKF250	RKF251	focal	focal	2.0d
+RKF250	RKF268	focal	focal	1.0d siblings
+RKF250	RKF270	focal	focal	1.0d mother-daughter
+RKF250	RKF273	focal	focal	1.0d father-daughter
+RKF250	RKF279	focal	focal	2.5d
+RKF251	RKF268	focal	focal	2.0d
+RKF251	RKF273	focal	focal	1.0d siblings
+RKF253	RKF263	focal	focal	2.5d
+RKF254	RKF256	focal	focal	1.0d mother-daughter
+RKF254	RKF259	focal	focal	1.0d sisters
+RKF255	RKF258	focal	focal	1.0d
+RKF256	RKF259	focal	focal	1.0d mother-daughter
+RKF268	RKF270	focal	focal	1.0d mother-son
+RKF268	RKF273	focal	focal	1.0d father-son
+RKF268	RKF279	focal	focal	2.5d
+RKF270	RKF279	focal	focal	1.0d
+RKF271	RKO016	focal	focal	2.5d
+SEI-1	SEI-5	focal	focal	1.0d
+SH-103	SO-5	focal	focal	1.0d
+SZ12	SZ13	focal	focal	2.5d
+SZ12	SZ14	focal	focal	2.5d
+SZ12	SZ22	focal	focal	2.5d
+SZ12	SZ7	focal	focal	2.5d
+SZ12	SZ8	focal	focal	2.5d
+SZ13	SZ14	focal	focal	2.5d
+SZ13	SZ22	focal	focal	1.0d brothers
+SZ13	SZ7	focal	focal	1.0d father-son
+SZ13	SZ8	focal	focal	2.5d
+SZ14	SZ22	focal	focal	2.5d
+SZ14	SZ7	focal	focal	2.5d
+SZ14	SZ8	focal	focal	1.0d siblings
+SZ18	SZ23	focal	focal	2.5d
+SZ22	SZ7	focal	focal	2.5d
+SZ22	SZ8	focal	focal	2.5d
+SZ27	SZ42	focal	focal	2.5d
+SZ7	SZ8	focal	focal	2.5d
+SZRV-212	SZRV-67	focal	focal	1.0d
+TGB023	TGH015	focal	focal	1.0d siblings
+TGH015	TGH016	focal	focal	3.0d
+VK154	VK156	focal	focal	2.0d
+VK155	VK157	focal	focal	1.0d
+VK19	VK408	steppe_bridge	steppe_bridge	2.0d
+VK539	VK540	focal	focal	1.0d
