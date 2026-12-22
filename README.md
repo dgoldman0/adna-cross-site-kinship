@@ -106,6 +106,8 @@ The [Study 28 follow-up](03_adaptive_kinship/followup/README.md) compared 152 po
 
 - [Study 29. Rechecking the earlier historical panels](29_regional_followup/README.md) retained 147 ordinary genome-wide flags across five panels and tested 116 additional pairs. Of these, [27 pairs without recorded relationships or measured links](29_regional_followup/outputs/priority.tsv) shared a repeatable 12-centimorgan window when marker selection began at either end of the chromosome. All 27 came from within individual sites. At Bagheri-Tchala in Armenia, a recorded father and son and a third man shared such a window on chromosome 18 across all three comparisons. The transmitted copy and the third man's relationship remain unresolved.
 
+- [Study 30. Family-based haplotype search](30_family_haplotypes/README.md) tested whether a parent and child help identify a third person carrying the transmitted chromosome copy. Joint ranking and the sum of the two pair scores each recovered seven of ten scorable recorded triples. At Bagheri-Tchala in Armenia, two adjacent windows on chromosome 8 favored a shared copy in four men. Physical gaps and changes in support across the chromosome leave the endpoints and age unresolved. The ranking remains experimental.
+
 ### Proposed regional studies
 
 | Study | Proposed investigations |

@@ -1,19 +1,20 @@
 """Rebuild the review lists and decision from the compact tables. No archive required."""
 import argparse
-from collections import Counter, defaultdict
+from collections import defaultdict
 from hashlib import sha256
 from itertools import product
 from math import isclose, isfinite
 from pathlib import Path
 
 from freeze import ROOT, OUT, OLD, RELEASE, read, require, write
+from check_extension import check_joint, check_search
 
 ARM = ("lake_sevan","I14619","I14617")
 METHODS = ("family","stronger","weaker","sum")
 COLUMNS = ("panel","parent","child")
 STATUS = ("parent_child","recorded")
 MODELS = ("transmitted","parent_other","child_other","two_paths")
-FILES = ("coverage","inventory","peaks","region","simulation")
+FILES = ("coverage","inventory","peaks","region","simulation","quarters","identities","locations","fourth")
 
 
 def key(row, fields=COLUMNS):
@@ -44,7 +45,7 @@ def check_model(r,tag=""):
 def bind():
     rows = read(OUT/"inputs.tsv")
     require(rows[:4]==read(OLD/"inputs.tsv")[:4] and rows[6]["sha256"]==RELEASE,"Input identity")
-    for r in rows:
+    for r in rows+read(OUT/"extension_inputs.tsv"):
         if r["public_source_accession"] in ("Study 29","adna-cross-site-kinship"):
             require(sha256((ROOT/r["input_id"]).read_bytes()).hexdigest()==r["sha256"],r["input_id"])
     anchors = read(OUT/"anchors.tsv")
@@ -185,10 +186,13 @@ def main():
             require((args.repeat/(f+".tsv")).read_bytes()==(OUT/(f+".tsv")).read_bytes(),f)
     results,controls=score_rank(OUT,anchors)
     summary,rules=assess(results,controls)
+    check_search()
+    write(OUT/"joint_summary.tsv",check_joint(),check=not args.summarize)
     for name,rows in (("review",results),("controls",controls),("performance",summary),
                       ("decisions",rules),("regional_ranks",inspect(OUT))):
         write(OUT/(name+".tsv"),rows,check=not args.summarize)
-    print("Verified",len(anchors),"oriented families and",len(results),"review slots.")
+    print("Verified",len(anchors),"oriented parent-child records and",len(results),"review slots.")
+    print("Verified the four-person search, 45 local assignments and gap comparisons.")
     for r in summary:
         if r["panel"]=="all":
             print(r)

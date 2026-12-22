@@ -54,7 +54,8 @@ def run(archive, out):
               for r in read(OUT/"assignments.tsv")}
     contrasts = {(r["region"],r["reference"],r["markers"],int(r["omit"])):float(r["difference"])
                  for r in read(OUT/"joint.tsv")}
-    rows, errors = [], []
+    rows, errors, sides = [], [], []
+    breaks = {}
     for region,(c,lo,hi) in windows():
         ix = np.flatnonzero(mask(smap)&(smap.chrom==c)&(smap.cm>=lo)&
                              ((smap.cm<=hi) if region in ("core","span") else (smap.cm<hi)))
@@ -76,6 +77,21 @@ def run(archive, out):
                     gap_bp=bp[gap+1]-bp[gap],gap_cm=round(cm[gap+1]-cm[gap],5),
                     largest_gap_cm=round(np.diff(np.r_[lo,np.sort(cm),hi]).max(),5)))
                 v = recompute(genotypes[ok],(ones[ok]+.5)/(n[ok]+1),terms)
+                if region in ("peak","chr8_union"):
+                    if ref=="panel" and tag=="ts":
+                        breaks[region] = (int(bp[gap])+int(bp[gap+1]))//2
+                    split = breaks[region]
+                    require(bp[gap]<split<bp[gap+1] and bp[gap+1]-bp[gap]>3_000_000,
+                            "Largest gap no longer common to the marker sets")
+                    for side,on_side in (("left",bp<=split),("right",bp>split)):
+                        total = v[on_side].sum(axis=0)
+                        a,b = [np.argmax(np.where(choice,total,-np.inf)) for choice in (common,~common)]
+                        sides.append(dict(region=region,reference=ref,markers=tag,side=side,split_bp=split,
+                                          n=int(on_side.sum()),first_bp=bp[on_side].min(),last_bp=bp[on_side].max(),
+                                          sparse=int(on_side.sum()<(35 if j else 120)),
+                                          shared="/".join(states[a]),other="/".join(states[b]),
+                                          best_shared=round(total[a],8),best_other=round(total[b],8),
+                                          difference=round(total[a]-total[b],8)))
                 values = v.sum(axis=0)
                 for k,(u,x) in enumerate(states):
                     errors.append(abs(values[k]-scores[region,ref,tag,u,x]))
@@ -86,6 +102,7 @@ def run(archive, out):
                     errors.append(abs(delta-contrasts[region,ref,tag,omit]))
     require(len(errors)==2000 and max(errors)<1e-7,"Different joint score")
     write(out/"map.tsv",rows)
+    write(out/"flanks.tsv",sides)
     print("Checked",len(errors),"scores and differences. Largest absolute error",max(errors))
 
 
