@@ -319,8 +319,8 @@ def main() -> None:
             a_snps = int(ar[26])
             c_snps = int(crec["markers"])
             overlap_masters.append((mid, c_snps, a_snps, ar[0]))
-            if c_snps >= a_snps:
-                # Keep Carrión row; preserve AADR family_labels if Carrión had none
+            if c_snps > a_snps:
+                # Keep Carrión row when strictly higher coverage; preserve AADR family_labels if Carrión had none
                 if crec["family_labels"].startswith("n/a") and ar[31] not in ("", "..", "n/a (no relatives detected)"):
                     crec["family_labels"] = ar[31]
                 people[mid] = crec
@@ -329,10 +329,10 @@ def main() -> None:
                     markers=ar[26], assessment=ar[47], reason="dedup_prefer_higher_cov_carrion",
                 ))
             else:
-                # Keep AADR row, deferring to loop below
+                # Keep canonical AADR row on higher coverage or exact SNP tie
                 excluded.append(dict(
                     genetic_id=crec["genetic_id"], master_id=mid, group="focal", site=crec["site"],
-                    date=crec["date"], markers=crec["markers"], assessment="Pass", reason="dedup_prefer_higher_cov_aadr",
+                    date=crec["date"], markers=crec["markers"], assessment="Pass", reason="dedup_prefer_aadr_tie_or_higher",
                 ))
         else:
             people[mid] = crec

@@ -175,11 +175,12 @@ def main() -> None:
     req(bam["released_with_zero_bam_depth"] == 306569, "I36197 zero-depth count mismatch")
     req(bam["hq_tv_agree_with_release"] == 20918 and bam["hq_tv_single_allele_obs"] == 21617, "I36197 HQ TV count mismatch")
 
-    # 8. Cross-panel lineages
+    # 8. Cross-panel lineages & extended reference trees
     lin = read_tsv(OUT / "lineage_matches.tsv")
-    req(len(lin) == 2628, f"Expected 2628 lineage matches, got {len(lin)}")
+    req(len(lin) == 2632, f"Expected 2632 lineage matches, got {len(lin)}")
     req(all(r["focal_id"] != r["net_person"] for r in lin), "Self match leaked into lineage_matches.tsv")
     req(len(read_tsv(OUT / "lineage_inputs.tsv")) == 4, "Expected 4 lineage input hashes")
+    req(len(read_tsv(OUT / "trees.tsv")) == 2328, "Expected 2328 extended reference tree nodes")
 
     # 9. Standalone panel & evidence + figures
     check_panel_and_evidence(296, 36, 172, args.builder)

@@ -10,7 +10,7 @@ I10865.AG	I10865	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empú
 I12029.AG	I12029	focal	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	416-700 CE	3831	Questionable	assessment
 I12029_enhanced	I12029	focal	Girona, Pla de l'Horta	500-700 CE	5932	Carrión_exclude	UNDER 15k SNPs;Kinship
 I12030.AG	I12030	focal	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	416-700 CE	31734	Pass	coverage_lt_50k
-I12031.AG	I12031	focal	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	416-700 CE	566323	Pass	dedup_prefer_higher_cov_carrion
+I12031.AG	I12031	focal	Girona, Pla de l'Horta	416-700 CE	566323	Pass	dedup_prefer_aadr_tie_or_higher
 I12032.AG	I12032	focal	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	416-700 CE	218633	Pass	dedup_prefer_higher_cov_carrion
 I12033.AG	I12033	focal	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	416-700 CE	39493	Pass	coverage_lt_50k
 I12164.AG	I12164	focal	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	416-700 CE	44503	Pass	coverage_lt_50k
@@ -19,7 +19,7 @@ I13574	I13574	focal	Girona, Pla de l'Horta	400-550 CE	30793	Pass	coverage_lt_50k
 I15419	I15419	focal	Toledo, Carranque, Santa María de Abajo	607-774 calCE (1360±30 BP, Beta-471267)	49502	Pass	coverage_lt_50k
 I15426	I15426	focal	Toledo, Carranque, Santa María de Abajo	600-700 CE	9001	Carrión_exclude	UNDER 15k SNPs
 I15427	I15427	focal	Toledo, Carranque, Santa María de Abajo	564-650 calCE (1460±30 BP, Beta-421969)	27126	Pass	coverage_lt_50k
-I18198.AG	I18198	focal	Villaricos (Andalusia, Almería, Cuevas del Almazora)	25-203 calCE (1930±20 BP, PSUAMS-7738)	206086	Pass	dedup_prefer_higher_cov_carrion
+I18198.AG	I18198	focal	Almería, Cuevas del Almazora, Villaricos	25-203 calCE (1930±20 BP, PSUAMS-7738)	206086	Pass	dedup_prefer_aadr_tie_or_higher
 I18204.AG	I18204	focal	Villaricos (Andalusia, Almería, Cuevas del Almazora)	450 BCE - 600 CE	10188	Pass	coverage_lt_50k
 I18401	I18401	focal	Almería, Cuevas del Almazora, Villaricos	400-600 CE	23484	Pass	coverage_lt_50k
 I18401.AG	I18401	focal	Villaricos (Andalusia, Almería, Cuevas del Almazora)	450 BCE - 600 CE	23484	Pass	coverage_lt_50k
@@ -76,7 +76,7 @@ I3584_enhanced	I3584	focal	Granada, Ventas de Zafarraya	300-400 CE	123502	Carri�
 I36195	I36195	focal	Cordoba, Lucena, Cortijo Coracho Basilica	416-544 CE (1602 ± 29 BP; CIRAM-14389)	42169	Pass	coverage_lt_50k
 I3776.AG	I3776	focal	L'Esquerda (Catalonia, Barcelona, Roda de Ter)	600-700 CE	33178	Pass	coverage_lt_50k
 I3778.AG	I3778	focal	L'Esquerda (Catalonia, Barcelona, Roda de Ter)	600-700 CE	29533	Pass	coverage_lt_50k
-I4055.AG	I4055	focal	Plaza Einstein (Andalusia, Granada)	200-400 CE	58525	Pass	dedup_prefer_higher_cov_carrion
+I4055_enhanced.AG	I4055	focal	Granada, Plaza Einstein	200-500 CE	58525	Pass	dedup_prefer_aadr_tie_or_higher
 I6491.AG	I6491	focal	Mas Gassol (Catalonia, Tarragona, Alcover)	200-500 CE	20836	Pass	coverage_lt_50k
 I6491_enhanced	I6491	focal	Tarragona, Mas Gassol, Alcover	200-500 CE	172959	Carrión_exclude	Contamination
 I6492.AG	I6492	focal	Mas Gassol (Catalonia, Tarragona, Alcover)	200-500 CE	9228	Pass	coverage_lt_50k

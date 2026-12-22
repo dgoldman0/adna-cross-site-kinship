@@ -182,6 +182,30 @@ def main() -> None:
         lin_inputs.append(dict(input_id=p.name, public_source_accession=acc, size_bytes=p.stat().st_size, sha256=digest(p)))
     write(OUT / "lineage_inputs.tsv", lin_inputs)
 
+    # Extend 15_eurasian_steppe/outputs/trees.tsv with Study 32 exact-name YFull 14 & PhyloTree RSRS 17.2 paths
+    base_trees = ROOT / "15_eurasian_steppe/outputs/trees.tsv"
+    if base_trees.exists():
+        tree_nodes = {}
+        for r in read(base_trees):
+            tree_nodes[(r["system"], r["branch"])] = (r["parent"], int(r["depth"]))
+        for fp in focal:
+            for sys_k, col in (("Y", "y"), ("mt", "mt")):
+                val = fp[col]
+                if val in ("", "..", "n/a", "n/a (female)", "n/a (sex unknown)", "n/a (<2x)", "n/a (<2x coverage)", "inconclusive") or val.startswith("possibly "):
+                    continue
+                path = lineage_path(val, par_maps[sys_k])
+                if path is None:
+                    continue
+                for depth, node in enumerate(path):
+                    parent = "" if depth == 0 else path[depth - 1]
+                    tree_nodes[(sys_k, node)] = (parent, depth)
+        tree_rows = [
+            dict(system=sys_k, branch=br, parent=par, depth=dep)
+            for (sys_k, br), (par, dep) in sorted(tree_nodes.items())
+        ]
+        write(OUT / "trees.tsv", tree_rows, ["system", "branch", "parent", "depth"])
+        print(f"Wrote {len(tree_rows)} reference tree nodes to {OUT / 'trees.tsv'}")
+
     n180 = sum(r["within_180yr"] for r in matches)
     n_exact180 = sum(1 for r in matches if r["match_type"] == "exact" and r["within_180yr"])
     n_y_exact180 = sum(1 for r in matches if r["system"] == "Y" and r["match_type"] == "exact" and r["within_180yr"])

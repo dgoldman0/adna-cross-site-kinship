@@ -50,6 +50,14 @@ from followup import load_snp_classes, pairwise_degree_scores, substitution_audi
 
 DISCOVERY_PIN = "9d142de045a9fb4df8bef35cddfc1eeae3bd425b"
 SEX_MAP = {"U": "?", "F": "F", "M": "M"}
+SHARED_JEWISH_REVIEW = {
+    "I3320": "warning",
+    "R10499": "mt_unknown,damage_unknown",
+    "R10501": "mt_unknown,damage_unknown",
+    "ldo054": "mt_unknown,damage_unknown",
+    "ldo060": "mt_unknown,X_unknown,damage_unknown",
+    "ldo254": "mt_unknown,damage_unknown",
+}
 
 
 def log(*args):
@@ -689,15 +697,19 @@ def export_panel(focal_dict, main_leads, main_wins, held_pairs, rel_map, builder
         measurements=digest(out_dir / "main_leads.tsv"), protocol="study32-roman-iberia-22-autosomes-12cm-v1",
     )]
     for m, p in sorted(focal_dict.items()):
-        review = [] if p["assessment"] == "Pass" else [p["assessment"]]
-        if p["warnings"] not in ("", ".."):
-            review.append(p["warnings"])
-        if m in held_people:
-            review.append("identity hold on pairwise check")
+        if m in SHARED_JEWISH_REVIEW:
+            review_str = SHARED_JEWISH_REVIEW[m]
+        else:
+            review = [] if p["assessment"] == "Pass" else [p["assessment"]]
+            if p["warnings"] not in ("", ".."):
+                review.append("archive warning" if p["source_dataset"] == "AADR_v66p1" else p["warnings"])
+            if m in held_people:
+                review.append("identity hold on pairwise check")
+            review_str = ", ".join(review) or "none"
         rows.append(dict(
             kind="person", id=p["genetic_id"], master_id=m, date=p["date"], mean_ce=p["mean_ce"],
             site=p["locality"], assay=p["assay"], archive_assessment=p["assessment"],
-            review=", ".join(review) or "none", root=True, reserved=False,
+            review=review_str, root=True, reserved=False,
         ))
 
     links = []
@@ -808,16 +820,34 @@ def export_panel(focal_dict, main_leads, main_wins, held_pairs, rel_map, builder
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--aadr-dir", type=Path, required=True)
-    ap.add_argument("--carrion-dir", type=Path, required=True)
+    ap.add_argument("--aadr-dir", type=Path, default=None)
+    ap.add_argument("--carrion-dir", type=Path, default=None)
     ap.add_argument("--builder", type=Path, required=True)
     ap.add_argument("--workers", type=int, default=14)
+    ap.add_argument("--export-only", action="store_true", help="Re-export panel.jsonl and evidence.jsonl from saved TSVs")
     args = ap.parse_args()
 
     t0 = monotonic()
     people_list = read(OUT / "people.tsv")
     pdict = {r["master_id"]: r for r in people_list}
     rel_map = {tuple(sorted((r["a"], r["b"]))): r["archive_relation"] for r in read(OUT / "relationships.tsv")}
+
+    if args.export_only:
+        focal_dict = {r["master_id"]: r for r in people_list if r["group"] == "focal"}
+        held_pairs = {tuple(sorted((r["a"], r["b"]))) for r in read(OUT / "identity.tsv") if r["status"] == "hold"}
+        main_leads = read(OUT / "main_leads.tsv")
+        for r in main_leads:
+            for k in ("trigger", "joint", "date_gap_yr", "overlap"):
+                if r[k] not in ("NA", "", "-"):
+                    r[k] = int(r[k])
+            for k in ("priority_votes_fwd", "priority_votes_rev"):
+                if r[k] not in ("NA", "", "-"):
+                    r[k] = int(r[k])
+        main_wins = read(OUT / "main_windows.tsv")
+        export_panel(focal_dict, main_leads, main_wins, held_pairs, rel_map, args.builder, OUT)
+        return
+
+    require(args.aadr_dir is not None and args.carrion_dir is not None, "Need --aadr-dir and --carrion-dir")
 
     snp_path = args.aadr_dir / SNP
     snp_sha = digest(snp_path)

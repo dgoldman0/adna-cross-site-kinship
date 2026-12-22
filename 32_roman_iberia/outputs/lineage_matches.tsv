@@ -14,7 +14,7 @@ IB_C14	Cordoba, Lucena, Cortijo Coracho Basilica	I35898	I35898.TW	300-400 CE	Y	T
 -	Necrópolis Granada	I8202	I8202.AG	100-300 CE	Y	R-L151	R10338.SG	jewish	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	759 BCE - 3 CE	R-L151	exact	R-L151	0	1
 -	Necrópolis Granada	I8202	I8202.AG	100-300 CE	Y	R-L151	WBK105.SG	jewish	Winterbourne Kingston (England, Dorset)	167 calBCE - 8 calCE (2069±28 BP, CIRAM-7947)	R-L151	exact	R-L151	0	1
 -	Necrópolis Granada	I8206	I8206.AG	340-57 calBCE (2130±15 BP, PSUAMS-8173)	Y	R-M269	C787.AG.SG	xinjiang	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	400-150 BCE	R-M269	exact	R-M269	0	1
--	Girona, Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	KUP011.AG	jewish	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	700-850 CE	H1e2	exact	H1e2	0	1
+-	Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	KUP011.AG	jewish	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	700-850 CE	H1e2	exact	H1e2	0	1
 IB_C01	Girona, Pla de l'Horta	I12032	I12032_enhanced.AG	420-556 calCE (1580 ± 30BP; Beta-608905)	mt	C4a1a+195	C1652.AG	xinjiang	Junmachanyilian (Xinjiang, Yili Region, Tekesi County)	262-537 calCE	C4a1a+195	exact	C4a1a	0	1
 IB_C01	Girona, Pla de l'Horta	I12032	I12032_enhanced.AG	420-556 calCE (1580 ± 30BP; Beta-608905)	mt	C4a1a+195	C402.AG	xinjiang	Hetian (Xinjiang, Hetian Region, Luopu County)	200-400 CE	C4a1a+195	exact	C4a1a	0	1
 -	Girona, Pla de l'Horta	I12033	I12033_enhanced.AG	400-550 CE	mt	V	I20668.AG	jewish	West Heslerton (England, North Yorkshire, Vale of Pickering)	400-600 CE	V+@16298	exact	V	0	1
@@ -637,8 +637,9 @@ IB_C14	Cordoba, Lucena, Cortijo Coracho Basilica	I37212	I37212.TW	300-400 CE	Y	R
 -	Plaza Einstein	I4054	I4054.AG	200-400 CE	Y	J-L26	R1550.SG	jewish	Monterotondo (Lazio, Rome)	27 BCE - 300 CE	J-Z6264	ancestor_of_net	J-L26	0	1
 -	Plaza Einstein	I4054	I4054.AG	200-400 CE	Y	J-L26	R68.SG	mediterranean	ANAS necropolis (Lazio, Rome, Acilia)	100-300 CE	J-Y304436	ancestor_of_net	J-L26	0	1
 -	Plaza Einstein	I4054	I4054.AG	200-400 CE	Y	J-L26	R81.SG	jewish	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	1-200 CE	J-FGC21347	ancestor_of_net	J-L26	0	1
--	Granada, Plaza Einstein	I4055	I4055_enhanced.AG	200-500 CE	Y	T-Y6033	I4530.AG	jewish	Cedit (Samsun, İlkadım)	241-362 calCE (1755±20 BP, PSUAMS-4141)	T-CTS8489	ancestor_of_net	T-Y6033	0	1
--	Granada, Plaza Einstein	I4055	I4055_enhanced.AG	200-500 CE	Y	T-Y6033	I7833.AG	jewish	Vranas Marathon (Attica, East Attica, Marathonas)	252-412 calCE (1715±25 BP, PSUAMS-3469)	T-CTS3767	ancestor_of_net	T-Y6033	0	1
+-	Plaza Einstein	I4055	I4055.AG	200-400 CE	Y	T-L206	I4530.AG	jewish	Cedit (Samsun, İlkadım)	241-362 calCE (1755±20 BP, PSUAMS-4141)	T-CTS8489	ancestor_of_net	T-L206	0	1
+-	Plaza Einstein	I4055	I4055.AG	200-400 CE	Y	T-L206	I7833.AG	jewish	Vranas Marathon (Attica, East Attica, Marathonas)	252-412 calCE (1715±25 BP, PSUAMS-3469)	T-CTS3767	ancestor_of_net	T-L206	0	1
+-	Plaza Einstein	I4055	I4055.AG	200-400 CE	Y	T-L206	QED-2.SG	mediterranean	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	250-416 calCE (1712±36 BP)	T-CTS9882	ancestor_of_net	T-L206	0	1
 -	El Maraute	I7500	I7500.AG	900-1100 CE	Y	E-M35	IND009.AG	jewish	Alt-Inden (Nordrhein-Westfalen, Köln, Düren)	400-800 CE	E-BY3880	ancestor_of_net	E-M35	0	1
 -	El Maraute	I7500	I7500.AG	900-1100 CE	Y	E-M35	MGS142.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	E-CTS9320	ancestor_of_net	E-M35	0	1
 -	El Maraute	I7500	I7500.AG	900-1100 CE	Y	E-M35	gun011.SG	jewish	Tenerife (Canary Islands, Canarias, Santa Cruz de Tenerife)	704-887 calCE (1216±27 BP)	E-PF2548	ancestor_of_net	E-M35	0	1
@@ -777,16 +778,16 @@ IB_C18	Las Gobas	ldo160	ldo160.SG	500-1000 CE	Y	R-PF6550	KOS028.SG	jewish	Koksij
 -	Girona, Pla de l'Horta	I12030	I12030_enhanced.AG	500-700 CE	mt	J1c3g	I14534.AG	jewish	Rookery Hill (England, Sussex, Bishopstone)	500-700 CE	J1c3	descendant_of_net	J1c3	0	1
 -	Girona, Pla de l'Horta	I12030	I12030_enhanced.AG	500-700 CE	mt	J1c3g	MDM002.SG	jewish	Midlum (Friesland)	420-565 calCE	J1c3	descendant_of_net	J1c3	0	1
 -	Girona, Pla de l'Horta	I12030	I12030_enhanced.AG	500-700 CE	mt	J1c3g	RKO014.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	550-850 CE	J1	descendant_of_net	J1	0	1
--	Girona, Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	I33810.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-400 CE	HV	descendant_of_net	HV	0	1
--	Girona, Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	I33886.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-500 CE	HV	descendant_of_net	HV	0	1
--	Girona, Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	I7833.AG	jewish	Vranas Marathon (Attica, East Attica, Marathonas)	252-412 calCE (1715±25 BP, PSUAMS-3469)	H	descendant_of_net	H	0	1
--	Girona, Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	KK2-429.SG	jewish	Kiskundorozsma-Kettőshatár-2 (Csongrád-Csanád County, Szeged)	750-800 CE	H+152	descendant_of_net	H	0	1
--	Girona, Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	MGS174.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H+152	descendant_of_net	H	0	1
--	Girona, Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	MGS286.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H	descendant_of_net	H	0	1
--	Girona, Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	MGS307.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H	descendant_of_net	H	0	1
--	Girona, Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	R110.SG	jewish	Crypta Balbi (Lazio, Rome)	400-600 CE	H1e	descendant_of_net	H1e	0	1
--	Girona, Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	SZ43.SG	jewish	Szólád (Somogy County, Kaposvár)	438-605 calCE (1521±25 BP)	H1e	descendant_of_net	H1e	0	1
--	Girona, Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	VEN015.AG	jewish,mediterranean	Venosa (Basilicata, Potenza)	600-800 CE	H1	descendant_of_net	H1	0	1
+-	Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	I33810.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-400 CE	HV	descendant_of_net	HV	0	1
+-	Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	I33886.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-500 CE	HV	descendant_of_net	HV	0	1
+-	Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	I7833.AG	jewish	Vranas Marathon (Attica, East Attica, Marathonas)	252-412 calCE (1715±25 BP, PSUAMS-3469)	H	descendant_of_net	H	0	1
+-	Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	KK2-429.SG	jewish	Kiskundorozsma-Kettőshatár-2 (Csongrád-Csanád County, Szeged)	750-800 CE	H+152	descendant_of_net	H	0	1
+-	Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	MGS174.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H+152	descendant_of_net	H	0	1
+-	Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	MGS286.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H	descendant_of_net	H	0	1
+-	Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	MGS307.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H	descendant_of_net	H	0	1
+-	Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	R110.SG	jewish	Crypta Balbi (Lazio, Rome)	400-600 CE	H1e	descendant_of_net	H1e	0	1
+-	Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	SZ43.SG	jewish	Szólád (Somogy County, Kaposvár)	438-605 calCE (1521±25 BP)	H1e	descendant_of_net	H1e	0	1
+-	Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	VEN015.AG	jewish,mediterranean	Venosa (Basilicata, Potenza)	600-800 CE	H1	descendant_of_net	H1	0	1
 IB_C01	Girona, Pla de l'Horta	I12032	I12032_enhanced.AG	420-556 calCE (1580 ± 30BP; Beta-608905)	mt	C4a1a+195	RKF062.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	580-638 calCE	M8	descendant_of_net	M8	0	1
 IB_C01	Girona, Pla de l'Horta	I12032	I12032_enhanced.AG	420-556 calCE (1580 ± 30BP; Beta-608905)	mt	C4a1a+195	ULN006.AG	xiongnu_mongolia	Ulaanzuukh (Sükhbaatar Province, Tüvshinshiree District)	1650 BCE - 1350 CE	C4	descendant_of_net	C4	0	1
 -	Girona, Pla de l'Horta	I12033	I12033_enhanced.AG	400-550 CE	mt	V	I33810.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-400 CE	HV	descendant_of_net	HV	0	1
@@ -1741,7 +1742,7 @@ IB_C14	Cordoba, Lucena, Cortijo Coracho Basilica	I37257	I37257.TW	300-400 CE	mt	
 -	Plaza Einstein	I4054	I4054.AG	200-400 CE	mt	H4a1c2	I33810.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-400 CE	HV	descendant_of_net	HV	0	1
 -	Plaza Einstein	I4054	I4054.AG	200-400 CE	mt	H4a1c2	I33886.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-500 CE	HV	descendant_of_net	HV	0	1
 -	Plaza Einstein	I4054	I4054.AG	200-400 CE	mt	H4a1c2	I7833.AG	jewish	Vranas Marathon (Attica, East Attica, Marathonas)	252-412 calCE (1715±25 BP, PSUAMS-3469)	H	descendant_of_net	H	0	1
--	Granada, Plaza Einstein	I4055	I4055_enhanced.AG	200-500 CE	mt	U3a1	UGU003.AG	xiongnu_mongolia	Uguumur-Uul (Selenge Province, Sant District)	50 BCE - 850 CE	U3a	descendant_of_net	U3a	0	1
+-	Plaza Einstein	I4055	I4055.AG	200-400 CE	mt	U3a1	UGU003.AG	xiongnu_mongolia	Uguumur-Uul (Selenge Province, Sant District)	50 BCE - 850 CE	U3a	descendant_of_net	U3a	0	1
 -	Calle Panaderos 21-23	I7427	I7427.AG	900-1000 CE	mt	H1+16189	KK2-429.SG	jewish	Kiskundorozsma-Kettőshatár-2 (Csongrád-Csanád County, Szeged)	750-800 CE	H+152	descendant_of_net	H	0	1
 -	Calle Panaderos 21-23	I7427	I7427.AG	900-1000 CE	mt	H1+16189	KUP011.AG	jewish	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	700-850 CE	H1e2	ancestor_of_net	H1	0	1
 -	Calle Panaderos 21-23	I7427	I7427.AG	900-1000 CE	mt	H1+16189	MGS143.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	H1c+152	ancestor_of_net	H1	0	1
@@ -1813,7 +1814,7 @@ IB_C07	Málaga, Estepona, Necrópolis Arroyo Vaquero	I23174	I23174.AG	432-561 ca
 -	Tarragona, Vilardida	I28360	I28360.AG	564-609 calCE (1460±30 BP, Beta-537539)	mt	T2b3b	A181025.AG	jewish	Hajdúnánás-Fürj-halom-dűlő-2-M3 / 40A (Hajdú-Bihar County, Hajdúnánás)	350-450 CE	T2b	descendant_of_net	T2b	14	1
 -	Málaga, Estepona, Necrópolis Arroyo Vaquero	I23166	I23166.AG	416-700 CE	mt	H+16291	I26753.AG	jewish,mediterranean	Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)	200-300 CE	H	exact	H	16	1
 -	Málaga, Estepona, Necrópolis Arroyo Vaquero	I23167	I23167.AG	416-700 CE	mt	T2c1c	R1550.SG	jewish	Monterotondo (Lazio, Rome)	27 BCE - 300 CE	T2c1c	exact	T2c1c	16	1
--	Girona, Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	I26753.AG	jewish,mediterranean	Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)	200-300 CE	H	descendant_of_net	H	16	1
+-	Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	I26753.AG	jewish,mediterranean	Osijek (Osijek-Baranja County, Grad Osijek, Trg B Josipa Jelačića)	200-300 CE	H	descendant_of_net	H	16	1
 -	Málaga, Estepona, Necrópolis Arroyo Vaquero	I23165	I23165.AG	416-700 CE	mt	J1c+16261	AS_EMT.SG	middle_east	Abu Saiba (Northern Governorate)	200 BCE - 300 CE	J1c15a1	ancestor_of_net	J1c	16	1
 -	Málaga, Estepona, Necrópolis Arroyo Vaquero	I23166	I23166.AG	416-700 CE	mt	H+16291	R1548.SG	jewish	Monterotondo (Lazio, Rome)	27 BCE - 300 CE	H2a	ancestor_of_net	H	16	1
 -	Mérida, Necrópolis Blanes	I23278	I23278.AG	200-300 CE	mt	H	I12031.AG	jewish	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	416-700 CE	H1e2	ancestor_of_net	H	16	1
@@ -2299,7 +2300,7 @@ IB_C06	Mérida, Necrópolis Blanes	I23273	I23273.AG	364-535 calCE (1645±20 BP, 
 -	Málaga, Estepona, Necrópolis Arroyo Vaquero	I23157	I23157.AG	416-700 CE	Y	R-L754	I12927.AG	jewish	Cleevelands (England, Gloucestershire, Tewkesbury, Bishop's Cleeve)	50-200 CE	R-S1088	ancestor_of_net	R-L754	116	1
 -	Málaga, Estepona, Necrópolis Arroyo Vaquero	I23171	I23171.AG	416-700 CE	Y	R-M269	I12927.AG	jewish	Cleevelands (England, Gloucestershire, Tewkesbury, Bishop's Cleeve)	50-200 CE	R-S1088	ancestor_of_net	R-M269	116	1
 -	Málaga, Estepona, Necrópolis Arroyo Vaquero	I23179	I23179.AG	416-700 CE	Y	R-M269	I12927.AG	jewish	Cleevelands (England, Gloucestershire, Tewkesbury, Bishop's Cleeve)	50-200 CE	R-S1088	ancestor_of_net	R-M269	116	1
--	Girona, Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	I26707.AG	jewish	Trogir-Dragulin (Split-Dalmatia County, Grad Trogir)	1-200 CE	H	descendant_of_net	H	116	1
+-	Pla de l'Horta	I12031	I12031.AG	416-700 CE	mt	H1e2	I26707.AG	jewish	Trogir-Dragulin (Split-Dalmatia County, Grad Trogir)	1-200 CE	H	descendant_of_net	H	116	1
 -	Barcelona, Castellar del Valles	I19883	I19883.AG	437-599 calCE (1535±20 BP, PSUAMS-10246)	Y	R-M269	AIG005.AG	iron_age_kazakhstan	Aigirly (Mangystau Region, Tüpqarağan District, Taushyk Village)	81-220 calCE (1889±22 BP)	R-M269	exact	R-M269	117	1
 IB_C17	Las Gobas	ldo062	ldo062.SG	550-700 CE	Y	R-L151	R6701.SG	jewish	Sviloš-Kruševlje (West Bačka District, Sombor Municipality, Kruševlje)	236-331 calCE (1780±15 BP, UCIAMS-237801)	R-S26226	ancestor_of_net	R-L151	119	1
 IB_C03	Guadalajara, Cubillejo de la Sierra	I19667	I19667.AG	569-643 calCE (1470±20 BP, PSUAMS-9708)	mt	H+152	3DT26.SG	mediterranean	Driffield Terrace (England, Yorkshire)	50-350 CE	H5	ancestor_of_net	H	119	1
@@ -2401,6 +2402,9 @@ IB_C03	Guadalajara, Cubillejo de la Sierra	I19667	I19667.AG	569-643 calCE (1470�
 -	Tarragona, La Canonja, Villa Romana dels Castellets	I28364	I28364.AG	258-419 calCE (1690±25, UGAMS-74289)	Y	R-L52	WBK105.SG	jewish	Winterbourne Kingston (England, Dorset)	167 calBCE - 8 calCE (2069±28 BP, CIRAM-7947)	R-L151	ancestor_of_net	R-L52	150	1
 -	Tarragona, La Selva del Camp, Barranc de Sales	I29535	I29535.TW	200-400 CE	Y	E-M78	MGS142.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	E-CTS9320	ancestor_of_net	E-M78	150	1
 -	Plaza Einstein	I4054	I4054.AG	200-400 CE	Y	J-L26	MGS263.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	J-Z43041	ancestor_of_net	J-L26	150	1
+-	Plaza Einstein	I4055	I4055.AG	200-400 CE	Y	T-L206	MGS307.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	T-Y4964	ancestor_of_net	T-L206	150	1
+-	Plaza Einstein	I4055	I4055.AG	200-400 CE	Y	T-L206	MGS315.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	T-Y4964	ancestor_of_net	T-L206	150	1
+-	Plaza Einstein	I4055	I4055.AG	200-400 CE	Y	T-L206	MGS316.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	T-CTS6507	ancestor_of_net	T-L206	150	1
 -	Necrópolis Granada	I8202	I8202.AG	100-300 CE	Y	R-L151	C787.AG.SG	xinjiang	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	400-150 BCE	R-M269	descendant_of_net	R-M269	150	1
 -	Necrópolis Granada	I8202	I8202.AG	100-300 CE	Y	R-L151	RKF247.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	550-850 CE	R-S7402	ancestor_of_net	R-L151	150	1
 -	Idanha-a-Velha - Espírito Santo Muralha	LP115_2	LP115_2.TW	250-400 calCE	Y	R-BY39291	KOS028.SG	jewish	Koksijde (Abbey of Saint Idesbald)	650-750 CE	R-P297	descendant_of_net	R-P297	150	1
