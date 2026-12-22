@@ -230,3 +230,27 @@ draw a continuous uniform generation time per trial and share half of
 the root-to-oldest path between the first two people in sorted order in
 groups of at least three. Alternate the class on exact ties. Keep the
 two-class reporting thresholds fixed through both comparisons.
+
+## Exploratory calibration after the primary test
+
+The initial classifier missed more young ancestors than old ones. Test
+whether its decision threshold hides usable separation between the ages.
+Keep the original results and decision. For each item and condition,
+use the median log contrast in the balanced primary simulation as a
+threshold. Apply it to four fresh blocks of 500 trials per age using
+the same masks, with seed keys extended by /validation/1 through
+/validation/4. Compare zero and median thresholds on the same new trials
+and report how often the score for a young ancestor exceeds the score
+for an old one, splitting ties equally. Use the original 80% and 70%
+criteria descriptively. This favorable calibration knows the simulation
+conditions for each group. Its performance on historical data remains
+unknown. Neither the review lists nor the primary decision can change.
+
+For interpretation report the first and last observed marker positions
+on each reviewed core and the largest internal physical gap among sites
+passing the union reference check with at least two people called.
+Summarize the drift in detection through each pair's initial mismatch
+gate on the original insertions. Compare requiring at least one passing
+pair, a connected set of passing pairs and every passing pair, keeping
+the later support checks in every comparison. These three counts diagnose
+the local screen. They cannot justify relaxing a genome-wide threshold.
