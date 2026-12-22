@@ -1,0 +1,12 @@
+metric	value	note
+supplement_zip_sha256	6d337cb52b0445d0c7fc7048ee58e18813ea8b46c067f3c07977980631c3b897	science.abk1534_tables_s1_to_s16.zip (doi:10.1126/science.abk1534)
+supplement_xlsx_sha256	aa406687affc3532b48d767963a30a1cb36b800562d87af31b2dbe9cd9a0caa9	science.abk1534_tables_s1_to_s16.xlsx
+kumar_table_s2_total_pairs	87	26 First, 55 Second, 6 Identical/SameIndividual across 201 sequenced genomes
+kumar_table_s2_in_153_pass_roster	48	Both individuals retained in Study 28C 153-person PASS roster
+s2_recovered_ordinary_within_repro	12	Within-site Table S2 pairs recovered with 12/20-20/20 reproducible segments
+s2_recovered_ordinary_within_genome	1	C2043 x C2045 (Chaganguole BA genome-only)
+s2_ordinary_cross_site_rejected	2	C2032 x C2043 (1700 yr gap) and C1235 x C1633 (378 yr gap); joint=0, 0 cM IBD
+s2_untriggered_cross_site	26	Cross-site READ calls not triggered by adaptive screen (date gaps up to 3251 yr)
+s2_untriggered_within_site_low_overlap	7	7 low-SNP-overlap Shanpula/Zhagunluke READ pairs below adaptive coverage floor
+study28_ordinary_repro_absent_from_s2	3	C1673xC1675 (Kuokesuxi), C830xC833 (Zhagunluke), C1633xC1635 (Wutulan)
+study28_distant_followup_absent_from_s2	7	All 7 scoped distant-kinship leads absent from Kumar Table S2

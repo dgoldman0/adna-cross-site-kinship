@@ -160,6 +160,19 @@ def verify_xinjiang(builder=None):
             require(float(dedges[("C1647", "C1649", ref, mode)]["pm_tv_c6_total12"]) >= 220.0, f"C1647xC1649 {ref}/{mode}")
             require(dedges[("C1678", "C1679", ref, mode)]["best_model"] == "onlyAB_4", f"C1678xC1679 {ref}/{mode}")
 
+    # 5c. Kumar et al. (2022, Science) Supplementary Tables S1 & S2 cross-check
+    kcc = read_tsv(OUT / "kumar2022_crosscheck.tsv")
+    ksum = {r["metric"]: r["value"] for r in read_tsv(OUT / "kumar2022_s2_summary.tsv")}
+    require(len(kcc) == 31 and len(ksum) == 11, "Kumar 2022 cross-check table counts")
+    require(ksum["kumar_table_s2_total_pairs"] == "87" and ksum["kumar_table_s2_in_153_pass_roster"] == "48", "Kumar S2 counts")
+    require(ksum["s2_recovered_ordinary_within_repro"] == "12", "Kumar S2 recovered count")
+    require(ksum["study28_ordinary_repro_absent_from_s2"] == "3", "Ordinary repro absent from S2")
+    require(ksum["study28_distant_followup_absent_from_s2"] == "7", "Distant leads absent from S2")
+    k_by_pair = {(r["a"], r["b"]): r for r in kcc}
+    for pair in (("C1673", "C1675"), ("C830", "C833"), ("C388", "C392"), ("C1646", "C1647"), ("C1647", "C1649"), ("C1678", "C1679")):
+        row = k_by_pair[pair]
+        require(row["in_kumar_table_s2"] == "0" and row["both_included_in_kumar_s1"] == "1", f"Kumar S1/S2 check {pair}")
+
     # 6. Lineage matches
     lin = read_tsv(OUT / "lineage_matches.tsv")
     require(len(lin) == 1003, f"Expected 1003 Xinjiang lineage matches, got {len(lin)}")

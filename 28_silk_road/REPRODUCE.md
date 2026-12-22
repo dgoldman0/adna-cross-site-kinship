@@ -55,6 +55,10 @@ OPENBLAS_NUM_THREADS=1 \
 OPENBLAS_NUM_THREADS=1 \
   python3 -B xinjiang/distant_trios.py --archive "$AADR" --builder "$DISCOVERY"
 
+# 7b. (Optional) Replay Kumar et al. (2022) Supplementary Tables S1/S2 cross-check (~1 s)
+#     Supply science.abk1534_tables_s1_to_s16.zip from doi:10.1126/science.abk1534
+python3 -B xinjiang/publication_crosscheck.py --supplement "$KUMAR_SUPP_ZIP"
+
 # --- Shared Discovery lineage comparison & offline verification ---
 
 # 8. Run Discovery uniparental lineage & date comparison for Dulan, Hetian, and Xinjiang (~2 s)

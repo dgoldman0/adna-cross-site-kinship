@@ -1,0 +1,32 @@
+a	b	site_a	site_b	geography	date_gap_yr	study28_category	aadr_col31	in_kumar_table_s2	kumar_s2_rel	kumar_s2_norm_p0	kumar_s2_z_upper	kumar_s1_used_a	kumar_s1_used_b	kumar_s1_group_a	kumar_s1_group_b	both_included_in_kumar_s1	note
+C4278	C4280	Wulanbuluke	Wulanbuluke	within_site	0	ordinary_repro_within	-	1	First	0.7700	9.95	Included	Not included	WLBL_IA1	WLBL_IA_K	0	z=38.2975, z_tv=31.2042, votes=20
+C785	C787	Tangbalesayi	Tangbalesayi	within_site	0	ordinary_repro_within	-	1	First	0.7877	5.92	Not included	Included	TBLS_IA_K	TBLS_IA1	0	z=36.2041, z_tv=30.0, votes=20
+C1220	C1227	Jierzankale	Jierzankale	within_site	0	ordinary_repro_within	-	1	First	0.7287	13.60	Not included	Not included	JEZK_IA_K	JEZK_IA_K	0	z=34.178, z_tv=21.5161, votes=20
+C3314	C3315	Caishichang	Caishichang	within_site	48	ordinary_repro_within	-	1	First	0.7603	9.71	Not included	Included	CSC_IA_K	CSC_IA1	0	z=27.9337, z_tv=16.6519, votes=20
+C1362	C1368	Jirentaigoukou	Jirentaigoukou	within_site	0	ordinary_repro_within	-	1	First	0.7626	8.18	Not included	Included	JRTG_IA_K	JRTG_IA2	0	z=26.4821, z_tv=14.5743, votes=20
+C3671	C833	Zhagunluke	Zhagunluke	within_site	0	ordinary_repro_within	-	1	Second	0.8555	10.04	Not included	Included	ZGLK_IA_K	ZGLK_IA1	0	z=23.8177, z_tv=18.054, votes=20
+C1633	C1635	Wutulan	Wutulan	within_site	0	ordinary_repro_within	-	0	absent	NA	NA	Not included	Not included	WTL_IA_K	Ignore	0	z=21.6313, z_tv=12.6315, votes=20
+C1699	C1703	Tuoganbai	Tuoganbai	within_site	0	ordinary_repro_within	2.0d	1	Second	0.8489	11.59	Not included	Included	TGB_BA_K	TGB_BA1	0	z=21.0693, z_tv=16.3869, votes=20
+C4127	C4132	Abusanteer	Abusanteer	within_site	0	ordinary_repro_within	-	1	Second	0.8864	3.99	Not included	Included	ABST_IA_K	ABST_IA1	0	z=19.2424, z_tv=16.2915, votes=20
+C1197	C1203	Jierzankale	Jierzankale	within_site	0	ordinary_repro_within	-	1	Second	0.8367	11.83	Not included	Included	JEZK_IA_K	JEZK_IA2	0	z=17.5924, z_tv=10.0591, votes=12
+C812	C822	Zhagunluke	Zhagunluke	within_site	0	ordinary_repro_within	-	1	First	0.7878	3.29	Included	Not included	ZGLK_IA3	ZGLK_IA_K	0	z=17.4347, z_tv=8.5253, votes=20
+C812	C814	Zhagunluke	Zhagunluke	within_site	0	ordinary_repro_within	-	1	Second	0.8578	6.43	Included	Not included	ZGLK_IA3	ZGLK_IA_K	0	z=13.1685, z_tv=7.0041, votes=17
+C1705	C1706	Kalatasi	Kalatasi	within_site	0	ordinary_repro_within	-	1	Second	0.8691	6.93	Not included	Included	KLTS_IA_K	KLTS_IA	0	z=12.5353, z_tv=9.9855, votes=20
+C390	C402	Hetian	Hetian	within_site	0	ordinary_genome_within	1.0d	0	absent	NA	NA	Not included	Not included	Ignore	HET_HE_L	0	z=12.1652, z_tv=4.8035, votes=NA
+C1673	C1675	Kuokesuxi	Kuokesuxi	within_site	0	ordinary_repro_within	-	0	absent	NA	NA	Included	Included	KKSX_IA2	KKSX_IA3	1	z=12.0138, z_tv=6.663, votes=20
+C2032	C2043	Xianshuiquangucheng	Chaganguole	cross_site	1700	ordinary_cross_site_rejected	-	1	Second	0.8508	6.63	Included	Not included	XSQG_HE	CGGL_BA_K	0	z=11.4483, z_tv=5.14, votes=NA
+C830	C833	Zhagunluke	Zhagunluke	within_site	0	ordinary_repro_within	-	0	absent	NA	NA	Included	Included	ZGLK_IA1	ZGLK_IA1	1	z=9.7523, z_tv=8.368, votes=20
+C1235	C1633	Liushui	Wutulan	cross_site	378	ordinary_cross_site_rejected	-	1	Second	0.8912	2.05	Included	Not included	LSH_IA1	WTL_IA_K	0	z=7.9765, z_tv=4.4042, votes=NA
+C2043	C2045	Chaganguole	Chaganguole	within_site	0	ordinary_genome_within	-	1	Second	0.8853	2.40	Not included	Included	CGGL_BA_K	CGGL_BA1	0	z=5.5818, z_tv=2.2555, votes=NA
+C388	C392	Hetian	Hetian	within_site	0	distant_followup	-	0	absent	NA	NA	Included	Included	HET_HE1	HET_HE1	1	Hetian ~4th-degree candidate (90.8 cM chr5 + chr8; 22/22 LOCO)
+C1646	C1647	Wutulan	Wutulan	within_site	0	distant_followup	-	0	absent	NA	NA	Included	Included	WTL_IA	WTL_IA	1	Wutulan XJ_D01 arm A (305 cM all / 292 cM TV c=6; 22/22 LOCO)
+C1647	C1649	Wutulan	Wutulan	within_site	0	distant_followup	-	0	absent	NA	NA	Included	Included	WTL_IA	WTL_IA	1	Wutulan XJ_D01 arm B (318 cM all / 259 cM TV c=6; 22/22 LOCO)
+C3671	C830	Zhagunluke	Zhagunluke	within_site	0	distant_followup	-	0	absent	NA	NA	Not included	Included	ZGLK_IA_K	ZGLK_IA1	0	Zhagunluke XJ_C10 third edge (316 cM all / 312 cM TV c=6; R-Y81807)
+C1678	C1679	Simutasi	Simutasi	within_site	0	distant_followup	-	0	absent	NA	NA	Included	Included	SMTS_IA2	SMTS_IA1	1	Simutasi distant pair (145 cM all; R-S21872 < R-Z2124)
+C627	C785	Tangbalesayi	Tangbalesayi	within_site	0	distant_followup	-	0	absent	NA	NA	Included	Not included	TBLS_IA1	TBLS_IA_K	0	Tangbalesayi XJ_D03 distant arm (190 cM / 136 cM TV; PROVISIONAL_PASS)
+C1227	C1230	Jierzankale	Jierzankale	within_site	0	distant_followup	-	0	absent	NA	NA	Not included	Not included	JEZK_IA_K	JEZK_IA_K	0	Jierzankale single-segment chr1 lead (0 cM TV c=6; 0 trio gain)
+C627	C787	Tangbalesayi	Tangbalesayi	within_site	0	third_edge_audit	-	0	absent	NA	NA	Included	Included	TBLS_IA1	TBLS_IA1	1	Tangbalesayi XJ_D03 third edge (42-71 cM all / 64.5 cM TV c=6)
+C1646	C1649	Wutulan	Wutulan	within_site	0	third_edge_audit	-	0	absent	NA	NA	Included	Included	WTL_IA	WTL_IA	1	Wutulan XJ_D01 third edge (unrelated, LLR=0.0)
+C1220	C1230	Jierzankale	Jierzankale	within_site	0	third_edge_audit	-	0	absent	NA	NA	Not included	Not included	JEZK_IA_K	JEZK_IA_K	0	Jierzankale XJ_D02 third edge (weak/unrelated, +0.1-1.0 TV)
+C814	C822	Zhagunluke	Zhagunluke	within_site	0	third_edge_audit	-	0	absent	NA	NA	Not included	Not included	ZGLK_IA_K	ZGLK_IA_K	0	Zhagunluke XJ_C15 third edge (unrelated, LLR=0.0)
+C1701	C3349	Tuoganbai	Songshugou	cross_site	0	cross_site_audit	-	0	absent	NA	NA	Included	Included	TGB_BA2	SSG_BA2	1	Bronze Age cross-site 80 km (collapses to 0 cM on ba_only)
