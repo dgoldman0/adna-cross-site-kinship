@@ -1,0 +1,17 @@
+n	length	method	threshold	trials	eligible	calls	wrong
+3	5	mixed	1.0	2000	1871	195	7
+3	5	single	1.0	2000	1871	111	3
+3	5	pairwise	abstain	2000	1871	0	0
+3	5	limited	abstain	2000	1871	0	0
+3	10	mixed	0.0	2000	2000	350	13
+3	10	single	0.0	2000	2000	304	13
+3	10	pairwise	14.0	2000	2000	23	0
+3	10	limited	abstain	2000	2000	0	0
+4	5	mixed	0.0	2000	1862	223	9
+4	5	single	0.0	2000	1862	96	3
+4	5	pairwise	2.0	2000	1862	171	6
+4	5	limited	1.5	2000	1862	218	9
+4	10	mixed	0.0	2000	2000	315	1
+4	10	single	0.0	2000	2000	189	1
+4	10	pairwise	2.0	2000	2000	331	14
+4	10	limited	0.0	2000	2000	371	9
