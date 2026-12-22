@@ -1,0 +1,12 @@
+input_id	public_source_accession	size_bytes	sha256
+v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+v66.p1_2M_compatibility.aadr.patch.PUB.ind	AADR v66.p1 doi:10.7910/DVN/FFIDCW	1017856	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b
+v66.p1_2M_compatibility.aadr.patch.PUB.snp	AADR v66.p1 doi:10.7910/DVN/FFIDCW	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+2M.geno.zst	AADR v66.p1 doi:10.7910/DVN/FFIDCW	3798700047	298918b354106031b568d552e5655219a7e919c05c7f15060c5c7eb447c1bd92
+Roman_Visigoth_Iberia.ind	Carrión et al. Cell 2026 doi:10.7910/DVN/GWLYLA	8667	9ba5ee76b9ac1b97dfd8d63c4037c79491c95e17b4656e0a5e3acac65d2aed16
+Roman_Visigoth_Iberia.snp	Carrión et al. Cell 2026 doi:10.7910/DVN/GWLYLA	77679819	1189e253b82058822fddabc4966c1448dea70373a96c40106e720bedd93b55bf
+Roman_Visigoth_Iberia.geno	Carrión et al. Cell 2026 doi:10.7910/DVN/GWLYLA	75213854	eec54d810e596a1658e63f035723172aaf46143e73db6b8921e2eeb01cb30b8d
+I36197.bam	ENA ERR18053091 (Carrión et al. Cell 2026)	48780095	41b4d59fed6f34c7b659acacb7365f8304cac70b8e0b7c888c39c18346b813c1
+mmc2.xlsx	Carrión et al. Cell 2026 doi:10.1016/j.cell.2026.09.052	58101	ed037ac85565a112b65bd744283da4cf344f4e82769204cc05e5d7ec0794b54d
+mmc3.xlsx	Carrión et al. Cell 2026 doi:10.1016/j.cell.2026.09.052	73279	b5e72b0450c1369665f8e90a4dcc806e32e27d2c2820fa0161d735e24f723511
+stage2_cross_site_p0_and_phmm_screen.py	01_viking_age_pilot	43578	b10a8747538d22e7943730a2867d74466f26f1307fea8842ad7191d83f4190ab

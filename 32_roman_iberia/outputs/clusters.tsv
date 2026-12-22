@@ -1,0 +1,22 @@
+cluster_id	source	size	sites	cross_site	members
+IB_C01	ordinary	2	Girona, Pla de l'Horta	0	I12032,I12164
+IB_C02	ordinary	2	Girona, Pla de l'Horta;Pla de l'Horta	1	I12163,I20397
+IB_C03	augmented_with_distant	2	Guadalajara, Cubillejo de la Sierra	0	I19667,I19676
+IB_C04	ordinary	2	Guadalajara, Cubillejo de la Sierra	0	I19668,I19675
+IB_C05	ordinary	2	Girona, Pla de l'Horta	0	I20396,I20400
+IB_C06	ordinary	2	Castelló, La Vilanova d'Alcolea, L'Hostalot-Ildum;Mérida, Necrópolis Blanes	1	I22103,I23273
+IB_C07	ordinary	2	Málaga, Estepona, Necrópolis Arroyo Vaquero	0	I23173,I23174
+IB_C08	ordinary	3	Tarragona, Cambrils, Els Masos	0	I29524,I29525,I29526
+IB_C09	ordinary	2	Tarragona, Cambrils, La Mineta	0	I29575,I29629
+IB_C10	augmented_with_distant	2	Zaragoza, Épila, Las Lomas del Molino	0	I30587,I30599
+IB_C11	ordinary	4	Granada, Colomera, Cortijo del Chopo	0	I32152,I32154,I32155,I32160
+IB_C12	ordinary	2	Granada, Colomera, Cortijo del Chopo	0	I32157,I32158
+IB_C13	ordinary	2	El Castillón;Granada, Montefrío, El Castillón	1	I3576,I3583
+IB_C14	augmented_with_distant	16	Cordoba, Lucena, Cortijo Coracho Basilica	0	I35803,I35804,I35806,I35898,I35942,I35943,I35946,I35948,I36196,I37206,I37207,I37209,I37210,I37212,I37256,I37257
+IB_C15	ordinary	2	Cordoba, Lucena, Cortijo Coracho Basilica	0	I35949,I37250
+IB_C16	augmented_with_distant	5	Miroiço	0	R10499,R10501,R10506,R10507,R10508
+IB_C17	augmented_with_distant	5	Las Gobas	0	ldo037,ldo043,ldo057,ldo060,ldo062
+IB_C18	ordinary	4	Las Gobas	0	ldo038,ldo048,ldo160,ldo249
+IB_C19	ordinary	2	Las Gobas	0	ldo039,ldo066
+IB_C20	ordinary	2	Las Gobas	0	ldo040,ldo257
+IB_C21	ordinary	3	Las Gobas	0	ldo044,ldo059,ldo254

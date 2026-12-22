@@ -1,0 +1,5 @@
+comparison	markers	positions	blocks	f4	se	ci95_low	ci95_high	z
+Imperial_Italy_oLevant_vs_oAnatCauc	all	643679	719	-0.000073	0.000141	-0.000348	0.000203	-0.518
+Imperial_Italy_oLevant_vs_oAnatCauc	tv	125025	718	-0.000334	0.000264	-0.000852	0.000185	-1.262
+WestAnatolia_vs_Iberia_IA	all	540211	718	0.001146	0.000126	0.000898	0.001394	9.069
+WestAnatolia_vs_Iberia_IA	tv	103838	718	0.001100	0.000260	0.000590	0.001611	4.224

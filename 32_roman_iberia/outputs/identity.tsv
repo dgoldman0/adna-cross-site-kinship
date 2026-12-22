@@ -1,0 +1,9 @@
+a	b	group_a	group_b	site_a	site_b	pub_a	pub_b	sex_a	sex_b	mt_a	mt_b	y_a	y_b	autosomes	minimum	maximum	status
+I12034	I3320	focal	focal	Pla de l'Horta	Els Estrets de la Rata	OlaldeReichScience2019	PattersonReichNature2021	F	M	W6a	I1	n/a (female)	R-L151	22	0.621816	0.698851	close_usable
+I3983	I4054	focal	focal	Plaza Einstein	Plaza Einstein	OlaldeReichScience2019	OlaldeReichScience2019	M	M	H4a1c2	H4a1c2	J-M67	J-L26	22	0.433409	0.63313	hold
+ldo037	ldo062	focal	focal	Las Gobas	Las Gobas	Rodríguez-VarelaGötherströmSciAdv2024	Rodríguez-VarelaGötherströmSciAdv2024	M	M	..	..	R-L151	R-L151	22	0.34057	0.68897	close_usable
+ldo038	ldo048	focal	focal	Las Gobas	Las Gobas	Rodríguez-VarelaGötherströmSciAdv2024	Rodríguez-VarelaGötherströmSciAdv2024	F	M	..	..	n/a (female)	R-PF6550	22	0.445091	0.685802	close_usable
+ldo038	ldo160	focal	focal	Las Gobas	Las Gobas	Rodríguez-VarelaGötherströmSciAdv2024	Rodríguez-VarelaGötherströmSciAdv2024	F	M	..	..	n/a (female)	R-PF6550	22	0.489754	0.683479	close_usable
+ldo048	ldo160	focal	focal	Las Gobas	Las Gobas	Rodríguez-VarelaGötherströmSciAdv2024	Rodríguez-VarelaGötherströmSciAdv2024	M	M	..	..	R-PF6550	R-PF6550	22	0.390719	0.657992	close_usable
+ldo048	ldo249	focal	focal	Las Gobas	Las Gobas	Rodríguez-VarelaGötherströmSciAdv2024	Rodríguez-VarelaGötherströmSciAdv2024	M	F	..	..	R-PF6550	n/a (female)	22	0.516574	0.600291	hold
+ldo058	ldo263	focal	focal	Las Gobas	Las Gobas	Rodríguez-VarelaGötherströmSciAdv2024	Rodríguez-VarelaGötherströmSciAdv2024	M	M	..	..	R-Y20344	R-Y20344	22	0.519996	0.619724	hold

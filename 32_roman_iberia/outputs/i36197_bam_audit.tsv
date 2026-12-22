@@ -1,0 +1,10 @@
+metric	value	note
+autosomal_1240k_sites	1150639	GRCh37 autosomal positions in Roman_Visigoth_Iberia.snp
+released_called_autosomal	423029	Non-missing calls in Roman_Visigoth_Iberia.geno for I36197
+bam_any_aligned_base	119214	Positions with >=1 aligned A/C/G/T base in ERR18053091 (I36197.bam)
+released_with_zero_bam_depth	306569	Released I36197 genotype calls with 0 aligned bases in ERR18053091
+hq_tv_single_allele_obs	21617	Unopposed MAPQ>=30 & BQ>=30 transversion observations matching ref/alt
+hq_tv_agree_with_release	20918	Agreement rate = 96.77%
+hq_tv_discord_with_release	699	High-quality transversion mismatches against released genotype
+hq_tv_discord_present_in_lowq	1	Discordances where released base appears in unfiltered reads
+hq_tv_discord_unexplained	698	Discordances absent from all aligned reads in ERR18053091

@@ -1,0 +1,57 @@
+cluster_id	members	sites	markers	sites_n	refs	peak_ll	top_templates	n_within_2ll	centres_within_2ll	within_2ll_models	gain_over_single_pair
+IB_C08	I29524,I29525,I29526	Tarragona, Cambrils, Els Masos	all	37045	100	710.0809	I29526:separate_1_1	1	I29526	I29526:separate_1_1	352.4397
+IB_C08	I29524,I29525,I29526	Tarragona, Cambrils, Els Masos	tv	19860	100	348.2605	I29526:separate_1_1	1	I29526	I29526:separate_1_1	168.0439
+IB_C11	I32152,I32154,I32155	Granada, Colomera, Cortijo del Chopo	all	18683	100	395.218	I32154:branches_1_1	3	I32154	I32154:branches_1_1,I32154:descent_1_1,I32154:reverse_1_1	141.8547
+IB_C11	I32152,I32154,I32155	Granada, Colomera, Cortijo del Chopo	tv	5502	100	116.3091	I32154:branches_1_1	4	I32154	I32154:branches_1_1,I32154:descent_1_1,I32154:reverse_1_1,I32154:separate_1_1	36.6448
+IB_C11	I32152,I32154,I32160	Granada, Colomera, Cortijo del Chopo	all	15433	100	187.9556	I32154:branches_1_2	4	I32154	I32154:branches_1_2,I32154:descent_1_2,I32154:reverse_1_2,I32154:separate_1_2	54.136
+IB_C11	I32152,I32154,I32160	Granada, Colomera, Cortijo del Chopo	tv	4185	100	51.8855	I32154:separate_1_2	4	I32154	I32154:separate_1_2,I32154:branches_1_2,I32154:descent_1_2,I32154:reverse_1_2	18.1095
+IB_C11	I32152,I32155,I32160	Granada, Colomera, Cortijo del Chopo	all	11345	100	44.3156	I32155:branches_2_3	8	I32155	I32155:branches_2_3,I32155:descent_2_3,I32155:reverse_2_3,I32155:branches_2_2,I32155:separate_2_3,I32155:descent_2_2,I32155:reverse_2_2,I32155:separate_2_2	20.6968
+IB_C11	I32152,I32155,I32160	Granada, Colomera, Cortijo del Chopo	tv	2703	100	3.659	I32155:separate_2_3	39	I32152,I32155,I32160,none	I32155:separate_2_3,I32155:branches_2_3,I32155:descent_2_3,I32155:reverse_2_3,I32155:separate_3_3,I32155:branches_3_3,I32155:descent_3_3,I32155:reverse_3_3	1.0117
+IB_C11	I32154,I32155,I32160	Granada, Colomera, Cortijo del Chopo	all	20179	100	296.2177	I32154:branches_1_2	3	I32154	I32154:branches_1_2,I32154:descent_1_2,I32154:reverse_1_2	55.0133
+IB_C11	I32154,I32155,I32160	Granada, Colomera, Cortijo del Chopo	tv	6290	100	97.2486	I32154:branches_1_2	4	I32154	I32154:branches_1_2,I32154:descent_1_2,I32154:reverse_1_2,I32154:separate_1_2	19.5304
+IB_C14	I35946,I37206,I37209	Cordoba, Lucena, Cortijo Coracho Basilica	all	43396	100	78.7822	I37206:separate_4_4	4	I37206	I37206:separate_4_4,I37206:branches_4_4,I37206:descent_4_4,I37206:reverse_4_4	28.0872
+IB_C14	I35946,I37206,I37209	Cordoba, Lucena, Cortijo Coracho Basilica	tv	28241	100	31.318	I37206:separate_4_4	4	I37206	I37206:separate_4_4,I37206:descent_4_4,I37206:reverse_4_4,I37206:branches_4_4	10.3889
+IB_C14	I35946,I37206,I37210	Cordoba, Lucena, Cortijo Coracho Basilica	all	43408	100	187.01	I37206:separate_3_3	2	I37206	I37206:separate_3_3,I37206:separate_4_4	24.3104
+IB_C14	I35946,I37206,I37210	Cordoba, Lucena, Cortijo Coracho Basilica	tv	28324	100	140.8012	I37206:separate_3_3	4	I37206	I37206:separate_3_3,I37206:descent_3_3,I37206:reverse_3_3,I37206:branches_3_3	6.5475
+IB_C14	I35946,I37206,I37257	Cordoba, Lucena, Cortijo Coracho Basilica	all	43424	100	47.9439	I37206:descent_4_4,I37206:reverse_4_4	3	I37206	I37206:descent_4_4,I37206:reverse_4_4,I37206:branches_4_4	17.8286
+IB_C14	I35946,I37206,I37257	Cordoba, Lucena, Cortijo Coracho Basilica	tv	28287	100	22.5676	I37206:descent_4_4,I37206:reverse_4_4	4	I37206	I37206:descent_4_4,I37206:reverse_4_4,I37206:branches_4_4,I37206:separate_4_4	11.6176
+IB_C14	I35946,I37209,I37210	Cordoba, Lucena, Cortijo Coracho Basilica	all	43362	100	44.4817	onlyBC_4,onlyCB_4	2	none	onlyBC_4,onlyCB_4	0.0
+IB_C14	I35946,I37209,I37210	Cordoba, Lucena, Cortijo Coracho Basilica	tv	28268	100	15.3831	onlyBC_4,onlyCB_4	2	none	onlyBC_4,onlyCB_4	0.0
+IB_C14	I35946,I37209,I37257	Cordoba, Lucena, Cortijo Coracho Basilica	all	43375	100	30.5188	I37257:branches_4_4	4	I37257	I37257:branches_4_4,I37257:descent_4_4,I37257:reverse_4_4,I37257:separate_4_4	12.8228
+IB_C14	I35946,I37209,I37257	Cordoba, Lucena, Cortijo Coracho Basilica	tv	28245	100	20.7575	I37257:branches_4_4	6	I37257,none	I37257:branches_4_4,I37257:descent_4_4,I37257:reverse_4_4,I37257:separate_4_4,onlyBC_4,onlyCB_4	1.9944
+IB_C14	I35946,I37210,I37257	Cordoba, Lucena, Cortijo Coracho Basilica	all	43403	100	13.3236	onlyAC_4,onlyCA_4	2	none	onlyAC_4,onlyCA_4	0.0
+IB_C14	I35946,I37210,I37257	Cordoba, Lucena, Cortijo Coracho Basilica	tv	28318	100	1.6474	onlyAC_4,onlyCA_4	3	none	onlyAC_4,onlyCA_4,unrelated	0.0
+IB_C16	R10499,R10501,R10506	Miroiço	all	43446	100	222.5408	R10499:descent_3_3,R10499:reverse_3_3	3	R10499	R10499:descent_3_3,R10499:reverse_3_3,R10499:branches_3_3	102.7884
+IB_C16	R10499,R10501,R10506	Miroiço	tv	29587	100	135.6188	R10499:descent_3_3,R10499:reverse_3_3	3	R10499	R10499:descent_3_3,R10499:reverse_3_3,R10499:branches_3_3	54.6826
+IB_C16	R10499,R10501,R10507	Miroiço	all	42375	100	179.3784	R10499:branches_3_3	3	R10499	R10499:branches_3_3,R10499:descent_3_3,R10499:reverse_3_3	46.1672
+IB_C16	R10499,R10501,R10507	Miroiço	tv	28240	100	128.1767	R10499:descent_3_3,R10499:reverse_3_3	4	R10499	R10499:descent_3_3,R10499:reverse_3_3,R10499:branches_3_3,R10499:separate_3_3	37.2206
+IB_C16	R10499,R10501,R10508	Miroiço	all	43011	100	322.1132	R10501:separate_3_2	1	R10501	R10501:separate_3_2	127.7431
+IB_C16	R10499,R10501,R10508	Miroiço	tv	29076	100	219.8682	R10501:separate_3_2	1	R10501	R10501:separate_3_2	80.6376
+IB_C16	R10499,R10506,R10507	Miroiço	all	43052	100	140.5243	R10499:descent_3_3,R10499:reverse_3_3	6	R10499	R10499:descent_3_3,R10499:reverse_3_3,R10499:branches_3_3,R10499:descent_4_4,R10499:reverse_4_4,R10499:branches_4_4	50.379
+IB_C16	R10499,R10506,R10507	Miroiço	tv	29048	100	83.3483	R10499:descent_3_3,R10499:reverse_3_3	3	R10499	R10499:descent_3_3,R10499:reverse_3_3,R10499:branches_3_3	40.4905
+IB_C16	R10499,R10506,R10508	Miroiço	all	43493	100	98.8356	R10506:separate_4_4	4	R10506	R10506:separate_4_4,R10506:branches_4_4,R10506:descent_4_4,R10506:reverse_4_4	16.38
+IB_C16	R10499,R10506,R10508	Miroiço	tv	29709	100	54.0877	R10506:separate_4_4	4	R10506	R10506:separate_4_4,R10506:descent_4_4,R10506:reverse_4_4,R10506:branches_4_4	7.1459
+IB_C16	R10499,R10507,R10508	Miroiço	all	42474	100	47.9087	onlyAB_3,onlyBA_3	4	none	onlyAB_3,onlyBA_3,onlyAB_4,onlyBA_4	0.0
+IB_C16	R10499,R10507,R10508	Miroiço	tv	28373	100	34.6098	onlyAB_3,onlyBA_3	4	none	onlyAB_3,onlyBA_3,onlyAB_4,onlyBA_4	0.0
+IB_C17	ldo037,ldo043,ldo057	Las Gobas	all	42857	100	162.0824	ldo057:branches_3_3	3	ldo057	ldo057:branches_3_3,ldo057:descent_3_3,ldo057:reverse_3_3	49.8289
+IB_C17	ldo037,ldo043,ldo057	Las Gobas	tv	29272	100	105.7727	ldo057:descent_3_3,ldo057:reverse_3_3	3	ldo057	ldo057:descent_3_3,ldo057:reverse_3_3,ldo057:branches_3_3	25.7358
+IB_C17	ldo037,ldo043,ldo060	Las Gobas	all	43379	100	81.2332	ldo060:separate_4_4	4	ldo060	ldo060:separate_4_4,ldo060:branches_4_4,ldo060:descent_4_4,ldo060:reverse_4_4	30.628
+IB_C17	ldo037,ldo043,ldo060	Las Gobas	tv	29744	100	42.4308	ldo060:separate_4_4	4	ldo060	ldo060:separate_4_4,ldo060:branches_4_4,ldo060:descent_4_4,ldo060:reverse_4_4	9.0752
+IB_C17	ldo037,ldo043,ldo062	Las Gobas	all	43800	100	1115.4916	siblingsAC	1	none	siblingsAC	0.0
+IB_C17	ldo037,ldo043,ldo062	Las Gobas	tv	30262	100	848.0057	siblingsAC	1	none	siblingsAC	0.0
+IB_C17	ldo037,ldo057,ldo060	Las Gobas	all	43818	100	232.3164	ldo057:descent_3_3,ldo057:reverse_3_3	6	ldo057	ldo057:descent_3_3,ldo057:reverse_3_3,ldo057:branches_3_3,ldo057:descent_3_2,ldo057:reverse_3_2,ldo057:branches_3_2	113.5851
+IB_C17	ldo037,ldo057,ldo060	Las Gobas	tv	30198	100	184.2872	ldo057:branches_3_2	4	ldo057	ldo057:branches_3_2,ldo057:descent_3_2,ldo057:reverse_3_2,ldo057:branches_3_3	86.6715
+IB_C17	ldo037,ldo057,ldo062	Las Gobas	all	44090	100	1111.6393	ldo062:branches_2_2	6	ldo062	ldo062:branches_2_2,ldo062:descent_2_2,ldo062:reverse_2_2,ldo062:branches_2_3,ldo062:descent_2_3,ldo062:reverse_2_3	71.5185
+IB_C17	ldo037,ldo057,ldo062	Las Gobas	tv	30561	100	821.3957	ldo062:descent_2_2,ldo062:reverse_2_2	5	ldo062	ldo062:descent_2_2,ldo062:reverse_2_2,ldo062:branches_2_2,ldo062:descent_2_3,ldo062:reverse_2_3	29.009
+IB_C17	ldo037,ldo060,ldo062	Las Gobas	all	44242	100	1072.9706	siblingsAC	1	none	siblingsAC	0.0
+IB_C17	ldo037,ldo060,ldo062	Las Gobas	tv	30733	100	806.8501	siblingsAC	1	none	siblingsAC	0.0
+IB_C18	ldo038,ldo048,ldo160	Las Gobas	all	43694	100	2175.683	siblings	1	none	siblings	1235.5679
+IB_C18	ldo038,ldo048,ldo160	Las Gobas	tv	30116	100	1521.8176	siblings	1	none	siblings	843.9376
+IB_C18	ldo038,ldo048,ldo249	Las Gobas	all	42582	100	1263.077	siblings	1	none	siblings	181.0175
+IB_C18	ldo038,ldo048,ldo249	Las Gobas	tv	28854	100	931.0873	ldo249:parent_siblings	1	ldo249	ldo249:parent_siblings	152.2599
+IB_C18	ldo038,ldo160,ldo249	Las Gobas	all	40066	100	928.4924	siblings	1	none	siblings	44.8813
+IB_C18	ldo038,ldo160,ldo249	Las Gobas	tv	26109	100	620.2962	siblings	1	none	siblings	64.9386
+IB_C18	ldo048,ldo160,ldo249	Las Gobas	all	40564	100	1115.3161	siblings	1	none	siblings	214.8471
+IB_C18	ldo048,ldo160,ldo249	Las Gobas	tv	26628	100	761.0085	siblings	1	none	siblings	159.8685
+IB_C21	ldo044,ldo059,ldo254	Las Gobas	all	41475	100	580.5197	ldo044:branches_2_2	3	ldo044	ldo044:branches_2_2,ldo044:descent_2_2,ldo044:reverse_2_2	104.6536
+IB_C21	ldo044,ldo059,ldo254	Las Gobas	tv	27985	100	380.7067	ldo044:branches_2_2	6	ldo044	ldo044:branches_2_2,ldo044:descent_2_2,ldo044:reverse_2_2,ldo044:branches_3_2,ldo044:descent_3_2,ldo044:reverse_3_2	59.6203

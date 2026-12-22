@@ -1,0 +1,95 @@
+genetic_id	master_id	group	site	date	markers	assessment	reason
+CAN.010.SG	CAN.010	focal	El Hormiguero (Canary Islands Islands, Gran Canaria Region)	262-537 calCE (1650±30 BP, Beta-571821)	4131	PROVISIONAL_PASS	coverage_lt_50k
+CAN.013.SG	CAN.013	focal	Guayadeque (Canary Islands Islands, Gran Canaria Region)	703-887 calCE (1218±27 BP, SUERC-96319)	4562	PROVISIONAL_PASS	coverage_lt_50k
+CAN.014.SG	CAN.014	focal	Guayadeque (Canary Islands Islands, Gran Canaria Region)	250-411 calCE (1720±27 BP, Beta-571823)	21238	PROVISIONAL_PASS	coverage_lt_50k
+CAN.018.SG	CAN.018	focal	Guayadeque (Canary Islands Islands, Gran Canaria Region)	433-598 calCE (1540±30 BP, Beta-571825)	47821	PROVISIONAL_PASS	coverage_lt_50k
+CAN.019.SG	CAN.019	focal	La Fortaleza (Canary Islands Islands, Gran Canaria Region)	481-646 calCE (1496±33 BP, D-AMS 021461)	32179	PROVISIONAL_PASS	coverage_lt_50k
+CAN.027.SG	CAN.027	focal	Antoncojo (Canary Islands Islands, La Gomera Region)	774-994 calCE (1132±27 BP, SUERC-96323)	21172	PROVISIONAL_PASS	coverage_lt_50k
+CAN.034.SG	CAN.034	focal	Huerto de los Morales (Canary Islands Islands, La Palma Region)	651-775 calCE (1325±27 BP, SUERC-96331)	15537	PROVISIONAL_PASS	coverage_lt_50k
+I10865.AG	I10865	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	100-200 CE	42017	Pass	coverage_lt_50k
+I12029.AG	I12029	focal	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	416-700 CE	3831	Questionable	assessment
+I12029_enhanced	I12029	focal	Girona, Pla de l'Horta	500-700 CE	5932	Carrión_exclude	UNDER 15k SNPs;Kinship
+I12030.AG	I12030	focal	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	416-700 CE	31734	Pass	coverage_lt_50k
+I12031.AG	I12031	focal	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	416-700 CE	566323	Pass	dedup_prefer_higher_cov_carrion
+I12032.AG	I12032	focal	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	416-700 CE	218633	Pass	dedup_prefer_higher_cov_carrion
+I12033.AG	I12033	focal	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	416-700 CE	39493	Pass	coverage_lt_50k
+I12164.AG	I12164	focal	Pla de l'Horta (Catalonia, Girona, Sarrià de Ter)	416-700 CE	44503	Pass	coverage_lt_50k
+I12854.AG	I12854	focal	Teatro Andalucía (Andalusia, Cádiz)	300-100 BCE	8190	CRITICAL	assessment
+I13574	I13574	focal	Girona, Pla de l'Horta	400-550 CE	30793	Pass	coverage_lt_50k
+I15419	I15419	focal	Toledo, Carranque, Santa María de Abajo	607-774 calCE (1360±30 BP, Beta-471267)	49502	Pass	coverage_lt_50k
+I15426	I15426	focal	Toledo, Carranque, Santa María de Abajo	600-700 CE	9001	Carrión_exclude	UNDER 15k SNPs
+I15427	I15427	focal	Toledo, Carranque, Santa María de Abajo	564-650 calCE (1460±30 BP, Beta-421969)	27126	Pass	coverage_lt_50k
+I18198.AG	I18198	focal	Villaricos (Andalusia, Almería, Cuevas del Almazora)	25-203 calCE (1930±20 BP, PSUAMS-7738)	206086	Pass	dedup_prefer_higher_cov_carrion
+I18204.AG	I18204	focal	Villaricos (Andalusia, Almería, Cuevas del Almazora)	450 BCE - 600 CE	10188	Pass	coverage_lt_50k
+I18401	I18401	focal	Almería, Cuevas del Almazora, Villaricos	400-600 CE	23484	Pass	coverage_lt_50k
+I18401.AG	I18401	focal	Villaricos (Andalusia, Almería, Cuevas del Almazora)	450 BCE - 600 CE	23484	Pass	coverage_lt_50k
+I19662	I19662	focal	Guadalajara, Gualda, El Tesoro-Carramantiel	650-800 CE	21277	Pass	coverage_lt_50k
+I19664	I19664	focal	Guadalajara, Gualda, El Tesoro-Carramantiel	650-800 CE	49604	Pass	coverage_lt_50k
+I19671	I19671	focal	Guadalajara, Cubillejo de la Sierra	500-700 CE	24539	Pass	coverage_lt_50k
+I19674	I19674	focal	Guadalajara, Cubillejo de la Sierra	500-700 CE	19200	Carrión_exclude	UNDER 15k SNPs; Kinship
+I19677	I19677	focal	Guadalajara, Cubillejo de la Sierra	500-700 CE	144279	Carrión_exclude	Contamination
+I19797	I19797	focal	Tarragona, Reus, Antigons	200-400 CE	6090	Carrión_exclude	UNDER 15k SNPs
+I19877	I19877	focal	Barcelona, Castellar del Valles	400-600 CE	42825	Pass	coverage_lt_50k
+I19879	I19879	focal	Barcelona, Castellar del Valles	400-600 CE	10282	Carrión_exclude	UNDER 15k SNPs
+I19884	I19884	focal	Barcelona, Castellar del Valles	400-600 CE	17862	Carrión_exclude	Possible Contamination
+I19885	I19885	focal	Barcelona, Castellar del Valles	400-600 CE	6977	Carrión_exclude	UNDER 15k SNPs
+I19888	I19888	focal	Madrid, Boadilla	500-700 CE	22514	Carrión_exclude	Not possible to test for mtDNA contamination
+I19891	I19891	focal	Madrid, Boadilla	500-700 CE	6230	Carrión_exclude	UNDER 15k SNPs
+I19892	I19892	focal	Madrid, Boadilla	500-700 CE	9044	Carrión_exclude	UNDER 15k SNPs
+I19894	I19894	focal	Madrid, Boadilla	500-700 CE	11881	Carrión_exclude	UNDER 15k SNPs
+I19899	I19899	focal	Madrid, Boadilla	500-700 CE	29798	Pass	coverage_lt_50k
+I19903	I19903	focal	Madrid, Boadilla	500-700 CE	47536	Carrión_exclude	Possible mtDNA contamination
+I19906	I19906	focal	Madrid, Boadilla	500-700 CE	12727	Carrión_exclude	UNDER 15k SNPs
+I20269	I20269	focal	Girona, Pla de l'Horta	400-550 CE	129080	Carrión_exclude	Possible contamination
+I20274	I20274	focal	Girona, Sant Julià de Ramis, Les Goges	426-575 calCE (1560±30 BP; Beta-507251)	47047	Pass	coverage_lt_50k
+I20275	I20275	focal	Girona, Sant Julià de Ramis, Les Goges	607-774 calCE (1360±30 BP; Beta-507250)	41743	Pass	coverage_lt_50k
+I20382	I20382	focal	Girona, Pla de l'Horta	571-651 CE (same dating as grave I20267)	39237	Pass	coverage_lt_50k
+I20395	I20395	focal	Girona, Pla de l'Horta	500-700 CE	11041	Carrión_exclude	UNDER 15k SNPs; Kinship
+I23158	I23158	focal	Málaga, Estepona, Necrópolis Arroyo Vaquero	416-700 CE	11000	Carrión_exclude	UNDER 15k SNPs
+I23159	I23159	focal	Málaga, Estepona, Necrópolis Arroyo Vaquero	416-700 CE	25929	Carrión_exclude	Contamination
+I23163	I23163	focal	Málaga, Estepona, Necrópolis Arroyo Vaquero	416-700 CE	43362	Pass	coverage_lt_50k
+I23169	I23169	focal	Málaga, Estepona, Necrópolis Arroyo Vaquero	416-700 CE	36821	Pass	coverage_lt_50k
+I23170	I23170	focal	Málaga, Estepona, Necrópolis Arroyo Vaquero	416-700 CE	15848	Carrión_exclude	UNDER 15k SNPs
+I23289	I23289	focal	Mérida, Necrópolis Blanes	400-500 CE	7406	Carrión_exclude	UNDER 15k SNPs
+I23752	I23752	focal	Mérida, Necrópolis Blanes	400-500 CE	31647	Pass	coverage_lt_50k
+I23755	I23755	focal	Mérida, Necrópolis Blanes	259-415 calCE (1695±20 BP, PSUAMS-10254)	40097	Pass	coverage_lt_50k
+I23766	I23766	focal	Mérida, Necrópolis Blanes	405-537 calCE (1630±20 BP, PSUAMS-10255)	24653	Pass	coverage_lt_50k
+I24954	I24954	focal	Mérida, Necrópolis Blanes	400-500 CE	46050	Carrión_exclude	Possible contamination
+I28352	I28352	focal	Barcelona, Sant Llorenç del Munt, Cova Simanya Gran	377-474 calCE (1640±30 BP)	21462	Pass	coverage_lt_50k
+I28353	I28353	focal	Barcelona, Sant Llorenç del Munt, Cova Simanya Gran	364-468 calCE (1630±30 BP)	177113	Carrión_exclude	Possible contamination
+I28357	I28357	focal	Tarragona, Vilardida	571-651 calCE (1450±30 BP, Beta-537541)	12657	Carrión_exclude	UNDER 15k SNPs
+I28358	I28358	focal	Tarragona, Vilardida	382-541 calCE (1630±30 BP, Beta-537540)	24616	Pass	coverage_lt_50k
+I29532	I29532	focal	Tarragona, La Selva del Camp, Barranc de Sales	200-400 CE	8368	Carrión_exclude	UNDER 15k SNPs
+I29538	I29538	focal	Tarragona, Cambrils, Voltants de la Torre Bargallona	400-650 CE	10411	Carrión_exclude	UNDER 15k SNPs
+I29548	I29548	focal	Tarragona, La Canonja, Villa Romana dels Castellets	300-500 CE	30132	Pass	coverage_lt_50k
+I29550	I29550	focal	Tarragona, La Canonja, Villa Romana dels Castellets	300-500 CE	8525	Carrión_exclude	UNDER 15k SNPs;Kinship
+I29552	I29552	focal	Tarragona, La Canonja, Villa Romana dels Castellets	300-600 CE	32765	Pass	coverage_lt_50k
+I29574	I29574	focal	Tarragona, La Selva del Camp, Barranc de Sales	200-400 CE	854195	Carrión_exclude	Possible contamination
+I29634	I29634	focal	Tarragona, Cambrils, Voltants de la Torre Bargallona	420-539 calCE (1600±20 BP, UGAMS-72107)	27120	Pass	coverage_lt_50k
+I29760	I29760	focal	Malaga, Pizarra, Castillejos de Quintana	650-900 CE	4709	Pass	coverage_lt_50k
+I32150	I32150	focal	Granada, Colomera, Cortijo del Chopo	500-700 CE	15567	Pass	coverage_lt_50k
+I32156	I32156	focal	Granada, Colomera, Cortijo del Chopo	500-700 CE	44299	Pass	coverage_lt_50k
+I32162	I32162	focal	Granada, Colomera, Cortijo del Chopo	598-652 calCE (1432 ± 21 BP; SUERC-122988)	38320	Pass	coverage_lt_50k
+I3583.AG	I3583	focal	El Castillón (Andalusia, Granada, Montefrío)	400-600 CE	129186	Pass	dedup_prefer_higher_cov_carrion
+I3584.AG	I3584	focal	Necrópolis de las Delicias (Andalusia, Granada, Ventas de Zafarraya)	400-700 CE	74641	CRITICAL	assessment
+I3584_enhanced	I3584	focal	Granada, Ventas de Zafarraya	300-400 CE	123502	Carrión_exclude	Contamination
+I36195	I36195	focal	Cordoba, Lucena, Cortijo Coracho Basilica	416-544 CE (1602 ± 29 BP; CIRAM-14389)	42169	Pass	coverage_lt_50k
+I3776.AG	I3776	focal	L'Esquerda (Catalonia, Barcelona, Roda de Ter)	600-700 CE	33178	Pass	coverage_lt_50k
+I3778.AG	I3778	focal	L'Esquerda (Catalonia, Barcelona, Roda de Ter)	600-700 CE	29533	Pass	coverage_lt_50k
+I4055.AG	I4055	focal	Plaza Einstein (Andalusia, Granada)	200-400 CE	58525	Pass	dedup_prefer_higher_cov_carrion
+I6491.AG	I6491	focal	Mas Gassol (Catalonia, Tarragona, Alcover)	200-500 CE	20836	Pass	coverage_lt_50k
+I6491_enhanced	I6491	focal	Tarragona, Mas Gassol, Alcover	200-500 CE	172959	Carrión_exclude	Contamination
+I6492.AG	I6492	focal	Mas Gassol (Catalonia, Tarragona, Alcover)	200-500 CE	9228	Pass	coverage_lt_50k
+I7158.AG	I7158	focal	Mas Gassol (Catalonia, Tarragona, Alcover)	200-500 CE	5487	Pass	coverage_lt_50k
+I7674.AG	I7674	focal	L'Esquerda (Catalonia, Barcelona, Roda de Ter)	785-810 CE	28682	Pass	coverage_lt_50k
+I8216.AG	I8216	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	80-215 calCE (1895±20 BP, PSUAMS-4212)	43602	Pass	coverage_lt_50k
+I8338.AG	I8338	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	79-213 calCE (1900±20 BP, PSUAMS-8222)	47584	Pass	coverage_lt_50k
+I8474.AG	I8474	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	100-200 CE	48505	Pass	coverage_lt_50k
+LP117_4.TW	LP117_4	focal	Castro de Avelãs - Torre Velha	601-800 CE	15519	PROVISIONAL_PASS	coverage_lt_50k
+LP117_6.TW	LP117_6	focal	Guarda - Prazo (Freixo de Numão) (Chota)	800-1200 CE	4065	PROVISIONAL_PASS	coverage_lt_50k
+LP123_12.TW	LP123_12	focal	Guarda - Prazo (Freixo de Numão) (Chota)	800-1100 CE	3528	PROVISIONAL_PASS	coverage_lt_50k
+LP127_11.TW	LP127_11	focal	Idanha-a-Velha - Porta Norte (Idanha-a-Nova)	250-550 calCE	32526	PROVISIONAL_PASS	coverage_lt_50k
+ldo041.SG	ldo041	focal	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	500-1000 CE	19277	Pass	coverage_lt_50k
+ldo061.SG	ldo061	focal	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	500-1000 CE	14887	Pass	coverage_lt_50k
+ldo242.SG	ldo242	focal	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	500-1000 CE	27513	Pass	coverage_lt_50k
+ldo252.SG	ldo252	focal	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	500-1000 CE	20812	Pass	coverage_lt_50k

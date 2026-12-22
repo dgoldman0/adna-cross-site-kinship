@@ -1,0 +1,244 @@
+master_id	release_id	published_id	release_group	locality	family_id	published_1240k_snps	released_autosomal_snps	ratio_rel_to_pub	expanded_ge_1p5x	table_dataset	table_reason
+I4055	I4055_enhanced	I4055_enhanced.AG	Roman_Visigoth	Granada, Plaza Einstein	..	105062	58525	0.5571	0	Yes	..
+I12029	I12029_enhanced	I12029_enhanced.AG	Roman_Visigoth_exclude	Girona, Pla de l'Horta	Pla de l'Horta Family B	5810	5932	1.021	0	No	UNDER 15k SNPs;Kinship
+I12030	I12030_enhanced	I12030_enhanced.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	49242	50385	1.0232	0	Yes	..
+I12031	I12031	I12031.AG	Roman_Visigoth	Girona, Pla de l'Horta	Pla de l'Horta Family B	925186	566323	0.6121	0	Yes	..
+I12032	I12032_enhanced	I12032_enhanced.AG	Roman_Visigoth	Girona, Pla de l'Horta	Pla de l'Horta Family E	295843	304472	1.0292	0	Yes	..
+I12033	I12033_enhanced	I12033_enhanced.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	75913	78501	1.0341	0	Yes	..
+I12164	I12164_enhanced	I12164_enhanced.AG	Roman_Visigoth	Girona, Pla de l'Horta	Pla de l'Horta Family E	67415	69918	1.0371	0	Yes	Kinship but included
+I13565	I13565	I13565.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	68713	71247	1.0369	0	Yes	..
+I13571	I13571	I13571.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	109628	113852	1.0385	0	Yes	..
+I13572	I13572	I13572.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	136931	141654	1.0345	0	Yes	..
+I13573	I13573	I13573.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	309133	319133	1.0323	0	Yes	..
+I13574	I13574	I13574.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	29350	30793	1.0492	0	Yes	..
+I13575	I13575	I13575.AG	Roman_Visigoth	Girona, Pla de l'Horta	Pla de l'Horta Family C	381365	393928	1.0329	0	Yes	..
+I15419	I15419	I15419.AG	Roman_Visigoth	Toledo, Carranque, Santa María de Abajo	..	47220	49502	1.0483	0	Yes	..
+I15423	I15423	I15423.AG	Roman_Visigoth	Toledo, Carranque, Santa María de Abajo	..	129272	133772	1.0348	0	Yes	..
+I15426	I15426	I15426.AG	Roman_Visigoth_exclude	Toledo, Carranque, Santa María de Abajo	..	8560	9001	1.0515	0	No	UNDER 15k SNPs
+I15427	I15427	I15427.AG	Roman_Visigoth	Toledo, Carranque, Santa María de Abajo	..	25904	27126	1.0472	0	Yes	..
+I18194	I18194	I18194.AG	Roman_Visigoth	Almería, Cuevas del Almazora, Villaricos	..	316313	339912	1.0746	0	Yes	..
+I18195	I18195	I18195.AG	Roman_Visigoth	Almería, Cuevas del Almazora, Villaricos	..	338451	356664	1.0538	0	Yes	..
+I18198	I18198	I18198.AG	Roman_Visigoth	Almería, Cuevas del Almazora, Villaricos	..	190733	206086	1.0805	0	Yes	..
+I18399	I18399	I18399.AG	Roman_Visigoth	Almería, Cuevas del Almazora, Villaricos	..	335452	355884	1.0609	0	Yes	..
+I18400	I18400	I18400.AG	Roman_Visigoth	Almería, Cuevas del Almazora, Villaricos	..	427507	448816	1.0498	0	Yes	..
+I18401	I18401	I18401.AG	Roman_Visigoth	Almería, Cuevas del Almazora, Villaricos	..	21503	23484	1.0921	0	Yes	..
+I18408	I18408	I18408.AG	Roman_Visigoth	Segovia, Necrópolis de Castiltierra	..	159327	167064	1.0486	0	Yes	..
+I18411	I18411	I18411.AG	Roman_Visigoth	Segovia, Necrópolis de Castiltierra	..	60140	62790	1.0441	0	Yes	..
+I19659	I19659	I19659.AG	Roman_Visigoth	Guadalajara, Gualda, El Tesoro-Carramantiel	..	764582	764858	1.0004	0	Yes	..
+I19661	I19661	I19661.AG	Roman_Visigoth	Guadalajara, Gualda, El Tesoro-Carramantiel	..	886131	888716	1.0029	0	Yes	..
+I19663	I19663	I19663.AG	Roman_Visigoth	Guadalajara, Gualda, El Tesoro-Carramantiel	..	777233	776723	0.9993	0	Yes	..
+I19664	I19664	I19664.AG	Roman_Visigoth	Guadalajara, Gualda, El Tesoro-Carramantiel	..	49655	49604	0.999	0	Yes	..
+I19665	I19665	I19665.AG	Roman_Visigoth	Guadalajara, Cubillejo de la Sierra	..	814792	814256	0.9993	0	Yes	..
+I19666	I19666	I19666.AG	Roman_Visigoth	Guadalajara, Cubillejo de la Sierra	..	815859	813347	0.9969	0	Yes	..
+I19667	I19667	I19667.AG	Roman_Visigoth	Guadalajara, Cubillejo de la Sierra	Cubillejo de la Sierra Family A	636858	650347	1.0212	0	Yes	..
+I19668	I19668	I19668.AG	Roman_Visigoth	Guadalajara, Cubillejo de la Sierra	Cubillejo de la Sierra Family B	50269	51867	1.0318	0	Yes	..
+I19669	I19669	I19669.AG	Roman_Visigoth	Guadalajara, Cubillejo de la Sierra	..	191059	197081	1.0315	0	Yes	..
+I19670	I19670	I19670.AG	Roman_Visigoth	Guadalajara, Cubillejo de la Sierra	..	701976	690351	0.9834	0	Yes	..
+I19672	I19672	I19672.AG	Roman_Visigoth	Guadalajara, Cubillejo de la Sierra	..	238798	245163	1.0267	0	Yes	..
+I19673	I19673	I19673.AG	Roman_Visigoth	Guadalajara, Cubillejo de la Sierra	..	851682	846120	0.9935	0	Yes	..
+I19675	I19675	I19675.AG	Roman_Visigoth	Guadalajara, Cubillejo de la Sierra	Cubillejo de la Sierra Family B	813233	804447	0.9892	0	Yes	..
+I19676	I19676	I19676.AG	Roman_Visigoth	Guadalajara, Cubillejo de la Sierra	Cubillejo de la Sierra Family A	383421	388173	1.0124	0	Yes	..
+I19796	I19796	I19796.AG	Roman_Visigoth	Tarragona, Reus, Antigons	..	642206	644985	1.0043	0	Yes	..
+I19797	I19797	I19797.AG	Roman_Visigoth_exclude	Tarragona, Reus, Antigons	..	5936	6090	1.0259	0	No	UNDER 15k SNPs
+I19798	I19798	I19798.AG	Roman_Visigoth	Tarragona, Reus, Antigons	..	444015	445762	1.0039	0	Yes	..
+I19799	I19799	I19799.AG	Roman_Visigoth	Tarragona, Reus, Antigons	..	333441	340315	1.0206	0	Yes	..
+I19879	I19879	I19879.TW	Roman_Visigoth_exclude	Barcelona, Castellar del Valles	..	9408	10282	1.0929	0	No	UNDER 15k SNPs
+I19880	I19880	I19880.TW	Roman_Visigoth	Barcelona, Castellar del Valles	..	49467	52655	1.0644	0	Yes	..
+I19882	I19882	I19882.TW	Roman_Visigoth	Barcelona, Castellar del Valles	..	62362	66814	1.0714	0	Yes	..
+I19883	I19883	I19883.AG	Roman_Visigoth	Barcelona, Castellar del Valles	..	123867	126926	1.0247	0	Yes	..
+I19884	I19884	I19884.AG	Roman_Visigoth_exclude	Barcelona, Castellar del Valles	..	17344	17862	1.0299	0	No	Possible Contamination
+I19885	I19885	I19885.AG	Roman_Visigoth_exclude	Barcelona, Castellar del Valles	..	6810	6977	1.0245	0	No	UNDER 15k SNPs
+I19888	I19888	I19888.TW	Roman_Visigoth_exclude	Madrid, Boadilla	..	21064	22514	1.0688	0	No	Not possible to test for mtDNA contamination
+I19891	I19891	I19891.AG	Roman_Visigoth_exclude	Madrid, Boadilla	..	5997	6230	1.0389	0	No	UNDER 15k SNPs
+I19892	I19892	I19892.AG	Roman_Visigoth_exclude	Madrid, Boadilla	..	8591	9044	1.0527	0	No	UNDER 15k SNPs
+I19894	I19894	I19894.AG	Roman_Visigoth_exclude	Madrid, Boadilla	..	11894	11881	0.9989	0	No	UNDER 15k SNPs
+I19895	I19895	I19895.TW	Roman_Visigoth	Madrid, Boadilla	..	244202	260566	1.067	0	Yes	..
+I19896	I19896	I19896.TW	Roman_Visigoth	Madrid, Boadilla	..	112374	131099	1.1666	0	Yes	..
+I19898	I19898	I19898.AG	Roman_Visigoth	Madrid, Boadilla	..	438504	438247	0.9994	0	Yes	..
+I19900	I19900	I19900.AG	Roman_Visigoth	Madrid, Boadilla	..	132408	138260	1.0442	0	Yes	..
+I19903	I19903	I19903.TW	Roman_Visigoth_exclude	Madrid, Boadilla	..	44509	47536	1.068	0	No	Possible mtDNA contamination
+I19906	I19906	I19906.AG	Roman_Visigoth_exclude	Madrid, Boadilla	..	12175	12727	1.0453	0	No	UNDER 15k SNPs
+I20269	I20269	I20269.AG	Roman_Visigoth_exclude	Girona, Pla de l'Horta	..	126854	129080	1.0175	0	No	Possible contamination
+I20270	I20270	I20270.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	138848	140373	1.011	0	Yes	..
+I20271	I20271	I20271.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	589869	601703	1.0201	0	Yes	..
+I20273	I20273	I20273_d.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	530059	64500	0.1217	0	Yes	Rescued from damage restriction
+I20274	I20274	I20274.AG	Roman_Visigoth	Girona, Sant Julià de Ramis, Les Goges	..	44696	47047	1.0526	0	Yes	..
+I20275	I20275	I20275.AG	Roman_Visigoth	Girona, Sant Julià de Ramis, Les Goges	..	40219	41743	1.0379	0	Yes	..
+I20278	I20278	I20278.AG	Roman_Visigoth	Girona, Sant Julià de Ramis, Les Goges	..	216813	221591	1.022	0	Yes	..
+I20382	I20382	I20382.AG	Roman_Visigoth	Girona, Pla de l'Horta	Pla de l'Horta Family A	39274	39237	0.9991	0	Yes	..
+I20384	I20384	I20384.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	74525	77322	1.0375	0	Yes	..
+I20385	I20385	I20385.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	132434	135015	1.0195	0	Yes	..
+I20386	I20386	I20386.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	109849	110965	1.0102	0	Yes	..
+I20390	I20390	I20390.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	272670	273906	1.0045	0	Yes	..
+I20392	I20392	I20392.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	85104	86404	1.0153	0	Yes	..
+I20393	I20393	I20393.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	194309	194345	1.0002	0	Yes	..
+I20394	I20394	I20394.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	616288	617979	1.0027	0	Yes	..
+I20395	I20395	I20395.AG	Roman_Visigoth_exclude	Girona, Pla de l'Horta	Pla de l'Horta Family C	10833	11041	1.0192	0	No	UNDER 15k SNPs; Kinship
+I20397	I20397	I20397.AG	Roman_Visigoth	Girona, Pla de l'Horta	Pla de l'Horta Family F	113586	114440	1.0075	0	Yes	..
+I20400	I20400	I20400.AG	Roman_Visigoth	Girona, Pla de l'Horta	Pla de l'Horta Family D	244321	246281	1.008	0	Yes	..
+I20401	I20401	I20401.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	102845	103405	1.0054	0	Yes	..
+I20402	I20402	I20402.AG	Roman_Visigoth	Girona, Pla de l'Horta	..	192587	198912	1.0328	0	Yes	..
+I23156	I23156	I23156.AG	Roman_Visigoth	Málaga, Acinipo	..	562844	585464	1.0402	0	Yes	..
+I23157	I23157	I23157.AG	Roman_Visigoth	Málaga, Estepona, Necrópolis Arroyo Vaquero	..	86383	90999	1.0534	0	Yes	..
+I23158	I23158	I23158.AG	Roman_Visigoth_exclude	Málaga, Estepona, Necrópolis Arroyo Vaquero	..	10110	11000	1.088	0	No	UNDER 15k SNPs
+I23159	I23159	I23159.AG	Roman_Visigoth_exclude	Málaga, Estepona, Necrópolis Arroyo Vaquero	..	24530	25929	1.057	0	No	Contamination
+I23162	I23162	I23162.AG	Roman_Visigoth	Málaga, Estepona, Necrópolis Arroyo Vaquero	..	68890	74023	1.0745	0	Yes	..
+I23163	I23163	I23163.AG	Roman_Visigoth	Málaga, Estepona, Necrópolis Arroyo Vaquero	..	40774	43362	1.0635	0	Yes	..
+I23165	I23165	I23165.AG	Roman_Visigoth	Málaga, Estepona, Necrópolis Arroyo Vaquero	..	56502	60774	1.0756	0	Yes	..
+I23166	I23166	I23166.AG	Roman_Visigoth	Málaga, Estepona, Necrópolis Arroyo Vaquero	..	224483	236977	1.0557	0	Yes	..
+I23167	I23167	I23167.AG	Roman_Visigoth	Málaga, Estepona, Necrópolis Arroyo Vaquero	..	93964	99872	1.0629	0	Yes	..
+I23168	I23168	I23168.AG	Roman_Visigoth	Málaga, Estepona, Necrópolis Arroyo Vaquero	..	420609	441291	1.0492	0	Yes	..
+I23169	I23169	I23169.AG	Roman_Visigoth	Málaga, Estepona, Necrópolis Arroyo Vaquero	..	34558	36821	1.0655	0	Yes	..
+I23170	I23170	I23170.AG	Roman_Visigoth_exclude	Málaga, Estepona, Necrópolis Arroyo Vaquero	..	14992	15848	1.0571	0	No	UNDER 15k SNPs
+I23171	I23171	I23171.AG	Roman_Visigoth	Málaga, Estepona, Necrópolis Arroyo Vaquero	..	101470	106796	1.0525	0	Yes	..
+I23173	I23173	I23173.AG	Roman_Visigoth	Málaga, Estepona, Necrópolis Arroyo Vaquero	Arroyo Vaquero Family A	193464	203146	1.05	0	Yes	Kinship but included
+I23174	I23174	I23174.AG	Roman_Visigoth	Málaga, Estepona, Necrópolis Arroyo Vaquero	Arroyo Vaquero Family A	399383	419272	1.0498	0	Yes	..
+I23175	I23175	I23175.AG	Roman_Visigoth	Málaga, Estepona, Necrópolis Arroyo Vaquero	..	47323	50161	1.06	0	Yes	..
+I23179	I23179	I23179.AG	Roman_Visigoth	Málaga, Estepona, Necrópolis Arroyo Vaquero	..	47016	50116	1.0659	0	Yes	..
+I23272	I23272	I23272.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	324500	365162	1.1253	0	Yes	..
+I23273	I23273	I23273.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	Blanes and L'Hostalot-Ildum Family A	141870	151143	1.0654	0	Yes	..
+I23276	I23276	I23276.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	494786	524248	1.0595	0	Yes	..
+I23278	I23278	I23278.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	437469	468563	1.0711	0	Yes	..
+I23289	I23289	I23289.AG	Roman_Visigoth_exclude	Mérida, Necrópolis Blanes	..	6964	7406	1.0635	0	No	UNDER 15k SNPs
+I23752	I23752	I23752.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	29141	31647	1.086	0	Yes	..
+I23753	I23753	I23753.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	85233	95620	1.1219	0	Yes	..
+I23754	I23754	I23754.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	106121	115587	1.0892	0	Yes	..
+I23755	I23755	I23755.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	38022	40097	1.0546	0	Yes	..
+I23758	I23758	I23758.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	368405	388897	1.0556	0	Yes	..
+I23761	I23761	I23761.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	509952	529607	1.0385	0	Yes	..
+I23762	I23762	I23762.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	844042	855867	1.014	0	Yes	..
+I23763	I23763	I23763.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	790208	812167	1.0278	0	Yes	..
+I23764	I23764	I23764.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	533123	562666	1.0554	0	Yes	..
+I23765	I23765	I23765.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	117155	125650	1.0725	0	Yes	..
+I23766	I23766	I23766.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	21680	24653	1.1371	0	Yes	..
+I23768	I23768	I23768.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	726814	747705	1.0287	0	Yes	..
+I23770	I23770	I23770.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	49026	52131	1.0633	0	Yes	..
+I23771	I23771	I23771.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	238649	264332	1.1076	0	Yes	..
+I23772	I23772	I23772.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	794887	809165	1.018	0	Yes	..
+I23773	I23773	I23773.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	66915	73816	1.1031	0	Yes	..
+I24953	I24953	I24953.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	840213	865940	1.0306	0	Yes	..
+I24954	I24954	I24954.TW	Roman_Visigoth_exclude	Mérida, Necrópolis Blanes	..	41207	46050	1.1175	0	No	Possible contamination
+I26172	I26172	I26172.AG	Roman_Visigoth	Malaga, Calle Rosarito	..	223242	238949	1.0704	0	Yes	..
+I27078	I27078	I27078.AG	Roman_Visigoth	Tarragona, Amposta, Mas Cabiscol-Finca Jornet	..	791128	817073	1.0328	0	Yes	..
+I28352	I28352	I28352.TW	Roman_Visigoth	Barcelona, Sant Llorenç del Munt, Cova Simanya Gran	..	18499	21462	1.1602	0	Yes	..
+I28353	I28353	I28353.AG	Roman_Visigoth_exclude	Barcelona, Sant Llorenç del Munt, Cova Simanya Gran	..	158299	177113	1.1189	0	No	Possible contamination
+I28354	I28354	I28354.AG	Roman_Visigoth	Barcelona, Sant Llorenç del Munt, Cova Simanya Gran	..	696184	725774	1.0425	0	Yes	..
+I28357	I28357	I28357.TW	Roman_Visigoth_exclude	Tarragona, Vilardida	..	11533	12657	1.0975	0	No	UNDER 15k SNPs
+I28358	I28358	I28358.TW	Roman_Visigoth	Tarragona, Vilardida	..	23020	24616	1.0693	0	Yes	..
+I28359	I28359	I28359.AG	Roman_Visigoth	Tarragona, Vilardida	..	332627	348099	1.0465	0	Yes	..
+I28360	I28360	I28360.AG	Roman_Visigoth	Tarragona, Vilardida	..	242820	266394	1.0971	0	Yes	..
+I28361	I28361	I28361.AG	Roman_Visigoth	Tarragona, Vilardida	..	234442	251911	1.0745	0	Yes	..
+I28362	I28362	I28362.AG	Roman_Visigoth	Tarragona, Vilardida	..	367632	386009	1.05	0	Yes	..
+I28364	I28364	I28364.AG	Roman_Visigoth	Tarragona, La Canonja, Villa Romana dels Castellets	..	216310	233157	1.0779	0	Yes	..
+I29524	I29524	I29524.TW	Roman_Visigoth	Tarragona, Cambrils, Els Masos	Els Masos Family A	574580	598600	1.0418	0	Yes	..
+I29525	I29525	I29525.TW	Roman_Visigoth	Tarragona, Cambrils, Els Masos	Els Masos Family A	626007	649415	1.0374	0	Yes	..
+I29526	I29526	I29526.TW	Roman_Visigoth	Tarragona, Cambrils, Els Masos	Els Masos Family A	281417	299480	1.0642	0	Yes	Kinship but included
+I29531	I29531	I29531.TW	Roman_Visigoth	Tarragona, La Selva del Camp, Barranc de Sales	..	87375	92583	1.0596	0	Yes	..
+I29532	I29532	I29532.TW	Roman_Visigoth_exclude	Tarragona, La Selva del Camp, Barranc de Sales	..	7947	8368	1.053	0	No	UNDER 15k SNPs
+I29535	I29535	I29535.TW	Roman_Visigoth	Tarragona, La Selva del Camp, Barranc de Sales	..	51601	55577	1.0771	0	Yes	..
+I29537	I29537	I29537.TW	Roman_Visigoth	Tarragona, Cambrils, Voltants de la Torre Bargallona	..	60307	65246	1.0819	0	Yes	..
+I29538	I29538	I29538.TW	Roman_Visigoth_exclude	Tarragona, Cambrils, Voltants de la Torre Bargallona	..	9834	10411	1.0587	0	No	UNDER 15k SNPs
+I29539	I29539	I29539.TW	Roman_Visigoth	Tarragona, Cambrils, Voltants de la Torre Bargallona	..	48574	51612	1.0625	0	Yes	..
+I29540	I29540	I29540.TW	Roman_Visigoth	Tarragona, Cambrils, Voltants de la Torre Bargallona	..	148466	163601	1.1019	0	Yes	..
+I29542	I29542	I29542.TW	Roman_Visigoth	Tarragona, La Canonja, Villa Romana dels Castellets	..	222178	234226	1.0542	0	Yes	..
+I29543	I29543	I29543.TW	Roman_Visigoth	Tarragona, La Canonja, Villa Romana dels Castellets	..	533897	586538	1.0986	0	Yes	..
+I29545	I29545	I29545.TW	Roman_Visigoth	Tarragona, La Canonja, Villa Romana dels Castellets	..	80031	88473	1.1055	0	Yes	..
+I29546	I29546	I29546.TW	Roman_Visigoth	Tarragona, La Canonja, Villa Romana dels Castellets	..	195440	218152	1.1162	0	Yes	..
+I29547	I29547	I29547.TW	Roman_Visigoth	Tarragona, La Canonja, Villa Romana dels Castellets	Villa Romana dels Castellets Family A	78158	82983	1.0617	0	Yes	..
+I29548	I29548	I29548_d.TW	Roman_Visigoth	Tarragona, La Canonja, Villa Romana dels Castellets	..	43672	30132	0.69	0	Yes	..
+I29549	I29549	I29549.TW	Roman_Visigoth	Tarragona, La Canonja, Villa Romana dels Castellets	..	274220	289472	1.0556	0	Yes	..
+I29550	I29550	I29550.TW	Roman_Visigoth_exclude	Tarragona, La Canonja, Villa Romana dels Castellets	Villa Romana dels Castellets Family A	8035	8525	1.061	0	No	UNDER 15k SNPs;Kinship
+I29552	I29552	I29552_d.TW	Roman_Visigoth	Tarragona, La Canonja, Villa Romana dels Castellets	..	42440	32765	0.772	0	Yes	..
+I29574	I29574	I29574.TW	Roman_Visigoth_exclude	Tarragona, La Selva del Camp, Barranc de Sales	..	829821	854195	1.0294	0	No	Possible contamination
+I29575	I29575	I29575.TW	Roman_Visigoth	Tarragona, Cambrils, La Mineta	La Mineta Family A	1040128	1048015	1.0076	0	Yes	..
+I29628	I29628	I29628.TW	Roman_Visigoth	Tarragona, Cambrils, La Mineta	..	144243	153940	1.0672	0	Yes	..
+I29629	I29629	I29629.TW	Roman_Visigoth	Tarragona, Cambrils, La Mineta	La Mineta Family A	125513	132738	1.0576	0	Yes	Kinship but included
+I29631	I29631	I29631.TW	Roman_Visigoth	Tarragona, Manuel de Falla	..	286766	321886	1.1225	0	Yes	..
+I29632	I29632	I29632.TW	Roman_Visigoth	Tarragona, Manuel de Falla	..	49437	52699	1.066	0	Yes	..
+I29633	I29633	I29633.TW	Roman_Visigoth	Tarragona, Manuel de Falla	..	66347	71523	1.078	0	Yes	..
+I29634	I29634	I29634.TW	Roman_Visigoth	Tarragona, Cambrils, Voltants de la Torre Bargallona	..	25139	27120	1.0788	0	Yes	..
+I29760	I29760	I29760.TW	Roman_Visigoth	Malaga, Pizarra, Castillejos de Quintana	..	7720	4709	0.61	0	No	UNDER 15k SNPs
+I29761	I29761	I29761.TW	Roman_Visigoth	Malaga, Pizarra, Castillejos de Quintana	..	557147	583171	1.0467	0	Yes	..
+I29764	I29764	I29764.TW	Roman_Visigoth	Malaga, Pizarra, Castillejos de Quintana	..	47126	50166	1.0645	0	Yes	..
+I29896	I29896	I29896.TW	Roman_Visigoth	Malaga, Pizarra, Castillejos de Quintana	..	47608	51432	1.0803	0	Yes	..
+I30586	I30586	I30586.TW	Roman_Visigoth	Zaragoza, Épila, Las Lomas del Molino	..	1076815	1088337	1.0107	0	Yes	..
+I30587	I30587	I30587.TW	Roman_Visigoth	Zaragoza, Épila, Las Lomas del Molino	Lomas del Molino Family A	1050752	1067262	1.0157	0	Yes	..
+I30589	I30589	I30589.TW	Roman_Visigoth	Zaragoza, Épila, Las Lomas del Molino	..	1048442	1062346	1.0133	0	Yes	..
+I30590	I30590	I30590.TW	Roman_Visigoth	Zaragoza, Épila, Las Lomas del Molino	..	1048401	1064308	1.0152	0	Yes	..
+I30591	I30591	I30591.TW	Roman_Visigoth	Zaragoza, Épila, Las Lomas del Molino	..	1063251	1075479	1.0115	0	Yes	..
+I30592	I30592	I30592.TW	Roman_Visigoth	Zaragoza, Épila, Las Lomas del Molino	..	1046695	1059617	1.0123	0	Yes	..
+I30597	I30597	I30597.TW	Roman_Visigoth	Zaragoza, Épila, Las Lomas del Molino	..	1049666	1060041	1.0099	0	Yes	..
+I30598	I30598	I30598.TW	Roman_Visigoth	Zaragoza, Épila, Las Lomas del Molino	..	1050347	1066438	1.0153	0	Yes	..
+I30599	I30599	I30599.TW	Roman_Visigoth	Zaragoza, Épila, Las Lomas del Molino	Lomas del Molino Family A	1052501	1068611	1.0153	0	Yes	..
+I30930	I30930	I30930.TW	Roman_Visigoth	Zaragoza, Épila, Las Lomas del Molino	..	832308	865670	1.0401	0	Yes	..
+I30931	I30931	I30931.TW	Roman_Visigoth	Zaragoza, Épila, Las Lomas del Molino	..	421274	459460	1.0906	0	Yes	..
+I30932	I30932	I30932.TW	Roman_Visigoth	Zaragoza, Épila, Las Lomas del Molino	..	679300	724737	1.0669	0	Yes	..
+I30933	I30933	I30933.TW	Roman_Visigoth	Zaragoza, Épila, Las Lomas del Molino	..	442518	463291	1.0469	0	Yes	..
+I32152	I32152	I32152.TW	Roman_Visigoth	Granada, Colomera, Cortijo del Chopo	Cortijo del Chopo Family A	67922	75477	1.1112	0	Yes	..
+I32154	I32154	I32154.TW	Roman_Visigoth	Granada, Colomera, Cortijo del Chopo	Cortijo del Chopo Family A	297984	318183	1.0678	0	Yes	Kinship but included
+I32155	I32155	I32155.TW	Roman_Visigoth	Granada, Colomera, Cortijo del Chopo	Cortijo del Chopo Family A	171689	183485	1.0687	0	Yes	..
+I32156	I32156	I32156.TW	Roman_Visigoth	Granada, Colomera, Cortijo del Chopo	..	39830	44299	1.1122	0	Yes	..
+I32157	I32157	I32157.TW	Roman_Visigoth	Granada, Colomera, Cortijo del Chopo	Cortijo del Chopo Family B	806379	853352	1.0583	0	Yes	..
+I32158	I32158	I32158.TW	Roman_Visigoth	Granada, Colomera, Cortijo del Chopo	Cortijo del Chopo Family B	423723	459448	1.0843	0	Yes	Kinship but included
+I32160	I32160	I32160.TW	Roman_Visigoth	Granada, Colomera, Cortijo del Chopo	Cortijo del Chopo Family A	102464	109082	1.0646	0	Yes	..
+I32162	I32162	I32162.TW	Roman_Visigoth	Granada, Colomera, Cortijo del Chopo	Cortijo del Chopo Family A	35133	38320	1.0907	0	Yes	Kinship but included
+I35804	I35804	I35804.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	914768	933221	1.0202	0	Yes	..
+I3583	I3583_enhanced	I3583_enhanced.AG	Roman_Visigoth	Granada, Montefrío, El Castillón	..	354231	364412	1.0287	0	Yes	..
+I3584	I3584_enhanced	I3584_enhanced.AG	Roman_Visigoth_exclude	Granada, Ventas de Zafarraya	..	120352	123502	1.0262	0	No	Contamination
+I23288	I23288	I23288.AG	Roman_Visigoth	Mérida, Necrópolis Blanes	..	267100	274967	1.0295	0	Yes	..
+I29762	I29762	I29762.TW	Roman_Visigoth	Malaga, Pizarra, Castillejos de Quintana	..	64828	69692	1.075	0	Yes	..
+I32150	I32150	I32150.TW	Roman_Visigoth	Granada, Colomera, Cortijo del Chopo	..	15159	15567	1.0269	0	Yes	..
+I35495	I35495	I35495.TW	Roman_Visigoth	Tarragona, Reus, Antigons	..	54411	111075	2.0414	1	Yes	..
+I35803	I35803	I35803.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	964693	974207	1.0099	0	Yes	..
+I35806	I35806	I35806.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	975577	980005	1.0045	0	Yes	..
+I35898	I35898	I35898.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	537805	562039	1.0451	0	Yes	..
+I35899	I35899	I35899.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	..	1080174	1084066	1.0036	0	Yes	..
+I35942	I35942	I35942.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	878875	897774	1.0215	0	Yes	..
+I35943	I35943	I35943.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	291628	308828	1.059	0	Yes	..
+I35944	I35944	I35944.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	..	1052039	1057711	1.0054	0	Yes	..
+I35945	I35945	I35945.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	..	1034901	1042873	1.0077	0	Yes	..
+I35946	I35946	I35946.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	1063300	1066957	1.0034	0	Yes	..
+I35947	I35947	I35947.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	..	1103679	1105387	1.0015	0	Yes	..
+I35948	I35948	I35948.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	910513	926962	1.0181	0	Yes	..
+I35949	I35949	I35949.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	1107146	1108323	1.0011	0	Yes	..
+I36195	I36195	I36195.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	39339	42169	1.0719	0	Yes	Kinship but included
+I36196	I36196	I36196.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	970630	981845	1.0116	0	Yes	..
+I36199	I36199	I36199.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	..	951555	961985	1.011	0	Yes	..
+I37206	I37206	I37206.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	1081141	1081141	1.0	0	Yes	..
+I37207	I37207	I37207.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	984160	984160	1.0	0	Yes	..
+I37208	I37208	I37208.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	..	1034428	1034428	1.0	0	Yes	..
+I37209	I37209	I37209.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	1058993	1058993	1.0	0	Yes	..
+I6491	I6491_enhanced	I6491_enhanced.AG	Roman_Visigoth_exclude	Tarragona, Mas Gassol, Alcover	..	165399	172959	1.0457	0	No	Contamination
+I19795	I19795	I19795.AG.TW	Roman_Visigoth	Tarragona, Reus, Antigons	..	74830	132679	1.7731	1	Yes	..
+I37250	I37250	I37250.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	1069279	1069279	1.0	0	Yes	..
+I37253	I37253	I37253.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	..	987691	987691	1.0	0	Yes	..
+I37254	I37254	I37254.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	..	1066839	1066839	1.0	0	Yes	..
+I37255	I37255	I37255.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	..	1035973	1035973	1.0	0	Yes	..
+I37256	I37256	I37256.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	987513	987513	1.0	0	Yes	..
+I37257	I37257	I37257.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	1073854	1073854	1.0	0	Yes	..
+I23284	I23284	I23284.AGTW	Roman_Visigoth	Mérida, Necrópolis Blanes	..	255853	269300	1.0526	0	Yes	..
+I19658	I19658	I19658.AGTW	Roman_Visigoth	Guadalajara, Illana, El Soto	..	62085	95897	1.5446	1	Yes	..
+I19660	I19660	I19660.AGTW	Roman_Visigoth	Guadalajara, Gualda, El Tesoro-Carramantiel	..	35596	53852	1.5129	1	Yes	..
+I19662	I19662	I19662.AGTW	Roman_Visigoth	Guadalajara, Gualda, El Tesoro-Carramantiel	..	13734	21277	1.5492	1	Yes	..
+I19671	I19671	I19671.AGTW	Roman_Visigoth	Guadalajara, Cubillejo de la Sierra	..	15039	24539	1.6317	1	Yes	..
+I19877	I19877	I19877.AGTW	Roman_Visigoth	Barcelona, Castellar del Valles	..	23965	42825	1.787	1	Yes	..
+I19889	I19889	I19889.AGTW	Roman_Visigoth	Madrid, Boadilla	..	92707	109092	1.1767	0	Yes	..
+I19897	I19897	I19897.AGTW	Roman_Visigoth	Madrid, Boadilla	..	639849	678060	1.0597	0	Yes	..
+I19899	I19899	I19899.AGTW	Roman_Visigoth	Madrid, Boadilla	..	24985	29798	1.1926	0	Yes	..
+I20268	I20268	I20268.AGTW	Roman_Visigoth	Girona, Pla de l'Horta	..	106794	177480	1.6619	1	Yes	..
+I20267	I20267	I20267.AGTW	Roman_Visigoth	Girona, Pla de l'Horta	Pla de l'Horta Family A	391860	452057	1.1536	0	Yes	Kinship but included
+I19904	I19904	I19904.AGTW	Roman_Visigoth	Madrid, Boadilla	..	477719	523557	1.096	0	Yes	..
+I19674	I19674	I19674.AGTW	Roman_Visigoth_exclude	Guadalajara, Cubillejo de la Sierra	..	12518	19200	1.5338	1	No	UNDER 15k SNPs; Kinship
+I20391	I20391	I20391.AGTW	Roman_Visigoth	Girona, Pla de l'Horta	..	55946	79231	1.4162	0	Yes	..
+I19677	I19677	I19677.AGTW	Roman_Visigoth_exclude	Guadalajara, Cubillejo de la Sierra	..	92825	144279	1.5543	1	No	Contamination
+I20396	I20396	I20396.AGTW	Roman_Visigoth	Girona, Pla de l'Horta	Pla de l'Horta Family D	134971	184617	1.3678	0	Yes	Kinship but included
+I20408	I20408	I20408.AGTW	Roman_Visigoth	Girona, Sant Julià de Ramis, Les Goges	..	35521	66969	1.8853	1	Yes	..
+I20388	I20388	I20388.AGTW	Roman_Visigoth	Girona, Pla de l'Horta	..	196320	277639	1.4142	0	Yes	..
+I20389	I20389	I20389.AGTW	Roman_Visigoth	Girona, Pla de l'Horta	..	128392	185720	1.4465	0	Yes	..
+I23283	I23283	I23283.AGTW	Roman_Visigoth	Mérida, Necrópolis Blanes	..	14475	111455	7.6998	1	Yes	UNDER 15k SNPs, but important sample
+I23280	I23280	I23280.AGTW	Roman_Visigoth	Mérida, Necrópolis Blanes	..	131517	616647	4.6887	1	Yes	..
+I36197	I36197	I36197.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	..	106952	423029	3.9553	1	Yes	..
+I37210	I37210	I37210.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	Coracho Basilica Family A	647676	1012347	1.563	1	Yes	..
+I37212	I37212	I37212.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	..	294961	848793	2.8776	1	Yes	..
+I37213	I37213	I37213.TW	Roman_Visigoth	Cordoba, Lucena, Cortijo Coracho Basilica	..	175773	591976	3.3678	1	Yes	..
+I22103	I22103	I22103.AGTW	Roman_Visigoth	Castelló, La Vilanova d'Alcolea, L'Hostalot-Ildum	Blanes and L'Hostalot-Ildum Family A	344299	680460	1.9764	1	Yes	Kinship but included

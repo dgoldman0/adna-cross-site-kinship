@@ -1,0 +1,136 @@
+a	b	site_a	site_b	mode	refs	markers	segments	total8	total12	n12	longest
+I35804	I37209	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	all	100	73380	33	3251.0	3240.5	32	223.5
+I35804	I37209	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	ts	100	68929	32	3180.5	3180.5	32	223.5
+I35804	I37209	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	tv	100	36947	27	2066.0	2066.0	27	185.5
+ldo037	ldo062	Las Gobas	Las Gobas	all	100	76610	40	2392.5	2392.5	40	143.5
+ldo037	ldo062	Las Gobas	Las Gobas	ts	100	71765	39	2340.0	2328.5	38	128.0
+ldo037	ldo062	Las Gobas	Las Gobas	tv	100	43390	30	1827.5	1806.5	28	122.0
+I35806	I37256	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	all	100	72900	40	2541.5	2541.5	40	156.0
+I35806	I37256	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	ts	100	68534	40	2458.5	2458.5	40	156.5
+I35806	I37256	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	tv	100	36523	34	1910.5	1910.5	34	139.0
+I35942	I37209	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	all	100	72587	33	3061.5	3061.5	33	224.5
+I35942	I37209	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	ts	100	68223	33	3175.5	3175.5	33	224.0
+I35942	I37209	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	tv	100	36210	31	2165.5	2165.5	31	182.0
+ldo038	ldo048	Las Gobas	Las Gobas	all	100	74527	36	2060.5	2060.5	36	175.0
+ldo038	ldo048	Las Gobas	Las Gobas	ts	100	69565	35	2065.5	2065.5	35	178.5
+ldo038	ldo048	Las Gobas	Las Gobas	tv	100	41678	29	1780.5	1769.5	28	223.5
+ldo048	ldo160	Las Gobas	Las Gobas	all	100	67691	33	2412.0	2412.0	33	167.0
+ldo048	ldo160	Las Gobas	Las Gobas	ts	100	62578	32	2350.0	2338.5	31	172.5
+ldo048	ldo160	Las Gobas	Las Gobas	tv	100	35932	26	1514.0	1514.0	26	140.0
+I32157	I32158	Granada, Colomera, Cortijo del Chopo	Granada, Colomera, Cortijo del Chopo	all	100	52770	31	2586.0	2586.0	31	202.0
+I32157	I32158	Granada, Colomera, Cortijo del Chopo	Granada, Colomera, Cortijo del Chopo	ts	100	48376	30	2508.0	2508.0	30	200.5
+I32157	I32158	Granada, Colomera, Cortijo del Chopo	Granada, Colomera, Cortijo del Chopo	tv	100	20665	5	187.5	187.5	5	47.0
+ldo038	ldo160	Las Gobas	Las Gobas	all	100	65991	42	2545.5	2545.5	42	160.5
+ldo038	ldo160	Las Gobas	Las Gobas	ts	100	60831	40	2493.5	2493.5	40	160.5
+ldo038	ldo160	Las Gobas	Las Gobas	tv	100	34776	30	1667.0	1667.0	30	137.0
+I29524	I29526	Tarragona, Cambrils, Els Masos	Tarragona, Cambrils, Els Masos	all	100	38433	25	2041.5	2041.5	25	201.0
+I29524	I29526	Tarragona, Cambrils, Els Masos	Tarragona, Cambrils, Els Masos	ts	100	34458	24	1796.5	1796.5	24	195.5
+I29524	I29526	Tarragona, Cambrils, Els Masos	Tarragona, Cambrils, Els Masos	tv	100	11599	0	0.0	0.0	0	0.0
+I29525	I29526	Tarragona, Cambrils, Els Masos	Tarragona, Cambrils, Els Masos	all	100	40390	26	2429.0	2429.0	26	203.0
+I29525	I29526	Tarragona, Cambrils, Els Masos	Tarragona, Cambrils, Els Masos	ts	100	36321	27	2128.0	2128.0	27	180.0
+I29525	I29526	Tarragona, Cambrils, Els Masos	Tarragona, Cambrils, Els Masos	tv	100	12616	0	0.0	0.0	0	0.0
+I22103	I23273	Castelló, La Vilanova d'Alcolea, L'Hostalot-Ildum	Mérida, Necrópolis Blanes	all	100	27179	24	1063.5	1063.5	24	102.0
+I22103	I23273	Castelló, La Vilanova d'Alcolea, L'Hostalot-Ildum	Mérida, Necrópolis Blanes	ts	100	23838	21	670.5	670.5	21	71.5
+I22103	I23273	Castelló, La Vilanova d'Alcolea, L'Hostalot-Ildum	Mérida, Necrópolis Blanes	tv	100	6982	0	0.0	0.0	0	0.0
+I23173	I23174	Málaga, Estepona, Necrópolis Arroyo Vaquero	Málaga, Estepona, Necrópolis Arroyo Vaquero	all	100	27542	16	788.5	788.5	16	93.0
+I23173	I23174	Málaga, Estepona, Necrópolis Arroyo Vaquero	Málaga, Estepona, Necrópolis Arroyo Vaquero	ts	100	24146	10	368.0	368.0	10	66.0
+I23173	I23174	Málaga, Estepona, Necrópolis Arroyo Vaquero	Málaga, Estepona, Necrópolis Arroyo Vaquero	tv	100	7088	0	0.0	0.0	0	0.0
+I29575	I29629	Tarragona, Cambrils, La Mineta	Tarragona, Cambrils, La Mineta	all	100	31879	26	1366.5	1366.5	26	113.5
+I29575	I29629	Tarragona, Cambrils, La Mineta	Tarragona, Cambrils, La Mineta	ts	100	28138	17	823.0	823.0	17	122.5
+I29575	I29629	Tarragona, Cambrils, La Mineta	Tarragona, Cambrils, La Mineta	tv	100	8951	0	0.0	0.0	0	0.0
+ldo044	ldo254	Las Gobas	Las Gobas	all	100	68271	25	1999.5	1999.5	25	215.0
+ldo044	ldo254	Las Gobas	Las Gobas	ts	100	62804	25	1949.5	1949.5	25	201.0
+ldo044	ldo254	Las Gobas	Las Gobas	tv	100	37354	21	1454.5	1454.5	21	174.5
+I35949	I37250	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	all	100	76818	28	1729.0	1719.0	27	221.5
+I35949	I37250	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	ts	100	72385	30	1803.5	1794.5	29	224.5
+I35949	I37250	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	tv	100	40479	20	1295.5	1295.5	20	190.5
+I35942	I35948	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	all	100	70093	26	1816.5	1816.5	26	162.5
+I35942	I35948	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	ts	100	65800	28	1812.0	1812.0	28	162.0
+I35942	I35948	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	tv	100	33800	15	906.5	906.5	15	109.5
+I35948	I37209	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	all	100	73173	30	1661.0	1661.0	30	173.0
+I35948	I37209	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	ts	100	68854	28	1642.0	1642.0	28	159.5
+I35948	I37209	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	tv	100	36764	16	1018.0	1018.0	16	133.0
+R10501	R10508	Miroiço	Miroiço	all	100	64295	28	1600.5	1600.5	28	113.5
+R10501	R10508	Miroiço	Miroiço	ts	100	59479	26	1463.5	1453.5	25	164.5
+R10501	R10508	Miroiço	Miroiço	tv	100	31343	11	660.0	660.0	11	119.5
+I32154	I32155	Granada, Colomera, Cortijo del Chopo	Granada, Colomera, Cortijo del Chopo	all	100	17755	0	0.0	0.0	0	0.0
+I32154	I32155	Granada, Colomera, Cortijo del Chopo	Granada, Colomera, Cortijo del Chopo	ts	100	15186	0	0.0	0.0	0	0.0
+I32154	I32155	Granada, Colomera, Cortijo del Chopo	Granada, Colomera, Cortijo del Chopo	tv	100	4110	0	0.0	0.0	0	0.0
+I20396	I20400	Girona, Pla de l'Horta	Girona, Pla de l'Horta	all	100	15912	1	35.0	35.0	1	35.0
+I20396	I20400	Girona, Pla de l'Horta	Girona, Pla de l'Horta	ts	100	13570	0	0.0	0.0	0	0.0
+I20396	I20400	Girona, Pla de l'Horta	Girona, Pla de l'Horta	tv	100	3515	0	0.0	0.0	0	0.0
+I35804	I37207	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	all	100	72156	33	1468.5	1458.0	32	150.0
+I35804	I37207	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	ts	100	67737	29	1513.5	1502.5	28	168.0
+I35804	I37207	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	tv	100	35693	16	748.0	748.0	16	121.0
+ldo038	ldo249	Las Gobas	Las Gobas	all	100	39441	13	784.5	784.5	13	128.5
+ldo038	ldo249	Las Gobas	Las Gobas	ts	100	34571	13	775.5	775.5	13	111.0
+ldo038	ldo249	Las Gobas	Las Gobas	tv	100	15074	0	0.0	0.0	0	0.0
+ldo057	ldo062	Las Gobas	Las Gobas	all	100	70483	22	1054.5	1045.5	21	107.5
+ldo057	ldo062	Las Gobas	Las Gobas	ts	100	65544	19	948.5	937.5	18	137.0
+ldo057	ldo062	Las Gobas	Las Gobas	tv	100	38138	16	685.0	675.0	15	101.5
+I32152	I32154	Granada, Colomera, Cortijo del Chopo	Granada, Colomera, Cortijo del Chopo	all	100	8559	0	0.0	0.0	0	0.0
+I32152	I32154	Granada, Colomera, Cortijo del Chopo	Granada, Colomera, Cortijo del Chopo	ts	100	7197	0	0.0	0.0	0	0.0
+I32152	I32154	Granada, Colomera, Cortijo del Chopo	Granada, Colomera, Cortijo del Chopo	tv	100	1691	0	0.0	0.0	0	0.0
+I35804	I35948	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	all	100	70821	17	1166.5	1166.5	17	162.0
+I35804	I35948	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	ts	100	66472	15	1080.5	1080.5	15	172.5
+I35804	I35948	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	tv	100	34408	13	779.5	779.5	13	99.5
+I12032	I12164	Girona, Pla de l'Horta	Girona, Pla de l'Horta	all	100	9157	0	0.0	0.0	0	0.0
+I12032	I12164	Girona, Pla de l'Horta	Girona, Pla de l'Horta	ts	100	7689	0	0.0	0.0	0	0.0
+I12032	I12164	Girona, Pla de l'Horta	Girona, Pla de l'Horta	tv	100	1838	0	0.0	0.0	0	0.0
+ldo057	ldo060	Las Gobas	Las Gobas	all	100	68101	22	777.0	777.0	22	78.5
+ldo057	ldo060	Las Gobas	Las Gobas	ts	100	63201	22	809.0	809.0	22	74.5
+ldo057	ldo060	Las Gobas	Las Gobas	tv	100	35881	5	265.5	265.5	5	80.5
+ldo160	ldo249	Las Gobas	Las Gobas	all	100	33297	16	729.0	729.0	16	79.5
+ldo160	ldo249	Las Gobas	Las Gobas	ts	100	28655	6	308.0	308.0	6	71.0
+ldo160	ldo249	Las Gobas	Las Gobas	tv	100	12039	0	0.0	0.0	0	0.0
+ldo044	ldo059	Las Gobas	Las Gobas	all	100	51988	17	958.0	958.0	17	101.0
+ldo044	ldo059	Las Gobas	Las Gobas	ts	100	46625	17	866.0	866.0	17	95.0
+ldo044	ldo059	Las Gobas	Las Gobas	tv	100	24086	4	131.0	131.0	4	50.0
+I37206	I37210	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	all	100	74842	27	801.5	791.5	26	71.0
+I37206	I37210	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	ts	100	70203	26	785.0	773.5	25	71.0
+I37206	I37210	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	tv	100	39586	18	635.5	625.0	17	102.5
+I37207	I37209	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	all	100	74568	23	889.0	872.5	21	122.0
+I37207	I37209	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	ts	100	70193	20	850.0	828.0	18	122.0
+I37207	I37209	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	tv	100	38132	10	437.5	437.5	10	71.0
+R10499	R10501	Miroiço	Miroiço	all	100	68623	13	773.5	773.5	13	128.0
+R10499	R10501	Miroiço	Miroiço	ts	100	63823	14	733.0	733.0	14	126.5
+R10499	R10501	Miroiço	Miroiço	tv	100	35047	10	508.5	508.5	10	80.0
+ldo039	ldo066	Las Gobas	Las Gobas	all	100	67969	24	844.5	844.5	24	148.5
+ldo039	ldo066	Las Gobas	Las Gobas	ts	100	62948	24	970.0	970.0	24	148.0
+ldo039	ldo066	Las Gobas	Las Gobas	tv	100	36539	11	429.0	429.0	11	135.5
+ldo037	ldo057	Las Gobas	Las Gobas	all	100	71291	18	657.5	657.5	18	105.0
+ldo037	ldo057	Las Gobas	Las Gobas	ts	100	66386	15	635.0	625.0	14	106.5
+ldo037	ldo057	Las Gobas	Las Gobas	tv	100	38824	8	347.5	336.5	7	93.0
+I35803	I37206	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	all	100	74489	19	799.5	799.5	19	85.5
+I35803	I37206	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	ts	100	70032	18	776.5	776.5	18	91.0
+I35803	I37206	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	tv	100	38232	10	413.0	413.0	10	79.0
+I35804	I37210	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	all	100	71889	20	697.0	677.5	18	99.5
+I35804	I37210	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	ts	100	67261	19	678.5	667.5	18	110.5
+I35804	I37210	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	tv	100	36469	6	323.5	323.5	6	94.5
+I35942	I36196	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	all	100	71199	21	769.5	758.0	20	121.5
+I35942	I36196	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	ts	100	66844	18	659.0	659.0	18	114.5
+I35942	I36196	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	tv	100	34924	9	416.0	416.0	9	67.0
+I32154	I32160	Granada, Colomera, Cortijo del Chopo	Granada, Colomera, Cortijo del Chopo	all	100	12129	0	0.0	0.0	0	0.0
+I32154	I32160	Granada, Colomera, Cortijo del Chopo	Granada, Colomera, Cortijo del Chopo	ts	100	10207	0	0.0	0.0	0	0.0
+I32154	I32160	Granada, Colomera, Cortijo del Chopo	Granada, Colomera, Cortijo del Chopo	tv	100	2614	0	0.0	0.0	0	0.0
+I3576	I3583	El Castillón	Granada, Montefrío, El Castillón	all	100	51640	12	411.0	411.0	12	72.5
+I3576	I3583	El Castillón	Granada, Montefrío, El Castillón	ts	100	47301	7	308.0	308.0	7	76.5
+I3576	I3583	El Castillón	Granada, Montefrío, El Castillón	tv	100	18727	0	0.0	0.0	0	0.0
+I35804	I37206	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	all	100	73659	19	629.5	629.5	19	58.5
+I35804	I37206	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	ts	100	69169	15	539.5	539.5	15	58.5
+I35804	I37206	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	tv	100	37223	4	156.5	156.5	4	55.5
+ldo040	ldo257	Las Gobas	Las Gobas	all	100	52219	9	243.0	233.5	8	42.5
+ldo040	ldo257	Las Gobas	Las Gobas	ts	100	47386	5	139.5	139.5	5	40.5
+ldo040	ldo257	Las Gobas	Las Gobas	tv	100	23333	2	70.0	70.0	2	35.5
+I35898	I37257	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	all	100	62593	13	467.0	455.5	12	74.5
+I35898	I37257	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	ts	100	58295	15	568.0	568.0	15	71.0
+I35898	I37257	Cordoba, Lucena, Cortijo Coracho Basilica	Cordoba, Lucena, Cortijo Coracho Basilica	tv	100	27397	2	82.5	82.5	2	53.0
+I19668	I19675	Guadalajara, Cubillejo de la Sierra	Guadalajara, Cubillejo de la Sierra	all	100	15245	0	0.0	0.0	0	0.0
+I19668	I19675	Guadalajara, Cubillejo de la Sierra	Guadalajara, Cubillejo de la Sierra	ts	100	12893	0	0.0	0.0	0	0.0
+I19668	I19675	Guadalajara, Cubillejo de la Sierra	Guadalajara, Cubillejo de la Sierra	tv	100	3412	0	0.0	0.0	0	0.0
+I32152	I32155	Granada, Colomera, Cortijo del Chopo	Granada, Colomera, Cortijo del Chopo	all	100	5087	0	0.0	0.0	0	0.0
+I32152	I32155	Granada, Colomera, Cortijo del Chopo	Granada, Colomera, Cortijo del Chopo	ts	100	4207	0	0.0	0.0	0	0.0
+I32152	I32155	Granada, Colomera, Cortijo del Chopo	Granada, Colomera, Cortijo del Chopo	tv	100	1018	0	0.0	0.0	0	0.0
+I12163	I20397	Pla de l'Horta	Girona, Pla de l'Horta	all	100	19440	0	0.0	0.0	0	0.0
+I12163	I20397	Pla de l'Horta	Girona, Pla de l'Horta	ts	100	16835	0	0.0	0.0	0	0.0
+I12163	I20397	Pla de l'Horta	Girona, Pla de l'Horta	tv	100	4422	0	0.0	0.0	0	0.0
