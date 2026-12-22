@@ -171,3 +171,13 @@ strongest example here emerged during exploratory follow-up. Testing
 it as a reusable diagnostic would require independently established
 transmissions, ideally in families with both parents sampled, and a
 test of copy recovery on intervals withheld from selection.
+
+### Family relationship explorer
+
+Preserve the four-person comparison as a candidate application. Starting
+from a possible family, it can show which local inheritance assignments
+fit, where the preferred assignment changes and how much support remains
+on either side of a gap. The [four-person table](outputs/joint_summary.tsv)
+and [separate sides](outputs/flanks.tsv) illustrate the output. The
+seven-of-ten result concerns relative retrieval alone. [Study 31](../31_inverted_search/DESIGN.md)
+starts from chromosome regions and evaluates the prospects for dating.
