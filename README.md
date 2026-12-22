@@ -122,6 +122,8 @@ The [Study 28 follow-up](03_adaptive_kinship/followup/README.md) compared 152 po
 
 - [Study 35. Distinguishing full siblings from a parent and child](35_ibd2/README.md) tested a three-state model that favored the recorded relationship in all 25 first-degree comparisons. At the marker density of the Rumin brothers, it recovered only 19.7% of the simulated length shared on both copies. Long stretches of homozygosity in a parent could also produce a misleading sibling signal.
 
+- [Study 38. Reconstructing a shared chromosome copy](38_shared_copy/README.md) tests whether people who match in one region inherited the same copy. Combining their observations improved allele predictions in simulations and family checks. In ordinary simulations, 58 of 60 false calls extended genuine sharing beyond its boundary.
+
 ### Proposed regional studies
 
 | Study | Proposed investigations |

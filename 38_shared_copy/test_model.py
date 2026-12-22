@@ -4,6 +4,9 @@ import unittest
 import numpy as np
 
 from likelihood import Scores, channels, signature, posterior, score, thin
+from complement import probabilities
+from families import transmitted, label
+from histories import masses, estimates
 from simulate import windows, PATTERNS, POS, calibration, METHODS
 
 
@@ -66,6 +69,46 @@ class Test(unittest.TestCase):
         scores[0,:2,model.labels.index("AB/AC/AD")] = 10
         scores[0,2:,-1] = 10
         self.assertEqual(model.compare(scores)[2],"left2")
+
+    def test_transmitted_alleles(self):
+        actual,errors = transmitted(np.array([1,1,2,0,2,-1]),np.array([0,2,0,2,1,2]))
+        np.testing.assert_array_equal(actual,[1,0,-1,-1,-1,-1])
+        np.testing.assert_array_equal(errors,[0,0,1,1,0,0])
+        g = np.tile([1,0,1,1],(20,1))
+        early = np.arange(20)<10
+        for count,truth in [(0,"same"),(1,"same"),(2,"ambiguous"),(19,"opposite")]:
+            g[:count,3]=0
+            self.assertEqual(label(g,early)["truth"],truth)
+        self.assertEqual(label(g,early&False)["truth"],"ambiguous")
+        self.assertEqual(label(g[:11],early[:11])["truth"],"ambiguous")
+
+    def test_masking_and_dependence(self):
+        y = np.array(list(itertools.product([-1,0,1],repeat=2)))
+        f = np.linspace(.1,.9,len(y))
+        joint,first,second,_ = probabilities(y,f)
+        self.assertEqual(joint[0],f[0])
+        self.assertEqual(joint[1],second[1])
+        self.assertEqual(joint[3],first[3])
+        obs = np.column_stack((np.full(len(y),-1),y))
+        a,b = masses(obs,f)
+        np.testing.assert_allclose(a[:,1]/a.sum(axis=1),joint)
+        np.testing.assert_allclose(a[(y<0).any(axis=1)],b[(y<0).any(axis=1)])
+        equal = dict((m,p) for m,p,w in estimates(obs,f,0.,None))
+        np.testing.assert_allclose(equal["full"],(a+b)[:,1]/(a+b).sum(axis=1))
+
+    def test_other_copy_shared(self):
+        y = np.array(list(itertools.product(range(3),range(2),range(2))))
+        f = np.full(len(y),.23)
+        a,b = masses(y,f)
+        expected = np.zeros_like(b)
+        for h,u,v in itertools.product([0,1],repeat=3):
+            prior = np.prod([.23 if x else .77 for x in (h,u,v)])
+            dip = channels(True,.01)[h+u,y[:,0]]
+            sparse = channels(False,.01)[h+v,y[:,1:]]
+            expected[:,h] += prior*dip*sparse.prod(axis=1)
+        np.testing.assert_allclose(expected,b)
+        np.testing.assert_allclose(a[:,1]/a.sum(axis=1),posterior(y,1,f))
+        self.assertAlmostEqual(b.sum(),1.)
 
     def test_false_discovery_rule(self):
         rows = [dict(n=3,length=5,case="common",**dict.fromkeys(METHODS,1.))]*20

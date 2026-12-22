@@ -14,6 +14,9 @@ def main(root):
     sys.path.insert(0,str(root.resolve()))
     from genetic_kinship import copies
     assert Path(copies.__file__).resolve() == (root/"genetic_kinship/copies.py").resolve()
+    sha = sha256(Path(copies.__file__).read_bytes()).hexdigest()
+    if sha != "bac7015f15ef307c39c61eaaabbc0c1db13e823c2004ed1029bd9aa1351cafc4":
+        raise ValueError(f"Check the source of genetic_kinship/copies.py against {REV}")
     rows = list(product(range(1,100),range(8)))
     obs = np.array([[(b>>j)&1 for j in range(3)] for _,b in rows])
     grid = np.array([i for i,b in rows])

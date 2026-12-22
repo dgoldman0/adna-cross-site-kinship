@@ -1,4 +1,5 @@
 """Build all public comparison tables using only the saved per-window records."""
+import argparse
 from collections import defaultdict
 import csv
 import math
@@ -156,10 +157,17 @@ def build(folder):
         stats["second_rate"]=div(stats["seen_second"],stats["sites"])
         stats["union_rate"]=div(stats["seen_either"],stats["sites"])
         tables["complement"].append(dict(**k,**stats))
+    for k,g in group(load("histories"),"source","length","condition","case","mask","view","model"):
+        stats=loss(g,("brier",))
+        stats["windows"]=sum(int(r["windows"]) for r in g)
+        stats["mean_extra_weight"]=div(math.fsum(float(r["extra_weight"]) for r in g),stats["windows"])
+        tables["mixture"].append(dict(**k,**stats))
     return tables
 
 
 if __name__=="__main__":
-    folder = ROOT/"outputs"
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("folder",type=Path,nargs="?",default=ROOT/"outputs")
+    folder=parser.parse_args().folder
     for name,rows in build(folder).items():
         write(folder/(name+".tsv"),rows)

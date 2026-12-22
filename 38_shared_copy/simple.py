@@ -22,7 +22,7 @@ def compare(y, f, t):
                 joint_hits=hits(p),simple_hits=hits(simple))
 
 
-def family_data(inputs,panel,out):
+def family_data(inputs,panel,out,with_detection=False):
     _,pool,pop,_ = pedigree(inputs)
     with np.load(panel/"modern.npz") as z:
         names = z["names"].tolist()
@@ -51,8 +51,13 @@ def family_data(inputs,panel,out):
             if int(r["unit"])!=unit or int(r["chrom"])!=chrom:
                 continue
             arm = int(r["parent"]=="mother")
-            ix, = [w[-1] for w in win[int(r["length"])] if w[0]==int(r["start"])]
-            yield r,g[ix],children[ix],arm,freq[ix],data["tv"][ix]
+            match, = [w for w in win[int(r["length"])] if w[0]==int(r["start"])]
+            _,sites,q,_,ix = match
+            result = r,g[ix],children[ix],arm,freq[ix],data["tv"][ix]
+            if with_detection:
+                y = np.column_stack((g[sites,arm],children[sites]))
+                result += (y,freq[sites],data["tv"][sites],q)
+            yield result
 
 
 def run(inputs,panel,out):
