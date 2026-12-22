@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="555" viewBox="0 0 1000 555" role="img" aria-labelledby="title desc">
+<title id="title">How often did the model select a direct switch?</title>
+<desc id="desc">After checks, the model selected a direct switch in 56% of true switches and 44% of gaps one centimorgan wide. Each row has 2,880 trials.</desc>
+<rect width="1000" height="555" fill="#ffffff"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#132e42">
+<text x="25" y="39" font-size="28" font-weight="700" text-anchor="start">How often did the model select a direct switch?</text>
+<text x="25" y="70" font-size="16" font-weight="400" text-anchor="start">Each row shows 2,880 simulations with ordinary marker coverage. Distances are in centimorgans (cM).</text>
+<text x="25" y="114" font-size="17" font-weight="700" text-anchor="start">Simulated pattern</text>
+<text x="320" y="114" font-size="17" font-weight="700" text-anchor="start">Before checks</text>
+<text x="658" y="114" font-size="17" font-weight="700" text-anchor="start">After checks</text>
+<rect x="13" y="125" width="974" height="42" fill="#eef5f8"/>
+<text x="25" y="152" font-size="17" font-weight="400" text-anchor="start">Direct switch</text>
+<rect x="320" y="137" width="236" height="18" fill="#e0e7eb"/>
+<rect x="320" y="137" width="227.068" height="18" fill="#637f97"/>
+<text x="628" y="152" font-size="17" font-weight="700" text-anchor="end">96.2%</text>
+<rect x="658" y="137" width="236" height="18" fill="#e0e7eb"/>
+<rect x="658" y="137" width="133.160" height="18" fill="#006e63"/>
+<text x="966" y="152" font-size="17" font-weight="700" text-anchor="end">56.4%</text>
+<text x="25" y="196" font-size="17" font-weight="400" text-anchor="start">Gap of 1 cM</text>
+<rect x="320" y="181" width="236" height="18" fill="#e0e7eb"/>
+<rect x="320" y="181" width="212.154" height="18" fill="#637f97"/>
+<text x="628" y="196" font-size="17" font-weight="700" text-anchor="end">89.9%</text>
+<rect x="658" y="181" width="236" height="18" fill="#e0e7eb"/>
+<rect x="658" y="181" width="103.824" height="18" fill="#006e63"/>
+<text x="966" y="196" font-size="17" font-weight="700" text-anchor="end">44.0%</text>
+<text x="25" y="240" font-size="17" font-weight="400" text-anchor="start">Gap of 4 cM</text>
+<rect x="320" y="225" width="236" height="18" fill="#e0e7eb"/>
+<rect x="320" y="225" width="99.481" height="18" fill="#637f97"/>
+<text x="628" y="240" font-size="17" font-weight="700" text-anchor="end">42.2%</text>
+<rect x="658" y="225" width="236" height="18" fill="#e0e7eb"/>
+<rect x="658" y="225" width="22.453" height="18" fill="#006e63"/>
+<text x="966" y="240" font-size="17" font-weight="700" text-anchor="end">9.5%</text>
+<text x="25" y="284" font-size="17" font-weight="400" text-anchor="start">Same-copy overlap of 1 cM</text>
+<rect x="320" y="269" width="236" height="18" fill="#e0e7eb"/>
+<rect x="320" y="269" width="170.854" height="18" fill="#637f97"/>
+<text x="628" y="284" font-size="17" font-weight="700" text-anchor="end">72.4%</text>
+<rect x="658" y="269" width="236" height="18" fill="#e0e7eb"/>
+<rect x="658" y="269" width="63.999" height="18" fill="#006e63"/>
+<text x="966" y="284" font-size="17" font-weight="700" text-anchor="end">27.1%</text>
+<text x="25" y="328" font-size="17" font-weight="400" text-anchor="start">Same-copy overlap of 4 cM</text>
+<rect x="320" y="313" width="236" height="18" fill="#e0e7eb"/>
+<rect x="320" y="313" width="31.712" height="18" fill="#637f97"/>
+<text x="628" y="328" font-size="17" font-weight="700" text-anchor="end">13.4%</text>
+<rect x="658" y="313" width="236" height="18" fill="#e0e7eb"/>
+<rect x="658" y="313" width="5.244" height="18" fill="#006e63"/>
+<text x="966" y="328" font-size="17" font-weight="700" text-anchor="end">2.2%</text>
+<text x="25" y="372" font-size="17" font-weight="400" text-anchor="start">Opposite copies over 4 cM</text>
+<rect x="320" y="357" width="236" height="18" fill="#e0e7eb"/>
+<rect x="320" y="357" width="84.321" height="18" fill="#637f97"/>
+<text x="628" y="372" font-size="17" font-weight="700" text-anchor="end">35.7%</text>
+<rect x="658" y="357" width="236" height="18" fill="#e0e7eb"/>
+<rect x="658" y="357" width="16.717" height="18" fill="#006e63"/>
+<text x="966" y="372" font-size="17" font-weight="700" text-anchor="end">7.1%</text>
+<text x="25" y="416" font-size="17" font-weight="400" text-anchor="start">One partner throughout</text>
+<rect x="320" y="401" width="236" height="18" fill="#e0e7eb"/>
+<rect x="320" y="401" width="0.738" height="18" fill="#637f97"/>
+<text x="628" y="416" font-size="17" font-weight="700" text-anchor="end">0.3%</text>
+<rect x="658" y="401" width="236" height="18" fill="#e0e7eb"/>
+<rect x="658" y="401" width="0.000" height="18" fill="#006e63"/>
+<text x="966" y="416" font-size="17" font-weight="700" text-anchor="end">0.0%</text>
+<rect x="13" y="433" width="974" height="42" fill="#eef5f8"/>
+<text x="25" y="460" font-size="17" font-weight="400" text-anchor="start">Switch hidden by missing data</text>
+<rect x="320" y="445" width="236" height="18" fill="#e0e7eb"/>
+<rect x="320" y="445" width="223.626" height="18" fill="#637f97"/>
+<text x="628" y="460" font-size="17" font-weight="700" text-anchor="end">94.8%</text>
+<rect x="658" y="445" width="236" height="18" fill="#e0e7eb"/>
+<rect x="658" y="445" width="0.000" height="18" fill="#006e63"/>
+<text x="966" y="460" font-size="17" font-weight="700" text-anchor="end">0.0%</text>
+<text x="25" y="506" font-size="16" font-weight="400" text-anchor="start">Each bar spans 0–100%. Checks require coverage, a clear lead, stability across penalties and</text>
+<text x="25" y="531" font-size="16" font-weight="400" text-anchor="start">support from a second marker class. A selected switch can still have the wrong position.</text>
+</g>
+</svg>

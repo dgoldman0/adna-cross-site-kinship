@@ -1,0 +1,13 @@
+test	rule	comparator	overlap	ordinary_pp	stress_pp	extra_dates	meets
+evaluate	reconstruction	information	0	5.44404	8.29066	0	1
+evaluate	reconstruction	carriers	0	11.1465	15.66158	2	1
+evaluate	reconstruction	random	1	9.17269	12.08847	3	1
+evaluate	dating	information	4	-0.25	-0.5625	2	0
+evaluate	dating	carriers	1	2.8125	4.20833	4	0
+evaluate	dating	random	2	8.29167	9.25	5	1
+precision	reconstruction	information	0	5.45803	8.5128	-2	1
+precision	reconstruction	carriers	0	11.24909	15.67852	4	1
+precision	reconstruction	random	1	9.07146	12.03712	4	1
+precision	dating	information	4	0.29167	0.12083	0	0
+precision	dating	carriers	1	2.62292	3.80417	6	0
+precision	dating	random	2	9.62083	9.57917	6	1

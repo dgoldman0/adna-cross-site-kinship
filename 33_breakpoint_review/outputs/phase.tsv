@@ -1,0 +1,5 @@
+stress	truth	trials	tagged_correct	tagged_wrong	tagged_unresolved	untagged_unresolved
+0	same	2880	2838	0	42	2880
+0	opposite	2880	2838	0	42	2880
+1	same	2880	2796	4	80	2880
+1	opposite	2880	2796	4	80	2880

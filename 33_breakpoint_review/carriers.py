@@ -54,12 +54,11 @@ def birth_paths(tips, stress, rng):
     return age, path
 
 
-def one_side(rng, w, ix, d, age, path, stress):
+def draw_side(rng, f, d, age, path, stress):
     n, k = path.shape
     cross = rng.exponential(100/path)
     if stress:
         cross[:, :2] = np.minimum(cross[:, :2], rng.exponential(200/age))
-    f = w.f[ix]
     size = n, len(f)
     founder = rng.random(size) < f
     calls = []
@@ -67,7 +66,14 @@ def one_side(rng, w, ix, d, age, path, stress):
         inherited = d[None, :] < cross[:, i, None]
         x = np.where(inherited, founder, rng.random(size) < f)
         calls.append(sampled(rng, x, rng.random(size) < f, stress))
-    codes = pattern(np.stack(calls, axis=1))
+    return np.stack(calls, axis=1), cross
+
+
+def one_side(rng, w, ix, d, age, path, stress):
+    k = path.shape[1]
+    f = w.f[ix]
+    calls, cross = draw_side(rng, f, d, age, path, stress)
+    codes = pattern(calls)
     sets, assignments = subset_states(k)
     scores = table(assignments, f)
     bins = np.minimum(CELLS-1, np.floor(d/BIN).astype(int))
