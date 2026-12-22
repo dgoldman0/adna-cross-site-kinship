@@ -6,6 +6,8 @@ This is a development test on public data. The [registered design](DESIGN.md) pr
 
 The Genetic Network Discovery toolkit now includes Adaptive Kinship 0.1.0 as a separate package. The [migration checks](portability/README.md) repeated all five genotype fits with the installed package and recovered the archived scores, intervals and marker votes. The study commands retain their original implementations.
 
+An experimental [follow-up for unflagged pairs](followup/README.md) preserved the 19 ordinary Xinjiang flags and selected 14 other pairs by site or shared neighbour. Seven retained the same stretch of at least 12 centimorgans across marker sets and directions. All 18 simulated pairs of unrelated parents with a child in common qualified for review, and none retained such a stretch. The automatic screen remains unchanged.
+
 The [Pacific analyses](../02_pacific/adaptive/README.md) cover the independent periods, the pooled hierarchy and three read investigations. The results below compare the pooled Pacific panel with the other benchmark populations.
 
 The [regional experiment](REGIONAL.md) adjusted ordinary sharing in 10-centimorgan intervals. It left pooled recovery at 93 of 128 and reduced later recovery from 72 to 68 of 114. When tested separately, removing the segment model's upper chromosome percentile adjustment reduced segment support between Guam and Saipan from 907 pairs to 19, and combining both changes left seven. The full screen flagged none of those pairs. The segment test still supported all nine pooled Fiji comparisons classified as unrelated.

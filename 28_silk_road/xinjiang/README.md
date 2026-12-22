@@ -4,6 +4,8 @@
 
 [Pre-registered design](DESIGN.md) · [Summary](outputs/summary.tsv) · [People](outputs/people.tsv) · [Excluded](outputs/excluded.tsv) · [Recorded controls](outputs/relationships.tsv) · [Identity audit](outputs/identity.tsv) · [Main leads](outputs/main_leads.tsv) · [IA/Hist leads](outputs/ia_hist_leads.tsv) · [Bronze Age leads](outputs/bronze_age_leads.tsv) · [Consensus windows](outputs/main_windows.tsv) · [Pedigree measures](outputs/pedigree_measures.tsv) · [Clusters](outputs/clusters.tsv) · [Trios](outputs/trios.tsv) · [Targeted era/edge audit](outputs/targeted_audit.tsv) · [Lineage matches](outputs/lineage_matches.tsv) · [Portable panel](outputs/panel.jsonl)
 
+The [follow-up comparison](../../03_adaptive_kinship/followup/README.md) tested all three choices of middle person in each trio and recovered the same four centres. Among 14 additional pairs outside the ordinary flags, seven shared consistent stretches. At Wutulan, C1647 shared different stretches with C1646 and C1649. The broad burial ranges and close third- and fourth-degree fits leave the family structure open.
+
 ## 1. Cohort, exclusions & 22-autosome identity audit
 
 Filtering `KumarFuScience2022` in `AADR v66.p1` under the pre-registered criteria in [`DESIGN.md`](DESIGN.md) retained **`153` unique individuals across `38` sites** (`27` Bronze Age [`BP > 2800`], `109` Iron Age [`1800 <= BP <= 2800`], `17` Historical [`BP < 1800`]; `50` rejected or alternate assays documented in [`outputs/excluded.tsv`](outputs/excluded.tsv): `43` assessment failures, `4` alternate assays, `3` `_d` damage-restricted duplicates).

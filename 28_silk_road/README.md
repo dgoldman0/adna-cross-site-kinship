@@ -4,6 +4,8 @@
 
 [Substudy 28A: Dulan](dulan/README.md) · [Substudy 28B: Hetian](hetian/README.md) · [Substudy 28C: Xinjiang (`n = 153`)](xinjiang/README.md) · [Pre-registered design (28A–B)](DESIGN.md) · [Pre-registered design (28C)](xinjiang/DESIGN.md) · [Reproduction](REPRODUCE.md) · [Input manifest](outputs/inputs.tsv) · [28A–B summary](outputs/summary.tsv) · [28C summary](xinjiang/outputs/summary.tsv)
 
+The [unordered trio and distant-kin review](../03_adaptive_kinship/followup/README.md) retained the original middle person for all four Xinjiang trios. Seven of 14 additional pairs shared a stretch of at least 12 centimorgans across both marker sets, directions and reference panels. These include two Wutulan comparisons involving C1647. At Hetian the sharing on chromosome 5 persisted, while fourth and fifth degree fit nearly equally well in the wider panel. The original panels and counts below remain unchanged.
+
 ## Summary across sub-studies
 
 | Sub-study | Fit (reference panel) | Cohort / focal pairs | Triggered | Reproducible segments (`>= 11/20`) | Documented AADR controls recovered | Key outcome |

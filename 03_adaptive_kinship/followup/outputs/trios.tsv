@@ -1,0 +1,9 @@
+cluster	markers	previous_middle	sites	peak	top	within_two	histories	centres	indices_sha256	refs
+XJ_C03	all	C1633	33597	156.9853766	ABC/separate_3_1	2	ABC/separate_2_1,ABC/separate_3_1	C1633	fb27179b63bf73ac07243d2f89e51798978dc55b298291a17a1950821b9787d0	100
+XJ_C03	tv	C1633	16547	101.2084829	ABC/separate_3_1	2	ABC/separate_2_1,ABC/separate_3_1	C1633	601bc662bede76f342cc817eb2a7083cedff0baa1147779e9e435d02eacfbce1	100
+XJ_C08	all	C2043	33613	44.8456259	ABC/branches_2_3	3	ABC/descent_2_3,ABC/reverse_2_3,ABC/branches_2_3	C2043	97846c1d8f6ea71d4adcdab71044dbf64c8e9230af8b3c037623391a259d3663	100
+XJ_C08	tv	C2043	16177	29.6089362	ABC/separate_2_3	5	ABC/separate_2_2,ABC/descent_2_3,ABC/reverse_2_3,ABC/separate_2_3,ABC/branches_2_3	C2043	d244d317ed5b6a30919ed9dfaee280996ba507f0fae988809c490e0a397a4c84	100
+XJ_C10	all	C833	44239	497.9077978	ACB/descent_2_3,ACB/reverse_2_3	3	ACB/descent_2_3,ACB/reverse_2_3,ACB/branches_2_3	C833	eee2ba0c3cce2f68140b015042a8893e3602cfa99574baf17afb0d361c75593a	100
+XJ_C10	tv	C833	30972	322.0314489	ACB/branches_2_3	3	ACB/descent_2_3,ACB/reverse_2_3,ACB/branches_2_3	C833	fa3153d38cdde5e3de7352aecf5fefb3bba70564bb59953cffa55f8ac9661924	100
+XJ_C15	all	C812	25130	331.7994831	BAC/descent_2_1,BAC/reverse_2_1	4	BAC/descent_2_1,BAC/reverse_2_1,BAC/separate_2_1,BAC/branches_2_1	C812	95ef9b20b87bac7b6bd7c977fdff907599e08f1ad12f1429048fee1bdbc6e33e	100
+XJ_C15	tv	C812	9141	112.9951296	BAC/separate_2_1	1	BAC/separate_2_1	C812	5ebe3c70687d79233ba76a31bc50d7b09d2a8c12eb73f083d53c1b62652c2644	100

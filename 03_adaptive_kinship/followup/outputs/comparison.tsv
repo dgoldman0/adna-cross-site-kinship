@@ -1,0 +1,15 @@
+a	b	site_a	site_b	date_a	date_b	quality_a	quality_b	fits	tracks	longest_cm	intervals_12	xinjiang_cm	xinjiang_all_best	xinjiang_all_within_two	xinjiang_all_omissions_same	xinjiang_tv_best	xinjiang_tv_within_two	xinjiang_tv_omissions_same	hetian_cm	hetian_all_best	hetian_all_within_two	hetian_all_omissions_same	hetian_tv_best	hetian_tv_within_two	hetian_tv_omissions_same
+C1203	C1207	Jierzankale	Jierzankale	750-350 BCE	750-350 BCE	Pass	Pass	2	8	0.0	-	0.0	4	4,5	20	5	4,5,6	14	0.0	5	4,5,6	13	4	4,5	22
+C1203	C1212	Jierzankale	Jierzankale	750-350 BCE	750-350 BCE	Pass	Pass	2	8	0.0	-	0.0	4	4,5	22	5	4,5,6	21	0.0	4	4,5	22	4	4,5,6	15
+C1203	C1220	Jierzankale	Jierzankale	750-350 BCE	750-350 BCE	Pass	Pass	2	8	0.0	-	0.0	4	4,5,6	17	4	4,5,6	21	0.0	4	4,5,6	15	4	4,5	22
+C1207	C1230	Jierzankale	Jierzankale	750-350 BCE	750-350 BCE	Pass	Pass	2	8	0.0	-	0.0	5	4,5,6	22	5	4,5,6	22	0.0	4	4,5	15	5	4,5,6	16
+C1227	C1230	Jierzankale	Jierzankale	750-350 BCE	750-350 BCE	Pass	Pass	2	8	23.36	1:124.79-148.15	23.36	5	4,5,6	22	4	3,4,5	21	29.48	5	4,5,6	20	4	4,5,6	18
+C1235	C1635	Liushui	Wutulan	825-778 calBCE	450-50 BCE	Pass	PROVISIONAL_PASS	1	4	0.0	-	0.0	0	0,5,6	22	0	0,5,6	22	NA	NA	NA	NA	NA	NA	NA
+C1646	C1647	Wutulan	Wutulan	450-50 BCE	450-50 BCE	Pass	Pass	2	8	61.0	15:41.41-102.41,20:16.65-60.09	63.47	4	3,4	22	4	3,4,5	22	61.44	4	3,4	22	4	3,4,5	22
+C1647	C1649	Wutulan	Wutulan	450-50 BCE	450-50 BCE	Pass	Pass	2	8	52.37	10:58.47-110.84,2:22.91-67.54,19:43.23-79.14	55.71	4	3,4	22	4	3,4,5	22	53.13	4	3,4	22	4	3,4,5	22
+C1678	C1679	Simutasi	Simutasi	400-200 BCE	400-200 BCE	Pass	Pass	2	8	30.99	9:43.39-74.38,9:110.53-127.03	30.99	5	4,5,6	22	5	4,5,6	21	44.61	5	4,5,6	22	4	4,5	21
+C2032	C2045	Xianshuiquangucheng	Chaganguole	50-250 BCE	2571-2347 calBCE	Pass	Pass	1	4	0.0	-	0.0	6	5,6	22	0	0,5,6	22	NA	NA	NA	NA	NA	NA	NA
+C3671	C830	Zhagunluke	Zhagunluke	550 BCE - 100 CE	550 BCE - 100 CE	Pass	Pass	2	8	18.57	2:21.08-39.65	20.46	3	3,4	22	3	3	22	18.57	3	3,4	18	3	3,4	22
+C388	C392	Hetian	Hetian	200-400 CE	200-400 CE	Pass	Pass	2	8	90.75	5:0.16-90.91,8:64.62-100.44	91.6	5	4,5,6	6	4	4,5	21	90.88	4	4,5	22	4	3,4,5	22
+C627	C785	Tangbalesayi	Tangbalesayi	400-50 BCE	400-50 BCE	PROVISIONAL_PASS	PROVISIONAL_PASS	2	8	31.99	22:38.64-70.63	50.08	4	4,5	22	4	3,4,5	22	31.99	4	4	22	4	4,5	22
+C814	C822	Zhagunluke	Zhagunluke	550 BCE - 100 CE	541-389 calBCE	Pass	Pass	1	4	0.0	-	0.0	5	0,4,5,6	18	0	0,4,5,6	22	NA	NA	NA	NA	NA	NA	NA
