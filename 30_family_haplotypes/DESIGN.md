@@ -148,3 +148,26 @@ These locations were not selected for sharing by the three people.
 Their maxima are a diagnostic of background patterns, not calibrated
 significance levels. This search can find possible carriers. It cannot
 establish the absence of the copy, independent branches or a date.
+
+## Four-person interpretation after the wider search
+
+Only the recorded uncle I14065 passed the fourth-person rule on
+chromosome 11. He also passed on chromosomes 2, 4, 7 and three adjacent
+windows of chromosome 8. Before fitting a joint model, freeze every
+one of those 12 cM windows, their 36 cM chromosome 8 union and both
+chromosome 18 intervals where he did not pass. Keep these comparisons
+exploratory and count adjacent and nested windows only once per region.
+
+Use the same four-person marker requirements and frequency exclusions.
+Given (T,U) and (T,M), allow the uncle to share T, U, both, or neither
+with his brother. Give I14601 two new copies, one existing and one new
+copy, or any two distinct existing copies. Average the observed allele
+likelihood over all 16 choices of which copy was sampled in each man.
+Compare the best assignment where all four carry T against the best
+assignment where at least one lacks it. Check transitions and transversions
+separately. Repeat excluding the site from the reference group, and
+drop each quarter of the interval in turn. Record reversals. A consistent
+preference identifies a candidate for follow-up. Assuming one assignment
+for the whole interval does not test for every possible change of copy.
+The four men include close relatives, and a copy carried by all four
+would still lack independent dated branches for a recombination clock.
