@@ -190,3 +190,43 @@ groups and pairs throughout, including how many shortlists actually
 offer three or more potential branches. Count prior-only nominations
 separately. Check false coincidences with a matched disruption experiment
 before interpreting any regions as evidence of ancient persistence.
+
+## Frozen comparison protocol
+
+The ranking has 107 regional and 108 pooled unique review items across
+the seven rules and two budgets. Reuse each simulation wherever an item
+recurs within one policy. Derive independent random streams from SHA-256
+of the item key and test name. Use the same streams across policies for
+the same key. The four baseline rules for the decision are length,
+strength, group count and the fixed random order. The stored-only and
+calendar separation lists answer separate questions. Require positive
+mean stress gains against the four baselines in the chromosome check.
+
+Measure recovery of the inserted core at the exact nominated window.
+Simulate 500 shared and 500 independent cores with the actual call masks.
+Draw background alleles using the reference union for the entire group,
+keeping each pair and triple's original scoring frequencies and each
+pair's measured off-chromosome mismatch. Apply all pair, half-window,
+marker-class and triple checks again, with and without the initial blind
+mismatch screen. Pair the inserted-core results in order with the 500
+age trials per class to measure joint detection and correct classification
+under the ordinary model. This checks the steps from local nomination to
+age discrimination at one fixed position. It does not simulate competition
+for twelve places across the whole genome or the history of registry entries.
+
+For a matched disruption keep the observed transitions. In turn replace
+one person's observed transversion alleles with those of each of their
+eligible outside peers, keeping the intersection of calls and reapplying
+the same checks. Count informative substitutions separately. This asks
+whether a peer can substitute for a particular carrier after selection.
+Shared population history, relatedness among peers and inclusion in the
+frequency estimate limit its interpretation. Also report how often the
+observed group beats all split-copy alternatives on transversions.
+
+For the endpoint diagnostic give the same classifier both exact
+uncensored pair endpoints, using exponential densities. This favorable
+comparison can still reuse correlated paths. For the stress simulation
+draw a continuous uniform generation time per trial and share half of
+the root-to-oldest path between the first two people in sorted order in
+groups of at least three. Alternate the class on exact ties. Keep the
+two-class reporting thresholds fixed through both comparisons.
