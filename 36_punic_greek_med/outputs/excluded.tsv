@@ -1,0 +1,191 @@
+genetic_id	master_id	group	site	date	markers	assessment	reason
+BES1096B.SG	BES1096B	focal	La Monédière (Occitanie Region, Hérault Department, Béziers Arrondissement, Bessan)	500-450 BCE	116645	Questionable	assessment
+CLR24.SG	CLR24	focal	"Le Cailar ""Place de la Saint-Jean"" (Occitanie Region, Gard Department, Nîmes Arrondissement)"	400-300 BCE	288503	Questionable	assessment
+CLR31.SG	CLR31	focal	"Le Cailar ""Place de la Saint-Jean"" (Occitanie Region, Gard Department, Nîmes Arrondissement)"	400-300 BCE	332407	Questionable	assessment
+CLR44.SG	CLR44	focal	"Le Cailar ""Place de la Saint-Jean"" (Occitanie Region, Gard Department, Nîmes Arrondissement)"	400-300 BCE	296947	Questionable	assessment
+CSN002.AG	CSN002	focal	Casenovole (Tuscany, Grosseto)	459-235 calBCE (2328±26 BP, MAMS-40619)	47032	Pass	coverage
+CSN007.AG	CSN007	focal	Casenovole (Tuscany, Grosseto)	600-200 BCE	31928	Pass	coverage
+CSN012.AG	CSN012	focal	Casenovole (Tuscany, Grosseto)	400-200 BCE	37622	Pass	coverage
+ETM003.AG	ETM003	focal	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	1200-500 BCE	679	CRITICAL	assessment
+EV15B.SG	EV15B	focal	Monteriggioni (Tuscany, Siena)	700-500 BCE	8116	Pass	coverage
+EV16A.SG	EV16A	focal	Monteriggioni (Tuscany, Siena)	700-500 BCE	35204	Pass	coverage
+EV16C.SG	EV16C	focal	Monteriggioni (Tuscany, Siena)	700-500 BCE	12782	Pass	coverage
+EV16D2.SG	EV16D2	focal	Monteriggioni (Tuscany, Siena)	700-500 BCE	30905	Pass	coverage
+I12042.AG	I12042	focal	Puig des Molins (Balearic Islands, Eivissa)	450-150 BCE	13216	Pass	coverage
+I12173.AG	I12173	focal	La Angorrilla (Andalusia, Sevilla, Alcalá del Río)	700-500 BCE	5383	Questionable	assessment
+I12560.AG	I12560	focal	La Angorrilla (Andalusia, Sevilla, Alcalá del Río)	700-500 BCE	8661	Pass	coverage
+I12561.AG	I12561	focal	La Angorrilla (Andalusia, Sevilla, Alcalá del Río)	700-500 BCE	39126	Pass	coverage
+I12642.AG	I12642	focal	Can Roquetes (Catalonia, Barcelona, Sabadell)	733-397 calBCE (2400±30 BP, Beta 463858)	12717	Pass	coverage
+I12643.AG	I12643	focal	Can Roquetes (Catalonia, Barcelona, Sabadell)	758-416 calBCE (2460±30 BP, Beta 449091)	6538	Pass	coverage
+I12852.AG	I12852	focal	Villa Maruja (Andalusia, Cádiz, San Fernando)	400-200 BCE	8848	Pass	coverage
+I12877.AG	I12877	focal	Mas d'en Boixos-1 (Catalonia, Barcelona, Pacs del Penedès)	550-350 BCE	48837	Pass	coverage
+I13126.AG	I13126	focal	Baucina-Monte Falcone (Sicily, Palermo)	800-400 BCE	3149	Questionable	assessment
+I13133.AG	I13133	focal	Baucina-Monte Falcone (Sicily, Palermo)	800-400 BCE	13698	Pass	coverage
+I13136.AG	I13136	focal	Baucina-Monte Falcone (Sicily, Palermo)	800-400 BCE	5500	Pass	coverage
+I13137.AG	I13137	focal	Baucina-Monte Falcone (Sicily, Palermo)	800-400 BCE	3003	Questionable	assessment
+I13140.AG	I13140	focal	Baucina-Monte Falcone (Sicily, Palermo)	800-400 BCE	25238	Pass	coverage
+I13142.AG	I13142	focal	Baucina-Monte Falcone (Sicily, Palermo)	800-400 BCE	23642	Pass	coverage
+I13621.AG	I13621	focal	Roquepertuse (Provence-Alpes-Côte d'Azur Region, Bouches-du-Rhône Department, Aix-en-Provence Arrondissement, Velaux)	400-200 BCE	24587	Pass	coverage
+I13720.AG	I13720	focal	Roquepertuse (Provence-Alpes-Côte d'Azur Region, Bouches-du-Rhône Department, Aix-en-Provence Arrondissement, Velaux)	400-200 BCE	37193	Questionable	assessment
+I14636.AG	I14636	focal	Kuriki Höyük (Southeast Turkey, Batman)	1000-100 BCE	18613	Pass	coverage
+I14731.AG	I14731	focal	Kuriki Höyük (Southeast Turkey, Batman)	1000-100 BCE	37316	Pass	coverage
+I14733.AG	I14733	focal	Kuriki Höyük (Southeast Turkey, Batman)	537-398 calBCE (2385±20 BP, PSUAMS-6940)	726020	Questionable	assessment
+I14889.AG	I14889	focal	Puig des Molins (Balearic Islands, Eivissa)	450-150 BCE	3979	Questionable	assessment
+I14891.AG	I14891	focal	Puig des Molins (Balearic Islands, Eivissa)	450-150 BCE	6035	Pass	coverage
+I16570.AG	I16570	focal	Kuriki Höyük (Southeast Turkey, Batman)	1000-100 BCE	9442	Pass	coverage
+I17432.AG	I17432	focal	Himera (Sicily, Palermo, Termini Imerese)	480 BCE	127678	Pass	alternate_assay
+I17432.TW	I17432	focal	Himera (Sicily, Palermo, Termini Imerese)	480 BCE	600669	Pass	alternate_assay
+I17640.AG	I17640	focal	Çinamak (Northern Albania, Kukës County, Kukës Municipality, Surroj)	600-400 BCE	6317	Pass	coverage
+I17866.AG	I17866	focal	Himera (Sicily, Palermo, Termini Imerese)	409 BCE	182622	Pass	alternate_assay
+I17866.TW	I17866	focal	Himera (Sicily, Palermo, Termini Imerese)	409 BCE	710223	Pass	alternate_assay
+I17878.AG	I17878	focal	Himera (Sicily, Palermo, Termini Imerese)	500-400 BCE	25346	Pass	coverage
+I17879.AG	I17879	focal	Himera (Sicily, Palermo, Termini Imerese)	500-400 BCE	18613	Pass	coverage
+I17881.AG	I17881	focal	Himera (Sicily, Palermo, Termini Imerese)	500-400 BCE	20496	Pass	coverage
+I17887.AG	I17887	focal	Himera (Sicily, Palermo, Termini Imerese)	500-400 BCE	22043	Pass	coverage
+I17959.AG	I17959	focal	Kastrouli (Desfina, Phokis, near Delphi)	800-500 BCE	15823	Pass	coverage
+I17960.AG	I17960	focal	Kastrouli (Desfina, Phokis, near Delphi)	800-500 BCE	7426	Questionable	assessment
+I18199.AG	I18199	focal	Villaricos (Andalusia, Almería, Cuevas del Almazora)	373-199 calBCE (2215±20 BP, PSUAMS-7739)	766824	Pass	alternate_assay
+I18200.AG	I18200	focal	Villaricos (Andalusia, Almería, Cuevas del Almazora)	450-150 BCE	271220	CRITICAL	assessment
+I18201.AG	I18201	focal	Villaricos (Andalusia, Almería, Cuevas del Almazora)	752-417 calBCE (2455±20 BP, PSUAMS-7740)	897458	Pass	alternate_assay
+I18202.AG	I18202	focal	Villaricos (Andalusia, Almería, Cuevas del Almazora)	400-150 BCE	71296	Pass	alternate_assay
+I18202.TW	I18202	focal	Villaricos (Andalusia, Almería, Cuevas del Almazora)	400-150 BCE	30519	Pass	coverage
+I18203.AG	I18203	focal	Villaricos (Andalusia, Almería, Cuevas del Almazora)	364-197 calBCE (2205±20 BP, PSUAMS-7741)	617793	Pass	alternate_assay
+I19178.AG	I19178	focal	Caserma Tukory (Sicily, Palermo)	410-236 calBCE (2316±23 BP, 74.9±0.2.pMC, RTD-11601)	8805	Pass	coverage
+I19192.AG	I19192	focal	Selinunte-Case Manuzza (Sicily, Trapani, Castelvetrano)	746-407 calBCE (2431±23 BP, 73.9±0.2 pMC, RTD-11599)	15244	Pass	coverage
+I19611.AG	I19611	focal	Çavuştepe (Van, Gürpınar)	850-750 BCE	17601	Pass	coverage
+I20161.AG	I20161	focal	Himera (Sicily, Palermo, Termini Imerese)	700-400 BCE	18840	Pass	coverage
+I20162.AG	I20162	focal	Himera (Sicily, Palermo, Termini Imerese)	700-400 BCE	41579	Pass	coverage
+I20167.AG	I20167	focal	Himera (Sicily, Palermo, Termini Imerese)	700-400 BCE	12308	Pass	coverage
+I21854.AG	I21854	focal	Selinunte-Case Manuzza (Sicily, Trapani, Castelvetrano)	515-390 calBCE (2364±23 BP, 74.5±0.2 pMC, RTD-11605)	25685	Pass	coverage
+I21963.AG	I21963	focal	Tharros (Sardinia, Oristano, Cabras)	600-400 BCE	9685	Pass	coverage
+I21967.AG	I21967	focal	Marsala (Sicily, Trapani)	700-400 BCE	38075	Pass	coverage
+I21968.AG	I21968	focal	Marsala (Sicily, Trapani)	700-400 BCE	16142	Pass	coverage
+I21986.AG	I21986	focal	Tharros (Sardinia, Oristano, Cabras)	400-200 BCE	8571	Pass	coverage
+I21987.AG	I21987	focal	Tharros (Sardinia, Oristano, Cabras)	600-400 BCE	47663	Pass	coverage
+I22081.AG	I22081	focal	Puente Noy (Andalusia, Granada, Almuñécar)	400-1 BCE	9223	Questionable	assessment
+I22082.AG	I22082	focal	Puente Noy (Andalusia, Granada, Almuñécar)	400-1 BCE	30194	Pass	coverage
+I22086.AG	I22086	focal	Puente Noy (Andalusia, Granada, Almuñécar)	400-1 BCE	8729	Pass	coverage
+I22090.AG	I22090	focal	Tharros (Sardinia, Oristano, Cabras)	600-200 BCE	49166	Pass	coverage
+I22094.AG	I22094	focal	Tharros (Sardinia, Oristano, Cabras)	600-200 BCE	45288	Pass	coverage
+I22264.AG	I22264	focal	Akhziv (Upper Galilee, Akko)	900-400 BCE	10113	Pass	coverage
+I22271.AG	I22271	focal	Akhziv (Upper Galilee, Akko)	900-400 BCE	47274	Pass	coverage
+I22276.AG	I22276	focal	Akhziv (Upper Galilee, Akko)	650-550 BCE	2667	Questionable	assessment
+I22284.AG	I22284	focal	Akhziv (Upper Galilee, Akko)	900-500 BCE	10456	Pass	coverage
+I24215.AG	I24215	focal	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	744-413 calBCE (2440±15 BP, UCIAMS-237821)	718133	Pass	alternate_assay
+I24215.TW	I24215	focal	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	744-413 calBCE (2440±15 BP, UCIAMS-237821)	1082698	Pass	alternate_assay
+I24344.AG	I24344	focal	Velim-Kosa (Zadar County, Grad Benkovac)	1500-400 BCE	11499	Pass	coverage
+I24493.TW	I24493	focal	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	750-350 BCE	9591	Pass	coverage
+I24883.AG	I24883	focal	Osor-Sveti-Petar (Primorje-Gorski Kotar County, Otok Cres)	850-750 BCE	21172	Pass	coverage
+I27075.AG	I27075	focal	Calle Mármoles (Andalusia, Málaga)	400-200 BCE	34584	Pass	coverage
+I27077.AG	I27077	focal	Calle Mármoles (Andalusia, Málaga)	400-200 BCE	24637	Pass	coverage
+I27608.AG	I27608	focal	Ses Païsses de Cala d'Hort (Balearic Islands, Eivissa)	500-300 BCE	3754	Questionable	assessment
+I27610.AG	I27610	focal	Ses Païsses de Cala d'Hort (Balearic Islands, Eivissa)	500-300 BCE	41506	Pass	coverage
+I27612.AG	I27612	focal	Ses Païsses de Cala d'Hort (Balearic Islands, Eivissa)	500-300 BCE	7858	CRITICAL	assessment
+I28503.AG	I28503	focal	Carthage (Tunis)	409-365 calBCE (2315±20 BP, PSUAMS-11008)	15506	Pass	coverage
+I28626.TW	I28626	focal	Carthage (Tunis)	450-150 BCE	9121	MERGE_PASS	coverage
+I28627.TW	I28627	focal	Carthage (Tunis)	450-150 BCE	5587	Pass	coverage
+I30080.TW	I30080	focal	Centro Histórico (Andalusia, Málaga)	500-300 BCE	11603	Pass	coverage
+I3300.AG	I3300	focal	Halikarnassos (Muğla, Bodrum, Yokuşbaşı)	500-300 BCE	7702	Pass	coverage
+I3313.AG	I3313	focal	Jazinka Cave (Split-Dalmatia County, Općina Muć)	805-597 calBCE (2570±20 BP, PSUAMS-1831)	808804	Pass	alternate_assay
+I3496.AG	I3496	focal	Can Olivé (Catalonia, Barcelona, Cerdanyola)	300-200 BCE	140772	MERGE_CRITICAL	assessment
+I35329.TW	I35329	focal	Carthage (Tunis)	450-200 BCE	37722	Pass	coverage
+I35342.TW	I35342	focal	Carthage (Tunis)	450-200 BCE	1097462	Questionable	assessment
+I35342_d.TW	I35342	focal	Carthage (Tunis)	450-200 BCE	426160	Pass	damage_restricted
+I35343.TW	I35343	focal	Carthage (Tunis)	450-200 BCE	498944	Questionable	assessment
+I35345.TW	I35345	focal	Carthage (Tunis)	450-200 BCE	1109495	Questionable	assessment
+I35345_d.TW	I35345	focal	Carthage (Tunis)	450-200 BCE	409599	Pass	damage_restricted
+I3758.AG	I3758	focal	La Hoya (Basque Country, Álava, Laguardia)	373-199 calBCE (2215±20 BP, PSUAMS-3466)	868436	Pass	alternate_assay
+I3758.DG	I3758	focal	La Hoya (Basque Country, Álava, Laguardia)	373-199 calBCE (2215±20 BP, PSUAMS-3466)	1139765	Pass	alternate_assay
+I3758_alt.AG	I3758	focal	La Hoya (Basque Country, Álava, Laguardia)	373-199 calBCE (2215±20 BP, PSUAMS-3466)	871067	Questionable	assessment
+I4029.AG	I4029	focal	Gordion (Central, Ankara)	780-544 calBCE (2515±25 BP, PSUAMS-6968)	1029086	Pass	alternate_assay
+I5725.AG	I5725	focal	Sveti-Križ-Brdovečki (Zagreb County, Općina Marija Gorica)	752-417 calBCE (2455±20 BP, PSUAMS-2867)	635333	Pass	alternate_assay
+I5725.DG	I5725	focal	Sveti-Križ-Brdovečki (Zagreb County, Općina Marija Gorica)	752-417 calBCE (2455±20 BP, PSUAMS-2867)	1145629	Pass	alternate_assay
+I5727.AG	I5727	focal	Sveti-Križ-Brdovečki (Zagreb County, Općina Marija Gorica)	765-489 calBCE (2475±20 BP, PSUAMS-2869)	626616	Pass	alternate_assay
+I5728.AG	I5728	focal	Sveti-Križ-Brdovečki (Zagreb County, Općina Marija Gorica)	361-200 calBCE (2210±15 BP, PSUAMS-2870)	631755	Pass	alternate_assay
+I7221.AG	I7221	med_anchor	Himera (Sicily, Palermo, Termini Imerese)	480 BCE	851803	Pass	alternate_assay
+I7223.AG	I7223	focal	Himera (Sicily, Palermo, Termini Imerese)	409 BCE	833363	Pass	alternate_assay
+I7224.AG	I7224	focal	Himera (Sicily, Palermo, Termini Imerese)	409 BCE	841405	Pass	alternate_assay
+I7258.AG	I7258	focal	Lilybaeum-Crispia Salvia Tomb (Sicily, Trapani, Marsala)	500-200 BCE	19995	CRITICAL	assessment
+I7260.AG	I7260	focal	Lilybaeum-Via Berta (Sicily, Trapani, Marsala)	500-200 BCE	16825	Pass	coverage
+I7262.AG	I7262	focal	Lilybaeum-Via Gramsci (Sicily, Trapani, Marsala)	500-200 BCE	22342	Questionable	assessment
+I7267.AG	I7267	focal	Lilybaeum-Crispia Salvia Tomb (Sicily, Trapani, Marsala)	500-200 BCE	32538	CRITICAL	assessment
+I7453.AG	I7453	focal	Lilybaeum-Via De Gasperi (Sicily, Trapani, Marsala)	500-200 BCE	45965	Pass	coverage
+I7648.AG	I7648	focal	Motya (Mozia) (Sicily, Trapani, Marsala, San Pantaleo Island)	500-300 BCE	49844	Pass	coverage
+I7687.AG	I7687	focal	Gruta do Medronhal (Coimbra, Arrifana)	1200-700 BCE	28483	Pass	coverage
+I7688.AG	I7688	focal	Gruta do Medronhal (Coimbra, Arrifana)	1200-700 BCE	21907	Pass	coverage
+I7763.AG	I7763	focal	Motya (Mozia) (Sicily, Trapani, Marsala, San Pantaleo Island)	500-300 BCE	7434	Pass	coverage
+I8038.AG	I8038	focal	Lilybaeum-Via Berta (Sicily, Trapani, Marsala)	500-200 BCE	10962	Pass	coverage
+I8039.AG	I8039	focal	Lilybaeum-Via Berta (Sicily, Trapani, Marsala)	500-200 BCE	49097	Pass	coverage
+I8204.AG	I8204	focal	Necrópolis Granada (Catalonia, Girona, Empúries)	350-111 calBCE (2155±15 BP, PSUAMS-8172)	137887	CRITICAL	assessment
+I8205.AG	I8205	roman_anchor	Necrópolis Granada (Catalonia, Girona, Empúries)	300-100 BCE	74197	Pass	alternate_assay
+I8205.TW	I8205	roman_anchor	Necrópolis Granada (Catalonia, Girona, Empúries)	300-100 BCE	837218	Pass	alternate_assay
+I8208.AG	I8208	focal	Necrópolis Granada (Catalonia, Girona, Empúries)	376-201 calBCE (2220±20 BP, PSUAMS-4277)	392683	Pass	alternate_assay
+I8208.TW	I8208	focal	Necrópolis Granada (Catalonia, Girona, Empúries)	376-201 calBCE (2220±20 BP, PSUAMS-4277)	1105525	Pass	alternate_assay
+I8209.AG	I8209	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	752-417 calBCE (2455±20 BP, PSUAMS-8221)	864795	Pass	alternate_assay
+I8209.TW	I8209	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	752-417 calBCE (2455±20 BP, PSUAMS-8221)	1093855	Pass	alternate_assay
+I8211.AG	I8211	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	500-450 BCE	30397	Pass	coverage
+I8211.TW	I8211	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	500-450 BCE	780586	Pass	alternate_assay
+I8212.AG	I8212	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	500-350 BCE	36030	Pass	coverage
+I8212.TW	I8212	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	500-350 BCE	1109552	Pass	alternate_assay
+I8213.AG	I8213	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	500-400 BCE	12544	Pass	coverage
+I8213.TW	I8213	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	500-400 BCE	1116992	Pass	alternate_assay
+I8214.AG	I8214	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	500-350 BCE	547096	Pass	alternate_assay
+I8214.TW	I8214	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	500-350 BCE	1021850	Pass	alternate_assay
+I8215.AG	I8215	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	746-415 calBCE (2445±15 BP, PSUAMS-8174)	844167	Pass	alternate_assay
+I8215.TW	I8215	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	746-415 calBCE (2445±15 BP, PSUAMS-8174)	1125729	Pass	alternate_assay
+I8340.AG	I8340	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	500-350 BCE	26756	Pass	coverage
+I8340.TW	I8340	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	500-350 BCE	1110482	Pass	alternate_assay
+I8341.AG	I8341	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	500-350 BCE	49881	Pass	coverage
+I8341.TW	I8341	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	500-350 BCE	1095443	Pass	alternate_assay
+I8344.AG	I8344	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	500-400 BCE	39596	Pass	coverage
+I8344.TW	I8344	focal	Necrópolis Centre de Visitants (Catalonia, Girona, Empúries)	500-400 BCE	1112440	Pass	alternate_assay
+JK2134.AG	JK2134	focal	Abusir-el Meleq (Middle Egypt, Beni Suef Governorate)	787-546 calBCE (2522±24 BP, MAMS-23047)	135011	CRITICAL	assessment
+MAG001.AG	MAG001	focal	Magliano (Tuscany, Grosseto)	788-549 calBCE (2528±22 BP, MAMS-36113)	558229	Questionable	assessment
+ORD001.SG	ORD001	focal	Herdonia (Apulia, Foggia, Ordona)	781-544 calBCE (2516±25 BP, UBA-45191)	43164	Pass	coverage
+ORD004.SG	ORD004	focal	Herdonia (Apulia, Foggia, Ordona)	516-393 calBCE (2374±21 BP, UBA-45173)	37136	Pass	coverage
+ORD006.SG	ORD006	focal	Herdonia (Apulia, Foggia, Ordona)	770-426 calBCE (2476±29 BP, UBA-45174)	127985	Questionable	assessment
+ORD014.SG	ORD014	focal	Herdonia (Apulia, Foggia, Ordona)	750-408 calBCE (2438±25 BP, UBA-45177)	126414	Questionable	assessment
+PN10.SG	PN10	focal	Novilara (Marche, Pesaro e Urbino)	700-650 BCE	24544	Pass	coverage
+PN127.SG	PN127	focal	Novilara (Marche, Pesaro e Urbino)	650-600 BCE	35239	Pass	coverage
+PN128.SG	PN128	focal	Novilara (Marche, Pesaro e Urbino)	700-600 BCE	30353	Pass	coverage
+PN13_Italy.SG	PN13_Italy	focal	Novilara (Marche, Pesaro e Urbino)	700-650 BCE	3622	Pass	coverage
+PN145.SG	PN145	focal	Novilara (Marche, Pesaro e Urbino)	750-700 BCE	15314	Pass	coverage
+PN155A.SG	PN155A	focal	Novilara (Marche, Pesaro e Urbino)	750-600 BCE	11177	Pass	coverage
+PN155B.SG	PN155B	focal	Novilara (Marche, Pesaro e Urbino)	700-600 BCE	27827	Pass	coverage
+PN183.SG	PN183	focal	Novilara (Marche, Pesaro e Urbino)	800-600 BCE	25849	Pass	coverage
+PN22.SG	PN22	focal	Novilara (Marche, Pesaro e Urbino)	700-600 BCE	13360	Pass	coverage
+PN43.SG	PN43	focal	Novilara (Marche, Pesaro e Urbino)	776-491 calBCE (2493±30 BP)	49897	Pass	coverage
+PN46.SG	PN46	focal	Novilara (Marche, Pesaro e Urbino)	650-600 BCE	5483	Pass	coverage
+PN47.SG	PN47	focal	Novilara (Marche, Pesaro e Urbino)	700-600 BCE	6040	Pass	coverage
+PN52.SG	PN52	focal	Novilara (Marche, Pesaro e Urbino)	700-600 BCE	16264	Pass	coverage
+PN54.SG	PN54	focal	Novilara (Marche, Pesaro e Urbino)	750-650 BCE	3707	Pass	coverage
+PN55.SG	PN55	focal	Novilara (Marche, Pesaro e Urbino)	750-650 BCE	4993	Pass	coverage
+PN57.SG	PN57	focal	Novilara (Marche, Pesaro e Urbino)	650-600 BCE	14190	Pass	coverage
+PN62.SG	PN62	focal	Novilara (Marche, Pesaro e Urbino)	650-600 BCE	10429	Pass	coverage
+PN92.SG	PN92	focal	Novilara (Marche, Pesaro e Urbino)	750-700 BCE	48924	Pass	coverage
+PSD1.SG	PSD1	focal	Sirolo (Marche, Ancona)	800-400 BCE	4972	Pass	coverage
+PSD4.SG	PSD4	focal	Sirolo (Marche, Ancona)	800-400 BCE	24536	Pass	coverage
+PSD5.SG	PSD5	focal	Sirolo (Marche, Ancona)	800-400 BCE	3024	Pass	coverage
+PSD6.SG	PSD6	focal	Sirolo (Marche, Ancona)	800-400 BCE	4430	Pass	coverage
+R1016.SG	R1016	focal	Castel di Decima (Lazio, Rome)	900-700 BCE	433248	Questionable	assessment
+R11746.AG	R11746	focal	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	735-413 calBCE (2435±15 BP, UCIAMS-235940)	638812	Pass	alternate_assay
+R11749.AG	R11749	focal	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	750-350 BCE	636345	Pass	alternate_assay
+R11753.SG	R11753	focal	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	658-407 calBCE (2415±15 BP, UCIAMS-237819)	771828	Pass	alternate_assay
+R11755.SG	R11755	focal	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	410-378 calBCE (2325±20 BP, PSUAMS-14127)	606263	Pass	alternate_assay
+R11759.AG	R11759	focal	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	763-542 calBCE (2485±15 BP, UCIAMS-235908)	657154	Pass	alternate_assay
+R11776.SG	R11776	focal	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	749-407 calBCE (2435±25 BP, PSUAMS-14115)	668965	Pass	alternate_assay
+R11778.SG	R11778	focal	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	516-387 calBCE (2360±25 BP, PSUAMS-14113)	632274	Pass	alternate_assay
+R11780.AG	R11780	focal	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	750-416 calBCE (2450±15 BP, UCIAMS-237820)	714132	Pass	alternate_assay
+R11790.SG	R11790	focal	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	364-197 calBCE (2205±20 BP, PSUAMS-11774)	694783	Pass	alternate_assay
+R11791.SG	R11791	focal	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	737-416 calBCE (2440±12 BP) [R_Combine: (2440±15 BP, UCIAMS-237821), (2440±20 BP, PSUAMS-14114)]	697800	Pass	alternate_assay
+RISE596.SG	RISE596	focal	Velika Gruda (Kotor Municipality)	800-400 BCE	13813	Pass	coverage
+SAL010.SG	SAL010	focal	Salapia (Apulia, Foggia, Cerignola)	1300-200 BCE	34408	Questionable	assessment
+SAL011.SG	SAL011	focal	Salapia (Apulia, Foggia, Cerignola)	386-206 calBCE (2241±23 BP, UBA-45180)	52575	Questionable	assessment
+SFI-39.SG	SFI-39	focal	Beirut	550-300 BCE	585072	Questionable	assessment
+SFI-44.SG	SFI-44	focal	Beirut	550-300 BCE	922654	Questionable	assessment
+SFI-47.SG	SFI-47	focal	Beirut	550-300 BCE	746531	Questionable	assessment
+SFI-5.SG	SFI-5	focal	Beirut	354-56 calBCE (2152±29 BP, UBA-40973)	136109	Questionable	assessment
+SFI-55.SG	SFI-55	focal	Beirut	1000-500 BCE	420394	Questionable	assessment
+SGR002.SG	SGR002	focal	San Giovanni Rotondo (Apulia, Foggia)	751-415 calBCE (2451±22 BP, UBA-45182)	106447	Questionable	assessment
+VET011.AG	VET011	focal	Vetulonia (Tuscany, Grosseto)	750-413 calBCE (2448±21 BP, MAMS-42834)	30597	Pass	coverage
+VIL011.AG	VIL011	focal	Villamar (Sardinia, South Sardinia)	818-792 calBCE (2640±15 BP)	371238	Questionable	assessment

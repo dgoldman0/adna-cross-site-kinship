@@ -1,0 +1,46 @@
+a	b	group_a	group_b	archive_relation
+CSN003	CSN010	focal	focal	2.0d
+CSN009	CSN010	focal	focal	2.0d
+I13378	I13394	focal	focal	2.5d
+I16256	I17633	focal	focal	1.0d
+I18199	I18201	focal	focal	2.5d
+I18199	I18202	focal	focal	2.5d
+I18199	I18203	focal	focal	2.5d
+I18201	I18202	focal	focal	2.5d
+I18201	I18203	focal	focal	2.5d
+I18202	I18203	focal	focal	2.5d
+I18830	I18831	focal	focal	1.0d brothers
+I20224	I20225	focal	focal	1.0d father-son
+I20224	I20230	focal	focal	2.5d
+I20224	I20258	focal	focal	2.5d
+I20225	I20230	focal	focal	2.5d
+I20225	I20258	focal	focal	2.0d
+I20226	I20227	focal	focal	2.5d
+I20226	I20229	focal	focal	1.0d sisters
+I20226	I20233	focal	focal	2.5d
+I20226	I20257	focal	focal	2.0d
+I20227	I20229	focal	focal	2.5d
+I20227	I20233	focal	focal	2.5d
+I20229	I20233	focal	focal	2.5d
+I20229	I20257	focal	focal	2.0d
+I20230	I20258	focal	focal	2.5d
+I22117	I22122	focal	focal	2.0d
+I22118	I22122	focal	focal	1.0d father-son(orderUnknown)
+I22256	I22258	focal	focal	3.0d
+I22258	I22260	focal	focal	2.0d
+I24193	I24194	focal	focal	2.5d
+I24193	I24494	focal	focal	2.0d
+I24193	R11780	focal	focal	2.0d
+I24194	I24494	focal	focal	2.5d
+I24194	R11780	focal	focal	2.5d
+I24199	I24200	focal	focal	1.0d
+I24494	R11780	focal	focal	1.0d mother-daughter
+I26742	I3313	focal	focal	1.0d son-mother
+PN107_Italy	PN44	focal	focal	2.5d
+TAQ001	TAQ017	focal	focal	1.0d siblings
+TAQ001	TAQ024	focal	focal	1.0d siblings
+TAQ005	TAQ015	focal	roman_anchor	1.0d father-daughter
+TAQ005	TAQ018	focal	focal	1.0d father-son
+TAQ015	TAQ018	roman_anchor	focal	2.0d
+TAQ017	TAQ024	focal	focal	1.0d siblings
+VET001	VEU001	focal	focal	2.5d

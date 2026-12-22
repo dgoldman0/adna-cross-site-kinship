@@ -1,0 +1,23 @@
+cluster_id	source	size	sites	cross_site	members
+PG_C01	ordinary	3	Casenovole	0	CSN003,CSN009,CSN010
+PG_C02	augmented_with_distant	2	Casenovole	0	CSN004,CSN006
+PG_C03	augmented_with_distant	2	Akhziv	0	I11788,I11794
+PG_C04	ordinary	2	Polizzello	0	I13378,I13394
+PG_C05	ordinary	2	Çinamak	0	I16256,I17633
+PG_C06	ordinary	4	Villaricos	0	I18199,I18201,I18202,I18203
+PG_C07	ordinary	2	Velim-Kosa	0	I18830,I18831
+PG_C08	augmented_with_distant	5	Değirmendere	0	I20224,I20225,I20230,I20232,I20258
+PG_C09	augmented_with_distant	5	Değirmendere	0	I20226,I20227,I20229,I20233,I20257
+PG_C10	ordinary	3	Tharros	0	I22117,I22118,I22122
+PG_C11	ordinary	3	Akhziv	0	I22256,I22258,I22260
+PG_C12	augmented_with_distant	5	Smiljan	0	I23904,I23911,I23995,I23996,I24639
+PG_C13	augmented_with_distant	5	Kerkouene	0	I24193,I24194,I24215,I24494,R11780
+PG_C14	ordinary	2	Kerkouene	0	I24199,I24200
+PG_C15	augmented_with_distant	2	Kerkouene	0	I24205,I24206
+PG_C16	ordinary	2	Jazinka Cave	0	I26742,I3313
+PG_C17	augmented_with_distant	2	Carthage	0	I28502,I35338
+PG_C18	augmented_with_distant	2	La Hoya	0	I3758,I3759
+PG_C19	ordinary	2	Novilara	0	PN107_Italy,PN44
+PG_C20	augmented_with_distant	2	Beirut	0	SFI-35,SFI-36
+PG_C21	ordinary	3	Tarquinia	0	TAQ001,TAQ017,TAQ024
+PG_C22	ordinary	3	Tarquinia	0	TAQ005,TAQ015,TAQ018
