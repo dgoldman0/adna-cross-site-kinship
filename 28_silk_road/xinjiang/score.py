@@ -404,7 +404,7 @@ def export_panel(pdict, main_leads, main_wins, held_pairs, builder):
         kind="panel",
         schema=1,
         name="Xinjiang Bronze Age to Historical (Kumar et al. 2022)",
-        min_cm="12",
+        min_cm="4",
         build="GRCh37",
         toolkit=DISCOVERY_PIN,
         inputs=digest(OUT / "inputs.tsv"),
@@ -462,6 +462,7 @@ def export_panel(pdict, main_leads, main_wins, held_pairs, builder):
     reloaded = Panel.read(panel_path)
     require(reloaded.digest == panel.digest and len(reloaded.people) == len(pdict), "Xinjiang Panel.read check")
 
+    sex_map = {"U": "?", "F": "F", "M": "M"}
     ev_rows = [
         dict(
             kind="birth",
@@ -469,24 +470,48 @@ def export_panel(pdict, main_leads, main_wins, held_pairs, builder):
             person=p["genetic_id"],
             early=int(p["early"]) - 100,
             late=int(p["late"]),
-            sex=p["sex"],
+            sex=sex_map.get(p["sex"], p["sex"]),
             source="AADR v66.p1 burial range with age 0 to 100",
         )
         for p in pdict.values()
     ]
     lead_by_gids = {(pdict[r["a"]]["genetic_id"], pdict[r["b"]]["genetic_id"]): r for r in main_leads}
+    seen_arms = set()
     for lk in links:
         lr = lead_by_gids[(lk["a"], lk["b"])]
+        seen_arms.add(tuple(sorted((lk["a"], lk["b"]))))
         ev_rows.append(dict(
             kind="arm",
             release=panel.digest,
             a=lk["a"],
             b=lk["b"],
-            evidence="recorded" if lr["recorded"] != "-" else "discovered_reproducible_segment",
+            evidence="recorded" if lr["recorded"] != "-" else "screen_segment",
             parent="unknown",
             copy="unknown",
+            detection=None,
             markers=int(lr["overlap"]),
             source="AADR v66.p1 " + lr["recorded"] if lr["recorded"] != "-" else "Study 28C adaptive + 20-seed stability (unannotated in AADR v66.p1)",
+        ))
+    # Also retain documented AADR controls without 12 cM measured segments (e.g. C390 x C402)
+    for lr in main_leads:
+        if lr["recorded"] == "-":
+            continue
+        ga, gb = pdict[lr["a"]]["genetic_id"], pdict[lr["b"]]["genetic_id"]
+        pk = tuple(sorted((ga, gb)))
+        if pk in seen_arms:
+            continue
+        seen_arms.add(pk)
+        ev_rows.append(dict(
+            kind="arm",
+            release=panel.digest,
+            a=ga,
+            b=gb,
+            evidence="recorded",
+            parent="unknown",
+            copy="unknown",
+            detection=None,
+            markers=int(lr["overlap"]),
+            source="AADR v66.p1 " + lr["recorded"],
         ))
     (OUT / "evidence.jsonl").write_text("\n".join(json.dumps(r, sort_keys=True) for r in ev_rows) + "\n", encoding="utf-8")
     log(f"Exported validated Xinjiang panel.jsonl (digest={panel.digest}, people={len(reloaded.people)}, links={len(links)})")

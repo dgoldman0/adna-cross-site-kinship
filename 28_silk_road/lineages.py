@@ -207,14 +207,49 @@ def main():
 
     # Record registry and reference tree hashes in outputs/inputs.tsv
     inputs = [r for r in read(OUT / "inputs.tsv") if r["input_id"] not in ("merged.jsonl", "lineages.jsonl", "y.json", "mt.xml")]
+    # Normalize legacy 'source' column to 'public_source_accession'
+    norm_inputs = []
+    for r in inputs:
+        acc = r.get("public_source_accession") or r.get("source", "")
+        if r["input_id"].startswith(("v66.p1_", "2M.geno")):
+            acc = "AADR v66.p1 doi:10.7910/DVN/FFIDCW"
+        norm_inputs.append(dict(input_id=r["input_id"], public_source_accession=acc, size_bytes=r["size_bytes"], sha256=r["sha256"]))
     for p, acc in (
         (release_dir / "merged.jsonl", f"genetic-networks release {REGISTRY_RELEASE}"),
         (release_dir / "context/merged/lineages.jsonl", f"genetic-networks release {REGISTRY_RELEASE}"),
         (args.refs / "y.json", "Yleaf YFull 14 reference tree"),
         (args.refs / "mt.xml", "PhyloTree RSRS 17.2 reference tree"),
     ):
-        inputs.append(dict(input_id=p.name, source=acc, size_bytes=p.stat().st_size, sha256=digest(p)))
-    write(OUT / "inputs.tsv", inputs)
+        norm_inputs.append(dict(input_id=p.name, public_source_accession=acc, size_bytes=p.stat().st_size, sha256=digest(p)))
+    write(OUT / "inputs.tsv", norm_inputs)
+
+    # Extend 27_registry_update/handoff/trees.tsv with exact-name YFull 14 & PhyloTree RSRS 17.2
+    # paths for Dulan and Xinjiang so genetic-networks can bind branch projections across all panels.
+    base_trees = ROOT / "27_registry_update/handoff/trees.tsv"
+    if base_trees.exists():
+        tree_nodes = {}
+        for r in read(base_trees):
+            tree_nodes[(r["system"], r["branch"])] = (r["parent"], int(r["depth"]))
+        for site_name, focal_only in (("dulan", True), ("xinjiang", False)):
+            for fp in read(HERE / site_name / "outputs/people.tsv"):
+                if focal_only and fp["group"] != "focal":
+                    continue
+                for sys_k, col in (("Y", "y"), ("mt", "mt")):
+                    val = fp[col]
+                    if val in ("", "..", "n/a", "n/a (female)", "n/a (sex unknown)", "n/a (<2x)"):
+                        continue
+                    path = lineage_path(val, par_maps[sys_k])
+                    if path is None:
+                        continue
+                    for depth, node in enumerate(path):
+                        parent = "" if depth == 0 else path[depth - 1]
+                        tree_nodes[(sys_k, node)] = (parent, depth)
+        tree_rows = [
+            dict(system=sys_k, branch=br, parent=par, depth=dep)
+            for (sys_k, br), (par, dep) in sorted(tree_nodes.items())
+        ]
+        write(OUT / "trees.tsv", tree_rows, ["system", "branch", "parent", "depth"])
+        print(f"Wrote {len(tree_rows)} reference tree nodes to {OUT / 'trees.tsv'}")
 
 
 if __name__ == "__main__":

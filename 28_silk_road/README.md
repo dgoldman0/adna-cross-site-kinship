@@ -29,9 +29,9 @@ Comparing uniparental lineages and calibrated burial ranges against the pinned 8
 ## Portable panel policy
 
 Following [`DESIGN.md`](DESIGN.md) and [`xinjiang/DESIGN.md`](xinjiang/DESIGN.md):
-- **Dulan (`28A`):** Standalone validated [`dulan/outputs/panel.jsonl`](dulan/outputs/panel.jsonl) (`10` people, `1` link: `BB2005.SG × BB2011.SG`, digest `f2b18cf8725b7e558a17fd88b93b830a3101ede8253e9b851a2a5c98ef8c0992`) and [`dulan/outputs/evidence.jsonl`](dulan/outputs/evidence.jsonl).
+- **Dulan (`28A`):** Standalone validated [`dulan/outputs/panel.jsonl`](dulan/outputs/panel.jsonl) (`10` people, `1` link: `BB2005.SG × BB2011.SG`, digest `fa0e710d05099731a9f939f69170bb937641d48795b2b88d46f6523fea1c642e`) and [`dulan/outputs/evidence.jsonl`](dulan/outputs/evidence.jsonl).
 - **Hetian (`28B`):** No automatic `panel.jsonl` link emitted (`C390 × C402` has `1,791` shared transversions; `C388 × C392` sits above the `ratio <= 0.95` gate and uses `ss.minus` libraries whose alignments are controlled access).
-- **Xinjiang (`28C`):** Standalone validated [`xinjiang/outputs/panel.jsonl`](xinjiang/outputs/panel.jsonl) (`153` people, `13` qualifying within-site reproducible-segment links, digest `d45397e68448533e59c485aecaee0b51d2d40daf02112bba8fa1e8951dcc6103`) and [`xinjiang/outputs/evidence.jsonl`](xinjiang/outputs/evidence.jsonl).
+- **Xinjiang (`28C`):** Standalone validated [`xinjiang/outputs/panel.jsonl`](xinjiang/outputs/panel.jsonl) (`153` people, `13` qualifying within-site reproducible-segment links, digest `3db565058290aca6d2ad44e901836960e8f2d8cc0ce53d3c56fa78df37ba7d66`) and [`xinjiang/outputs/evidence.jsonl`](xinjiang/outputs/evidence.jsonl).
 - The merged `genetic-networks/current` registry remains unchanged by this study.
 
 ## Future Silk Road extensions under `28_silk_road/`

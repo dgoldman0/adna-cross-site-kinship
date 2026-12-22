@@ -271,18 +271,18 @@ def main():
     # Record input checksums (public archive + pinned pilot)
     inputs = []
     for fname, acc in (
-        (ANNO, "doi:10.7910/DVN/FFIDCW (AADR v66.p1)"),
-        (IND, "doi:10.7910/DVN/FFIDCW (AADR v66.p1)"),
-        (SNP, "doi:10.7910/DVN/FFIDCW (AADR v66.p1)"),
-        (GENO, "doi:10.7910/DVN/FFIDCW (AADR v66.p1)"),
+        (ANNO, "AADR v66.p1 doi:10.7910/DVN/FFIDCW"),
+        (IND, "AADR v66.p1 doi:10.7910/DVN/FFIDCW"),
+        (SNP, "AADR v66.p1 doi:10.7910/DVN/FFIDCW"),
+        (GENO, "AADR v66.p1 doi:10.7910/DVN/FFIDCW"),
     ):
         p = args.archive / fname
-        inputs.append(dict(input_id=fname, source=acc, size_bytes=p.stat().st_size, sha256=digest(p)))
+        inputs.append(dict(input_id=fname, public_source_accession=acc, size_bytes=p.stat().st_size, sha256=digest(p)))
     pilot_sha = digest(PILOT_FILE)
     require(pilot_sha == PILOT_HASH, "Pinned pilot hash mismatch")
     inputs.append(dict(
         input_id=PILOT_FILE.name,
-        source="01_viking_age_pilot (pinned segment model)",
+        public_source_accession="01_viking_age_pilot (pinned segment model)",
         size_bytes=PILOT_FILE.stat().st_size,
         sha256=pilot_sha,
     ))

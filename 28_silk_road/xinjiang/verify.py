@@ -13,7 +13,7 @@ ROOT = STUDY.parent
 OUT = HERE / "outputs"
 
 PILOT_HASH = "b10a8747538d22e7943730a2867d74466f26f1307fea8842ad7191d83f4190ab"
-XINJIANG_PANEL_DIGEST = "d45397e68448533e59c485aecaee0b51d2d40daf02112bba8fa1e8951dcc6103"
+XINJIANG_PANEL_DIGEST = "3db565058290aca6d2ad44e901836960e8f2d8cc0ce53d3c56fa78df37ba7d66"
 
 
 def digest(path):
@@ -155,7 +155,7 @@ def verify_xinjiang(builder=None):
 
     ev_lines = [json.loads(line) for line in (OUT / "evidence.jsonl").read_text(encoding="utf-8").splitlines() if line.strip()]
     require(sum(r["kind"] == "birth" for r in ev_lines) == 153, "Xinjiang evidence birth count")
-    require(sum(r["kind"] == "arm" for r in ev_lines) == 13, "Xinjiang evidence arm count")
+    require(sum(r["kind"] == "arm" for r in ev_lines) == 14, "Xinjiang evidence arm count")
 
     if builder is not None:
         sys.path.insert(0, str(Path(builder).resolve()))

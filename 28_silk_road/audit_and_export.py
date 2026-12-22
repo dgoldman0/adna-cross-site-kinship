@@ -160,7 +160,7 @@ def export_dulan_panel(builder):
         kind="panel",
         schema=1,
         name="Dulan Wayan Reservoir, Qinghai (Tubo period)",
-        min_cm="12",
+        min_cm="4",
         build="GRCh37",
         toolkit=DISCOVERY_PIN,
         inputs=digest(OUT / "inputs.tsv"),
@@ -218,6 +218,7 @@ def export_dulan_panel(builder):
     require(reloaded.digest == panel.digest and len(reloaded.people) == 10 and len(links) == 1, "Dulan panel export check")
 
     # Companion evidence.jsonl (birth ranges + reviewed unannotated 2nd-degree arm)
+    sex_map = {"U": "?", "F": "F", "M": "M"}
     ev_rows = [
         dict(
             kind="birth",
@@ -225,7 +226,7 @@ def export_dulan_panel(builder):
             person=p["genetic_id"],
             early=int(p["early"]) - 100,
             late=int(p["late"]),
-            sex=p["sex"],
+            sex=sex_map.get(p["sex"], p["sex"]),
             source="AADR v66.p1 calibrated radiocarbon burial range with age 0 to 100",
         )
         for p in focal
@@ -239,9 +240,10 @@ def export_dulan_panel(builder):
             release=panel.digest,
             a=lk["a"],
             b=lk["b"],
-            evidence="discovered_second_degree_candidate",
+            evidence="screen_segment",
             parent="unknown",
             copy="unknown",
+            detection=None,
             markers=int(mr["overlap"]),
             source="Study 28 adaptive + 20-seed stability + fit_trio (unannotated in AADR v66.p1 and Zhu et al. 2022)",
         ))
