@@ -49,9 +49,11 @@ python3 -B xinjiang/cohort.py --archive "$AADR"
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
   python3 -B xinjiang/score.py --archive "$AADR" --builder "$DISCOVERY" --workers 12
 
-# 7. Run era-stratified cross-site and trio third-edge audit (~15 s)
+# 7. Run era-stratified cross-site, trio third-edge, and unordered 0.2.1 distant-trio audits (~40 s)
 OPENBLAS_NUM_THREADS=1 \
   python3 -B xinjiang/audit.py --archive "$AADR" --builder "$DISCOVERY"
+OPENBLAS_NUM_THREADS=1 \
+  python3 -B xinjiang/distant_trios.py --archive "$AADR" --builder "$DISCOVERY"
 
 # --- Shared Discovery lineage comparison & offline verification ---
 

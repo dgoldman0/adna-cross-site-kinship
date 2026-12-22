@@ -1,0 +1,13 @@
+cluster_id	site	members	ref_panel	ref_n	markers	sites	peak_ll	top_models	top_templates	n_within_2ll	centres_within_2ll	within_2ll_models	best_single_pair_model	best_single_pair_ll	gain_over_single_pair
+XJ_D01	Wutulan	C1646,C1647,C1649	all_outside	100	all	43671	69.7009	ABC/separate_4_4	C1647:separate_4_4	4	C1647	C1647:separate_4_4,C1647:descent_4_4,C1647:reverse_4_4,C1647:branches_4_4	C1646-C1647-C1649:onlyAB_4	38.24	31.4609
+XJ_D01	Wutulan	C1646,C1647,C1649	all_outside	100	tv	30219	63.497	ABC/separate_4_4	C1647:separate_4_4	4	C1647	C1647:separate_4_4,C1647:branches_4_4,C1647:descent_4_4,C1647:reverse_4_4	C1646-C1647-C1649:onlyAB_4	40.4544	23.0426
+XJ_D01	Wutulan	C1646,C1647,C1649	ia_hist_outside	87	all	43170	71.0156	ABC/descent_4_4,ABC/reverse_4_4	C1647:descent_4_4,C1647:reverse_4_4	4	C1647	C1647:descent_4_4,C1647:reverse_4_4,C1647:branches_4_4,C1647:separate_4_4	C1646-C1647-C1649:onlyAB_4	39.7304	31.2852
+XJ_D01	Wutulan	C1646,C1647,C1649	ia_hist_outside	87	tv	29461	64.797	ABC/separate_4_4	C1647:separate_4_4	4	C1647	C1647:separate_4_4,C1647:branches_4_4,C1647:descent_4_4,C1647:reverse_4_4	C1646-C1647-C1649:onlyAB_4	43.9209	20.8761
+XJ_D02	Jierzankale	C1220,C1227,C1230	all_outside	100	all	36730	672.7904	ABC/siblingsAB	siblingsAB	1	none	siblingsAB	C1220-C1227-C1230:siblingsAB	672.7904	0.0
+XJ_D02	Jierzankale	C1220,C1227,C1230	all_outside	100	tv	20319	345.6308	ABC/siblingsAB	siblingsAB	1	none	siblingsAB	C1220-C1227-C1230:siblingsAB	345.6308	0.0
+XJ_D02	Jierzankale	C1220,C1227,C1230	ia_hist_outside	87	all	36390	682.515	ABC/siblingsAB	siblingsAB	1	none	siblingsAB	C1220-C1227-C1230:siblingsAB	682.515	0.0
+XJ_D02	Jierzankale	C1220,C1227,C1230	ia_hist_outside	87	tv	19825	345.4766	ABC/siblingsAB	siblingsAB	1	none	siblingsAB	C1220-C1227-C1230:siblingsAB	345.4766	0.0
+XJ_D03	Tangbalesayi	C627,C785,C787	all_outside	100	all	42539	833.5815	ABC/branches_3_1	C785:branches_3_1	3	C785	C785:branches_3_1,C785:descent_3_1,C785:reverse_3_1	C627-C785-C787:onlyBC_1	814.3776	19.2038
+XJ_D03	Tangbalesayi	C627,C785,C787	all_outside	100	tv	28566	563.6762	ABC/branches_3_1	C785:branches_3_1	3	C785	C785:branches_3_1,C785:descent_3_1,C785:reverse_3_1	C627-C785-C787:onlyBC_1	536.18	27.4962
+XJ_D03	Tangbalesayi	C627,C785,C787	ia_hist_outside	87	all	42023	839.6666	ABC/branches_3_1	C785:branches_3_1	3	C785	C785:branches_3_1,C785:descent_3_1,C785:reverse_3_1	C627-C785-C787:onlyBC_1	819.366	20.3006
+XJ_D03	Tangbalesayi	C627,C785,C787	ia_hist_outside	87	tv	27841	541.6669	ABC/branches_3_1	C785:branches_3_1	3	C785	C785:branches_3_1,C785:descent_3_1,C785:reverse_3_1	C627-C785-C787:onlyBC_1	516.6512	25.0157

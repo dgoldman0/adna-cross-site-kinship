@@ -138,6 +138,28 @@ def verify_xinjiang(builder=None):
             row = audit[("C812", "C822", ref, mode)]
             require(row["best_model"] == "onlyAB_1" and row["gw_both_alleles"] == "1", f"C812xC822 {ref}/{mode}")
 
+    # 5b. Unordered 0.2.1 distant-kinship trios and third-edge / Simutasi checks
+    dtrios = {(r["cluster_id"], r["ref_panel"], r["markers"]): r for r in read_tsv(OUT / "distant_trios.tsv")}
+    require(len(dtrios) == 12, f"Expected 12 distant_trios rows, got {len(dtrios)}")
+    for ref in ("all_outside", "ia_hist_outside"):
+        for mode in ("all", "tv"):
+            d1 = dtrios[("XJ_D01", ref, mode)]
+            require(d1["centres_within_2ll"] == "C1647" and float(d1["gain_over_single_pair"]) > 20.0, f"XJ_D01 {ref}/{mode}")
+            d2 = dtrios[("XJ_D02", ref, mode)]
+            require(d2["top_templates"] == "siblingsAB" and float(d2["gain_over_single_pair"]) == 0.0, f"XJ_D02 {ref}/{mode}")
+            d3 = dtrios[("XJ_D03", ref, mode)]
+            require(d3["centres_within_2ll"] == "C785" and float(d3["gain_over_single_pair"]) > 19.0, f"XJ_D03 {ref}/{mode}")
+    dcent = read_tsv(OUT / "distant_trio_centres.tsv")
+    require(len(dcent) == 36, f"Expected 36 distant_trio_centres rows, got {len(dcent)}")
+    dedges = {(r["a"], r["b"], r["ref_panel"], r["markers"]): r for r in read_tsv(OUT / "distant_third_edges.tsv")}
+    require(len(dedges) == 32, f"Expected 32 distant_third_edges rows, got {len(dedges)}")
+    for ref in ("all_outside", "ia_hist_outside"):
+        for mode in ("all", "tv"):
+            require(dedges[("C1646", "C1649", ref, mode)]["best_model"] == "unrelated", f"C1646xC1649 {ref}/{mode}")
+            require(float(dedges[("C1646", "C1647", ref, mode)]["pm_tv_c6_total12"]) >= 280.0, f"C1646xC1647 {ref}/{mode}")
+            require(float(dedges[("C1647", "C1649", ref, mode)]["pm_tv_c6_total12"]) >= 220.0, f"C1647xC1649 {ref}/{mode}")
+            require(dedges[("C1678", "C1679", ref, mode)]["best_model"] == "onlyAB_4", f"C1678xC1679 {ref}/{mode}")
+
     # 6. Lineage matches
     lin = read_tsv(OUT / "lineage_matches.tsv")
     require(len(lin) == 1003, f"Expected 1003 Xinjiang lineage matches, got {len(lin)}")
