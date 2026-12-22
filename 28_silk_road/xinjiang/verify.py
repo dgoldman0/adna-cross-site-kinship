@@ -10,6 +10,9 @@ import sys
 HERE = Path(__file__).resolve().parent
 STUDY = HERE.parent
 ROOT = STUDY.parent
+sys.path.insert(0, str(ROOT / "03_adaptive_kinship"))
+from schedule_replay import check_export
+
 OUT = HERE / "outputs"
 
 PILOT_HASH = "b10a8747538d22e7943730a2867d74466f26f1307fea8842ad7191d83f4190ab"
@@ -77,6 +80,7 @@ def verify_xinjiang(builder=None):
     require(int(summary["ia_hist"]["triggered"]) == 16 and int(summary["ia_hist"]["reproducible_segments"]) == 14, "ia_hist counts")
     require(int(summary["bronze_age"]["triggered"]) == 2 and int(summary["bronze_age"]["reproducible_segments"]) == 1, "bronze_age counts")
 
+    check_export(OUT, read_tsv)
     main_leads = read_tsv(OUT / "main_leads.tsv")
     repro_main = [
         r for r in main_leads
@@ -85,7 +89,7 @@ def verify_xinjiang(builder=None):
     require(len(repro_main) == 15, f"Expected 15 reproducible main pairs, got {len(repro_main)}")
     for r in repro_main:
         require(r["geography"] == "within_site", f"Unexpected cross-site reproducible trigger: {r['a']}x{r['b']}")
-        require(r["priority_votes_fwd"] == r["priority_votes_rev"], f"Fwd/rev mismatch on {r['a']}x{r['b']}")
+        require(r["priority_votes_fwd"] == r["priority_votes_rev"], f"Schedule replay mismatch on {r['a']}x{r['b']}")
 
     # Bronze Age check on C1701 x C3349
     ba_by_ab = {(r["a"], r["b"]): r for r in read_tsv(OUT / "bronze_age_leads.tsv")}
@@ -176,7 +180,7 @@ def verify_xinjiang(builder=None):
     # 6. Lineage matches
     lin = read_tsv(OUT / "lineage_matches.tsv")
     require(len(lin) == 1003, f"Expected 1003 Xinjiang lineage matches, got {len(lin)}")
-    require(sum(r["within_180yr"] == "1" for r in lin) == 310, "Xinjiang lineage <=180yr count")
+    require(sum(r["within_180yr"] == "1" for r in lin) == 304, "Xinjiang lineage <=180yr count")
     require(sum(r["within_180yr"] == "1" and r["match_type"] == "exact" for r in lin) == 4, "Xinjiang exact<=180yr count")
 
     # 7. Portable panel & evidence validation

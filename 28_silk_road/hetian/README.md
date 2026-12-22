@@ -65,4 +65,4 @@ Updated AADR annotation tables place both `C388.AG` (`R-Z2124`) and `C392.AG` (`
 
 ## Registry lineage comparison (`genetic-networks/current`)
 
-Against the 837-person `genetic-networks/current` release ([`outputs/lineage_matches.tsv`](outputs/lineage_matches.tsv)), `531` compatible lineage pairs occurred (`189` within `180` years; `7` exact within `180` years: `C389` `U5b1b`, `C393` `T1a1`, and `C401` `U4a2` matching Late Antique / Early Medieval European and Avar comparators inside the `jewish` study panel; zero medieval Jewish burials matched).
+The [837-person comparison](outputs/lineage_matches.tsv) found 531 compatible lineage pairs. Of the 184 within 180 years of possible birth, five matched the normalized maternal label. These involve C387 (U4b1a4), C389 (U5b1b), C393 (T1a1, two comparisons) and C401 (U4a2). None involve a medieval Jewish burial. C387 and DA143 at Nesvetay-4 enter the comparison only at the extremes of their possible birth dates. Both genetic marker sets favor unrelated in the [seven-panel follow-up](../outputs/cross_panel_lineage_scores.tsv).

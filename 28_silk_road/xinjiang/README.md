@@ -14,17 +14,17 @@ Across all `11,628` pairwise comparisons on the 22-autosome identity audit ([`ou
 
 ## 2. Era-stratified adaptive screen & positive controls
 
-| Fit | People | Scored pairs | Triggered (`z >= 4.43`, `z_tv >= 2`, `ratio <= 0.95`) | Reproducible segments (`>= 11/20` fwd & rev) | Within-site triggers | Cross-site triggers | AADR controls recovered |
+| Fit | People | Scored pairs | Triggered (`z >= 4.43`, `z_tv >= 2`, `ratio <= 0.95`) | Reproducible segments (`>= 11/20`) | Within-site triggers | Cross-site triggers | AADR controls recovered |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | `main` (`all_xinjiang`) | 153 | `11,306` | 19 | **15** | 17 | 2 | **2 / 2** |
 | `ia_hist` (`BP <= 2800`) | 126 | `7,654` | 16 | **14** | 15 | 1 | **1 / 1** (`C390 × C402`) |
 | `bronze_age` (`BP > 2800`) | 27 | `344` | 2 | **1** | 2 | 0 | **1 / 1** (`C1699 × C1703`) |
 
-Both AADR-recorded controls triggered in every fit where they appeared: `C1699 × C1703` (Tuoganbai, recorded `2.0d`, `20/20` forward and reverse votes in both `main` and `bronze_age`) and `C390 × C402` (Hetian, recorded `1.0d`, `genome`-only at `1,736–1,788` shared transversions in both `main` and `ia_hist`). All 15 triggered pairs with reproducible segments yielded **identical priority vote counts in forward and reverse thinning order** (`12/20` to `20/20`, [`outputs/main_leads.tsv`](outputs/main_leads.tsv)).
+Both AADR-recorded controls triggered in every fit where they appeared: `C1699 × C1703` (Tuoganbai, recorded `2.0d`, `20/20` priority votes in both `main` and `bronze_age`) and `C390 × C402` (Hetian, recorded `1.0d`, `genome`-only at `1,736–1,788` shared transversions in both `main` and `ia_hist`). All 15 triggered pairs with reproducible segments yielded **identical priority vote counts after reversing the pair schedule** (`12/20` to `20/20`, [`outputs/main_leads.tsv`](outputs/main_leads.tsv)).
 
 ## 3. Within-site kinship across 10 Xinjiang cemeteries
 
-| Pair | Site (Era) | Sex | Y-DNA (`a / b`) | mtDNA (`a / b`) | Overlap (all / TV) | Ratio (all / TV) | `z` / `z_tv` (`main`) | Votes fwd/rev (`main` / era) | `pedigree_model` `c=10` all / TV (`cM`) | Status / notes |
+| Pair | Site (Era) | Sex | Y-DNA (`a / b`) | mtDNA (`a / b`) | Overlap (all / TV) | Ratio (all / TV) | `z` / `z_tv` (`main`) | Priority votes (`main` / era) | `pedigree_model` `c=10` all / TV (`cM`) | Status / notes |
 |---|---|---|------|------|---:|---:|---:|---|---:|---|
 | `C4278 × C4280` | Wulanbuluke (IA) | F–F | — | `C4+152` / `C4+152` | `446k / 92.6k` | `0.751 / 0.748` | `38.30 / 31.20` | `20/20` / `20/20` | `3,160.0 / 2,378.5` | 1st-degree, in `panel.jsonl` |
 | `C785 × C787` | Tangbalesayi (IA) | M–M | `R-M12149` / `R-M269` | `..` / `C4` | `404k / 83.8k` | `0.763 / 0.752` | `36.20 / 30.00` | `20/20` / `20/20` | `3,141.5 / 2,067.0` | 1st-degree (`R-M12149 < R-M269`), in `panel.jsonl` |
@@ -105,10 +105,10 @@ Comparing all Study 28C ordinary triggers and distant follow-up leads directly a
 
 ## 7. Registry lineage comparison & standalone portable panel
 
-Comparing all `34` members of the `15` triggered Xinjiang clusters against the 837-person `genetic-networks/current` release (`YFull 14` + `PhyloTree RSRS 17.2`, [`outputs/lineage_matches.tsv`](outputs/lineage_matches.tsv)) returned **`1,003` compatible uniparental pairs** (`35` exact, `310` within `180` years of possible birth, **`4` exact within `180` years**):
+Comparing all `34` members of the `15` triggered Xinjiang clusters against the 837-person archived registry release (`YFull 14` + `PhyloTree RSRS 17.2`, [`outputs/lineage_matches.tsv`](outputs/lineage_matches.tsv)) returned **`1,003` compatible uniparental pairs** (`35` exact, `304` within `180` years of possible birth, **`4` exact within `180` years**):
 - `C1197.AG` (Jierzankale, `750–350 BCE`, `mt = A+152+16362`) matching Steppe/Sarmatian comparators `DA136.SG` (Nesvetay-2, `A+152+16362`) and `SGZ002.AG` (Segizsay, basal `A`) bundled in the `jewish` study panel.
 - `C1699.AG` (Tuoganbai, `2400–2100 BCE`, `mt = H2a1`) matching Bronze Age Dinkha Tepe `I4236.AG` (`2000–1000 BCE`, `mt = H2a1`) in `middle_east`.
 - `C3671.AG.SG` (Zhagunluke, `550 BCE–100 CE`, `mt = H2b`) matching Starokirgizovo `I16644.AG` (`94 calBCE–58 calCE`, `mt = H2b`) bundled in the `jewish` study panel.
-- Among Y-DNA matches within `180` years (`94` pairs), `C1220.AG` (Jierzankale, `Y = Q-YP4000`) sits directly ancestral to Iron Age Kurgan Oblast comparator `SHD001.AG` (`500–200 BCE`, `Y = Q-Y125584`); zero matches involve medieval Jewish burials.
+- Among Y-DNA matches within `180` years (`92` pairs), `C1220.AG` (Jierzankale, `Y = Q-YP4000`) sits directly ancestral to Iron Age Kurgan Oblast comparator `SHD001.AG` (`500–200 BCE`, `Y = Q-Y125584`); zero matches involve medieval Jewish burials.
 
 A standalone validated portable panel [`outputs/panel.jsonl`](outputs/panel.jsonl) (`153` people, `13` qualifying within-site reproducible-segment links, digest `3db565058290aca6d2ad44e901836960e8f2d8cc0ce53d3c56fa78df37ba7d66`) and companion [`outputs/evidence.jsonl`](outputs/evidence.jsonl) are exported here without modifying `genetic-networks/current`.

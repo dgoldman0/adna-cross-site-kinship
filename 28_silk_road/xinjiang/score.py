@@ -3,7 +3,7 @@
 Compute-host scorer for Substudy 28C (Full KumarFuScience2022 Xinjiang Cohort, n=153, 38 sites).
 Runs strictly on public AADR v66.p1 files using the full two-repository toolkit:
   1. 22-autosome identity/duplicate audit across all 11,628 pairs.
-  2. 03_adaptive_kinship cross-fitted adaptive screen, regional fit, forward & reverse
+  2. 03_adaptive_kinship cross-fitted adaptive screen, regional fit, schedule replay of
      20-seed marker-priority stability, and window-level ref/alt balance across 3 fits:
        - main (all 153 Xinjiang)
        - ia_hist (Iron Age + Historical, n=127)
@@ -43,6 +43,7 @@ from prepare import stream_aadr
 from adaptive import REASONS, apply_quality, cross_fit
 from panels import digest, load_panel, moments, read, write
 from regional import compiler, regional_fit
+from schedule_replay import check_schedule, reproducible
 from stability import RUN_FIELDS, execute
 import pedigree_model as pm
 from score import decode_calls, load_autosomal_map, pack_npz, window_audit
@@ -174,15 +175,16 @@ def run_fit(fit_name, sub_list, rel_map, held_pairs, pdict, raw_dict, snp_path, 
         if is_trig or is_ctrl or is_xsite_cand:
             selected.append(k)
 
-    batch_fwd = execute(f"xj_{fit_name}_fwd", p, fit, data, selected, PILOT_FILE, workers, reverse=False)
-    batch_rev = execute(f"xj_{fit_name}_rev", p, fit, data, selected, PILOT_FILE, workers, reverse=True)
+    first_batch = execute(f"xj_{fit_name}_fwd", p, fit, data, selected, PILOT_FILE, workers, reverse=False)
+    replay_batch = execute(f"xj_{fit_name}_rev", p, fit, data, selected, PILOT_FILE, workers, reverse=True)
 
     def as_int_or_na(v):
         return "NA" if str(v) in ("NA", "", "-") else int(v)
 
     pair_rows = []
     win_rows = []
-    for k, (rf, _, _, _), (rr, _, _, _) in zip(selected, batch_fwd, batch_rev, strict=True):
+    for k, (rf, _, _, _), (rr, _, _, _) in zip(selected, first_batch, replay_batch, strict=True):
+        check_schedule(rf, rr)
         i, j = int(data["i"][k]), int(data["j"][k])
         ma, mb = p.rows[i]["master_id"], p.rows[j]["master_id"]
         a, b = sorted((ma, mb))
@@ -271,7 +273,7 @@ def run_fit(fit_name, sub_list, rel_map, held_pairs, pdict, raw_dict, snp_path, 
              "geography", "priority_votes_fwd", "priority_votes_rev"],
         )
     n_trig = sum(1 for r in pair_rows if r["trigger"] == 1)
-    n_seg = sum(1 for r in pair_rows if r["trigger"] == 1 and r["joint"] == 1 and isinstance(r["priority_votes_fwd"], int) and r["priority_votes_fwd"] >= 11)
+    n_seg = sum(1 for r in pair_rows if r["trigger"] == 1 and r["joint"] == 1 and reproducible(r))
     n_xsite = sum(1 for r in pair_rows if r["trigger"] == 1 and r["geography"] == "cross_site")
     log(f"  xinjiang/{fit_name}: n={len(p.rows)}, scored={len(data['i'])}, triggered={n_trig} (repro_seg={n_seg}, cross_site={n_xsite})")
     return pair_rows, win_rows
@@ -440,8 +442,7 @@ def export_panel(pdict, main_leads, main_wins, held_pairs, builder):
         if (
             r["trigger"] == 1
             and r["joint"] == 1
-            and isinstance(r["priority_votes_fwd"], int)
-            and r["priority_votes_fwd"] >= 11
+            and reproducible(r)
             and float(w["all_observed"]) < float(w["all_expected"])
             and float(w["tv_observed"]) < float(w["tv_expected"])
             and int(w["both_alleles_excess"]) == 1
@@ -563,7 +564,7 @@ def main():
             if fname == "main":
                 main_leads, main_wins = leads, wins
             trigs = [r for r in leads if r["trigger"] == 1]
-            repro = [r for r in trigs if r["joint"] == 1 and isinstance(r["priority_votes_fwd"], int) and r["priority_votes_fwd"] >= 11]
+            repro = [r for r in trigs if r["joint"] == 1 and reproducible(r)]
             xsite = [r for r in trigs if r["geography"] == "cross_site"]
             ctrls = [r for r in leads if r["recorded"] != "-"]
             summary.append(dict(

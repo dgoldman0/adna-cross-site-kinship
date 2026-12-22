@@ -114,7 +114,7 @@ def verify_dulan(builder=None):
         require(abs(float(r["obs1"]) - float(r["exp1"])) <= 6 * float(r["se1"]) + 1e-6, "Dulan transmission 1")
         require(abs(float(r["obs2"]) - float(r["exp2"])) <= 6 * float(r["se2"]) + 1e-6, "Dulan transmission 2")
 
-    # Deep follow-up checks (LOCO, 3-ref sensitivity, 6-class substitutions, fwd/rev orientation)
+    # Deep follow-up checks (LOCO, 3-ref sensitivity, 6-class substitutions, Dulan schedule replay and Hetian marker directions)
     d_loco = read_tsv(sout / "followup_loco.tsv")
     require(len(d_loco) == 46, "Dulan LOCO row count")
     for r in d_loco:
@@ -140,8 +140,8 @@ def verify_dulan(builder=None):
     d_ori = {(r["fit"], r["direction"]): r for r in read_tsv(sout / "followup_orientation.tsv")}
     require(len(d_ori) == 4, "Dulan orientation row count")
     for fn in ("main", "nepal"):
-        require(d_ori[(fn, "forward")]["priority_votes"] == d_ori[(fn, "reverse")]["priority_votes"], f"Dulan {fn} fwd==rev votes")
-        require(d_ori[(fn, "forward")]["priority_window"] == d_ori[(fn, "reverse")]["priority_window"], f"Dulan {fn} fwd==rev window")
+        require(d_ori[(fn, "forward")]["priority_votes"] == d_ori[(fn, "reverse")]["priority_votes"], f"Dulan {fn} schedule replay votes")
+        require(d_ori[(fn, "forward")]["priority_window"] == d_ori[(fn, "reverse")]["priority_window"], f"Dulan {fn} schedule replay window")
 
     # Portable panel validation
     panel_lines = [json.loads(line) for line in (sout / "panel.jsonl").read_text(encoding="utf-8").splitlines() if line.strip()]
@@ -263,13 +263,40 @@ def verify_hetian():
     require(not (sout / "panel.jsonl").exists(), "Hetian should not emit automatic panel.jsonl")
 
 
+def verify_cross_panel():
+    targets = read_tsv(OUT / "cross_panel_targets.tsv")
+    scores = read_tsv(OUT / "cross_panel_lineage_scores.tsv")
+    keys = ["id_a", "id_b", "net_a", "net_b", "system", "match_type", "shared"]
+    wanted = {tuple(r[k] for k in keys) + (r["birth_gap"],) for r in targets}
+    observed = {tuple(r[k] for k in keys) + (r["birth_gap_yr"],) for r in scores}
+    require(len(wanted) == len(targets) == len(scores) == 107 and wanted == observed,
+            "Changed cross-panel roster or incomplete scoring")
+    require(sum(r["match_type"] == "exact" for r in targets) == 25, "Exact match count")
+    require(all(int(r["birth_gap"]) <= 180 for r in targets), "Outside chronology window")
+    need = {r[k] for r in targets for k in ("id_a", "id_b")}
+    refs = read_tsv(OUT / "cross_panel_references.tsv")
+    people = read_tsv(HERE / "xinjiang/outputs/people.tsv")
+    expected = [r["genetic_id"] for r in sorted(people, key=lambda r: -int(r["markers"]))
+                if r["genetic_id"] not in need][:60]
+    require([r["genetic_id"] for r in refs] == expected and
+            {r["target_sha256"] for r in refs} == {digest(OUT / "cross_panel_targets.tsv")},
+            "Different reference set or target checksum")
+    for pair in [{"DA143.SG", "C387.AG"}, {"C1650.AG.SG", "I10944.AG"}]:
+        hit, = [r for r in scores if {r["id_a"], r["id_b"]} == pair]
+        require(hit["gk_all_best"] == hit["gk_tv_best"] == "unrelated", "Pair fit changed")
+
+
 def verify_summary_and_lineages():
+    verify_cross_panel()
+    dates = read_tsv(OUT / "registry_dates.tsv")
+    require(len(dates) == 837 and sum(r["source"] == "hold" for r in dates) == 2,
+            "Changed calendar provenance")
     summary = read_tsv(OUT / "summary.tsv")
     require(len(summary) == 5, "Expected 5 fit rows in summary.tsv")
     d_lin = read_tsv(HERE / "dulan/outputs/lineage_matches.tsv")
     h_lin = read_tsv(HERE / "hetian/outputs/lineage_matches.tsv")
-    require(len(d_lin) == 50 and sum(r["within_180yr"] == "1" for r in d_lin) == 34, "Dulan lineage counts")
-    require(len(h_lin) == 531 and sum(r["within_180yr"] == "1" for r in h_lin) == 189, "Hetian lineage counts")
+    require(len(d_lin) == 50 and sum(r["within_180yr"] == "1" for r in d_lin) == 33, "Dulan lineage counts")
+    require(len(h_lin) == 531 and sum(r["within_180yr"] == "1" for r in h_lin) == 184, "Hetian lineage counts")
 
 
 def main():

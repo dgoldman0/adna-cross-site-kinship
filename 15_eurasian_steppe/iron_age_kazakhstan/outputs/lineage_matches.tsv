@@ -146,7 +146,6 @@ KZ_C05	Taldy-2	TAL003	TAL003.AG	700-500 BCE	mt	U5a1f1	C1358.AG	xinjiang	Jirentai
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	I19991.AG.TW	jewish	Monte Bernorio (Castilla y León, Palencia, Villarén de Valdivia)	200-1 BCE	R-Y31393	ancestor_of_net	A1	0	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	I20989.AG	jewish	Danebury (England, Hampshire, Nether Wallop)	354-59 calBCE (2157±26 BP, OxA-25955)	R-L151	ancestor_of_net	A1	0	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	I21182.AG	jewish	Yarnton (England, Oxfordshire)	400-200 BCE	R-L21	ancestor_of_net	A1	0	1
--	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	I21964.AG	jewish	Tharros (Sardinia, Oristano, Cabras)	174-49 calBCE (2105±20 BP, PSUAMS-9207)	R-L151	ancestor_of_net	A1	0	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	I22119.AG	jewish	Tharros (Sardinia, Oristano, Cabras)	361-177 calBCE (2200±20 BP, PSUAMS-8838)	J-ZS6056	ancestor_of_net	A1	0	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	I22122.AG	jewish	Tharros (Sardinia, Oristano, Cabras)	541-402 calBCE (2400±20 BP, PSUAMS-9238)	E-Y2498	ancestor_of_net	A1	0	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	I24208.AG	jewish	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	538-399 calBCE (2390±20 BP, PSUAMS-11777)	G-FTA56155	ancestor_of_net	A1	0	1
@@ -163,14 +162,13 @@ KZ_C05	Taldy-2	TAL003	TAL003.AG	700-500 BCE	mt	U5a1f1	C1358.AG	xinjiang	Jirentai
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	I5696.SG	jewish	Obrežje (jesenice na Dolenjskem)	401-208 calBCE (2281±29 BP, SUERC-69438)	R-Z49	ancestor_of_net	A1	0	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	I7218.AG	jewish	Himera (Sicily, Palermo, Termini Imerese)	480 BCE	T-S27463	ancestor_of_net	A1	0	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	R10338.SG	jewish	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	759 BCE - 3 CE	R-L151	ancestor_of_net	A1	0	1
--	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	R10341.SG	jewish	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	162-51 calBCE (2095±15 BP, UCIAMS-237606)	J-Z1884	ancestor_of_net	A1	0	1
+-	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	R11653.SG	jewish	Beniamin (Shirak Province, Akhuryan Municipality)	450 BCE - 550 CE	L-Y261585	ancestor_of_net	A1	0	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	R437.SG	jewish	Palestrina Selciata (Lazio, Rome)	400-200 BCE	R-L2	ancestor_of_net	A1	0	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	SHD001.AG	jewish	Shadrinsk (Kurgan Oblast, Dalmatovsky District)	500-200 BCE	Q-Y125584	ancestor_of_net	A1	0	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	SMV001.AG	jewish	Shmakovo (Kurgan Oblast, Ketovsky District, Shmakovo Village)	401-231 calBCE (2288±22 BP)	N-CTS1678	ancestor_of_net	A1	0	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	SMV002.AG	jewish	Shmakovo (Kurgan Oblast, Ketovsky District, Shmakovo Village)	400-200 BCE	R-Y52	ancestor_of_net	A1	0	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	R-L151	ancestor_of_net	A1	0	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	TAQ018.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	R-L2	ancestor_of_net	A1	0	1
--	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	UN129.TW	jewish	Urville-Nacqueville (Normandie Region, Manche Department, Cherbourg-en-Cotentin Arrondissement)	150-50 BCE	R-L151	ancestor_of_net	A1	0	1
 -	Aigirly	AIG002	AIG002.AG	500-300 BCE	Y	R-YP4926	C1362.AG	xinjiang	Jirentaigoukou (Xinjiang, Yili Region, Nileke County)	450-200 BCE	R-Z94	descendant_of_net	R-Z94	0	1
 -	Aigirly	AIG002	AIG002.AG	500-300 BCE	Y	R-YP4926	C1368.AG	xinjiang	Jirentaigoukou (Xinjiang, Yili Region, Nileke County)	450-200 BCE	R-M459	descendant_of_net	R-M459	0	1
 -	Aigirly	AIG002	AIG002.AG	500-300 BCE	Y	R-YP4926	C1647.AG.SG	xinjiang	Wutulan (Xinjiang, Yili Region, Nileke County)	450-50 BCE	R-M417	descendant_of_net	R-M417	0	1
@@ -189,13 +187,13 @@ KZ_C05	Taldy-2	TAL003	TAL003.AG	700-500 BCE	mt	U5a1f1	C1358.AG	xinjiang	Jirentai
 -	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	C3654.AG	xinjiang	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	550 BCE - 100 CE	R-Y482	descendant_of_net	R-Y482	0	1
 -	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	C814.AG	xinjiang	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	550 BCE - 100 CE	R	descendant_of_net	R	0	1
 -	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	I12927.AG	jewish	Cleevelands (England, Gloucestershire, Tewkesbury, Bishop's Cleeve)	50-200 CE	R-S1088	ancestor_of_net	R-M269	0	1
--	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	I15552.AG	jewish	Timacum-Minus-Slog (Zaječar District, Knjaževac Municipality, Ravna)	350-450 CE	R-CTS1450	ancestor_of_net	R-M269	0	1
 -	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	I19991.AG.TW	jewish	Monte Bernorio (Castilla y León, Palencia, Villarén de Valdivia)	200-1 BCE	R-Y31393	ancestor_of_net	R-M269	0	1
--	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	I21964.AG	jewish	Tharros (Sardinia, Oristano, Cabras)	174-49 calBCE (2105±20 BP, PSUAMS-9207)	R-L151	ancestor_of_net	R-M269	0	1
+-	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	R10338.SG	jewish	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	759 BCE - 3 CE	R-L151	ancestor_of_net	R-M269	0	1
 -	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	R10501.SG	jewish	Miroiço (Lisbon, Cascais)	250-450 CE	R-CTS416	ancestor_of_net	R-M269	0	1
 -	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	R6701.SG	jewish	Sviloš-Kruševlje (West Bačka District, Sombor Municipality, Kruševlje)	236-331 calCE (1780±15 BP, UCIAMS-237801)	R-S26226	ancestor_of_net	R-M269	0	1
 -	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	TAQ002.AG	jewish	Tarquinia (Lazio, Viterbo)	99 calBCE - 72 calCE (2023±28 BP, MAMS-40624)	R-L2	ancestor_of_net	R-M269	0	1
--	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	UN129.TW	jewish	Urville-Nacqueville (Normandie Region, Manche Department, Cherbourg-en-Cotentin Arrondissement)	150-50 BCE	R-L151	ancestor_of_net	R-M269	0	1
+-	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	R-L151	ancestor_of_net	R-M269	0	1
+-	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	TAQ018.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	R-L2	ancestor_of_net	R-M269	0	1
 -	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	WBK05.SG	jewish	Winterbourne Kingston (England, Dorset)	26-205 calCE (1927±26 BP, UBA-45875)	R-Z2534	ancestor_of_net	R-M269	0	1
 -	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	WBK105.SG	jewish	Winterbourne Kingston (England, Dorset)	167 calBCE - 8 calCE (2069±28 BP, CIRAM-7947)	R-L151	ancestor_of_net	R-M269	0	1
 -	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	WBK20.SG	jewish	Winterbourne Kingston (England, Dorset)	26-207 calCE (1924±27 BP, UBA-45890)	R-S1051	ancestor_of_net	R-M269	0	1
@@ -287,7 +285,6 @@ KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	Y	R-M417	
 KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	Y	R-M417	C814.AG	xinjiang	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	550 BCE - 100 CE	R	descendant_of_net	R	0	1
 KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	Y	R-M417	DA134.SG	jewish	Chebotarev-5 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	R-Y2631	ancestor_of_net	R-M417	0	1
 KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	Y	R-M417	I10947.AG	jewish	Himera (Sicily, Palermo, Termini Imerese)	480 BCE	R-Y46008	ancestor_of_net	R-M417	0	1
-KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	Y	R-M417	I15520.AG	jewish	Viminacium-Vise-Grobalja (Braničevo District, Požarevac Municipality, Kostolac)	207-326 calCE (1810±20 BP, PSUAMS-9559)	R-BY29826	ancestor_of_net	R-M417	0	1
 KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	Y	R-M417	R1548.SG	jewish	Monterotondo (Lazio, Rome)	27 BCE - 300 CE	R-F1019	ancestor_of_net	R-M417	0	1
 KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	Y	R-M417	R9673.SG	jewish	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)	79-213 calCE (1900±20 BP, UCIAMS-237806)	R-Y88926	ancestor_of_net	R-M417	0	1
 KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	Y	R-M417	SMV002.AG	jewish	Shmakovo (Kurgan Oblast, Ketovsky District, Shmakovo Village)	400-200 BCE	R-Y52	ancestor_of_net	R-M417	0	1
@@ -361,7 +358,6 @@ KZ_C05	Taldy-2	DA13	DA13.SG	767-422 calBCE (2471±31 BP, UBA-31138)	Y	R-YP1548	I
 -	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	C851.AG	xinjiang	Wuzan (Xinjiang, Yili Region, Nileke County)	750-350 BCE	R-M417	ancestor_of_net	R1	0	1
 -	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	DA134.SG	jewish	Chebotarev-5 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	R-Y2631	ancestor_of_net	R1	0	1
 -	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	DA136.SG	jewish	Nesvetay-2 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	R-M417	ancestor_of_net	R1	0	1
--	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	I10947.AG	jewish	Himera (Sicily, Palermo, Termini Imerese)	480 BCE	R-Y46008	ancestor_of_net	R1	0	1
 -	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	I11991.AG	jewish	Worlebury (England, North Somerset)	349-50 calBCE (2133±30 BP, SUERC-94962)	R-L21	ancestor_of_net	R1	0	1
 -	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	I12778.AG	jewish	Carsington Pasture Cave (England, Derbyshire, Brassington)	381-203 calBCE (2230±20 BP, PSUAMS-8289)	R-L21	ancestor_of_net	R1	0	1
 -	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	I12793.AG	jewish	Tregunnel (England, Cornwall, Newquay)	400-100 BCE	R-L21	ancestor_of_net	R1	0	1
@@ -420,6 +416,8 @@ KZ_C05	Taldy-2	DA13	DA13.SG	767-422 calBCE (2471±31 BP, UBA-31138)	Y	R-YP1548	I
 -	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	C791.AG	xinjiang	Dongmaili (Xinjiang, Yili Region, Nileke County)	750-350 BCE	R-M198	descendant_of_net	R-M198	0	1
 -	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	C814.AG	xinjiang	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	550 BCE - 100 CE	R	descendant_of_net	R	0	1
 -	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	C851.AG	xinjiang	Wuzan (Xinjiang, Yili Region, Nileke County)	750-350 BCE	R-M417	descendant_of_net	R-M417	0	1
+-	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	DA134.SG	jewish	Chebotarev-5 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	R-Y2631	ancestor_of_net	R-Z2124	0	1
+-	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	DA136.SG	jewish	Nesvetay-2 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	R-M417	descendant_of_net	R-M417	0	1
 -	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	I10947.AG	jewish	Himera (Sicily, Palermo, Termini Imerese)	480 BCE	R-Y46008	ancestor_of_net	R-Z2124	0	1
 -	Shiderty	DA20	DA20.SG	366-176 calBCE (2203±27 BP, UBA-31145)	Y	Q-F23939	C3331.AG	xinjiang	G218 (Xinjiang, Yili Region, Nileke County)	400 BCE - 50 CE	Q-L56	descendant_of_net	Q-L56	0	1
 -	Shiderty	DA20	DA20.SG	366-176 calBCE (2203±27 BP, UBA-31145)	Y	Q-F23939	C4283.AG.SG	xinjiang	Wutulan (Xinjiang, Yili Region, Nileke County)	400-100 BCE	Q	descendant_of_net	Q	0	1
@@ -430,6 +428,7 @@ KZ_C05	Taldy-2	DA13	DA13.SG	767-422 calBCE (2471±31 BP, UBA-31138)	Y	R-YP1548	I
 -	Kargaly-1	DA221	DA221.SG	752-419 calBCE (2457±18 BP) [R_Combine: (2526±40 BP, UBA-33605), (2440±20 BP, PSUAMS-3733)]	Y	Q-YP1695	C4283.AG.SG	xinjiang	Wutulan (Xinjiang, Yili Region, Nileke County)	400-100 BCE	Q	descendant_of_net	Q	0	1
 -	Kaynar-Bulak-2	DA229	DA229.SG	129-235 calCE (1855±20 BP, PSUAMS-9247)	Y	R-Y80262	C3654.AG	xinjiang	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	550 BCE - 100 CE	R-Y482	descendant_of_net	R-Y482	0	1
 -	Kaynar-Bulak-2	DA229	DA229.SG	129-235 calCE (1855±20 BP, PSUAMS-9247)	Y	R-Y80262	C814.AG	xinjiang	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	550 BCE - 100 CE	R	descendant_of_net	R	0	1
+-	Kaynar-Bulak-2	DA229	DA229.SG	129-235 calCE (1855±20 BP, PSUAMS-9247)	Y	R-Y80262	DA136.SG	jewish	Nesvetay-2 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	R-M417	descendant_of_net	R-M417	0	1
 KZ_C06	Eleke-Sazy-2	ESZ001	ESZ001.AG	789-546 calBCE (2525?25 BP)	Y	R-YP1548	C1362.AG	xinjiang	Jirentaigoukou (Xinjiang, Yili Region, Nileke County)	450-200 BCE	R-Z94	descendant_of_net	R-Z94	0	1
 KZ_C06	Eleke-Sazy-2	ESZ001	ESZ001.AG	789-546 calBCE (2525?25 BP)	Y	R-YP1548	C1368.AG	xinjiang	Jirentaigoukou (Xinjiang, Yili Region, Nileke County)	450-200 BCE	R-M459	descendant_of_net	R-M459	0	1
 KZ_C06	Eleke-Sazy-2	ESZ001	ESZ001.AG	789-546 calBCE (2525?25 BP)	Y	R-YP1548	C1647.AG.SG	xinjiang	Wutulan (Xinjiang, Yili Region, Nileke County)	450-50 BCE	R-M417	descendant_of_net	R-M417	0	1
@@ -630,11 +629,11 @@ KZ_C05	Taldy-2	MJ-51	MJ-51.SG	800-450 BCE	Y	R-M417	SMV002.AG	jewish	Shmakovo (Ku
 -	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	I7218.AG	jewish	Himera (Sicily, Palermo, Termini Imerese)	480 BCE	T-S27463	ancestor_of_net	F	0	1
 -	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	R10338.SG	jewish	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	759 BCE - 3 CE	R-L151	ancestor_of_net	F	0	1
 -	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	R10341.SG	jewish	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	162-51 calBCE (2095±15 BP, UCIAMS-237606)	J-Z1884	ancestor_of_net	F	0	1
+-	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	R11653.SG	jewish	Beniamin (Shirak Province, Akhuryan Municipality)	450 BCE - 550 CE	L-Y261585	ancestor_of_net	F	0	1
 -	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	R437.SG	jewish	Palestrina Selciata (Lazio, Rome)	400-200 BCE	R-L2	ancestor_of_net	F	0	1
 -	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	SHD001.AG	jewish	Shadrinsk (Kurgan Oblast, Dalmatovsky District)	500-200 BCE	Q-Y125584	ancestor_of_net	F	0	1
 -	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	SMV001.AG	jewish	Shmakovo (Kurgan Oblast, Ketovsky District, Shmakovo Village)	401-231 calBCE (2288±22 BP)	N-CTS1678	ancestor_of_net	F	0	1
 -	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	SMV002.AG	jewish	Shmakovo (Kurgan Oblast, Ketovsky District, Shmakovo Village)	400-200 BCE	R-Y52	ancestor_of_net	F	0	1
--	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	TAQ002.AG	jewish	Tarquinia (Lazio, Viterbo)	99 calBCE - 72 calCE (2023±28 BP, MAMS-40624)	R-L2	ancestor_of_net	F	0	1
 -	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	R-L151	ancestor_of_net	F	0	1
 -	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	TAQ018.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	R-L2	ancestor_of_net	F	0	1
 -	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	UN129.TW	jewish	Urville-Nacqueville (Normandie Region, Manche Department, Cherbourg-en-Cotentin Arrondissement)	150-50 BCE	R-L151	ancestor_of_net	F	0	1
@@ -706,6 +705,7 @@ KZ_C01	Akbeit-1	AKB001	AKB001.AG	826-547 calBCE (2583±44 BP)	mt	H6a1a	I4269.AG	
 -	Berel	BRE010	BRE010.AG	400 BCE - 100 CE	mt	J1b1a1e	C392.AG	xinjiang	Hetian (Xinjiang, Hetian Region, Luopu County)	200-400 CE	J1b1a1	descendant_of_net	J1b1a1	0	1
 -	Berel	BRE010	BRE010.AG	400 BCE - 100 CE	mt	J1b1a1e	C4276.AG.SG	xinjiang	Qiafuqihaishuiku (Xinjiang, Yili Region, Tekesi County)	542-397 calBCE	J1b1a1	descendant_of_net	J1b1a1	0	1
 -	Berel	BRE010	BRE010.AG	400 BCE - 100 CE	mt	J1b1a1e	I27019.AG	jewish	Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)	400-100 BCE	J1b1a1	descendant_of_net	J1b1a1	0	1
+-	Berel	BRE012	BRE012.AG	50 BCE - 150 CE	mt	A8a1	DA136.SG	jewish	Nesvetay-2 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	A+152+16362	descendant_of_net	A	0	1
 -	Borovoye-Hillfort	BRV001	BRV001.AG	200 BCE - 100 CE	mt	N1a1a1a1a	C3674.AG	xinjiang	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	550 BCE - 100 CE	N1a1a1a1	descendant_of_net	N1a1a1a1	0	1
 KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	mt	T1a1	C1655.AG.SG	xinjiang	Junmachanyilian (Xinjiang, Yili Region, Tekesi County)	452-382 calBCE	T1a1b1	ancestor_of_net	T1a1	0	1
 KZ_C03	Bisoba	BSB003	BSB003.AG	500-200 BCE	mt	T1a1	C1655.AG.SG	xinjiang	Junmachanyilian (Xinjiang, Yili Region, Tekesi County)	452-382 calBCE	T1a1b1	ancestor_of_net	T1a1	0	1
@@ -730,6 +730,7 @@ KZ_C05	Taldy-2	DA13	DA13.SG	767-422 calBCE (2471±31 BP, UBA-31138)	mt	A+152+163
 -	Karashoky-1	DA14	DA14.AG	767-419 calBCE (2468±39 BP, UBA-31139)	mt	H101	I14066.AG	lake_sevan	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	1050-800 BCE	H	descendant_of_net	H	0	1
 -	Karashoky-1	DA14	DA14.AG	767-419 calBCE (2468±39 BP, UBA-31139)	mt	H101	I24555.AG	jewish	Birgi (Sicily, Trapani, Marsala)	386-207 calBCE (2244±18 BP) [R_Combine: (2255±20 BP, PSUAMS-9227), (2202±39 BP, RTD-11184)]	H	descendant_of_net	H	0	1
 -	Karashoky-1	DA14	DA14.AG	767-419 calBCE (2468±39 BP, UBA-31139)	mt	H101	I4269.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	823-787 calBCE (2635±20 BP, PSUAMS-3001)	H+195	descendant_of_net	H	0	1
+-	Karashoky-1	DA14	DA14.AG	767-419 calBCE (2468±39 BP, UBA-31139)	mt	H101	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	H	descendant_of_net	H	0	1
 -	Karashoky-6	DA15	DA15.AG	769-418 calBCE (2470±43 BP, UBA-31140)	mt	C4	C1220.AG	xinjiang	Jierzankale (Jirzankal) (Xinjiang, Kashi (Kashgar) Region, Tashikuergan (Taxkorgan) County)	750-350 BCE	C4a2c1	ancestor_of_net	C4	0	1
 -	Karashoky-6	DA15	DA15.AG	769-418 calBCE (2470±43 BP, UBA-31140)	mt	C4	C1227.AG	xinjiang	Jierzankale (Jirzankal) (Xinjiang, Kashi (Kashgar) Region, Tashikuergan (Taxkorgan) County)	750-350 BCE	C4a2c1	ancestor_of_net	C4	0	1
 -	Karashoky-6	DA15	DA15.AG	769-418 calBCE (2470±43 BP, UBA-31140)	mt	C4	C3337.AG	xinjiang	G218 (Xinjiang, Yili Region, Nileke County)	400 BCE - 50 CE	C4a2c	ancestor_of_net	C4	0	1
@@ -759,6 +760,7 @@ KZ_C05	Taldy-2	DA13	DA13.SG	767-422 calBCE (2471±31 BP, UBA-31138)	mt	A+152+163
 -	Tengiz	DA202	DA202.AG	769-236 calBCE (2384±71 BP, UBA-33608)	mt	U5a1	C1649.AG.SG	xinjiang	Wutulan (Xinjiang, Yili Region, Nileke County)	450-50 BCE	U5a1b	ancestor_of_net	U5a1	0	1
 -	Tengiz	DA202	DA202.AG	769-236 calBCE (2384±71 BP, UBA-33608)	mt	U5a1	C4140.AG.SG	xinjiang	Abusanteer (Xinjiang, Yili Region, Chabuchaer (Qapqal) County)	50-250 BCE	U5a1d2	ancestor_of_net	U5a1	0	1
 -	Tengiz	DA202	DA202.AG	769-236 calBCE (2384±71 BP, UBA-33608)	mt	U5a1	I13685.AG	jewish	Dibbles Farm (England, Somerset, Christon)	400-208 calBCE (2276±30 BP, SUERC-94980)	U5a1b1e	ancestor_of_net	U5a1	0	1
+-	Kaynar-Bulak-2	DA229	DA229.SG	129-235 calCE (1855±20 BP, PSUAMS-9247)	mt	A8a1	DA136.SG	jewish	Nesvetay-2 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	A+152+16362	descendant_of_net	A	0	1
 KZ_C06	Eleke-Sazy-2	ESZ001	ESZ001.AG	789-546 calBCE (2525?25 BP)	mt	J1b1a1e	C4276.AG.SG	xinjiang	Qiafuqihaishuiku (Xinjiang, Yili Region, Tekesi County)	542-397 calBCE	J1b1a1	descendant_of_net	J1b1a1	0	1
 -	Eleke-Sazy-2	ESZ002	ESZ002.AG	770-483 calBCE (2479±25 BP)	mt	A	C1634.AG	xinjiang	Wutulan (Xinjiang, Yili Region, Nileke County)	403-233 calBCE	A26	ancestor_of_net	A	0	1
 -	Eleke-Sazy-2	ESZ002	ESZ002.AG	770-483 calBCE (2479±25 BP)	mt	A	C1647.AG.SG	xinjiang	Wutulan (Xinjiang, Yili Region, Nileke County)	450-50 BCE	A14	ancestor_of_net	A	0	1
@@ -783,6 +785,7 @@ KZ_C06	Eleke-Sazy-2	ESZ003	ESZ003.AG	700-600 BCE	mt	J1b1a1e	C4276.AG.SG	xinjiang
 -	Karakemer	KKM001	KKM001.AG	700-500 BCE	mt	H15b1	C1368.AG	xinjiang	Jirentaigoukou (Xinjiang, Yili Region, Nileke County)	450-200 BCE	H15b	descendant_of_net	H15b	0	1
 -	Karakemer	KKM001	KKM001.AG	700-500 BCE	mt	H15b1	I14066.AG	lake_sevan	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	1050-800 BCE	H	descendant_of_net	H	0	1
 -	Karakemer	KKM001	KKM001.AG	700-500 BCE	mt	H15b1	I4269.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	823-787 calBCE (2635±20 BP, PSUAMS-3001)	H+195	descendant_of_net	H	0	1
+-	Karakemer	KKM001	KKM001.AG	700-500 BCE	mt	H15b1	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	H	descendant_of_net	H	0	1
 -	Krasnoselsky	KSK002	KSK002.AG	500-200 BCE	mt	U5a2a1e	C3365.AG.SG	xinjiang	Sahaxibei (Xinjiang, Yili Region, Xinyuan County)	800-400 BCE	U5a2a1	descendant_of_net	U5a2a1	0	1
 -	Krasnoselsky	KSK002	KSK002.AG	500-200 BCE	mt	U5a2a1e	C799.AG.SG	xinjiang	Wuzan (Xinjiang, Yili Region, Nileke County)	540-386 calBCE	U5a2+16294	descendant_of_net	U5a2	0	1
 KZ_C08	Kyzyl	KZL001	KZL001.AG	800-450 BCE	mt	I1a1	DA134.SG	jewish	Chebotarev-5 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	I1	descendant_of_net	I1	0	1
@@ -816,186 +819,183 @@ KZ_C09	Segizsay	SGZ002	SGZ002.AG	500-300 BCE	mt	A	I10947.AG	jewish	Himera (Sicil
 -	"Kurgan ""37-warriors"""	WAR001	WAR001.AG	755-412 calBCE (2451±32 BP)	mt	H2b	I14066.AG	lake_sevan	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	1050-800 BCE	H	descendant_of_net	H	0	1
 -	"Kurgan ""37-warriors"""	WAR001	WAR001.AG	755-412 calBCE (2451±32 BP)	mt	H2b	I24555.AG	jewish	Birgi (Sicily, Trapani, Marsala)	386-207 calBCE (2244±18 BP) [R_Combine: (2255±20 BP, PSUAMS-9227), (2202±39 BP, RTD-11184)]	H	descendant_of_net	H	0	1
 -	"Kurgan ""37-warriors"""	WAR001	WAR001.AG	755-412 calBCE (2451±32 BP)	mt	H2b	I4269.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	823-787 calBCE (2635±20 BP, PSUAMS-3001)	H+195	descendant_of_net	H	0	1
+-	"Kurgan ""37-warriors"""	WAR001	WAR001.AG	755-412 calBCE (2451±32 BP)	mt	H2b	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	H	descendant_of_net	H	0	1
 -	Zevakinskiy-stone-fence	Ze6b	Ze6b.SG	900-600 BCE	mt	C4 (C4a1/C4b8/C4+152+16093)	C1220.AG	xinjiang	Jierzankale (Jirzankal) (Xinjiang, Kashi (Kashgar) Region, Tashikuergan (Taxkorgan) County)	750-350 BCE	C4a2c1	ancestor_of_net	C4	0	1
 -	Zevakinskiy-stone-fence	Ze6b	Ze6b.SG	900-600 BCE	mt	C4 (C4a1/C4b8/C4+152+16093)	C1227.AG	xinjiang	Jierzankale (Jirzankal) (Xinjiang, Kashi (Kashgar) Region, Tashikuergan (Taxkorgan) County)	750-350 BCE	C4a2c1	ancestor_of_net	C4	0	1
 -	Zevakinskiy-stone-fence	Ze6b	Ze6b.SG	900-600 BCE	mt	C4 (C4a1/C4b8/C4+152+16093)	C851.AG	xinjiang	Wuzan (Xinjiang, Yili Region, Nileke County)	750-350 BCE	C4a1a+195	ancestor_of_net	C4	0	1
+-	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	TAQ002.AG	jewish	Tarquinia (Lazio, Viterbo)	99 calBCE - 72 calCE (2023±28 BP, MAMS-40624)	R-L2	ancestor_of_net	F	1	1
 -	Zevakinskiy-stone-fence	I3772	I3772.AG	1046-900 calBCE (2810±25 BP, PSUAMS-2080)	mt	W3a1	I15729.AG	lake_sevan	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	1250-1150 BCE	W3a1	exact	W3a1	4	1
--	"Kurgan ""37-warriors"""	WAR001	WAR001.AG	755-412 calBCE (2451±32 BP)	mt	H2b	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	H	descendant_of_net	H	11	1
--	Karakemer	KKM001	KKM001.AG	700-500 BCE	mt	H15b1	I24555.AG	jewish	Birgi (Sicily, Trapani, Marsala)	386-207 calBCE (2244±18 BP) [R_Combine: (2255±20 BP, PSUAMS-9227), (2202±39 BP, RTD-11184)]	H	descendant_of_net	H	12	1
-KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	Y	R-KMS133	I15049.AG	jewish	Radovesice-2 (Ústecký Region, Litoměřice District)	400-250 BCE	R-M417	descendant_of_net	R-M417	16	1
-KZ_C01	Nurken-2	NUR002	NUR002.AG	778-541 calBCE (2504±27 BP)	Y	R-YP1548	I15049.AG	jewish	Radovesice-2 (Ústecký Region, Litoměřice District)	400-250 BCE	R-M417	descendant_of_net	R-M417	16	1
--	Karashoky-1	DA14	DA14.AG	767-419 calBCE (2468±39 BP, UBA-31139)	mt	H101	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	H	descendant_of_net	H	18	1
--	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	WBK105.SG	jewish	Winterbourne Kingston (England, Dorset)	167 calBCE - 8 calCE (2069±28 BP, CIRAM-7947)	R-L151	ancestor_of_net	A1	21	1
+-	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	I10947.AG	jewish	Himera (Sicily, Palermo, Termini Imerese)	480 BCE	R-Y46008	ancestor_of_net	R1	7	1
+-	Karakemer	KKM001	KKM001.AG	700-500 BCE	mt	H15b1	I24555.AG	jewish	Birgi (Sicily, Trapani, Marsala)	386-207 calBCE (2244±18 BP) [R_Combine: (2255±20 BP, PSUAMS-9227), (2202±39 BP, RTD-11184)]	H	descendant_of_net	H	14	1
 -	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	C3652.AG.SG	xinjiang	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	50 BCE - 100 CE	R-Y81807	ancestor_of_net	R1	21	1
-KZ_C06	Eleke-Sazy-2	ESZ001	ESZ001.AG	789-546 calBCE (2525?25 BP)	Y	R-YP1548	I15049.AG	jewish	Radovesice-2 (Ústecký Region, Litoměřice District)	400-250 BCE	R-M417	descendant_of_net	R-M417	21	1
-KZ_C01	Akbeit-1	AKB001	AKB001.AG	826-547 calBCE (2583±44 BP)	Y	R-YP1548	I15049.AG	jewish	Radovesice-2 (Ústecký Region, Litoměřice District)	400-250 BCE	R-M417	descendant_of_net	R-M417	22	1
 -	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	C1362.AG	xinjiang	Jirentaigoukou (Xinjiang, Yili Region, Nileke County)	450-200 BCE	R-Z94	descendant_of_net	R-Z94	22	1
 -	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	C1368.AG	xinjiang	Jirentaigoukou (Xinjiang, Yili Region, Nileke County)	450-200 BCE	R-M459	descendant_of_net	R-M459	22	1
 -	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	C1647.AG.SG	xinjiang	Wutulan (Xinjiang, Yili Region, Nileke County)	450-50 BCE	R-M417	descendant_of_net	R-M417	22	1
--	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	DA134.SG	jewish	Chebotarev-5 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	R-Y2631	ancestor_of_net	R-Z2124	22	1
--	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	DA136.SG	jewish	Nesvetay-2 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	R-M417	descendant_of_net	R-M417	22	1
 -	Bektauata	BKT001	BKT001.AG	776-486 calBCE (2493±32 BP)	Y	R-YP1548	C1673.AG	xinjiang	Kuokesuxi (Xinjiang, Yili Region, Tekesi County)	361-197 calBCE	R1a	descendant_of_net	R1a	25	1
 -	Bektauata	BKT001	BKT001.AG	776-486 calBCE (2493±32 BP)	Y	R-YP1548	C3333.AG	xinjiang	G218 (Xinjiang, Yili Region, Nileke County)	361-174 calBCE	R-Z93	descendant_of_net	R-Z93	25	1
+-	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	I21964.AG	jewish	Tharros (Sardinia, Oristano, Cabras)	174-49 calBCE (2105±20 BP, PSUAMS-9207)	R-L151	ancestor_of_net	A1	26	1
 KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	mt	I1b	ASH033.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1745-1626 calBCE (3403±19 BP, MAMS-30691)	N	descendant_of_net	N	27	1
+-	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	I15552.AG	jewish	Timacum-Minus-Slog (Zaječar District, Knjaževac Municipality, Ravna)	350-450 CE	R-CTS1450	ancestor_of_net	R-M269	30	1
+-	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	I21964.AG	jewish	Tharros (Sardinia, Oristano, Cabras)	174-49 calBCE (2105±20 BP, PSUAMS-9207)	R-L151	ancestor_of_net	R-M269	30	1
 -	Turgen-2	I26001	I26001.SG	414-211 calBCE (2310±31 BP, UBA-33604)	Y	R-Y234915	C4131.AG.SG	xinjiang	Abusanteer (Xinjiang, Yili Region, Chabuchaer (Qapqal) County)	789-544 calBCE	R-Z93	descendant_of_net	R-Z93	30	1
 -	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	C3642.AG	xinjiang	Shanpula (Sampula) (Xinjiang, Hetian Region, Luopu County)	50-250 BCE	R1b	descendant_of_net	R1b	31	1
+-	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	I11991.AG	jewish	Worlebury (England, North Somerset)	349-50 calBCE (2133±30 BP, SUERC-94962)	R-L21	ancestor_of_net	R-M269	31	1
+-	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	UN129.TW	jewish	Urville-Nacqueville (Normandie Region, Manche Department, Cherbourg-en-Cotentin Arrondissement)	150-50 BCE	R-L151	ancestor_of_net	R-M269	31	1
 -	Kaspan-2	NUL001	NUL001.AG	769-485 calBCE (2478±24 BP)	mt	W3a1	I19337.AG	lake_sevan	Karashamb (Kotayk Province, Nor Hachn Municipality)	1400-900 BCE	W3a1a1	ancestor_of_net	W3a1	31	1
 KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	mt	T1a1	I14620.AG	lake_sevan	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	1042-906 calBCE (2815±20 BP, PSUAMS-7158)	T1a1	exact	T1a1	33	1
--	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	WBK43.SG	jewish	Winterbourne Kingston (England, Dorset)	160 calBCE - 20 calCE (2057±29 BP, CIRAM-7952)	R-FGC59649	ancestor_of_net	A1	39	1
+-	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	WBK105.SG	jewish	Winterbourne Kingston (England, Dorset)	167 calBCE - 8 calCE (2069±28 BP, CIRAM-7947)	R-L151	ancestor_of_net	A1	33	1
+KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	Y	R-M417	I15520.AG	jewish	Viminacium-Vise-Grobalja (Braničevo District, Požarevac Municipality, Kostolac)	207-326 calCE (1810±20 BP, PSUAMS-9559)	R-BY29826	ancestor_of_net	R-M417	35	1
+-	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	R10341.SG	jewish	Monterozzi necropolis (Lazio, Viterbo, Tarquinia)	162-51 calBCE (2095±15 BP, UCIAMS-237606)	J-Z1884	ancestor_of_net	A1	38	1
 -	Karakemer	KKM001	KKM001.AG	700-500 BCE	Y	R-YP1455	C1673.AG	xinjiang	Kuokesuxi (Xinjiang, Yili Region, Tekesi County)	361-197 calBCE	R1a	descendant_of_net	R1a	39	1
 -	Karakemer	KKM001	KKM001.AG	700-500 BCE	Y	R-YP1455	C3333.AG	xinjiang	G218 (Xinjiang, Yili Region, Nileke County)	361-174 calBCE	R-Z93	descendant_of_net	R-Z93	39	1
 KZ_C01	Karashoky-1	KSH003	KSH003.AG	700-500 BCE	Y	R-YP1548	C1673.AG	xinjiang	Kuokesuxi (Xinjiang, Yili Region, Tekesi County)	361-197 calBCE	R1a	descendant_of_net	R1a	39	1
 KZ_C01	Karashoky-1	KSH003	KSH003.AG	700-500 BCE	Y	R-YP1548	C3333.AG	xinjiang	G218 (Xinjiang, Yili Region, Nileke County)	361-174 calBCE	R-Z93	descendant_of_net	R-Z93	39	1
 KZ_C05	Taldy-2	TAL003	TAL003.AG	700-500 BCE	Y	R-YP1455	C1673.AG	xinjiang	Kuokesuxi (Xinjiang, Yili Region, Tekesi County)	361-197 calBCE	R1a	descendant_of_net	R1a	39	1
 KZ_C05	Taldy-2	TAL003	TAL003.AG	700-500 BCE	Y	R-YP1455	C3333.AG	xinjiang	G218 (Xinjiang, Yili Region, Nileke County)	361-174 calBCE	R-Z93	descendant_of_net	R-Z93	39	1
+-	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	WBK43.SG	jewish	Winterbourne Kingston (England, Dorset)	160 calBCE - 20 calCE (2057±29 BP, CIRAM-7952)	R-FGC59649	ancestor_of_net	A1	40	1
+-	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	I20989.AG	jewish	Danebury (England, Hampshire, Nether Wallop)	354-59 calBCE (2157±26 BP, OxA-25955)	R-L151	ancestor_of_net	R-M269	40	1
 KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	Y	R-KMS133	C4279.AG.SG	xinjiang	Wulanbuluke (Xinjiang, Yili Region, Nileke County)	400-150 BCE	R-M417	descendant_of_net	R-M417	41	1
+KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	Y	R-KMS133	I15049.AG	jewish	Radovesice-2 (Ústecký Region, Litoměřice District)	400-250 BCE	R-M417	descendant_of_net	R-M417	41	1
 KZ_C01	Nurken-2	NUR002	NUR002.AG	778-541 calBCE (2504±27 BP)	Y	R-YP1548	C4279.AG.SG	xinjiang	Wulanbuluke (Xinjiang, Yili Region, Nileke County)	400-150 BCE	R-M417	descendant_of_net	R-M417	41	1
+KZ_C01	Nurken-2	NUR002	NUR002.AG	778-541 calBCE (2504±27 BP)	Y	R-YP1548	I15049.AG	jewish	Radovesice-2 (Ústecký Region, Litoměřice District)	400-250 BCE	R-M417	descendant_of_net	R-M417	41	1
+KZ_C01	Nurken-2	NUR002	NUR002.AG	778-541 calBCE (2504±27 BP)	mt	H6a1b2	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	H	descendant_of_net	H	41	1
 -	Serekty-2	SRK001	SRK001.AG	800-500 BCE	mt	D4e	C1709.AG	xinjiang	Tuwaxingcun (Xinjiang, Aletai Region, Buerjin County)	358-170 calBCE	D4e4	ancestor_of_net	D4e	42	1
+-	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	R1548.SG	jewish	Monterotondo (Lazio, Rome)	27 BCE - 300 CE	R-F1019	ancestor_of_net	R1	44	1
 -	Berel	I0563	I0563.AG	400-300 BCE	Y	R-S23592	C4131.AG.SG	xinjiang	Abusanteer (Xinjiang, Yili Region, Chabuchaer (Qapqal) County)	789-544 calBCE	R-Z93	descendant_of_net	R-Z93	44	1
 -	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	C4131.AG.SG	xinjiang	Abusanteer (Xinjiang, Yili Region, Chabuchaer (Qapqal) County)	789-544 calBCE	R-Z93	ancestor_of_net	F	44	1
 KZ_C06	Eleke-Sazy-2	ESZ001	ESZ001.AG	789-546 calBCE (2525?25 BP)	Y	R-YP1548	C4279.AG.SG	xinjiang	Wulanbuluke (Xinjiang, Yili Region, Nileke County)	400-150 BCE	R-M417	descendant_of_net	R-M417	46	1
--	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	I11991.AG	jewish	Worlebury (England, North Somerset)	349-50 calBCE (2133±30 BP, SUERC-94962)	R-L21	ancestor_of_net	R-M269	47	1
+KZ_C06	Eleke-Sazy-2	ESZ001	ESZ001.AG	789-546 calBCE (2525?25 BP)	Y	R-YP1548	I15049.AG	jewish	Radovesice-2 (Ústecký Region, Litoměřice District)	400-250 BCE	R-M417	descendant_of_net	R-M417	46	1
+KZ_C06	Eleke-Sazy-2	ESZ001	ESZ001.AG	789-546 calBCE (2525?25 BP)	mt	J1b1a1e	I27019.AG	jewish	Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)	400-100 BCE	J1b1a1	descendant_of_net	J1b1a1	46	1
 KZ_C01	Akbeit-1	AKB001	AKB001.AG	826-547 calBCE (2583±44 BP)	Y	R-YP1548	C4279.AG.SG	xinjiang	Wulanbuluke (Xinjiang, Yili Region, Nileke County)	400-150 BCE	R-M417	descendant_of_net	R-M417	47	1
--	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	I15049.AG	jewish	Radovesice-2 (Ústecký Region, Litoměřice District)	400-250 BCE	R-M417	descendant_of_net	R-M417	47	1
+KZ_C01	Akbeit-1	AKB001	AKB001.AG	826-547 calBCE (2583±44 BP)	Y	R-YP1548	I15049.AG	jewish	Radovesice-2 (Ústecký Region, Litoměřice District)	400-250 BCE	R-M417	descendant_of_net	R-M417	47	1
 -	Izmaylovka	IS2	IS2.SG	777-547 calBCE (2515±20 BP, PSUAMS-2539)	Y	Q-L332	C3331.AG	xinjiang	G218 (Xinjiang, Yili Region, Nileke County)	400 BCE - 50 CE	Q-L56	descendant_of_net	Q-L56	47	1
 -	Izmaylovka	IS2	IS2.SG	777-547 calBCE (2515±20 BP, PSUAMS-2539)	Y	Q-L332	C4283.AG.SG	xinjiang	Wutulan (Xinjiang, Yili Region, Nileke County)	400-100 BCE	Q	descendant_of_net	Q	47	1
+KZ_C01	Akbeit-1	AKB001	AKB001.AG	826-547 calBCE (2583±44 BP)	mt	H6a1a	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	H	descendant_of_net	H	47	1
 -	Eleke-Sazy-2	ESZ002	ESZ002.AG	770-483 calBCE (2479±25 BP)	mt	A	C3318.AG.SG	xinjiang	Caishichang (Xinjiang, Yili Region, Nileke County)	336-53 calBCE	A11	ancestor_of_net	A	47	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	C3315.AG	xinjiang	Caishichang (Xinjiang, Yili Region, Nileke County)	152-23 calBCE	J-Y958	ancestor_of_net	A1	48	1
+-	Taldy-2	TAL005	TAL005.AG	789-549 calBCE (2529±23 BP)	mt	H6a1b	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	H	descendant_of_net	H	49	1
 -	Zevakinskiy-stone-fence	Ze6b	Ze6b.SG	900-600 BCE	mt	C4 (C4a1/C4b8/C4+152+16093)	C1359.AG	xinjiang	Jirentaigoukou (Xinjiang, Yili Region, Nileke County)	450-200 BCE	C4	exact	C4	50	1
+-	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	UN129.TW	jewish	Urville-Nacqueville (Normandie Region, Manche Department, Cherbourg-en-Cotentin Arrondissement)	150-50 BCE	R-L151	ancestor_of_net	A1	50	1
 -	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	C3652.AG.SG	xinjiang	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	50 BCE - 100 CE	R-Y81807	ancestor_of_net	F	50	1
--	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	R11653.SG	jewish	Beniamin (Shirak Province, Akhuryan Municipality)	450 BCE - 550 CE	L-Y261585	ancestor_of_net	F	50	1
 -	Berel	I0563	I0563.AG	400-300 BCE	mt	C4a1a+195	C3356.AG	xinjiang	Tielieketesai (Xinjiang, Yili Region, Xinyuan County)	149-59 calBCE	C4a1a+195	exact	C4a1a	51	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	C3356.AG	xinjiang	Tielieketesai (Xinjiang, Yili Region, Xinyuan County)	149-59 calBCE	R-Z280	ancestor_of_net	A1	51	1
+-	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	I24554.AG	jewish	Birgi (Sicily, Trapani, Marsala)	149 calBCE - 18 calCE (2052±19 BP) [R_Combine: (2041±42 BP, RTD-11183), (2055±20 BP, PSUAMS-9226)]	E-Y49668	ancestor_of_net	A1	51	1
 -	Aigirly	AIG006	AIG006.AG	500-300 BCE	Y	R1a	C3356.AG	xinjiang	Tielieketesai (Xinjiang, Yili Region, Xinyuan County)	149-59 calBCE	R-Z280	ancestor_of_net	R1a	51	1
--	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	I24554.AG	jewish	Birgi (Sicily, Trapani, Marsala)	149 calBCE - 18 calCE (2052±19 BP) [R_Combine: (2041±42 BP, RTD-11183), (2055±20 BP, PSUAMS-9226)]	E-Y49668	ancestor_of_net	A1	52	1
-KZ_C01	Nurken-2	NUR002	NUR002.AG	778-541 calBCE (2504±27 BP)	mt	H6a1b2	I24555.AG	jewish	Birgi (Sicily, Trapani, Marsala)	386-207 calBCE (2244±18 BP) [R_Combine: (2255±20 BP, PSUAMS-9227), (2202±39 BP, RTD-11184)]	H	descendant_of_net	H	53	1
--	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	I21850.AG	jewish	Caserma Tukory (Sicily, Palermo)	144 calBCE - 15 calCE (2052±16 BP) [R_Combine: (2030±20 BP, PSUAMS-9200), (2080±23 BP, RTD-11157)]	G-Z1903	ancestor_of_net	A1	54	1
-KZ_C01	Akbeit-1	AKB001	AKB001.AG	826-547 calBCE (2583±44 BP)	mt	H6a1a	I24555.AG	jewish	Birgi (Sicily, Trapani, Marsala)	386-207 calBCE (2244±18 BP) [R_Combine: (2255±20 BP, PSUAMS-9227), (2202±39 BP, RTD-11184)]	H	descendant_of_net	H	59	1
--	Taldy-2	TAL005	TAL005.AG	789-549 calBCE (2529±23 BP)	mt	H6a1b	I24555.AG	jewish	Birgi (Sicily, Trapani, Marsala)	386-207 calBCE (2244±18 BP) [R_Combine: (2255±20 BP, PSUAMS-9227), (2202±39 BP, RTD-11184)]	H	descendant_of_net	H	61	1
+KZ_C01	Nurken-2	NUR002	NUR002.AG	778-541 calBCE (2504±27 BP)	mt	H6a1b2	I24555.AG	jewish	Birgi (Sicily, Trapani, Marsala)	386-207 calBCE (2244±18 BP) [R_Combine: (2255±20 BP, PSUAMS-9227), (2202±39 BP, RTD-11184)]	H	descendant_of_net	H	55	1
+-	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	I21850.AG	jewish	Caserma Tukory (Sicily, Palermo)	144 calBCE - 15 calCE (2052±16 BP) [R_Combine: (2030±20 BP, PSUAMS-9200), (2080±23 BP, RTD-11157)]	G-Z1903	ancestor_of_net	A1	56	1
+KZ_C01	Akbeit-1	AKB001	AKB001.AG	826-547 calBCE (2583±44 BP)	mt	H6a1a	I24555.AG	jewish	Birgi (Sicily, Trapani, Marsala)	386-207 calBCE (2244±18 BP) [R_Combine: (2255±20 BP, PSUAMS-9227), (2202±39 BP, RTD-11184)]	H	descendant_of_net	H	61	1
 -	"Kurgan ""37-warriors"""	WAR001	WAR001.AG	755-412 calBCE (2451±32 BP)	mt	H2b	C3624.AG	xinjiang	Shanpula (Sampula) (Xinjiang, Hetian Region, Luopu County)	50-250 BCE	H2b	exact	H2b	62	1
+-	Taldy-2	TAL005	TAL005.AG	789-549 calBCE (2529±23 BP)	mt	H6a1b	I24555.AG	jewish	Birgi (Sicily, Trapani, Marsala)	386-207 calBCE (2244±18 BP) [R_Combine: (2255±20 BP, PSUAMS-9227), (2202±39 BP, RTD-11184)]	H	descendant_of_net	H	63	1
 -	Karashoky-6	DA15	DA15.AG	769-418 calBCE (2470±43 BP, UBA-31140)	mt	C4	C1370.AG.SG	xinjiang	Jirentaigoukou (Xinjiang, Yili Region, Nileke County)	50-250 BCE	C4b	ancestor_of_net	C4	68	1
 KZ_C08	Kyzyl	KZL003	KZL003.AG	850-450 BCE	mt	I1a1	I19338.AG	lake_sevan	Karashamb (Kotayk Province, Nor Hachn Municipality)	1212-1018 calBCE (2920±25 BP, PSUAMS-9007)	I1	descendant_of_net	I1	68	1
 -	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	C4131.AG.SG	xinjiang	Abusanteer (Xinjiang, Yili Region, Chabuchaer (Qapqal) County)	789-544 calBCE	R-Z93	ancestor_of_net	R1	71	1
 -	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	mt	H10	R437.SG	jewish	Palestrina Selciata (Lazio, Rome)	400-200 BCE	H10	exact	H10	72	1
 -	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	C1679.AG.SG	xinjiang	Simutasi (Xinjiang, Yili Region, Zhaosu County)	400-200 BCE	R-S21872	ancestor_of_net	R-Z2124	72	1
 -	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	C4279.AG.SG	xinjiang	Wulanbuluke (Xinjiang, Yili Region, Nileke County)	400-150 BCE	R-M417	descendant_of_net	R-M417	72	1
+-	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	I15049.AG	jewish	Radovesice-2 (Ústecký Region, Litoměřice District)	400-250 BCE	R-M417	descendant_of_net	R-M417	72	1
 -	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	SMV002.AG	jewish	Shmakovo (Kurgan Oblast, Ketovsky District, Shmakovo Village)	400-200 BCE	R-Y52	ancestor_of_net	R-Z2124	72	1
+-	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	mt	H10	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	H	descendant_of_net	H	72	1
+-	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	R1548.SG	jewish	Monterotondo (Lazio, Rome)	27 BCE - 300 CE	R-F1019	ancestor_of_net	F	73	1
+-	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	R1550.SG	jewish	Monterotondo (Lazio, Rome)	27 BCE - 300 CE	J-Z6264	ancestor_of_net	F	73	1
 -	Kaspan-6	CSP002	CSP002.AG	807-773 calBCE (2597±23 BP)	mt	T2b4e	I14688.AG	jewish	Çinamak (Northern Albania, Kukës County, Kukës Municipality, Surroj)	600-400 BCE	T2b	descendant_of_net	T2b	73	1
--	Berel	BRE001	BRE001.AG	361-175 calBCE (2197±22 BP)	mt	H7b	I26707.AG	jewish	Trogir-Dragulin (Split-Dalmatia County, Grad Trogir)	1-200 CE	H	descendant_of_net	H	75	1
--	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	WBK05.SG	jewish	Winterbourne Kingston (England, Dorset)	26-205 calCE (1927±26 BP, UBA-45875)	R-Z2534	ancestor_of_net	R1	78	1
+-	Berel	BRE001	BRE001.AG	361-175 calBCE (2197±22 BP)	mt	H7b	I26707.AG	jewish	Trogir-Dragulin (Split-Dalmatia County, Grad Trogir)	1-200 CE	H	descendant_of_net	H	76	1
 -	Kaynar-Bulak-2	DA229	DA229.SG	129-235 calCE (1855±20 BP, PSUAMS-9247)	Y	R-Y80262	C1647.AG.SG	xinjiang	Wutulan (Xinjiang, Yili Region, Nileke County)	450-50 BCE	R-M417	descendant_of_net	R-M417	79	1
 -	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	I19110.AG	jewish	Bartym (Bashkortostan, Karaidelsky District, Bartym Village)	400-600 CE	R-Y20993	ancestor_of_net	R-M269	80	1
+-	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	OAI013.AG	jewish	Oakington (England, South Cambridgeshire)	400-1100 CE	R-Z343	ancestor_of_net	R-M269	80	1
+-	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	POH003.AG	jewish	Polhill (England, Kent)	400-1100 CE	R-Z209	ancestor_of_net	R-M269	80	1
+-	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	SZ2.SG	jewish	Szólád (Somogy County, Kaposvár)	400-650 CE	R-Z8	ancestor_of_net	R-M269	80	1
+-	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	SZ23.AG	jewish	Szólád (Somogy County, Kaposvár)	400-650 CE	R-S10271	ancestor_of_net	R-M269	80	1
 KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	Y	R-KMS133	C1673.AG	xinjiang	Kuokesuxi (Xinjiang, Yili Region, Tekesi County)	361-197 calBCE	R1a	descendant_of_net	R1a	80	1
 KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	Y	R-KMS133	C3333.AG	xinjiang	G218 (Xinjiang, Yili Region, Nileke County)	361-174 calBCE	R-Z93	descendant_of_net	R-Z93	80	1
 KZ_C01	Nurken-2	NUR002	NUR002.AG	778-541 calBCE (2504±27 BP)	Y	R-YP1548	C1673.AG	xinjiang	Kuokesuxi (Xinjiang, Yili Region, Tekesi County)	361-197 calBCE	R1a	descendant_of_net	R1a	80	1
 KZ_C01	Nurken-2	NUR002	NUR002.AG	778-541 calBCE (2504±27 BP)	Y	R-YP1548	C3333.AG	xinjiang	G218 (Xinjiang, Yili Region, Nileke County)	361-174 calBCE	R-Z93	descendant_of_net	R-Z93	80	1
--	Borovoye-Hillfort	BRV001	BRV001.AG	200 BCE - 100 CE	mt	N1a1a1a1a	I10944.AG	jewish	Himera (Sicily, Palermo, Termini Imerese)	480 BCE	N1a1a1a	descendant_of_net	N1a1a1a	80	1
--	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	R-L151	ancestor_of_net	R-M269	82	1
--	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	TAQ018.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	R-L2	ancestor_of_net	R-M269	82	1
--	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	WBK20.SG	jewish	Winterbourne Kingston (England, Dorset)	26-207 calCE (1924±27 BP, UBA-45890)	R-S1051	ancestor_of_net	R1	83	1
--	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	mt	H10	I24555.AG	jewish	Birgi (Sicily, Trapani, Marsala)	386-207 calBCE (2244±18 BP) [R_Combine: (2255±20 BP, PSUAMS-9227), (2202±39 BP, RTD-11184)]	H	descendant_of_net	H	84	1
+-	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	I12793.AG	jewish	Tregunnel (England, Cornwall, Newquay)	400-100 BCE	R-L21	ancestor_of_net	R-M269	81	1
 KZ_C06	Eleke-Sazy-2	ESZ001	ESZ001.AG	789-546 calBCE (2525?25 BP)	Y	R-YP1548	C1673.AG	xinjiang	Kuokesuxi (Xinjiang, Yili Region, Tekesi County)	361-197 calBCE	R1a	descendant_of_net	R1a	85	1
 KZ_C06	Eleke-Sazy-2	ESZ001	ESZ001.AG	789-546 calBCE (2525?25 BP)	Y	R-YP1548	C3333.AG	xinjiang	G218 (Xinjiang, Yili Region, Nileke County)	361-174 calBCE	R-Z93	descendant_of_net	R-Z93	85	1
 KZ_C01	Akbeit-1	AKB001	AKB001.AG	826-547 calBCE (2583±44 BP)	Y	R-YP1548	C1673.AG	xinjiang	Kuokesuxi (Xinjiang, Yili Region, Tekesi County)	361-197 calBCE	R1a	descendant_of_net	R1a	86	1
 KZ_C01	Akbeit-1	AKB001	AKB001.AG	826-547 calBCE (2583±44 BP)	Y	R-YP1548	C3333.AG	xinjiang	G218 (Xinjiang, Yili Region, Nileke County)	361-174 calBCE	R-Z93	descendant_of_net	R-Z93	86	1
--	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	TAQ002.AG	jewish	Tarquinia (Lazio, Viterbo)	99 calBCE - 72 calCE (2023±28 BP, MAMS-40624)	R-L2	ancestor_of_net	A1	90	1
+-	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	mt	H10	I24555.AG	jewish	Birgi (Sicily, Trapani, Marsala)	386-207 calBCE (2244±18 BP) [R_Combine: (2255±20 BP, PSUAMS-9227), (2202±39 BP, RTD-11184)]	H	descendant_of_net	H	86	1
+-	Kyzylshilik	KYZ002	KYZ002.AG	793-545 calBCE (2530±29 BP)	mt	HV2a3	UKR174-I.SG	jewish	Petrykiv (Ternopil)	359-104 calBCE (2169±29, UBA-48173)	HV2	descendant_of_net	HV2	86	1
+KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	Y	R-M417	HUN001.SG	jewish	Budapest-Vezér-utca (Pest County, Dunakeszi)	261-428 calCE (1670±22 BP)	R-FGC56425	ancestor_of_net	R-M417	89	1
+KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	Y	R-M417	DA27_d.SG	jewish	Halvay (Kostanay Region, Beimbet Mylin District)	265-539 calCE (1641±33 BP, UBA-31149)	R-FTC96347	ancestor_of_net	R-M417	93	1
 -	Turgen-2	DA201	DA201.SG	344 calBCE - 5 calCE (2099±38 BP, UBA-33594)	mt	C4a1a+195	C402.AG	xinjiang	Hetian (Xinjiang, Hetian Region, Luopu County)	200-400 CE	C4a1a+195	exact	C4a1a	95	1
 -	Bidayk	BDY003	BDY003.AG	349-52 calBCE (2137±27 BP)	Y	R-YP1455	C4131.AG.SG	xinjiang	Abusanteer (Xinjiang, Yili Region, Chabuchaer (Qapqal) County)	789-544 calBCE	R-Z93	descendant_of_net	R-Z93	95	1
--	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	I12927.AG	jewish	Cleevelands (England, Gloucestershire, Tewkesbury, Bishop's Cleeve)	50-200 CE	R-S1088	ancestor_of_net	R1	96	1
-KZ_C06	Eleke-Sazy-2	ESZ001	ESZ001.AG	789-546 calBCE (2525?25 BP)	mt	J1b1a1e	I27019.AG	jewish	Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)	400-100 BCE	J1b1a1	descendant_of_net	J1b1a1	96	1
--	"Kurgan ""37-warriors"""	WAR001	WAR001.AG	755-412 calBCE (2451±32 BP)	mt	H2b	I21964.AG	jewish	Tharros (Sardinia, Oristano, Cabras)	174-49 calBCE (2105±20 BP, PSUAMS-9207)	H	descendant_of_net	H	97	1
--	Karakemer	KKM001	KKM001.AG	700-500 BCE	mt	H15b1	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	H	descendant_of_net	H	99	1
+-	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	WBK05.SG	jewish	Winterbourne Kingston (England, Dorset)	26-205 calCE (1927±26 BP, UBA-45875)	R-Z2534	ancestor_of_net	R1	97	1
+-	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	WBK20.SG	jewish	Winterbourne Kingston (England, Dorset)	26-207 calCE (1924±27 BP, UBA-45890)	R-S1051	ancestor_of_net	R1	97	1
 -	Zevakinskiy-stone-fence	Ze6b	Ze6b.SG	900-600 BCE	mt	C4 (C4a1/C4b8/C4+152+16093)	C4278.AG.SG	xinjiang	Wulanbuluke (Xinjiang, Yili Region, Nileke County)	400-150 BCE	C4+152	exact	C4	100	1
 -	Zevakinskiy-stone-fence	Ze6b	Ze6b.SG	900-600 BCE	mt	C4 (C4a1/C4b8/C4+152+16093)	C4280.AG.SG	xinjiang	Wulanbuluke (Xinjiang, Yili Region, Nileke County)	400-150 BCE	C4+152	exact	C4	100	1
 -	Zevakinskiy-stone-fence	Ze6b	Ze6b.SG	900-600 BCE	mt	C4 (C4a1/C4b8/C4+152+16093)	C787.AG.SG	xinjiang	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	400-150 BCE	C4	exact	C4	100	1
--	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	R81.SG	jewish	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	1-200 CE	J-FGC21347	ancestor_of_net	F	100	1
--	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	VK532.SG	jewish	Kragehave Odetofter (Zealand Region)	1-200 CE	I-FT273387	ancestor_of_net	F	100	1
--	Berel	BRE012	BRE012.AG	50 BCE - 150 CE	mt	A8a1	DA136.SG	jewish	Nesvetay-2 (Rostov Oblast, Myasnikovsky District)	800 BCE - 100 CE	A+152+16362	descendant_of_net	A	100	1
+KZ_C06	Eleke-Sazy-2	ESZ003	ESZ003.AG	700-600 BCE	mt	J1b1a1e	I27019.AG	jewish	Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)	400-100 BCE	J1b1a1	descendant_of_net	J1b1a1	100	1
 -	Zevakinskiy-stone-fence	Ze6b	Ze6b.SG	900-600 BCE	mt	C4 (C4a1/C4b8/C4+152+16093)	C3337.AG	xinjiang	G218 (Xinjiang, Yili Region, Nileke County)	400 BCE - 50 CE	C4a2c	ancestor_of_net	C4	100	1
--	Kyzylshilik	KYZ002	KYZ002.AG	793-545 calBCE (2530±29 BP)	mt	HV2a3	UKR174-I.SG	jewish	Petrykiv (Ternopil)	359-104 calBCE (2169±29, UBA-48173)	HV2	descendant_of_net	HV2	101	1
+-	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	TAQ002.AG	jewish	Tarquinia (Lazio, Viterbo)	99 calBCE - 72 calCE (2023±28 BP, MAMS-40624)	R-L2	ancestor_of_net	A1	101	1
+-	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	R1545.SG	jewish	Mazzano Romano (Lazio, Rome)	1-400 CE	G-Z2022	ancestor_of_net	F	101	1
+-	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	R81.SG	jewish	Viale Rossini (Necropoli Salaria) (Lazio, Metropolitan City of Rome)	1-200 CE	J-FGC21347	ancestor_of_net	F	101	1
+-	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	VK532.SG	jewish	Kragehave Odetofter (Zealand Region)	1-200 CE	I-FT273387	ancestor_of_net	F	101	1
 -	Kyzylshilik	KYZ001	KYZ001.AG	747-402 calBCE (2421±29 BP)	Y	R-YP1455	C3361.AG	xinjiang	Zeketai (Xinjiang, Yili Region, Xinyuan County)	200 BCE - 50 CE	R-Z2124	descendant_of_net	R-Z2124	102	1
--	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	I20989.AG	jewish	Danebury (England, Hampshire, Nether Wallop)	354-59 calBCE (2157±26 BP, OxA-25955)	R-L151	ancestor_of_net	R-M269	104	1
--	Karashoky-1	DA14	DA14.AG	767-419 calBCE (2468±39 BP, UBA-31139)	mt	H101	I21964.AG	jewish	Tharros (Sardinia, Oristano, Cabras)	174-49 calBCE (2105±20 BP, PSUAMS-9207)	H	descendant_of_net	H	104	1
--	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	SZ2.SG	jewish	Szólád (Somogy County, Kaposvár)	400-650 CE	R-Z8	ancestor_of_net	R-M269	105	1
--	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	SZ23.AG	jewish	Szólád (Somogy County, Kaposvár)	400-650 CE	R-S10271	ancestor_of_net	R-M269	105	1
--	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	R1548.SG	jewish	Monterotondo (Lazio, Rome)	27 BCE - 300 CE	R-F1019	ancestor_of_net	R1	107	1
--	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	WBK05.SG	jewish	Winterbourne Kingston (England, Dorset)	26-205 calCE (1927±26 BP, UBA-45875)	R-Z2534	ancestor_of_net	F	107	1
 -	Zevakinskiy-stone-fence	Ze6b	Ze6b.SG	900-600 BCE	mt	C4 (C4a1/C4b8/C4+152+16093)	C4127.AG.SG	xinjiang	Abusanteer (Xinjiang, Yili Region, Chabuchaer (Qapqal) County)	390-202 calBCE	C4	exact	C4	110	1
 -	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	C1673.AG	xinjiang	Kuokesuxi (Xinjiang, Yili Region, Tekesi County)	361-197 calBCE	R1a	descendant_of_net	R1a	111	1
 -	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	Y	R-Z2124	C3333.AG	xinjiang	G218 (Xinjiang, Yili Region, Nileke County)	361-174 calBCE	R-Z93	descendant_of_net	R-Z93	111	1
--	"Kurgan ""37-warriors"""	WAR001	WAR001.AG	755-412 calBCE (2451±32 BP)	mt	H2b	I16641.AG	jewish	Starokirgizovo (Bashkortostan, Ilishevsky District, Starokirgizovo Village)	200-1 BCE	H	descendant_of_net	H	111	1
-KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	Y	R-M417	HUN001.SG	jewish	Budapest-Vezér-utca (Pest County, Dunakeszi)	261-428 calCE (1670±22 BP)	R-FGC56425	ancestor_of_net	R-M417	112	1
--	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	WBK20.SG	jewish	Winterbourne Kingston (England, Dorset)	26-207 calCE (1924±27 BP, UBA-45890)	R-S1051	ancestor_of_net	F	112	1
--	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	R10766.SG	jewish	Sitifis (Necropole Orientale)	63-204 calCE (1920±15 BP, UCIAMS-235947)	G-FT54311	ancestor_of_net	F	114	1
+-	"Kurgan ""37-warriors"""	WAR001	WAR001.AG	755-412 calBCE (2451±32 BP)	mt	H2b	I16641.AG	jewish	Starokirgizovo (Bashkortostan, Ilishevsky District, Starokirgizovo Village)	200-1 BCE	H	descendant_of_net	H	112	1
 -	Nazar-2	DA16	DA16.SG	756-416 calBCE (2459±28 BP, UBA-31141)	Y	R-YP1455	C3361.AG	xinjiang	Zeketai (Xinjiang, Yili Region, Xinyuan County)	200 BCE - 50 CE	R-Z2124	descendant_of_net	R-Z2124	116	1
+-	Shiderty-2	DA18	DA18.SG	761-416 calBCE (2463±45 BP, UBA-31143)	mt	U5b1c2	WBK40.SG	jewish	Winterbourne Kingston (England, Dorset)	200 BCE - 50 CE	U5b1+16189+@16192+93G+15607G+15928T+16362C	descendant_of_net	U5b1	116	1
 -	Chanchar	I11537	I11537.AG	752-417 calBCE (2455±20 BP, PSUAMS-5721)	Y	R-Z93	C3361.AG	xinjiang	Zeketai (Xinjiang, Yili Region, Xinyuan County)	200 BCE - 50 CE	R-Z2124	ancestor_of_net	R-Z93	117	1
 -	Karashoky-6	DA15	DA15.AG	769-418 calBCE (2470±43 BP, UBA-31140)	Y	R-YP1548	C3361.AG	xinjiang	Zeketai (Xinjiang, Yili Region, Xinyuan County)	200 BCE - 50 CE	R-Z2124	descendant_of_net	R-Z2124	118	1
--	Karashoky-1	DA14	DA14.AG	767-419 calBCE (2468±39 BP, UBA-31139)	mt	H101	I16641.AG	jewish	Starokirgizovo (Bashkortostan, Ilishevsky District, Starokirgizovo Village)	200-1 BCE	H	descendant_of_net	H	118	1
 KZ_C08	Kyzyl	KZL001	KZL001.AG	800-450 BCE	mt	I1a1	I19338.AG	lake_sevan	Karashamb (Kotayk Province, Nor Hachn Municipality)	1212-1018 calBCE (2920±25 BP, PSUAMS-9007)	I1	descendant_of_net	I1	118	1
--	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	R9673.SG	jewish	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)	79-213 calCE (1900±20 BP, UCIAMS-237806)	R-Y88926	ancestor_of_net	R1	121	1
+-	Karashoky-1	DA14	DA14.AG	767-419 calBCE (2468±39 BP, UBA-31139)	mt	H101	I16641.AG	jewish	Starokirgizovo (Bashkortostan, Ilishevsky District, Starokirgizovo Village)	200-1 BCE	H	descendant_of_net	H	119	1
+-	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	I12927.AG	jewish	Cleevelands (England, Gloucestershire, Tewkesbury, Bishop's Cleeve)	50-200 CE	R-S1088	ancestor_of_net	R1	121	1
 KZ_C05	Taldy-2	DA13	DA13.SG	767-422 calBCE (2471±31 BP, UBA-31138)	Y	R-YP1548	C3361.AG	xinjiang	Zeketai (Xinjiang, Yili Region, Xinyuan County)	200 BCE - 50 CE	R-Z2124	descendant_of_net	R-Z2124	122	1
 -	Aksu-Ayuly-4	MJ-52	MJ-52.SG	795-546 calBCE (2535±30 BP, Poz-)	Y	J-ZS6592	ASH008.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1259-1020 calBCE (2941±31 BP, MAMS-30688)	J-PF4816	descendant_of_net	J-PF4816	125	1
--	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	I12927.AG	jewish	Cleevelands (England, Gloucestershire, Tewkesbury, Bishop's Cleeve)	50-200 CE	R-S1088	ancestor_of_net	F	125	1
-KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	Y	R-M417	KRY001.AG	jewish	Kurayly (Aqtöbe Region, Aktobe Municipality)	364-423 calCE (1666?13 BP)	R-YP5505	ancestor_of_net	R-M417	126	1
+-	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	WBK05.SG	jewish	Winterbourne Kingston (England, Dorset)	26-205 calCE (1927±26 BP, UBA-45875)	R-Z2534	ancestor_of_net	F	126	1
+-	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	WBK20.SG	jewish	Winterbourne Kingston (England, Dorset)	26-207 calCE (1924±27 BP, UBA-45890)	R-S1051	ancestor_of_net	F	126	1
 -	Zevakinskiy-stone-fence	Ze6b	Ze6b.SG	900-600 BCE	mt	C4 (C4a1/C4b8/C4+152+16093)	C3348.AG.SG	xinjiang	Songshugou (Xinjiang, Aletai Region, Jimunai (Jeminay) County)	1386-1127 calBCE	C4e	ancestor_of_net	C4	127	1
 -	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	C787.AG.SG	xinjiang	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	400-150 BCE	R-M269	exact	R-M269	131	1
--	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	I12793.AG	jewish	Tregunnel (England, Cornwall, Newquay)	400-100 BCE	R-L21	ancestor_of_net	R-M269	131	1
--	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	R1548.SG	jewish	Monterotondo (Lazio, Rome)	27 BCE - 300 CE	R-F1019	ancestor_of_net	F	136	1
--	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	R1550.SG	jewish	Monterotondo (Lazio, Rome)	27 BCE - 300 CE	J-Z6264	ancestor_of_net	F	136	1
--	Shiderty-2	DA18	DA18.SG	761-416 calBCE (2463±45 BP, UBA-31143)	mt	U5b1c2	WBK105.SG	jewish	Winterbourne Kingston (England, Dorset)	167 calBCE - 8 calCE (2069±28 BP, CIRAM-7947)	U5b1+16189+@16192+93G+15607G+15928T+16362C	descendant_of_net	U5b1	137	1
-KZ_C01	Nurken-2	NUR002	NUR002.AG	778-541 calBCE (2504±27 BP)	mt	H6a1b2	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	H	descendant_of_net	H	140	1
--	Shiderty-2	DA18	DA18.SG	761-416 calBCE (2463±45 BP, UBA-31143)	mt	U5b1c2	WBK40.SG	jewish	Winterbourne Kingston (England, Dorset)	200 BCE - 50 CE	U5b1+16189+@16192+93G+15607G+15928T+16362C	descendant_of_net	U5b1	141	1
-KZ_C01	Akbeit-1	AKB001	AKB001.AG	826-547 calBCE (2583±44 BP)	mt	H6a1a	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	H	descendant_of_net	H	146	1
--	Taldy-2	TAL005	TAL005.AG	789-549 calBCE (2529±23 BP)	mt	H6a1b	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	H	descendant_of_net	H	148	1
+-	"Kurgan ""37-warriors"""	WAR001	WAR001.AG	755-412 calBCE (2451±32 BP)	mt	H2b	I21964.AG	jewish	Tharros (Sardinia, Oristano, Cabras)	174-49 calBCE (2105±20 BP, PSUAMS-9207)	H	descendant_of_net	H	138	1
+-	Karashoky-1	DA14	DA14.AG	767-419 calBCE (2468±39 BP, UBA-31139)	mt	H101	I21964.AG	jewish	Tharros (Sardinia, Oristano, Cabras)	174-49 calBCE (2105±20 BP, PSUAMS-9207)	H	descendant_of_net	H	145	1
+-	Shiderty-2	DA18	DA18.SG	761-416 calBCE (2463±45 BP, UBA-31143)	mt	U5b1c2	WBK105.SG	jewish	Winterbourne Kingston (England, Dorset)	167 calBCE - 8 calCE (2069±28 BP, CIRAM-7947)	U5b1+16189+@16192+93G+15607G+15928T+16362C	descendant_of_net	U5b1	149	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	C3652.AG.SG	xinjiang	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	50 BCE - 100 CE	R-Y81807	ancestor_of_net	A1	150	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	I16546.AG	lake_sevan	Brardzryal (Lori Province, Vanadzor)	950-750 BCE	J-Z504	ancestor_of_net	A1	150	1
--	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	R11653.SG	jewish	Beniamin (Shirak Province, Akhuryan Municipality)	450 BCE - 550 CE	L-Y261585	ancestor_of_net	A1	150	1
+-	Ornek	DA130	DA130.SG	373-171 calBCE (2199±32 BP, UBA-31232)	Y	R1	R9673.SG	jewish	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)	79-213 calCE (1900±20 BP, UCIAMS-237806)	R-Y88926	ancestor_of_net	R1	150	1
 KZ_C05	Taldy-2	MJ-51	MJ-51.SG	800-450 BCE	Y	R-M417	C3361.AG	xinjiang	Zeketai (Xinjiang, Yili Region, Xinyuan County)	200 BCE - 50 CE	R-Z2124	ancestor_of_net	R-M417	150	1
 -	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	3DT26.SG	mediterranean	Driffield Terrace (England, Yorkshire)	50-350 CE	J-BY81244	ancestor_of_net	F	150	1
--	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	R9673.SG	jewish	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)	79-213 calCE (1900±20 BP, UCIAMS-237806)	R-Y88926	ancestor_of_net	F	150	1
+-	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	I12927.AG	jewish	Cleevelands (England, Gloucestershire, Tewkesbury, Bishop's Cleeve)	50-200 CE	R-S1088	ancestor_of_net	F	150	1
 -	Berel	BRE012	BRE012.AG	50 BCE - 150 CE	mt	A8a1	SGZ002.AG	jewish	Segizsay (Aqtöbe Region, Oiyl District)	500-300 BCE	A	descendant_of_net	A	150	1
-KZ_C06	Eleke-Sazy-2	ESZ003	ESZ003.AG	700-600 BCE	mt	J1b1a1e	I27019.AG	jewish	Kipchakovo (Bashkortostan, Ilishevsky District, Kipchakovo Village)	400-100 BCE	J1b1a1	descendant_of_net	J1b1a1	150	1
 -	Sjartas	DA10	DA10.SG	800-400 BCE	mt	C4a1a	C3356.AG	xinjiang	Tielieketesai (Xinjiang, Yili Region, Xinyuan County)	149-59 calBCE	C4a1a+195	exact	C4a1a	151	1
--	Turgen-2	DA220	DA220.SG	500-1 BCE	mt	HV6	I33810.TW	jewish	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	300-400 CE	HV	descendant_of_net	HV	151	1
 -	MayemerII	MMR001	MMR001.AG	700-400 BCE	mt	C4a1a4a	C3356.AG	xinjiang	Tielieketesai (Xinjiang, Yili Region, Xinyuan County)	149-59 calBCE	C4a1a+195	descendant_of_net	C4a1a	151	1
 -	Bestamak	DA26	DA26.SG	800 BCE - 100 CE	mt	U4a2	I13948.AG	lake_sevan	Lori-Berd (Lori Province, Lori Berd Municipality)	1267-1056 calBCE (2965±25 BP, PSUAMS-7157)	U4a2c	ancestor_of_net	U4a2	156	1
 -	Turgen-2	DA201	DA201.SG	344 calBCE - 5 calCE (2099±38 BP, UBA-33594)	mt	C4a1a+195	C1652.AG	xinjiang	Junmachanyilian (Xinjiang, Yili Region, Tekesi County)	262-537 calCE	C4a1a+195	exact	C4a1a	157	1
--	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	I17016.AG	jewish	Dibbles Farm (England, Somerset, Christon)	377-178 calBCE (2210±30 BP, SUERC-94984)	R-S9294	ancestor_of_net	R-M269	157	1
--	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	I12778.AG	jewish	Carsington Pasture Cave (England, Derbyshire, Brassington)	381-203 calBCE (2230±20 BP, PSUAMS-8289)	R-L21	ancestor_of_net	R-M269	161	1
--	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	I24555.AG	jewish	Birgi (Sicily, Trapani, Marsala)	386-207 calBCE (2244±18 BP) [R_Combine: (2255±20 BP, PSUAMS-9227), (2202±39 BP, RTD-11184)]	R-L2	ancestor_of_net	R-M269	169	1
+-	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	I17016.AG	jewish	Dibbles Farm (England, Somerset, Christon)	377-178 calBCE (2210±30 BP, SUERC-94984)	R-S9294	ancestor_of_net	R-M269	159	1
+-	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	R10766.SG	jewish	Sitifis (Necropole Orientale)	63-204 calCE (1920±15 BP, UCIAMS-235947)	G-FT54311	ancestor_of_net	F	163	1
 -	Karashoky-6	DA15	DA15.AG	769-418 calBCE (2470±43 BP, UBA-31140)	mt	C4	C3356.AG	xinjiang	Tielieketesai (Xinjiang, Yili Region, Xinyuan County)	149-59 calBCE	C4a1a+195	ancestor_of_net	C4	169	1
--	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	R3745.SG	jewish	Zadar-Hypo-banka (Zadar County, Grad Zadar)	22-121 calCE (1955±15 BP, UCIAMS-237595)	E-Y99739	ancestor_of_net	A1	170	1
-KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	Y	R-M417	DA27_d.SG	jewish	Halvay (Kostanay Region, Beimbet Mylin District)	265-539 calCE (1641±33 BP, UBA-31149)	R-FTC96347	ancestor_of_net	R-M417	170	1
--	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	R10667.SG	jewish	Ovilava-PP (Upper Austria, Wels)	124-217 calCE (1875±15 BP, UCIAMS-235912)	I-PF692	ancestor_of_net	F	170	1
--	Birlik	DA17	DA17.SG	810-572 calBCE (2577±30 BP, UBA-31142)	mt	H10	TAQ004.AG	jewish	Tarquinia (Lazio, Viterbo)	400-1 BCE	H	descendant_of_net	H	171	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	I4280.AG	middle_east	Hasanlu (West Azerbaijan Province, Naqadeh County)	805-773 calBCE (2590±20 BP, PSUAMS-3003)	R-FGC14590	ancestor_of_net	A1	173	1
+-	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	R1548.SG	jewish	Monterotondo (Lazio, Rome)	27 BCE - 300 CE	R-F1019	ancestor_of_net	A1	173	1
+-	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	R1550.SG	jewish	Monterotondo (Lazio, Rome)	27 BCE - 300 CE	J-Z6264	ancestor_of_net	A1	173	1
+-	Aigirly	AIG006	AIG006.AG	500-300 BCE	Y	R1a	R1548.SG	jewish	Monterotondo (Lazio, Rome)	27 BCE - 300 CE	R-F1019	ancestor_of_net	R1a	173	1
 -	Aigirly	AIG001	AIG001.AG	500-300 BCE	Y	A1	C1235.AG	xinjiang	Liushui (Xinjiang, Hetian(Hotan / Khotan) Region, Yutian (Keriya) County)	825-778 calBCE	Q-L330	ancestor_of_net	A1	178	1
-KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	Y	R-M417	A181029.AG	jewish	Árpás-Dombiföld-Szérűskert (Győr-Moson-Sopron County, Tét)	400-500 CE	R-FGC4547	ancestor_of_net	R-M417	178	1
-KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	Y	R-M417	ASZK-1.SG	jewish	Marosszentgyörgy-Kerekdomb (Mureș County, Gornești)	406-534 calCE (1648±18 BP) [R_Combine: (1648±18 BP, DeA-26539), (1616±19 BP, DeA-26559)]	R-CTS11616	ancestor_of_net	R-M417	178	1
 -	Kaynar-Bulak-2	DA229	DA229.SG	129-235 calCE (1855±20 BP, PSUAMS-9247)	Y	R-Y80262	C4279.AG.SG	xinjiang	Wulanbuluke (Xinjiang, Yili Region, Nileke County)	400-150 BCE	R-M417	descendant_of_net	R-M417	179	1
--	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	CL121.AG	jewish	Collegno (Piedmont, Turin)	550-650 CE	R-BY125315	ancestor_of_net	R-M269	180	1
--	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	RKF247.AG	jewish	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	550-850 CE	R-S7402	ancestor_of_net	R-M269	180	1
+-	Nurken-2	MJ-53	MJ-53.SG	400-200 BCE	Y	F	R9673.SG	jewish	Viminacium-Pirivoj (Branicevo District, Požarevac Municipality, Kostolac)	79-213 calCE (1900±20 BP, UCIAMS-237806)	R-Y88926	ancestor_of_net	F	179	1
+-	Aigirly	AIG005	AIG005.AG	81-220 calCE (1889±22 BP)	Y	R-M269	ldo060.SG	jewish	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	500-1000 CE	R-FGC55782	ancestor_of_net	R-M269	180	1
+-	Borovoye-Hillfort	BRV001	BRV001.AG	200 BCE - 100 CE	mt	N1a1a1a1a	I10944.AG	jewish	Himera (Sicily, Palermo, Termini Imerese)	480 BCE	N1a1a1a	descendant_of_net	N1a1a1a	180	1
 KZ_C01	Akbeit-1	AKB001	AKB001.AG	826-547 calBCE (2583±44 BP)	mt	H6a1a	C3642.AG	xinjiang	Shanpula (Sampula) (Xinjiang, Hetian Region, Luopu County)	50-250 BCE	H6a1a	exact	H6a1a	197	0
 KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	mt	T1a1	ASH068.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1370-1123 calBCE (2989±24 BP, MAMS-33790)	T1a1	exact	T1a1	250	0
 KZ_C03	Bisoba	BSB003	BSB003.AG	500-200 BCE	mt	T1a1	I14620.AG	lake_sevan	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	1042-906 calBCE (2815±20 BP, PSUAMS-7158)	T1a1	exact	T1a1	306	0
 KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	mt	T1a1	I6459.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1386-1212 calBCE (3025±20 BP, PSUAMS-3719)	T1a1	exact	T1a1	339	0
+KZ_C08	Kyzyl	KZL001	KZL001.AG	800-450 BCE	mt	I1a1	VK523.SG	jewish	Melem (Herstaen) (84/-) (Sør-Trøndelag, Bjugn)	1-1000 CE	I1a1	exact	I1a1	351	0
+KZ_C08	Kyzyl	KZL003	KZL003.AG	850-450 BCE	mt	I1a1	VK523.SG	jewish	Melem (Herstaen) (84/-) (Sør-Trøndelag, Bjugn)	1-1000 CE	I1a1	exact	I1a1	351	0
 KZ_C04	Kaspan-6	CSP003	CSP003.AG	1499 calBCE - 72 calCE (2560±321 BP)	Y	R-M417	BB2013.SG	dulan	Dulan Wayan Reservoir Site (Qinghai, Dulan County, Reshui Town)	670-798 calCE (1270±20 BP, LZU-18112)	R-M417	exact	R-M417	498	0
+KZ_C03	Bisoba	BSB003	BSB003.AG	500-200 BCE	mt	T1a1	SZ2.SG	jewish	Szólád (Somogy County, Kaposvár)	400-650 CE	T1a1	exact	T1a1	500	0
 KZ_C03	Bisoba	BSB003	BSB003.AG	500-200 BCE	mt	T1a1	ASH068.AG	mediterranean	Ashkelon (Southern District, Ashkelon)	1370-1123 calBCE (2989±24 BP, MAMS-33790)	T1a1	exact	T1a1	523	0
-KZ_C03	Bisoba	BSB003	BSB003.AG	500-200 BCE	mt	T1a1	SZ2.SG	jewish	Szólád (Somogy County, Kaposvár)	400-650 CE	T1a1	exact	T1a1	525	0
 KZ_C05	Taldy-2	MJ-51	MJ-51.SG	800-450 BCE	Y	R-M417	I2189.AG	mediterranean	Tel Megiddo (Jezreel Valley)	1600-1500 BCE	R-M417	exact	R-M417	600	0
 KZ_C03	Bisoba	BSB003	BSB003.AG	500-200 BCE	mt	T1a1	I6459.AG	mediterranean	Baq'ah (Balqa, Ardhah)	1386-1212 calBCE (3025±20 BP, PSUAMS-3719)	T1a1	exact	T1a1	612	0
-KZ_C07	Kaynbulak-2	KBU002	KBU002.AG	500-200 BCE	mt	I4a	I16744.AG	jewish	Hajdúböszörmény-Homokbánya-4 (Hajdú-Bihar County, Hajdúböszörmény)	600-650 CE	I4a	exact	I4a	625	0
-KZ_C07	Kaynbulak-2	KBU003	KBU003.AG	500-200 BCE	mt	I4a	I16744.AG	jewish	Hajdúböszörmény-Homokbánya-4 (Hajdú-Bihar County, Hajdúböszörmény)	600-650 CE	I4a	exact	I4a	625	0
-KZ_C03	Bisoba	BSB003	BSB003.AG	500-200 BCE	mt	T1a1	MGS055.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	T1a1	exact	T1a1	725	0
-KZ_C03	Bisoba	BSB003	BSB003.AG	500-200 BCE	mt	T1a1	KD-29.SG	jewish	Orosháza-Béketsz-Homokbánya (Békés County, Orosháza)	700-800 CE	T1a1	exact	T1a1	750	0
-KZ_C08	Kyzyl	KZL001	KZL001.AG	800-450 BCE	mt	I1a1	VK523.SG	jewish	Melem (Herstaen) (84/-) (Sør-Trøndelag, Bjugn)	1-1000 CE	I1a1	exact	I1a1	750	0
-KZ_C08	Kyzyl	KZL003	KZL003.AG	850-450 BCE	mt	I1a1	VK523.SG	jewish	Melem (Herstaen) (84/-) (Sør-Trøndelag, Bjugn)	1-1000 CE	I1a1	exact	I1a1	750	0
-KZ_C03	Bisoba	BSB003	BSB003.AG	500-200 BCE	mt	T1a1	A1814.AG	jewish	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	750-800 CE	T1a1+@152	exact	T1a1	775	0
+KZ_C07	Kaynbulak-2	KBU002	KBU002.AG	500-200 BCE	mt	I4a	I16744.AG	jewish	Hajdúböszörmény-Homokbánya-4 (Hajdú-Bihar County, Hajdúböszörmény)	600-650 CE	I4a	exact	I4a	700	0
+KZ_C07	Kaynbulak-2	KBU003	KBU003.AG	500-200 BCE	mt	I4a	I16744.AG	jewish	Hajdúböszörmény-Homokbánya-4 (Hajdú-Bihar County, Hajdúböszörmény)	600-650 CE	I4a	exact	I4a	700	0
+KZ_C03	Bisoba	BSB003	BSB003.AG	500-200 BCE	mt	T1a1	MGS055.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	T1a1	exact	T1a1	750	0
 KZ_C03	Bisoba	BSB003	BSB003.AG	500-200 BCE	mt	T1a1	ALT-596.SG	jewish	Alattyán-Tulát (Jász-Nagykun-Szolnok County, Jászapáti)	700-900 CE	T1a1	exact	T1a1	800	0
-KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	mt	T1a1	SZ2.SG	jewish	Szólád (Somogy County, Kaposvár)	400-650 CE	T1a1	exact	T1a1	866	0
+KZ_C03	Bisoba	BSB003	BSB003.AG	500-200 BCE	mt	T1a1	KD-29.SG	jewish	Orosháza-Béketsz-Homokbánya (Békés County, Orosháza)	700-800 CE	T1a1	exact	T1a1	800	0
+KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	mt	T1a1	SZ2.SG	jewish	Szólád (Somogy County, Kaposvár)	400-650 CE	T1a1	exact	T1a1	841	0
+KZ_C03	Bisoba	BSB003	BSB003.AG	500-200 BCE	mt	T1a1	A1814.AG	jewish	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	750-800 CE	T1a1+@152	exact	T1a1	850	0
 KZ_C05	Taldy-2	MJ-51	MJ-51.SG	800-450 BCE	Y	R-M417	BB2013.SG	dulan	Dulan Wayan Reservoir Site (Qinghai, Dulan County, Reshui Town)	670-798 calCE (1270±20 BP, LZU-18112)	R-M417	exact	R-M417	1020	0
-KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	mt	T1a1	MGS055.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	T1a1	exact	T1a1	1066	0
-KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	mt	T1a1	KD-29.SG	jewish	Orosháza-Béketsz-Homokbánya (Békés County, Orosháza)	700-800 CE	T1a1	exact	T1a1	1091	0
-KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	mt	T1a1	A1814.AG	jewish	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	750-800 CE	T1a1+@152	exact	T1a1	1116	0
+KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	mt	T1a1	MGS055.AG	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	650-800 CE	T1a1	exact	T1a1	1091	0
 KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	mt	T1a1	ALT-596.SG	jewish	Alattyán-Tulát (Jász-Nagykun-Szolnok County, Jászapáti)	700-900 CE	T1a1	exact	T1a1	1141	0
+KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	mt	T1a1	KD-29.SG	jewish	Orosháza-Béketsz-Homokbánya (Békés County, Orosháza)	700-800 CE	T1a1	exact	T1a1	1141	0
+KZ_C03	Bisoba	BSB001	BSB001.AG	773-541 calBCE (2493±24 BP)	mt	T1a1	A1814.AG	jewish	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	750-800 CE	T1a1+@152	exact	T1a1	1191	0
 KZ_C05	Taldy-2	TAL003	TAL003.AG	700-500 BCE	Y	R-YP1455	C1661.AG	xinjiang	Ayousaigoukou (Xinjiang, Yili Region, Xinyuan County)	1435-1469 calCE	R-YP1455	exact	R-YP1455	1835	0

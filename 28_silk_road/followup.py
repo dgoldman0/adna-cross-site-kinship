@@ -7,7 +7,7 @@ Deep zero-download follow-up evaluation of Study 28's two main leads:
      2. 3-reference-panel allele-frequency sensitivity (tibet_qinghai, nepal_himalaya, north_china).
      3. 6-substitution-class (C/T, A/G, A/C, A/T, C/G, G/T) & G/C-vs-A/T bias audit
         (genome-wide & chr11).
-     4. Reverse-direction 20-seed marker-priority stability check (reverse=True) on main & nepal.
+     4. Pair scheduling replay of 20-seed marker-priority stability on main & nepal.
   B. Hetian C388.AG x C392.AG (plus C390.AG x C402.AG control):
      1. 22-chromosome LOCO jackknife on genetic_kinship degree ladder (all & TV-before-spacing).
      2. Multi-reference + ANCESTRY-MATCHED allele-frequency sensitivity:
@@ -47,6 +47,7 @@ from adaptive import apply_quality, cross_fit
 from panels import digest, load_panel, moments, read, write
 from regional import compiler, regional_fit
 from regional_segments import engine as seg_engine, frozen_context
+from schedule_replay import check_schedule
 from stability import execute as run_stability
 import pedigree_model as pm
 from score import decode_calls, load_autosomal_map, pack_npz
@@ -145,13 +146,17 @@ def un_gated_hmm_check(site_name, fit_name, fit_groups, target_pair, pdict, raw_
     lookup = {(int(i), int(j)): k for k, (i, j) in enumerate(zip(data["i"], data["j"], strict=True))}
     k = lookup[(ia, ib)]
 
-    # Run stability.execute BOTH forward and reverse for Dulan (where trigger==1)
+    # Replay pair scheduling for Dulan (where trigger==1)
     # and call the pinned Viking thinned HMM directly for C388xC392 (even when trigger==0)!
     res_rows = []
     if data["ratio"][0, k] <= 0.95 and data["z"][0, k] >= 4.43 and data["z"][1, k] >= 2.0:
         for rev in (False, True):
             batch = run_stability(f"fu_{site_name}_{fit_name}_{'rev' if rev else 'fwd'}", p, fit, data, [k], PILOT_FILE, workers, reverse=rev)
             row, _, _, _ = batch[0]
+            if rev:
+                check_schedule(original_run, row)
+            else:
+                original_run = row
             res_rows.append(dict(
                 site=site_name, fit=fit_name, a=target_pair[0], b=target_pair[1],
                 direction="reverse" if rev else "forward",
@@ -426,7 +431,7 @@ def main():
         d_sub.extend(substitution_audit("BB2005", "BB2011", d_sc["BB2005"], d_sc["BB2011"], ones_tq, zeros_tq, sub_classes, smap.chrom != 11, "non_chr11"))
         write(d_out / "followup_substitutions.tsv", d_sub)
 
-        # A4. Reverse-direction 20-seed marker-priority stability on main & nepal
+        # A4. Replay 20-seed marker-priority stability on main and Nepal
         d_rev_rows = []
         for fname, fgroups in (("main", {"focal", "tibet_qinghai"}), ("nepal", {"focal", "nepal_himalaya"})):
             d_rev_rows.extend(un_gated_hmm_check("dulan", fname, fgroups, ("BB2005", "BB2011"), d_pdict, raw_dict, snp_path, snp_sha, tmp, args.workers))

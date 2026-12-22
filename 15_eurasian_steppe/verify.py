@@ -16,6 +16,9 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
+sys.path.insert(0, str(ROOT / "03_adaptive_kinship"))
+from schedule_replay import check_export
+
 
 SUBSTUDIES = ("xiongnu_mongolia", "iron_age_kazakhstan")
 EXPECTED_ARM_KEYS = {
@@ -122,6 +125,7 @@ def main():
     ):
         sdir = HERE / sub
         sout = sdir / "outputs"
+        check_export(sout, read_tsv)
         inputs = read_tsv(sout / "inputs.tsv")
         req(len(inputs) >= 5, f"Missing input hashes in {sub}")
         req(all("public_source_accession" in r and r["public_source_accession"] for r in inputs),
@@ -132,7 +136,13 @@ def main():
         req(len(read_tsv(sout / "identity_centers.tsv")) == 22, f"Expected 22 identity centers in {sub}")
         req(len(read_tsv(sout / "trios.tsv")) == 12, f"Expected 12 trio mode rows in {sub}")
         req(len(read_tsv(sout / "trio_centres.tsv")) == 36, f"Expected 36 trio centre rows in {sub}")
-        req(len(read_tsv(sout / "lineage_matches.tsv")) > 500, f"Unexpectedly small lineage table in {sub}")
+        lin = read_tsv(sout / "lineage_matches.tsv")
+        close = [r for r in lin if r["within_180yr"] == "1"]
+        counts = len(lin), len(close), sum(r["match_type"] == "exact" for r in close)
+        req(counts == ((662, 655, 63) if n_focal == 77 else (1000, 976, 99)), f"Chronology changed in {sub}")
+        req(all(r["net_person"] != r["focal_id"] for r in lin), "Self match")
+        req(not any(r["focal_master"] == "DEL001" and r["net_person"] == "KRY001.AG"
+                    for r in close), "244-year minimum birth gap was compressed")
 
         check_panel_and_evidence(sdir, n_focal, n_links, n_arms, args.builder)
 
@@ -164,6 +174,8 @@ def main():
     req(kz_trios[("BRE003,BRE005,BRE009", "tv")]["centres_within_2ll"] == "BRE009", "Berel TV hub BRE009 check")
     req(kz_trios[("AKB001,KSH001,NUR002", "all")]["centres_within_2ll"] == "AKB001", "Tasmola hub AKB001 check")
 
+    dates = {r["person"]: r for r in read_tsv(HERE / "outputs/registry_dates.tsv")}
+    req(len(dates) == 1000 and dates["KRY001.AG"]["first_birth"] == "264", "Registry date bounds")
     # Verify extended trees.tsv and lineage_inputs.tsv
     trees = read_tsv(HERE / "outputs/trees.tsv")
     req(len(trees) >= 2000, f"Expected >= 2000 reference tree nodes, got {len(trees)}")

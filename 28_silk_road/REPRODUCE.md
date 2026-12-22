@@ -1,6 +1,6 @@
 # Reproducing Study 28 (`28_silk_road/`)
 
-All analyses read public `AADR v66.p1` files (`doi:10.7910/DVN/FFIDCW`), pinned `03_adaptive_kinship` code, pinned `genetic-network-discovery` (`9918977b19a82bdccd97ec60a1e3246dcb81660a`), and the pinned `837`-person `genetic-networks/current` release (`d59993f6d77ef741a91fb700c0747d34860d5278f9ede1f77550eba7f4d290c5`) read-only with zero sequencing downloads.
+All analyses read public `AADR v66.p1` files (`doi:10.7910/DVN/FFIDCW`), pinned `03_adaptive_kinship` code, pinned `genetic-network-discovery` (`9918977b19a82bdccd97ec60a1e3246dcb81660a`), and the pinned `837`-person archived registry release (`d59993f6d77ef741a91fb700c0747d34860d5278f9ede1f77550eba7f4d290c5`) read-only with zero sequencing downloads.
 
 ## 1. Offline verification (tracked tables only)
 
@@ -34,7 +34,7 @@ OPENBLAS_NUM_THREADS=1 \
   python3 -B audit_and_export.py --archive "$AADR" --builder "$DISCOVERY"
 
 # 4. Run deep follow-up robustness suite: 22-chr LOCO jackknife, multi-reference &
-#    ancestry-matched sensitivity, 6-class substitution audit, forward/reverse stability,
+#    ancestry-matched sensitivity, 6-class substitution audit, stability with a scheduling replay,
 #    and un-gated Stage-2 pHMM for Hetian C388 x C392 (~65 s at 12 workers)
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
   python3 -B followup.py --archive "$AADR" --builder "$DISCOVERY" --workers 12
@@ -44,7 +44,7 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
 # 5. Freeze Xinjiang roster, exclusions, controls, and archive checksums
 python3 -B xinjiang/cohort.py --archive "$AADR"
 
-# 6. Run identity audit, 3 era-stratified adaptive + forward/reverse stability fits,
+# 6. Run identity audit, 3 era-stratified adaptive + stability with a scheduling replay fits,
 #    single-allele IBD spans, hub-centered 70-model trios, and panel export (~85 s at 12 workers)
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
   python3 -B xinjiang/score.py --archive "$AADR" --builder "$DISCOVERY" --workers 12
@@ -67,3 +67,23 @@ python3 -B lineages.py --registry "$REGISTRY" --builder "$DISCOVERY" --refs "$RE
 # 9. Verify all Study 28 outputs (28A, 28B, and 28C)
 python3 -B verify.py --builder "$DISCOVERY"
 ```
+
+## Corrected calendar and seven-panel comparison
+
+The lineage commands resolve the exact archives under `releases/` and
+check their manifests. In the original five-panel input list the hashes
+matched 7cc79ffb although the label named d59993f6. The two releases
+differ in source and release metadata. Their people, links, birth records
+and projected calls agree. The corrected five-panel run uses d59993f6
+as registered. Keep the original 103 autosomal scores at revision e2787ea
+separate from this replay. From the study directory, with Discovery
+9d142de and the archived seven-panel release dcf30796, run
+
+```sh
+python3 -B cross_panel_targets.py --registry "$REGISTRY" --builder "$DISCOVERY"
+python3 -B cross_panel_check.py --archive "$AADR" --builder "$DISCOVERY" --targets outputs/cross_panel_targets.tsv
+python3 -B cross_panel_targets.py --registry "$REGISTRY" --builder "$DISCOVERY" --check
+python3 -BS verify.py --builder "$DISCOVERY"
+```
+
+The complete 107-pair comparison took 38 seconds with one numerical thread.

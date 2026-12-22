@@ -6,7 +6,7 @@ Compute-host scorer for Study 15 (15_eurasian_steppe):
 
 Runs strictly on public AADR v66.p1 files using the full modernized toolkit:
   1. 22-autosome identity/duplicate audit across every focal pair (and focal x ref).
-  2. 03_adaptive_kinship cross-fitted adaptive screen, regional fit, forward & reverse
+  2. 03_adaptive_kinship cross-fitted adaptive screen, regional fit, schedule replay of
      20-seed marker-priority stability, and window ref/alt balance across primary and
      two independent sensitivity fits per substudy.
   3. Scoped distant-kinship review (03_adaptive_kinship/followup/ rules):
@@ -46,6 +46,7 @@ from prepare import stream_aadr
 from adaptive import REASONS, apply_quality, cross_fit
 from panels import digest, load_panel, moments, read, write
 from regional import compiler, regional_fit
+from schedule_replay import check_schedule, reproducible
 from stability import execute
 import pedigree_model as pm
 from score import decode_calls, load_autosomal_map, pack_npz, window_audit
@@ -217,14 +218,15 @@ def run_fit(sub_name, fit_name, sub_list, rel_map, held_pairs, pdict, raw_dict, 
         if is_trig or is_ctrl or is_xsite_cand:
             selected.append(k)
 
-    batch_fwd = execute(f"{sub_name}_{fit_name}_fwd", p, fit, data, selected, PILOT_FILE, workers, reverse=False)
-    batch_rev = execute(f"{sub_name}_{fit_name}_rev", p, fit, data, selected, PILOT_FILE, workers, reverse=True)
+    first_batch = execute(f"{sub_name}_{fit_name}_fwd", p, fit, data, selected, PILOT_FILE, workers, reverse=False)
+    replay_batch = execute(f"{sub_name}_{fit_name}_rev", p, fit, data, selected, PILOT_FILE, workers, reverse=True)
 
     def as_int_or_na(v):
         return "NA" if str(v) in ("NA", "", "-") else int(v)
 
     pair_rows, win_rows = [], []
-    for k, (rf, _, _, _), (rr, _, _, _) in zip(selected, batch_fwd, batch_rev, strict=True):
+    for k, (rf, _, _, _), (rr, _, _, _) in zip(selected, first_batch, replay_batch, strict=True):
+        check_schedule(rf, rr)
         i, j = int(data["i"][k]), int(data["j"][k])
         a, b = sorted((p.rows[i]["master_id"], p.rows[j]["master_id"]))
         pa, pb = pdict[a], pdict[b]
@@ -313,7 +315,7 @@ def run_fit(sub_name, fit_name, sub_list, rel_map, held_pairs, pdict, raw_dict, 
              "pair_role", "geography", "priority_votes_fwd", "priority_votes_rev"],
         )
     f_trigs = [r for r in pair_rows if r["pair_role"] == "focal" and r["trigger"] == 1]
-    f_repro = [r for r in f_trigs if r["joint"] == 1 and isinstance(r["priority_votes_fwd"], int) and r["priority_votes_fwd"] >= 11]
+    f_repro = [r for r in f_trigs if r["joint"] == 1 and reproducible(r)]
     f_xsite = [r for r in f_trigs if r["geography"] == "cross_site"]
     f_ctrls = [r for r in pair_rows if r["pair_role"] == "focal" and r["recorded"] != "-"]
     log(f"  {sub_name}/{fit_name}: n={len(p.rows)}, scored={len(data['i'])}, focal_trig={len(f_trigs)} (repro={len(f_repro)}, xsite={len(f_xsite)}), focal_ctrls={sum(1 for r in f_ctrls if r['trigger']==1)}/{len(f_ctrls)}")
@@ -643,8 +645,7 @@ def export_panel(sub_name, panel_title, protocol, focal_dict, main_leads, main_w
         if (
             r["trigger"] == 1
             and r["joint"] == 1
-            and isinstance(r["priority_votes_fwd"], int)
-            and r["priority_votes_fwd"] >= 11
+            and reproducible(r)
             and float(w["all_observed"]) < float(w["all_expected"])
             and float(w["tv_observed"]) < float(w["tv_expected"])
             and int(w["both_alleles_excess"]) == 1
@@ -816,7 +817,7 @@ def main():
                 if fname == "main":
                     main_leads, main_wins, p_main, fit_main, data_main = leads, wins, p_obj, fit_obj, data_obj
                 f_trigs = [r for r in leads if r["pair_role"] == "focal" and r["trigger"] == 1]
-                f_repro = [r for r in f_trigs if r["joint"] == 1 and isinstance(r["priority_votes_fwd"], int) and r["priority_votes_fwd"] >= 11]
+                f_repro = [r for r in f_trigs if r["joint"] == 1 and reproducible(r)]
                 f_xsite = [r for r in f_trigs if r["geography"] == "cross_site"]
                 f_ctrls = [r for r in leads if r["pair_role"] == "focal" and r["recorded"] != "-"]
                 row_s = dict(
@@ -826,7 +827,7 @@ def main():
                     focal_within_site=len(f_trigs) - len(f_xsite), focal_cross_site=len(f_xsite),
                     focal_controls=len(f_ctrls),
                     focal_controls_triggered=sum(1 for r in f_ctrls if r["trigger"] == 1),
-                    focal_controls_reproducible=sum(1 for r in f_ctrls if r["trigger"] == 1 and r["joint"] == 1 and isinstance(r["priority_votes_fwd"], int) and r["priority_votes_fwd"] >= 11),
+                    focal_controls_reproducible=sum(1 for r in f_ctrls if r["trigger"] == 1 and r["joint"] == 1 and reproducible(r)),
                 )
                 sub_summary.append(row_s)
                 global_summary.append(row_s)

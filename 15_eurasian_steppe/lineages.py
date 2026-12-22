@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Compare Study 15 (Xiongnu Mongolia and Iron Age Kazakhstan) focal uniparental
-lineages and burial dates against the 1,000-person 7-panel genetic-networks/current
+lineages and burial dates against the 1,000-person 7-panel pinned genetic-networks
 release using genetic-network-discovery's official Evidence loader and pinned
 YFull 14 + PhyloTree RSRS 17.2 trees. Also extends 28_silk_road/outputs/trees.tsv
 with exact-name YFull 14 and PhyloTree RSRS 17.2 paths for both Study 15 cohorts.
@@ -16,7 +16,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 OUT = HERE / "outputs"
 
-sys.path.insert(0, str(ROOT / "03_adaptive_kinship"))
+sys.path[:0] = [str(ROOT), str(ROOT / "03_adaptive_kinship")]
+import registry_dates
 from panels import digest, read, write
 
 REGISTRY_RELEASE = "dcf30796a3b723b9e0aa716a14a69ad2887b56ec6455d699bf11bcc13b4b2a11"
@@ -64,12 +65,6 @@ def lineage_path(node, par_map):
     return list(reversed(out))
 
 
-def min_birth_gap(early1, late1, early2, late2):
-    b1_lo, b1_hi = early1 - 100, late1
-    b2_lo, b2_hi = early2 - 100, late2
-    return max(0, max(b1_lo, b2_lo) - min(b1_hi, b2_hi))
-
-
 def compare_branches(raw1, p1, raw2, p2):
     if raw1 == raw2:
         return "exact", raw1
@@ -90,28 +85,17 @@ def main():
     args = ap.parse_args()
 
     sys.path.insert(0, str(args.builder.resolve()))
-    from genetic_network.model import Panel
-    from genetic_network.lineages import read as read_jsonl
-    from genetic_network.lineages.evidence import Evidence
-
-    release_dir = args.registry / "current"
-    panel = Panel.read(release_dir / "merged.jsonl")
-    mapping = read_jsonl(release_dir / "context/merged/lineages.jsonl")
-    sources = {
-        n: (Panel.read(release_dir / f"{n}.jsonl"), read_jsonl(release_dir / f"context/{n}/lineages.jsonl"))
-        for n in NETWORKS
-    }
-    ev = Evidence(panel, mapping, sources)
+    from genetic_network.chronology import Birth
+    release_dir = args.registry / "releases" / REGISTRY_RELEASE
+    panel, ev, times, audit = registry_dates.load(args.registry, REGISTRY_RELEASE, NETWORKS)
     par_maps = load_reference_trees(args.refs)
 
-    net_births = {}
-    ped_path = release_dir / "context/merged/pedigrees.jsonl"
-    if ped_path.exists():
-        for line in ped_path.open(encoding="utf-8"):
-            d = json.loads(line)
-            if d.get("kind") == "birth":
-                net_births[d["person"]] = (int(d["early"]), int(d["late"]))
-
+    # Preserve the provenance of each date, including missing or held dates.
+    write(OUT / "registry_dates.tsv", [
+        dict(person=k, source=audit[k][0], reason=audit[k][1],
+             first_birth=t.first if t else "NA", last_birth=t.last if t else "NA")
+        for k, t in sorted(times.items())
+    ])
     net_calls = {"Y": [], "mt": []}
     for obs in ev.observations.values():
         sys_k = obs["system"]
@@ -124,20 +108,13 @@ def main():
             continue
         pid = obs["person"]
         pmeta = panel.people[pid]
-        if pid in net_births:
-            b_lo, b_hi = net_births[pid]
-            early, late = b_lo + 100, b_hi
-        else:
-            mc = float(pmeta.get("mean_ce", 0))
-            early, late = int(round(mc)) - 100, int(round(mc)) + 100
         net_calls[sys_k].append(dict(
             person=pid,
             master_id=pmeta.get("master_id", pid),
             networks=",".join(pmeta.get("networks", [])),
             site=pmeta.get("site", ""),
             date=pmeta.get("date", ""),
-            early=early,
-            late=late,
+            birth=times[pid],
             raw_branch=obs["branch"],
             norm_branch=br,
             path=lineage_path(br, par_maps[sys_k]),
@@ -155,7 +132,7 @@ def main():
         self_overlap = sorted({fp["genetic_id"] for fp in focal if fp["genetic_id"] in panel.people})
         matches = []
         for fp in focal:
-            fe, fl = int(fp["early"]), int(fp["late"])
+            birth = Birth.observed(int(fp["early"]), int(fp["late"]), 0, 100)
             cid = member_cluster.get(fp["master_id"], "-")
             for sys_k, col in (("Y", "y"), ("mt", "mt")):
                 raw_q = fp[col]
@@ -168,9 +145,9 @@ def main():
                         continue
                     state, shared = compare_branches(norm_q, q_path, nc["norm_branch"], nc["path"])
                     if state != "none":
-                        gap = min_birth_gap(fe, fl, nc["early"], nc["late"])
+                        gap = registry_dates.minimum_gap(birth, nc["birth"])
                         # Keep compact high-value rows: either within 180 yr birth gap OR exact match on a cluster member
-                        if gap <= 180 or (cid != "-" and state == "exact"):
+                        if registry_dates.within(gap) or (cid != "-" and state == "exact"):
                             matches.append(dict(
                                 cluster_id=cid,
                                 focal_site=fp["site"],
@@ -186,10 +163,10 @@ def main():
                                 net_branch=nc["raw_branch"],
                                 match_type=state,
                                 shared_node=shared,
-                                min_birth_gap_yr=gap,
-                                within_180yr=int(gap <= 180),
+                                min_birth_gap_yr=gap if gap is not None else "NA",
+                                within_180yr=int(registry_dates.within(gap)),
                             ))
-        matches.sort(key=lambda r: (r["min_birth_gap_yr"], r["match_type"] != "exact", r["system"] != "Y", r["focal_master"], r["net_person"]))
+        matches.sort(key=lambda r: (registry_dates.sort_gap(r), r["match_type"] != "exact", r["system"] != "Y", r["focal_master"], r["net_person"]))
         cols = [
             "cluster_id", "focal_site", "focal_master", "focal_id", "focal_date", "system",
             "focal_branch", "net_person", "net_panels", "net_site", "net_date", "net_branch",

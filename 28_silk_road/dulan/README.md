@@ -1,6 +1,6 @@
 # Dulan Wayan Reservoir, Qinghai (`28_silk_road/dulan/`)
 
-**`BB2005.SG` (`658–775 calCE`, male, `Y = O-F20067`, `mt = D4j1b`) and `BB2011.SG` (`605–665 calCE`, female, `mt = M9a1b1`) show consistent second-degree kinship across all three independent reference panels, forward and reverse 20-seed marker-priority stability checks, 22-chromosome leave-one-chromosome-out (LOCO) jackknifes on both all markers and transversions, six-class substitution audits, and all eight three-person `genetic_kinship.fit_trio` tests.** Neither `AADR v66.p1` (`Family relations = ..`) nor the original publication (*Zhu et al. 2022, iScience*, `doi:10.1016/j.isci.2022.105636`, which ran `lcMLkin` and reported no relationships closer than second-degree) annotated this pair.
+**`BB2005.SG` (`658–775 calCE`, male, `Y = O-F20067`, `mt = D4j1b`) and `BB2011.SG` (`605–665 calCE`, female, `mt = M9a1b1`) show consistent second-degree kinship across all three independent reference panels, 20-seed marker-priority checks, 22-chromosome leave-one-chromosome-out (LOCO) jackknifes on both all markers and transversions, six-class substitution audits, and all eight three-person `genetic_kinship.fit_trio` tests.** Neither `AADR v66.p1` (`Family relations = ..`) nor the original publication (*Zhu et al. 2022, iScience*, `doi:10.1016/j.isci.2022.105636`, which ran `lcMLkin` and reported no relationships closer than second-degree) annotated this pair.
 
 [People](outputs/people.tsv) · [Excluded](outputs/excluded.tsv) · [Recorded controls](outputs/relationships.tsv) · [Identity check](outputs/identity.tsv) · [Main pairs](outputs/main_pairs.tsv) · [Nepal pairs](outputs/nepal_pairs.tsv) · [North China pairs](outputs/north_china_pairs.tsv) · [Chromosome audit](outputs/chrom_audit.tsv) · [Trios](outputs/trios.tsv) · [LOCO jackknife](outputs/followup_loco.tsv) · [Reference sensitivity](outputs/followup_ref_sensitivity.tsv) · [Substitution audit](outputs/followup_substitutions.tsv) · [Orientation check](outputs/followup_orientation.tsv) · [Portable panel](outputs/panel.jsonl)
 
@@ -15,13 +15,13 @@ On the 22-autosome identity audit ([`outputs/identity.tsv`](outputs/identity.tsv
 
 ## Adaptive screen, positive controls & 20-seed stability
 
-| Fit | Controls triggered / scored | Controls reproducible (`>= 11/20`) | `BB2005 × BB2011` overlap (all / TV) | Ratio (all / TV) | `z` / `z_tv` | Rank by `z` | Baseline coincident span | Priority votes fwd / rev (`>= 11/20`) | Density votes | Disposition |
+| Fit | Controls triggered / scored | Controls reproducible (`>= 11/20`) | `BB2005 × BB2011` overlap (all / TV) | Ratio (all / TV) | `z` / `z_tv` | Rank by `z` | Baseline coincident span | Priority votes (`>= 11/20`) | Density votes | Disposition |
 |---|---:|---:|---:|---:|---:|---:|---|---:|---:|---|
-| `main` (`tibet_qinghai`) | **24 / 24** | **24 / 24** | `21,962 / 4,438` | `0.8437 / 0.8424` | `12.36 / 6.34` | 24 / 7,472 | `chr11:32.99–115.59 cM` | **19 / 20** (rev **19 / 20**, `chr11:33.23–45.23`) | 20 / 20 | `segment` (`stable`) |
-| `nepal` (`nepal_himalaya`) | **4 / 5** (`L1×L2` `z=4.29`) | **4 / 5** | `22,216 / 4,739` | `0.8455 / 0.8495` | `12.94 / 6.72` | 6 / 728 | `chr11:15.30–112.58 cM` | **12 / 20** (rev **12 / 20**, `chr11:19.56–31.56`) | 20 / 20 | `segment` (`stable`) |
+| `main` (`tibet_qinghai`) | **24 / 24** | **24 / 24** | `21,962 / 4,438` | `0.8437 / 0.8424` | `12.36 / 6.34` | 24 / 7,472 | `chr11:32.99–115.59 cM` | **19 / 20** (`chr11:33.23–45.23`) | 20 / 20 | `segment` (`stable`) |
+| `nepal` (`nepal_himalaya`) | **4 / 5** (`L1×L2` `z=4.29`) | **4 / 5** | `22,216 / 4,739` | `0.8455 / 0.8495` | `12.94 / 6.72` | 6 / 728 | `chr11:15.30–112.58 cM` | **12 / 20** (`chr11:19.56–31.56`) | 20 / 20 | `segment` (`stable`) |
 | `north_china` | — | — | `19,781 / 4,361` | `0.8435 / 0.8557` | `13.14 / 6.40` | **1 / 418** | none | NA | NA | `genome` |
 
-No other Dulan pair (`44/45`) and no Dulan × reference pair triggered the adaptive screen in any fit (next highest Dulan pair: `BB2009 × BB2012` at `z = 3.06 / z_tv = 2.30` on `4,400` shared SNPs). Reversing the marker-thinning direction (`reverse=True`, [`outputs/followup_orientation.tsv`](outputs/followup_orientation.tsv)) returned the exact same consensus window and vote counts on both `main` (`19/20`, `chr11:33.23–45.23 cM`, density `20/20`) and `nepal` (`12/20`, `chr11:19.56–31.56 cM`, density `20/20`).
+No other Dulan pair (`44/45`) and no Dulan × reference pair triggered the adaptive screen in any fit (next highest Dulan pair: `BB2009 × BB2012` at `z = 3.06 / z_tv = 2.30` on `4,400` shared SNPs). The [scheduling replay](outputs/followup_orientation.tsv) repeated one pair per fit. Changing the order of one pair leaves its markers unchanged. The 19 and 12 votes each come from 20 draws.
 
 ## Deep follow-up robustness checks (`followup_*.tsv`)
 
@@ -57,4 +57,4 @@ Testing all eight remaining Dulan burials alongside `(BB2005, BB2011)` across al
 
 ## Registry lineage comparison & portable panel
 
-Against the 837-person `genetic-networks/current` release ([`outputs/lineage_matches.tsv`](outputs/lineage_matches.tsv)), `50` compatible uniparental matches emerged (`34` within `180` years; `2` exact within `180` years, both basal `mt = D4` in `BB2004.SG` matching Austrian Early Medieval Avar burials `LEO020.AG` and `LEO139.AG` carrying `D4+195`). Because `BB2005.SG × BB2011.SG` passed every pre-registered requirement across highland reference fits, a standalone portable panel ([`outputs/panel.jsonl`](outputs/panel.jsonl)) and companion evidence record ([`outputs/evidence.jsonl`](outputs/evidence.jsonl)) are exported here without modifying `genetic-networks/current`.
+Against the 837-person archived registry release ([`outputs/lineage_matches.tsv`](outputs/lineage_matches.tsv)), `50` compatible uniparental matches emerged (`33` within `180` years; `2` exact within `180` years, both basal `mt = D4` in `BB2004.SG` matching Austrian Early Medieval Avar burials `LEO020.AG` and `LEO139.AG` carrying `D4+195`). Because `BB2005.SG × BB2011.SG` passed every pre-registered requirement across highland reference fits, a standalone portable panel ([`outputs/panel.jsonl`](outputs/panel.jsonl)) and companion evidence record ([`outputs/evidence.jsonl`](outputs/evidence.jsonl)) are exported here without modifying `genetic-networks/current`.

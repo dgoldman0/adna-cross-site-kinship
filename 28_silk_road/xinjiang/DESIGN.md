@@ -36,3 +36,10 @@ During the Hetian background-rank audit ([`../hetian/outputs/background_comparis
    - Compare all members of triggered Xinjiang family clusters against the 837-person `genetic-networks/current` release (`genetic_network.lineages`, YFull 14 & PhyloTree RSRS 17.2).
    - Export a standalone validated `28_silk_road/xinjiang/outputs/panel.jsonl` and `evidence.jsonl` containing only qualifying pairs passing identity, genome-wide, reproducible-segment (`>= 11/20`), both-allele, and chronological review (without modifying `genetic-networks/current`).
 6. **Offline Regression Verification (`xinjiang/verify.py`):** Independently validates hashes, roster/exclusion counts, identity holds, control recovery, cross-fit consistency, trio summaries, and `panel.jsonl` schema conformance.
+
+## Correction to the stability test
+
+The original stability call repeated the same marker draws in reverse
+pair scheduling order. The vote columns document a deterministic replay.
+They leave the proposed marker orientation check open. Preserve all
+original calls and require agreement between the replay columns.

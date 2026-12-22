@@ -13,3 +13,17 @@ This design pre-registers two independent Eurasian Steppe kinship networks in pu
 4. **Unordered 152-history joint trios (`Genetic Kinship 0.2.1` `fit_unordered_trio`):** Run on every connected `>= 3`-person family cluster (ordinary and newly closed distant clusters) across all three possible centre assignments on common `0.05 cM` all-marker and transversion-before-spacing maps.
 5. **Registry compatibility & standalone portable panels:** Export validated standalone `panel.jsonl` (`schema: 1`, `build: "GRCh37"`, `min_cm: "4"`) and `evidence.jsonl` (`birth` with `"?"` for `sex = U`; `arm` with `"recorded"` / `"screen_segment"` / `"hold"`, `detection: null`) only for pairs passing identity, genome-wide, reproducible-segment (`>= 11/20` fwd & rev), both-allele, and chronological review (`date_gap_yr == 0`), plus uniparental lineage comparison against the `1,000`-person 7-panel `genetic-networks/current` release (`dcf30796a3b723b9e0aa716a14a69ad2887b56ec6455d699bf11bcc13b4b2a11`). Distant-kinship research leads remain outside `panel.jsonl`.
 6. **Offline verification (`verify.py`):** Standalone regression verification of SHA-256 manifests, identity holds, control recovery, cross-fit replication, unordered trios, distant-kin audits, and `panel.jsonl` conformance.
+
+## Correction to the interpretation of stability and dates
+
+The two orders in steps 2 and 5 refer to pair scheduling. Each pair
+has 20 priority draws. Replaying the schedule must reproduce both votes
+and windows. A check from the other end of a chromosome is a separate
+sensitivity analysis. In the original step 3 code, chromosome omissions
+and substitutions ran only for pairs with a common 12 cM interval or
+log likelihood ratios of at least 15 overall and 8 on transversions.
+This left two nominated triangle closures without those diagnostics.
+
+Use the archived seven-panel release. Registry birth bounds take
+precedence. For explicit burial ranges use ages 0–100 years. Dates on
+hold or unknown cannot satisfy the 180-year criterion.
