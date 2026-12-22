@@ -1,0 +1,1155 @@
+master_id	genetic_id	source_row	site	date	damage	panels	hold	assessment	sex	skeletal_code	mt	y	first	last	years	ages	basis
+3DT26	3DT26.SG	7743	Driffield Terrace	50-350 CE	0	mediterranean	0	Pass	M	3DT26	H5	J-BY81244	-50	350	401	1	birth
+A1806	A1806.AG	6529	Szarvas-Kovács-halom-8 / 1	600-700 CE	0	jewish	0	Pass	F	site 8/1/33.grave (AC6)	D4i2	n/a (female)	500	700	101	101	burial
+A1810	A1810.AG	6550	Kunszállás-Fülöpjakab	700-800 CE	0	jewish	0	Pass	F	14 (AC10)	U5b1b	n/a (female)	600	800	101	101	burial
+A181015	A181015.AG	6535	Kecskemét-Mindszenti-dűlő-2	400-500 CE	0	jewish	0	Pass	M	SNR 3817 (MKC03/ LS1.3)	U2e1h	I-S2202	300	500	101	101	burial
+A181024	A181024.AG	6544	Hajdúnánás-Fürj-halom-dűlő-2-M3 / 40A	350-450 CE	0	jewish	0	Pass	F	23/41 (MKC12/ LS1.12)	J1c3	n/a (female)	250	450	101	101	burial
+A181025	A181025.AG	6545	Hajdúnánás-Fürj-halom-dűlő-2-M3 / 40A	350-450 CE	0	jewish	0	Pass	M	27/46 (MKC13/ LS1.13)	T2b	G-FGC1053	250	450	101	101	burial
+A181029	A181029.AG	6549	Árpás-Dombiföld-Szérűskert	400-500 CE	0	jewish	0	Pass	M	1. grave (MKC17/ LS1.17)	H5	R-FGC4547	300	500	101	101	burial
+A1812	A1812.AG	6552	Kunszállás-Fülöpjakab	600-700 CE	0	jewish	0	Pass	M	32 (AC12)	F1b1f	N-Y16313	500	700	101	101	burial
+A1814	A1814.AG	6554	Kunszállás-Fülöpjakab	750-800 CE	0	jewish	0	Pass	M	59 (AC14)	T1a1+@152	N-F22331	650	800	51	101	burial
+A1824	A1824.AG	6561	Kölked-Feketekapu	600-650 CE	0	jewish	0	Pass	M	107 (AC24)	K1a17a	R-Z283	500	650	51	101	burial
+ADN001	ADN001.AG	2718	Anderten	600-1000 CE	0	jewish	0	Pass	M	24033	H56	J-FGC53823	500	1000	401	101	burial
+AH1	AH1.SG	7642	Tepe-Abdul-Hosein	8250-7700 BCE	0	middle_east	0	Pass	F	13030	R2	n/a (female)	-8350	-7700	651	1	birth
+AH2	AH2.SG	7643	Tepe-Abdul-Hosein	8202-7752 calBCE (8833±41 BP, MAMS-25472)	0	middle_east	0	Pass	M	19001-SK#1	R2	J-Y143912	-8302	-7752	551	1	birth
+AH4	AH4.SG	7644	Tepe-Abdul-Hosein	8201-7751 calBCE (8832±41 BP, MAMS-25473)	0	middle_east	0	Pass	F	10035	T2c	n/a (female)	-8301	-7751	551	1	birth
+AHPS206W	AHPS206W.SG	4409	Bodajk-Homoki-dűlő	700-900 CE	0	jewish	0	Pass	U	19, AHPS206W	..	n/a (sex unknown)	600	900	201	101	burial
+AIG001	AIG001.AG	4698	Aigirly	500-300 BCE	0	iron_age_kazakhstan	0	Pass	M	AIG001.A	U4a1	A1	-600	-300	301	1	birth
+AIG002	AIG002.AG	4699	Aigirly	500-300 BCE	0	iron_age_kazakhstan	0	Pass	M	AIG002.A	D4j3a	R-YP4926	-600	-300	301	1	birth
+AIG003	AIG003.AG	4700	Aigirly	386-203 calBCE (2236±24 BP)	0	iron_age_kazakhstan	0	Pass	F	AIG003.A	U2e1b	n/a (female)	-486	-203	284	1	birth
+AIG005	AIG005.AG	4701	Aigirly	81-220 calCE (1889±22 BP)	0	iron_age_kazakhstan	0	Pass	M	AIG005.A	K2a5b	R-M269	-19	220	240	1	birth
+AIG006	AIG006.AG	4702	Aigirly	500-300 BCE	0	iron_age_kazakhstan	0	Pass	M	AIG006.A	U5a1g1	R1a	-600	-300	301	1	birth
+AKB001	AKB001.AG	4703	Akbeit-1	826-547 calBCE (2583±44 BP)	0	iron_age_kazakhstan	0	Pass	M	AKB001.A	H6a1a	R-YP1548	-926	-547	380	1	birth
+ALT-369	ALT-369.SG	5774	Alattyán-Tulát	700-900 CE	0	jewish	0	Pass	U	ALTper369(3590;369)	T2a1b1a	E-FT5101	600	900	201	101	burial
+ALT-442	ALT-442.SG	5777	Alattyán-Tulát	600-800 CE	0	jewish	0	Pass	U	ALTper442(3624;442)	K2a6	E-BY6375	500	800	201	101	burial
+ALT-596	ALT-596.SG	5778	Alattyán-Tulát	700-900 CE	0	jewish	0	Pass	F	ALTper596(3665;596)	T1a1	n/a (female)	600	900	201	101	burial
+ARK-38	ARK-38.SG	5796	Árkus-Homokbánya	657-775 calCE (1309±26 BP, DeA-22535)	0	jewish	0	Pass	F	ARKper38(12594;38)	U5a2b	n/a (female)	557	775	119	101	burial
+ASH008	ASH008.AG	4100	Ashkelon	1259-1020 calBCE (2941±31 BP, MAMS-30688)	0	mediterranean	0	Pass	M	N5.14.Burial 226 [ASH0027291]	H2c	J-PF4816	-1359	-1020	340	1	birth
+ASH029	ASH029.AG	4101	Ashkelon	1614-1514 calBCE (3296±18 BP, MAMS-30689)	0	mediterranean	0	Pass	F	50.58.LF424.Burial 110	H66	n/a (female)	-1714	-1514	201	1	birth
+ASH033	ASH033.AG	4102	Ashkelon	1745-1626 calBCE (3403±19 BP, MAMS-30691)	0	mediterranean	0	Pass	F	50.58.LF424.Burial 111	N	n/a (female)	-1845	-1626	220	1	birth
+ASH034	ASH034.AG	4103	Ashkelon	1700-1500 BCE	0	mediterranean	0	Pass	F	50.58.F423.Burial 128	U3b1a	n/a (female)	-1800	-1500	301	1	birth
+ASH067	ASH067.AG	4105	Ashkelon	1383-1128 calBCE (3009±25 BP, MAMS-33792)	0	mediterranean	0	Pass	M	38.74.L963 [ASH0074954]	H92	R-M269	-1483	-1128	356	1	birth
+ASH068	ASH068.AG	4106	Ashkelon	1370-1123 calBCE (2989±24 BP, MAMS-33790)	0	mediterranean	0	Pass	F	38.74.L985 [ASH0074953]	T1a1	n/a (female)	-1470	-1123	348	1	birth
+ASH087	ASH087.AG	4107	Ashkelon	1200-1100 BCE	0	mediterranean	0	Pass	M	N5.24.Burial 260 [ASH0074895]	H4a1c	L-L595	-1300	-1100	201	1	birth
+ASH135	ASH135.AG	4108	Ashkelon	1200-1100 BCE	0	mediterranean	0	Pass	F	N5.13.Burial 343 [ASH0059650]	JT	n/a (female)	-1300	-1100	201	1	birth
+ASH2-3	ASH2-3.AG	4109	Ashkelon	1381-1133 calBCE (3013±21 BP, MAMS-31617)	0	mediterranean	0	Pass	F	38.75.U386.B1871 [ASH0018456]	I1	n/a (female)	-1481	-1133	349	1	birth
+AST001	AST001.AG	4527	Atsyn-Gol	164-51 calBCE (2097±15 BP, GrM-12943)	0	xiongnu_mongolia	0	Pass	F	AT-841	I1a	n/a (female)	-264	-51	214	1	birth
+ASZK-1	ASZK-1.SG	19617	Marosszentgyörgy-Kerekdomb	406-534 calCE (1648±18 BP) [R_Combine: (1648±18 BP, DeA-26539), (1616±19 BP, DeA-26559)]	0	jewish	0	Pass	M	HUNper3(1)	..	R-CTS11616	306	534	129	101	burial
+AS_EMT	AS_EMT.SG	16840	Abu Saiba	200 BCE - 300 CE	0	middle_east	0	Pass	F	BAHASV	J1c15a1	n/a (female)	-300	300	601	1	birth
+ATS001	ATS001.AG	4528	Atsyn-Am	23-121 calCE (1954±15 BP, GrM-12988)	0	xiongnu_mongolia	0	Pass	F	AT-459	C4a1a	n/a (female)	-77	121	199	1	birth
+AYIM22BN	AYIM22BN.AG	4946	Ayituohan	2850-2650 BCE	0	xinjiang	0	Pass	F	C2035	T2d1a	n/a (female)	-2950	-2650	301	1	birth
+BAM001	BAM001.AG	11789	Baruun-Mukhdagiin-Am	200 BCE - 100 CE	0	xiongnu_mongolia	0	Pass	F	AT-752	D4j3	n/a (female)	-300	100	401	1	birth
+BB2004	BB2004.SG	7527	Dulan Wayan Reservoir Site	708-884 calCE (1215±20 BP, LZU-18110)	0	dulan	0	Pass	F	2014QDRM17	D4	n/a (female)	608	884	277	1	birth
+BB2005	BB2005.SG	7528	Dulan Wayan Reservoir Site	658-775 calCE (1310±20 BP, LZU-18108)	0	dulan	0	Pass	M	2014QDRM14:1	D4j1b	O-F20067	558	775	218	1	birth
+BB2006	BB2006.SG	7529	Dulan Wayan Reservoir Site	706-883 calCE (1220±20 BP, LZU-18106)	0	dulan	0	Pass	F	2014QDRM16	M13a2	n/a (female)	606	883	278	1	birth
+BB2007	BB2007.SG	7530	Dulan Wayan Reservoir Site	682-878 calCE (1240±20BP, LZU-18107)	0	dulan	0	Pass	F	2014QDRM15	D4j13	n/a (female)	582	878	297	1	birth
+BB2008	BB2008.SG	7531	Dulan Wayan Reservoir Site	670-775 calCE (1275±20 BP, LZU-18104)	0	dulan	0	Pass	F	2014QDRM10	C4d	n/a (female)	570	775	206	1	birth
+BB2009	BB2009.SG	7532	Dulan Wayan Reservoir Site	658-775 calCE (1310±20 BP, LZU-18109)	0	dulan	0	Pass	M	2014QDRM9	D4g2a1	O-MF10037	558	775	218	1	birth
+BB2010	BB2010.SG	7533	Dulan Wayan Reservoir Site	667-774 calCE (1290±20 BP, LZU-18113)	0	dulan	0	Pass	M	2014QDRM19	A21	N-M1793	567	774	208	1	birth
+BB2011	BB2011.SG	7534	Dulan Wayan Reservoir Site	605-665 calCE (1395±20 BP, LZU-18105)	0	dulan	0	Pass	F	2014QDRM8	M9a1b1	n/a (female)	505	665	161	1	birth
+BB2012	BB2012.SG	7535	Dulan Wayan Reservoir Site	667-774 calCE (1290±20 BP, LZU-18111)	0	dulan	0	Pass	M	2014QDRM18	G3a1	n/a (female)	567	774	208	1	birth
+BB2013	BB2013.SG	7536	Dulan Wayan Reservoir Site	670-798 calCE (1270±20 BP, LZU-18112)	0	dulan	0	Pass	M	2014QDRM20	C4b1a	R-M417	570	798	229	1	birth
+BDY001	BDY001.AG	4713	Bidayk	366-197 calBCE (2208±19 BP)	0	iron_age_kazakhstan	0	Pass	F	BDY001.A	D4j	n/a (female)	-466	-197	270	1	birth
+BDY002	BDY002.AG	4714	Bidayk	399-206 calBCE (2269±35 BP)	0	iron_age_kazakhstan	0	Pass	F	BDY002.A	D4b1	n/a (female)	-499	-206	294	1	birth
+BDY003	BDY003.AG	4715	Bidayk	349-52 calBCE (2137±27 BP)	0	iron_age_kazakhstan	0	Pass	M	BDY003.A	A8a1	R-YP1455	-449	-52	398	1	birth
+BIR010	BIR010.AG	4719	Birlik	376-201 calBCE (2220±20 BP, PSUAMS-2498)	0	iron_age_kazakhstan	0	Pass	M	AIII-17, Site 15	D4b1	Q-FT6742	-476	-201	276	1	birth
+BIR012	BIR012.AG	4720	Birlik	781-545 calBCE (2519±23 BP)	0	iron_age_kazakhstan	0	Pass	F	BIR012.A	..	n/a (female)	-881	-545	337	1	birth
+BIR013	BIR013.AG	4721	Birlik	800-450 BCE	0	iron_age_kazakhstan	0	Pass	F	AIII-18, Site 15	Y1a1	n/a (female)	-900	-450	451	1	birth
+BKT001	BKT001.AG	4733	Bektauata	776-486 calBCE (2493±32 BP)	0	iron_age_kazakhstan	0	Pass	M	BKT001.A	C4a1b	R-YP1548	-876	-486	391	1	birth
+BOE001	BOE001.AG	17884	Bozoodpey-Ghal-e Ben	2861-2489 calBCE (4080±35 BP, Poz-151232)	0	middle_east	0	Pass	F	Settlement layers, trench Q-31, context 330	HV19	n/a (female)	-2961	-2489	473	1	birth
+BOE003	BOE003.AG	17886	Bozoodpey-Ghal-e Ben	2881-2623 calBCE (4155±35 BP, Poz-151233)	0	middle_east	0	Pass	M	Settlement layers, trench X-35, context 128	U7a	J	-2981	-2623	359	1	birth
+BOL002_antiquity	BOL002_antiquity.AG	6333	Bolshoye-Davydovskoye-2	130-235 calCE (1853±17 BP, MAMS35353)	0	jewish	0	Pass	F	BOL002 (Bolshoye-Davydovskoye-2, burial 3, ind. 1)	U4c1	n/a (female)	30	235	106	101	burial
+BOL007	BOL007.AG	6338	Bolshoye-Davydovskoye-2	261-420 calCE (1680±21 BP, MAMS35358)	0	jewish	0	Pass	F	BOL007 (Bolshoye-Davydovskoye-2, burial 17)	H5	n/a (female)	161	420	160	101	burial
+BOL008	BOL008.AG	6339	Bolshoye-Davydovskoye-2	235-335 calCE (1780±17 BP, MAMS35359)	0	jewish	0	Pass	F	BOL008 (Bolshoye-Davydovskoye-2, burial 18)	H13a2b2a	n/a (female)	135	335	101	101	burial
+BRE001	BRE001.AG	4734	Berel	361-175 calBCE (2197±22 BP)	0	iron_age_kazakhstan	0	Pass	F	BRE001.A	H7b	n/a (female)	-461	-175	287	1	birth
+BRE002	BRE002.AG	4735	Berel	354-171 calBCE (2179±13 BP)	0	iron_age_kazakhstan	0	Pass	M	BRE002.A	D4m2	Q-FT421589	-454	-171	284	1	birth
+BRE003	BRE003.AG	4736	Berel	100 BCE - 200 CE	0	iron_age_kazakhstan	0	Pass	F	BRE003.A	B5b2a	n/a (female)	-200	200	401	1	birth
+BRE005	BRE005.AG	4738	Berel	32 calBCE - 113 calCE (1975±13 BP)	0	iron_age_kazakhstan	0	Pass	M	BRE005.A	J2b1a2a	Q-YP1102	-132	113	246	1	birth
+BRE009	BRE009.AG	4742	Berel	50 BCE - 150 CE	0	iron_age_kazakhstan	0	Pass	F	BRE009.A	B5b2a2	n/a (female)	-150	150	301	1	birth
+BRE010	BRE010.AG	4743	Berel	400 BCE - 100 CE	0	iron_age_kazakhstan	0	Pass	F	BRE010.A	J1b1a1e	n/a (female)	-500	100	601	1	birth
+BRE012	BRE012.AG	4745	Berel	50 BCE - 150 CE	0	iron_age_kazakhstan	0	Pass	F	BRE012.A	A8a1	n/a (female)	-150	150	301	1	birth
+BRU001	BRU001.AG	4541	Baruun-Khovdiin-Am	200 BCE - 100 CE	0	xiongnu_mongolia	0	Pass	M	AT-154	D5b1b2	J-Y2919	-300	100	401	1	birth
+BRV001	BRV001.AG	4748	Borovoye-Hillfort	200 BCE - 100 CE	0	iron_age_kazakhstan	0	Pass	F	BRV001.A	N1a1a1a1a	n/a (female)	-300	100	401	1	birth
+BSB001	BSB001.AG	4749	Bisoba	773-541 calBCE (2493±24 BP)	0	iron_age_kazakhstan	0	Pass	M	BSB001.A	T1a1	R-KMS133	-873	-541	333	1	birth
+BSB002	BSB002.AG	4750	Bisoba	500-200 BCE	0	iron_age_kazakhstan	0	Pass	F	BSB002.A	U5b2c	n/a (female)	-600	-200	401	1	birth
+BSB003	BSB003.AG	4751	Bisoba	500-200 BCE	0	iron_age_kazakhstan	0	Pass	F	BSB003.A	T1a1	n/a (female)	-600	-200	401	1	birth
+BSB004	BSB004.AG	4752	Bisoba	500-200 BCE	0	iron_age_kazakhstan	0	Pass	M	BSB004.A	n/a (<2x)	C-L1373	-600	-200	401	1	birth
+BTO001	BTO001.AG	4542	Bulgan-Burkhan-Tolgoi	200 BCE - 100 CE	0	xiongnu_mongolia	0	Pass	M	AT-435	Z4a	Q-F23939	-300	100	401	1	birth
+BUR001	BUR001.AG	4543	Burkhan-Tolgoi	103 calBCE - 13 calCE (2051±15 BP, GrM-13986)	0	xiongnu_mongolia	0	Pass	F	AT-589	T2b	n/a (female)	-203	13	217	1	birth
+BUR002	BUR002.AG	4544	Burkhan-Tolgoi	150 BCE - 450 CE	0	xiongnu_mongolia	0	Pass	M	AT-536	U2e1	E-BY7704	-250	450	701	1	birth
+BUR003	BUR003.AG	4545	Burkhan-Tolgoi	100 BCE - 150 CE	0	xiongnu_mongolia	0	Pass	M	AT-535	J2b1a2a	R-Y52	-200	150	351	1	birth
+BUR004	BUR004.AG	4546	Burkhan-Tolgoi	40 calBCE - 109 calCE (1985±15 BP, GrM-12942)	0	xiongnu_mongolia	0	Pass	F	AT-537	G2a5	n/a (female)	-140	109	250	1	birth
+C1192	C1192.AG	5104	Jierzankale	750-350 BCE	0	xinjiang	0	Pass	M	C1192	H14a	Q-FT239288	-850	-350	501	1	birth
+C1197	C1197.AG	5113	Jierzankale	750-350 BCE	0	xinjiang	0	Pass	F	C1197	A+152+16362	n/a (female)	-850	-350	501	1	birth
+C1203	C1203.AG	5106	Jierzankale	750-350 BCE	0	xinjiang	0	Pass	F	C1203	U2e1h	n/a (female)	-850	-350	501	1	birth
+C1207	C1207.AG	5108	Jierzankale	750-350 BCE	0	xinjiang	0	Pass	F	C1207	A+152+16362+16189	n/a (female)	-850	-350	501	1	birth
+C1212	C1212.AG	5109	Jierzankale	750-350 BCE	0	xinjiang	0	Pass	M	C1212	M3a1+204	N-B187	-850	-350	501	1	birth
+C1220	C1220.AG	5114	Jierzankale	750-350 BCE	0	xinjiang	0	Pass	M	C1220	C4a2c1	Q-YP4000	-850	-350	501	1	birth
+C1227	C1227.AG	5115	Jierzankale	750-350 BCE	0	xinjiang	0	Pass	F	C1227	C4a2c1	n/a (female)	-850	-350	501	1	birth
+C1230	C1230.AG	5116	Jierzankale	750-350 BCE	0	xinjiang	0	Pass	F	C1230	D4j7	n/a (female)	-850	-350	501	1	birth
+C1235	C1235.AG	5117	Liushui	825-778 calBCE	0	xinjiang	0	Pass	M	C1235	R2+13500	Q-L330	-925	-778	148	1	birth
+C1258	C1258.AG	5119	Liushui	1042-848 calBCE	0	xinjiang	0	Pass	M	C1258	H14b2	Q-L472	-1142	-848	295	1	birth
+C1259	C1259.AG	5120	Liushui	765-489 calBCE	0	xinjiang	0	Pass	M	C1259	U3b1a1	N	-865	-489	377	1	birth
+C1358	C1358.AG	5031	Jirentaigoukou	400-100 BCE	0	xinjiang	0	Pass	F	C1358	U5a1f1	n/a (female)	-500	-100	401	1	birth
+C1359	C1359.AG	5032	Jirentaigoukou	450-200 BCE	0	xinjiang	0	Pass	F	C1359	C4	n/a (female)	-550	-200	351	1	birth
+C1360	C1360.AG	5033	Jirentaigoukou	450-200 BCE	0	xinjiang	0	Pass	F	C1360	T1a1	n/a (female)	-550	-200	351	1	birth
+C1362	C1362.AG	5036	Jirentaigoukou	450-200 BCE	0	xinjiang	0	Pass	M	C1362	R1b1	R-Z94	-550	-200	351	1	birth
+C1365	C1365.AG	5039	Jirentaigoukou	1391-1200 calBCE	0	xinjiang	0	Pass	F	C1365	H13a2b3	n/a (female)	-1491	-1200	292	1	birth
+C1367	C1367.AG	5030	Jirentaigoukou	1216-1052 calBCE	0	xinjiang	0	Pass	F	C1367	H7b	n/a (female)	-1316	-1052	265	1	birth
+C1368	C1368.AG	5034	Jirentaigoukou	450-200 BCE	0	xinjiang	0	Pass	M	C1368	H15b	R-M459	-550	-200	351	1	birth
+C1369	C1369.AG	5035	Jirentaigoukou	450-200 BCE	0	xinjiang	0	Pass	F	C1369	D4e1	n/a (female)	-550	-200	351	1	birth
+C1370	C1370.AG.SG	5040	Jirentaigoukou	50-250 BCE	0	xinjiang	0	Pass	F	C1370	C4b	n/a (female)	-350	-50	301	1	birth
+C1633	C1633.AG	5061	Wutulan	400-150 BCE	0	xinjiang	0	Pass	M	C1633	D4i	D-F901	-500	-150	351	1	birth
+C1634	C1634.AG	5057	Wutulan	403-233 calBCE	0	xinjiang	0	Pass	F	C1634	A26	n/a (female)	-503	-233	271	1	birth
+C1635	C1635.AG	22740	Wutulan	450-50 BCE	0	xinjiang	0	PROVISIONAL_PASS	F	C1635	..	..	-550	-50	501	1	birth
+C1636	C1636.AG	5058	Wutulan	450-50 BCE	0	xinjiang	0	Pass	F	C1636	C1e	n/a (female)	-550	-50	501	1	birth
+C1639	C1639.AG	5052	Wutulan	1620-1462 calBCE	0	xinjiang	0	Pass	M	C1639	T2b34	Q-L56	-1720	-1462	259	1	birth
+C1640	C1640.AG	5060	Wutulan	351-103 calBCE	0	xinjiang	0	Pass	F	C1640	T2b2	n/a (female)	-451	-103	349	1	birth
+C1646	C1646.AG.SG	5054	Wutulan	450-50 BCE	0	xinjiang	0	Pass	F	C1646	T2c1a	n/a (female)	-550	-50	501	1	birth
+C1647	C1647.AG.SG	5055	Wutulan	450-50 BCE	0	xinjiang	0	Pass	M	C1647	A14	R-M417	-550	-50	501	1	birth
+C1649	C1649.AG.SG	5056	Wutulan	450-50 BCE	0	xinjiang	0	Pass	M	C1649	U5a1b	Q-L301	-550	-50	501	1	birth
+C1650	C1650.AG.SG	4995	Junmachanyilian	540-400 calBCE	0	xinjiang	0	Pass	M	C1650	D4j8	N-Y147969	-640	-400	241	1	birth
+C1652	C1652.AG	4994	Junmachanyilian	262-537 calCE	0	xinjiang	0	Pass	F	C1652	C4a1a+195	n/a (female)	162	537	376	1	birth
+C1654	C1654.AG	4992	Junmachanyilian	1169-1265 calCE	0	xinjiang	0	Pass	M	C1654	U9b1	L-L1320	1069	1265	197	1	birth
+C1655	C1655.AG.SG	4996	Junmachanyilian	452-382 calBCE	0	xinjiang	0	Pass	F	C1655	T1a1b1	n/a (female)	-552	-382	171	1	birth
+C1656	C1656.AG	4993	Junmachanyilian	1301-1405 calCE	0	xinjiang	0	Pass	M	C1656	K1a	R-L51	1201	1405	205	1	birth
+C1661	C1661.AG	5078	Ayousaigoukou	1435-1469 calCE	0	xinjiang	0	Pass	M	C1661	G2a+152	R-YP1455	1335	1469	135	1	birth
+C1662	C1662.AG.SG	4998	Kuokesuxi	1498-1321 calBCE	0	xinjiang	0	Pass	F	C1662	U5a2a1	n/a (female)	-1598	-1321	278	1	birth
+C1667	C1667.AG	5001	Kuokesuxi	356-151 calBCE	0	xinjiang	0	Pass	U	C1667	T2b34	n/a (sex unknown)	-456	-151	306	1	birth
+C1670	C1670.AG.SG	5000	Kuokesuxi	538-399 calBCE	0	xinjiang	0	Pass	F	C1670	D4j+(16286)	n/a (female)	-638	-399	240	1	birth
+C1673	C1673.AG	5003	Kuokesuxi	361-197 calBCE	0	xinjiang	0	Pass	M	C1673	U2e1b	R1a	-461	-197	265	1	birth
+C1675	C1675.AG	5004	Kuokesuxi	379-173 calBCE	0	xinjiang	0	Pass	F	C1675	T2b34	n/a (female)	-479	-173	307	1	birth
+C1678	C1678.AG	5080	Simutasi	400-200 BCE	0	xinjiang	0	Pass	M	C1678	U8b1a2a	R-Z2124	-500	-200	301	1	birth
+C1679	C1679.AG.SG	5079	Simutasi	400-200 BCE	0	xinjiang	0	Pass	M	C1679	G2b2	R-S21872	-500	-200	301	1	birth
+C1699	C1699.AG	4950	Tuoganbai	2400-2100 BCE	0	xinjiang	0	Pass	F	C1699	H2a1	n/a (female)	-2500	-2100	401	1	birth
+C1701	C1701.AG	4948	Tuoganbai	2400-2100 BCE	0	xinjiang	0	Pass	M	C1701	R1b1	P-P337	-2500	-2100	401	1	birth
+C1703	C1703.AG.SG	4947	Tuoganbai	2400-2100 BCE	0	xinjiang	0	Pass	F	C1703	U4a1	n/a (female)	-2500	-2100	401	1	birth
+C1705	C1705.AG	4956	Kalatasi	400-150 BCE	0	xinjiang	0	Pass	M	C1705	F1c1a1	C	-500	-150	351	1	birth
+C1706	C1706.AG.SG	4957	Kalatasi	400-150 BCE	0	xinjiang	0	Pass	M	C1706	D4c1b1	C-FT411734	-500	-150	351	1	birth
+C1707	C1707.AG	4954	Bolati	2864-2500 calBCE	0	xinjiang	0	Pass	M	C1707	U4d3	R-M12149	-2964	-2500	465	1	birth
+C1708	C1708.AG	4955	Bolati	459-383 calBCE	0	xinjiang	0	Pass	F	C1708	H6a1b2	n/a (female)	-559	-383	177	1	birth
+C1709	C1709.AG	4958	Tuwaxingcun	358-170 calBCE	0	xinjiang	0	Pass	F	C1709	D4e4	n/a (female)	-458	-170	289	1	birth
+C1710	C1710.AG.SG	4982	Dongtalede	800-400 BCE	0	xinjiang	0	Pass	M	C1710	D4o2a	R-FT292014	-900	-400	501	1	birth
+C1714	C1714.AG.SG	5043	Tangbalesayi	1621-1510 calBCE	0	xinjiang	0	Pass	M	C1714	U2e2a	R-Y95238	-1721	-1510	212	1	birth
+C2031	C2031.AG	5102	Xianshuiquangucheng	50-250 BCE	0	xinjiang	0	Pass	M	C2031	I1b	R-Y81807	-350	-50	301	1	birth
+C2032	C2032.AG	5103	Xianshuiquangucheng	50-250 BCE	0	xinjiang	0	Pass	M	C2032	U2e1h	R-PH155	-350	-50	301	1	birth
+C2036	C2036.AG	4960	Chaganguole	2600-1950 BCE	0	xinjiang	0	Pass	M	C2036	A12	Q-L275	-2700	-1950	751	1	birth
+C2037	C2037.AG.SG	4959	Chaganguole	2600-1950 BCE	0	xinjiang	0	Pass	M	C2037	D4j15	R-M12149	-2700	-1950	751	1	birth
+C2040	C2040.AG	4961	Chaganguole	2600-1950 BCE	0	xinjiang	0	Pass	F	C2040	C4+152	n/a (female)	-2700	-1950	751	1	birth
+C2041	C2041.AG	4962	Chaganguole	2600-1950 BCE	0	xinjiang	0	Pass	F	C2041	T2c1a2	n/a (female)	-2700	-1950	751	1	birth
+C2042	C2042.AG	4969	Chaganguole	360-103 calBCE	0	xinjiang	0	Pass	F	C2042	H5a1	n/a (female)	-460	-103	358	1	birth
+C2043	C2043.AG	4963	Chaganguole	2600-1950 BCE	0	xinjiang	0	Pass	M	C2043	C4	C-M217	-2700	-1950	751	1	birth
+C2045	C2045.AG	4964	Chaganguole	2571-2347 calBCE	0	xinjiang	0	Pass	F	C2045	W3a1a	n/a (female)	-2671	-2347	325	1	birth
+C2047	C2047.AG	4966	Chaganguole	2334-2140 calBCE	0	xinjiang	0	Pass	M	C2047	N1b1a	R1a	-2434	-2140	295	1	birth
+C2048	C2048.AG	4967	Chaganguole	2450-2100 BCE	0	xinjiang	0	Pass	M	C2048	U7a3a	R-M12149	-2550	-2100	451	1	birth
+C2049	C2049.AG	4968	Chaganguole	2450-2100 BCE	0	xinjiang	0	Pass	F	C2049	U5a1b1	n/a (female)	-2550	-2100	451	1	birth
+C3312	C3312.AG	5009	Caishichang	350-0 BCE	0	xinjiang	0	Pass	M	C3312	T2b2	E-M78	-450	0	451	1	birth
+C3313	C3313.AG	5014	Caishichang	400-200 BCE	0	xinjiang	0	Pass	M	C3313	U4b1a4	Q-YP4004	-500	-200	301	1	birth
+C3314	C3314.AG	5015	Caishichang	400-200 BCE	0	xinjiang	0	Pass	F	C3314	M3	n/a (female)	-500	-200	301	1	birth
+C3315	C3315.AG	5010	Caishichang	152-23 calBCE	0	xinjiang	0	Pass	M	C3315	M3	J-Y958	-252	-23	230	1	birth
+C3317	C3317.AG	5011	Caishichang	350-0 BCE	0	xinjiang	0	Pass	F	C3317	D4j5	n/a (female)	-450	0	451	1	birth
+C3318	C3318.AG.SG	5008	Caishichang	336-53 calBCE	0	xinjiang	0	Pass	F	C3318	A11	n/a (female)	-436	-53	384	1	birth
+C3320	C3320.AG	5013	Caishichang	400-200 BCE	0	xinjiang	0	Pass	M	C3320	U5b1b2	J-M410	-500	-200	301	1	birth
+C3326	C3326.AG.SG	5028	G218	1281-1395 calCE	0	xinjiang	0	Pass	M	C3326	G2a2	R-FGC45867	1181	1395	215	1	birth
+C3331	C3331.AG	5024	G218	400 BCE - 50 CE	0	xinjiang	0	Pass	M	C3331	HV18	Q-L56	-500	50	551	1	birth
+C3332	C3332.AG	5025	G218	400 BCE - 50 CE	0	xinjiang	0	Pass	F	C3332	D5a2a1b	n/a (female)	-500	50	551	1	birth
+C3333	C3333.AG	5026	G218	361-174 calBCE	0	xinjiang	0	Pass	M	C3333	H6b2	R-Z93	-461	-174	288	1	birth
+C3337	C3337.AG	5027	G218	400 BCE - 50 CE	0	xinjiang	0	Pass	F	C3337	C4a2c	n/a (female)	-500	50	551	1	birth
+C3340	C3340.AG	5020	G218	3013-2576 calBCE	0	xinjiang	0	Pass	M	C3340	U5a1b	R-M12149	-3113	-2576	538	1	birth
+C3343	C3343.AG.SG	4972	Songshugou	3093-2911 calBCE	0	xinjiang	0	Pass	M	C3343	A10	C-F9458	-3193	-2911	283	1	birth
+C3344	C3344.AG	4970	Songshugou	2292-2069 calBCE	0	xinjiang	0	Pass	F	C3344	R1b	n/a (female)	-2392	-2069	324	1	birth
+C3345	C3345.AG	4974	Songshugou	800-450 BCE	0	xinjiang	0	Pass	F	C3345	U7a	n/a (female)	-900	-450	451	1	birth
+C3346	C3346.AG	4979	Songshugou	800-450 BCE	0	xinjiang	0	Pass	F	C3346	F1b1+@152	n/a (female)	-900	-450	451	1	birth
+C3348	C3348.AG.SG	4973	Songshugou	1386-1127 calBCE	0	xinjiang	0	Pass	F	C3348	C4e	n/a (female)	-1486	-1127	360	1	birth
+C3349	C3349.AG	4971	Songshugou	3093-2069 calBCE	0	xinjiang	0	Pass	F	C3349	U4a2	n/a (female)	-3193	-2069	1125	1	birth
+C3350	C3350.AG	4975	Songshugou	800-450 BCE	0	xinjiang	0	Pass	F	C3350	U4b1a1a1	n/a (female)	-900	-450	451	1	birth
+C3351	C3351.AG	4976	Songshugou	800-450 BCE	0	xinjiang	0	Pass	F	C3351	D5a2a1b	n/a (female)	-900	-450	451	1	birth
+C3352	C3352.AG	4977	Songshugou	800-450 BCE	0	xinjiang	0	Pass	M	C3352	D4e1	R-M417	-900	-450	451	1	birth
+C3353	C3353.AG	4978	Songshugou	800-450 BCE	0	xinjiang	0	Pass	F	C3353	A26	n/a (female)	-900	-450	451	1	birth
+C3354	C3354.AG.SG	5071	Tielieketesai	400-200 BCE	0	xinjiang	0	Pass	M	C3354	HV20	J-BY70400	-500	-200	301	1	birth
+C3355	C3355.AG	5072	Tielieketesai	400-200 BCE	0	xinjiang	0	Pass	U	C3355	H7b	n/a (sex unknown)	-500	-200	301	1	birth
+C3356	C3356.AG	5073	Tielieketesai	149-59 calBCE	0	xinjiang	0	Pass	M	C3356	C4a1a+195	R-Z280	-249	-59	191	1	birth
+C3361	C3361.AG	5070	Zeketai	200 BCE - 50 CE	0	xinjiang	0	Pass	M	C3361	R1b1	R-Z2124	-300	50	351	1	birth
+C3362	C3362.AG	5074	Axile	390-206 calBCE	0	xinjiang	0	Pass	F	C3362	U7b	n/a (female)	-490	-206	285	1	birth
+C3365	C3365.AG.SG	5068	Sahaxibei	800-400 BCE	0	xinjiang	0	Pass	M	C3365	U5a2a1	R-PH200	-900	-400	501	1	birth
+C3616	C3616.AG	5083	Baiyanghe	157 calBCE - 7 calCE	0	xinjiang	0	Pass	F	C3616	T2d1	n/a (female)	-257	7	265	1	birth
+C3617	C3617.AG.SG	5082	Baiyanghe	387-200 calBCE	0	xinjiang	0	Pass	M	C3617	R1b1	O-CTS4658	-487	-200	288	1	birth
+C3619	C3619.AG	5084	Baiyanghe	772-950 calCE	0	xinjiang	0	Pass	F	C3619	D4c2a	n/a (female)	672	950	279	1	birth
+C3622	C3622.AG	5132	Shanpula	50-250 BCE	0	xinjiang	0	Pass	F	C3622	U4a2	n/a (female)	-350	-50	301	1	birth
+C3624	C3624.AG	5134	Shanpula	50-250 BCE	0	xinjiang	0	Pass	M	C3624	H2b	P1	-350	-50	301	1	birth
+C3631	C3631.AG	5133	Shanpula	50-250 BCE	0	xinjiang	0	Pass	U	C3631	U5a2a2a	n/a (sex unknown)	-350	-50	301	1	birth
+C3633	C3633.AG	5130	Shanpula	50-250 BCE	0	xinjiang	0	Pass	U	C3633	W3a1	n/a (sex unknown)	-350	-50	301	1	birth
+C3642	C3642.AG	5131	Shanpula	50-250 BCE	0	xinjiang	0	Pass	M	C3642	H6a1a	R1b	-350	-50	301	1	birth
+C3652	C3652.AG.SG	5090	Zhagunluke	50 BCE - 100 CE	0	xinjiang	0	Pass	M	C3652	J1b2	R-Y81807	-150	100	251	1	birth
+C3654	C3654.AG	5101	Zhagunluke	550 BCE - 100 CE	0	xinjiang	0	Pass	M	C3654	C7b	R-Y482	-650	100	751	1	birth
+C3665	C3665.AG	5093	Zhagunluke	550 BCE - 100 CE	0	xinjiang	0	Pass	U	C3665	D4i	n/a (sex unknown)	-650	100	751	1	birth
+C3671	C3671.AG.SG	5097	Zhagunluke	550 BCE - 100 CE	0	xinjiang	0	Pass	M	C3671	H2b	R-Y81807	-650	100	751	1	birth
+C3674	C3674.AG	5095	Zhagunluke	550 BCE - 100 CE	0	xinjiang	0	Pass	U	C3674	N1a1a1a1	n/a (sex unknown)	-650	100	751	1	birth
+C387	C387.AG	5121	Hetian	200-400 CE	0	xinjiang	0	Pass	M	C387	U4b1a4	O-M1706	100	400	301	1	birth
+C388	C388.AG	5122	Hetian	200-400 CE	0	xinjiang	0	Pass	M	C388	M3	CT	100	400	301	1	birth
+C389	C389.AG	5123	Hetian	200-400 CE	0	xinjiang	0	Pass	F	C389	U5b1b	n/a (female)	100	400	301	1	birth
+C390	C390.AG	5127	Hetian	200-400 CE	0	xinjiang	0	MERGE_PASS	M	C391	N	O-CTS1642	100	400	301	1	birth
+C392	C392.AG	5125	Hetian	200-400 CE	0	xinjiang	0	Pass	M	C392	J1b1a1	CT	100	400	301	1	birth
+C393	C393.AG	5126	Hetian	200-400 CE	0	xinjiang	0	Pass	F	C393	T1a1	n/a (female)	100	400	301	1	birth
+C401	C401.AG	5128	Hetian	200-400 CE	0	xinjiang	0	Pass	M	C401	U4a2	O-CTS1642	100	400	301	1	birth
+C402	C402.AG	5129	Hetian	200-400 CE	0	xinjiang	0	Pass	M	C402	C4a1a+195	O-M1706	100	400	301	1	birth
+C4127	C4127.AG.SG	4987	Abusanteer	390-202 calBCE	0	xinjiang	0	Pass	F	C4127	C4	n/a (female)	-490	-202	289	1	birth
+C4131	C4131.AG.SG	4989	Abusanteer	789-544 calBCE	0	xinjiang	0	Pass	M	C4131	T1a1	R-Z93	-889	-544	346	1	birth
+C4132	C4132.AG.SG	4983	Abusanteer	800-200 BCE	0	xinjiang	0	Pass	F	C4132	C4	n/a (female)	-900	-200	701	1	birth
+C4140	C4140.AG.SG	4988	Abusanteer	50-250 BCE	0	xinjiang	0	Pass	M	C4140	U5a1d2	Q-L715	-350	-50	301	1	birth
+C4149	C4149.AG.SG	4997	Kafulang	892-992 calCE	0	xinjiang	0	Pass	F	C4149	F2f	n/a (female)	792	992	201	1	birth
+C4150	C4150.AG.SG	5007	Keqikesubutai	264-531 calCE	0	xinjiang	0	Pass	F	C4150	D5a3a1	n/a (female)	164	531	368	1	birth
+C4255	C4255.AG.SG	4990	Eminhuojierte	728-406 calBCE	0	xinjiang	0	Pass	M	C4255	U4a2	R-YP1548	-828	-406	423	1	birth
+C4260	C4260.AG.SG	5045	Tangbalesayi	351-52 calBCE	0	xinjiang	0	Pass	F	C4260	U2e1'2'3	n/a (female)	-451	-52	400	1	birth
+C4265	C4265.AG.SG	5046	Tangbalesayi	950-1050 BCE	0	xinjiang	0	Pass	F	C4265	U5a2a2a	n/a (female)	-1150	-950	201	1	birth
+C4268	C4268.AG.SG	4984	Abusanteer	800-200 BCE	0	xinjiang	0	Pass	M	C4268	H2b	Q-YP4000	-900	-200	701	1	birth
+C4272	C4272.AG.SG	4985	Abusanteer	800-200 BCE	0	xinjiang	0	Pass	M	C4272	T1a1	Q-F1213	-900	-200	701	1	birth
+C4273	C4273.AG.SG	4986	Abusanteer	800-200 BCE	0	xinjiang	0	Pass	M	C4273	C4	L-Y53750	-900	-200	701	1	birth
+C4276	C4276.AG.SG	5006	Qiafuqihaishuiku	542-397 calBCE	0	xinjiang	0	Pass	F	C4276	J1b1a1	n/a (female)	-642	-397	246	1	birth
+C4278	C4278.AG.SG	5049	Wulanbuluke	400-150 BCE	0	xinjiang	0	Pass	F	C4278	C4+152	n/a (female)	-500	-150	351	1	birth
+C4279	C4279.AG.SG	5051	Wulanbuluke	400-150 BCE	0	xinjiang	0	Pass	M	C4279	D4b1	R-M417	-500	-150	351	1	birth
+C4280	C4280.AG.SG	5050	Wulanbuluke	400-150 BCE	0	xinjiang	0	Pass	F	C4280	C4+152	n/a (female)	-500	-150	351	1	birth
+C4282	C4282.AG.SG	5053	Wutulan	1501-1424 calBCE	0	xinjiang	0	Pass	M	C4282	T2b34	R-Z93	-1601	-1424	178	1	birth
+C4283	C4283.AG.SG	5062	Wutulan	400-100 BCE	0	xinjiang	0	Pass	M	C4283	T2b4h	Q	-500	-100	401	1	birth
+C627	C627.AG	22748	Tangbalesayi	400-50 BCE	0	xinjiang	0	PROVISIONAL_PASS	M	C627	..	R-M198	-500	-50	451	1	birth
+C785	C785.AG	22750	Tangbalesayi	400-50 BCE	0	xinjiang	0	PROVISIONAL_PASS	M	C4263	..	R-M12149	-500	-50	451	1	birth
+C787	C787.AG.SG	5044	Tangbalesayi	400-150 BCE	0	xinjiang	0	Pass	M	C787	C4	R-M269	-500	-150	351	1	birth
+C790	C790.AG	5018	Dongmaili	750-350 BCE	0	xinjiang	0	Pass	M	C790	T2b	R-Z93	-850	-350	501	1	birth
+C791	C791.AG	5016	Dongmaili	750-350 BCE	0	xinjiang	0	Pass	M	C791	D4j3a	R-M198	-850	-350	501	1	birth
+C793	C793.AG.SG	5136	Unknown, Xinjiang	800-1 BCE	0	xinjiang	0	Pass	M	C793	D4j5	J-Y152335	-900	-1	900	1	birth
+C795	C795.AG	5085	Xikakandasayi	254-406 calCE	0	xinjiang	0	Pass	M	C795	M13a1b	C-M217	154	406	253	1	birth
+C799	C799.AG.SG	5064	Wuzan	540-386 calBCE	0	xinjiang	0	Pass	F	C799	U5a2+16294	n/a (female)	-640	-386	255	1	birth
+C812	C812.AG	5086	Zhagunluke	400-100 BCE	0	xinjiang	0	Pass	F	C812	H5a1	n/a (female)	-500	-100	401	1	birth
+C814	C814.AG	5096	Zhagunluke	550 BCE - 100 CE	0	xinjiang	0	Pass	M	C814	D4j5	R	-650	100	751	1	birth
+C822	C822.AG	5099	Zhagunluke	541-389 calBCE	0	xinjiang	0	Pass	F	C822	H5a1	n/a (female)	-641	-389	253	1	birth
+C825	C825.AG	5091	Zhagunluke	550 BCE - 100 CE	0	xinjiang	0	Pass	U	C825	N1a3a	n/a (sex unknown)	-650	100	751	1	birth
+C830	C830.AG.SG	5087	Zhagunluke	550 BCE - 100 CE	0	xinjiang	0	Pass	M	C830	T1a1b1	R-FTD16668	-650	100	751	1	birth
+C833	C833.AG.SG	5088	Zhagunluke	342-54 calBCE	0	xinjiang	0	Pass	M	C833	R2+13500	R-Y81807	-442	-54	389	1	birth
+C837	C837.AG.SG	5089	Zhagunluke	515-392 calBCE	0	xinjiang	0	Pass	M	C837	HV12	R-Y81807	-615	-392	224	1	birth
+C840	C840.AG	5100	Zhagunluke	550 BCE - 100 CE	0	xinjiang	0	Pass	M	C840	U5a2a1	P-P337	-650	100	751	1	birth
+C845	C845.AG	5065	Wuzan	750-350 BCE	0	xinjiang	0	Pass	F	C845	G3a3	n/a (female)	-850	-350	501	1	birth
+C846	C846.AG	5066	Wuzan	750-350 BCE	0	xinjiang	0	Pass	F	C846	A8a1	n/a (female)	-850	-350	501	1	birth
+C847	C847.AG.SG	5063	Wuzan	743-399 calBCE	0	xinjiang	0	Pass	M	C847	W3b	R-FT361710	-843	-399	445	1	birth
+C851	C851.AG	5067	Wuzan	750-350 BCE	0	xinjiang	0	Pass	M	C851	C4a1a+195	R-M417	-850	-350	501	1	birth
+CHN001	CHN001.AG	18686	Ulaangom	398-228 calBCE (2275±20 BP, PSUAMS-4003)	0	xiongnu_mongolia	0	Pass	M	Grave #45, Burial 2 (AT_121, MONU_121)	T1a1	R-YP1455	-498	-228	271	1	birth
+CHN003	CHN003.AG	1890	Ulaangom	356-172 calBCE (2186±16 BP) [R_combine: (2155±20 BP, PSUAMS-3877), (2231±24 BP, MAMS-41123)]	0	xiongnu_mongolia	0	MERGE_PASS	M	Grave #53, Burial 2 (AT_141, MONU_141)	U4a1	Q-Y145452	-456	-172	285	1	birth
+CHN004	CHN004.AG	587	Ulaangom	361-170 calBCE (2190±25 BP, PSUAMS-7270)	0	xiongnu_mongolia	0	MERGE_PASS	F	Grave #35, Burial 2 (AT_105, MONU_105)	H91	n/a (female)	-461	-170	292	1	birth
+CHN006	CHN006.AG	4550	Ulaangom	400 BCE - 1500 CE	0	xiongnu_mongolia	0	Pass	F	AT-109	U2e1h	n/a (female)	-500	1500	2001	1	birth
+CHN008	CHN008.AG	18687	Ulaangom	370-197 calBCE (2210±20 BP, PSUAMS-7272)	0	xiongnu_mongolia	0	Pass	M	Grave #49, Burial 1 (AT_138, MONU_138)	F1b1+@152	R-S23592	-470	-197	274	1	birth
+CHN010	CHN010.AG	18688	Ulaangom	40 calBCE - 109 calCE (1985±15 BP) [R_Combine: (1950±20 BP, PSUAMS-7395), (2024±21 BP, MAMS-41135)]	0	xiongnu_mongolia	0	Pass	M	MONU_119 (AT_119, Grave #44, Burial 1)	D4j12	C-F1756	-140	109	250	1	birth
+CHN012	CHN012.AG	18689	Ulaangom	370-197 calBCE (2210±20 BP, PSUAMS-7268)	0	xiongnu_mongolia	0	Pass	M	Grave #33, Burial 3 (AT_98, MONU_98)	T2b34	R-S23592	-470	-197	274	1	birth
+CHN015	CHN015.AG	4553	Ulaangom	400 BCE - 1500 CE	0	xiongnu_mongolia	0	Pass	F	AT-115	N9a9	n/a (female)	-500	1500	2001	1	birth
+CHN016	CHN016.AG	18690	Ulaangom	399-231 calBCE (2280±20 BP, UCIAMS-226546, PSUG-5461)	0	xiongnu_mongolia	0	Pass	M	699 (AT-208, Grave 48, Individual #7)	A8a	Q-Y145452	-499	-231	269	1	birth
+CL102	CL102.AG	21	Collegno	550-650 CE	0	jewish	0	Pass	F	CL102	H1i2	n/a (female)	450	650	101	101	burial
+CL121	CL121.AG	23	Collegno	550-650 CE	0	jewish	0	Pass	M	CL121	T2b	R-BY125315	450	650	101	101	burial
+COR002	COR002.AG	5280	Corona Moltana/ Zarau	772-943 calCE (1182±21 BP, MAMS-38279)	0	jewish	0	Pass	M	Ind.2	K1b1a1	I-Y3104	672	943	172	101	burial
+CSK009	CSK009.AG	18764	Csokorgasse	600-800 CE	0	jewish	0	Pass	F	no information (CSK009)	C4b1	n/a (female)	500	800	201	101	burial
+CSK025	CSK025.AG	18779	Csokorgasse	600-800 CE	0	jewish	0	Pass	F	no information (CSK025)	H11a1	n/a (female)	500	800	201	101	burial
+CSN013	CSN013.AG	4025	Casenovole	600-200 BCE	0	jewish	0	Pass	F	1 sett. E3 liv. 3	H4a1a	n/a (female)	-700	-200	401	101	burial
+CSP001	CSP001.AG	4759	Kaspan-2	401-179 calBCE (2254±50 BP)	0	iron_age_kazakhstan	0	Pass	M	CSP001.A	G2a3	CT	-501	-179	323	1	birth
+CSP002	CSP002.AG	16580	Kaspan-6	807-773 calBCE (2597±23 BP)	0	iron_age_kazakhstan	0	Pass	F	CSP002.A	T2b4e	n/a (female)	-907	-773	135	1	birth
+CSP003	CSP003.AG	4760	Kaspan-6	1499 calBCE - 72 calCE (2560±321 BP)	0	iron_age_kazakhstan	0	Pass	M	CSP003.A	I1b	R-M417	-1599	72	1672	1	birth
+CSP004	CSP004.AG	4761	Kaspan-6	600-200 BCE	0	iron_age_kazakhstan	0	Pass	M	CSP004.A	..	R-YP1456	-700	-200	501	1	birth
+CSPF-182	CSPF-182.SG	5808	Csólyospálos-Felsőpálos	650-700 CE	0	jewish	0	Pass	U	CSPFper182(11754;182)	C4a2c	N-L1026	550	700	51	101	burial
+DA10	DA10.SG	3887	Sjartas	800-400 BCE	0	iron_age_kazakhstan	0	Pass	F	CGG_2_015448, KG16, Karaganda, Kurgan Sjartas, Shetskiy	C4a1a	n/a (female)	-900	-400	501	1	birth
+DA11	DA11.SG	3894	Borli	777-423 calBCE (2489±39 BP, UBA-31137)	0	iron_age_kazakhstan	0	Pass	F	CGG_2_015449, KG17, Kurgan Borli, Osakarovskij	F1b1+@152	n/a (female)	-877	-423	455	1	birth
+DA129	DA129.SG	3902	Kyzylasker	539-208 calBCE (2324±42 BP, UBA-31231)	0	iron_age_kazakhstan	0	Pass	M	CGG_2_016127, IS10, Kyzylasker, Object 1, Issyk Tian Shan	W3b	R-YP6547	-639	-208	432	1	birth
+DA13	DA13.SG	3906	Taldy-2	767-422 calBCE (2471±31 BP, UBA-31138)	0	iron_age_kazakhstan	0	Pass	M	CGG_2_015470, KG38, Taldy 2, Kurgan 5, Karkarali	A+152+16362+16189	R-YP1548	-867	-422	446	1	birth
+DA130	DA130.SG	3903	Ornek	373-171 calBCE (2199±32 BP, UBA-31232)	0	iron_age_kazakhstan	0	Pass	M	CGG_2_016128, IS11, Ornek, Object 1, Kurgan 2, Issyk Tian Shan	G2a1	R1	-473	-171	303	1	birth
+DA134	DA134.SG	3904	Chebotarev-5	800 BCE - 100 CE	0	jewish	0	Pass	M	Sarmatian1 (CGG_2_016373, Chebotarev-5)	I1	R-Y2631	-900	100	901	101	burial
+DA136	DA136.SG	3809	Nesvetay-2	800 BCE - 100 CE	0	jewish	0	Pass	M	Sarmatian9 (CGG_2_016381, Nesvetay-2)	A+152+16362	R-M417	-900	100	901	101	burial
+DA14	DA14.AG	4787	Karashoky-1	767-419 calBCE (2468±39 BP, UBA-31139)	0	iron_age_kazakhstan	0	Pass	F	CGG_2_015471, KG39, Karasjoky 1, Kurgan 8, Karkarali	H101	n/a (female)	-867	-419	449	1	birth
+DA143	DA143.SG	3909	Nesvetay-4	800 BCE - 100 CE	0	jewish	0	Pass	F	Sarmatian5 (CGG_2_016377, Nesvetay-4)	U4b1a4	n/a (female)	-900	100	901	101	burial
+DA15	DA15.AG	4789	Karashoky-6	769-418 calBCE (2470±43 BP, UBA-31140)	0	iron_age_kazakhstan	0	Pass	M	CGG_2_015472, KG40, Karasjoky 6, Kurgan 1, Karkarali	C4	R-YP1548	-869	-418	452	1	birth
+DA16	DA16.SG	3918	Nazar-2	756-416 calBCE (2459±28 BP, UBA-31141)	0	iron_age_kazakhstan	0	Pass	M	CGG_2_015473, KG41, Nazar 2, Kurgan 1, Karkarali	U2e1'2'3	R-YP1455	-856	-416	441	1	birth
+DA17	DA17.SG	3922	Birlik	810-572 calBCE (2577±30 BP, UBA-31142)	0	iron_age_kazakhstan	0	Pass	M	CGG_2_015474, KG42, Birlik, Kurgan 12, Bajanaul	H10	R-Z2124	-910	-572	339	1	birth
+DA18	DA18.SG	3925	Shiderty-2	761-416 calBCE (2463±45 BP, UBA-31143)	0	iron_age_kazakhstan	0	Pass	F	CGG_2_015338, PD28, Sjigerkinskoje 2, Burial 1, Sjiderte, Pavlodar	U5b1c2	n/a (female)	-861	-416	446	1	birth
+DA19	DA19.SG	3933	Karaterekh	810-542 calBCE (2555±46 BP, UBA-31144)	0	iron_age_kazakhstan	0	Pass	M	CGG_2_015361, PD51, Karaterekh, Burial 1, Maiskij rajon	U7a4	E-M123	-910	-542	369	1	birth
+DA20	DA20.SG	3941	Shiderty	366-176 calBCE (2203±27 BP, UBA-31145)	0	iron_age_kazakhstan	0	Pass	M	CGG_2_015364, PD57, Kurgan Sjiderti 17, Burial 1, Sjiderte, Pavlodar	C4a1a+195	Q-F23939	-466	-176	291	1	birth
+DA201	DA201.SG	3934	Turgen-2	344 calBCE - 5 calCE (2099±38 BP, UBA-33594)	0	iron_age_kazakhstan	0	Pass	F	KZ-TUR-001, Turgen 2 (Тургень II// K10// П 2)	C4a1a+195	n/a (female)	-444	5	450	1	birth
+DA202	DA202.AG	7954	Tengiz	769-236 calBCE (2384±71 BP, UBA-33608)	0	iron_age_kazakhstan	0	Pass	F	KZ-TEN-001, Tengiz; CGG_2_019093, Cemetery Tengyz, grave 2	U5a1	n/a (female)	-869	-236	634	1	birth
+DA220	DA220.SG	3942	Turgen-2	500-1 BCE	0	iron_age_kazakhstan	0	Pass	M	KZ-TUR-002 (Turgen II, K9)	HV6	N-Y147969	-600	-1	600	1	birth
+DA221	DA221.SG	3943	Kargaly-1	752-419 calBCE (2457±18 BP) [R_Combine: (2526±40 BP, UBA-33605), (2440±20 BP, PSUAMS-3733)]	0	iron_age_kazakhstan	0	Pass	M	KZ-KR-005	J1b1a1	Q-YP1695	-852	-419	434	1	birth
+DA227	DA227.SG	3948	Turgen-2	300-100 BCE	0	iron_age_kazakhstan	0	Pass	F	CGG_2_019141, Turgen 2 burial site, Turgen 2 burial site	U5b2c	n/a (female)	-400	-100	301	1	birth
+DA229	DA229.SG	3950	Kaynar-Bulak-2	129-235 calCE (1855±20 BP, PSUAMS-9247)	0	iron_age_kazakhstan	0	Pass	M	KZ-KB-002 (Kaynar Bulak 2, K11, Kost 2 ??)	A8a1	R-Y80262	29	235	207	1	birth
+DA26	DA26.SG	3955	Bestamak	800 BCE - 100 CE	0	iron_age_kazakhstan	0	Pass	F	CGG_2_015428, KS60, Bestamak 138, Kostanay	U4a2	n/a (female)	-900	100	1001	1	birth
+DA27	DA27_d.SG	16762	Halvay	265-539 calCE (1641±33 BP, UBA-31149)	1	jewish	0	Pass	M	CGG_2_015429, KS61, Halvay, Kurgan 3, 3A, Kostanay	..	R-FTC96347	165	539	275	101	burial
+DA35	DA35.SG	3963	Lchashen	1421-1134 calBCE (3050±42 BP, UBA-33655)	0	lake_sevan	0	Pass	F	NO_CGG#, Lchascehn t 211_46, Lchascehn t 211_46	J1b1a1+146	n/a (female)	-1521	-1134	388	1	birth
+DA38	DA38.SG	3966	Unknown, IKh-Uul	345-52 calBCE (2131±26 BP, UBA-31153)	0	xiongnu_mongolia	0	Pass	F	CGG_2_016444, XiongNu 91, Hovsgol, Grave #18	D4b2b4	n/a (female)	-445	-52	394	1	birth
+DA39	DA39.SG	3967	Unknown, IKh-Tamir	150 calBCE - 125 calCE (2007±46 BP, UBA-33599)	0	xiongnu_mongolia	0	Pass	M	CGG_2_016445, XiongNu 92, Arkhangai, Grave #1, “aristocrat”	N9a2a	R-Y174827	-250	125	376	1	birth
+DEL001	DEL001.AG	4558	Delgerkhaan-Uul	96 calBCE - 20 calCE (2042±15 BP, GrM-12947)	0	xiongnu_mongolia	0	Pass	M	AT-530	D4j11	Q-Y145452	-196	20	217	1	birth
+DOL001	DOL001.AG	4559	Khanan-Uul	200 BCE - 100 CE	0	xiongnu_mongolia	0	Pass	F	AT-370	C4a1a	n/a (female)	-300	100	401	1	birth
+DUU001	DUU001.AG	4560	Duulga-Uul	43 calBCE - 64 calCE (2000±15 BP, GrM-12939)	0	xiongnu_mongolia	0	Pass	F	AT-605	D4b1a2a1	n/a (female)	-143	64	208	1	birth
+EME002	EME002.AG	4562	Emeel-Tolgoi	200 BCE - 100 CE	0	xiongnu_mongolia	0	Pass	F	AT-708	B5a2a1b	n/a (female)	-300	100	401	1	birth
+ERS1790729	ERS1790729.SG	4371	College Site	1900-1700 BCE	0	mediterranean	0	Pass	F	burial 46	H1bc	n/a (female)	-2000	-1700	301	1	birth
+ERS1790730	ERS1790730.SG	4372	College Site	1800-1600 BCE	0	mediterranean	0	Pass	F	burial 65	K1a2	n/a (female)	-1900	-1600	301	1	birth
+ERS1790731	ERS1790731.SG	4373	College Site	1900-1700 BCE	0	mediterranean	0	Pass	F	burial 75	R2	n/a (female)	-2000	-1700	301	1	birth
+ESZ001	ESZ001.AG	4762	Eleke-Sazy-2	789-546 calBCE (2525?25 BP)	0	iron_age_kazakhstan	0	Pass	M	ESZ001.A	J1b1a1e	R-YP1548	-889	-546	344	1	birth
+ESZ002	ESZ002.AG	4763	Eleke-Sazy-2	770-483 calBCE (2479±25 BP)	0	iron_age_kazakhstan	0	Pass	F	ESZ002.A	A	n/a (female)	-870	-483	388	1	birth
+ESZ003	ESZ003.AG	4764	Eleke-Sazy-2	700-600 BCE	0	iron_age_kazakhstan	0	Pass	F	ESZ003.A	J1b1a1e	n/a (female)	-800	-600	201	1	birth
+ETM001	ETM001.AG	6875	Ebla / Tell Mardikh	1900-1800 BCE	0	mediterranean	0	Pass	M	TM.82/79.G.400	..	J-ZS2652	-2000	-1800	201	1	birth
+ETM004	ETM004.AG	6877	Ebla / Tell Mardikh	2000-1800 BCE	0	mediterranean	0	Pass	F	TM.98.V.538 (Cranio A)	..	n/a (female)	-2100	-1800	301	1	birth
+ETM005	ETM005.AG	6878	Ebla / Tell Mardikh	2000-1800 BCE	0	mediterranean	0	Pass	M	TM.98.V.538 (Cranio C)	..	J-P58	-2100	-1800	301	1	birth
+ETM006	ETM006.AG	6879	Ebla / Tell Mardikh	2000-1800 BCE	0	mediterranean	0	Pass	F	TM.98.V.538 (Cranio B)	..	n/a (female)	-2100	-1800	301	1	birth
+ETM014	ETM014.AG	6881	Ebla / Tell Mardikh	2000-1800 BCE	0	mediterranean	0	Pass	F	TM.95.V.491	U3b2a1	n/a (female)	-2100	-1800	301	1	birth
+ETM016	ETM016.AG	6883	Ebla / Tell Mardikh	2030-1891 calBCE (3605±25 BP, MAMS-41116)	0	mediterranean	0	Pass	F	TM.95.V.497	U8b1a2b	n/a (female)	-2130	-1891	240	1	birth
+ETM026	ETM026.AG	6889	Ebla / Tell Mardikh	2000-1800 BCE	0	mediterranean	0	Pass	M	TM.83.G	K1a4	T-BY31171	-2100	-1800	301	1	birth
+F38	F38.SG	7645	Hasanlu	971-828 calBCE (2753±21 BP, MAMS-22352)	0	middle_east	0	Pass	M	HAS70	N1a3a	R-Y23838	-1071	-828	244	1	birth
+GD1-4	GD1-4.AG	16933	Gurvan Dov	59-212 calCE (IAAA-160222)	0	xiongnu_mongolia	0	Pass	F	mound 1, tomb 1-4	B5b4	n/a (female)	-41	212	254	1	birth
+GRO021	GRO021.TW	17572	Martinikerkhof	850-1000 CE	0	jewish	0	Pass	M	A10-005_M020 (V1254)	J1c2	I-BY35255	NA	NA	NA	NA	hold
+HAD012	HAD012.AG	2894	Hatherdene	400-1100 CE	0	jewish	0	Pass	F	no information (HAD012)	..	n/a (female)	300	1100	701	101	burial
+HNJ003	HNJ003.AG	16153	Hajdúnánás	650-750 CE	0	jewish	0	Pass	F	73/85	H1ba	n/a (female)	550	750	101	101	burial
+HNJ015	HNJ015.AG	16165	Hajdúnánás	650-750 CE	0	jewish	0	Pass	F	88/100	H2a1+146	n/a (female)	550	750	101	101	burial
+HUD001	HUD001.AG	4572	Khudgiin-Am	200 BCE - 100 CE	0	xiongnu_mongolia	0	Pass	F	AT-290	K1a19	n/a (female)	-300	100	401	1	birth
+HUN001	HUN001.SG	6032	Budapest-Vezér-utca	261-428 calCE (1670±22 BP)	0	jewish	0	Pass	M	HUN001.A	D4j12	R-FGC56425	161	428	168	101	burial
+I0562	I0562.AG	2481	Berel	400-300 BCE	0	iron_age_kazakhstan	0	Pass	F	Be9	A16	n/a (female)	-500	-300	201	1	birth
+I0563	I0563.AG	2482	Berel	400-300 BCE	0	iron_age_kazakhstan	0	Pass	M	Be11a	C4a1a+195	R-S23592	-500	-300	201	1	birth
+I0574	I0574.AG	2483	Pokrovka-2	400-200 BCE	0	jewish	0	Pass	F	PR9a	U2e2a1a2	n/a (female)	-500	-200	201	101	burial
+I0773	I0773.AG	2511	Oakington	406-543 calCE (1620±30 BP, Beta-397732)	0	jewish	0	Pass	F	Oakington15569, Grave95(1870), O2 (Grave 95(1870), O2)	H1g1	n/a (female)	306	543	138	101	burial
+I10092	I10092.AG	782	Tel Megiddo	1900-1700 BCE	0	mediterranean	0	Pass	F	2006/J/037 PT018 LB024	N1b1a2	n/a (female)	-2000	-1700	301	1	birth
+I10093	I10093.AG	783	Tel Megiddo	1900-1700 BCE	0	mediterranean	0	Pass	M	2006/J/037 PT022 LB032	N1b1	J-Z2331	-2000	-1700	301	1	birth
+I10097	I10097.AG	785	Tel Megiddo	1600-1500 BCE	0	mediterranean	0	Pass	F	2010/K/106 LB004	T1a	n/a (female)	-1700	-1500	201	1	birth
+I10099	I10099.AG	786	Tel Megiddo	1600-1500 BCE	0	mediterranean	0	Pass	F	2012/K/096 PT005 LB019	T2c1a	n/a (female)	-1700	-1500	201	1	birth
+I10100	I10100.AG	787	Tel Megiddo	1686-1534 calBCE (3338±21 BP, RTK-7899)	0	mediterranean	0	Pass	F	2014/K/119 PT012 LB031 (Individual #1)	T2	n/a (female)	-1786	-1534	253	1	birth
+I10101	I10101.AG	788	Tel Megiddo	1600-1500 BCE	0	mediterranean	0	Pass	M	2014/K/175 PT004 LB007 (Individual #2)	U2e1b	J-P58	-1700	-1500	201	1	birth
+I10104	I10104.AG	789	Tel Megiddo	1950-1800 BCE	0	mediterranean	0	Pass	M	2010/J/172 PT002 LB002	T2e	J-Y29696	-2050	-1800	251	1	birth
+I10106	I10106.AG	790	Tel Megiddo	1700-1500 BCE	0	mediterranean	0	Pass	M	2010/K/33 LB016	T2b7a	J-P58	-1800	-1500	301	1	birth
+I10263	I10263.AG	813	Tel Megiddo	1600-1500 BCE	0	mediterranean	0	Pass	F	2010/K/083 PT001 LB001	..	n/a (female)	-1700	-1500	201	1	birth
+I10264	I10264.AG	814	Tel Megiddo	1881-1697 calBCE (3470±20 BP, OS-139224)	0	mediterranean	0	Pass	M	2010/K/088 PT002 LB002	T1a	J-P58	-1981	-1697	285	1	birth
+I10266	I10266.AG	816	Tel Megiddo	1628-1406 calBCE (3240±55 BP, RTK-6765)	0	mediterranean	0	Pass	M	2012/K/096 PT002 LB002	..	J-PF5000	-1728	-1406	323	1	birth
+I10268	I10268.AG	818	Tel Megiddo	2010-1779 calBCE (3560±20 BP, OS-139225)	0	mediterranean	0	Pass	M	2014/K/105 PT006 LB025	K	J-Y3081	-2110	-1779	332	1	birth
+I10270	I10270.AG	820	Tel Megiddo	1600-1500 BCE	0	mediterranean	0	Pass	F	2014/K/175 PT003 LB005 ( Individual #1)	U2e1b	n/a (female)	-1700	-1500	201	1	birth
+I10359	I10359.AG	856	Tel Megiddo	1614-1511 calBCE (3295±20 BP, PSUAMS-4852)	0	mediterranean	0	Pass	M	16/K/024/LB008	J1d1a1	J-M410	-1714	-1511	204	1	birth
+I10430	I10430.AG	7820	Ilıpınar	679-823 calCE (1255±15 BP, PSUAMS-4781)	0	jewish	0	Pass	M	UK-X12	W6	I-Y3120	579	823	145	101	burial
+I10768	I10768.AG	7856	Tel Megiddo	1600-1500 BCE	0	mediterranean	0	Pass	M	16/K/029/LB009	J2a2a2	R-M269	-1700	-1500	201	1	birth
+I10769	I10769.AG	7857	Tel Megiddo	1550-1450 BCE	0	mediterranean	0	Pass	M	16/H/045/LB155 (Burial 45 INDIVIDUAL 2)	T2c1+146	E-PF6748	-1650	-1450	201	1	birth
+I10770	I10770.AG	7858	Tel Megiddo	1550-1450 BCE	0	mediterranean	0	Pass	M	16/H/045/LB189 (Burial 45 INDIVIDUAL 1)	T2c1+146	E-M84	-1650	-1450	201	1	birth
+I10771	I10771.AG	7859	Tel Megiddo	1650-1550 BCE	0	mediterranean	0	Pass	F	16/H/062/LB168 (Tomb 50 INDIVIDUAL 1)	U1a1a3	n/a (female)	-1750	-1550	201	1	birth
+I10944	I10944.AG	11157	Himera	480 BCE	0	jewish	0	Pass	M	Mass grave 2 (W461, 21)	N1a1a1a	N-Y147969	-580	-480	1	101	burial
+I10947	I10947.AG	874	Himera	480 BCE	0	jewish	0	Pass	M	Mass grave 4 (W1774, 24)	A6a	R-Y46008	-580	-480	1	101	burial
+I11153	I11153.AG	7911	Trumpington Meadows	405-209 calBCE (2291±29 BP, SUERC-49492)	0	jewish	0	Pass	M	GENLAB 77, F. 339, Sk. 938, cat. 4785 (F. 339; Sk. 938, cat. 4785)	H3b	R-L21	-505	-209	197	101	burial
+I11456	I11456.AG	7942	Shahr-i Sokhta	2600-2500 BCE	0	middle_east	0	Pass	F	G-18a (IRV, 398)	W3a1b	n/a (female)	-2700	-2500	201	1	birth
+I11459	I11459.AG	7944	Shahr-i Sokhta	2874-2630 calBCE (4150±25 BP, PSUAMS-5715)	0	middle_east	0	Pass	M	Grave 10 (IRW, 401)	W3a1	H-M82	-2974	-2630	345	1	birth
+I11462	I11462.AG	904	Shahr-i Sokhta	2911-2881 calBCE (4270±20 BP, PSUAMS-4778)	0	middle_east	0	Pass	M	Grave 309 (406)	M33a2a	L-Z20267	-3011	-2881	131	1	birth
+I11466	I11466.AG	7946	Shahr-i Sokhta	2500-2000 BCE	0	middle_east	0	Pass	F	Grave 46 (IRV, 410)	M30b	n/a (female)	-2600	-2000	601	1	birth
+I11472	I11472.AG	907	Shahr-i Sokhta	2900-2700 BCE	0	middle_east	0	Pass	F	Grave 408 (416)	T2d2	n/a (female)	-3000	-2700	301	1	birth
+I11474	I11474.AG	908	Shahr-i Sokhta	2700-2600 BCE	0	middle_east	0	Pass	M	Grave 303A (418)	R5a2b	J-Y25795	-2800	-2600	201	1	birth
+I11476	I11476.AG	909	Shahr-i Sokhta	3200-2100 BCE	0	middle_east	0	Pass	F	Grave 20 (IRV, 420)	T1a3	n/a (female)	-3300	-2100	1201	1	birth
+I11478	I11478.AG	910	Shahr-i Sokhta	3200-1900 BCE	0	middle_east	0	Pass	M	Grave 7 (IRW, 422)	U1a1c1d	J-Y17404	-3300	-1900	1401	1	birth
+I11479	I11479.AG	911	Shahr-i Sokhta	2901-2706 calBCE (4228±18 BP) [R_combine: (4210±25 BP, PSUAMS-5716), (4245±25 BP, PSUAMS-4779)]	0	middle_east	0	Pass	F	Grave 4 (IRW, 423)	R30b	n/a (female)	-3001	-2706	296	1	birth
+I11483	I11483.AG	912	Shahr-i Sokhta	3092-2915 calBCE (4385±25 BP, PSUAMS-5717)	0	middle_east	0	Pass	F	Grave 9 (427)	U1a1a	n/a (female)	-3192	-2915	278	1	birth
+I11537	I11537.AG	7958	Chanchar	752-417 calBCE (2455±20 BP, PSUAMS-5721)	0	iron_age_kazakhstan	0	Pass	M	Chanchar, Kurgan 2	U4a1	R-Z93	-852	-417	436	1	birth
+I11675	I11675.AG	19764	Kesznyéten-Szérűskert	550-350 BCE	0	jewish	0	Pass	U	HUNG154 (302)	..	n/a (sex unknown)	-650	-350	201	101	burial
+I11716	I11716.AG	8015	Pálffy-Palace	167-46 calBCE (2090±20 BP, PSUAMS-8931)	0	jewish	0	Pass	F	1, 6054 (356)	H55+153	n/a (female)	-267	-46	122	101	burial
+I11853	I11853.AG	8042	Karmir Blur	900-809 calBCE (2700±20 BP, PSUAMS-6155)	0	lake_sevan	0	Pass	F	KB15T3S3; Tomb no. 3, Skeleton no. 3, 2015 excavation	T2c1d+152	n/a (female)	-1000	-809	192	1	birth
+I11855	I11855.AG	11178	Karmir Blur	902-812 calBCE (2710±20 BP, PSUAMS-6156)	0	lake_sevan	0	Pass	F	KB15T8S5 (2015 excavation, Tomb no. 8, Skeleton no. 5)	I	n/a (female)	-1002	-812	191	1	birth
+I11991	I11991.AG	11185	Worlebury	349-50 calBCE (2133±30 BP, SUERC-94962)	0	jewish	0	Pass	M	GENLAB 3 (a22 SID7)	H3b+16129	R-L21	-449	-50	300	101	burial
+I12031	I12031.AG	8069	Pla de l'Horta	416-700 CE	0	jewish	0	Pass	M	PH'06-1172	H1e2	E-PF6784	316	700	285	101	burial
+I12778	I12778.AG	8296	Carsington Pasture Cave	381-203 calBCE (2230±20 BP, PSUAMS-8289)	0	jewish	0	Pass	M	TB 106, CPC98-011	H4a1a2	R-L21	-481	-203	179	101	burial
+I12793	I12793.AG	8305	Tregunnel	400-100 BCE	0	jewish	0	Pass	M	TB 123, Sk 7286	H2a1	R-L21	-500	-100	301	101	burial
+I12844	I12844.AG	8313	Motya	334-54 calBCE (2122±16 BP) [R_combine: (2130±20 BP, PSUAMS-6370), (2109±26 BP, 76.91±0.25 pMC, RTD-10616)]	0	jewish	0	Pass	M	Mozia 1	HV0+195	R-Z93	-434	-54	281	101	burial
+I12848	I12848.AG	8316	Lilybaeum-Tribunale	396-232 calBCE (2277±16 BP) [R_combine: (2255±20 BP, PSUAMS-6371), (2310±25 BP, 75.01±0.24 pMC, RTD-10617)]	0	jewish	0	Pass	M	Tribunale T138	R0a	E-V13	-496	-232	165	101	burial
+I1290	I1290.AG.BY	16677	Ganj Dareh	8170-7606 calBCE (8780±50 BP, Poz-81100)	0	middle_east	0	Pass	F	GD13A	X1'2'3	n/a (female)	-8270	-7606	665	1	birth
+I12927	I12927.AG	8333	Cleevelands	50-200 CE	0	jewish	0	Pass	M	TB 125, Sk 11323	U5b3b1	R-S1088	-50	200	151	101	burial
+I1293	I1293.AG	23017	Hotu Cave	9100-8600 BCE	0	middle_east	0	PROVISIONAL_PASS	M	Hotu-J (HotuJ, Hotu cave, Mesolithic crania,  juvenile)	..	J-MF10501	-9200	-8600	601	1	birth
+I12991	I12991.AG	8373	Blatné	709-880 calCE (1220±15 BP, PSUAMS-9770)	0	jewish	0	Pass	F	Gr. 39, 8504 (723)	H4a1a1a	n/a (female)	609	880	172	101	burial
+I13031	I13031.AG	8378	Karmir Blur	891-793 calBCE (2655±20 BP, PSUAMS-6166)	0	lake_sevan	0	Pass	M	KB15T8 L802/1; Tomb no. 8, Locus 802, 2015 excavation (Tomb no. 8, Locus 802,, 2015 excavation)	U1a1a1	J-Y140368	-991	-793	199	1	birth
+I13685	I13685.AG	8506	Dibbles Farm	400-208 calBCE (2276±30 BP, SUERC-94980)	0	jewish	0	Pass	F	GENLAB 24 (Pit XLIV)	U5a1b1e	n/a (female)	-500	-208	193	101	burial
+I13862	I13862.AG	8572	Erfurt	1250-1400 CE	0	jewish	0	Pass	M	grave 43; tooth 28	K1a1b1a	T-Y105938	1150	1349	200	1	birth
+I13863	I13863.AG.TW	14844	Erfurt	1250-1400 CE	0	jewish	0	Pass	F	grave 21; tooth 28	K1a9	n/a (female)	1150	1349	200	1	birth
+I13864	I13864.AG	8574	Erfurt	1250-1400 CE	0	jewish	0	Pass	M	grave 36; tooth 23	H3p	J-Y15223	1150	1349	200	1	birth
+I13865	I13865.AG	8575	Erfurt	1250-1400 CE	0	jewish	0	Pass	M	grave 44; tooth 23	L2a1l2a	R-Y19847	1150	1349	200	1	birth
+I13866	I13866.AG	8576	Erfurt	1250-1400 CE	0	jewish	0	Pass	M	grave 46; tooth 17	K1a1b1a	J-ZS2622	1150	1349	200	1	birth
+I13867	I13867.AG	8577	Erfurt	1250-1400 CE	0	jewish	0	Pass	F	grave 45; tooth 36	K1a1b1a	n/a (female)	1150	1349	200	1	birth
+I13868	I13868.AG	8578	Erfurt	1250-1400 CE	0	jewish	0	Pass	M	grave 7; tooth 13	H1as2	R-L4	1150	1349	200	1	birth
+I13869	I13869.AG	8579	Erfurt	1276-1377 calCE (699±13 BP) [R_combine: (725±20 BP, PSUAMS-9126), (685±15 BP, PSUAMS-10329)]	0	jewish	0	Pass	F	grave 48; tooth 26	H11b1	n/a (female)	1176	1349	174	1	birth
+I13948	I13948.AG	8597	Lori-Berd	1267-1056 calBCE (2965±25 BP, PSUAMS-7157)	0	lake_sevan	0	Pass	M	5 (1823)	U4a2c	R-M12149	-1367	-1056	312	1	birth
+I13965	I13965.AG	8602	Biluut-2	396-210 calBCE (2270±20 BP, UCIAMS-226560, PSUG-5475)	0	xiongnu_mongolia	0	Pass	F	barrow 4 (AT-909, 998)	G2a1	n/a (female)	-496	-210	287	1	birth
+I14065	I14065.AG	8620	Bagheri-Tchala	1050-800 BCE	0	lake_sevan	0	Pass	M	3 or 12 (1064)	I2	R-A12332	-1150	-800	351	1	birth
+I14066	I14066.AG	8621	Bagheri-Tchala	1050-800 BCE	0	lake_sevan	0	Pass	F	3 or 12 (1065)	H	n/a (female)	-1150	-800	351	1	birth
+I14106	I14106.AG	8636	Pocklington	200 BCE - 50 CE	0	jewish	0	Pass	F	Sk63 (5.37.12, <16159>)	K1c1a	n/a (female)	-300	50	251	101	burial
+I14347	I14347.AG	8693	Wattle Syke	371-176 calBCE (2205±30 BP, SUERC-27303)	0	jewish	0	Pass	M	GENLAB 88; SK22	K2a	R-L21	-471	-176	196	101	burial
+I14348	I14348.AG	8694	Wattle Syke	368-173 calBCE (2200±30 BP, SUERC-27302)	0	jewish	0	Pass	F	GENLAB 89; SK36	U3a1c	n/a (female)	-468	-173	196	101	burial
+I14534	I14534.AG	8718	Rookery Hill	500-700 CE	0	jewish	0	Pass	F	TB 153, R6050/43	J1c3	n/a (female)	400	700	201	101	burial
+I14542	I14542.AG	8725	Rookery Hill	500-700 CE	0	jewish	0	Pass	F	TB 161, R6050/3	W1c	n/a (female)	400	700	201	101	burial
+I14588	I14588.AG	8764	Bagheri-Tchala	1150-800 BCE	0	lake_sevan	0	Pass	M	14 (1188)	U5b2a1a1	R-M12149	-1250	-800	451	1	birth
+I14601	I14601.AG	8767	Bagheri-Tchala	1150-800 BCE	0	lake_sevan	0	Pass	M	5 (1203)	W5	R-Y159888	-1250	-800	451	1	birth
+I14602	I14602.AG	8768	Bagheri-Tchala	1150-800 BCE	0	lake_sevan	0	Pass	F	7 (right) (1204)	J1c2e	n/a (female)	-1250	-800	451	1	birth
+I14606	I14606.AG	8770	Bagheri-Tchala	1150-800 BCE	0	lake_sevan	0	Pass	M	28 (1208)	X4	R-FGC14590	-1250	-800	451	1	birth
+I14617	I14617.AG	8771	Bagheri-Tchala	1042-906 calBCE (2815±20 BP, UCIAMS-226539, PSUG-5445)	0	lake_sevan	0	Pass	M	10 (1228)	H29	R-Y159888	-1142	-906	237	1	birth
+I14618	I14618.AG	8772	Bagheri-Tchala	1122-931 calBCE (2865±25 BP, UCIAMS-226540, PSUG-5446)	0	lake_sevan	0	Pass	M	1229	H8a1	R-Y159888	-1222	-931	292	1	birth
+I14619	I14619.AG	8773	Bagheri-Tchala	1000-850 BCE	0	lake_sevan	0	Pass	M	9 (1230)	I2	R-Y159888	-1100	-850	251	1	birth
+I14620	I14620.AG	8774	Bagheri-Tchala	1042-906 calBCE (2815±20 BP, PSUAMS-7158)	0	lake_sevan	0	Pass	M	21 (1231)	T1a1	R-Y159888	-1142	-906	237	1	birth
+I14621	I14621.AG	8775	Bagheri-Tchala	1050-800 BCE	0	lake_sevan	0	Pass	F	25 (1232)	H8a1	n/a (female)	-1150	-800	351	1	birth
+I14688	I14688.AG	8793	Çinamak	600-400 BCE	0	jewish	0	Pass	M	Tumulus 14, grave 92, 27; Mound 2, Grave 1, (re)burial; female?, ca. 18 y. (info: Victoria Russeva) (1706)	T2b	R-PF7563	-700	-400	201	101	burial
+I14736	I14736.AG	8803	Erfurt	1250-1400 CE	0	jewish	0	Pass	F	grave 68; tooth 43	K1a1b1a	n/a (female)	1150	1349	200	1	birth
+I14738	I14738.SG	17475	Erfurt	1250-1400 CE	0	jewish	0	Pass	F	grave 70/71; tooth 28	..	n/a (female)	1150	1349	200	1	birth
+I14740	I14740.SG	17476	Erfurt	1304-1398 calCE (610±15 BP, PSUAMS-9123)	0	jewish	0	Pass	F	grave 59; tooth 43	..	n/a (female)	1204	1349	146	1	birth
+I14741	I14741.AG.TW	14946	Erfurt	1285-1389 calCE (660±15 BP, PSUAMS-7670)	0	jewish	0	Pass	F	grave 13/133-140; tooth 38	K1a1b1a	n/a (female)	1185	1349	165	1	birth
+I14820	I14820.AG	8853	Zeytinliada	1479-1635 calCE (340±20 BP, PSUAMS-6789)	0	mediterranean	0	Pass	F	ZK-77	U5b1b1+@16192	n/a (female)	1379	1635	257	1	birth
+I14824	I14824.AG	8857	Zeytinliada	432-561 calCE (1565±20 BP, PSUAMS-6791)	0	jewish	0	Pass	M	ZK-106	HV4a2b	J-Z2331	332	561	130	101	burial
+I14844	I14844.AG	8870	İznik-Yenişehirkapı	1490-1639 calCE (330±20 BP, PSUAMS-6832)	0	mediterranean	0	Pass	M	M3b	H47a	I-Y244790	1390	1639	250	1	birth
+I14847	I14847.SG	17482	Erfurt	1250-1400 CE	0	jewish	0	Pass	M	grave 17; tooth 13	..	E-Y6923	1150	1349	200	1	birth
+I14850	I14850.AG	8876	Erfurt	1297-1395 calCE (630±15 BP, PSUAMS-9124)	0	jewish	0	Pass	F	grave 19; tooth 44	U1b1	n/a (female)	1197	1349	153	1	birth
+I14851	I14851.AG	8877	Erfurt	1301-1397 calCE (620±15 BP, PSUAMS-7675)	0	jewish	0	Pass	F	grave 20; tooth 36	K1a1b1a	n/a (female)	1201	1349	149	1	birth
+I14852	I14852.AG.TW	14948	Erfurt	1250-1400 CE	0	jewish	0	Pass	F	grave 41; tooth ?	H6a1a1a	n/a (female)	1150	1349	200	1	birth
+I14853	I14853.AG	8879	Erfurt	1288-1389 calCE (655±15 BP, PSUAMS-7676)	0	jewish	0	Pass	M	grave 50; tooth 46	U1b1	R-FGC14608	1188	1349	162	1	birth
+I14897	I14897.AG.TW	14891	Erfurt	1295-1394 calCE (640±15 BP, PSUAMS-7677)	0	jewish	0	Pass	F	grave 33; tooth 45	J1c1	n/a (female)	1195	1349	155	1	birth
+I14898	I14898.AG	8903	Erfurt	1282-1389 calCE (665±20 BP, PSUAMS-9125)	0	jewish	0	Pass	F	grave 51; tooth 21	U1b1	n/a (female)	1182	1349	168	1	birth
+I14901	I14901.AG	8906	Erfurt	1250-1400 CE	0	jewish	0	Pass	F	grave 9; tooth 26	HV1b2	n/a (female)	1150	1349	200	1	birth
+I14903	I14903.AG	8907	Erfurt	1250-1400 CE	0	jewish	0	Pass	F	grave 47; tooth 15	K1a1b1a	n/a (female)	1150	1349	200	1	birth
+I14904	I14904.AG	8908	Erfurt	1296-1390 calCE (643±11 BP) [R_combine: (655±15 BP, PSUAMS-9127), (630±15 BP, PSUAMS-10333)]	0	jewish	0	Pass	M	grave 53; tooth 23	T1a1b	R-Y35893	1196	1349	154	1	birth
+I14986	I14986.AG	8932	Radovesice-1	350-250 BCE	0	jewish	0	Pass	M	Cemetery I, 21/81 (P7A-16366, 2344)	H73	R-L2	-450	-250	101	101	burial
+I15049	I15049.AG	8957	Radovesice-2	400-250 BCE	0	jewish	0	Pass	M	Cemetery II, 22/81 (P7A-8359, 2504)	W1+119	R-M417	-500	-250	151	101	burial
+I15520	I15520.AG	9041	Viminacium-Vise-Grobalja	207-326 calCE (1810±20 BP, PSUAMS-9559)	0	jewish	0	Pass	M	G-916 (Vise Grobalja Necropolis)	U5b2b	R-BY29826	107	326	120	101	burial
+I15552	I15552.AG	9071	Timacum-Minus-Slog	350-450 CE	0	jewish	0	Pass	M	Grave No. 97	H1c	R-CTS1450	250	450	101	101	burial
+I15729	I15729.AG	9121	Nerkin-Getashen	1250-1150 BCE	0	lake_sevan	0	Pass	F	2011/4 (2668)	W3a1	n/a (female)	-1350	-1150	201	1	birth
+I15731	I15731.AG	9123	Nerkin-Getashen	1450-1250 BCE	0	lake_sevan	0	Pass	M	11/1 (2666)	X2	J-CTS1460	-1550	-1250	301	1	birth
+I15732	I15732.AG	9124	Nerkin-Getashen	1439-1293 calBCE (3110±25 BP, PSUAMS-7162)	0	lake_sevan	0	Pass	M	23/1 (2665)	K1a1	E-S11387	-1539	-1293	247	1	birth
+I15733	I15733.AG	9125	Nerkin-Getashen	1434-1300 calBCE (3110±20 BP, UCIAMS-226541, PSUG-5449)	0	lake_sevan	0	Pass	M	1/9 (2664)	J1c	E-Y6186	-1534	-1300	235	1	birth
+I15734	I15734.AG	9126	Nerkin-Getashen	1438-1302 calBCE (3115±20 BP, PSUAMS-7201)	0	lake_sevan	0	Pass	F	23/9 (2663)	T1a2	n/a (female)	-1538	-1302	237	1	birth
+I15742	I15742.AG	9128	Trogir	661-775 calCE (1311±16 BP, MAMS-38382)	0	jewish	0	Pass	F	grave 6, SU160, MG15 2018 (2653)	H3h6	n/a (female)	561	775	115	101	burial
+I15748	I15748.AG	9131	Nerkin-Getashen	1450-1250 BCE	0	lake_sevan	0	Pass	F	? (r petrous) (2628)	U5a2+16362	n/a (female)	-1550	-1250	301	1	birth
+I15749	I15749.AG	9132	Nerkin-Getashen	1250-1150 BCE	0	lake_sevan	0	Pass	F	4 (2627)	U8b1a2b	n/a (female)	-1350	-1150	201	1	birth
+I15750	I15750.AG	9133	Nerkin-Getashen	1450-1250 BCE	0	lake_sevan	0	Pass	F	8/127/7 (2626)	W3b	n/a (female)	-1550	-1250	301	1	birth
+I15951	I15951.AG	9153	Radovesice-2	385-206 calBCE (2240±20 BP, PSUAMS-10101)	0	jewish	0	Pass	M	Cemetery II, 13 (P7A-8351, 2500)	H13b1+200	R-S25234	-485	-206	180	101	burial
+I16116	I16116.AG	9203	Bover II Cemetery	1150-1050 BCE	0	lake_sevan	0	Pass	F	51 (2356)	H14a	n/a (female)	-1250	-1050	201	1	birth
+I16120	I16120.AG	9207	Dzori-Gekh	1500-1350 BCE	0	lake_sevan	0	Pass	M	2014 (2360)	T2g1a	J-Z2317	-1600	-1350	251	1	birth
+I16196	I16196.AG	9231	Lori-Berd	1250-1100 BCE	0	lake_sevan	0	Pass	M	Burial 102 (1831)	K1a4b	I-Y60125	-1350	-1100	251	1	birth
+I16217	I16217.AG	9233	Karashamb	1213-1048 calBCE (2925±20 BP, PSUAMS-9001)	0	lake_sevan	0	Pass	F	10 (1907)	K1a	n/a (female)	-1313	-1048	266	1	birth
+I16220	I16220.AG	9235	Karashamb	1382-1134 calBCE (3015±20 BP, PSUAMS-7539)	0	lake_sevan	0	Pass	M	606-1 (1910)	U3b3	I-FT121460	-1482	-1134	349	1	birth
+I16268	I16268.AG	9247	Praha-Jinonice	400-200 BCE	0	jewish	0	Pass	F	71 (P7A-16151, 1969)	K2a6	n/a (female)	-500	-200	201	101	burial
+I1639	I1639.AG	2675	Aghitu	33 calBCE - 201 calCE (1947±26 BP, OxA-3163)	0	jewish	0	Pass	F	Aghitu 3, 2012, Tomb1, Individual 1 (AG3/18)	T2h	n/a (female)	-133	201	235	101	burial
+I16441	I16441.AG	9286	Harlyn Bay	800 BCE - 43 CE	0	jewish	0	Pass	F	TB 177; 1900.36.14	J1c2e	n/a (female)	-900	43	844	101	burial
+I16508	I16508.AG	9306	Wolverton	607-774 calCE (1360±30 BP, SUERC-31585)	0	jewish	0	Pass	M	SB 481B	J1c5	I-Y6375	507	774	168	101	burial
+I16536	I16536.AG	9322	Brardzryal	897-798 calBCE (2670±20 BP, PSUAMS-7932)	0	lake_sevan	0	Pass	M	5 (2216)	H2a	J-M410	-997	-798	200	1	birth
+I16537	I16537.AG	9434	Pidjut	1115-932 calBCE (2860±20 BP, PSUAMS-7889)	0	lake_sevan	0	Pass	F	2219 (Pinhasi-ID)	J2b1	n/a (female)	-1215	-932	284	1	birth
+I16546	I16546.AG	9330	Brardzryal	950-750 BCE	0	lake_sevan	0	Pass	M	2213	K1a4c	J-Z504	-1050	-750	301	1	birth
+I16554	I16554.AG	9337	Tekhut	1214-1050 calBCE (2930±20 BP, PSUAMS-7890)	0	lake_sevan	0	Pass	M	2218	K1a12a	R-Y159888	-1314	-1050	265	1	birth
+I1656	I1656.AG	2676	Katnaghbiur-1	1502-1402 calBCE (3168±27 BP, OxA-31674)	0	lake_sevan	0	Pass	F	Katnaghbyur, 2013, Tomb 1 (Kat16)	T1a2	n/a (female)	-1602	-1402	201	1	birth
+I1661	I1661.AG	947	Seh Gabi	4700-4461 calBCE (5740±40 BP, Poz-81104)	0	middle_east	0	Pass	F	Seh Gabi #16 (SG16)	H29	n/a (female)	-4800	-4461	340	1	birth
+I1662	I1662.AG	2681	Seh Gabi	4836-4610 calBCE (5860±40 BP, Poz-81105)	0	middle_east	0	Pass	M	Seh Gabi #7 (SG7)	K1a12a	J-MF10501	-4936	-4610	327	1	birth
+I16641	I16641.AG	9367	Starokirgizovo	200-1 BCE	0	jewish	0	Pass	M	KZN21, grave 63	H	N-L1034	-300	-1	200	101	burial
+I16644	I16644.AG	9370	Starokirgizovo	94 calBCE - 58 calCE (2030±20 BP, PSUAMS-10313)	0	jewish	0	Pass	F	KZN24, grave 25	H2b	n/a (female)	-194	58	153	101	burial
+I16645	I16645.AG	9371	Starokirgizovo	200-1 BCE	0	jewish	0	Pass	M	KZN25, grave 42	K2a9	N-L1034	-300	-1	200	101	burial
+I1665	I1665.AG	2682	Seh Gabi	3957-3792 calBCE (5070±30 BP, Poz-81106)	0	middle_east	0	Pass	F	Seh Gabi #19 (SG19)	U7a	n/a (female)	-4057	-3792	266	1	birth
+I1670	I1670.AG	2683	Seh Gabi	4840-4615 calBCE (5870±40 BP, Poz-81107)	0	middle_east	0	Pass	F	Seh Gabi #11 (SG11)	U3a'c	n/a (female)	-4940	-4615	326	1	birth
+I16707	I16707.AG	9375	Karnut	931-816 calBCE (2740±25 BP, PSUAMS-7829)	0	lake_sevan	0	Pass	M	Karnut 2016 Tomb 5 ∆6	R1a1a	R-M12149	-1031	-816	216	1	birth
+I1671	I1671.AG.TW	14786	Seh Gabi	5840-5636 calBCE (6850±50 BP, OxA-33168)	0	middle_east	0	Pass	M	Seh Gabi 2 (SG2)	K1a12a	G-Z6553	-5940	-5636	305	1	birth
+I1674	I1674.AG.TW	16778	Seh Gabi	3978-3798 calBCE (5105±35 BP, Poz-81108)	0	middle_east	0	Pass	M	Seh Gabi #21 (SG21)	I1c	G-FT276712	-4078	-3798	281	1	birth
+I16744	I16744.AG	9379	Hajdúböszörmény-Homokbánya-4	600-650 CE	0	jewish	0	Pass	F	137/160 (2576)	I4a	n/a (female)	500	650	51	101	burial
+I16751	I16751.AG	9381	Visonta-Nagycsapás	700-800 CE	0	jewish	0	Pass	F	102 (2589)	T2a1a1	n/a (female)	600	800	101	101	burial
+I17016	I17016.AG	9401	Dibbles Farm	377-178 calBCE (2210±30 BP, SUERC-94984)	0	jewish	0	Pass	M	GENLAB 28 (Pit XVI)	U2e1a1	R-S9294	-477	-178	200	101	burial
+I17182	I17182.AG	9437	Keti	1077-920 calBCE (2840±20 BP, PSUAMS-7896)	0	lake_sevan	0	Pass	F	bur 6/1 (2821)	N1b1a	n/a (female)	-1177	-920	258	1	birth
+I17183	I17183.SG	17501	Keti	1398-1228 calBCE (3050±20 BP, PSUAMS-7897)	0	lake_sevan	0	Pass	M	4 (2822)	..	J-YP879	-1498	-1228	271	1	birth
+I17263	I17263.AG	9445	Danebury	346-52 calBCE (2133±26 BP, OxA-25958)	0	jewish	0	Pass	F	DA 75; P. 807; Deposit 27	J1c1c	n/a (female)	-446	-52	295	101	burial
+I18162	I18162.AG	9597	Black-Fortress	1250-1100 BCE	0	lake_sevan	0	Pass	M	7 (3162)	U8b1a1	R-Y159888	-1350	-1100	251	1	birth
+I18163	I18163.AG	9598	Black-Fortress	1250-1100 BCE	0	lake_sevan	0	Pass	M	39 (3163)	J1b1b1	R-Y82989	-1350	-1100	251	1	birth
+I18164	I18164.AG	9599	Black-Fortress	1250-1100 BCE	0	lake_sevan	0	Pass	F	37 (3164)	J2b1f	n/a (female)	-1350	-1100	251	1	birth
+I18165	I18165.AG	9600	Black-Fortress	1250-1100 BCE	0	lake_sevan	0	Pass	M	27 (3165)	X2	J-Y3020	-1350	-1100	251	1	birth
+I18166	I18166.AG	9601	Lchashen	1450-1250 BCE	0	lake_sevan	0	Pass	F	?19? (3315)	X2	n/a (female)	-1550	-1250	301	1	birth
+I18167	I18167.AG	9602	Lchashen	1450-1250 BCE	0	lake_sevan	0	Pass	F	15 (3316)	H13a1a2	n/a (female)	-1550	-1250	301	1	birth
+I18168	I18168.AG	9603	Lchashen	1450-1250 BCE	0	lake_sevan	0	Pass	M	1, burial 5 (3317)	H2a	I-Y16419	-1550	-1250	301	1	birth
+I18193	I18193.AG	9611	Villaricos	357-167 calBCE (2180±20 BP, PSUAMS-7844)	0	jewish	0	Pass	M	1935/4VILL/T62/3	U5b1e	T-Y37311	-457	-167	191	101	burial
+I18226	I18226.AG	9623	Tiszavasvári-Városföldje	400-232 calBCE (2285±20 BP, PSUAMS-10135)	0	jewish	0	Pass	F	Grave no. 5, inv. 2001.11.2 (3128)	H5a3a	n/a (female)	-500	-232	169	101	burial
+I18248	I18248.AG	9633	Black-Fortress	1250-1100 BCE	0	lake_sevan	0	Pass	F	3167	X2+225+@153	n/a (female)	-1350	-1100	251	1	birth
+I18267	I18267.AG	9635	Lchashen	1450-1250 BCE	0	lake_sevan	0	Pass	F	15/013 (3318)	H3+152	n/a (female)	-1550	-1250	301	1	birth
+I18269	I18269.AG	9636	Lchashen	1450-1250 BCE	0	lake_sevan	0	Pass	F	9 (3320)	H13a2c1	n/a (female)	-1550	-1250	301	1	birth
+I18270	I18270.AG	9637	Lchashen	1450-1250 BCE	0	lake_sevan	0	Pass	F	burial 9 (7, 3321)	H20	n/a (female)	-1550	-1250	301	1	birth
+I18271	I18271.AG	9638	Lchashen	1450-1250 BCE	0	lake_sevan	0	Pass	F	4 (3322)	W1+119	n/a (female)	-1550	-1250	301	1	birth
+I18272	I18272.AG	9639	Lchashen	1450-1250 BCE	0	lake_sevan	0	Pass	F	bur 8/2 (3323)	N1b1a3	n/a (female)	-1550	-1250	301	1	birth
+I18273	I18273.AG	9640	Lchashen	1450-1250 BCE	0	lake_sevan	0	Pass	F	14, burial 10 (3324)	H+152	n/a (female)	-1550	-1250	301	1	birth
+I18274	I18274.AG	9641	Lchashen	1250-1150 BCE	0	lake_sevan	0	Pass	F	229 (3325)	H4a1a1a	n/a (female)	-1350	-1150	201	1	birth
+I18275	I18275.AG	9642	Lchashen	1450-1250 BCE	0	lake_sevan	0	Pass	F	5, burial 19 (or 18?) (3326)	T2h	n/a (female)	-1550	-1250	301	1	birth
+I18276	I18276.AG	9643	Lchashen	1450-1250 BCE	0	lake_sevan	0	Pass	M	44105 (3327)	N1b1a3	I-Y16419	-1550	-1250	301	1	birth
+I18277	I18277.AG	9644	Lchashen	1450-1250 BCE	0	lake_sevan	0	Pass	M	bur 3/2 (3328)	H13a1a2	I-Y16419	-1550	-1250	301	1	birth
+I18278	I18278.AG	9645	Lchashen	1450-1250 BCE	0	lake_sevan	0	Pass	F	bur 17/6 (3329)	T2h	n/a (female)	-1550	-1250	301	1	birth
+I18279	I18279.AG	9646	Lchashen	1450-1250 BCE	0	lake_sevan	0	Pass	F	bur 916/8 (3330)	J1b1b1	n/a (female)	-1550	-1250	301	1	birth
+I18280	I18280.AG	9647	Lchashen	1450-1250 BCE	0	lake_sevan	0	Pass	F	burial 18 (13, 3331)	U2e2a1	n/a (female)	-1550	-1250	301	1	birth
+I18467	I18467.AG	9665	Noratus	1450-1250 BCE	0	lake_sevan	1	Pass	F	bur 19(27) (P5778)	U8b1a2+16311	n/a (female)	-1550	-1250	301	1	birth
+I18468	I18468.AG	9666	Noratus	1150-1050 BCE	0	lake_sevan	0	Pass	M	bur 1/3 (P5779)	HV18	I-L596	-1250	-1050	201	1	birth
+I18469	I18469.AG	9667	Noratus	1050-750 BCE	0	lake_sevan	0	Pass	M	bur 10 (P5780)	W6	I-L596	-1150	-750	401	1	birth
+I18470	I18470.AG	9668	Noratus	1550-1300 BCE	0	lake_sevan	1	Pass	M	bur 1/3 (P5781)	N1a1a+152	I-L596	-1650	-1300	351	1	birth
+I18472	I18472.AG	9669	Noratus	1450-1250 BCE	0	lake_sevan	0	Pass	F	bur 21/8 (P5783)	K1a1b1e	n/a (female)	-1550	-1250	301	1	birth
+I18478	I18478.AG	11342	Noratus	1000-600 BCE	0	lake_sevan	0	Pass	M	bur 21-7 (P5807)	J2b1e1	R-Y18781	-1100	-600	501	1	birth
+I18479	I18479.AG	9671	Noratus	1250-1150 BCE	0	lake_sevan	0	Pass	F	24 (P5808)	HV1a1a	n/a (female)	-1350	-1150	201	1	birth
+I18481	I18481.AG	9672	Noratus	1150-1050 BCE	0	lake_sevan	0	Pass	M	bur 1/4 (P5810)	I1c1a	I-L596	-1250	-1050	201	1	birth
+I18483	I18483.AG	9673	Noratus	1250-1150 BCE	0	lake_sevan	0	Pass	F	bur 4/5 (P5812)	N1b1a3	n/a (female)	-1350	-1150	201	1	birth
+I18486	I18486.AG	9674	Noratus	1450-1250 BCE	0	lake_sevan	0	Pass	M	bur.19/3 (P5815)	T2a3	I-Y16419	-1550	-1250	301	1	birth
+I18487	I18487.AG	9675	Noratus	1500-1350 BCE	0	lake_sevan	0	Pass	F	bur 20 (P5816)	R0a3	n/a (female)	-1600	-1350	251	1	birth
+I18743	I18743.AG	9751	Albertirsa-Szentmártoni-ut	600-650 CE	0	jewish	0	Pass	F	O: 45, S: 47, 2019.8.43. (3808)	G2a2	n/a (female)	500	650	51	101	burial
+I18830	I18830.AG	9764	Velim-Kosa	500-1 BCE	0	jewish	0	Pass	M	Tumulus 2/G1 (3867)	H7	J-PH1602	-600	-1	500	101	burial
+I19104	I19104.AG	9820	Novinki	700-900 CE	0	jewish	0	Pass	M	No3., Novinki,8.kurgan, 6.sir	C4a1a6	J-PF5016	600	900	201	101	burial
+I19110	I19110.AG	9826	Bartym	400-600 CE	0	jewish	0	Pass	M	BARTIM, 16/B.sir (Bartym3)	U4d2	R-Y20993	300	600	201	101	burial
+I19265	I19265.AG	16612	Birsk 2	200-800 CE	0	jewish	0	Pass	M	Birsk 2, burial 702 (Birsk 2; burial 702)	..	N-Z1936	100	800	601	101	burial
+I19266	I19266.AG	16616	Birsk 2	200-800 CE	0	jewish	0	Pass	M	Birsk 2, burial 710 (Birsk 2; burial 710)	..	N-Z1936	100	800	601	101	burial
+I19321	I19321.AG	9882	Noratus	1150-1050 BCE	0	lake_sevan	0	Pass	M	bur 1/4 (P5852)	H15a1b	I-L596	-1250	-1050	201	1	birth
+I19323	I19323.AG	9884	Noratus	1500-1350 BCE	0	lake_sevan	0	Pass	M	bur 18/1 (P5854)	HV1a'b'c	I-L596	-1600	-1350	251	1	birth
+I19324	I19324.AG	9885	Noratus	1050-750 BCE	0	lake_sevan	0	Pass	F	bur3/1 (P5855)	HV1a1a	n/a (female)	-1150	-750	401	1	birth
+I19325	I19325.AG	9886	Noratus	1450-1250 BCE	0	lake_sevan	0	Pass	M	bur 21/2 (P5856)	W4	R-M12149	-1550	-1250	301	1	birth
+I19326	I19326.AG	9887	Noratus	1250-1150 BCE	0	lake_sevan	0	Pass	M	bur 4/2 (P5857)	C1	I-L596	-1350	-1150	201	1	birth
+I19327	I19327.AG	9888	Noratus	370-197 calBCE (2210±20 BP, PSUAMS-9005)	0	jewish	0	Pass	M	bur 2/4 (P5858)	K1a19	G-Z36520	-470	-197	174	101	burial
+I19328	I19328.AG	9889	Noratus	904-814 calBCE (2715±20 BP, PSUAMS-8888)	0	lake_sevan	0	Pass	F	bur 21/3 (P5859)	N1a1a+152	n/a (female)	-1004	-814	191	1	birth
+I19329	I19329.AG	9890	Noratus	1385-1131 calBCE (3015±25 BP, PSUAMS-9006)	0	lake_sevan	0	Pass	M	bur 19/1 (P5860)	T1a1	I-L596	-1485	-1131	355	1	birth
+I19331	I19331.AG	9891	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	M	1 (P5939)	H13a2b	R-A12332	-1500	-900	601	1	birth
+I19332	I19332.AG	9892	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	M	6 (P5940)	H2	R-Y13369	-1500	-900	601	1	birth
+I19333	I19333.AG	9893	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	M	38 (P5941)	T2c1a	I-Z26403	-1500	-900	601	1	birth
+I19334	I19334.AG	9894	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	M	1985 (P5942)	I6	I-Z26403	-1500	-900	601	1	birth
+I19335	I19335.AG	9895	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	M	549 (P5943)	K1a23	R-M12149	-1500	-900	601	1	birth
+I19336	I19336.AG	9896	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	M	595 (P5944)	K1a12a	R-M12149	-1500	-900	601	1	birth
+I19337	I19337.AG	9897	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	F	604 (P5945)	W3a1a1	n/a (female)	-1500	-900	601	1	birth
+I19338	I19338.AG	9898	Karashamb	1212-1018 calBCE (2920±25 BP, PSUAMS-9007)	0	lake_sevan	0	Pass	F	482 (P5946)	I1	n/a (female)	-1312	-1018	295	1	birth
+I19339	I19339.AG	9899	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	F	362 (P5947)	U3b2a1	n/a (female)	-1500	-900	601	1	birth
+I19340	I19340.AG	11355	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	M	513 (P5948)	U1a1a1a	R-FGC14590	-1500	-900	601	1	birth
+I19341	I19341.AG	9900	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	M	592 (P5949)	X2f	I-BY126133	-1500	-900	601	1	birth
+I19342	I19342.AG	9901	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	F	478 (P5975)	R1a1a	n/a (female)	-1500	-900	601	1	birth
+I19343	I19343.AG	9902	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	M	606-1 (P5976)	W6	R-FT145519	-1500	-900	601	1	birth
+I19344	I19344.AG	9903	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	F	591 (P5982)	H4	n/a (female)	-1500	-900	601	1	birth
+I19345	I19345.AG	9904	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	M	P5983	J1d6	T-Y145490	-1500	-900	601	1	birth
+I19346	I19346.AG	9905	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	M	2 (P5984)	K1a	R-M12149	-1500	-900	601	1	birth
+I19347	I19347.AG	9906	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	F	? (P5985)	J1b1b1	n/a (female)	-1500	-900	601	1	birth
+I19348	I19348.AG	9907	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	M	435 (P5986)	T1a	R-FGC48354	-1500	-900	601	1	birth
+I19349	I19349.AG	9908	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	M	570 (P5987)	U2e1h	J-PF5119	-1500	-900	601	1	birth
+I19350	I19350.AG	9909	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	F	361 (P5988)	T2i1	n/a (female)	-1500	-900	601	1	birth
+I19351	I19351.AG	9910	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	F	436 (P5989)	I1c1a	n/a (female)	-1500	-900	601	1	birth
+I19352	I19352.AG	9911	Karashamb	1400-900 BCE	0	lake_sevan	0	Pass	F	593 M2 (P5990)	U5b2a1a+16311	n/a (female)	-1500	-900	601	1	birth
+I19353	I19353.AG	9912	Karashamb	1117-935 calBCE (2865±20 BP, PSUAMS-9008)	0	lake_sevan	0	Pass	M	542 (P5991)	N1b1a2	I-Y16419	-1217	-935	283	1	birth
+I19354	I19354.SG	17508	Karashamb	1203-1014 calBCE (2910±25 BP, PSUAMS-9009)	0	lake_sevan	0	Pass	M	3 (P5992)	..	I-Z26403	-1303	-1014	290	1	birth
+I1944	I1944.AG	986	Ganj Dareh	8000-7700 BCE	0	middle_east	0	Pass	F	Ganj Dareh #14b (GD14B)	R2+13500	n/a (female)	-8100	-7700	401	1	birth
+I1945	I1945.AG.TW.BY	16691	Ganj Dareh	8000-7700 BCE	0	middle_east	0	Pass	M	Ganj Dareh #16 (GD16)	J1	R-Y3403	-8100	-7700	401	1	birth
+I1946	I1946.AG	987	Ganj Dareh	8200-7850 BCE	0	middle_east	0	Pass	M	Ganj Dareh #20, YA M (GD20)	U7	R	-8300	-7850	451	1	birth
+I1947	I1947.AG	988	Ganj Dareh	8211-7827 calBCE (8860±30 BP, Beta-432800)	0	middle_east	0	Pass	M	Ganj Dareh #22 (GD22)	R2b	R-Y3403	-8311	-7827	485	1	birth
+I1949	I1949.AG	989	Ganj Dareh	8242-7954 calBCE (8915±40 BP, PSUAMS-2261)	0	middle_east	0	Pass	M	Ganj Dareh #37 (GD37)	R2b	R-Y3403	-8342	-7954	389	1	birth
+I19500	I19500.AG	11371	Rozovo	300-200 BCE	0	jewish	0	Pass	M	Rozovo grave 1	HV9	E-BY14160	-400	-200	101	101	burial
+I1954	I1954.AG.BY	11373	Ganj Dareh	8295-7976 calBCE (9000±40 BP, Beta-436170)	0	middle_east	0	Pass	M	Ganj Dareh #41 (GD41)	R2b	R-Y3403	-8395	-7976	420	1	birth
+I1955	I1955.AG	128	Ganj Dareh	1480-1640 calCE (330±30 BP, Beta-432801)	0	middle_east	0	Pass	F	GD1/50	U1a1a3	n/a (female)	1380	1640	261	1	birth
+I19910	I19910.AG	10002	East Kent Access Road	172-405 calCE (1844±25 BP, SUERC-132757)	0	jewish	0	Pass	F	GENLAB 128, ExEKA09, Zone 12 (ID 153048; Context 153047, ExEKA09, Zone 12)	U4a2	n/a (female)	72	405	234	101	burial
+I19991	I19991.AG.TW	15994	Monte Bernorio	200-1 BCE	0	jewish	0	Pass	M	Individual 2/2016 (42401)	U5b1g	R-Y31393	-300	-1	200	101	burial
+I20000	I20000.AG	11380	Camandras-and-Dalagöz	27 BCE - 476 CE	0	jewish	0	Pass	M	Individual 1	HV4	R-BY17663	-127	476	504	101	burial
+I20436	I20436.AG	10091	Sarukhan	1199-989 calBCE (2890±25 BP, PSUAMS-11923)	0	lake_sevan	0	Pass	M	Septo 10- MA028 (P6639)	N1b1a5	I-Y16419	-1299	-989	311	1	birth
+I20439	I20439.AG	10094	Sarukhan	1012-906 calBCE (2810±20 BP, PSUAMS-8889)	0	lake_sevan	0	Pass	F	Burial 9 (P6642)	X2e2a2	n/a (female)	-1112	-906	207	1	birth
+I20440	I20440.AG	10095	Sarukhan	1263-1121 calBCE (2970±20 BP, PSUAMS-9011)	0	lake_sevan	0	Pass	F	Burial 6 (P6643)	W6b	n/a (female)	-1363	-1121	243	1	birth
+I20441	I20441.AG	10096	Sarukhan	900-805 calBCE (2690±20 BP, PSUAMS-9012)	0	lake_sevan	0	Pass	M	Burial 12 (P6644)	U2+152	R-FGC77771	-1000	-805	196	1	birth
+I20443	I20443.AG	10098	Sarukhan	1013-846 calBCE (2795±25 BP, PSUAMS-9013)	0	lake_sevan	0	Pass	M	Burial 3 (P6661)	H2a	I-BY126133	-1113	-846	268	1	birth
+I20571	I20571.AG	10125	Çapalıbağ	1444-1618 calCE (400±20 BP, PSUAMS-8836)	0	jewish	0	Pass	M	18CS206	K1a12a1a	J-Y79228	1344	1618	175	101	burial
+I2062	I2062.SG	17485	Tel Shadud	1384-1112 calBCE (2990±35 BP, Poz-83506)	0	mediterranean	0	Pass	M	Tel Shadud L.112	..	R-L23	-1484	-1112	373	1	birth
+I20661	I20661.AG	10187	West Heslerton	400-600 CE	0	jewish	0	Pass	M	PJ030	T2b4a	I-YSC261	300	600	201	101	burial
+I20668	I20668.AG	10192	West Heslerton	400-600 CE	0	jewish	0	Pass	F	PJ036	V+@16298	n/a (female)	300	600	201	101	burial
+I20691	I20691.AG	10206	Zaflah	750-1050 CE	0	middle_east	0	Pass	M	SHP216/SK1/1	I5a2a	J-Y45546	650	1050	401	1	birth
+I20692	I20692.AG	10207	Zaflah	675-775 calCE (1270±15 BP, PSUAMS-9528)	0	middle_east	0	Pass	M	SHP216/SK2/2	R0a1a1a	J-FT263689	575	775	201	1	birth
+I20693	I20693.AG	10208	Zaflah	850-1100 CE	0	middle_east	0	Pass	F	SHP216/SK3/3	N1a1a3	n/a (female)	750	1100	351	1	birth
+I20694	I20694.AG	10209	Zaflah	897-1025 calCE (1065±20 BP, PSUAMS-10363)	0	middle_east	0	Pass	M	SHP216/SK5/4	R2c	J-FT263689	797	1025	229	1	birth
+I20695	I20695.AG	10210	Zaflah	850-1100 CE	0	middle_east	0	Pass	M	SHP216/SK6/5	N1a1a3	J-M205	750	1100	351	1	birth
+I20696	I20696.AG	10211	Zaflah	750-1050 CE	0	middle_east	0	Pass	M	SHP217/SK1/1	J2a2	J-Y131354	650	1050	401	1	birth
+I20697	I20697.AG	10212	Zaflah	600-850 CE	0	middle_east	0	Pass	M	SHP217/SK4/2	R2c	J-Z533	500	850	351	1	birth
+I20698	I20698.AG	10213	Zaflah	991-1036 calCE (1020±20 BP, PSUAMS-10364)	0	middle_east	0	Pass	F	SHP353/SK3/1	J2a2	n/a (female)	891	1036	146	1	birth
+I20699	I20699.AG	10214	Zaflah	750-1050 CE	0	middle_east	0	Pass	F	SHP353/SK4/2	J2a2	n/a (female)	650	1050	401	1	birth
+I20700	I20700.AG	10215	Zaflah	1036-1159 calCE (940±20 BP, PSUAMS-12153)	0	middle_east	0	Pass	F	SHP354/SK1/3	K1a4b	n/a (female)	936	1159	224	1	birth
+I20701	I20701.AG	10216	Zaflah	1025-1152 calCE (975±15 BP, PSUAMS-12545)	0	middle_east	0	Pass	M	SHP354/SK2/2	L3h2	J-FT46678	925	1152	228	1	birth
+I20702	I20702.AG	10217	Zaflah	750-1050 CE	0	middle_east	0	Pass	M	SHP354/SK3/1	U1a1	J-Y45076	650	1050	401	1	birth
+I20703	I20703.AG	10218	Zaflah	650-773 calCE (1340±20 BP, PSUAMS-12154)	0	middle_east	0	Pass	F	SHP355/SK1/1	R0a2	n/a (female)	550	773	224	1	birth
+I20704	I20704.AG	10219	Zaflah	900-1150 CE	0	middle_east	0	Pass	F	SHP355/SK2/2	R2c	n/a (female)	800	1150	351	1	birth
+I20705	I20705.AG	10220	Zaflah	900-1150 CE	0	middle_east	0	Pass	M	SHP355/SK3/3	R2c	J-FT263689	800	1150	351	1	birth
+I20706	I20706.AG	10221	Zaflah	750-1050 CE	0	middle_east	0	Pass	F	SHP356/SK1/1	J1b	n/a (female)	650	1050	401	1	birth
+I20707	I20707.AG	10222	Zaflah	750-1050 CE	0	middle_east	0	Pass	F	SHP356/SK2/2	J2a2	n/a (female)	650	1050	401	1	birth
+I20708	I20708.AG	10223	Zaflah	750-1050 CE	0	middle_east	0	Pass	M	SHP356/SK3/3	U2b2	J-Y45076	650	1050	401	1	birth
+I20709	I20709.AG	10224	Zaflah	772-893 calCE (1185±20 BP, PSUAMS-12155)	0	middle_east	0	Pass	F	SHP359/SK1/1	R2c	n/a (female)	672	893	222	1	birth
+I20710	I20710.AG	10225	Zaflah	900-1150 CE	0	middle_east	0	Pass	M	SHP362/SK1/1	R0a2	J-Y45546	800	1150	351	1	birth
+I20723	I20723.AG	10229	Sayiher Di Hadiboh	950-1300 CE	0	middle_east	0	Pass	F	SHP381/SK1/1	J1b	n/a (female)	850	1300	451	1	birth
+I20752	I20752.AG	11387	Köröm-Kápolnadomb	394-208 calBCE (2260±20 BP, PSUAMS-10202)	0	jewish	0	Pass	F	MDE-HUNG865 (FR15120102)	J1c5	n/a (female)	-494	-208	187	101	burial
+I20983	I20983.AG	10266	Suddern Farm	450-1 BCE	0	jewish	0	Pass	F	SF 96; F. 454	H3b+16129	n/a (female)	-550	-1	450	101	burial
+I20989	I20989.AG	10272	Danebury	354-59 calBCE (2157±26 BP, OxA-25955)	0	jewish	0	Pass	M	DA 78; Deposit 46; Pit 1015	K1c1	R-L151	-454	-59	296	101	burial
+I21107	I21107.AG	10277	Wadi Asserho	1039-1158 calCE (940±15 BP, PSUAMS-9538)	0	middle_east	0	Pass	F	SHP039/SK26/1	I5a2a	n/a (female)	939	1158	220	1	birth
+I21108	I21108.AG	10278	Zaflah	993-1030 calCE (1025±15 BP, PSUAMS-9539)	0	middle_east	0	Pass	F	SHP359/SK2/2	U1a1	n/a (female)	893	1030	138	1	birth
+I21113	I21113.AG	10281	Wadi Asserho	1045-1211 calCE (950±20 BP, PSUAMS-12043)	0	middle_east	0	Pass	F	SHP368/SK2/2	R0a2	n/a (female)	945	1211	267	1	birth
+I21114	I21114.AG	10282	Wadi Asserho	783-880 calCE (1210±15 BP, PSUAMS-12278)	0	middle_east	0	Pass	M	SHP368/SK4/1	K1a4b	J-M205	683	880	198	1	birth
+I21115	I21115.AG	10283	Jaher Di Aberho	670-775 calCE (1275±20 BP, PSUAMS-12098)	0	middle_east	0	Pass	F	SHP375/SK4/1	I5a2a	n/a (female)	570	775	206	1	birth
+I21116	I21116.AG	10284	Jaher Di Aberho	645-759 calCE (1355±20 BP, PSUAMS-12099)	0	jewish,middle_east	0	Pass	M	SHP375/SK7/2	R0a2	J-Y130510	545	759	215	1	birth
+I21117	I21117.AG	10285	Sayiher Di Hadiboh	1050-1220 calCE (885±20 BP, PSUAMS-10366)	0	middle_east	0	Pass	M	SHP376/SK1/1	J1b	J-Y45076	950	1220	271	1	birth
+I21118	I21118.AG	10286	Sayiher Di Hadiboh	993-1149 calCE (995±15 BP, PSUAMS-12279)	0	middle_east	0	Pass	M	SHP378/SK4/3	I5a2a	J-Y45546	893	1149	257	1	birth
+I21182	I21182.AG	10291	Yarnton	400-200 BCE	0	jewish	0	Pass	M	GENLAB 336; 376	J1c2	R-L21	-500	-200	201	101	burial
+I21276	I21276.AG	11637	Gravelly Guy	381-201 calBCE (2224±24 BP, SUERC-104569)	0	jewish	0	Pass	F	GENLAB 346; 1424	K1a4a1	n/a (female)	-481	-201	181	101	burial
+I21310	I21310.AG	10309	Battlesbury Bowl	386 calBCE - 58 calCE (2127±85 BP, NZA-13632)	0	jewish	0	Pass	F	GENLAB 49 (4346; W4896)	U4c1	n/a (female)	-486	58	445	101	burial
+I21850	I21850.AG	10362	Caserma Tukory	144 calBCE - 15 calCE (2052±16 BP) [R_Combine: (2030±20 BP, PSUAMS-9200), (2080±23 BP, RTD-11157)]	0	jewish	0	Pass	M	CasTuk.T15A	H3w	G-Z1903	-244	15	160	101	burial
+I2189	I2189.AG	1046	Tel Megiddo	1600-1500 BCE	0	mediterranean	0	Pass	M	2014/K/066.LB005	U3b	R-M417	-1700	-1500	201	1	birth
+I21964	I21964.AG	11394	Tharros	174-49 calBCE (2105±20 BP, PSUAMS-9207)	0	jewish	0	Pass	M	RA_THA 3 (SG/SM Cupola Tomba 3 US 26. |35; 5-8-2010|)	H	R-L151	-274	-49	126	101	burial
+I2198	I2198.AG	1049	Tel Megiddo	1506-1431 calBCE (3207±20 BP, RTK-7898)	0	mediterranean	0	Pass	M	2014/K/049.PT007.LB029	H5'36	J-P58	-1606	-1431	176	1	birth
+I2200	I2200.AG	1051	Tel Megiddo	1600-1500 BCE	0	mediterranean	0	Pass	F	2012/K/107.PT005.LB005	U3b	n/a (female)	-1700	-1500	201	1	birth
+I2201	I2201.AG	1052	Abel-Beth-Maacah	1014-836 calBCE (2790±30 BP, Poz-83471)	0	mediterranean	0	Pass	M	ABM L-2521 B-25196	X2	T-L208	-1114	-836	279	1	birth
+I22060	I22060.AG	10396	East Coast Pipeline	343-1 calBCE (2105±35 BP, SUERC-33543)	0	jewish	0	Pass	M	ECP09 SK5214	H4a1a3a	R-Z2961	-443	-1	343	101	burial
+I22119	I22119.AG	10414	Tharros	361-177 calBCE (2200±20 BP, PSUAMS-8838)	0	jewish	0	Pass	M	RA_THA 13 (SG/SM cupola Tomba 1 US 1003. |44; 30-7-2010|)	J1b1a3	J-ZS6056	-461	-177	185	101	burial
+I22122	I22122.AG	10416	Tharros	541-402 calBCE (2400±20 BP, PSUAMS-9238)	0	jewish	0	Pass	M	RA_THA 34 (SG/SM cupola US 51 = US 11 T. 8 |26-7-2011 (9)|)	H30a	E-Y2498	-641	-402	140	101	burial
+I2323	I2323.AG	1075	Hajji Firuz	6064-5846 calBCE (7090±50 BP, Poz-81115)	0	middle_east	0	Pass	F	FH5 (F10 B1 prenatal)	K1a19	n/a (female)	-6164	-5846	319	1	birth
+I2327	I2327.AG	1076	Hajji Firuz	1201-1015 calBCE (2910±20 BP, PSUAMS-4413)	0	middle_east	0	Pass	M	FH8 (K10 B1)	K1a17	R-FGC14590	-1301	-1015	287	1	birth
+I2337	I2337.AG	1078	Tepe Hissar	3640-3518 calBCE (4780±30 BP, PSUAMS-1919)	0	middle_east	0	Pass	M	33-23-9 (DG96 X 49) (TH23-9)	N	J-Z40298	-3740	-3518	223	1	birth
+I24208	I24208.AG	10545	Kerkouene	538-399 calBCE (2390±20 BP, PSUAMS-11777)	0	jewish	0	Pass	M	Ind. 2 (15/C2, P7993)	H1e6	G-FTA56155	-638	-399	140	101	burial
+I24213	I24213.AG	10546	Kerkouene	515-392 calBCE (2370±20 BP, PSUAMS-11778)	0	jewish	0	Pass	F	5/8 (P7996)	H41a	n/a (female)	-615	-392	124	101	burial
+I24230	I24230.AG	10547	Naton Beach Site	1220-1271 calCE (800±20 BP, PSUAMS-11954)	0	pacific	0	Pass	F	40, 2014.052.119 (P8283)	E1a1b	n/a (female)	1120	1271	152	1	birth
+I24236	I24236.AG	10548	Naton Beach Site	1300-1650 CE	0	pacific	0	Pass	M	84 (unknown if A or B), 2014.052.015 (P8289)	E2a	O-BY164485	1200	1650	451	1	birth
+I24237	I24237.AG	10549	Naton Beach Site	1400-1600 CE	0	pacific	0	Pass	M	52, 2014.052.126 (P8290)	E2a	O-BY164485	1300	1600	301	1	birth
+I24238	I24238.AG	23048	Naton Beach Site	1439-1474 calCE (425±15 BP, PSUAMS-10003)	0	pacific	0	PROVISIONAL_PASS	F	50, 2014.052.125 (P8291)	E2a	..	1339	1474	136	1	birth
+I24240	I24240.AG	23050	Naton Beach Site	1200-1400 CE	0	pacific	0	PROVISIONAL_PASS	F	26, 2014.052.109A (P8293)	E2a	..	1100	1400	301	1	birth
+I24241	I24241.AG	10550	Naton Beach Site	1200-1650 CE	0	pacific	0	Pass	F	59, 2014.052.008 (P8294)	E2a	n/a (female)	1100	1650	551	1	birth
+I24242	I24242.AG	10551	Naton Beach Site	1200-1500 CE	0	pacific	0	Pass	F	36, 2014.052.117 (P8295)	E1a1b	n/a (female)	1100	1500	401	1	birth
+I24243	I24243.AG	10552	Naton Beach Site	1400-1600 CE	0	pacific	0	Pass	M	48, 2014.052.123 (P8296)	E2a	O-Y45112	1300	1600	301	1	birth
+I24244	I24244.AG	10553	Naton Beach Site	1200-1650 CE	0	pacific	0	Pass	M	30a, 2014.052.112 (P8297)	E1a1b1	O-Y45112	1100	1650	551	1	birth
+I24246	I24246.AG	10554	Naton Beach Site	1300-1550 CE	0	pacific	0	Pass	F	5a, 2014.052.098 (P8299)	E2a	n/a (female)	1200	1550	351	1	birth
+I24247	I24247.AG	10555	Naton Beach Site	1300-1500 CE	0	pacific	0	Pass	F	55a, 2014.052.128 (P8300)	E2a	n/a (female)	1200	1500	301	1	birth
+I24249	I24249.AG	10557	Naton Beach Site	1150-1350 CE	0	pacific	0	Pass	F	37, 2014.052.118 (P8302)	E2a	n/a (female)	1050	1350	301	1	birth
+I24250	I24250.AG	23093	Naton Beach Site	1200-1650 CE	0	pacific	0	PROVISIONAL_PASS	F	33, 2014.052.113 (P8303)	E2	..	1100	1650	551	1	birth
+I24251	I24251.AG	11415	Naton Beach Site	1523-1655 calCE (285±15 BP, PSUAMS-11955)	0	pacific	0	Pass	M	58, 2014.052.007 (P8304)	E2a	O-BY164485	1423	1655	233	1	birth
+I24252	I24252.AG	23051	Naton Beach Site	1200-1400 CE	0	pacific	0	PROVISIONAL_PASS	F	23, 2014.052.107A (P8305)	E2a	..	1100	1400	301	1	birth
+I24253	I24253.AG	10558	Naton Beach Site	1200-1500 CE	0	pacific	0	Pass	F	25a, 2014.052.108 (P8306)	E2a	n/a (female)	1100	1500	401	1	birth
+I24254	I24254.AG	10559	Naton Beach Site	1200-1650 CE	0	pacific	0	Pass	M	3, 2014.052.003 (P8307)	E2	O-BY164485	1100	1650	551	1	birth
+I24255	I24255.AG	10560	Naton Beach Site	1306-1401 calCE (600±15 BP, PSUAMS-11595)	0	pacific	0	Pass	F	57, 2014.052.129A (P8308)	E2a	n/a (female)	1206	1401	196	1	birth
+I24256	I24256.AG	23052	Naton Beach Site	1400-1650 CE	0	pacific	0	PROVISIONAL_PASS	F	222a, 2014.052.181A (P8309)	E2a	..	1300	1650	351	1	birth
+I24257	I24257.AG	10561	Naton Beach Site	1400-1600 CE	0	pacific	0	Pass	F	from bag of bone collected while exposing burial (77, 2014.052.136d, P8310)	E2a	n/a (female)	1300	1600	301	1	birth
+I24258	I24258.AG	10562	Naton Beach Site	1200-1650 CE	0	pacific	0	Pass	M	77a, 2014.052.136d (P8311)	E2a	O-BY164485	1100	1650	551	1	birth
+I24259	I24259.AG	10563	Naton Beach Site	1216-1271 calCE (810±20 BP, PSUAMS-10004)	0	pacific	0	Pass	M	231, 2014.052.062 (P8312)	E2	O-BY164485	1116	1271	156	1	birth
+I24260	I24260.AG	10564	Naton Beach Site	1300-1650 CE	0	pacific	0	Pass	M	85, 2014.052.015 (P8313)	E2a	O-Y45112	1200	1650	451	1	birth
+I24261	I24261.AG	10565	Naton Beach Site	1400-1500 CE	0	pacific	0	Pass	M	73a, 2014.052.014 (P8314)	E2a	O-BY164485	1300	1500	201	1	birth
+I24262	I24262.AG	23053	Naton Beach Site	1300-1500 CE	0	pacific	0	PROVISIONAL_PASS	F	234a, 2014.052.271 (P8315)	E2a	..	1200	1500	301	1	birth
+I24264	I24264.AG	10567	Naton Beach Site	1300-1550 CE	0	pacific	0	Pass	M	247, 2014.052.286 (P8317)	E2a	O-AM01750	1200	1550	351	1	birth
+I24265	I24265.AG	10568	Naton Beach Site	1447-1621 calCE (390±20 BP, PSUAMS-11907)	0	pacific	0	Pass	M	248, 2014.052.194B (P8318)	E2a	O-BY164485	1347	1621	275	1	birth
+I24297	I24297.AG	10584	Best Sunshine Casino	1350-1550 CE	0	pacific	0	Pass	F	S12-B3 (P8499, Box 130)	E2a	n/a (female)	1250	1550	301	1	birth
+I24298	I24298.AG	10585	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	F	S14-B12 (P8500, Box 49)	E2a	n/a (female)	1200	1800	601	1	birth
+I24299	I24299.AG	10586	Best Sunshine Casino	1490-1639 calCE (330±20 BP, PSUAMS-11956)	0	pacific	0	Pass	M	S15-B19 (P8501, Box 170)	E2a	O-P164	1390	1639	250	1	birth
+I24339	I24339.AG	10587	Best Sunshine Casino	1450-1700 CE	0	pacific	0	Pass	M	S14-B9 (P8541, Box 47)	E2a	O-BY164485	1350	1700	351	1	birth
+I24340	I24340.AG	10588	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	M	S15-B13A (P8542, Box 175)	E2a	O-Y45112	1200	1800	601	1	birth
+I24341	I24341.AG	10589	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	F	S15-B23B (P8543, Box 173)	E2	n/a (female)	1200	1800	601	1	birth
+I24346	I24346.AG	10593	Best Sunshine Casino	1450-1700 CE	0	pacific	0	Pass	F	S14-B15 (P8549, Box 31)	E2a	n/a (female)	1350	1700	351	1	birth
+I24347	I24347.AG	10594	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	F	S15-B20 (P8550, Box180)	E2a	n/a (female)	1200	1800	601	1	birth
+I24348	I24348.AG	10595	Best Sunshine Casino	1350-1550 CE	0	pacific	0	Pass	M	S15-B7C (P8551, Box 147)	E2a	O-Y45112	1250	1550	301	1	birth
+I24496	I24496.AG	10598	Best Sunshine Casino	1302-1400 calCE (610±20 BP, PSUAMS-10006)	0	pacific	0	Pass	M	T18-B2 (P8246, Box 171)	E2	O-BY164485	1202	1400	199	1	birth
+I24497	I24497.AG	10599	Best Sunshine Casino	1423-1455 calCE (460±20 BP, PSUAMS-10007)	0	pacific	0	Pass	F	Z11-B24 (P8247, Box 58)	E1a1b	n/a (female)	1323	1455	133	1	birth
+I24498	I24498.AG	10600	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	M	Z14-B3 (P8248, Box 119)	E1a1b	O-BY164485	1200	1800	601	1	birth
+I24499	I24499.AG	10601	Best Sunshine Casino	1431-1475 calCE (435±20 BP, PSUAMS-11957)	0	pacific	0	Pass	M	T13-B3 (P8249, Box 125)	E2a	O-BY164485	1331	1475	145	1	birth
+I24500	I24500.AG	10602	Best Sunshine Casino	1250-1550 CE	0	pacific	0	Pass	F	T14-B9 (P8250, Box 108)	E2a	n/a (female)	1150	1550	401	1	birth
+I24501	I24501.AG	10603	Best Sunshine Casino	1525-1795 calCE (265±20 BP, PSUAMS-10008)	0	pacific	0	Pass	F	S14-B20 (P8251, Box 81)	E2a	n/a (female)	1425	1795	371	1	birth
+I24502	I24502.AG	10604	Best Sunshine Casino	1520-1647 calCE (300±15 BP, PSUAMS-11925)	0	pacific	0	Pass	F	S14-B28 (P8256, Box 81)	E2	n/a (female)	1420	1647	228	1	birth
+I24503	I24503.AG	10605	Best Sunshine Casino	1350-1550 CE	0	pacific	0	Pass	M	S14-B40 (P8259, Box 158)	E2a	O-BY164485	1250	1550	301	1	birth
+I24504	I24504.AG	10606	Best Sunshine Casino	1329-1436 calCE (530±20 BP, PSUAMS-11958)	0	pacific	0	Pass	F	T14-B2 (P8260, Box 108)	E2a	n/a (female)	1229	1436	208	1	birth
+I24505	I24505.AG	10607	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	M	Z11-B21 (P8261, Box 26)	B4a1a1	O-BY164485	1200	1800	601	1	birth
+I24506	I24506.AG	10608	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	F	S13-B1 (P8262, Box 32)	E2a	n/a (female)	1200	1800	601	1	birth
+I24507	I24507.AG	10609	Best Sunshine Casino	1350-1550 CE	0	pacific	0	Pass	F	S14-B23 (P8263, Box 86)	E2a	n/a (female)	1250	1550	301	1	birth
+I24508	I24508.AG	10610	Best Sunshine Casino	1453-1625 calCE (375±20 BP, PSUAMS-10009)	0	pacific	0	Pass	M	S14-B6 (P8270, Box 46)	E2a	O-BY164485	1353	1625	273	1	birth
+I24509	I24509.AG	10611	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	F	T14-B7 (P8271, Box 138)	E2a	n/a (female)	1200	1800	601	1	birth
+I24510	I24510.AG	10612	Best Sunshine Casino	1448-1615 calCE (395±15 BP, PSUAMS-10010)	0	pacific	0	Pass	F	U17-B2 (P8272, Box 151)	E2a	n/a (female)	1348	1615	268	1	birth
+I24511	I24511.AG	10613	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	F	Y11-B2 (P8273, Box54)	E1a1b	n/a (female)	1200	1800	601	1	birth
+I24512	I24512.AG	10614	Best Sunshine Casino	1295-1391 calCE (645±15 BP, PSUAMS-11959)	0	pacific	0	Pass	F	Y11-B13 (P8274, Box 130)	E2a	n/a (female)	1195	1391	197	1	birth
+I24513	I24513.AG	10615	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	M	T13-B2 (P8279, Box 124)	E1a1b	O-BY164485	1200	1800	601	1	birth
+I24515	I24515.AG	10617	Best Sunshine Casino	1250-1450 CE	0	pacific	0	Pass	M	U14-B1 (displaced) (P8281, Box 12)	E1a1b	O-BY164485	1150	1450	301	1	birth
+I24517	I24517.AG	10618	Naton Beach Site	1439-1615 calCE (410±20 BP, PSUAMS-10011)	0	pacific	0	Pass	M	287, 2014.052.218 (P8319)	E2a	O-BY164485	1339	1615	277	1	birth
+I24518	I24518.AG	10619	Naton Beach Site	1414-1444 calCE (490±15 BP, PSUAMS-11960)	0	pacific	0	Pass	F	288, 2014.052.218 (P8320)	E2a	n/a (female)	1314	1444	131	1	birth
+I24519	I24519.AG	10620	Naton Beach Site	1300-1550 CE	0	pacific	0	Pass	M	302, 2014.052.064 (P8321)	E2a	O-Y45112	1200	1550	351	1	birth
+I24520	I24520.AG	10621	Naton Beach Site	1350-1550 CE	0	pacific	0	Pass	M	114, 2014.052.149A (P8327)	E1a1b	S	1250	1550	301	1	birth
+I24522	I24522.AG	10622	Naton Beach Site	1200-1650 CE	0	pacific	0	Pass	F	127, 2014.052.158B (P8329)	E2a	n/a (female)	1100	1650	551	1	birth
+I24523	I24523.AG	10623	Naton Beach Site	1200-1650 CE	0	pacific	0	Pass	M	129, 2014.052.160A (P8330)	E2a	S-Y26122	1100	1650	551	1	birth
+I24524	I24524.AG	10624	Naton Beach Site	1200-1650 CE	0	pacific	0	Pass	F	145, 2014.052.031 (P8331)	E2a	n/a (female)	1100	1650	551	1	birth
+I24525	I24525.AG	10625	Naton Beach Site	1305-1400 calCE (605±15 BP, PSUAMS-10012)	0	pacific	0	Pass	F	147, 2014.53.033 (P8332)	E2a	n/a (female)	1205	1400	196	1	birth
+I24526	I24526.AG	10626	Naton Beach Site	1273-1378 calCE (705±20 BP, PSUAMS-11961)	0	pacific	0	Pass	F	19, 2014.052.105 (P8333)	E2a	n/a (female)	1173	1378	206	1	birth
+I24527	I24527.AG	10627	Naton Beach Site	1402-1439 calCE (515±20 BP, PSUAMS-11915)	0	pacific	0	Pass	M	29, 2014.052.111 (P8334)	E2a	O-BY164485	1302	1439	138	1	birth
+I24528	I24528.AG	10628	Naton Beach Site	1300-1650 CE	0	pacific	0	Pass	M	83, 2014.052.138A (P8335)	E2a	O-BY164485	1200	1650	451	1	birth
+I24529	I24529.AG	10629	Naton Beach Site	1421-1447 calCE (480±15 BP, PSUAMS-10205)	0	pacific	0	Pass	M	74, 2014.052.014 (P8336)	E2a	O-BY164485	1321	1447	127	1	birth
+I24530	I24530.AG	10630	Naton Beach Site	1273-1378 calCE (705±20 BP, PSUAMS-11962)	0	pacific	0	Pass	M	25b, 2014.052.108 (P8337)	E1a1b	O-BY164485	1173	1378	206	1	birth
+I24531	I24531.AG	10631	Naton Beach Site	1350-1500 CE	0	pacific	0	Pass	F	4, 2014.052.104B (P8338)	E2	n/a (female)	1250	1500	251	1	birth
+I24532	I24532.AG	10632	Naton Beach Site	1400-1600 CE	0	pacific	0	Pass	F	137a, 2014.052.027 (P8339)	E2a	n/a (female)	1300	1600	301	1	birth
+I24554	I24554.AG	10635	Birgi	149 calBCE - 18 calCE (2052±19 BP) [R_Combine: (2041±42 BP, RTD-11183), (2055±20 BP, PSUAMS-9226)]	0	jewish	0	Pass	M	Birgi 3	I1b	E-Y49668	-249	18	168	101	burial
+I24555	I24555.AG	10636	Birgi	386-207 calBCE (2244±18 BP) [R_Combine: (2255±20 BP, PSUAMS-9227), (2202±39 BP, RTD-11184)]	0	jewish	0	Pass	M	Birgi 5	H	R-L2	-486	-207	180	101	burial
+I24567	I24567.AG	10641	Naton Beach Site	1300-1650 CE	0	pacific	0	Pass	M	146, 2014.052.032 (P8340)	E2a	O-BY164485	1200	1650	451	1	birth
+I24568	I24568.AG	10642	Naton Beach Site	1250-1450 CE	0	pacific	0	Pass	M	151, 2014.052.035 (P8341)	E2a	O-BY164485	1150	1450	301	1	birth
+I24569	I24569.AG	10643	Best Sunshine Casino	1350-1500 CE	0	pacific	0	Pass	F	P13-B1 (P8342, Box 20)	E1a1b	n/a (female)	1250	1500	251	1	birth
+I24570	I24570.AG	10644	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	M	Q15-B6 (P8343, Box 141)	E1a1b	O-B450	1200	1800	601	1	birth
+I24572	I24572.AG	10645	Naton Beach Site	1200-1650 CE	0	pacific	0	Pass	F	65, 2014.052.132 (P8345)	E2a	n/a (female)	1100	1650	551	1	birth
+I24573	I24573.AG	10646	Naton Beach Site	1300-1550 CE	0	pacific	0	Pass	M	204a, 2014.052.169 (P8346)	E2a	O-BY164485	1200	1550	351	1	birth
+I24574	I24574.AG	10647	Naton Beach Site	1200-1500 CE	0	pacific	0	Pass	F	232, 2014.052.062 (P8347)	E2a	n/a (female)	1100	1500	401	1	birth
+I24575	I24575.AG	10648	Naton Beach Site	1200-1650 CE	0	pacific	0	Pass	F	205, 2014.052.170 (P8348)	E1a1b	n/a (female)	1100	1650	551	1	birth
+I24576	I24576.AG	10649	Naton Beach Site	1428-1455 calCE (455±15 BP, PSUAMS-11596)	0	pacific	0	Pass	F	361, 2014.052.081 (P8349)	E2a	n/a (female)	1328	1455	128	1	birth
+I24577	I24577.AG	10650	Naton Beach Site	1250-1450 CE	0	pacific	0	Pass	M	200, 2014.052.060 (P8350)	E2a	O-BY164485	1150	1450	301	1	birth
+I24578	I24578.AG	10651	Naton Beach Site	1200-1650 CE	0	pacific	0	Pass	M	213, 2014.052.176 (P8351)	E1a1b	O-BY164485	1100	1650	551	1	birth
+I24579	I24579.AG	10652	Naton Beach Site	1350-1500 CE	0	pacific	0	Pass	M	360, 2014.052.228 (P8352)	E2a	O-BY164485	1250	1500	251	1	birth
+I24580	I24580.AG	10653	Naton Beach Site	1150-1350 CE	0	pacific	0	Pass	M	215, 2014.052.177 (P8353)	E2	O-BY164485	1050	1350	301	1	birth
+I24581	I24581.AG	10654	Naton Beach Site	1300-1550 CE	0	pacific	0	Pass	F	195, 2014.052.058 (P8354)	E2a	n/a (female)	1200	1550	351	1	birth
+I24582	I24582.AG	10655	Naton Beach Site	1300-1650 CE	0	pacific	0	Pass	F	181a, 2014.052.053 (P8355)	E2a	n/a (female)	1200	1650	451	1	birth
+I24583	I24583.AG	10656	Naton Beach Site	1300-1650 CE	0	pacific	0	Pass	M	135a, 2014.052.026 (P8356)	E2a	O-BY164485	1200	1650	451	1	birth
+I24584	I24584.AG	10657	Naton Beach Site	1200-1650 CE	0	pacific	0	Pass	M	186, 2014.052.055 (P8357)	E1a1b	O-Y45112	1100	1650	551	1	birth
+I24585	I24585.AG	10658	Naton Beach Site	1300-1450 CE	0	pacific	0	Pass	F	189, 2014.052.057 (P8358)	E2a	n/a (female)	1200	1450	251	1	birth
+I24586	I24586.AG	10659	Naton Beach Site	1200-1650 CE	0	pacific	0	Pass	M	170a, 2014.052.046 (P8359)	E2a	O-BY164485	1100	1650	551	1	birth
+I24587	I24587.AG	10660	Naton Beach Site	1300-1650 CE	0	pacific	0	Pass	F	152a, 2014.052.165A (P8360)	E2a	n/a (female)	1200	1650	451	1	birth
+I24588	I24588.AG	10661	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	M	K6-B17 (P8361, Box 97)	E2	O-BY164485	1200	1800	601	1	birth
+I24589	I24589.AG	10662	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	F	K7-B19B (P8362, Box 77)	E2a	n/a (female)	1200	1800	601	1	birth
+I24590	I24590.AG	10663	Best Sunshine Casino	1311-1410 calCE (580±20 BP, PSUAMS-11908)	0	pacific	0	Pass	F	L7-B1 (P8363, Box 79)	E2a	n/a (female)	1211	1410	200	1	birth
+I24591	I24591.AG	10664	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	F	M9-B5A (P8364, Box 90)	E1a1b	n/a (female)	1200	1800	601	1	birth
+I24592	I24592.AG	10665	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	M	M9-B1B (P8365, Box 135)	E1a1b	O-Y45112	1200	1800	601	1	birth
+I24593	I24593.AG	10666	Best Sunshine Casino	1397-1437 calCE (525±20 BP, PSUAMS-11963)	0	pacific	0	Pass	M	P14-B4 (P8366, Box118)	E1a1b	S-Y26122	1297	1437	141	1	birth
+I24594	I24594.AG	10667	Naton Beach Site	1200-1500 CE	0	pacific	0	Pass	F	138a, 2014.052.028 (P8367)	E2a	n/a (female)	1100	1500	401	1	birth
+I24595	I24595.AG	10668	Naton Beach Site	1221-1273 calCE (795±20 BP, PSUAMS-11916)	0	pacific	0	Pass	M	136, 2014.052.156 (P8368)	E2a	O-BY164485	1121	1273	153	1	birth
+I24596	I24596.AG	10669	Naton Beach Site	1350-1550 CE	0	pacific	0	Pass	M	192, 2014.052.057 (P8369)	E2a	O-BY164485	1250	1550	301	1	birth
+I24597	I24597.AG	10670	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	M	K7-B15 (P8400, Box 79)	E2a	O-BY164485	1200	1800	601	1	birth
+I24598	I24598.AG	10671	Best Sunshine Casino	1465-1633 calCE (355±20 BP, PSUAMS-11926)	0	pacific	0	Pass	M	M9-B2 (P8401, Box 27)	E1a1b	O-BY164485	1365	1633	269	1	birth
+I24603	I24603.AG	10672	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	F	J6- B16 (P8406, Box 110)	E1a1b	n/a (female)	1200	1800	601	1	birth
+I24604	I24604.AG	10673	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	M	J6-B12 (P8407, Box 78)	E1a1b	O-Y45112	1200	1800	601	1	birth
+I24605	I24605.AG	10674	Best Sunshine Casino	1400-1500 CE	0	pacific	0	Pass	M	J6-B17 (P8408, Box 116)	E2	O-BY164485	1300	1500	201	1	birth
+I24606	I24606.AG	10675	Best Sunshine Casino	1410-1446 calCE (490±20 BP, PSUAMS-10206)	0	pacific	0	Pass	M	J6-B4 (P8409, Box Bag 67)	E2a	O-BY164485	1310	1446	137	1	birth
+I24607	I24607.AG	10676	Best Sunshine Casino	1300-1650 CE	0	pacific	0	Pass	M	K6-B18 (P8410, Box 74)	E2a	O-BY164485	1200	1650	451	1	birth
+I24608	I24608.AG	10677	Best Sunshine Casino	1250-1450 CE	0	pacific	0	Pass	F	K6-B21 (P8411, Box 98)	E2a	n/a (female)	1150	1450	301	1	birth
+I24609	I24609.AG	10678	Best Sunshine Casino	1300-1800 CE	0	pacific	0	Pass	M	K7-B18 (P8412, Box 83)	E2a	M	1200	1800	601	1	birth
+I24610	I24610.AG	10679	Naton Beach Site	1501-1641 calCE (320±15 BP, PSUAMS-10013)	0	pacific	0	Pass	F	101A or B, 2014.052.017 (P8418)	E2a	n/a (female)	1401	1641	241	1	birth
+I24612	I24612.AG	23055	Naton Beach Site	1300-1650 CE	0	pacific	0	PROVISIONAL_PASS	F	128b, 2014.052.159 (P8420)	E2a	..	1200	1650	451	1	birth
+I24613	I24613.AG	10680	Naton Beach Site	1200-1500 CE	0	pacific	0	Pass	M	134a, 2014.052.164A (P8421)	E2a	O-BY164485	1100	1500	401	1	birth
+I24614	I24614.AG	10681	Naton Beach Site	1300-1600 CE	0	pacific	0	Pass	M	116, 2014.052.023A (P8422)	E2a	M-P87	1200	1600	401	1	birth
+I24615	I24615.AG	10682	Naton Beach Site	1200-1650 CE	0	pacific	0	Pass	F	117, 2014.052.151A (P8429)	E2a	n/a (female)	1100	1650	551	1	birth
+I24616	I24616.AG	23056	Naton Beach Site	1200-1650 CE	0	pacific	0	PROVISIONAL_PASS	F	121, 2014.052.154 (P8430)	E2	..	1100	1650	551	1	birth
+I24617	I24617.AG	10683	Naton Beach Site	1300-1550 CE	0	pacific	0	Pass	M	128a, 2014.052.159 (P8431)	E2a	O-BY164485	1200	1550	351	1	birth
+I25082	I25082.AG	10728	Naton Beach Site	1465-1633 calCE (355±20 BP, PSUAMS-12276)	0	pacific	0	Pass	M	149, 2014.052.034 (P8572)	E2a	O-BY164485	1365	1633	269	1	birth
+I2512	I2512.AG	1146	Tepe Hissar	2917-2786 calBCE (4265±25 BP, PSUAMS-1914)	0	middle_east	0	Pass	M	33-16-118, Period 2(3) (TH16-118)	HV	T-L206	-3017	-2786	232	1	birth
+I2514	I2514.SG	17521	Tepe Hissar	2471-2299 calBCE (3915±25 BP, PSUAMS-1918)	0	middle_east	0	Pass	M	33-23-73, Period 3 (TH23-73)	W3b	T-Y13280	-2571	-2299	273	1	birth
+I25187	I25187.AG	10735	Haputo	1000-1700 CE	0	pacific	0	Pass	F	A skull, N2E3 and N1E3 grid (E203)	E2a	n/a (female)	900	1700	801	1	birth
+I25188	I25188.AG	10736	Haputo	1000-1700 CE	0	pacific	0	Pass	M	Adult male skeleton, N3E3 grid (E204)	E2a	O-F3237	900	1700	801	1	birth
+I25190	I25190.AG	10737	Haputo	1000-1700 CE	0	pacific	0	Pass	F	No. 2 skeleton (Bskull), N1E3 grid (E206)	E2a	n/a (female)	900	1700	801	1	birth
+I25191	I25191.AG	10738	Haputo	1000-1700 CE	0	pacific	0	Pass	F	No. 1 skeleton, N1E3 grid (E207)	E2a	n/a (female)	900	1700	801	1	birth
+I26001	I26001.SG	3945	Turgen-2	414-211 calBCE (2310±31 BP, UBA-33604)	0	iron_age_kazakhstan	0	Pass	M	KZ-TUR-005, Turgen 2 (Тургень II// Курган 11)	J1c5a	R-Y234915	-514	-211	304	1	birth
+I26707	I26707.AG	10802	Trogir-Dragulin	1-200 CE	0	jewish	0	Pass	F	G 21 (P9161)	H	n/a (female)	-99	200	200	101	burial
+I26709	I26709.AG	10804	Trogir-Dobrić	300-600 CE	0	jewish,mediterranean	0	Pass	F	G 8 (P9163)	H15a1	n/a (female)	200	600	401	1	birth
+I26752	I26752.AG	10817	Osijek	200-300 CE	0	jewish	0	Pass	M	G 17 (P9194)	K1b1a1a	J-Y23094	100	300	101	101	burial
+I26753	I26753.AG	10818	Osijek	200-300 CE	0	jewish,mediterranean	0	Pass	M	G 15 (P9195)	H	G-L13	100	300	201	1	birth
+I26762	I26762.AG	10821	Sisak-Pogorelec	300-450 CE	0	jewish	0	Pass	F	G 9 (P9204)	N1a2	n/a (female)	200	450	151	101	burial
+I26763	I26763.AG	10822	Sisak-Pogorelec	300-450 CE	0	jewish	0	Pass	M	G 14 (P9205)	H1e6	R-BY31957	200	450	151	101	burial
+I26764	I26764.AG	10823	Sisak-Pogorelec	300-450 CE	0	jewish	0	Pass	F	G 21 (P9206)	U1a1a	n/a (female)	200	450	151	101	burial
+I26766	I26766.AG	10825	Sipar	600-800 CE	0	jewish	0	Pass	M	G 9 (P9208)	HV1a'b'c	R-Z645	500	800	201	101	burial
+I26932	I26932.AG	11434	Calle Mármoles	383-201 calBCE (2225±25 BP, PSUAMS-9814)	0	jewish	0	Pass	M	Marmoles 0'7; C/1 UEC: 110/I; 9TB-Δ; NE-1; B62; 4 cráneos-3	HV0+195	J-PF5177	-483	-201	183	101	burial
+I27017	I27017.AG	10849	Kipchakovo	400-100 BCE	0	jewish	0	Pass	M	Kipchakovo; Burial-15	U5b2b	N-L1034	-500	-100	301	101	burial
+I27018	I27018.AG	10850	Kipchakovo	400-100 BCE	0	jewish	0	Pass	M	Kipchakovo; Burial-19	H2a1e1	N-L1034	-500	-100	301	101	burial
+I27019	I27019.AG	10851	Kipchakovo	400-100 BCE	0	jewish	0	Pass	M	Kipchakovo (1997); Burial-61	J1b1a1	N-L1034	-500	-100	301	101	burial
+I27020	I27020.AG	10852	Kipchakovo	400-100 BCE	0	jewish	0	Pass	M	Kipchakovo (I, 2012); Burial-6	Z1a1a	N-L1034	-500	-100	301	101	burial
+I27117	I27117.AG	10855	Kipchakovo	400-100 BCE	0	jewish	0	Pass	M	Kipchakovo (I, 2012); Burial-12	U4a1d	N-L1034	-500	-100	301	101	burial
+I28392	I28392.AG	10902	Nuštar	700-900 CE	0	jewish	0	Pass	F	Nustar, 41 (P9578)	H7a1a	n/a (female)	600	900	201	101	burial
+I28397	I28397.AG	10904	Nuštar	700-900 CE	0	jewish	0	Pass	M	Nustar, 139 (P9583)	J1c1b1a	J-FGC62445	600	900	201	101	burial
+I28447	I28447.AG	10911	Sisak-Pogorelec	300-450 CE	0	jewish	0	Pass	F	10 (P9699)	T2c1d1	n/a (female)	200	450	151	101	burial
+I28448	I28448.AG	10912	Sisak-Pogorelec	300-450 CE	0	jewish	0	Pass	F	17 (P9700)	H13b1b	n/a (female)	200	450	151	101	burial
+I28504	I28504.AG	10915	Carthage	409-365 calBCE (2315±20 BP, PSUAMS-11033)	0	jewish	0	Pass	M	71 (P9731)	U4b1b1	R-M269	-509	-365	45	101	burial
+I2921	I2921.AG	11437	Tepe Hissar	3648-3528 calBCE (4820±30 BP, PSUAMS-1912)	0	middle_east	0	Pass	F	33-16-11 (DG36 X 16), Period 1 (TH16-11)	J1d	n/a (female)	-3748	-3528	221	1	birth
+I2922	I2922.AG	11438	Tepe Hissar	2198-1985 calBCE (3705±25 BP, PSUAMS-2227)	0	middle_east	0	Pass	F	33-16-12, Period 1 (TH16-12)	W3b	n/a (female)	-2298	-1985	314	1	birth
+I2923	I2923.AG	226	Tepe Hissar	2879-2632 calBCE (4160±25 BP, PSUAMS-1915)	0	middle_east	0	Pass	M	33-16-51 (CH95 X 1) (TH16-51)	W3b	L-L595	-2979	-2632	348	1	birth
+I2924	I2924.AG	227	Tepe Hissar	2882-2636 calBCE (4170±25 BP, PSUAMS-2262)	0	middle_east	0	Pass	F	33-16-56 (DF07 X 6) (TH16-56)	U5b2	n/a (female)	-2982	-2636	347	1	birth
+I2925	I2925.AG	228	Tepe Hissar	2882-2636 calBCE (4170±25 BP, PSUAMS-1913)	0	middle_east	0	Pass	F	33-16-110 (DF19 X 55) (TH16-110)	X2p	n/a (female)	-2982	-2636	347	1	birth
+I2927	I2927.AG	1200	Tepe Hissar	2575-2350 calBCE (3970±30 BP, PSUAMS-1916)	0	middle_east	0	Pass	M	33-23-124, Period 3 (TH23-124)	T2h2	J-F3133	-2675	-2350	326	1	birth
+I2928	I2928.AG	1201	Tepe Hissar	2857-2501 calBCE (4095±25 BP, PSUAMS-1917)	0	middle_east	0	Pass	F	33-23-205, Period 3 (TH23-205)	U7a	n/a (female)	-2957	-2501	457	1	birth
+I3014	I3014.AG	246	Carsington Pasture Cave	377-177 calBCE (2209±31 BP, UBA-30432)	0	jewish	0	Pass	F	SB 382B2	H	n/a (female)	-477	-177	201	101	burial
+I31735	I31735.TW	10971	Carthage	450-150 BCE	0	jewish	0	Pass	M	Anphora Burial (14739, Museum Of Carthage)	J2a2d	I-Y21971	-550	-150	301	101	burial
+I32376	I32376.TW	10978	Brusyany	650-750 CE	0	jewish	0	Pass	F	KAZ132 (Institute of Archaeology, Tatarstan Academy of Sciences,  R-4, kurgan C, burial 2)	H74	n/a (female)	550	750	101	101	burial
+I32627	I32627.TW	10990	Dubrovsky	200-350 CE	0	jewish	0	Pass	M	KAZ075 (Institute of Archaeology, Tatarstan Academy of Sciences,  A-1, burial 52)	Z1a1	R-M417	100	350	151	101	burial
+I32629	I32629.TW	10992	Turaevo-1	200-350 CE	0	jewish	0	Pass	F	KAZ056 (Institute of Archaeology, Tatarstan Academy of Sciences,  D-9, burial 66)	U4a1a	n/a (female)	100	350	151	101	burial
+I3320	I3320.AG	16618	Els Estrets de la Rata	300-100 BCE	0	jewish	0	Pass	M	S-EVA 9305; Ind 1	I1	R-L151	-400	-100	201	101	burial
+I33809	I33809.TW	11040	Hvar-Radošević	300-500 CE	0	jewish	0	Pass	M	P10699	HV12b1	J-M319	200	500	201	101	burial
+I33810	I33810.TW	16001	Hvar-Radošević	300-400 CE	0	jewish	0	Pass	F	G19; SJ17 (P11638)	HV	n/a (female)	200	400	101	101	burial
+I33812	I33812.TW	11453	Hvar-Radošević	300-500 CE	0	jewish	0	Pass	F	P10718	U1a3	n/a (female)	200	500	201	101	burial
+I33886	I33886.TW	11046	Hvar-Radošević	300-500 CE	0	jewish	0	Pass	M	P10692	HV	G-Z5856	200	500	201	101	burial
+I33888	I33888.TW	11047	Hvar-Radošević	300-500 CE	0	jewish	0	Pass	M	P10695	H9a	J-Y17949	200	500	201	101	burial
+I33889	I33889.TW	11048	Hvar-Radošević	300-500 CE	0	jewish	0	Pass	M	P10696	H35	J-ZS4452	200	500	201	101	burial
+I33890	I33890.TW	11049	Hvar-Radošević	300-500 CE	0	jewish	0	Pass	M	P10697	R0a	G-Y31008	200	500	201	101	burial
+I33893	I33893.TW	11050	Hvar-Radošević	300-500 CE	0	jewish	0	Pass	F	P10701	H5a3a2	n/a (female)	200	500	201	101	burial
+I34292	I34292.TW	11456	Hvar-Radošević	300-500 CE	0	jewish	0	Pass	F	P10707	U5b1b	n/a (female)	200	500	201	101	burial
+I34294	I34294.TW	11457	Hvar-Radošević	300-500 CE	0	jewish	0	Pass	M	P10709	W3a1	J-Z631	200	500	201	101	burial
+I3451	I3451.AG	320	Tasbas-Byan-Zherek	930-806 calBCE (2720±35 BP, OS-97172)	0	iron_age_kazakhstan	0	Pass	F	TB-13/14E22 (below/in)-SF	D4e1	n/a (female)	-1030	-806	225	1	birth
+I35081	I35081.TW	11101	Cepinski-Martinci	650-900 CE	0	jewish	0	Pass	F	G23, U-1786 (P11730)	U4a3a	n/a (female)	550	900	251	101	burial
+I35285	I35285.TW	17852	Carthage	450-200 BCE	0	jewish	0	Pass	M	42 (P11938)	K1a4	R-Y5141	-550	-200	251	101	burial
+I35325	I35325.TW	11104	Carthage	398-228 calBCE (2275±20 BP, PSUAMS-14120)	0	mediterranean	0	Pass	F	40 (P11962)	H3	n/a (female)	-498	-228	271	1	birth
+I35327	I35327.TW	17855	Carthage	376-201 calBCE (2220±20 BP, PSUAMS-14130)	0	jewish	0	Pass	M	88 (P11964)	T2b37	J-L817	-476	-201	176	101	burial
+I35344	I35344.TW	17859	Carthage	450-200 BCE	0	jewish	0	Pass	M	44 (P11993)	V15	G-Z27264	-550	-200	251	101	burial
+I3703	I3703.AG	1254	Baq'ah	1550-1150 BCE	0	mediterranean	0	Pass	M	(3) (BAQ143)	U3b3	J-Z2331	-1650	-1150	501	1	birth
+I3705	I3705.AG	1255	Baq'ah	1493-1304 calBCE (3130±25 BP, PSUAMS-1987)	0	mediterranean	0	Pass	M	(3) (BAQ3.65)	J1b2	J-Y2919	-1593	-1304	290	1	birth
+I3706	I3706.AG	1256	Baq'ah	1425-1284 calBCE (3095±25 BP, PSUAMS-1990)	0	mediterranean	0	Pass	M	(4) (BAQ3.77)	L0f2b	J-Y2919	-1525	-1284	242	1	birth
+I3707	I3707.AG	1257	Baq'ah	1413-1264 calBCE (3070±25 BP, PSUAMS-1991)	0	mediterranean	0	Pass	F	B3.87 C10 skull (BAQ3.87)	N1b1a	n/a (female)	-1513	-1264	250	1	birth
+I3758	I3758.SG	17237	La Hoya	373-199 calBCE (2215±20 BP, PSUAMS-3466)	0	jewish	0	Pass	F	LHY136	U5b1+16189+@16192	n/a (female)	-473	-199	175	101	burial
+I3772	I3772.AG	389	Zevakinskiy-stone-fence	1046-900 calBCE (2810±25 BP, PSUAMS-2080)	0	iron_age_kazakhstan	0	Pass	F	CII-56 (Zevakinskiy Stone fencing 34, skeleton 2)	W3a1	n/a (female)	-1146	-900	247	1	birth
+I3832	I3832.AG	1275	Hazor	1450-1250 BCE	0	mediterranean	0	Pass	F	6669	N1b1a2	n/a (female)	-1550	-1250	301	1	birth
+I3867	I3867.SG	4499	Birlik	750-417 calBCE (2452±17 BP) [R_combine: (2410±30 BP, Poz), (2470±20 BP, PSUAMS-3185)]	0	iron_age_kazakhstan	0	Pass	F	AII No 6 (Birlik, Kurgan 6)	F2	n/a (female)	-850	-417	434	1	birth
+I3882	I3882.AG	11472	Shanidar	8288-7967 calBCE (8980±40 BP, PSUAMS-9800)	0	middle_east	0	Pass	M	356-384 (SH2)	N1a1b	G-P15	-8388	-7967	422	1	birth
+I3911	I3911.SG	17239	Dinkha Tepe	2000-1000 BCE	0	middle_east	0	Pass	M	66-33-1 (69-33-1, DT1)	J1b8	J-ZS1711	-2100	-1000	1101	1	birth
+I3912	I3912.AG	1280	Dinkha Tepe	1881-1693 calBCE (3465±25 BP, PSUAMS-1943)	0	middle_east	0	Pass	M	DT3, 69-33-3	J1d6	G-PH2314	-1981	-1693	289	1	birth
+I3913	I3913.AG	1281	Dinkha Tepe	2012-1775 calBCE (3555±25 BP, PSUAMS-1944)	0	middle_east	0	Pass	F	DT4, 69-33-4	U2d	n/a (female)	-2112	-1775	338	1	birth
+I3914	I3914.AG	1282	Dinkha Tepe	1192-1008 calBCE (2895±20 BP, PSUAMS-2107)	0	middle_east	0	Pass	F	66-29-377 (DT377, 66-23-377)	J1b6	n/a (female)	-1292	-1008	285	1	birth
+I3915	I3915.AG	1283	Dinkha Tepe	1002-841 calBCE (2780±20 BP, PSUAMS-4448)	0	middle_east	0	Pass	M	DT389, 66-23-389	U2e1b	G-CTS11562	-1102	-841	262	1	birth
+I3916	I3916.AG	1284	Gordion	389-208 calBCE (2250±20 BP, PSUAMS-14619)	0	jewish	0	Pass	F	45830; OP 38.19-56 1995 (GDN56)	X2n	n/a (female)	-489	-208	182	101	burial
+I3938	I3938.AG	408	Karmir Blur	1124-939 calBCE (2875±20 BP, PSUAMS-3059)	0	lake_sevan	0	Pass	M	8, Tomb 32, Cranium 3, left lower molar #2	H28	G-FGC2964	-1224	-939	286	1	birth
+I3944	I3944.AG	409	Karmir Blur	1051-919 calBCE (2835±20 BP, PSUAMS-3060)	0	lake_sevan	0	Pass	M	15, Tomb 25, Cranium 1	H7c5	G-Y37100	-1151	-919	233	1	birth
+I3965	I3965.AG	417	Hazor	1800-1600 BCE	0	mediterranean	0	Pass	M	7953 B48846/1	HV1b3	J-Z2331	-1900	-1600	301	1	birth
+I3966	I3966.AG	418	Hazor	1800-1600 BCE	0	mediterranean	0	Pass	M	12-371 B78119	R0a2	E-Y5413	-1900	-1600	301	1	birth
+I3985	I3985.AG	1292	Baq'ah	1415-1230 calBCE (3065±30 BP, PSUAMS-1992)	0	mediterranean	0	Pass	M	BAQ3.89B (BAQ3.89(6104166))	N1b1a2	J-Y2919	-1515	-1230	286	1	birth
+I3986	I3986.AG	1293	Baq'ah	1550-1150 BCE	0	mediterranean	0	Pass	F	BAQ3.89A (BAQ3.89(31103116))	U3a2a	n/a (female)	-1650	-1150	501	1	birth
+I3987	I3987.AG	1294	Baq'ah	1428-1290 calBCE (3100±25 BP, PSUAMS-1989)	0	mediterranean	0	Pass	M	B3.72 (8)-2 (BAQ7282)	N2a1	J-Y2919	-1528	-1290	239	1	birth
+I4097	I4097.AG	1306	Hasanlu	1425-1284 calBCE (3095±25 BP, PSUAMS-1948)	0	middle_east	0	Pass	M	65-31-773	R2+13500	J-ZS6598	-1525	-1284	242	1	birth
+I4098	I4098.AG	488	Hasanlu	1496-1323 calBCE (3150±20 BP, PSUAMS-3118)	0	middle_east	0	Pass	F	65-31-758 (Box 56) (65-31-758)	W6	n/a (female)	-1596	-1323	274	1	birth
+I4099	I4099.AG	1307	Hasanlu	1369-1117 calBCE (2980±25 BP, PSUAMS-1947)	0	middle_east	0	Pass	F	65-31-749	T1a10	n/a (female)	-1469	-1117	353	1	birth
+I4100	I4100.AG	1308	Hasanlu	1012-906 calBCE (2810±20 BP, PSUAMS-1946)	0	middle_east	0	Pass	F	63-5-302	U5a2b	n/a (female)	-1112	-906	207	1	birth
+I4232	I4232.AG	1320	Hasanlu	928-827 calBCE (2745±20 BP, PSUAMS-3181)	0	middle_east	0	Pass	M	65-31-792 (Box 71)	H13a2c	R-M12149	-1028	-827	202	1	birth
+I4233	I4233.SG	17253	Hasanlu	902-812 calBCE (2710±20 BP, PSUAMS-2982)	0	middle_east	0	Pass	M	75-29-534 (Box 123)	H14a	L-Y6288	-1002	-812	191	1	birth
+I4236	I4236.AG	1322	Dinkha Tepe	2000-1000 BCE	0	middle_east	0	Pass	F	66-23-370 (Box 80)	H2a1	n/a (female)	-2100	-1000	1101	1	birth
+I4237	I4237.AG	11478	Dinkha Tepe	1011-860 calBCE (2795±20 BP, PSUAMS-2621)	0	middle_east	0	Pass	F	66-23-374 (Box 82)	K1a12a	n/a (female)	-1111	-860	252	1	birth
+I4238	I4238.AG	1323	Dinkha Tepe	1224-1056 calBCE (2950±15 BP, PSUAMS-2770)	0	middle_east	0	Pass	M	66-23-393(Box 90)	U3b3	J-Z7515	-1324	-1056	269	1	birth
+I4239	I4239.AG	1324	Dinkha Tepe	1391-1221 calBCE (3040±20 BP, PSUAMS-2162)	0	middle_east	0	Pass	F	66-23-396(Box 94)	T2	n/a (female)	-1491	-1221	271	1	birth
+I4241	I4241.SG	17254	Hajji Firuz	6021-5891 calBCE (7080±30 BP, PSUAMS-2163)	0	middle_east	0	Pass	M	F10 B1 S3	K1a3	J-BY22519	-6121	-5891	231	1	birth
+I4269	I4269.AG	1332	Hasanlu	823-787 calBCE (2635±20 BP, PSUAMS-3001)	0	middle_east	0	Pass	M	W31 E5 B7 (Hasanlu lover 1)	H+195	R-Y88647	-923	-787	137	1	birth
+I4272	I4272.AG	1333	Dinkha Tepe	1895-1749 calBCE (3510±20 BP, PSUAMS-2957)	0	middle_east	0	Pass	F	66-23-381(Box 84)	U7a4	n/a (female)	-1995	-1749	247	1	birth
+I4273	I4273.AG	1334	Dinkha Tepe	1111-931 calBCE (2855±20 BP, PSUAMS-2983)	0	middle_east	0	Pass	F	66-23-387 (Box 86)	T2d2	n/a (female)	-1211	-931	281	1	birth
+I4280	I4280.AG	1335	Hasanlu	805-773 calBCE (2590±20 BP, PSUAMS-3003)	0	middle_east	0	Pass	M	W31 E5 B8 (Hasanlu lover 2)	X2d	R-FGC14590	-905	-773	133	1	birth
+I4338	I4338.AG	487	Hasanlu	761-479 calBCE (2470±20 BP, PSUAMS-2984)	0	middle_east	0	Pass	F	65-31-768 (Box 60)	T2d2	n/a (female)	-861	-479	383	1	birth
+I4340	I4340.AG	489	Dinkha Tepe	1411-1274 calBCE (3075±20 BP, PSUAMS-2958)	0	middle_east	0	Pass	F	66-23-400 (Box 99)	T2c1c	n/a (female)	-1511	-1274	238	1	birth
+I4341	I4341.AG	490	Dinkha Tepe	1919-1747 calBCE (3510±25 BP, PSUAMS-2985)	0	middle_east	0	Pass	F	69-33-2 (Box 108)	U2e2	n/a (female)	-2019	-1747	273	1	birth
+I4349	I4349.AG	1342	Hajji Firuz	5891-5720 calBCE (6915±40 BP, PSUAMS-2126)	0	middle_east	0	Pass	M	F11 4	U1a1d	J-BY22522	-5991	-5720	272	1	birth
+I4351	I4351.AG	491	Hajji Firuz	6065-5889 calBCE (7100±45 BP, PSUAMS-2151)	0	middle_east	0	Pass	F	F11 B3 1	HV	n/a (female)	-6165	-5889	277	1	birth
+I4353	I4353.AG	492	Hasanlu	1046-900 calBCE (2810±25 BP, PSUAMS-2150)	0	middle_east	0	Pass	M	60-20-232	HV1a'b'c	J-Y286618	-1146	-900	247	1	birth
+I4356	I4356.AG	494	Hasanlu	1111-931 calBCE (2855±20 BP, PSUAMS-2773)	0	middle_east	0	Pass	M	65-31-765	U3b3	R-Y4362	-1211	-931	281	1	birth
+I4357	I4357.AG	1343	Hasanlu	925-826 calBCE (2740±20 BP, PSUAMS-2959)	0	middle_east	0	Pass	F	60-20-231 (Box 21)	H13a	n/a (female)	-1025	-826	200	1	birth
+I4472	I4472.AG	1354	Cedit	350-1 BCE	0	jewish	0	Pass	F	Chamber 1: Individual 1 CE (CE-Chamber 1)	N1a3	n/a (female)	-450	-1	350	101	burial
+I4475	I4475.AG	1357	Dara	675-774 calCE (1275±15 BP, PSUAMS-4140)	0	jewish	0	Pass	M	D6 (necropolis underground chamber)	W6	R-Z93	575	774	100	101	burial
+I4517	I4517.AG	507	Tel Megiddo	1109-923 calBCE (2845±25 BP, PSUAMS-2166)	0	mediterranean	0	Pass	M	1998/K/100 PT006 LB007	K1a	J-ZS2435	-1209	-923	287	1	birth
+I4518	I4518.AG	1362	Tel Megiddo	1550-1300 BCE	0	mediterranean	0	Pass	M	2006/M/056 PT003	HV2a1	T-Y261958	-1650	-1300	351	1	birth
+I4519	I4519.AG	1363	Tel Megiddo	1516-1436 calBCE (3220±20 BP, OS-139223)	0	mediterranean	0	Pass	M	2014/K/159 PT001 LB003	H+152	J-M92	-1616	-1436	181	1	birth
+I4525	I4525.AG	1365	Tel Megiddo	1600-1500 BCE	0	mediterranean	0	Pass	M	2010/K/106 LB007 # 2	K1a18	J-Z2215	-1700	-1500	201	1	birth
+I4529	I4529.SG	17265	Cedit	203-319 calCE (1820±15 BP, PSUAMS-3109)	0	jewish	0	Pass	M	Chamber 1: Individual 3, CE	D4e1	R-Y91288	103	319	117	101	burial
+I4530	I4530.AG	1367	Cedit	241-362 calCE (1755±20 BP, PSUAMS-4141)	0	jewish	0	Pass	M	Chamber 1: Individual 4, CE	U3a2a1	T-CTS8489	141	362	122	101	burial
+I4532	I4532.SG	17266	Dara	672-820 calCE (1265±20 BP, PSUAMS-3061)	0	jewish	0	Pass	M	D7 (necropolis underground chamber)	N1a3a	J-PF5116	572	820	149	101	burial
+I4613	I4613.AG	1393	Aktaş-Mevki	500-700 CE	0	jewish	0	Pass	F	Chamber A: G10	X2+225+@153	n/a (female)	400	700	201	101	burial
+I5505	I5505.AG	11493	Pocklington	389-203 calBCE (2239±29 BP, SUERC-96434)	0	jewish	0	Pass	M	Pocklington Skel No 113 (<16990>)	V16	R-L21	-489	-203	187	101	burial
+I5506	I5506.AG	1560	Pocklington	358-111 calBCE (2171±25 BP, SUERC-83079)	0	jewish	0	Pass	F	Pocklington Skel No 119 (barrow #46, <17081>)	K1c1a	n/a (female)	-458	-111	248	101	burial
+I5696	I5696.SG	17348	Obrežje	401-208 calBCE (2281±29 BP, SUERC-69438)	0	jewish	0	Pass	M	SLO 11; 2544	H4a1c1a	R-Z49	-501	-208	194	101	burial
+I5726	I5726.AG	1586	Sveti-Križ-Brdovečki	538-399 calBCE (2390±20 BP, PSUAMS-2868)	0	jewish	0	Pass	F	CRO4; Grob 9; Sonda 1 (Grob 9, Sonda 1)	T1a2a	n/a (female)	-638	-399	140	101	burial
+I6232	I6232.AG	589	Ulaangom	387-208 calBCE (2245±20 BP, PSUAMS-7271)	0	xiongnu_mongolia	0	Pass	M	Grave #48, Burial 6 (AT_137, MONU_137)	U4b1a1a1	Q-Y145452	-487	-208	280	1	birth
+I6263	I6263.AG	599	Tsagaan-Uul	358-170 calBCE (2185±20 BP, PSUAMS-7273)	0	xiongnu_mongolia	0	Pass	F	MONM_MYM9	H5a1	n/a (female)	-458	-170	289	1	birth
+I6356	I6356.AG	1686	Ulaangom	400-200 BCE	0	xiongnu_mongolia	0	Pass	M	Grave #58, Burial 2 (AT_281, MONU_281)	C4a1a3	Q-YP1102	-500	-200	301	1	birth
+I6388	I6388.AG	1693	Hasanlu	1190-999 calBCE (2885±20 BP, PSUAMS-2813)	0	middle_east	0	Pass	M	HSNL_103	J1d1b1	R-Y19434	-1290	-999	292	1	birth
+I6426	I6426.AG	1701	Hasanlu	1377-1130 calBCE (3005±20 BP, PSUAMS-2814)	0	middle_east	0	Pass	M	60-20-235 (HSNL_235)	U2d1	R-Y25895	-1477	-1130	348	1	birth
+I6428	I6428.AG	1702	Hasanlu	1115-932 calBCE (2860±20 BP, PSUAMS-2617)	0	middle_east	0	Pass	M	65-31-730 (HSNL_730)	K1a	J-BY40968	-1215	-932	284	1	birth
+I6429	I6429.AG	1703	Hasanlu	1011-904 calBCE (2805±20 BP, PSUAMS-2618)	0	middle_east	0	Pass	M	65-31-739 (HSNL_739)	J1b1a3	R-FGC14590	-1111	-904	208	1	birth
+I6430	I6430.AG	1704	Hasanlu	1200-600 BCE	0	middle_east	0	Pass	M	HSNL_753	U1a1	R-Y23838	-1300	-600	701	1	birth
+I6431	I6431.AG	1705	Hasanlu	1192-1005 calBCE (2890±20 BP, PSUAMS-2619)	0	middle_east	0	Pass	M	65-31-754 (HSNL_754)	H2a	R-FGC14590	-1292	-1005	288	1	birth
+I6432	I6432.AG	1706	Hasanlu	1262-1116 calBCE (2965±20 BP, PSUAMS-2620)	0	middle_east	0	Pass	F	65-31-780 (HSNL_780)	J1d3a	n/a (female)	-1362	-1116	247	1	birth
+I6441	I6441.AG.BY	16625	Nemrik 9	1500-1200 BCE	0	middle_east	0	Pass	M	NMRK_2701	HV1a'b'c	J-Y2919	-1600	-1200	401	1	birth
+I6445	I6445.AG	11519	Nemrik 9	9500-8000 BCE	0	middle_east	0	Pass	F	NMRK_2802	J1d	n/a (female)	-9600	-8000	1601	1	birth
+I6457	I6457.AG	648	Nemrik 9	9500-8000 BCE	0	middle_east	0	Pass	M	NMRK_3401	U1a1	J1	-9600	-8000	1601	1	birth
+I6459	I6459.AG	1707	Baq'ah	1386-1212 calBCE (3025±20 BP, PSUAMS-3719)	0	mediterranean	0	Pass	M	B3.1 (1) (BAQ3_1_1)	T1a1	J-Y2919	-1486	-1212	275	1	birth
+I6460	I6460.AG	1708	Baq'ah	1550-1150 BCE	0	mediterranean	0	Pass	M	B3.8 (3) (BAQ3_8_3)	U4a	J-Y2919	-1650	-1150	501	1	birth
+I6461	I6461.AG	1709	Baq'ah	1450-1250 BCE	0	mediterranean	0	Pass	M	B3.9 (3)-1 (BAQ3_9_3_1)	N1b1a	J-Z2331	-1550	-1250	301	1	birth
+I6462	I6462.AG	1710	Baq'ah	1550-1150 BCE	0	mediterranean	0	Pass	F	B3.9 (3)-2 (BAQ3_9_3_2)	U3a3	n/a (female)	-1650	-1150	501	1	birth
+I6464	I6464.AG	1712	Baq'ah	1550-1150 BCE	0	mediterranean	0	Pass	M	B3.11 (3) (BAQ3_11_3)	U3b1a	J-ZS1541	-1650	-1150	501	1	birth
+I6564	I6564.AG	1731	Baq'ah	1550-1150 BCE	0	mediterranean	0	Pass	F	B3. 40 (3) (BAQ3_40_3)	U3b3	n/a (female)	-1650	-1150	501	1	birth
+I6565	I6565.AG	1732	Baq'ah	1550-1150 BCE	0	mediterranean	0	Pass	F	B3.46 (8) C2 skull (BAQ3_46_8_2)	H1+152	n/a (female)	-1650	-1150	501	1	birth
+I6566	I6566.AG	1733	Baq'ah	1550-1150 BCE	0	mediterranean	0	Pass	M	B3.52 (3) (BAQ3_52_3)	U3b	J-Y3441	-1650	-1150	501	1	birth
+I6567	I6567.AG	1734	Baq'ah	1550-1150 BCE	0	mediterranean	0	Pass	F	B3.60 (8) C3 skull (BAQ3_60_8)	H	n/a (female)	-1650	-1150	501	1	birth
+I6569	I6569.AG	1735	Baq'ah	1550-1150 BCE	0	mediterranean	0	Pass	M	B3.72 (8)-3 (BAQ3_72_8_3)	T2c1a	J-Y2919	-1650	-1150	501	1	birth
+I6570	I6570.AG	1736	Baq'ah	1550-1150 BCE	0	mediterranean	0	Pass	F	B3.37 (3) (BAQ3_75_8)	T2c1a	n/a (female)	-1650	-1150	501	1	birth
+I6571	I6571.AG	1737	Baq'ah	1497-1397 calBCE (3155±20 BP, PSUAMS-3720)	0	mediterranean	0	Pass	F	B3.88 C10 skull (BAQ3_88_10)	I5	n/a (female)	-1597	-1397	201	1	birth
+I6572	I6572.AG	1738	Baq'ah	1550-1150 BCE	0	mediterranean	0	Pass	F	B3.89 C13 skull (BAQ3_89_13)	..	n/a (female)	-1650	-1150	501	1	birth
+I6923	I6923.AG	1852	Yehud	2000-1550 BCE	0	mediterranean	0	Pass	M	B381 (YEHUD164)	..	J-M102	-2100	-1550	551	1	birth
+I7003	I7003.AG	1880	Yehud	2000-1550 BCE	0	mediterranean	0	Pass	M	YEHUD2000	N1b1a2	J-M205	-2100	-1550	551	1	birth
+I7022	I7022.AG	1885	Ulaangom	389-208 calBCE (2250±20 BP, PSUAMS-4000)	0	xiongnu_mongolia	0	Pass	M	Grave #11, N-7 (AT_60, MONU_60)	C4a1a+195	Q-L712	-489	-208	282	1	birth
+I7023	I7023.AG	1886	Ulaangom	373-199 calBCE (2215±20 BP, PSUAMS-4001)	0	xiongnu_mongolia	0	Pass	F	Grave #31, Burial 6 (AT_77, MONU_77)	H	n/a (female)	-473	-199	275	1	birth
+I7024	I7024.AG	1887	Ulaangom	389-208 calBCE (2250±20 BP, PSUAMS-4002)	0	xiongnu_mongolia	0	Pass	M	Grave #36, Burial 2 (AT_107, MONU_107)	R1b1	R-Y39884	-489	-208	282	1	birth
+I7026	I7026.AG	1888	Ulaangom	355-170 calBCE (2180±15 BP, PSUAMS-4503)	0	xiongnu_mongolia	0	Pass	M	Grave #41, Burial 6 (AT_117, MONU_117)	C4a1a+195	BT	-455	-170	286	1	birth
+I7028	I7028.AG	1889	Ulaangom	382-206 calBCE (2235±20 BP, PSUAMS-4597)	0	xiongnu_mongolia	0	Pass	F	Grave #46, Burial 1 (AT_123, MONU_123)	H2a2a	n/a (female)	-482	-206	277	1	birth
+I7030	I7030.AG	1891	Ulaangom	389-208 calBCE (2250±20 BP, PSUAMS-3722)	0	xiongnu_mongolia	0	Pass	M	Grave #56 (AT_400, MONU_400)	D4b1a2a1	R-S23592	-489	-208	282	1	birth
+I7182	I7182.AG	1937	Yehud	2000-1550 BCE	0	mediterranean	0	Pass	M	YEHUD1031	T1a2	J-M102	-2100	-1550	551	1	birth
+I7218	I7218.AG	1966	Himera	480 BCE	0	jewish	0	Pass	M	HIMR_W2737	H5+709	T-S27463	-580	-480	1	101	burial
+I7221	I7221.SG	17432	Himera	480 BCE	0	mediterranean	0	Pass	M	HIMR_W2825	K1a4j1	G-Y216605	-580	-480	101	1	birth
+I7526	I7526.AG.TW	14599	Ganj Dareh	8200-7700 BCE	0	middle_east	0	Pass	F	GANJ_25_M	U7a	n/a (female)	-8300	-7700	601	1	birth
+I7833	I7833.AG	2135	Vranas Marathon	252-412 calCE (1715±25 BP, PSUAMS-3469)	0	jewish	0	Pass	M	Sample 48 - Tumulus IV (Tumulus IV-IV.4.57)	H	T-CTS3767	152	412	161	101	burial
+I8188	I8188.AG	2231	Tel Megiddo	1800-1650 BCE	0	mediterranean	0	Pass	M	16/K/067/LB035	U2d	J-Z1853	-1900	-1650	251	1	birth
+I8208	I8208.AG.TW	18717	Necrópolis Granada	376-201 calBCE (2220±20 BP, PSUAMS-4277)	0	jewish	0	Pass	M	12-SU-33-A4-T510	H33	J-FTB66281	-476	-201	176	101	burial
+I8211	I8211.AG.TW	18749	Necrópolis Centre de Visitants	500-450 BCE	0	jewish	0	Pass	M	10-SU-28-D1-E-96	HV0+195	R-FT177021	-600	-450	51	101	burial
+I8341	I8341.AG.TW	18727	Necrópolis Centre de Visitants	500-350 BCE	0	jewish	0	Pass	M	10-SU-28-D1-E-62	H1+16189	R-Y28950	-600	-350	151	101	burial
+I8475	I8475.AG	2323	Necrópolis Centre de Visitants	100-200 CE	0	jewish	0	Pass	F	10-SU-28-D1-E-16	T2b	n/a (female)	0	200	101	101	burial
+I8724	I8724.AG	2365	Shahr-i Sokhta	3050-2850 BCE	0	middle_east	0	Pass	M	Grave 38 (SHAR_38)	I1	J-M410	-3150	-2850	301	1	birth
+I8725	I8725.AG	2366	Shahr-i Sokhta	3010-2881 calBCE (4300±25 BP, PSUAMS-3989)	0	middle_east	0	Pass	M	Grave 48 (SHAR_48)	J1	J-BY205565	-3110	-2881	230	1	birth
+I8726	I8726.SG	17462	Shahr-i Sokhta	3100-3000 BCE	0	middle_east	0	Pass	M	Grave 201 (SHAR_201)	U2c1	J-Z38363	-3200	-3000	201	1	birth
+I8728	I8728.AG	11132	Shahr-i Sokhta	2600-2500 BCE	0	middle_east	0	Pass	M	grave 303 C (SHAR_303C)	R7	J-Z6082	-2700	-2500	201	1	birth
+IND009	IND009.AG	2782	Alt-Inden	400-800 CE	0	jewish	0	Pass	M	77-6 / QX25	n/a (<2x)	E-BY3880	300	800	401	101	burial
+IRN02	IRN02.TW.SG	20076	Vestemin	252-428 calCE	0	middle_east	0	PROVISIONAL_PASS	F	IRN02	..	..	152	428	277	1	birth
+IRN22	IRN22.TW.SG	20077	Liarsang-Bon	160-22 calBCE	0	middle_east	0	PROVISIONAL_PASS	F	IRN22	..	..	-260	-22	239	1	birth
+IRN23	IRN23.TW	20078	Liarsang-Bon	208-94 calBCE	0	middle_east	1	PROVISIONAL_PASS	M	IRN23	..	..	-308	-94	215	1	birth
+IRN24	IRN24.TW	20079	Gol-Afshan Tepe	4784-4588 calBCE	0	middle_east	0	PROVISIONAL_PASS	M	IRN24	..	..	-4884	-4588	297	1	birth
+IRN25	IRN25.TW	20080	Liarsang-Bon	208-94 calBCE	0	middle_east	1	PROVISIONAL_PASS	M	IRN25	..	..	-308	-94	215	1	birth
+IRN31	IRN31.SG	20083	Liarsang-Bon	60 calBCE-59 calCE	0	middle_east	0	PROVISIONAL_PASS	M	IRN31	..	..	-160	59	220	1	birth
+IRN34	IRN34.TW	20084	Liarsang-Bon	208-94 calBCE	0	middle_east	0	PROVISIONAL_PASS	M	IRN34	..	..	-308	-94	215	1	birth
+IRN85	IRN85.TW.SG	20092	Kalmakareh cave	1211-1269 calCE	0	middle_east	0	PROVISIONAL_PASS	F	IRN85	..	..	1111	1269	159	1	birth
+IS2	IS2.SG	7762	Izmaylovka	777-547 calBCE (2515±20 BP, PSUAMS-2539)	0	iron_age_kazakhstan	0	Pass	M	CI (XIII-X BC) No87, Kurgans 7 and 10 (Izmaylovka, Kurgan 10, Grave 1)	HV_CRS	Q-L332	-877	-547	331	1	birth
+JAA001	JAA001.AG	4583	Jargalantyn-Khondii	200-1 BCE	0	xiongnu_mongolia	0	Pass	F	AT-910	M10a1b	n/a (female)	-300	-1	300	1	birth
+JAG001	JAG001.AG	4584	Jargalantyn-Khondii	197-53 calBCE (2120±15 BP, GrM-12929)	0	xiongnu_mongolia	0	Pass	M	AT-878	F1b1f	C-F1756	-297	-53	245	1	birth
+KBO001	KBO001.AG	4766	Karaoba	403-231 calBCE (2292±24 BP)	0	iron_age_kazakhstan	0	Pass	M	KBO001.A	G2a1d2	Q-FT421589	-503	-231	273	1	birth
+KBS14	KBS14.SG	3729	Himód-Káposztásföldek	800-900 CE	0	jewish	0	Pass	U	142, KBS14	..	n/a (sex unknown)	700	900	101	101	burial
+KBU001	KBU001.AG	4767	Kaynbulak-2	500-200 BCE	0	iron_age_kazakhstan	0	Pass	F	KBU001.A	U5b2c	n/a (female)	-600	-200	401	1	birth
+KBU002	KBU002.AG	4768	Kaynbulak-2	500-200 BCE	0	iron_age_kazakhstan	0	Pass	F	KBU002.A	I4a	n/a (female)	-600	-200	401	1	birth
+KBU003	KBU003.AG	4769	Kaynbulak-2	500-200 BCE	0	iron_age_kazakhstan	0	Pass	M	KBU003.A	I4a	R-Y13467	-600	-200	401	1	birth
+KD-16	KD-16.SG	5854	Kaba-Dögös	700-800 CE	0	jewish	0	Pass	U	KDper16(8438;16)	U1b2	N-Y303259	600	800	101	101	burial
+KD-29	KD-29.SG	5914	Orosháza-Béketsz-Homokbánya	700-800 CE	0	jewish	0	Pass	F	OBHper52(7161;52)	T1a1	n/a (female)	600	800	101	101	burial
+KFJ004	KFJ004.AG	16172	Kunszállás-Fülöpjakab	700-850 CE	0	jewish	0	Pass	F	KFülöp04	Z1a1b	n/a (female)	600	850	151	101	burial
+KFJ033	KFJ033.AG	16199	Kunszállás-Fülöpjakab	550-850 CE	0	jewish	0	Pass	M	KFülöp37	D4j8	N-Y16313	450	850	301	101	burial
+KFJ036	KFJ036.AG	16202	Kunszállás-Fülöpjakab	650-850 CE	0	jewish	0	Pass	F	KFülöp40	G2a	n/a (female)	550	850	201	101	burial
+KFJ043	KFJ043.AG	16209	Kunszállás-Fülöpjakab	650-750 CE	0	jewish	0	Pass	F	KFülöp47	D4e5b	n/a (female)	550	750	101	101	burial
+KFP-7	KFP-7.SG	5864	Kunpeszér-Felsőpeszériút-Homokbánya	541-643 calCE (1495±30 BP)	0	jewish	0	Pass	F	KFPper7(7)	N	n/a (female)	441	643	103	101	burial
+KHO007	KHO007.AG	4591	Tarvagatain-Am	26-125 calCE (1941±15 BP, GrM-12934)	0	xiongnu_mongolia	0	Pass	M	AT-361A	..	NO	-74	125	200	1	birth
+KK1-252	KK1-252.SG	5869	Kiskundorozsma-Kettőshatár-1	650-700 CE	0	jewish	0	Pass	U	KKper252(553;252)	HV1b	E-V13	550	700	51	101	burial
+KK2-429	KK2-429.SG	5871	Kiskundorozsma-Kettőshatár-2	750-800 CE	0	jewish	0	Pass	F	KKper429(622;429)	H+152	n/a (female)	650	800	51	101	burial
+KKM001	KKM001.AG	4775	Karakemer	700-500 BCE	0	iron_age_kazakhstan	0	Pass	M	KKM001.A	H15b1	R-YP1455	-800	-500	301	1	birth
+KOS006	KOS006.SG	19990	Koksijde	650-750 CE	0	jewish	0	Pass	M	S06	..	R-Z19	550	750	101	101	burial
+KOS017	KOS017.SG	20000	Koksijde	650-750 CE	0	jewish	0	Pass	M	S50	..	..	550	750	101	101	burial
+KOS028	KOS028.SG	20005	Koksijde	650-750 CE	0	jewish	0	Pass	M	S40	..	R-P297	550	750	101	101	burial
+KOS034	KOS034.SG	20008	Koksijde	650-750 CE	0	jewish	0	Pass	F	..	..	n/a (female)	550	750	101	101	burial
+KRY001	KRY001.AG	4785	Kurayly	364-423 calCE (1666?13 BP)	0	jewish	0	Pass	M	KRY001.A	D4j11	R-YP5505	264	423	60	101	burial
+KSH001	KSH001.AG	4786	Karashoky-1	781-544 calBCE (2515±27 BP)	0	iron_age_kazakhstan	0	Pass	U	KSH001.A	U5b2a1a2	n/a (sex unknown)	-881	-544	338	1	birth
+KSH003	KSH003.AG	4788	Karashoky-1	700-500 BCE	0	iron_age_kazakhstan	0	Pass	M	KSH003.A	U5b2a1a2	R-YP1548	-800	-500	301	1	birth
+KSK002	KSK002.AG	4790	Krasnoselsky	500-200 BCE	0	iron_age_kazakhstan	0	Pass	F	KSK002.A	U5a2a1e	n/a (female)	-600	-200	401	1	birth
+KUP011	KUP011.AG	16228	Kunpeszér-Felsőpeszéri-út	700-850 CE	0	jewish	0	Pass	M	Kunp_14	H1e2	I-Y251394	600	850	151	101	burial
+KUP016	KUP016.AG	16233	Kunpeszér-Felsőpeszéri-út	700-850 CE	0	jewish	0	Pass	F	Kunp_20A	U5a1b1c1	n/a (female)	600	850	151	101	burial
+KUP026	KUP026.AG	16243	Kunpeszér-Felsőpeszéri-út	550-700 CE	0	jewish	0	Pass	M	Kunp_30B	B4c1b2	N-F4205	450	700	151	101	burial
+KYZ001	KYZ001.AG	4791	Kyzylshilik	747-402 calBCE (2421±29 BP)	0	iron_age_kazakhstan	0	Pass	M	KYZ001.A	D4i	R-YP1455	-847	-402	446	1	birth
+KYZ002	KYZ002.AG	4792	Kyzylshilik	793-545 calBCE (2530±29 BP)	0	iron_age_kazakhstan	0	Pass	F	KYZ002.A	HV2a3	n/a (female)	-893	-545	349	1	birth
+KZL001	KZL001.AG	4793	Kyzyl	800-450 BCE	0	iron_age_kazakhstan	0	Pass	F	KZL001.A	I1a1	n/a (female)	-900	-450	451	1	birth
+KZL003	KZL003.AG	4794	Kyzyl	850-450 BCE	0	iron_age_kazakhstan	0	Pass	F	KZL003.A	I1a1	n/a (female)	-950	-450	501	1	birth
+LAK002	LAK002.AG	2848	Lakenheath	400-1100 CE	0	jewish	0	Pass	M	no information (LAK002)	..	I-Z58	300	1100	701	101	burial
+LEO020	LEO020.AG	18849	Leobersdorf	650-800 CE	0	jewish	0	Pass	M	no information (LEO020)	D4+195	C-F3830	550	800	151	101	burial
+LEO039	LEO039.AG	18865	Leobersdorf	650-800 CE	0	jewish	0	Pass	M	no information (LEO039)	D4m2a	C-F11330	550	800	151	101	burial
+LEO054	LEO054.AG	18880	Leobersdorf	650-800 CE	0	jewish	0	Pass	F	no information (LEO054)	H13b1a	n/a (female)	550	800	151	101	burial
+LEO067	LEO067.AG	18893	Leobersdorf	650-800 CE	0	jewish	0	Pass	M	no information (LEO067)	G3a3	C-F10085	550	800	151	101	burial
+LEO087	LEO087.AG	18912	Leobersdorf	650-800 CE	0	jewish	0	Pass	M	no information (LEO087)	D4j5a	C-F3830	550	800	151	101	burial
+LEO098	LEO098.AG	18923	Leobersdorf	650-800 CE	0	jewish	0	Pass	M	no information (LEO098)	J1c5a	C-F3830	550	800	151	101	burial
+LEO104	LEO104.AG	18929	Leobersdorf	650-800 CE	0	jewish	0	Pass	M	no information (LEO104)	K1a1a	C-F9721	550	800	151	101	burial
+LEO139	LEO139.AG	18961	Leobersdorf	650-800 CE	0	jewish	0	Pass	M	no information (LEO139)	D4+195	C-F3830	550	800	151	101	burial
+LEO153	LEO153.AG	18975	Leobersdorf	650-800 CE	0	jewish	0	Pass	F	no information (LEO153)	B4b1a3a	n/a (female)	550	800	151	101	burial
+LER001	LER001.AG	17952	Lernakert-Veri Berd	1398-1266 calBCE (3061±15 BP, MAMS-66472)	0	lake_sevan	0	Pass	F	Grave 2 (LER001)	HV18	n/a (female)	-1498	-1266	233	1	birth
+LER002	LER002.AG	17953	Lernakert-Veri Berd	1408-1282 calBCE (3074±15 BP, MAMS-66471)	0	lake_sevan	0	Pass	F	Grave 3 (LER002)	H14a	n/a (female)	-1508	-1282	227	1	birth
+LER003	LER003.AG	17954	Lernakert-Veri Berd	1398-1263 calBCE (3058±15 BP, MAMS-66473)	0	lake_sevan	0	Pass	F	Grave 1 (LER003)	U4b1a1a	n/a (female)	-1498	-1263	236	1	birth
+LER004	LER004.AG	17955	Lernakert-Veri Berd	1403-1274 calBCE (3068±15 BP, MAMS-66462)	0	lake_sevan	0	Pass	F	Grave 5 (LER004)	J2a2c	n/a (female)	-1503	-1274	230	1	birth
+LER005	LER005.AG	17956	Lernakert-Veri Berd	1411-1287 calBCE (3079±14 BP, MAMS-66463)	0	lake_sevan	0	Pass	M	Grave 10	U8b1a2+16311	R-M12149	-1511	-1287	225	1	birth
+MA2198	MA2198.SG	3846	Kalehöyük	350-1 BCE	0	jewish	0	Pass	F	P1156 94 09 08, North, Sector XXVII, Grid XLVI-52 (67) B+C (Female C)	..	n/a (female)	-450	-1	350	101	burial
+MDM002	MDM002.SG	2934	Midlum	420-565 calCE	0	jewish	0	Pass	F	M32 (MDM002)	J1c3	n/a (female)	320	565	146	101	burial
+MGS001	MGS001.AG	18977	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	F	no information (MGS001)	H13a1b	n/a (female)	550	800	151	101	burial
+MGS030	MGS030.AG	19002	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	M	no information (MGS030)	W1i	R-CTS11962	550	800	151	101	burial
+MGS039	MGS039.AG	19011	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	F	no information (MGS039)	H5e1	n/a (female)	550	800	151	101	burial
+MGS055	MGS055.AG	19026	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	F	no information (MGS055)	T1a1	n/a (female)	550	800	151	101	burial
+MGS110	MGS110.AG	19077	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	M	no information (MGS110)	U2e2a1d	R-Y2613	550	800	151	101	burial
+MGS115	MGS115.AG	19082	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	F	no information (MGS115)	H5	n/a (female)	550	800	151	101	burial
+MGS142	MGS142.AG	19109	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	M	no information (MGS142)	U5a1a1b	E-CTS9320	550	800	151	101	burial
+MGS143	MGS143.AG	19110	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	M	no information (MGS143)	H1c+152	I-CTS10228	550	800	151	101	burial
+MGS150	MGS150.AG	19117	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	F	no information (MGS150)	H36	n/a (female)	550	800	151	101	burial
+MGS151	MGS151.AG	19118	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	M	no information (MGS151)	H56	N-BY72938	550	800	151	101	burial
+MGS174	MGS174.AG	19139	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	F	no information (MGS174)	H+152	n/a (female)	550	800	151	101	burial
+MGS206	MGS206.AG	19170	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	M	no information (MGS206)	I1a1c	J-Y537521	550	800	151	101	burial
+MGS215	MGS215.AG	19179	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	F	no information (MGS215)	H13a2a	n/a (female)	550	800	151	101	burial
+MGS248	MGS248.AG	19211	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	F	no information (MGS248)	J2a1a1a	n/a (female)	550	800	151	101	burial
+MGS263	MGS263.AG	19225	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	M	no information (MGS263)	H2a1c	J-Z43041	550	800	151	101	burial
+MGS286	MGS286.AG	19248	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	M	no information (MGS286)	H	R-Y14300	550	800	151	101	burial
+MGS292	MGS292.AG	19254	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	M	no information (MGS292)	H3h6	I-S25733	550	800	151	101	burial
+MGS305	MGS305.AG	19267	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	F	no information (MGS305)	H1b2	n/a (female)	550	800	151	101	burial
+MGS307	MGS307.AG	19269	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	M	no information (MGS307)	H	T-Y4964	550	800	151	101	burial
+MGS315	MGS315.AG	19276	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	M	no information (MGS315)	X2+225+@16223	T-Y4964	550	800	151	101	burial
+MGS316	MGS316.AG	19277	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	M	no information (MGS316)	X2+225+@16223	T-CTS6507	550	800	151	101	burial
+MGS407	MGS407.AG	19361	Mödling-An der Goldenen Stiege	650-800 CE	0	jewish	0	Pass	M	no information (MGS407)	U4b	G-P15	550	800	151	101	burial
+MH1_LT	MH1_LT.SG	16841	Madinat Hamad	432-561 calCE	0	middle_east	0	Pass	M	BAHMTF	R2	J-Y397526	332	561	230	1	birth
+MH2_LT	MH2_LT.SG	16842	Madinat Hamad	300-650 CE	0	middle_east	0	Pass	F	BAHMHM	T2b	n/a (female)	200	650	451	1	birth
+MH3_LT	MH3_LT.SG	16843	Madinat Hamad	577-647 calCE	0	middle_east	0	Pass	M	BAHN	U8b1a2a	H-Y28140	477	647	171	1	birth
+MJ-43	MJ-43.SG	4492	Sibay-1	413-229 calBCE (2310±30 BP, Poz-)	0	jewish	0	Pass	F	UT-26-16 (Sibay-1, kurgan 1, burial 1, skeleton 2)	C1e	n/a (female)	-513	-229	185	101	burial
+MJ-44	MJ-44.SG	4493	Chumarovo-1	367-155 calBCE (2185±30 BP, Poz-)	0	jewish	0	Pass	F	UT-40-16/1-4 (Chumarovo-1, kurgan 10, burial 10)	U5b2a1 a1	n/a (female)	-467	-155	213	101	burial
+MJ-51	MJ-51.SG	4496	Taldy-2	800-450 BCE	0	iron_age_kazakhstan	1	Pass	M	UT-17-17	U5a1f1	R-M417	-900	-450	451	1	birth
+MJ-52	MJ-52.SG	4497	Aksu-Ayuly-4	795-546 calBCE (2535±30 BP, Poz-)	0	iron_age_kazakhstan	0	Pass	M	UT-4-17	A23	J-ZS6592	-895	-546	350	1	birth
+MJ-53	MJ-53.SG	4498	Nurken-2	400-200 BCE	0	iron_age_kazakhstan	0	Pass	M	UT-7-17	U5b2b	F	-500	-200	301	1	birth
+MLE001	MLE001.AG	19438	Mödling-Lerchengasse	350-400 CE	0	jewish	0	Pass	F	no information (MLE001)	H5a1n	n/a (female)	250	400	51	101	burial
+MM-61	MM-61.SG	5898	Makó-Mikócsa-halom	578-649 calCE (1450±23 BP, D-AMS010448)	0	jewish	0	Pass	U	MMper227(61(Obnr218/Snr227);61)	H1bn	Q-L713	478	649	72	101	burial
+MMR001	MMR001.AG	4796	MayemerII	700-400 BCE	0	iron_age_kazakhstan	0	Pass	M	Mayemer II mound 1 (MMR001.A)	C4a1a4a	J-ZS6592	-800	-400	401	1	birth
+MT-74	MT-74.SG	5907	Madaras-Téglavető	645-758 calCE (1358±19 BP, DeA-26557)	0	jewish	0	Pass	U	MTper74(3744;74)	A+152+16362	N-F4205	545	758	114	101	burial
+NAI001	NAI001.AG	4600	Naimaa-Tolgoi	200 BCE - 100 CE	0	xiongnu_mongolia	0	Pass	M	AT-149	K1a12a1a	J-Y17404	-300	100	401	1	birth
+NEO816	NEO816.SG	15176	Tepe Guran	7400-7200 BCE	0	middle_east	0	Pass	M	CGG_2_020358	R2	J-Y182822	-7500	-7200	301	1	birth
+NEO819	NEO819.SG	15179	Tepe Guran	7486-7195 calBCE (8309±26 BP, OxA-39346; OxA-39347; UBA-40115)	0	middle_east	0	Pass	F	CGG_2_020361 (sample 75, Tepe Guran, 1963, area GI_level V)	U7a	n/a (female)	-7586	-7195	392	1	birth
+NEO902	NEO902.SG	15216	Sjauke-1	411-386 calBCE (2337±18 BP, OxA-39286)	0	iron_age_kazakhstan	0	Pass	M	CGG_2_015324 (Sjauke-1, 2010, burial 3?)	J1b1a1	Q-L56	-511	-386	126	1	birth
+NEV021	NEV021.AG	14995	NevalıÇori	66-332 calCE (1850±50, OxA-8246)	0	mediterranean	0	Pass	F	NEV021_34.RI	J2b2	n/a (female)	-34	332	367	1	birth
+NUL001	NUL001.AG	4797	Kaspan-2	769-485 calBCE (2478±24 BP)	0	iron_age_kazakhstan	0	Pass	F	NUL001.A	W3a1	n/a (female)	-869	-485	385	1	birth
+NUR002	NUR002.AG	4798	Nurken-2	778-541 calBCE (2504±27 BP)	0	iron_age_kazakhstan	0	Pass	M	NUR002.A	H6a1b2	R-YP1548	-878	-541	338	1	birth
+OAI013	OAI013.AG	2906	Oakington	400-1100 CE	0	jewish	0	Pass	M	no information (OAI013)	..	R-Z343	300	1100	701	101	burial
+OBT-3	OBT-3.SG	5917	Orosháza-BónumTéglagyár	700-800 CE	0	jewish	0	Pass	U	OBTper3(4935;3)	H1	R-Y84739	600	800	101	101	burial
+OBT-56	OBT-56.SG	5919	Orosháza-BónumTéglagyár	700-800 CE	0	jewish	0	Pass	U	OBTper56(4997;56)	H1	R-Y88962	600	800	101	101	burial
+PCA0059	PCA0059.SG	15722	Kowalewko	47-74 calCE	0	jewish	0	Pass	F	ob. 322	K2a	n/a (female)	-53	74	28	101	burial
+PCA0100	PCA0100.SG	15738	Masłomęcz	128-258 calCE	0	jewish	0	Pass	M	M307	HV0f	I-Y3560	28	258	131	101	burial
+POH003	POH003.AG	2910	Polhill	400-1100 CE	0	jewish	0	Pass	M	no information (POH003)	..	R-Z209	300	1100	701	101	burial
+PTL013	PTL013.AG	19669	Pusztataskony-Ledence-I	450-500 CE	0	jewish	0	Pass	U	PTL013	..	n/a (sex unknown)	350	500	51	101	burial
+QED-2	QED-2.SG	4340	Qornet ed-Deir	250-416 calCE (1712±36 BP)	0	mediterranean	0	Pass	M	QED-2	T1	T-CTS9882	150	416	267	1	birth
+QED-7	QED-7.SG	4342	Qornet ed-Deir	246-405 calCE (1734±33 BP)	0	jewish,mediterranean	0	Pass	F	QED-7	HV1b	n/a (female)	146	405	260	1	birth
+R10338	R10338.SG	6124	Monterozzi necropolis	759 BCE - 3 CE	0	jewish	0	Pass	M	6176/4	..	R-L151	-859	3	763	101	burial
+R10341	R10341.SG	6127	Monterozzi necropolis	162-51 calBCE (2095±15 BP, UCIAMS-237606)	0	jewish	0	Pass	M	6176 A3	..	J-Z1884	-262	-51	112	101	burial
+R10477	R10477.SG	3075	Emona	238-333 calCE (1775±15 BP, UCIAMS-237827)	0	jewish	0	Pass	F	Emona 12	..	n/a (female)	138	333	96	101	burial
+R10499	R10499.SG	3082	Miroiço	257-404 calCE (1715±15 BP, UCIAMS-235892)	0	jewish	0	Pass	M	Miroiço,Sep.5	..	G-CTS796	157	404	148	101	burial
+R105	R105.SG	2942	Crypta Balbi	400-600 CE	0	jewish	0	Pass	M	T53	T1a	J-FGC12836	300	600	201	101	burial
+R10501	R10501.SG	3084	Miroiço	250-450 CE	0	jewish	0	Pass	M	Moiroiço, Sep. 11	..	R-CTS416	150	450	201	101	burial
+R10631	R10631.SG	3094	Weklice	100 BCE - 250 CE	0	jewish	0	Pass	F	Weklice_WEK_334	..	n/a (female)	-200	250	351	101	burial
+R10658	R10658.SG	3101	Klosterneuburg	1-450 CE	0	jewish	0	Pass	F	Klosterneuburg_Fn.831/1	..	n/a (female)	-99	450	450	101	burial
+R10660	R10660.SG	3103	Klosterneuburg	1-450 CE	0	jewish	0	Pass	F	Fn. 780/a	..	n/a (female)	-99	450	450	101	burial
+R10665	R10665.SG	3104	Ovilava	660-774 calCE (1315±15 BP, UCIAMS-237560)	0	jewish	0	Pass	M	Wels(Ovilava)_Gr. 34	..	R-FGC12770	560	774	115	101	burial
+R10667	R10667.SG	3106	Ovilava-PP	124-217 calCE (1875±15 BP, UCIAMS-235912)	0	jewish	0	Pass	M	Wels(Ovilava)_Gr. 59	..	I-PF692	24	217	94	101	burial
+R10766	R10766.SG	3110	Sitifis	63-204 calCE (1920±15 BP, UCIAMS-235947)	0	jewish	0	Pass	M	Necropole Orientale_Aos703	..	G-FT54311	-37	204	142	101	burial
+R10838	R10838.SG	3115	Marvelė Necropolis	400-550 CE	0	jewish	0	Pass	M	MARVELE_194_I133	..	N-VL29	300	550	151	101	burial
+R110	R110.SG	2948	Crypta Balbi	400-600 CE	0	jewish	0	Pass	M	XII 127	H1e	I-Y7234	300	600	201	101	burial
+R11118	R11118.SG	3123	Isola Sacra	1-400 CE	0	jewish	0	Pass	F	IsolaSacra_SCR599	..	n/a (female)	-99	400	400	101	burial
+R11536	R11536.SG	3129	Beniamin	1047-926 calBCE (2835±15 BP, UCIAMS-237546)	0	lake_sevan	1	Pass	M	Beniamin_bur. 17 (right petrous)	..	I-Y16419	-1147	-926	222	1	birth
+R11540	R11540.SG	3131	Beniamin	405-380 calBCE (2315±15 BP, UCIAMS-237550)	0	jewish	0	Pass	F	Beniamin_bur. 36	..	n/a (female)	-505	-380	26	101	burial
+R11545	R11545.SG	3136	Beniamin	1398-1261 calBCE (3055±15 BP, UCIAMS-237547)	0	lake_sevan	0	Pass	F	Beniamin_bur. 5/1	..	n/a (female)	-1498	-1261	238	1	birth
+R11550	R11550.SG	3138	Pons Saravi-Marxberg	257-404 calCE (1715±15 BP, UCIAMS-237601)	0	jewish	0	Pass	M	Marxberg Necropolis (Pons Saravi, Sarrebourg)_1088	..	J-S11842	157	404	148	101	burial
+R11554	R11554.SG	3140	Pons Saravi-Marxberg	100-450 CE	0	jewish	0	Pass	F	Marxberg Necropolis (Pons Saravi, Sarrebourg)_1127 S1	..	n/a (female)	0	450	351	101	burial
+R11557	R11557.SG	3142	Pons Saravi-Marxberg	261-413 calCE (1695±15 BP, UCIAMS-235957)	0	jewish	0	Pass	M	Marxberg Necropolis (PonsSaravi, Sarrebourg)_1171	..	I-Y38933	161	413	153	101	burial
+R11559	R11559.SG	3144	Pons Saravi-Marxberg	100-450 CE	0	jewish	0	Pass	F	Marxberg Necropolis (PonsSaravi, Sarrebourg)_1173bS2	..	n/a (female)	0	450	351	101	burial
+R11653	R11653.SG	3149	Beniamin	450 BCE - 550 CE	0	jewish	0	Pass	M	Beniamin_bur. 15/1	..	L-Y261585	-550	550	1001	101	burial
+R11668	R11668.SG	3151	Beniamin	1213-1055 calBCE (2935±15 BP, UCIAMS-237548)	0	lake_sevan	0	Pass	M	Beniamin_bur. 21	..	I-Y16419	-1313	-1055	259	1	birth
+R11675	R11675.SG	3152	Beniamin	1492-1325 calBCE (3145±15 BP, UCIAMS-237549)	0	lake_sevan	1	Pass	M	Beniamin_bur. 7	..	E-FT278388	-1592	-1325	268	1	birth
+R11833	R11833.SG	3159	Sant' Imbenia	248-378 calCE (1740±15 BP, UCIAMS-237794)	0	jewish	0	Pass	F	S.Imbenia_7491/S2	..	n/a (female)	148	378	131	101	burial
+R132	R132.SG	2977	Marcellino & Pietro	215-338 calCE (1790±25 BP, UCIAMS-213630)	0	jewish	0	Pass	M	Marcellino & Pietro; A	R0a2j	G-Z6434	115	338	124	101	burial
+R1545	R1545.SG	2984	Mazzano Romano	1-400 CE	0	jewish	0	Pass	M	Mazzano Romana Tomba Camera Cranio 1	H8c	G-Z2022	-99	400	400	101	burial
+R1548	R1548.SG	2986	Monterotondo	27 BCE - 300 CE	0	jewish	0	Pass	M	Monterotondo Imperial T.10 L. petrous 2.5.18	H2a	R-F1019	-127	300	328	101	burial
+R1550	R1550.SG	2988	Monterotondo	27 BCE - 300 CE	0	jewish	0	Pass	M	Monterotondo Imperial T.5A 2.5.18	T2c1c	J-Z6264	-127	300	328	101	burial
+R2200	R2200.SG	3196	Bytča-Hrabové	50 calBCE - 56 calCE (2020±15 BP, UCIAMS-235902)	0	jewish	0	Pass	F	Nr.1, Obj.6	..	n/a (female)	-150	56	107	101	burial
+R2204	R2204.SG	3199	Zohor	100-200 CE	0	jewish	0	Pass	F	Zohor, Gr. 2, Obj. 230, R. petrous CBD, 19.09.2018	..	n/a (female)	0	200	101	101	burial
+R32	R32.SG	3006	Mausoleo di Augusto	300-700 CE	0	jewish	0	Pass	M	Mausoleo di Augusto; 2010; US 4018	H2a1	I-S12195	200	700	401	101	burial
+R37	R37.SG	16593	Isola Sacra	1-400 CE	0	jewish	0	Pass	F	SCR; 426; Isola Sacra	U6a6a1	n/a (female)	-99	400	400	101	burial
+R3745	R3745.SG	3231	Zadar-Hypo-banka	22-121 calCE (1955±15 BP, UCIAMS-237595)	0	jewish	0	Pass	M	ZADAR; HYPO BANKA; 2006; GR 56; R. temp	..	E-Y99739	-78	121	100	101	burial
+R3746	R3746.SG	3232	Zadar-Poliklinika	127-227 calCE (1865±15 BP, UCIAMS-237596)	0	jewish	0	Pass	F	ZADAR; POLIKNIKA; 2014; GR 38; R temp	..	n/a (female)	27	227	101	101	burial
+R38	R38.SG	3011	Isola Sacra	1-400 CE	0	jewish	0	Pass	F	SCR; 711; Isola Sacra	T2d2	n/a (female)	-99	400	400	101	burial
+R42	R42.SG	3016	Isola Sacra	26-126 calCE (1940±15 BP, UCIAMS-198587)	0	jewish	0	Pass	F	SCR; 67; Isola Sacra	U1a1	n/a (female)	-74	126	101	101	burial
+R436	R436.SG	3018	Palestrina Antina	1-200 CE	0	jewish	0	Pass	F	Palestrina Antina; I - II AD	U5b3a	n/a (female)	-99	200	200	101	burial
+R437	R437.SG	3019	Palestrina Selciata	400-200 BCE	0	jewish	0	Pass	M	Palestina Selciata	H10	R-L2	-500	-200	201	101	burial
+R50	R50.SG	3029	Centocelle	211-320 calCE (1810±15 BP, UCIAMS-198888)	0	jewish	0	Pass	M	Centocelle; ADL 2355; T.24	H5	J-Y134209	111	320	110	101	burial
+R51	R51.SG	3030	Centocelle	1-400 CE	0	jewish	0	Pass	F	Centocelle; ADL; 2616	U3b1	n/a (female)	-99	400	400	101	burial
+R6701	R6701.SG	3240	Sviloš-Kruševlje	236-331 calCE (1780±15 BP, UCIAMS-237801)	0	jewish	0	Pass	M	(Sviloš-Kruševlje, 1980, burial 45)	..	R-S26226	136	331	96	101	burial
+R68	R68.SG	3048	ANAS necropolis	100-300 CE	0	mediterranean	0	Pass	M	t. 34; Anas; Petrosa	U7a4a1a	J-Y304436	0	300	301	1	birth
+R69	R69.SG	3049	ANAS necropolis	100-300 CE	0	jewish	0	Pass	F	t. 44; Anas; Petrosa	X2l	n/a (female)	0	300	201	101	burial
+R81	R81.SG	3060	Viale Rossini	1-200 CE	0	jewish	0	Pass	M	Viale Rossini; US 206	K1b1c	J-FGC21347	-99	200	200	101	burial
+R9673	R9673.SG	3250	Viminacium-Pirivoj	79-213 calCE (1900±20 BP, UCIAMS-237806)	0	jewish	0	Pass	M	(Viminacium-Pirivoj, burial 385)	..	R-Y88926	-21	213	135	101	burial
+RISE396	RISE396.SG	7569	Kapan	1196-932 calBCE (2879±31 BP, OxA-31001)	0	lake_sevan	0	Pass	F	tomb 6 skeleton 1	H6b	n/a (female)	-1296	-932	365	1	birth
+RISE407	RISE407.SG	7571	Norabak	1118-854 calBCE (2827±40 BP, UBA-27938)	0	lake_sevan	0	Pass	F	#5	H8a	n/a (female)	-1218	-854	365	1	birth
+RISE408	RISE408.SG	7572	Norabak	1212-1010 calBCE (2908±32 BP, UBA-27939)	0	lake_sevan	0	Pass	M	#6	I5c	J-L283	-1312	-1010	303	1	birth
+RISE412	RISE412.SG	7573	Noratus	1201-935 calBCE (2885±31 BP, UBA-27940)	0	lake_sevan	0	Pass	F	#10	U4c1a	n/a (female)	-1301	-935	367	1	birth
+RISE423	RISE423.SG	7576	Nerkin-Getashen	1407-1211 calBCE (3038±32 BP, UBA-27944)	0	lake_sevan	0	Pass	M	#21	T2a	E-Y5413	-1507	-1211	297	1	birth
+RKC017	RKC017.AG	16261	Rákóczifalva-Bagi-földek	650-800 CE	0	jewish	0	Pass	F	8_83/132	H3af	n/a (female)	550	800	151	101	burial
+RKC029	RKC029.AG	16273	Rákóczifalva-Bagi-földek	650-900 CE	0	jewish	0	Pass	F	8_151/236	U1a1a	n/a (female)	550	900	251	101	burial
+RKF017	RKF017.AG	16311	Rákóczifalva-Bagi-földek	600-750 CE	0	jewish	0	Pass	F	8A_409/509	n/a (<2x)	n/a (female)	500	750	151	101	burial
+RKF038	RKF038.AG	16331	Rákóczifalva-Bagi-földek	650-800 CE	0	jewish	0	Pass	M	8A_440/550	K1a1a2	J-Z2507	550	800	151	101	burial
+RKF054	RKF054.AG	16346	Rákóczifalva-Bagi-földek	550-750 CE	0	jewish	0	Pass	M	8A_525/627	T1a4	I-Y3979	450	750	201	101	burial
+RKF055	RKF055.AG	16347	Rákóczifalva-Bagi-földek	550-750 CE	0	jewish	0	Pass	F	8A_526/628	K1a19	n/a (female)	450	750	201	101	burial
+RKF062	RKF062.AG	16353	Rákóczifalva-Bagi-földek	580-638 calCE	0	jewish	0	Pass	M	8A_547/650, 713	M8	J-Z27682	480	638	59	101	burial
+RKF074	RKF074.AG	16363	Rákóczifalva-Bagi-földek	600-650 BCE	0	jewish	0	Pass	M	8A_598/726	n/a (<2x)	J-Y332787	NA	NA	NA	NA	hold
+RKF116	RKF116.AG	16402	Rákóczifalva-Bagi-földek	550-700 CE	0	jewish	0	Pass	F	8A_698/827	G2a3a	n/a (female)	450	700	151	101	burial
+RKF117	RKF117.AG	16403	Rákóczifalva-Bagi-földek	550-750 CE	0	jewish	0	Pass	M	8A_699/828	U5b1b1+@16192	J-BY78446	450	750	201	101	burial
+RKF124	RKF124.AG	16410	Rákóczifalva-Bagi-földek	550-700 CE	0	jewish	0	Pass	M	8A_709/838	D4j+16311	J-BY78446	450	700	151	101	burial
+RKF134	RKF134.AG	16419	Rákóczifalva-Bagi-földek	550-750 CE	0	jewish	0	Pass	F	8A_746/876	T2b	n/a (female)	450	750	201	101	burial
+RKF189	RKF189.AG	16472	Rákóczifalva-Bagi-földek	550-750 CE	0	jewish	0	Pass	F	8A_652/778	D4b1a2a1	n/a (female)	450	750	201	101	burial
+RKF222	RKF222.AG	16503	Rákóczifalva-Bagi-földek	650-900 CE	0	jewish	0	Pass	F	8A_463/556	T2c1d1	n/a (female)	550	900	251	101	burial
+RKF226	RKF226.AG	16507	Rákóczifalva-Bagi-földek	600-750 CE	0	jewish	0	Pass	M	8A_558/667	J2a2a	J-BY78446	500	750	151	101	burial
+RKF247	RKF247.AG	16526	Rákóczifalva-Bagi-földek	550-850 CE	0	jewish	0	Pass	M	RKF247	U4a	R-S7402	450	850	301	101	burial
+RKO005	RKO005.AG	16562	Rákóczifalva-Bagi-földek	550-850 CE	0	jewish	0	Pass	M	RKO005	n/a (<2x)	G-Z31459	450	850	301	101	burial
+RKO014	RKO014.AG	16568	Rákóczifalva-Bagi-földek	550-850 CE	0	jewish	0	Pass	F	RKO014	J1	n/a (female)	450	850	301	101	burial
+RKO018	RKO018.AG	16571	Rákóczifalva-Bagi-földek	550-850 CE	0	jewish	0	Pass	M	RKO018	n/a (<2x)	R-Y52	450	850	301	101	burial
+SAN001	SAN001.AG	4617	Sant-Uul	10-120 calCE (1964±15 BP, GrM-12931)	0	xiongnu_mongolia	0	Pass	F	AT-575	F1b1e	n/a (female)	-90	120	211	1	birth
+SBL001	SBL001.AG	4799	Sapibulak	600-200 BCE	0	iron_age_kazakhstan,jewish	0	Pass	F	SBL001.A	X2b4a	n/a (female)	-700	-200	501	1	birth
+SFI-15	SFI-15.SG	4354	Beirut	170 calBCE - 17 calCE (2067±33 BP, UBA-40967)	0	jewish	0	Pass	M	SFI-477, T32	..	G-M3422	-270	17	188	101	burial
+SFI-50	SFI-50.SG	4367	Beirut	550-300 BCE	0	jewish	0	Pass	F	SFI-1075, T38 cxt 5534	..	n/a (female)	-650	-300	251	101	burial
+SGZ001	SGZ001.AG	4800	Segizsay	375-201 calBCE (2220±19 BP)	0	iron_age_kazakhstan,jewish	0	Pass	F	SGZ001.A	K1b1a	n/a (female)	-475	-201	275	1	birth
+SGZ002	SGZ002.AG	4801	Segizsay	500-300 BCE	0	iron_age_kazakhstan,jewish	0	Pass	F	SGZ002.A	A	n/a (female)	-600	-300	301	1	birth
+SHD001	SHD001.AG	4802	Shadrinsk	500-200 BCE	0	jewish	0	Pass	M	SHD001.A	H1	Q-Y125584	-600	-200	301	101	burial
+SKT001	SKT001.AG	4626	Salkhityn-Am	200-1 BCE	0	xiongnu_mongolia	0	Pass	F	CA-4-1	U5a1i	n/a (female)	-300	-1	300	1	birth
+SKT002	SKT002.AG	4627	Salkhityn-Am	340-57 calBCE (2130±15 BP, GrM-13034)	0	xiongnu_mongolia	0	Pass	M	CA-19	G2a1e	R-Y32792	-440	-57	384	1	birth
+SKT003	SKT003.AG	4628	Salkhityn-Am	200-1 BCE	0	xiongnu_mongolia	0	Pass	F	CA-13-1	I1a	n/a (female)	-300	-1	300	1	birth
+SKT004	SKT004.AG	4629	Salkhityn-Am	200-1 BCE	0	xiongnu_mongolia	0	Pass	F	CA-24	U2e1a1	n/a (female)	-300	-1	300	1	birth
+SKT005	SKT005.AG	4630	Salkhityn-Am	200-1 BCE	0	xiongnu_mongolia	0	Pass	M	CA-8	F1b1f	R-PH155	-300	-1	300	1	birth
+SKT006	SKT006.AG	4631	Salkhityn-Am	162-47 calBCE (2088±16 BP, GrM-13035)	0	xiongnu_mongolia	0	Pass	M	CA-17	G2a1e	R-PH155	-262	-47	216	1	birth
+SKT007	SKT007.AG	4632	Salkhityn-Am	200-1 BCE	0	xiongnu_mongolia	0	Pass	M	CA-3-1	C4	Q-BZ181	-300	-1	300	1	birth
+SKT008	SKT008.AG	4633	Salkhityn-Am	200-1 BCE	0	xiongnu_mongolia	0	Pass	M	CA-28	H	Q-Y145452	-300	-1	300	1	birth
+SKT009	SKT009.AG	4634	Salkhityn-Am	200-1 BCE	0	xiongnu_mongolia	0	Pass	M	CA-9-1	I1a	R-YP1455	-300	-1	300	1	birth
+SKT010	SKT010.AG	4635	Salkhityn-Am	356-57 calBCE (2160±30 BP)	0	xiongnu_mongolia	0	Pass	F	CA-7	I1a	n/a (female)	-456	-57	400	1	birth
+SMV001	SMV001.AG	4804	Shmakovo	401-231 calBCE (2288±22 BP)	0	jewish	0	Pass	M	SMV001.A	U4b1b1	N-CTS1678	-501	-231	171	101	burial
+SMV002	SMV002.AG	4805	Shmakovo	400-200 BCE	0	jewish	0	Pass	M	SMV002.A	T2d1b2	R-Y52	-500	-200	201	101	burial
+SOL001	SOL001.AG	4637	Solbi-Uul	200 BCE - 100 CE	0	xiongnu_mongolia	0	Pass	F	AT-274	I4a	n/a (female)	-300	100	401	1	birth
+SON001	SON001.AG	4638	Songino-Khairkhan	200 BCE - 100 CE	0	xiongnu_mongolia	0	Pass	M	AT-150	D4	N-Y3037	-300	100	401	1	birth
+SRK001	SRK001.AG	4806	Serekty-2	800-500 BCE	0	iron_age_kazakhstan	0	Pass	F	SRK001.A	D4e	n/a (female)	-900	-500	401	1	birth
+SSD-35	SSD-35.SG	5965	Sükösd-Ságod	652-773 calCE (1333±16 BP, DeA-26577)	0	jewish	0	Pass	F	SSDper35(6604;35)	K1b1a1+199	n/a (female)	552	773	122	101	burial
+ST3037	ST3037.SG	18322	Sint-Truiden Groenmarkt	700-1000 CE	0	jewish	0	Pass	U	SK3037	..	n/a (sex unknown)	600	1000	301	101	burial
+SZ15	SZ15.SG	72	Szólád	400-650 CE	0	jewish	0	Pass	M	SZ15	H1c1	R-YP986	300	650	251	101	burial
+SZ2	SZ2.SG	74	Szólád	400-650 CE	0	jewish	0	Pass	M	SZ2	T1a1	R-Z8	300	650	251	101	burial
+SZ23	SZ23.AG	53	Szólád	400-650 CE	0	jewish	0	Pass	M	SZ23	H13a1a2	R-S10271	300	650	251	101	burial
+SZ43	SZ43.SG	77	Szólád	438-605 calCE (1521±25 BP)	0	jewish	0	Pass	M	SZ43	H1e	I-Y3672	338	605	168	101	burial
+SZF-181	SZF-181.SG	5977	Szeged-Fehértó-A	651-773 calCE (1338±16 BP, DeA-26579)	0	jewish	0	Pass	F	SZFper181(1782;181)	X2d	n/a (female)	551	773	123	101	burial
+SZF-371	SZF-371.SG	5978	Szeged-Fehértó-A	650-700 CE	0	jewish	0	Pass	F	SZFper371(2435;371)	Y1a1	n/a (female)	550	700	51	101	burial
+SZK-180	SZK-180.SG	5982	Szeged-Kundomb	650-700 CE	0	jewish	0	Pass	U	SZKper180(832;180)	H	R-PH2558	550	700	51	101	burial
+SZKT-311	SZKT-311.SG	5986	Székkutas-Kápolnadűlő	650-700 CE	0	jewish	0	Pass	U	SZKTper311(11573;311)	K1c1e	E-Y145455	550	700	51	101	burial
+SZRV-147	SZRV-147.SG	6005	Szarvas-Grexatéglagyár	650-700 CE	0	jewish	0	Pass	U	SZRVper147(11252;147)	K1a4j	R-FGC56440	550	700	51	101	burial
+SZRV-67	SZRV-67.SG	6012	Szarvas-Grexatéglagyár	700-800 CE	0	jewish	0	Pass	F	SZRVper67(11170;67)	N1a1a1	n/a (female)	600	800	101	101	burial
+TAK001	TAK001.AG	4640	Takhiltyn-Khotgor-1	200 BCE - 100 CE	0	xiongnu_mongolia	0	Pass	F	AT-401A	G2a1	n/a (female)	-300	100	401	1	birth
+TAL003	TAL003.AG	4807	Taldy-2	700-500 BCE	0	iron_age_kazakhstan	1	Pass	M	TAL003.A	U5a1f1	R-YP1455	-800	-500	301	1	birth
+TAL005	TAL005.AG	4809	Taldy-2	789-549 calBCE (2529±23 BP)	0	iron_age_kazakhstan	0	Pass	M	TAL005.A	H6a1b	C-Y10418	-889	-549	341	1	birth
+TAQ002	TAQ002.AG	4043	Tarquinia	99 calBCE - 72 calCE (2023±28 BP, MAMS-40624)	0	jewish	0	Pass	M	115, TAQ002	H	R-L2	-199	72	172	101	burial
+TAQ004	TAQ004.AG	4045	Tarquinia	400-1 BCE	0	jewish	0	Pass	M	82, TAQ004	H	R-L151	-500	-1	400	101	burial
+TAQ018	TAQ018.AG	4058	Tarquinia	400-1 BCE	0	jewish	0	Pass	M	192	W6a	R-L2	-500	-1	400	101	burial
+TAV001	TAV001.AG	4641	Tavan-Tolgoi	200 BCE - 1500 CE	0	xiongnu_mongolia	0	Pass	M	AT-625 (688)	M9a	R-YP955	-300	1500	1801	1	birth
+TAV005	TAV005.AG	4642	Tavan-Tolgoi	200 BCE - 1500 CE	0	xiongnu_mongolia	0	Pass	M	AT-670(695)	D4j+16311	R-Y20747	-300	1500	1801	1	birth
+TAV006	TAV006.AG	4643	Tavan-Tolgoi	200 BCE - 1500 CE	0	xiongnu_mongolia	0	Pass	F	AT-623	HV2a2	n/a (female)	-300	1500	1801	1	birth
+TEV002	TEV002.AG	4645	Tevsh Mountain	200 BCE - 200 CE	0	xiongnu_mongolia	0	Pass	F	AT-33	C5b	n/a (female)	-300	200	501	1	birth
+TEV003	TEV003.AG	4646	Tevsh Mountain	200 BCE - 200 CE	0	xiongnu_mongolia	0	Pass	M	AT-145	N9a1	C-Y10417	-300	200	501	1	birth
+TGB023	TGB023.AG	19672	Tiszagyenda-Búszerző	400-600 CE	0	jewish	0	Pass	U	TGB023 (O317/S367)	..	n/a (sex unknown)	300	600	201	101	burial
+TGH015	TGH015.AG	19675	Tiszagyenda-Lakhatom	400-600 CE	0	jewish	0	Pass	U	TGH015 (O1366/S1589)	..	n/a (sex unknown)	300	600	201	101	burial
+TGH016	TGH016.AG	19676	Tiszagyenda-Lakhatom	400-600 CE	0	jewish	0	Pass	U	TGH016 (O1367/S1590)	..	n/a (sex unknown)	300	600	201	101	burial
+TGH058	TGH058.AG	19679	Tiszagyenda-Lakhatom	400-600 CE	0	jewish	0	Pass	U	TGH058 ( O1222/S1397)	..	n/a (sex unknown)	300	600	201	101	burial
+TGH068	TGH068.AG	19680	Tiszagyenda-Lakhatom	400-600 CE	0	jewish	0	Pass	U	TGH068 ( O2520/S3585)	..	n/a (sex unknown)	300	600	201	101	burial
+TMH-509	TMH-509.SG	6019	Tiszafüred-Majoros-halom	700-900 CE	0	jewish	0	Pass	U	TMHper509(6158;509)	A8a1	I-FT18362	600	900	201	101	burial
+TMI001	TMI001.AG	4647	Burkhan-Tolgoi	40 calBCE - 109 calCE (1985±15 BP, GrM-12946)	0	xiongnu_mongolia	0	Pass	F	AT-751	J2b1a2a	n/a (female)	-140	109	250	1	birth
+TUH001	TUH001.AG	4656	Burkhan-Tolgoi	150 BCE - 450 CE	0	xiongnu_mongolia	0	Pass	M	AT-543	B5a2a1a	C-M48	-250	450	701	1	birth
+TUH002	TUH002.AG	4657	Burkhan-Tolgoi	150 BCE - 450 CE	0	xiongnu_mongolia	0	Pass	M	AT-542	B5a2a1a	J-Y164552	-250	450	701	1	birth
+TUK001	TUK001.AG	4658	Burkhan-Tolgoi	250-406 calCE (1728±23 BP, MAMS-41121)	0	xiongnu_mongolia	0	Pass	F	AT-729; AT-728	H2a2b	n/a (female)	150	406	257	1	birth
+TUK002	TUK002.AG	4659	Burkhan-Tolgoi	150 BCE - 450 CE	0	xiongnu_mongolia	0	Pass	M	AT-757	B5b2a2	O-Y16154	-250	450	701	1	birth
+TUK003	TUK003.AG	4660	Burkhan-Tolgoi	150 BCE - 450 CE	0	xiongnu_mongolia	0	Pass	F	AT-684	J1d5	n/a (female)	-250	450	701	1	birth
+UGU002	UGU002.AG	4665	Uguumur-Uul	41 calBCE - 106 calCE (1990±16 BP, GrM-12989)	0	xiongnu_mongolia	0	MERGE_PASS	M	AT-549	B4a2b1	R-YP1505	-141	106	248	1	birth
+UGU003	UGU003.AG	4666	Uguumur-Uul	50 BCE - 850 CE	0	xiongnu_mongolia	0	Pass	F	AT-570	U3a	n/a (female)	-150	850	1001	1	birth
+UGU005	UGU005.AG	4668	Uguumur-Uul	17-121 calCE (1960±15 BP, GrM-12936)	0	xiongnu_mongolia	0	Pass	M	AT-747	U4a1	R-Z93	-83	121	205	1	birth
+UGU006	UGU006.AG	4669	Uguumur-Uul	50 BCE - 850 CE	0	xiongnu_mongolia	0	Pass	M	AT-692	Z1a	J-Z2331	-150	850	1001	1	birth
+UGU010	UGU010.AG	4670	Uguumur-Uul	43 calBCE - 66 calCE (1998±15 BP, GrM-12933)	0	xiongnu_mongolia	0	Pass	M	AT-690	..	R-Y206416	-143	66	210	1	birth
+UGU011	UGU011.AG	4671	Uguumur-Uul	50 BCE - 850 CE	0	xiongnu_mongolia	0	Pass	F	AT-748	HV6	n/a (female)	-150	850	1001	1	birth
+UKR045	UKR045.SG	19468	Lehedzyne	300-400 CE	0	jewish	0	Pass	F	burial № 16 (Lehedzyne, Cherkasy)	U4c1	n/a (female)	200	400	101	101	burial
+UKR051	UKR051.SG	19471	Maslyny	150-1 BCE	0	jewish	0	Pass	U	kurgan № 1, skull №1 (Maslyny, Crimea )	U7a3a*	n/a (sex unknown)	-250	-1	150	101	burial
+UKR090-I	UKR090-I.SG	19487	Bilsk hillfort	400-300 BCE	0	jewish	0	Pass	U	Skorobir, kurgan 20 (Bilsk hillfort, Poltava)	H11a1	E2a1	-500	-300	101	101	burial
+UKR132	UKR132.SG	19509	Pisochyn	500-300 BCE	0	jewish	0	Pass	U	kurgan 18 (Pisochyn, Kharkiv)	X2f	R1b11	-600	-300	201	101	burial
+UKR152	UKR152.SG	19522	Oleksandrivskyi necropolis	392-206 calBCE (2253±29, UBA-48170)	0	jewish	0	Pass	U	burial 5 (Oleksandrivskyi necropolis, Mykolaiv)	HV1b	E2a1	-492	-206	187	101	burial
+UKR174-I	UKR174-I.SG	19534	Petrykiv	359-104 calBCE (2169±29, UBA-48173)	0	jewish	0	Pass	U	burial 79 (Petrykiv, Ternopil)	HV2	n/a (sex unknown)	-459	-104	256	101	burial
+ULN004	ULN004.AG	4677	Ulaanzuukh	96 calBCE - 109 calCE (2016±30 BP, OxA-36458)	0	xiongnu_mongolia	0	Pass	F	AT-885	C5a1	n/a (female)	-196	109	306	1	birth
+ULN006	ULN006.AG	4679	Ulaanzuukh	1650 BCE - 1350 CE	0	xiongnu_mongolia	0	Pass	F	AT-962	C4	n/a (female)	-1750	1350	3101	1	birth
+ULN007	ULN007.AG	4680	Ulaanzuukh	1650 BCE - 1350 CE	0	xiongnu_mongolia	0	Pass	M	AT-883	D4b1a2	Q-Y647	-1750	1350	3101	1	birth
+ULN010	ULN010.AG	4681	Ulaanzuukh	1650 BCE - 1350 CE	0	xiongnu_mongolia	0	Pass	F	AT-964	D5a2a	n/a (female)	-1750	1350	3101	1	birth
+UN129	UN129.TW	10920	Urville-Nacqueville	150-50 BCE	0	jewish	0	Pass	M	UN129	K1a1b1c	R-L151	-250	-50	101	101	burial
+UVG001	UVG001.AG	4686	Ovgont	200 BCE - 100 CE	0	xiongnu_mongolia	0	Pass	F	AT-338	G2a2	n/a (female)	-300	100	401	1	birth
+VEN013	VEN013.AG	4073	Venosa	600-800 CE	0	jewish	0	Pass	M	3.5	H14a	J-Y86930	500	800	201	101	burial
+VEN015	VEN015.AG	4075	Venosa	600-800 CE	0	jewish,mediterranean	0	Pass	F	3.8	H1	n/a (female)	500	800	301	1	birth
+VK291	VK291.SG	5497	Bodkergarden	800-900 CE	0	jewish	0	Pass	M	Denmark_Bodkergarden Grav D, sk 1	U5a1a2b	I-Y20861	700	900	101	101	burial
+VK482	VK482.SG	5668	Salme	700-800 CE	0	jewish	0	Pass	M	Estonia_Salme_II-P; Estonia_Salme_II_SM10602:XVI	H1a	I-Y18311	600	800	101	101	burial
+VK486	VK486.SG	5672	Salme	700-800 CE	0	jewish	0	Pass	M	Estonia_Salme_II-G; Estonia_Salme_II_SM10602:VII	U4a2a	R-YP235	600	800	101	101	burial
+VK492	VK492.SG	5679	Salme	700-800 CE	0	jewish	0	Pass	M	Estonia_Salme_II-B; Estonia_Salme_II_SM10602:II	H1b5	I-L121	600	800	101	101	burial
+VK523	VK523.SG	5707	Melem	1-1000 CE	0	jewish	0	Pass	F	Norway_Sor-Trondelag 3699	I1a1	n/a (female)	-99	1000	1000	101	burial
+VK529	VK529.SG	5713	Leines	700-900 CE	0	jewish	0	Pass	M	Norway_Nordland 642	H7	I-L813	600	900	201	101	burial
+VK532	VK532.SG	5716	Kragehave Odetofter	1-200 CE	0	jewish	0	Pass	M	Kragehave Odetofter XL718; IronAge_DA276	U2e2a1a	I-FT273387	-99	200	200	101	burial
+WAR001	WAR001.AG	4812	"Kurgan ""37-warriors"""	755-412 calBCE (2451±32 BP)	0	iron_age_kazakhstan	0	Pass	M	WAR001.A	H2b	Q-Y125584	-855	-412	444	1	birth
+WBK05	WBK05.SG	19541	Winterbourne Kingston	26-205 calCE (1927±26 BP, UBA-45875)	0	jewish	0	Pass	M	Area A; SK 5; Cut#5019; Fill#5028	U5b1+16189+@16192+93G+15607G+15928T+16362C	R-Z2534	-74	205	180	101	burial
+WBK105	WBK105.SG	19549	Winterbourne Kingston	167 calBCE - 8 calCE (2069±28 BP, CIRAM-7947)	0	jewish	0	Pass	M	SK105; Trench K; 764; 124	U5b1+16189+@16192+93G+15607G+15928T+16362C	R-L151	-267	8	176	101	burial
+WBK19	WBK19.SG	19568	Winterbourne Kingston	45 calBCE - 120 calCE (1984±32 BP, UBA-45889)	0	jewish	0	Pass	F	Area F; SK 19; Cut#O66; Fill#O65	U5b1+16189+@16192+93G+15607G+15928T+16362C	n/a (female)	-145	120	166	101	burial
+WBK20	WBK20.SG	19569	Winterbourne Kingston	26-207 calCE (1924±27 BP, UBA-45890)	0	jewish	0	Pass	M	Area H; SK 20; Cut#1069; Fill#1070	J2a1a1d	R-S1051	-74	207	182	101	burial
+WBK40	WBK40.SG	19587	Winterbourne Kingston	200 BCE - 50 CE	0	jewish	0	Pass	F	SK 40; Cut#803; Fill#802	U5b1+16189+@16192+93G+15607G+15928T+16362C	n/a (female)	-300	50	251	101	burial
+WBK43	WBK43.SG	19590	Winterbourne Kingston	160 calBCE - 20 calCE (2057±29 BP, CIRAM-7952)	0	jewish	0	Pass	M	SK 43; Cut#1266; Fill#1265	H2a1	R-FGC59649	-260	20	181	101	burial
+WC1	WC1.SG	7646	Wezmeh-Cave	7461-7076 calBCE (8240±56 BP, UBA-25840)	0	middle_east	0	Pass	M	n-10	J1d6	G-FGC3095	-7561	-7076	486	1	birth
+YUR001	YUR001.AG	4687	Yuroo-2	52 calBCE - 62 calCE (2020±21 BP, MAMS-41140)	0	xiongnu_mongolia	0	Pass	M	AT-649	D5a2a1	N-Y125475	-152	62	215	1	birth
+Ze6b	Ze6b.SG	7763	Zevakinskiy-stone-fence	900-600 BCE	0	iron_age_kazakhstan	0	Pass	F	Ze6b	C4 (C4a1/C4b8/C4+152+16093)	n/a (female)	-1000	-600	401	1	birth
+fra016_France	fra016_France.SG	18636	Chémeré	600-700 CE	0	jewish	0	Pass	M	no information (fra016)	..	R-DF23	500	700	101	101	burial
+gun011	gun011.SG	4309	Tenerife	704-887 calCE (1216±27 BP)	0	jewish	0	Pass	M	gun011	T2c1d2	E-PF2548	604	887	184	101	burial
+hvr009	hvr009.SG	12036	Horvnes	60-215 calCE	0	jewish	0	Pass	F	no information (hvr009)	H3b_G16129A	n/a (female)	-40	215	156	101	burial
+lau001	lau001.SG	12004	Gannor	500-1050 CE	0	jewish	0	Pass	F	no information (lau001)	U5a1b1h	n/a (female)	400	1050	551	101	burial
+ldo054	ldo054.SG	19706	Las Gobas	500-1000 CE	0	jewish	0	Pass	F	..	..	n/a (female)	400	1000	501	101	burial
+ldo060	ldo060.SG	19711	Las Gobas	500-1000 CE	0	jewish	0	Pass	M	..	..	R-FGC55782	400	1000	501	101	burial
+ldo254	ldo254.SG	19719	Las Gobas	500-1000 CE	0	jewish	0	Pass	F	..	..	n/a (female)	400	1000	501	101	burial
+sha003	sha003.SG	4876	Shah Tepe	3200-3100 BCE	0	middle_east	0	Pass	F	S2, BIII	H14	n/a (female)	-3300	-3100	201	1	birth
+sha006	sha006.SG	4878	Shah Tepe	3200-3100 BCE	0	middle_east	0	Pass	F	S9, EII	J1b1b1	n/a (female)	-3300	-3100	201	1	birth
+sha007	sha007.SG	4879	Shah Tepe	3369-3102 calBCE (4544±33 BP, Ua-70799)	0	middle_east	0	Pass	F	S3, EIII	HV13b	n/a (female)	-3469	-3102	368	1	birth
+sha008	sha008.SG	4880	Shah Tepe	3200-3100 BCE	0	middle_east	0	Pass	F	S5, FII	K1a12a	n/a (female)	-3300	-3100	201	1	birth
+sha009	sha009.SG	4881	Shah Tepe	3346-3031 calBCE (4484±33 BP, Ua-70800)	0	middle_east	0	Pass	F	S3, FIII	U5a2+16294	n/a (female)	-3446	-3031	416	1	birth
+sha010	sha010.SG	4882	Shah Tepe	3200-3100 BCE	0	middle_east	0	Pass	F	S4, FIII	HV2	n/a (female)	-3300	-3100	201	1	birth
+snb018	snb018.SG	11995	Sandby Borg	450-500 CE	0	jewish	0	Pass	F	no information (snb018)	J1c7a	n/a (female)	350	500	51	101	burial

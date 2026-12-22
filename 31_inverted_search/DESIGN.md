@@ -166,3 +166,27 @@ mean gains under chromosome restriction. Require independent empirical
 validation before reporting historical dates. If the evidence supports
 only an inventory or exploratory diagnostic, say so. All conclusions
 are conditional on the sample composition, clocks and reference model.
+
+## Regional sensitivity after the first count pass
+
+The pooled 0.85 rule grouped all 120 Pacific people into one connected
+component. The 0.65 chromosome rule also held several recorded Pacific
+parents and children. These ratios are sensitive to the background
+population. Treat those calls as exclusions rather than new identities.
+Before examining any local scores, retain the pooled analysis and add
+a parallel regional analysis using the same nominations and holds.
+For each panel, calculate its median mismatch rate among nonheld pairs
+with at least 50,000 calls. Use the geometric mean of the two people's
+panel medians for the 0.85 comparison, averaging memberships for people
+in multiple panels. Keep all recorded family and prior adaptive links.
+Use the same off-chromosome peer selection in each analysis. Neither
+can release a held pair. Report both; require any recommendation of
+routine integration to survive this choice.
+
+For clarity the date comparison uses each independently searchable
+group of two to four distinct family blocks. A group of three or four
+also requires a common-copy check. Record the distinction between those
+groups and pairs throughout, including how many shortlists actually
+offer three or more potential branches. Count prior-only nominations
+separately. Check false coincidences with a matched disruption experiment
+before interpreting any regions as evidence of ancient persistence.
