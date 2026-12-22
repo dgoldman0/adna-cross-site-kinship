@@ -53,6 +53,7 @@ from followup import load_snp_classes, pairwise_degree_scores, substitution_audi
 
 DISCOVERY_PIN = "9d142de045a9fb4df8bef35cddfc1eeae3bd425b"
 SEX_MAP = {"U": "?", "F": "F", "M": "M"}
+SHARED_JEWISH_MT_UNKNOWN = {"SBL001", "SGZ001", "SGZ002"}
 
 
 def log(*args):
@@ -615,6 +616,8 @@ def export_panel(sub_name, panel_title, protocol, focal_dict, main_leads, main_w
             review.append("archive warning")
         if m in held_people:
             review.append("identity hold on pairwise check")
+        if sub_name == "iron_age_kazakhstan" and m in SHARED_JEWISH_MT_UNKNOWN:
+            review.append("mt_unknown")
         rows.append(dict(
             kind="person",
             id=p["genetic_id"],
