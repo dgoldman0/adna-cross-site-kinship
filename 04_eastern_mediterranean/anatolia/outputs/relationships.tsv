@@ -1,0 +1,15 @@
+a	b	group_a	group_b	archive_relation
+I10769	I10770	ref_levant_ba	ref_levant_ba	1.0d brothers
+I20264	I20265	focal	focal	1.0d
+I2189	I2200	ref_levant_ba	ref_levant_ba	1.0d
+I22256	I22258	ref_levant_ba	ref_levant_ba	3.0d
+I22258	I22260	ref_levant_ba	ref_levant_ba	2.0d
+I3703	I6464	ref_levant_ba	ref_levant_ba	2.5d
+I3707	I3985	ref_levant_ba	ref_levant_ba	2.5d
+I3707	I6461	ref_levant_ba	ref_levant_ba	1.0d siblings
+I8366	I8367	focal	focal	1.0d brothers
+I8366	I8368	focal	focal	2.5d
+I8367	I8368	focal	focal	2.5d
+QED-2	QED-7	med_anchor	med_anchor	2.5d
+R12229	R12233	focal	focal	2.5d
+R12245	R12246	focal	focal	2.5d

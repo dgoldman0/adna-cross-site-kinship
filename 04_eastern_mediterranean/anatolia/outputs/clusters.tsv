@@ -1,0 +1,8 @@
+cluster_id	source	size	sites	cross_site	members
+AN_C01	augmented_with_distant	2	Samantaş	0	I20259,I20320
+AN_C02	ordinary	2	Samantaş	0	I20264,I20265
+AN_C03	ordinary	3	İznik-Basilica	0	I8366,I8367,I8368
+AN_C04	augmented_with_distant	3	Qornet ed-Deir	0	QED-2,QED-4,QED-7
+AN_C05	augmented_with_distant	2	Ej-Jaouze Tombs	0	R12229,R12233
+AN_C06	ordinary	2	Ej-Jaouze Tombs	0	R12245,R12246
+AN_C07	ordinary	2	TellQarassa	0	syr005,syr013

@@ -1,0 +1,5 @@
+cluster_id	members	sites	markers	sites_n	refs	peak_ll	top_templates	n_within_2ll	centres_within_2ll	within_2ll_models	gain_over_single_pair
+AN_C03	I8366,I8367,I8368	İznik-Basilica	all	39497	100	1080.1587	siblingsAB	1	none	siblingsAB	0.0
+AN_C03	I8366,I8367,I8368	İznik-Basilica	tv	23696	100	639.9381	siblingsAB	1	none	siblingsAB	0.0
+AN_C04	QED-2,QED-4,QED-7	Qornet ed-Deir	all	43129	100	357.1705	QED-2:separate_3_2	4	QED-2	QED-2:separate_3_2,QED-2:branches_3_2,QED-2:descent_3_2,QED-2:reverse_3_2	6.2995
+AN_C04	QED-2,QED-4,QED-7	Qornet ed-Deir	tv	29872	100	244.3373	QED-2:separate_3_2	4	QED-2	QED-2:separate_3_2,QED-2:branches_3_2,QED-2:descent_3_2,QED-2:reverse_3_2	2.3585

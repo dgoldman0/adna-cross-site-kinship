@@ -1,0 +1,22 @@
+a	b	site_a	site_b	mode	refs	markers	segments	total8	total12	n12	longest
+I8366	I8367	İznik-Basilica	İznik-Basilica	all	100	62917	33	2507.5	2507.5	33	156.0
+I8366	I8367	İznik-Basilica	İznik-Basilica	ts	100	58617	35	2454.0	2454.0	35	163.0
+I8366	I8367	İznik-Basilica	İznik-Basilica	tv	100	28598	29	1345.5	1345.5	29	83.5
+I20264	I20265	Samantaş	Samantaş	all	100	70597	38	1878.5	1878.5	38	139.5
+I20264	I20265	Samantaş	Samantaş	ts	100	66307	38	1968.0	1956.5	37	132.5
+I20264	I20265	Samantaş	Samantaş	tv	100	35494	24	1155.5	1155.5	24	108.0
+QED-2	QED-7	Qornet ed-Deir	Qornet ed-Deir	all	100	71337	23	1539.0	1539.0	23	125.5
+QED-2	QED-7	Qornet ed-Deir	Qornet ed-Deir	ts	100	66209	22	1481.5	1481.5	22	119.5
+QED-2	QED-7	Qornet ed-Deir	Qornet ed-Deir	tv	100	39879	18	1098.5	1098.5	18	123.5
+syr005	syr013	TellQarassa	TellQarassa	all	100	42053	5	237.0	237.0	5	76.5
+syr005	syr013	TellQarassa	TellQarassa	ts	100	36617	6	214.0	214.0	6	65.0
+syr005	syr013	TellQarassa	TellQarassa	tv	100	17702	0	0.0	0.0	0	0.0
+I8366	I8368	İznik-Basilica	İznik-Basilica	all	100	48537	10	387.0	387.0	10	69.0
+I8366	I8368	İznik-Basilica	İznik-Basilica	ts	100	44371	7	298.0	298.0	7	65.5
+I8366	I8368	İznik-Basilica	İznik-Basilica	tv	100	17919	0	0.0	0.0	0	0.0
+R12245	R12246	Ej-Jaouze Tombs	Ej-Jaouze Tombs	all	100	36868	4	257.0	257.0	4	103.0
+R12245	R12246	Ej-Jaouze Tombs	Ej-Jaouze Tombs	ts	100	32564	3	198.5	198.5	3	97.5
+R12245	R12246	Ej-Jaouze Tombs	Ej-Jaouze Tombs	tv	100	12462	0	0.0	0.0	0	0.0
+I8367	I8368	İznik-Basilica	İznik-Basilica	all	100	37468	6	225.5	225.5	6	62.5
+I8367	I8368	İznik-Basilica	İznik-Basilica	ts	100	33617	5	218.0	218.0	5	72.5
+I8367	I8368	İznik-Basilica	İznik-Basilica	tv	100	11573	0	0.0	0.0	0	0.0

@@ -1,0 +1,52 @@
+genetic_id	master_id	group	site	date	markers	assessment	reason
+I16583.AG	I16583	focal	Apollonia (Bursa, Nilüfer)	100 BCE - 200 CE	10329	Pass	coverage
+I16584.AG	I16584	focal	Apollonia (Bursa, Nilüfer)	100 BCE - 200 CE	39426	Pass	coverage
+I16585.AG	I16585	focal	Apollonia (Bursa, Nilüfer)	100 BCE - 200 CE	6075	Pass	coverage
+I3309.AG	I3309	focal	Halikarnassos (Muğla, Bodrum, Yokuşbaşı)	350-1 BCE	31643	Pass	coverage
+I4529.AG	I4529	focal	Cedit (Samsun, İlkadım)	203-319 calCE (1820±15 BP, PSUAMS-3109)	777051	Pass	alternate_assay
+I4529.DG	I4529	focal	Cedit (Samsun, İlkadım)	203-319 calCE (1820±15 BP, PSUAMS-3109)	1140174	Pass	alternate_assay
+I4532.AG	I4532	focal	Dara (Mardin, Artuklu)	672-820 calCE (1265±20 BP, PSUAMS-3061)	847835	Pass	alternate_assay
+I4532.DG	I4532	focal	Dara (Mardin, Artuklu)	672-820 calCE (1265±20 BP, PSUAMS-3061)	1140289	Pass	alternate_assay
+I4533.AG	I4533	focal	Dara (Mardin, Artuklu)	774-884 calCE (1200±15 BP, PSUAMS-4142)	792488	Pass	alternate_assay
+I5228.AG	I5228	focal	Zafer (Samsun, Tekkeköy)	340-53 calBCE (2125±20 BP, PSUAMS-4146)	35431	Pass	coverage
+I5249.AG	I5249	focal	Büyüklü (Samsun, Tekkeköy)	193-50 calBCE (2110±20 BP, PSUAMS-4147)	39877	CRITICAL	assessment
+I8366.AG	I8366	focal	İznik-Basilica (Marmara, Bursa, İznik)	500-700 CE	828254	Pass	alternate_assay
+I8366.TW	I8366	focal	İznik-Basilica (Marmara, Bursa, İznik)	500-700 CE	1105174	Pass	alternate_assay
+I8369.AG	I8369	focal	İznik-Basilica (Marmara, Bursa, İznik)	500-700 CE	918727	Pass	alternate_assay
+I8369.TW	I8369	focal	İznik-Basilica (Marmara, Bursa, İznik)	500-700 CE	1114102	Pass	alternate_assay
+JK2888.AG	JK2888	focal	Abusir-el Meleq (Middle Egypt, Beni Suef Governorate)	151 calBCE - 23 calCE (2050±24 BP, MAMS-23575)	207380	CRITICAL	assessment
+R3476.SG	R3476	focal	Chhim (Mount Lebanon, Chouf, Iqlim el-Kharrub)	436-568 calCE (1555±11 BP) [R_Combine: (1560±15 BP, UCIAMS-235944), (1550±15 BP, UCIAMS-235945)]	935452	PROVISIONAL_CRITICAL	assessment
+R9818.SG	R9818	focal	Chhim (Mount Lebanon, Chouf, Iqlim el-Kharrub)	592-645 calCE (1453±11 BP) [R_Combine: (1440±15 BP, UCIAMS-235943), (1465±15 BP, UCIAMS-235942)]	979705	PROVISIONAL_CRITICAL	assessment
+SFI-11.SG	SFI-11	focal	Beirut	151 calBCE - 62 calCE (2040±30 BP, UBA-41183)	125470	CRITICAL	assessment
+ASH066.AG	ASH066	ref_levant_ba	Ashkelon (Southern District, Ashkelon)	1376-1127 calBCE (2998±23 BP, MAMS-33789)	160422	CRITICAL	assessment
+BES1249.SG	BES1249	ref_gaul	La Monédière (Occitanie Region, Hérault Department, Béziers Arrondissement, Bessan)	150-50 BCE	84177	Questionable	assessment
+ERS1790732.SG	ERS1790732	ref_levant_ba	College Site (Sidon)	1800-1600 BCE	809876	Questionable	assessment
+ERS1790733.SG	ERS1790733	ref_levant_ba	College Site (Sidon)	1950-1692 calBCE (3505±45 BP, VERA-3890)	748353	Questionable	assessment
+ERS1790733_d.SG	ERS1790733	ref_levant_ba	College Site (Sidon)	1950-1692 calBCE (3505±45 BP, VERA-3890)	338293	Pass	damage_restricted
+GLN29-A.SG	GLN29-A	ref_gaul	Gurgy Les Noisats (Bourgogne-Franche-Comté Region, Yonne Department, Auxerre Arrondissement)	300-100 BCE	101550	Questionable	assessment
+I10269.AG	I10269	ref_levant_ba	Tel Megiddo (Jezreel Valley)	1700-1600 BCE	4974	Questionable	assessment
+I1705.AG	I1705	ref_levant_ba	'Ain Ghazal (Amman, Sahab)	2198-1961 calBCE (3690±35 BP, Poz-81096)	708104	Pass	alternate_assay
+I1705.TW	I1705	ref_levant_ba	'Ain Ghazal (Amman, Sahab)	2198-1961 calBCE (3690±35 BP, Poz-81096)	935826	Pass	alternate_assay
+I1706.AG	I1706	ref_levant_ba	'Ain Ghazal (Amman, Sahab)	2500-2300 BCE	711062	Pass	alternate_assay
+I1706.TW	I1706	ref_levant_ba	'Ain Ghazal (Amman, Sahab)	2500-2300 BCE	1038936	Pass	alternate_assay
+I1730.AG	I1730	ref_levant_ba	'Ain Ghazal (Amman, Sahab)	2557-2296 calBCE (3925±31 BP, OxA-32775)	697943	Pass	alternate_assay
+I19991.AG	I19991	ref_iberia_ia	Monte Bernorio (Castilla y León, Palencia, Villarén de Valdivia)	200-1 BCE	407016	Pass	alternate_assay
+I2062.AG	I2062	ref_levant_ba	Tel Shadud (Northern Disctrict, Yizre'el)	1384-1112 calBCE (2990±35 BP, Poz-83506)	626296	Questionable	assessment
+I2190.AG	I2190	ref_levant_ba	Tel Megiddo (Jezreel Valley)	1497-1302 calBCE (3135±30 BP, Poz-83433)	302605	Questionable	assessment
+I2195.AG	I2195	ref_levant_ba	Tel Megiddo (Jezreel Valley)	1532-1285 calBCE (3160±55 BP, RTK-6766)	231919	Questionable	assessment
+I22276.AG	I22276	ref_levant_ba	Akhziv (Upper Galilee, Akko)	650-550 BCE	2667	Questionable	assessment
+I7177.AG	I7177	ref_levant_ba	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	5872	Questionable	assessment
+I7179.AG	I7179	ref_levant_ba	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	4980	Questionable	assessment
+I7180.AG	I7180	ref_levant_ba	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	14886	Questionable	assessment
+I8187.AG	I8187	ref_levant_ba	Tel Megiddo (Jezreel Valley)	1800-1650 BCE	432607	Questionable	assessment
+R11553.SG	R11553	ref_gaul	Marxberg Necropolis (Grand Est Region, Moselle Department, Sarrebourg Arrondissement, Pons Saravi)	100-450 CE	934449	Questionable	assessment
+SFI-55.SG	SFI-55	ref_levant_ba	Beirut	1000-500 BCE	420394	Questionable	assessment
+UN129.SG	UN129	ref_gaul	Urville-Nacqueville (Normandie Region, Manche Department, Cherbourg-en-Cotentin Arrondissement)	150-50 BCE	166882	Pass	alternate_assay
+fra004_France.SG	fra004_France	ref_gaul	Saint Lupien Rezé (Pays de la Loire)	414-553 calCE	272172	Questionable	assessment
+fra004_France_d.SG	fra004_France	ref_gaul	Saint Lupien Rezé (Pays de la Loire)	414-553 calCE	27102	Pass	damage_restricted
+fra008_France.SG	fra008_France	ref_gaul	Chaussé Saint Pierre (Pays de la Loire, Maine-et-Loire, Angers)	900-1050 CE	98572	CRITICAL	assessment
+fra008_France_d.SG	fra008_France	ref_gaul	Chaussé Saint Pierre (Pays de la Loire, Maine-et-Loire, Angers)	900-1050 CE	17022	Pass	damage_restricted
+fra009_France.SG	fra009_France	ref_gaul	Chaussé Saint Pierre (Pays de la Loire, Maine-et-Loire, Angers)	400-550 CE	277767	Questionable	assessment
+fra009_France_d.SG	fra009_France	ref_gaul	Chaussé Saint Pierre (Pays de la Loire, Maine-et-Loire, Angers)	400-550 CE	53897	Pass	damage_restricted
+fra017_France.SG	fra017_France	ref_gaul	Chémeré (Pays de la Loire Region, Chaumes-en-Retz commune)	600-700 CE	143239	CRITICAL	assessment
+fra017_France_d.SG	fra017_France	ref_gaul	Chémeré (Pays de la Loire Region, Chaumes-en-Retz commune)	600-700 CE	9769	Pass	damage_restricted
