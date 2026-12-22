@@ -28,3 +28,25 @@ classifier or establish real homozygosity.
   nearest SNP coordinates on each autosome, report clamping outside
   the map and repeat the segment comparison on the converted intervals.
   The two registered test intervals remain in the original Study 3 map.
+
+## Comparing the two windows inside the diploid tracts
+
+The coordinate check left both registered windows inside their respective
+tracts. The archived diploid analysis assigned a single state across each
+merged tract. A further check after the primary decisions will reconstruct
+the unrounded state probabilities underlying those labels, restricted to
+chromosomes 3 and 4 of the same two Rumin individuals. It uses only the
+original public imputed genotype probabilities and 1000 Genomes reference
+frequencies. The transversion replication and identity rules for the
+single-allele analysis remain as registered. This comparison reuses the
+original all-marker diploid fit as a reference.
+
+Require the same samples in the original order and recover every retained
+diploid tract on both chromosomes, including base coordinates, rounded
+genetic coordinates, state and rounded score. Otherwise withhold the
+comparison. Transfer the diploid probabilities through GRCh37 positions
+to the AADR map and interpolate at the same 1 cM midpoints inside the
+fixed windows. Report mean state probabilities, the cross-method Pearson
+correlation for IBD2, and the fraction of bins favoring each state. Count
+no new intervals. Shared specimens and correlated markers preclude an
+independent accuracy estimate from this comparison.
