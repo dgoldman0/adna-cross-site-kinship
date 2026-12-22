@@ -1,0 +1,290 @@
+panel	a	b	archive	evidence	link
+mediterranean	I10101	I10270	1.0d	recorded	0
+mediterranean	I10101	I10359	2.5d	recorded	0
+mediterranean	I10270	I10359	2.5d	recorded	0
+mediterranean	I10769	I10770	1.0d brothers	recorded	1
+mediterranean	I2189	I2200	1.0d	recorded	1
+mediterranean	I3703	I6464	2.5d	recorded	1
+mediterranean	I3707	I3985	2.5d	recorded	0
+mediterranean	I3707	I6461	1.0d siblings	recorded	1
+mediterranean	QED-2	QED-7	2.5d	recorded	1
+lake_sevan	I14065	I14617	2.5d	recorded	1
+lake_sevan	I14065	I14619	1.0d brothers	recorded	1
+lake_sevan	I14617	I14619	1.0d son-father	parent_child	1
+lake_sevan	I14618	I14621	1.0d son-mother	parent_child	1
+lake_sevan	I15731	I18166	1.0d son-mother	parent_child	1
+lake_sevan	I15733	I15749	2.5d	recorded	1
+lake_sevan	I16536	I16546	1.0d son-father	parent_child	1
+lake_sevan	I18276	I18483	1.0d son-mother	parent_child	1
+lake_sevan	I18276	I19326	2.5d	recorded	1
+lake_sevan	I18467	I19323	2.5d	recorded	1
+lake_sevan	I18467	R11536	2.0d	hold	0
+lake_sevan	I18470	I19321	2.5d	recorded	1
+lake_sevan	I18470	R11675	2.5d	hold	0
+lake_sevan	I19329	I20440	2.5d	recorded	1
+middle_east	I1946	I1947	1.0d father-son	recorded	1
+middle_east	I20691	I20693	2.5d	recorded	0
+middle_east	I20691	I20694	2.5d	recorded	1
+middle_east	I20691	I20695	1.0d father-son	parent_child	0
+middle_east	I20692	I20693	2.5d	recorded	0
+middle_east	I20692	I20694	2.5d	recorded	1
+middle_east	I20692	I20697	2.5d	recorded	0
+middle_east	I20692	I20704	-	recorded	0
+middle_east	I20692	I20706	2.5d	recorded	0
+middle_east	I20692	I20707	-	recorded	0
+middle_east	I20692	I20708	2.5d	recorded	0
+middle_east	I20693	I20694	1.0d daughter-father	parent_child	1
+middle_east	I20693	I20695	1.0d siblings	recorded	0
+middle_east	I20693	I20706	2.5d	recorded	0
+middle_east	I20693	I20708	2.5d	recorded	0
+middle_east	I20694	I20695	1.0d son-father	parent_child	1
+middle_east	I20694	I20697	2.5d	recorded	0
+middle_east	I20694	I20704	-	recorded	0
+middle_east	I20694	I20706	2.5d	recorded	1
+middle_east	I20694	I20708	2.5d	recorded	1
+middle_east	I20695	I20706	2.5d	recorded	0
+middle_east	I20696	I20697	2.5d	recorded	0
+middle_east	I20697	I20704	2.5d	recorded	1
+middle_east	I20698	I20699	1.0d	recorded	0
+middle_east	I20698	I20704	2.5d	recorded	0
+middle_east	I20698	I20705	2.5d	recorded	1
+middle_east	I20698	I20707	2.5d	recorded	0
+middle_east	I20698	I20710	2.5d	recorded	0
+middle_east	I20699	I20705	2.5d	recorded	0
+middle_east	I20699	I20710	2.5d	recorded	0
+middle_east	I20701	I20705	2.5d	recorded	0
+middle_east	I20702	I20707	2.5d	recorded	0
+middle_east	I20702	I21108	1.0d son-mother	parent_child	1
+middle_east	I20704	I20705	2.5d	recorded	1
+middle_east	I20704	I20710	2.5d	recorded	0
+middle_east	I20705	I20707	-	recorded	0
+middle_east	I20705	I20710	2.5d	recorded	1
+middle_east	I20723	I21117	-	recorded	1
+middle_east	I2323	I4349	2.5d	recorded	1
+middle_east	I2323	I4351	2.5d	recorded	1
+middle_east	I2512	I2925	2.5d	recorded	0
+middle_east	I4349	I4351	2.5d	recorded	1
+middle_east	I8724	I8725	2.5d	recorded	0
+middle_east	IRN23	IRN25	-	hold	0
+middle_east	NEO816	NEO819	1.5d	recorded	0
+pacific	I24230	I24249	2.0d	recorded	1
+pacific	I24236	I24247	2.5d	recorded	1
+pacific	I24236	I24583	2.5d	recorded	1
+pacific	I24236	I24614	2.5d	recorded	1
+pacific	I24237	I24238	2.5d	recorded	1
+pacific	I24237	I24243	1.0d	recorded	1
+pacific	I24237	I24260	2.5d	recorded	1
+pacific	I24237	I24520	2.5d	recorded	1
+pacific	I24237	I24610	2.5d	recorded	1
+pacific	I24238	I24243	2.5d	recorded	1
+pacific	I24238	I24257	2.5d	recorded	1
+pacific	I24238	I24520	2.0d	recorded	1
+pacific	I24238	I24532	2.5d	recorded	1
+pacific	I24238	I24610	2.5d	recorded	1
+pacific	I24240	I24250	-	lead	0
+pacific	I24240	I24252	2.5d	recorded	1
+pacific	I24240	I24526	2.5d	recorded	1
+pacific	I24240	I24530	2.0d	recorded	1
+pacific	I24243	I24260	2.5d	recorded	1
+pacific	I24243	I24520	2.0d	recorded	1
+pacific	I24243	I24610	2.5d	recorded	1
+pacific	I24246	I24258	2.0d	recorded	1
+pacific	I24246	I24264	2.0d	recorded	1
+pacific	I24246	I24518	2.5d	recorded	1
+pacific	I24247	I24525	2.5d	recorded	1
+pacific	I24247	I24527	2.5d	recorded	1
+pacific	I24247	I24574	1.0d sisters	recorded	1
+pacific	I24247	I24577	2.5d	recorded	1
+pacific	I24247	I24583	2.5d	recorded	1
+pacific	I24247	I24585	2.5d	recorded	1
+pacific	I24247	I24612	2.5d	recorded	1
+pacific	I24250	I24530	-	lead	0
+pacific	I24252	I24526	1.0d mother-daughter	parent_child	1
+pacific	I24253	I24526	2.5d	recorded	1
+pacific	I24255	I24525	2.5d	recorded	1
+pacific	I24255	I24568	1.0d	recorded	1
+pacific	I24255	I24577	2.5d	recorded	1
+pacific	I24255	I24613	2.5d	recorded	1
+pacific	I24256	I24265	2.5d	recorded	1
+pacific	I24256	I24572	-	lead	0
+pacific	I24257	I24525	2.5d	recorded	1
+pacific	I24257	I24532	2.5d	recorded	1
+pacific	I24257	I24610	2.5d	recorded	1
+pacific	I24260	I24520	2.5d	recorded	1
+pacific	I24261	I24529	1.0d brothers	recorded	1
+pacific	I24262	I24525	2.5d	recorded	1
+pacific	I24262	I24527	2.5d	recorded	1
+pacific	I24262	I24528	2.5d	recorded	1
+pacific	I24262	I24614	2.5d	recorded	1
+pacific	I24264	I24518	2.5d	recorded	1
+pacific	I24297	I24348	2.5d	recorded	1
+pacific	I24297	I24499	1.0d mother-son	parent_child	1
+pacific	I24297	I24503	1.0d mother-son	parent_child	1
+pacific	I24339	I24346	2.5d	recorded	1
+pacific	I24339	I24502	1.0d siblings	recorded	1
+pacific	I24346	I24502	2.5d	recorded	1
+pacific	I24348	I24499	-	screen_segment	0
+pacific	I24348	I24503	2.5d	recorded	1
+pacific	I24348	I24511	2.5d	recorded	1
+pacific	I24499	I24503	1.0d brothers	recorded	1
+pacific	I24500	I24504	2.5d	recorded	1
+pacific	I24500	I24507	2.5d	recorded	1
+pacific	I24504	I24507	2.5d	recorded	1
+pacific	I24504	I24508	2.5d	recorded	1
+pacific	I24507	I24508	2.5d	recorded	1
+pacific	I24507	I24607	2.5d	recorded	1
+pacific	I24512	I24608	2.5d	recorded	1
+pacific	I24515	I24608	2.5d	recorded	1
+pacific	I24517	I24576	1.0d son-mother	parent_child	1
+pacific	I24517	I24596	1.0d father-son	parent_child	1
+pacific	I24517	I24614	2.5d	recorded	1
+pacific	I24518	I24519	2.0d	recorded	1
+pacific	I24518	I24531	1.0d mother-daughter	parent_child	1
+pacific	I24518	I24573	2.0d	recorded	1
+pacific	I24518	I24579	1.0d	recorded	1
+pacific	I24518	I24581	2.0d	recorded	1
+pacific	I24518	I24617	2.0d	recorded	1
+pacific	I24519	I24531	2.5d	recorded	1
+pacific	I24519	I24573	2.0d	recorded	1
+pacific	I24519	I24579	2.5d	recorded	1
+pacific	I24519	I24617	2.5d	recorded	1
+pacific	I24520	I24532	2.5d	recorded	1
+pacific	I24525	I24527	2.0d	recorded	1
+pacific	I24525	I24574	2.5d	recorded	1
+pacific	I24525	I24577	2.5d	recorded	1
+pacific	I24525	I24585	1.0d sisters	recorded	1
+pacific	I24525	I24594	2.5d	recorded	1
+pacific	I24527	I24585	2.0d	recorded	1
+pacific	I24531	I24573	2.5d	recorded	1
+pacific	I24531	I24579	2.0d	recorded	1
+pacific	I24531	I24581	1.0d daughter-mother	parent_child	1
+pacific	I24531	I24617	2.5d	recorded	1
+pacific	I24532	I24582	2.0d	recorded	1
+pacific	I24532	I24610	2.5d	recorded	1
+pacific	I24567	I24574	2.5d	recorded	1
+pacific	I24567	I24583	2.5d	recorded	1
+pacific	I24569	I24593	1.0d mother-son	parent_child	1
+pacific	I24573	I24579	2.5d	recorded	1
+pacific	I24573	I24617	2.5d	recorded	1
+pacific	I24574	I24577	2.5d	recorded	1
+pacific	I24574	I24583	2.0d	recorded	1
+pacific	I24574	I24585	2.5d	recorded	1
+pacific	I24574	I24612	2.0d	recorded	1
+pacific	I24576	I24596	2.0d	recorded	1
+pacific	I24577	I24585	2.5d	recorded	1
+pacific	I24577	I24594	2.0d	recorded	1
+pacific	I24579	I24581	2.5d	recorded	1
+pacific	I24579	I24617	2.5d	recorded	1
+pacific	I24580	I24595	2.5d	recorded	1
+pacific	I24582	I24587	2.5d	recorded	1
+pacific	I24583	I24612	2.0d	recorded	1
+pacific	I24591	I24592	-	screen_segment	0
+pacific	I24605	I24606	1.0d brothers	recorded	1
+pacific	I25188	I25191	1.0d	recorded	0
+pacific	I25190	I25191	2.5d	recorded	1
+jewish	ASZK-1	PTL013	3.0d	recorded	0
+jewish	ASZK-1	TGH058	3.0d	recorded	0
+jewish	CSK025	MGS292	-	lead	0
+jewish	HUN001	TGH058	3.0d	recorded	0
+jewish	I13862	I13866	-	-	1
+jewish	I13862	I13869	-	-	1
+jewish	I13862	I14738	-	-	1
+jewish	I13862	I14740	-	-	1
+jewish	I13862	I14847	-	-	1
+jewish	I13862	I14904	-	-	1
+jewish	I13863	I13864	-	-	1
+jewish	I13863	I13865	-	-	1
+jewish	I13863	I13867	-	-	1
+jewish	I13863	I14741	-	-	1
+jewish	I13863	I14851	-	screen_segment	1
+jewish	I13863	I14853	-	-	1
+jewish	I13863	I14903	-	-	1
+jewish	I13864	I13867	-	-	1
+jewish	I13864	I14736	-	-	1
+jewish	I13864	I14738	-	-	1
+jewish	I13864	I14852	-	-	1
+jewish	I13864	I14903	-	lead	1
+jewish	I13865	I14736	-	-	1
+jewish	I13865	I14741	-	-	1
+jewish	I13865	I14851	-	-	1
+jewish	I13865	I14897	-	-	1
+jewish	I13865	I14903	-	-	1
+jewish	I13865	I14904	-	-	1
+jewish	I13866	I14736	-	-	1
+jewish	I13866	I14738	-	-	1
+jewish	I13866	I14740	-	-	1
+jewish	I13866	I14850	-	-	1
+jewish	I13867	I14736	-	lead	1
+jewish	I13867	I14738	-	-	1
+jewish	I13867	I14740	-	-	1
+jewish	I13867	I14741	-	-	1
+jewish	I13868	I13869	-	-	1
+jewish	I13868	I14738	-	-	1
+jewish	I13868	I14903	-	-	1
+jewish	I13868	I14904	-	-	1
+jewish	I13869	I14738	-	-	1
+jewish	I13869	I14740	-	-	1
+jewish	I13869	I14847	-	-	1
+jewish	I13869	I14897	-	-	1
+jewish	I13869	I14904	1.0d daughter-father	parent_child	1
+jewish	I14736	I14741	-	-	1
+jewish	I14736	I14897	-	-	1
+jewish	I14736	I14903	-	-	1
+jewish	I14738	I14740	-	-	1
+jewish	I14738	I14850	-	-	1
+jewish	I14740	I14847	-	-	1
+jewish	I14740	I14850	-	-	1
+jewish	I14740	I14904	-	-	1
+jewish	I14741	I14847	-	-	1
+jewish	I14741	I14851	-	-	1
+jewish	I14741	I14903	-	screen_segment	1
+jewish	I14847	I14850	-	-	1
+jewish	I14847	I14904	-	-	1
+jewish	I14850	I14853	1.0d mother-son	parent_child	1
+jewish	I14850	I14897	-	-	1
+jewish	I14850	I14898	1.0d mother-daughter	parent_child	0
+jewish	I14851	I14903	-	-	1
+jewish	I14853	I14898	1.0d siblings	recorded	0
+jewish	I14897	I14904	-	-	1
+jewish	I33809	I33893	2.5d	recorded	1
+jewish	I33810	I33886	2.0d	recorded	0
+jewish	I33886	I33888	2.0d	recorded	0
+jewish	KFJ033	KFJ036	2.0d	recorded	0
+jewish	KFJ033	KFJ043	2.5d	recorded	0
+jewish	KFJ033	KUP026	2.0d	recorded	0
+jewish	KFJ033	LEO098	-	screen_segment	0
+jewish	KFJ036	KFJ043	2.5d	recorded	0
+jewish	KFJ036	KUP026	2.5d	recorded	0
+jewish	KFJ043	KUP026	2.5d	recorded	0
+jewish	LEO020	LEO039	3.0d	recorded	0
+jewish	LEO020	LEO067	3.0d	recorded	0
+jewish	LEO020	LEO087	3.0d	recorded	0
+jewish	LEO020	LEO098	3.0d	recorded	0
+jewish	LEO020	LEO104	3.0d	recorded	0
+jewish	LEO020	LEO139	1.0d brothers	recorded	0
+jewish	LEO020	LEO153	3.0d	recorded	0
+jewish	LEO039	LEO098	-	screen_segment	0
+jewish	LEO039	LEO104	3.0d	recorded	0
+jewish	LEO039	LEO139	3.0d	recorded	0
+jewish	LEO067	LEO087	3.0d	recorded	0
+jewish	LEO067	LEO098	3.0d	recorded	0
+jewish	LEO067	LEO139	3.0d	recorded	0
+jewish	LEO087	LEO098	2.0d	recorded	0
+jewish	LEO087	LEO139	3.0d	recorded	0
+jewish	LEO098	LEO139	-	screen_segment	0
+jewish	LEO139	LEO153	3.0d	recorded	0
+jewish	MGS039	MGS307	3.0d	recorded	0
+jewish	MGS039	MGS315	3.0d	recorded	0
+jewish	MGS039	MGS316	3.0d	recorded	0
+jewish	MGS110	MGS115	1.0d father-daughter	parent_child	0
+jewish	MGS248	MGS315	3.0d	recorded	0
+jewish	MGS248	MGS316	3.0d	recorded	0
+jewish	MGS307	MGS315	2.0d	recorded	0
+jewish	MGS307	MGS316	2.0d	recorded	0
+jewish	MGS315	MGS316	1.0d brothers	recorded	0
+jewish	OBT-3	OBT-56	1.0d	recorded	0
+jewish	PTL013	TGH058	3.0d	recorded	0
+jewish	R10499	R10501	2.5d	recorded	0
+jewish	TGB023	TGH015	1.0d siblings	recorded	0
+jewish	TGH015	TGH016	3.0d	recorded	0
+jewish	WBK105	WBK40	3.0d	recorded	0
