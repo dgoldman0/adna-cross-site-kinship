@@ -1,0 +1,5 @@
+sample_id	inferred_sex	build	cov_chr22	cov_chrX	x_to_aut_ratio	mean_read_len	ct_5p_pos1_pct	ct_5p_pos2_pct	ga_3p_pos1_pct	ga_3p_pos2_pct	trim_bp	male_chrX_tv_sites_2x	male_chrX_contam_est_pct	sex	n_1240k_snps	chr3_gp99_frac	aut_gp99_frac	aut_gp90_frac	passes_ancibd_chr3_70pct	glimpse2_min	aadr_imp_gp99_all_n	aadr_imp_gp99_all_conc	aadr_imp_gp99_tv_n	aadr_imp_gp99_tv_conc	aadr_raw_bam_dp2_tv_n	aadr_raw_bam_dp2_tv_support
+CGG_2_105934	M	GRCh37	0.7051	0.3074	0.436	75.9	4.19	1.11	3.87	1.05	2	2090	0.5	M	1101011	0.9539	0.9514	0.9823	True	11.39	251228	0.99854	48480	0.99971	18974	0.99921
+CGG_2_107501	F	GRCh37	0.9481	0.9665	1.019	57.0	6.02	2.62	6.0	2.79	5	0	NA	F	1101011	0.962	0.9569	0.9841	True	11.92	351356	0.99773	68802	0.99983	33063	0.9964
+CGG_2_106749	F	GRCh37	2.1879	1.9159	0.876	53.4	5.3	2.11	5.37	2.09	5	0	NA	F	1101011	0.9819	0.9796	0.9926	True	9.5	482515	0.99679	93982	0.99984	74803	0.99524
+CGG_2_106718	M	GRCh37	2.7023	1.4949	0.553	53.6	7.17	1.71	7.45	1.62	2	22531	0.45	M	1101011	0.9877	0.986	0.9949	True	9.6	515590	0.99768	100398	0.99989	109410	0.99803

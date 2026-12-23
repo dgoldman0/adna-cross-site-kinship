@@ -86,9 +86,12 @@ def check_panel_and_evidence(expected_people: int, expected_links: int, expected
     births = [r for r in ev_rows if r["kind"] == "birth"]
     arms = [r for r in ev_rows if r["kind"] == "arm"]
     holds = [a for a in arms if a["evidence"] == "hold"]
+    leads = {tuple(sorted((a["a"], a["b"]))) for a in arms if a["evidence"] == "lead"}
     req(len(births) == expected_people, f"births={len(births)} != {expected_people}")
     req(len(arms) == expected_arms, f"arms={len(arms)} != {expected_arms}")
     req(len(holds) == expected_holds, f"holds={len(holds)} != {expected_holds}")
+    req(leads == {("CGG_2_105934.SG", "CGG_2_106749.SG"), ("CGG_2_106718.SG", "CGG_2_107501.SG")},
+        f"Unexpected Stage 3 lead arms: {leads}")
     for b in births:
         req(b["person"] in pids, f"Unknown birth person {b['person']}")
         req(b["sex"] in {"M", "F", "?"}, f"Invalid sex {b['sex']}")
@@ -192,11 +195,36 @@ def main() -> None:
     req(len(read_tsv(OUT / "lineage_inputs.tsv")) == 4, "Expected 4 lineage_inputs rows")
     req(len(read_tsv(OUT / "trees.tsv")) == 4502, "Expected 4502 reference tree nodes")
 
-    # 7. Portable panel, evidence & figures
-    check_panel_and_evidence(1188, 136, 156, 9, args.builder)
-    for ext in ("png", "pdf"):
-        fp = HERE / "figures" / f"iron_age_nw_europe_summary.{ext}"
-        req(fp.exists() and fp.stat().st_size > 15000, f"Missing or tiny figure {fp}")
+    # 7. Stage 3 raw-BAM GLIMPSE2 + ancIBD + raw-pileup verification (4 PRJEB87274 genomes)
+    s3_prov = read_tsv(OUT / "stage3_ena_provenance.tsv")
+    s3_qc = {r["sample_id"]: r for r in read_tsv(OUT / "stage3_bam_imputation_qc.tsv")}
+    s3_sum = {r["pair"]: r for r in read_tsv(OUT / "stage3_validation_summary.tsv")}
+    s3_tr = read_tsv(OUT / "stage3_ibd_tracts.tsv")
+    s3_neg = read_tsv(OUT / "stage3_negative_controls.tsv")
+    s3_raw = read_tsv(OUT / "stage3_raw_bam_verification.tsv")
+    s3_ped = read_tsv(OUT / "stage3_pedigree_posterior.tsv")
+    req(len(s3_prov) == 4 and all(len(r["sha256"]) == 64 for r in s3_prov), "Expected 4 SHA-256 Stage 3 ENA records")
+    req(len(s3_qc) == 4 and all(float(r["chr3_gp99_frac"]) >= 0.95 and float(r["aadr_imp_gp99_tv_conc"]) >= 0.999 for r in s3_qc.values()),
+        "Stage 3 BAM/imputation QC thresholds failed")
+    req(float(s3_qc["CGG_2_105934"]["male_chrX_contam_est_pct"]) < 1.0 and float(s3_qc["CGG_2_106718"]["male_chrX_contam_est_pct"]) < 1.0,
+        "Stage 3 male chrX contamination failed")
+    p1 = s3_sum["CGG_2_105934 x CGG_2_106749"]
+    p3 = s3_sum["CGG_2_106718 x CGG_2_107501"]
+    req(float(p1["ancibd_sum_ge12_cm"]) >= 100.0 and float(p1["ancibd_sum_ge8_cm"]) >= 140.0 and p1["best_degree"] == "Degree_5",
+        "Stage 3 Pair 1 (Sweden-Bornholm) check failed")
+    req(float(p3["ancibd_sum_ge12_cm"]) >= 130.0 and float(p3["ancibd_chrX_ge8_cm"]) >= 30.0 and p3["best_degree"] == "Degree_5",
+        "Stage 3 Pair 3 (Zealand + chrX) check failed")
+    req(float(p1["raw_in_R_tv"]) < 0.70 and float(p1["raw_out_R_tv"]) > 0.89, "Stage 3 Pair 1 raw R_tv check failed")
+    req(float(p3["raw_in_R_tv"]) < 0.68 and float(p3["raw_out_R_tv"]) > 0.89, "Stage 3 Pair 3 raw R_tv check failed")
+    req(len(s3_neg) == 4 and all(float(r["ancibd_sum_ge12_cm"]) == 0.0 for r in s3_neg), "Stage 3 negative controls failed")
+    req(len(s3_tr) >= 50 and len(s3_raw) >= 20 and len(s3_ped) == 16, "Stage 3 tract/raw/posterior table sizes unexpected")
+
+    # 8. Portable panel, evidence & figures
+    check_panel_and_evidence(1188, 136, 158, 9, args.builder)
+    for stem in ("iron_age_nw_europe_summary", "iron_age_nw_europe_stage3_diploid_validation"):
+        for ext in ("png", "pdf"):
+            fp = HERE / "figures" / f"{stem}.{ext}"
+            req(fp.exists() and fp.stat().st_size > 15000, f"Missing or tiny figure {fp}")
 
     print("Study 42 (42_iron_age_nw_europe) offline verification PASSED.")
 
