@@ -1,0 +1,46 @@
+a	b	group_a	group_b	archive_relation
+AID014	AID017	focal	focal	2.0d
+ALA001	ALA038	focal	focal	1.0d father-daughter
+ALA011	ALA123	focal	focal	1.0d brothers
+HGC002	HGC040	focal	focal	2.5d
+HGC002	I0074	focal	focal	2.5d
+HGC006-035	I0070	focal	focal	2.5d
+HGC015	HGC045-051	focal	focal	2.5d
+HGC017-023-029	I0071	focal	focal	2.5d
+HGC020	HGC063	focal	focal	2.5d
+HGC024	HGC063	focal	focal	2.5d
+HGC037	I9005	focal	focal	1.0d
+I10101	I10270	med_anchor	med_anchor	1.0d
+I10101	I10359	med_anchor	med_anchor	2.5d
+I10270	I10359	med_anchor	med_anchor	2.5d
+I10769	I10770	med_anchor	med_anchor	1.0d brothers
+I13506	I13518	focal	focal	2.5d
+I13506	I19364	focal	focal	2.5d
+I13510	I19366	focal	focal	2.5d
+I13518	I19364	focal	focal	2.5d
+I14782	I14784	focal	focal	1.0d father-son
+I14782	I14789	focal	focal	1.0d father-daughter
+I14784	I14789	focal	focal	1.0d siblings
+I14785	I14786	focal	focal	1.0d siblings
+I14798	I16580	focal	focal	2.5d
+I2189	I2200	med_anchor	med_anchor	1.0d
+I3703	I6464	med_anchor	med_anchor	2.5d
+I3707	I3985	med_anchor	med_anchor	2.5d
+I3707	I6461	med_anchor	med_anchor	1.0d siblings
+I4478	I4481	focal	focal	1.0d siblings
+I4478	I4619	focal	focal	2.5d
+I4481	I4619	focal	focal	2.5d
+MYG001	MYG002	focal	focal	2.0d
+MYG001	MYG003	focal	focal	2.5d
+MYG001	MYG005	focal	focal	2.5d
+MYG001	MYG006	focal	focal	2.0d
+MYG001	MYG008	focal	focal	1.0d brothers
+MYG002	MYG003	focal	focal	2.0d
+MYG002	MYG005	focal	focal	2.0d
+MYG002	MYG006	focal	focal	2.0d
+MYG002	MYG008	focal	focal	2.0d
+MYG003	MYG006	focal	focal	2.5d
+MYG003	MYG008	focal	focal	2.5d
+MYG005	MYG006	focal	focal	2.5d
+MYG005	MYG008	focal	focal	2.5d
+MYG006	MYG008	focal	focal	2.0d

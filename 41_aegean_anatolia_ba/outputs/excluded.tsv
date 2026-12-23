@@ -1,0 +1,105 @@
+genetic_id	master_id	group	site	date	markers	assessment	reason
+AID002.AG	AID002	focal	Aidonia (Peloponnese, Corinthia, Phlious Valley)	1450-1400 BCE	710337	Questionable	assessment
+AID002_d.AG	AID002	focal	Aidonia (Peloponnese, Corinthia, Phlious Valley)	1450-1400 BCE	272227	Pass	damage_restricted
+AID008.AG	AID008	focal	Aidonia (Peloponnese, Corinthia, Phlious Valley)	1400-1200 BCE	780540	Questionable	assessment
+AID008_d.AG	AID008	focal	Aidonia (Peloponnese, Corinthia, Phlious Valley)	1400-1200 BCE	326755	Pass	damage_restricted
+AID010.AG	AID010	focal	Aidonia (Peloponnese, Corinthia, Phlious Valley)	1300-1200 BCE	45766	Pass	coverage
+AID012.AG	AID012	focal	Aidonia (Peloponnese, Corinthia, Phlious Valley)	1450-1400 BCE	19486	Pass	coverage
+ALA002.AG	ALA002	focal	Atchana-Alalakh (Hatay, Reyhanlı)	1499-1398 calBCE (3158±22 BP, MAMS-33676)	719699	Questionable	assessment
+ALA009.AG	ALA009	focal	Atchana-Alalakh (Hatay, Reyhanlı)	1869-1629 calBCE	110681	Questionable	assessment
+ALA110_alt.AG	ALA110	focal	Atchana-Alalakh (Hatay, Reyhanlı)	2018-1778 calBCE (3566±26 BP, MAMS-33683)	496254	PROVISIONAL_PASS	alternate_assay
+ALA130.AG	ALA130	focal	Tell-Atchana (Hatay, Reyhanlı)	2000-1200 BCE	811600	Questionable	assessment
+ALA131.AG	ALA131	focal	Tell-Atchana (Hatay, Reyhanlı)	2000-1200 BCE	574162	Questionable	assessment
+ALA135.AG	ALA135	focal	Tell-Atchana (Hatay, Reyhanlı)	2000-1200 BCE	819488	Questionable	assessment
+ALA136.AG	ALA136	focal	Tell-Atchana (Hatay, Reyhanlı)	2000-1200 BCE	186973	Questionable	assessment
+ALA138.AG	ALA138	focal	Tell-Atchana (Hatay, Reyhanlı)	2000-1200 BCE	298296	Questionable	assessment
+APO023.AG	APO023	focal	Heraklion (Crete)	1650-1500 BCE	220146	CRITICAL	assessment
+APO025.AG	APO025	focal	Heraklion (Crete)	1627-1509 calBCE (3315±24 BP, MAMS-47522)	247653	Questionable	assessment
+ASH066.AG	ASH066	focal	Ashkelon (Southern District, Ashkelon)	1376-1127 calBCE (2998±23 BP, MAMS-33789)	160422	CRITICAL	assessment
+ERS1790732.SG	ERS1790732	focal	College Site (Sidon)	1800-1600 BCE	809876	Questionable	assessment
+ERS1790733.SG	ERS1790733	focal	College Site (Sidon)	1950-1692 calBCE (3505±45 BP, VERA-3890)	748353	Questionable	assessment
+ERS1790733_d.SG	ERS1790733	focal	College Site (Sidon)	1950-1692 calBCE (3505±45 BP, VERA-3890)	338293	Pass	damage_restricted
+ETM010.AG	ETM010	focal	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	2700-2500 BCE	700615	Questionable	assessment
+ETM010_d.AG	ETM010	focal	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	2700-2500 BCE	402168	Pass	damage_restricted
+ETM015.AG	ETM015	focal	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	2000-1800 BCE	9673	Pass	coverage
+ETM017.AG	ETM017	focal	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	2000-1800 BCE	848	CRITICAL	assessment
+ETM021.AG	ETM021	focal	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	1900-1800 BCE	3060	Questionable	assessment
+ETM025.AG	ETM025	focal	Ebla / Tell Mardikh (northwestern Syria, Idlib Governorate)	1900-1800 BCE	922	CRITICAL	assessment
+HGC013.AG	HGC013	focal	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)	2300-1900 BCE	608502	Questionable	assessment
+HGC036.AG	HGC036	focal	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)	2300-1900 BCE	214992	CRITICAL	assessment
+HGC055-065.AG	HGC055-065	focal	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)	2300-1900 BCE	374696	Questionable	assessment
+I0071.AG	I0071	focal	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)	2400-1700 BCE	961493	Pass	alternate_assay
+I10096.AG	I10096	focal	Tel Megiddo (Jezreel Valley)	1600-1500 BCE	6205	Pass	coverage
+I10265.AG	I10265	focal	Tel Megiddo (Jezreel Valley)	1950-1800 BCE	44234	Pass	coverage
+I10267.AG	I10267	focal	Tel Megiddo (Jezreel Valley)	1736-1449 calBCE (3300±55 BP, RTK-6767)	6995	Pass	coverage
+I10269.AG	I10269	focal	Tel Megiddo (Jezreel Valley)	1700-1600 BCE	4974	Questionable	assessment
+I10361.AG	I10361	focal	Tel Megiddo (Jezreel Valley)	1600-1500 BCE	26621	Pass	coverage
+I13433.AG	I13433	focal	Kastrouli (Desfina, Phokis, near Delphi)	1350-1150 BCE	31268	Pass	coverage
+I13517.AG	I13517	focal	Palace of Nestor (Peloponnese, Messenia, Pylos)	1400-1250 BCE	927217	Questionable	assessment
+I13517_d.AG	I13517	focal	Palace of Nestor (Peloponnese, Messenia, Pylos)	1400-1250 BCE	367161	Pass	damage_restricted
+I13531.AG	I13531	focal	Kastrouli (Desfina, Phokis, near Delphi)	1350-1150 BCE	26553	Pass	coverage
+I13532.AG	I13532	focal	Kastrouli (Desfina, Phokis, near Delphi)	1367-1112 calBCE (2975±25 BP, PSUAMS-6809)	16304	Pass	coverage
+I13580.AG	I13580	focal	Kastrouli (Desfina, Phokis, near Delphi)	1371-1123 calBCE (2990±25 BP, PSUAMS-6823)	33474	Pass	coverage
+I14762.AG	I14762	focal	Oylum Höyük (Southeast Turkey, Kilis)	1736-1541 calBCE (3355±25 BP, PSUAMS-6841)	816711	Pass	alternate_assay
+I14784.AG	I14784	focal	Oylum Höyük (Southeast Turkey, Kilis)	1876-1632 calBCE (3435±25 BP, PSUAMS-6834)	815060	Pass	alternate_assay
+I14788.SG	I14788	focal	Oylum Höyük (Southeast Turkey, Kilis)	3000-2000 BCE	576027	Pass	alternate_assay
+I14872.AG	I14872	focal	Kolikrepi-Spata (Attica, Spata-Artemida)	1516-1436 calBCE (3220±20 BP, PSUAMS-7863)	27853	Pass	coverage
+I15571.AG	I15571	focal	Kolikrepi-Spata (Attica, Spata-Artemida)	1505-1429 calBCE (3200±20 BP, PSUAMS-6939)	510610	Pass	alternate_assay
+I16574.AG	I16574	focal	Oylum Höyük (Southeast Turkey, Kilis)	2000-1500 BCE	2916	Questionable	assessment
+I16577.AG	I16577	focal	Oylum Höyük (Southeast Turkey, Kilis)	3000-2000 BCE	5041	Pass	coverage
+I1705.AG	I1705	focal	'Ain Ghazal (Amman, Sahab)	2198-1961 calBCE (3690±35 BP, Poz-81096)	708104	Pass	alternate_assay
+I1705.TW	I1705	focal	'Ain Ghazal (Amman, Sahab)	2198-1961 calBCE (3690±35 BP, Poz-81096)	935826	Pass	alternate_assay
+I1706.AG	I1706	focal	'Ain Ghazal (Amman, Sahab)	2500-2300 BCE	711062	Pass	alternate_assay
+I1706.TW	I1706	focal	'Ain Ghazal (Amman, Sahab)	2500-2300 BCE	1038936	Pass	alternate_assay
+I1730.AG	I1730	focal	'Ain Ghazal (Amman, Sahab)	2557-2296 calBCE (3925±31 BP, OxA-32775)	697943	Pass	alternate_assay
+I1934.AG	I1934	focal	Tel Shadud (Northern Disctrict, Yizre'el)	1400-1100 BCE	33006	Pass	coverage
+I19368.AG	I19368	focal	Palace of Nestor (Peloponnese, Messenia, Pylos)	1100-950 BCE	127943	Questionable	assessment
+I19368_d.AG	I19368	focal	Palace of Nestor (Peloponnese, Messenia, Pylos)	1100-950 BCE	23703	Pass	damage_restricted
+I2062.AG	I2062	med_anchor	Tel Shadud (Northern Disctrict, Yizre'el)	1384-1112 calBCE (2990±35 BP, Poz-83506)	626296	Questionable	assessment
+I2190.AG	I2190	focal	Tel Megiddo (Jezreel Valley)	1497-1302 calBCE (3135±30 BP, Poz-83433)	302605	Questionable	assessment
+I2195.AG	I2195	focal	Tel Megiddo (Jezreel Valley)	1532-1285 calBCE (3160±55 BP, RTK-6766)	231919	Questionable	assessment
+I3294.AG	I3294	focal	Çukurbük (Aegean, Bodrum, Gümüşlük)	2900-1800 BCE	2998	Questionable	assessment
+I4616.AG	I4616	focal	Tatika (Southeast, Şırnak, Güçlükonak, Koçtepe köyü)	2871-2581 calBCE (4130±30 BP, PSUAMS-3064)	31035	Pass	coverage
+I4620.AG	I4620	focal	Tatika (Southeast, Şırnak, Güçlükonak, Koçtepe köyü)	2865-2576 calBCE (4115±25 BP, PSUAMS-3066)	15736	Pass	coverage
+I4621.AG	I4621	focal	Tatika (Southeast, Şırnak, Güçlükonak, Koçtepe köyü)	2850-2488 calBCE (4070±30 BP, PSUAMS-3067)	5452	Questionable	assessment
+I5737.AG	I5737	focal	Yassıtepe (İzmir, Konak)	2035-1900 calBCE (3620±20 BP, PSUAMS-2803)	538328	Questionable	assessment
+I5737_d.AG	I5737	focal	Yassıtepe (İzmir, Konak)	2035-1900 calBCE (3620±20 BP, PSUAMS-2803)	158513	Pass	damage_restricted
+I5742.AG	I5742	focal	Devret-Höyük (Amasya, Suluova, Kanatpınar)	3092-2915 calBCE (4385±25 BP, PSUAMS-3116)	715664	Pass	alternate_assay
+I5742.DG	I5742	focal	Devret-Höyük (Amasya, Suluova, Kanatpınar)	3092-2915 calBCE (4385±25 BP, PSUAMS-3116)	1140267	Pass	alternate_assay
+I5743.AG	I5743	focal	Devret-Höyük (Amasya, Suluova, Kanatpınar)	3081-2907 calBCE (4365±25 BP, PSUAMS-3110)	700557	Pass	alternate_assay
+I5743.DG	I5743	focal	Devret-Höyük (Amasya, Suluova, Kanatpınar)	3081-2907 calBCE (4365±25 BP, PSUAMS-3110)	1141288	Pass	alternate_assay
+I6463.AG	I6463	focal	Baq'ah (Balqa, Ardhah)	1550-1150 BCE	8373	Pass	coverage
+I6922.AG	I6922	focal	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	27831	Pass	coverage
+I6924.AG	I6924	focal	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	21774	Pass	coverage
+I6925.AG	I6925	focal	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	9529	Pass	coverage
+I6928.AG	I6928	focal	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	23758	Pass	coverage
+I6932.AG	I6932	focal	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	5573	Pass	coverage
+I7002.AG	I7002	focal	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	25292	Pass	coverage
+I7073.AG	I7073	focal	Devret-Höyük (Amasya, Suluova, Kanatpınar)	2902-2706 calBCE (4230±20 BP, PSUAMS-3224)	15833	Pass	coverage
+I7177.AG	I7177	focal	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	5872	Questionable	assessment
+I7179.AG	I7179	focal	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	4980	Questionable	assessment
+I7180.AG	I7180	focal	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	14886	Questionable	assessment
+I7184.AG	I7184	focal	Yehud (Central District, Petah Tiqwa)	2000-1550 BCE	15177	Pass	coverage
+I8187.AG	I8187	focal	Tel Megiddo (Jezreel Valley)	1800-1650 BCE	432607	Questionable	assessment
+I9123.AG	I9123	focal	Necropolis of Armenoi (Crete, NW coast)	1400-1300 BCE	45104	Pass	coverage
+I9127.AG	I9127	focal	Moni Odigitria (Crete, Heraklion)	2250-1650 BCE	36415	Pass	coverage
+I9128.AG	I9128	focal	Moni Odigitria (Crete, Heraklion)	2250-1650 BCE	17038	Pass	coverage
+NST001.AG	NST001	focal	Nea Styra (Thessalia-Central Greece, Stereas Elladas)	2568-2348 calBCE (3956±27 BP, MAMS-41246)	634770	Questionable	assessment
+NST001_d.AG	NST001	focal	Nea Styra (Thessalia-Central Greece, Stereas Elladas)	2568-2348 calBCE (3956±27 BP, MAMS-41246)	202548	Pass	damage_restricted
+TIT003.AG	TIT003	focal	Titriş-Höyük (Şanlıurfa, Karaköprü)	2200-2100 BCE	3759	Questionable	assessment
+TIT012.AG	TIT012	focal	Titriş-Höyük (Şanlıurfa, Karaköprü)	2200-2100 BCE	30157	Pass	coverage
+TIT014.AG	TIT014	focal	Titriş-Höyük (Şanlıurfa, Karaköprü)	2200-2100 BCE	8714	Pass	coverage
+TIT015.AG	TIT015	focal	Titriş-Höyük (Şanlıurfa, Karaköprü)	2200-2100 BCE	3249	Questionable	assessment
+TIT019.AG	TIT019	focal	Titriş-Höyük (Şanlıurfa, Karaköprü)	2200-2100 BCE	2104	CRITICAL	assessment
+TIT025.AG	TIT025	focal	Titriş-Höyük (Şanlıurfa, Karaköprü)	2200-2100 BCE	23167	Pass	coverage
+XAN016.AG	XAN016	focal	Chania (Crete)	1300-1200 BCE	185952	Questionable	assessment
+XAN024.AG	XAN024	focal	Chania (Crete)	1350-1100 BCE	465190	Questionable	assessment
+XAN024_d.AG	XAN024	focal	Chania (Crete)	1350-1100 BCE	138590	Pass	damage_restricted
+XAN027.AG	XAN027	focal	Chania (Crete)	1350-1100 BCE	273006	Questionable	assessment
+XAN029.AG	XAN029	focal	Chania (Crete)	1300-1250 BCE	516174	Questionable	assessment
+XAN035.AG	XAN035	focal	Chania (Crete)	1700-1450 BCE	166998	Questionable	assessment
+XAN041.AG	XAN041	focal	Chania (Crete)	1400-1300 BCE	772687	Questionable	assessment
+XAN041_d.AG	XAN041	focal	Chania (Crete)	1400-1300 BCE	270404	Pass	damage_restricted
+XAN042.AG	XAN042	focal	Chania (Crete)	1400-1300 BCE	49565	Pass	coverage
+XAN051.AG	XAN051	focal	Chania (Crete)	1400-1300 BCE	243780	Questionable	assessment
+XAN051_d.AG	XAN051	focal	Chania (Crete)	1400-1300 BCE	70980	Pass	damage_restricted

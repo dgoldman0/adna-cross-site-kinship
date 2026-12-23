@@ -1,0 +1,22 @@
+cluster_id	source	size	sites	cross_site	members
+AB_C01	ordinary	2	Atchana-Alalakh	0	ALA001,ALA038
+AB_C02	ordinary	2	Atchana-Alalakh;Tell-Atchana	1	ALA011,ALA123
+AB_C03	augmented_with_distant	15	Lasithi	0	HGC001,HGC003,HGC005,HGC006-035,HGC008,HGC011,HGC017-023-029,HGC018,HGC020,HGC024,HGC033,HGC063,I0070,I0071,I0073
+AB_C04	ordinary	2	Lasithi	0	HGC015,HGC045-051
+AB_C05	ordinary	2	Lasithi	0	HGC037,I9005
+AB_C06	ordinary	3	Tel Megiddo	0	I10101,I10270,I10359
+AB_C07	ordinary	2	Tel Megiddo	0	I10264,I2198
+AB_C08	ordinary	2	Tel Megiddo	0	I10769,I10770
+AB_C09	ordinary	3	Palace of Nestor	0	I13506,I13518,I19364
+AB_C10	ordinary	3	Oylum Höyük	0	I14782,I14784,I14789
+AB_C11	ordinary	2	Oylum Höyük	0	I14785,I14786
+AB_C12	ordinary	2	Oylum Höyük	0	I14798,I16580
+AB_C13	ordinary	2	Tel Megiddo	0	I2189,I2200
+AB_C14	ordinary	2	Harmanören-Göndürle-Höyük	0	I2495,I2683
+AB_C15	ordinary	3	Baq'ah	0	I3703,I6464,I6567
+AB_C16	augmented_with_distant	7	Baq'ah	0	I3707,I3985,I6459,I6461,I6462,I6566,I6570
+AB_C17	augmented_with_distant	2	Baq'ah	0	I3986,I6571
+AB_C18	augmented_with_distant	2	Baq'ah	0	I3987,I6460
+AB_C19	augmented_with_distant	3	Tatika	0	I4478,I4481,I4619
+AB_C20	ordinary	2	Koukounaries	0	KUK001,KUK005
+AB_C21	ordinary	7	Mygdalia	0	MYG001,MYG002,MYG003,MYG004,MYG005,MYG006,MYG008
