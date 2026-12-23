@@ -1,0 +1,90 @@
+a	b	group_a	group_b	archive_relation
+A181014	A181019	carpathian_anchor	carpathian_anchor	1.0d
+APG001	HOC001	focal	focal	2.0d
+ATT27	ATT3	focal	focal	2.0d
+ATT27	ATT52-2	focal	focal	2.0d
+ATT3	ATT52-2	focal	focal	2.5d
+HOC003	MBG009	focal	focal	3.0d
+I12411	I13758	focal	focal	2.5d
+I12411	I13759	focal	focal	2.5d
+I12412	I12415	focal	focal	2.5d
+I12412	I5506	focal	focal	2.5d
+I12790	I12792	focal	focal	2.5d
+I12790	I12793	focal	focal	2.5d
+I12792	I12793	focal	focal	1.0d mother-son
+I13751	I14105	focal	focal	2.5d
+I14105	I5508	focal	focal	2.5d
+I14108	I5508	focal	focal	2.5d
+I14351	I14352	focal	focal	1.0d sisters
+I14983	I17312	focal	focal	2.5d
+I14985	I17139	focal	focal	2.5d
+I14985	I17143	focal	focal	2.5d
+I15039	I15952	focal	focal	2.5d
+I15039	I15953	focal	focal	1.0d mother-daughter(orderUnknown)
+I15042	I15953	focal	focal	2.5d
+I15071	I16088	focal	focal	2.5d
+I15951	I17616	focal	focal	1.0d
+I15952	I15953	focal	focal	2.5d
+I16416	I16503	focal	focal	1.0d father-son(orderUnknown)
+I17139	I17143	focal	focal	2.5d
+I17325	I20504	focal	focal	1.0d
+I17325	I20522	focal	focal	2.5d
+I18489	I18490	focal	focal	2.0d
+I18489	I18492	focal	focal	2.0d
+I18490	I18492	focal	focal	1.0d brothers
+I18527	I18839	focal	focal	2.5d
+I18835	I18838	focal	focal	1.0d father-son(orderUnknown)
+I19358	I19360	focal	focal	1.0d father-son
+I19358	I19363	focal	focal	1.0d father-son
+I19360	I19362	focal	focal	1.0d son-mother
+I19360	I19363	focal	focal	1.0d brothers
+I19362	I19363	focal	focal	1.0d mother-son
+I19869	I19870	focal	focal	1.0d mother-daughter
+I20504	I20522	focal	focal	2.5d
+I20519	I20522	focal	focal	2.5d
+I20584	I21276	focal	focal	2.0d
+I20584	I21277	focal	focal	2.0d
+I20623	I20627	focal	focal	2.5d
+I20631	I20632	focal	focal	2.5d
+I20815	I21399	focal	focal	3.0d
+I20815	I21403	focal	focal	3.0d
+I21058	I21059	focal	focal	1.0d siblings
+I21276	I21277	focal	focal	2.0d
+I21313	I21314	focal	focal	2.0d
+I21399	I21403	focal	focal	1.0d father-son(orderUnknown)
+MBG004	MBG016	focal	focal	2.0d
+MLE002	MLE003	focal	focal	1.0d daughter-father
+R10625	R10633	focal	focal	2.5d
+SEI-1	SEI-5	carpathian_anchor	carpathian_anchor	1.0d
+V16	X14	focal	focal	2.5d
+WBK02	WBK195	focal	focal	2.0d
+WBK02	WBK20	focal	focal	3.0d
+WBK05	WBK06	focal	focal	1.0d father-son(orderUnknown)
+WBK05	WBK16	focal	focal	1.0d
+WBK06	WBK18	focal	focal	3.0d
+WBK06	WBK23	focal	focal	3.0d
+WBK101	WBK103	focal	focal	2.0d
+WBK105	WBK14	jewish_anchor	focal	3.0d
+WBK105	WBK17	jewish_anchor	focal	3.0d
+WBK105	WBK34	jewish_anchor	focal	3.0d
+WBK105	WBK40	jewish_anchor	jewish_anchor	3.0d
+WBK106	WBK192	focal	focal	3.0d
+WBK12	WBK31	focal	focal	3.0d
+WBK14	WBK17	focal	focal	1.0d
+WBK14	WBK34	focal	focal	3.0d
+WBK14	WBK40	focal	jewish_anchor	3.0d
+WBK15	WBK19	focal	focal	1.0d
+WBK15	WBK22	focal	focal	1.0d
+WBK15	WBK30	focal	focal	1.0d
+WBK15	WBK31	focal	focal	2.0d
+WBK17	WBK34	focal	focal	2.0d
+WBK17	WBK40	focal	jewish_anchor	2.0d
+WBK19	WBK22	focal	focal	1.0d
+WBK19	WBK30	focal	focal	1.0d
+WBK19	WBK31	focal	focal	2.0d
+WBK195	WBK20	focal	focal	3.0d
+WBK22	WBK31	focal	focal	1.0d
+WBK33	WBK39	focal	focal	1.0d father-son(orderUnknown)
+WBK34	WBK40	focal	jewish_anchor	1.0d
+WBK34	WBK42	focal	focal	2.0d
+WBK40	WBK42	jewish_anchor	focal	2.0d

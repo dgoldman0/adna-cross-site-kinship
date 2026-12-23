@@ -1,0 +1,10 @@
+a	b	group_a	group_b	country_a	country_b	site_a	site_b	km	pub_a	pub_b	cross_pub	sex_a	sex_b	mt_a	mt_b	y_a	y_b	autosomes	minimum	median	maximum	n_le65	status
+CGG_2_019201	VK582	focal	focal	Denmark	Denmark	Alken_Enge	Alken Enge	5.47	McCollWillerslevBioRxiv2025	MargaryanWillerslevNature2020	1	M	M	..	H6a1b3	I-CTS8584	I-CTS4348	22	0.500173	0.574023	0.671469	21	hold
+CGG_2_021735	I14987	focal	focal	Czechia	Czechia	Radovesice_II	Radovesice-1	22.99	McCollWillerslevBioRxiv2025	PattersonReichNature2021	1	M	M	..	T1a1	R-L151	R-L151	22	0.476559	0.507669	0.539199	22	hold
+CGG_2_021736	I14984	focal	focal	Czechia	Czechia	Radovesice_II	Radovesice-1	22.99	McCollWillerslevBioRxiv2025	PattersonReichNature2021	1	M	M	..	H1+152	R-Y31354	R-L2	22	0.465971	0.52269	0.538427	22	hold
+CGG_2_021737	I14985	focal	focal	Czechia	Czechia	Radovesice_II	Radovesice-1	22.99	McCollWillerslevBioRxiv2025	PattersonReichNature2021	1	F	F	..	H5c	..	n/a (female)	22	0.470108	0.517874	0.547206	22	hold
+CGG_2_021738	I17143	focal	focal	Czechia	Czechia	Radovesice_II	Radovesice-1	22.99	McCollWillerslevBioRxiv2025	PattersonReichNature2021	1	M	M	..	H5c	R-BY56106	R-L151	22	0.433526	0.504463	0.576175	22	hold
+CGG_2_107735	CGG_2_107745	focal	focal	Netherlands	Netherlands	Valkenburg Marktveld	Valkenburg Marktveld	0.0	McCollWillerslevBioRxiv2025	McCollWillerslevBioRxiv2025	0	M	M	..	..	R-S497	R-FGC20580	22	0.461708	0.521237	0.544593	22	hold
+CGG_2_107738	CGG_2_107750	focal	focal	Netherlands	Netherlands	Valkenburg Marktveld	Valkenburg Marktveld	0.0	McCollWillerslevBioRxiv2025	McCollWillerslevBioRxiv2025	0	M	M	..	..	R-L23	R-FG668	22	0.414254	0.52097	0.603638	22	hold
+CGG_2_107741	CGG_2_107748	focal	focal	Netherlands	Netherlands	Valkenburg Marktveld	Valkenburg Marktveld	0.0	McCollWillerslevBioRxiv2025	McCollWillerslevBioRxiv2025	0	M	M	..	..	R-L135	R-FT1573	22	0.448665	0.510124	0.56039	22	hold
+UKR089	UKR091	focal	focal	Ukraine	Ukraine	Bilsk hillfort	Bilsk hillfort	0.0	SaagThomasSciAdv2025	SaagThomasSciAdv2025	0	U	M	H+152	H+152	E2a1	E2a1	22	0.472181	0.533648	0.591188	22	hold

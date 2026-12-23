@@ -1,0 +1,206 @@
+genetic_id	master_id	group	site	date	markers	assessment	reason
+0LS09.SG	0LS09	focal	Ilmandu-3 (Harju County, Harku Municipality, Ilmandu Village)	539-386 calBCE (2361±29 BP, SUERC-44060)	11430	Pass	coverage
+BES1096B.SG	BES1096B	focal	La Monédière (Occitanie Region, Hérault Department, Béziers Arrondissement, Bessan)	500-450 BCE	116645	Questionable	assessment
+BES1249.SG	BES1249	focal	La Monédière (Occitanie Region, Hérault Department, Béziers Arrondissement, Bessan)	150-50 BCE	84177	Questionable	assessment
+BFT228.SG	BFT228	focal	"Bucy-le-Long ""la Fosse Tounise"" (Hauts-de-France Region, Aisne Department, Soissons Arrondissement)"	350-300 BCE	133430	Questionable	assessment
+BR2.AG	BR2	focal	Ludas-Varjú-dűlő (Heves County, Gyöngyös)	987-833 calBCE (2769±24 BP, OxA-27859)	690605	Pass	alternate_assay
+CGG_2_021902.SG	CGG_2_021902	focal	Madaras (Madaras-Halmok)	215-346 calCE (1670±66 BP, UBA-41210)	21101	PROVISIONAL_PASS	coverage
+CGG_2_023671.SG	CGG_2_023671	focal	Les_Moidons (Bourgogne_Franche_Compt)	610-450 calBCE (2480±80 BP)	43261	PROVISIONAL_PASS	coverage
+CGG_2_023735.SG	CGG_2_023735	focal	Rubenheim (Saarland)	750-450 calBCE (2550±150 BP)	39930	PROVISIONAL_PASS	coverage
+CGG_2_100143.SG	CGG_2_100143	focal	Tværvejen etape III, Asperup sogn sb nr 56, Båg Herred, Odense Amt (Funen)	196 calBCE-56 calCE (2020±126 BP, AAR-13785)	47313	PROVISIONAL_PASS	coverage
+CGG_2_100145.SG	CGG_2_100145	focal	Lillestrand, Bogense sb 21 (Funen)	500-1 calBCE (2200±250 BP)	21685	PROVISIONAL_PASS	coverage
+CGG_2_105313.SG	CGG_2_105313	focal	Vindinge Vest I&II (Zealand/ Region Hovedstaden)	150-310 calCE (1720±80 BP)	40857	PROVISIONAL_PASS	coverage
+CGG_2_105323.SG	CGG_2_105323	focal	Lundbjerggård (Zealand/ Region Hovedstaden)	1-375 calCE (1762±188 BP)	17880	PROVISIONAL_PASS	coverage
+CGG_2_105325.SG	CGG_2_105325	focal	Lundbjerggård (Zealand/ Region Hovedstaden)	1-375 calCE (1762±188 BP)	30482	PROVISIONAL_PASS	coverage
+CGG_2_105326.SG	CGG_2_105326	focal	Lundbjerggård (Zealand/ Region Hovedstaden)	1-375 calCE (1762±188 BP)	30751	PROVISIONAL_PASS	coverage
+CGG_2_106040.SG	CGG_2_106040	focal	Sdr. Trander, Aalborg (Jutland)	1-200 calCE (1850±100 BP)	32593	PROVISIONAL_PASS	coverage
+CGG_2_106490.SG	CGG_2_106490	focal	Stubberup, Oue sogn (Jutland)	360-51 calBCE (2156±154 BP)	14234	PROVISIONAL_PASS	coverage
+CGG_2_106492.SG	CGG_2_106492	focal	Hestbek III (Jutland)	341-47 calBCE (2144±147 BP, AAR 16688)	33724	PROVISIONAL_PASS	coverage
+CGG_2_106495.SG	CGG_2_106495	focal	Vilsted Sogn IX (Jutland)	193 calBCE - 58 calCE (2018±126 BP, AAR-16686)	39832	PROVISIONAL_PASS	coverage
+CGG_2_106496.SG	CGG_2_106496	focal	Sønderup XI (Jutland)	400-206 calBCE (2253±97 BP, AAR 16686)	29417	PROVISIONAL_PASS	coverage
+CGG_2_106518.SG	CGG_2_106518	focal	Stålmosegård (Zealand)	1-175 calCE (1862±87 BP)	19274	PROVISIONAL_PASS	coverage
+CGG_2_106526.SG	CGG_2_106526	focal	Lygtebæk (Jutland)	1200-700 BCE	25991	PROVISIONAL_PASS	coverage
+CGG_2_106530.SG	CGG_2_106530	focal	Aalstrup, Mellergaard (Jutland)	1200-700 BCE	27422	PROVISIONAL_PASS	coverage
+CGG_2_106821.SG	CGG_2_106821	focal	Engbjerg (Zealand/ Smørum)	1-400 calCE (1750±200 BP)	24957	PROVISIONAL_PASS	coverage
+CGG_2_106836.SG	CGG_2_106836	focal	Regstrup (Funen/ Odense)	1-200 calCE (1850±100 BP)	46903	PROVISIONAL_PASS	coverage
+CGG_2_107388.SG	CGG_2_107388	focal	Asnæs (Zealand)	1-200 calCE (1850±100 BP)	15867	PROVISIONAL_PASS	coverage
+CGG_2_107469.SG	CGG_2_107469	focal	Borritshoved (Zealand/ Broskov)	1200-700 BCE	19032	PROVISIONAL_PASS	coverage
+CGG_2_107471.SG	CGG_2_107471	focal	Bulbjerg (Jutland)	1200-700 BCE	27110	PROVISIONAL_PASS	coverage
+CGG_2_107474.SG	CGG_2_107474	focal	Bulbjerg (Jutland)	1-400 calCE (1750±200 BP)	23975	PROVISIONAL_PASS	coverage
+CGG_2_107483.SG	CGG_2_107483	focal	Hvidovre (Zealand)	1-200 calCE (1850±100 BP)	20190	PROVISIONAL_PASS	coverage
+CGG_2_107485.SG	CGG_2_107485	focal	Kildehus (Zealand)	1-200 calCE (1850±100 BP)	49411	PROVISIONAL_PASS	coverage
+CGG_2_107487.SG	CGG_2_107487	focal	Mosede Fort (Zealand)	1-200 calCE (1850±100 BP)	12144	PROVISIONAL_PASS	coverage
+CGG_2_107496.SG	CGG_2_107496	focal	Mosede Fort (Zealand)	1-200 calCE (1850±100 BP)	17874	PROVISIONAL_PASS	coverage
+CGG_2_107497.SG	CGG_2_107497	focal	Mosede Fort (Zealand)	1-200 calCE (1850±100 BP)	14858	PROVISIONAL_PASS	coverage
+CGG_2_107510.SG	CGG_2_107510	focal	Rislev (Zealand)	396-120 calBCE (2208±138 BP, K3599)	40184	PROVISIONAL_PASS	coverage
+CGG_2_107531.SG	CGG_2_107531	focal	Gadevang Mose (Zealand)	1200-700 BCE	21832	PROVISIONAL_PASS	coverage
+CGG_2_107739.SG	CGG_2_107739	focal	Valkenburg Marktveld (Province South-Holland)	70-206 calCE (1812±68 BP, DeA-36907)	29233	PROVISIONAL_PASS	coverage
+CLR24.SG	CLR24	focal	"Le Cailar ""Place de la Saint-Jean"" (Occitanie Region, Gard Department, Nîmes Arrondissement)"	400-300 BCE	288503	Questionable	assessment
+CLR31.SG	CLR31	focal	"Le Cailar ""Place de la Saint-Jean"" (Occitanie Region, Gard Department, Nîmes Arrondissement)"	400-300 BCE	332407	Questionable	assessment
+CLR44.SG	CLR44	focal	"Le Cailar ""Place de la Saint-Jean"" (Occitanie Region, Gard Department, Nîmes Arrondissement)"	400-300 BCE	296947	Questionable	assessment
+CROI1-4.SG	CROI1-4	focal	Oberes Holzackerfeld (Grand Est Region, Haut-Rhin Department, Colmar Arrondissement, Sainte Croix en Plaine)	800-600 BCE	91494	CRITICAL	assessment
+CROI12-2.SG	CROI12-2	focal	Oberes Holzackerfeld (Grand Est Region, Haut-Rhin Department, Colmar Arrondissement, Sainte Croix en Plaine)	800-550 BCE	32857	Questionable	assessment
+FN2.SG	FN2	focal	Freiham-Nord-cemetery (Bayern, Oberbayern, München-Kreisfreie Stadt)	250-350 CE	1104407	Questionable	assessment
+GDF1231.SG	GDF1231	focal	Barbuise les Grèves de Frécul (Grand Est Region, Aube Department, Nogent-sur-Seine Arrondissement)	500-300 BCE	613542	Questionable	assessment
+GDF1264.SG	GDF1264	focal	Barbuise les Grèves de Frécul (Grand Est Region, Aube Department, Nogent-sur-Seine Arrondissement)	500-300 BCE	525689	Questionable	assessment
+GLN29-A.SG	GLN29-A	focal	Gurgy Les Noisats (Bourgogne-Franche-Comté Region, Yonne Department, Auxerre Arrondissement)	300-100 BCE	101550	Questionable	assessment
+I0527.AG	I0527	focal	Melton Quarry (England, East Riding of Yorkshire, North Ferriby)	400-100 BCE	42535	Pass	coverage
+I11148.AG	I11148	focal	Dibbles Farm (England, Somerset, Christon)	407-211 calBCE (2297±30 BP, SUERC-94981)	790991	Questionable	assessment
+I11631.AG	I11631	focal	Tiel-De Reth (Gelderland)	95 calBCE - 109 calCE (2015±30 BP, Poz-101607)	48201	Pass	coverage
+I11669_alt.AG	I11669	focal	Kesznyéten-Szérűskert (Borsod-Abaúj-Zemplén County, Tiszaújváros)	550-350 BCE	810995	Pass	alternate_assay
+I11670_alt.AG	I11670	focal	Kesznyéten-Szérűskert (Borsod-Abaúj-Zemplén County, Tiszaújváros)	550-350 BCE	861657	Pass	alternate_assay
+I11673.AG	I11673	focal	Kesznyéten-Szérűskert (Borsod-Abaúj-Zemplén County, Tiszaújváros)	550-350 BCE	665841	Pass	alternate_assay
+I11673.TW	I11673	focal	Kesznyéten-Szérűskert (Borsod-Abaúj-Zemplén County, Tiszaújváros)	550-350 BCE	227014	Pass	alternate_assay
+I11674_alt.AG	I11674	focal	Kesznyéten-Szérűskert (Borsod-Abaúj-Zemplén County, Tiszaújváros)	550-350 BCE	707900	Pass	alternate_assay
+I11675_alt.AG	I11675	focal	Kesznyéten-Szérűskert (Borsod-Abaúj-Zemplén County, Tiszaújváros)	550-350 BCE	842168	Pass	alternate_assay
+I11680.AG	I11680	focal	Kesznyéten-Szérűskert (Borsod-Abaúj-Zemplén County, Tiszaújváros)	550-350 BCE	862976	Pass	alternate_assay
+I11681_alt.AG	I11681	focal	Kesznyéten-Szérűskert (Borsod-Abaúj-Zemplén County, Tiszaújváros)	550-350 BCE	9350	Pass	coverage
+I11682_alt.AG	I11682	focal	Kesznyéten-Szérűskert (Borsod-Abaúj-Zemplén County, Tiszaújváros)	550-350 BCE	867358	Pass	alternate_assay
+I12102.AG	I12102	focal	Chotín-1A (Nitra Region, Komárno District)	650-500 BCE	17300	Pass	coverage
+I12104.AG	I12104	focal	Chotín-1A (Nitra Region, Komárno District)	650-500 BCE	21251	Pass	coverage
+I12611.AG	I12611	focal	Blackberry Field (England, Wiltshire, Potterne)	1100-800 BCE	8209	Pass	coverage
+I12612.AG	I12612	focal	Blackberry Field (England, Wiltshire, Potterne)	1100-800 BCE	5284	Pass	coverage
+I12613.AG	I12613	focal	Blackberry Field (England, Wiltshire, Potterne)	1100-800 BCE	9770	Pass	coverage
+I12774.AG	I12774	focal	Carsington Pasture Cave (England, Derbyshire, Brassington)	409-383 calBCE (2328±19 BP) [R_combine: (2240±24 BP, OxA-28865), (2460±30 BP, OxA-29233)]	840088	Questionable	assessment
+I13621.AG	I13621	focal	Roquepertuse (Provence-Alpes-Côte d'Azur Region, Bouches-du-Rhône Department, Aix-en-Provence Arrondissement, Velaux)	400-200 BCE	24587	Pass	coverage
+I13681.AG	I13681	focal	Worlebury (England, North Somerset)	400-50 BCE	6283	Pass	coverage
+I13683.AG	I13683	focal	Meare Lake Village West (England, Somerset)	395-208 calBCE (2263±27 BP, SUERC-94973)	6325	Pass	coverage
+I13684.AG	I13684	focal	Meare Lake Village West (England, Somerset)	541-391 calBCE (2373±30 BP, SUERC-94974)	905963	Questionable	assessment
+I13690.AG	I13690	focal	Rowbarrow (England, Wiltshire, Salisbury)	750-408 calBCE (2439±28 BP, SUERC-41691)	15875	Pass	coverage
+I13720.AG	I13720	focal	Roquepertuse (Provence-Alpes-Côte d'Azur Region, Bouches-du-Rhône Department, Aix-en-Provence Arrondissement, Velaux)	400-200 BCE	37193	Questionable	assessment
+I14359.AG	I14359	focal	Wattle Syke (England, West Yorkshire)	150 BCE - 100 CE	18783	Pass	coverage
+I14464.AG	I14464	focal	Chotín-1A (Nitra Region, Komárno District)	650-500 BCE	8161	Pass	coverage
+I14467.AG	I14467	focal	Chotín-1A (Nitra Region, Komárno District)	650-500 BCE	39197	Pass	coverage
+I14468.AG	I14468	focal	Chotín-1A (Nitra Region, Komárno District)	650-500 BCE	43372	Pass	coverage
+I14552_d.AG	I14552	focal	Moulsecoomb (England, Sussex, Brighton)	92 calBCE - 110 calCE (2012±30 BP, SUERC-70741)	131935	Pass	damage_restricted
+I14742.AG	I14742	focal	Cliffs End Farm (England, Kent, Ramsgate)	1011-860 calBCE (2795±20 BP, PSUAMS-7671)	49603	Pass	coverage
+I14743.AG	I14743	focal	Cliffs End Farm (England, Kent, Ramsgate)	779-524 calBCE (2502±30 BP, SUERC-95002)	496391	PROVISIONAL_QUESTIONABLE	assessment
+I14743_d.AG	I14743	focal	Cliffs End Farm (England, Kent, Ramsgate)	779-524 calBCE (2502±30 BP, SUERC-95002)	81356	Pass	damage_restricted
+I14802.AG	I14802	focal	Thame (England, Oxfordshire)	393-206 calBCE (2256±30 BP, SUERC-95010)	359467	Questionable	assessment
+I14803.AG	I14803	focal	Thame (England, Oxfordshire)	370-175 calBCE (2204±30 BP, SUERC-95011)	334232	Questionable	assessment
+I14806.AG	I14806	focal	Thame (England, Oxfordshire)	386-198 calBCE (2224±30 BP, SUERC-95014)	45162	Pass	coverage
+I14858.AG	I14858	focal	Cliffs End Farm (England, Kent, Ramsgate)	396-207 calBCE (2265±30 BP, GrA-37707)	733075	Questionable	assessment
+I14982.AG	I14982	focal	Lovosice (Ústecký Region, Litoměřice District)	800-550 BCE	6330	Pass	coverage
+I16087.AG	I16087	focal	Poláky (Ústecký Region, Chomutov District)	800-550 BCE	17747	Pass	coverage
+I16326.AG	I16326	focal	Stradonice (Central Bohemian Region, Kladno District)	800-550 BCE	499235	Pass	alternate_assay
+I16326.TW	I16326	focal	Stradonice (Central Bohemian Region, Kladno District)	800-550 BCE	223854	Pass	alternate_assay
+I16387.AG	I16387	focal	Trethellan Farm (England, Cornwall, Redruth, Trethellan Water)	300 BCE - 100 CE	4939	Questionable	assessment
+I16390.AG	I16390	focal	Trethellan Farm (England, Cornwall, Redruth, Trethellan Water)	300 BCE - 100 CE	15131	Pass	coverage
+I16410.AG	I16410	focal	Dinorben (Wales, Clwyd)	550-1 BCE	40835	Questionable	assessment
+I16456.AG	I16456	focal	Trethellan Farm (England, Cornwall, Redruth, Trethellan Water)	300 BCE - 100 CE	24862	PROVISIONAL_QUESTIONABLE	assessment
+I16471.AG	I16471	focal	Llanmaes (Wales, Glamorgan, Llantwit Major)	200 BCE - 50 CE	450902	PROVISIONAL_CRITICAL	assessment
+I16471_d.AG	I16471	focal	Llanmaes (Wales, Glamorgan, Llantwit Major)	200 BCE - 50 CE	6839	Pass	damage_restricted
+I16475.AG	I16475	focal	Dinorben (Wales, Clwyd)	550-1 BCE	222574	Questionable	assessment
+I16514.AG	I16514	focal	Dinorben (Wales, Clwyd)	550-1 BCE	12924	Questionable	assessment
+I16593.AG	I16593	focal	Ham Hill (England, Somerset)	382-197 calBCE (2216±30 BP, SUERC-94990)	36368	Pass	coverage
+I16596.AG	I16596	focal	Worlebury (England, North Somerset)	400-50 BCE	6187	Pass	coverage
+I16609.AG	I16609	focal	Suddern Farm (England, Hampshire, Middle Wallop)	341-46 calBCE (2111±31 BP, SUERC-60702)	26777	Pass	coverage
+I16613.AG	I16613	focal	Danebury (England, Hampshire, Nether Wallop)	351-54 calBCE (2147±26 BP, OxA-25954)	17365	Pass	coverage
+I17267.AG	I17267	focal	Danebury (England, Hampshire, Nether Wallop)	450-100 BCE	684438	Pass	alternate_assay
+I17267.TW	I17267	focal	Danebury (England, Hampshire, Nether Wallop)	450-100 BCE	1097133	Pass	alternate_assay
+I17613.AG	I17613	focal	Radovesice-2 (Ústecký Region, Litoměřice District)	400-250 BCE	27564	Questionable	assessment
+I17614.AG	I17614	focal	Radovesice-2 (Ústecký Region, Litoměřice District)	400-300 BCE	26178	Questionable	assessment
+I17669.AG	I17669	focal	Radovesice-1 (Ústecký Region, Litoměřice District)	350-250 BCE	8931	Pass	coverage
+I18213.AG	I18213	focal	Füzesabony-Kettőshalom (Csongrád-Csanád County, Csongrád)	900-650 BCE	765009	Questionable	assessment
+I18216.AG	I18216	focal	Füzesabony-Kettőshalom (Csongrád-Csanád County, Csongrád)	900-700 BCE	11043	Pass	coverage
+I18988.AG	I18988	focal	Győr-Kert-utca (Győr-Moson-Sopron County, Győr)	350-150 BCE	14792	Pass	coverage
+I19037.AG	I19037	focal	Winnall Down (England, Hampshire, Winchester)	400-100 BCE	48655	Pass	coverage
+I19043.AG	I19043	focal	Winnall Down (England, Hampshire, Winchester)	400-100 BCE	16439	Pass	coverage
+I19209.AG	I19209	focal	Yarnton (England, Oxfordshire)	400-200 BCE	2856	Questionable	assessment
+I19361.AG	I19361	focal	Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)	300-200 BCE	6725	Questionable	assessment
+I19587.AG	I19587	focal	Tancred Quarry (England, Scorton)	195 calBCE - 7 calCE (2084±31 BP, SUERC-52142)	45972	Pass	coverage
+I19588.AG	I19588	focal	Tancred Quarry (England, Scorton)	168 calBCE - 11 calCE (2067±31 BP, SUERC-52143)	12089	Questionable	assessment
+I19874.AG	I19874	focal	East Kent Access Road (England, Kent, Ramsgate)	400-200 BCE	784096	Questionable	assessment
+I20062.AG	I20062	focal	Bovenkarspel-Het-Valkje (Noord-Holland, Waterland)	920-806 calBCE (2710±35 BP, GrN-7509)	814018	Pass	alternate_assay
+I20503.AG	I20503	focal	Praha-Jinonice (Prague Region, Prague District, Prague-5)	400-200 BCE	8028	Pass	coverage
+I20507.AG	I20507	focal	Praha-Jinonice (Prague Region, Prague District, Prague-5)	400-200 BCE	6060	Pass	coverage
+I20510.AG	I20510	focal	Praha-Jinonice (Prague Region, Prague District, Prague-5)	400-200 BCE	21116	Pass	coverage
+I20520.AG	I20520	focal	Praha-Jinonice (Prague Region, Prague District, Prague-5)	400-200 BCE	2721	Questionable	assessment
+I20523.AG	I20523	focal	Praha-Jinonice (Prague Region, Prague District, Prague-5)	400-200 BCE	34041	Pass	coverage
+I20620.AG	I20620	focal	Fin Cop Hillfort (England, Derbyshire)	382-204 calBCE (2231±22 BP) [R_combine: (2198±27 BP, OxA-21387), (2285±35 BP, SUERC-26419)]	40856	Pass	coverage
+I20630.AG	I20630	focal	Fin Cop Hillfort (England, Derbyshire)	400-50 BCE	529996	PROVISIONAL_QUESTIONABLE	assessment
+I20630_d.AG	I20630	focal	Fin Cop Hillfort (England, Derbyshire)	400-50 BCE	76221	Pass	damage_restricted
+I20811.AG	I20811	focal	Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)	300-200 BCE	10063	Pass	coverage
+I20812.AG	I20812	focal	Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)	300-200 BCE	31274	Pass	coverage
+I20813.AG	I20813	focal	Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)	300-200 BCE	33419	Pass	coverage
+I20816.AG	I20816	focal	Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)	300-200 BCE	3590	Questionable	assessment
+I20828.AG	I20828	focal	Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)	300-200 BCE	7134	Pass	coverage
+I21400.AG	I21400	focal	Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)	300-200 BCE	19676	Pass	coverage
+I21401.AG	I21401	focal	Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)	300-200 BCE	5376	Questionable	assessment
+I2699.AG	I2699	focal	Hornish Point (Scotland, South Uist)	159 calBCE - 26 calCE (2050±30 BP, SUERC-24241)	54244	Questionable	assessment
+I2824.AG	I2824	focal	Northton (Scotland, Isle of Harris)	41 calBCE - 121 calCE (1977±29 BP, SUERC-68706)	132344	CRITICAL	assessment
+I2859.AG	I2859	focal	Covesea Caves (Scotland, Moray, Covesea)	912-808 calBCE (2714±29 BP, SUERC-68714)	808934	Pass	alternate_assay
+I2860.AG	I2860	focal	Covesea Caves (Scotland, Moray, Covesea)	969-812 calBCE (2738±29 BP, SUERC-68715)	828887	Pass	alternate_assay
+I2861.AG	I2861	focal	Covesea Caves (Scotland, Moray, Covesea)	983-826 calBCE (2757±29 BP, SUERC-68716)	637570	Pass	alternate_assay
+I2861.DG	I2861	focal	Covesea Caves (Scotland, Moray, Covesea)	983-826 calBCE (2757±29 BP, SUERC-68716)	1137916	Pass	alternate_assay
+I2982.AG	I2982	focal	Bu (Scotland, Orkney)	395-207 calBCE (2260±29 BP, SUERC-68733)	810160	Pass	alternate_assay
+I3083.AG	I3083	focal	Putney Foreshore (England, London, River Thames)	387-201 calBCE (2232±29 BP, OxA-14730)	201977	Questionable	assessment
+I3130.AG	I3130	focal	Covesea Caves (Scotland, Moray, Covesea)	984-826 calBCE (2758±29 BP, SUERC-68713)	823804	Pass	alternate_assay
+I3566.AG	I3566	focal	Applecross (Scotland, Highland)	45 calBCE - 108 calCE (1994±23 BP) [R_combine: (1910±32 BP, SUERC-67662), (2070±31 BP, SUERC-73990)]	797010	Pass	alternate_assay
+I3567.AG	I3567	focal	Applecross (Scotland, Highland)	149 calBCE - 21 calCE (2050±21 BP) [R_combine: (2030±28 BP, SUERC-67656), (2075±31 BP, SUERC-73991)]	827684	Pass	alternate_assay
+I5364.AG	I5364	focal	Culver Hole Cave (Wales, West Glamorgan, Gower Peninsula, Port Eynon)	793-567 calBCE (2540±20 BP, PSUAMS-8587)	29197	Pass	coverage
+I5474.AG	I5474	focal	Auchencraw Park (Scotland, Scottish Borders, Cumledge)	151 calBCE - 77 calCE (2030±35 BP, GrA-27298)	40686	Pass	coverage
+I7632.AG	I7632	focal	Slonk Hill (England, Sussex, Brighton)	391-203 calBCE (2246±30 BP, SUERC-70740)	256377	CRITICAL	assessment
+KD042.SG	KD042	focal	Knowe of Skea (Scotland, Orkney, Westray)	1-250 CE	25382	Pass	coverage
+KD071.SG	KD071	focal	Knapton Wold (England, North Yorkshire)	750 BCE - 100 CE	15453	Pass	coverage
+KD072.SG	KD072	focal	Knapton Wold (England, North Yorkshire)	750 BCE - 100 CE	12779	Pass	coverage
+Kivutkalns194.AG	Kivutkalns194	focal	Kivutkalns (Vidzeme Region, Salaspils District)	407-228 calBCE (2298±28 BP, Hela-3737)	132007	CRITICAL	assessment
+Kivutkalns222_alt.AG	Kivutkalns222	focal	Kivutkalns (Vidzeme Region, Salaspils District)	745-404 calBCE (2423±26 BP, Hela-3736)	646777	Questionable	assessment
+MBG001.AG	MBG001	focal	Magdalenenberg (Baden-Württemberg, Villingen-Schwenningen)	650-500 BCE	17757	Pass	coverage
+MBG011.AG	MBG011	focal	Magdalenenberg (Baden-Württemberg, Villingen-Schwenningen)	650-500 BCE	24748	Pass	coverage
+MBG012.AG	MBG012	focal	Magdalenenberg (Baden-Württemberg, Villingen-Schwenningen)	650-500 BCE	23451	Pass	coverage
+MBG014.AG	MBG014	focal	Magdalenenberg (Baden-Württemberg, Villingen-Schwenningen)	650-500 BCE	18837	Pass	coverage
+MJ-14.SG	MJ-14	focal	Medvyn-1 (Kyiv Oblast, Bila Tserkva District, Medvyn Municipality)	769-516 calBCE (2480±22 BP) [R_Combine: (2500±30 BP, Poz-), (2460±30 BP, Poz-)]	135354	Pass	alternate_assay
+MJ-16.SG	MJ-16	focal	Medvyn-1 (Kyiv Oblast, Bila Tserkva District, Medvyn Municipality)	755-414 calBCE (2455±30 BP, Poz-)	259309	Pass	alternate_assay
+MJ-36.SG	MJ-36	focal	Komariv-1 (Chernivtsi Oblast, Dnistrovskyi District, Kelmentsi Municipality)	247-404 calCE (1735±30 BP, Poz-)	22438	Pass	coverage
+MX265.AG	MX265	focal	Singen (Baden-Württemberg, Freiburg, Konstanz)	757-421 calBCE (2464±23 BP, BE-9205.1.1)	452529	Questionable	assessment
+PCA0001.SG	PCA0001	focal	Kowalewko (Greater Poland Province, Oborniki County)	59-229 calCE	102242	Questionable	assessment
+PCA0004.SG	PCA0004	focal	Kowalewko (Greater Poland Province, Oborniki County)	50-250 BCE	35146	Pass	coverage
+PCA0029.SG	PCA0029	focal	Kowalewko (Greater Poland Province, Oborniki County)	200-1 BCE	43270	Pass	coverage
+PCA0032.SG	PCA0032	focal	Kowalewko (Greater Poland Province, Oborniki County)	150-1 BCE	27994	Pass	coverage
+PCA0037.SG	PCA0037	focal	Kowalewko (Greater Poland Province, Oborniki County)	50-250 BCE	25562	Pass	coverage
+PCA0038.SG	PCA0038	focal	Kowalewko (Greater Poland Province, Oborniki County)	100-300 CE	5157	Pass	coverage
+PCA0047.SG	PCA0047	focal	Kowalewko (Greater Poland Province, Oborniki County)	4-131 calCE	10392	Pass	coverage
+PCA0057.SG	PCA0057	focal	Kowalewko (Greater Poland Province, Oborniki County)	45-77 calCE	14692	Pass	coverage
+PCA0060.SG	PCA0060	focal	Kowalewko (Greater Poland Province, Oborniki County)	50-200 BCE	816056	Questionable	assessment
+PCA0060_d.SG	PCA0060	focal	Kowalewko (Greater Poland Province, Oborniki County)	50-200 BCE	7645	Pass	damage_restricted
+PCA0088.SG	PCA0088	focal	Masłomęcz (Lublin Province, Hrubieszów County, Hrubieszów)	211-383 calCE	331407	Questionable	assessment
+PCA0090.SG	PCA0090	focal	Masłomęcz (Lublin Province, Hrubieszów County, Hrubieszów)	200-400 CE	31188	Pass	coverage
+PCA0091.SG	PCA0091	focal	Masłomęcz (Lublin Province, Hrubieszów County, Hrubieszów)	200-400 CE	3492	Questionable	assessment
+PCA0099.SG	PCA0099	focal	Masłomęcz (Lublin Province, Hrubieszów County, Hrubieszów)	200-400 CE	2687	Questionable	assessment
+PCA0102.SG	PCA0102	focal	Masłomęcz (Lublin Province, Hrubieszów County, Hrubieszów)	200-400 CE	145343	Questionable	assessment
+PCA0105.SG	PCA0105	focal	Masłomęcz (Lublin Province, Hrubieszów County, Hrubieszów)	200-400 CE	24345	Pass	coverage
+PCA0109.SG	PCA0109	focal	Masłomęcz (Lublin Province, Hrubieszów County, Hrubieszów)	200-400 CE	2720	Questionable	assessment
+PCA0113.SG	PCA0113	focal	Masłomęcz (Lublin Province, Hrubieszów County, Hrubieszów)	200-400 CE	42948	Pass	coverage
+PCA0455.SG	PCA0455	focal	Czarnówko (Pomeranian Province, Lębork County, Nowa Wieś Lęborska)	100-300 CE	5884	Pass	coverage
+PCA0457.SG	PCA0457	focal	Czarnówko (Pomeranian Province, Lębork County, Nowa Wieś Lęborska)	100-300 CE	4196	Questionable	assessment
+PCA0481.SG	PCA0481	focal	Pruszcz Gdański (Pomeranian Province, Gdańsk, Pruszcz Gdański)	100-300 CE	44522	Pass	coverage
+PCA0485.SG	PCA0485	focal	Pruszcz Gdański (Pomeranian Province, Gdańsk, Pruszcz Gdański)	100-300 CE	2796	Questionable	assessment
+PCA0489.SG	PCA0489	focal	Pruszcz Gdański (Pomeranian Province, Gdańsk, Pruszcz Gdański)	100-300 CE	22349	Pass	coverage
+PCA0490.SG	PCA0490	focal	Pruszcz Gdański (Pomeranian Province, Gdańsk, Pruszcz Gdański)	100-300 CE	3334	Questionable	assessment
+PCA0494.SG	PCA0494	focal	Pruszcz Gdański (Pomeranian Province, Gdańsk, Pruszcz Gdański)	100-300 CE	27647	Pass	coverage
+PCA0500.SG	PCA0500	focal	Pruszcz Gdański (Pomeranian Province, Gdańsk, Pruszcz Gdański)	100-300 CE	16464	Pass	coverage
+PCA0522.SG	PCA0522	focal	Pruszcz Gdański (Pomeranian Province, Gdańsk, Pruszcz Gdański)	100-300 CE	27239	Pass	coverage
+PCA0527.SG	PCA0527	focal	Czarnówko (Pomeranian Province, Lębork County, Nowa Wieś Lęborska)	100-300 CE	17583	Pass	coverage
+PCA0528.SG	PCA0528	focal	Czarnówko (Pomeranian Province, Lębork County, Nowa Wieś Lęborska)	100-300 CE	5605	Pass	coverage
+PCA0531.SG	PCA0531	focal	Czarnówko (Pomeranian Province, Lębork County, Nowa Wieś Lęborska)	100-300 CE	31557	Pass	coverage
+R11553.SG	R11553	focal	Marxberg Necropolis (Grand Est Region, Moselle Department, Sarrebourg Arrondissement, Pons Saravi)	100-450 CE	934449	Questionable	assessment
+RISE598.SG	RISE598	focal	Turlojiškė (Marijampole County, Kalvarija Municipality)	906-477 calBCE (2590±75 BP, Ua-16681)	16507	Pass	coverage
+Turlojiske3.AG	Turlojiske3	focal	Turlojiškė (Marijampole County, Kalvarija Municipality)	1015-797 calBCE (2736±60 BP, Vs-1188)	470752	Questionable	assessment
+UKR005_Saag.SG	UKR005_Saag	focal	Kartal (Lower Danube, Odesa)	900-700 BCE	17977	Pass	coverage
+UKR052.SG	UKR052	focal	Maslyny (Crimea, Crimea )	150-1 BCE	48760	Pass	coverage
+UKR053.SG	UKR053	focal	Maslyny (Crimea, Crimea )	150-1 BCE	30530	Pass	coverage
+UKR116_Saag_alt.SG	UKR116_Saag	focal	Karavan (Forest-steppe, Siversky Donets basin, Kharkiv)	775-516 calBCE (2491±28, UBA-48155)	206701	PROVISIONAL_PASS	alternate_assay
+UKR153.SG	UKR153	focal	Oleksandrivskyi necropolis (Left bank of Ingul, Mykolaiv)	746-401 calBCE (2415±30, UBA-48171)	445867	Questionable	assessment
+UKR153_d.SG	UKR153	focal	Oleksandrivskyi necropolis (Left bank of Ingul, Mykolaiv)	746-401 calBCE (2415±30, UBA-48171)	37480	Pass	damage_restricted
+UN129.SG	UN129	focal	Urville-Nacqueville (Normandie Region, Manche Department, Cherbourg-en-Cotentin Arrondissement)	150-50 BCE	166882	Pass	alternate_assay
+V7.SG	V7	focal	Ilmandu-3 (Harju County, Harku Municipality, Ilmandu Village)	775-421 calBCE (2484±41 BP, UBA-26113)	17574	Pass	coverage
+V8.SG	V8	focal	Ilmandu-3 (Harju County, Harku Municipality, Ilmandu Village)	746-397 calBCE (2405±35 BP, Poz-98215)	11546	Pass	coverage
+VII3.SG	VII3	focal	Poanse-1 (Pärnu County, Lääneranna Municipality, Poanse Village)	379-173 calBCE (2205±35 BP, Poz-98209)	12575	Pass	coverage
+X09.SG	X09	focal	Lõokese (Harju County, Kuusalu Municipality, Muuksi Village)	815-771 calBCE (2606±28 BP, SUERC-80025)	18832	Pass	coverage
+X12.SG	X12	focal	Napa-4 (Ida-Viru County, Lüganuse Municipality, Purtse Village)	896-787 calBCE (2652±26 BP, SUERC-80011)	25264	Pass	coverage
+X13.SG	X13	focal	Lastekangur-2 (Harju County, Jõelähtme Municipality, Rebala Village)	774-481 calBCE (2485±30 BP, Hela-2127)	18076	Pass	coverage
+X19.SG	X19	focal	Parna-1 (Harju County, Tallinn, Lasnamäe Town)	1200-400 BCE	8409	Pass	coverage
+ful001.SG	ful001	focal	Fullero (Uppsala län, Uppsala)	242-385 calCE	90741	Questionable	assessment
+scy006.WGC	scy006	focal	Starosillіa-1 (Cherkasy Oblast, Cherkasy District, Mliiv Municipality)	800-400 BCE	16464	Pass	coverage
+HUN001.AG	HUN001	jewish_anchor	Budapest-Vezér-utca (Pest County, Dunakeszi)	261-428 calCE (1670±22 BP)	136447	Questionable	assessment
