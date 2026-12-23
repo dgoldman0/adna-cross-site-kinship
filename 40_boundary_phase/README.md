@@ -6,15 +6,18 @@ Separating latent inheritance state from observed phase orientation—and
 solving the resulting factored space on a fine `0.125 cM` grid in linear
 $O(B \cdot S)$ time—reduces direct confusion between genuine sharing endpoints
 and phase switches to near zero (`0/480` phase errors called as boundaries and
-`0/960` boundaries called as phase errors on held-out `10 cM PDS` windows), raises combined-event boundary localization within
-`0.5 cM` by `40–49` percentage points over unchanged Study 39 at `10 cM`, and
-holds withheld-allele accuracy at `98.1–98.7%` across combined events. At the
-same time, the model failed the pre-registered whole-interval advancement bar
-(`0/8` cells passing all three simulation gates jointly): residual short-tail
-extensions of partial sharing still account for every remaining false
-whole-interval call, severe coverage or marker-density loss still pushes
-whole-interval false discovery above `5%`, and three specific topological
-regimes remain algebraically indistinguishable regardless of grid resolution.
+`0/960` boundaries called as phase errors on held-out `10 cM PDS` windows),
+raises combined-event boundary localization within `0.5 cM` by `40–49`
+percentage points over unchanged Study 39 at `10 cM`, and holds withheld-allele
+accuracy at `98.1–98.7%` across combined events. At the same time, the model
+failed the pre-registered whole-interval advancement bar (`0/8` cells passing
+all three simulation gates jointly): residual short-tail extensions of partial
+sharing still account for nearly all remaining false whole-interval calls
+(`198/200` across all eight layout–length cells), nominal 90% boundary credible
+intervals under-cover (`75.9–89.9%` layout averages), severe coverage or
+marker-density loss pushes whole-interval false discovery above `5%`, and three
+specific topological regimes remain algebraically indistinguishable regardless
+of grid resolution.
 
 This study extends [Study 38](../38_shared_copy/README.md) and
 [Study 39](../39_phased_copy/README.md) within the broader inverted-search
@@ -91,6 +94,13 @@ to uncalibrated $\tau = 1.0$ (e.g., `0.3931 -> 0.1788` on `PDS 10 cM`,
 `0.4209 -> 0.1719` on `PDDS 10 cM`) and lowered Expected Calibration Error to
 `0.007–0.031` across `PDS`, `PDDS`, and `PPS` (`0.053–0.066` on sparse `PSS`,
 where posteriors erred slightly on the conservative/underconfident side).
+However, calibrating $\hat{\tau}$ on five-class event probabilities did not
+simultaneously calibrate spatial boundary intervals: across
+[outputs/localization_boundary.tsv](outputs/localization_boundary.tsv), nominal
+90% boundary credible intervals covered the true boundary on average in `75.9%`
+(`PPS`), `76.6%` (`PDDS`), `82.9%` (`PDS`), and `89.9%` (`PSS`) of trials
+(individual scenario cells ranging `61.3–95.0%`), indicating that breakpoint
+posterior widths remain too narrow on sharp transitions.
 
 ![Held-out 5-class confusion matrix, reliability calibration, whole-interval recall, and 11-condition stress sensitivity.](figures/classification_calibration.png)
 
@@ -117,13 +127,14 @@ by `+4.9` to `+27.6` percentage points over unchanged Study 39 across all
 three-person layouts (`PDS`, `PSS`, `PPS`). Yet on `5 cM PDDS`, marginalizing
 over `175` noncommon four-person states diluted `sumprod`'s whole-interval
 margin (`54.1%` recall vs. `76.4%` for `viterbi_dp` and `77.0%` for Study 39).
-More fundamentally, all remaining whole-interval false calls in the primary
-three-person comparisons (`17/17` on `PDS 5 cM`, `30/30` on `PDS 10 cM`,
-`18/18` on `PSS 5 cM`, `40/40` on `PSS 10 cM`; `105/105` pooled) still
-originated from partial-sharing boundaries near an interval edge where a single
-sparse participant left only a `~1–2 cM` nonshared tail with few opposing
-alleles—showing that short-tail extension error is an information limit of
-sparse single-allele tails rather than solely a phase artifact.
+More fundamentally, partial-sharing boundaries still accounted for `198/200`
+(`99.0%`) of remaining whole-interval false calls across all eight layout–length
+cells (`17/17` on `PDS 5 cM`, `30/30` on `PDS 10 cM`, `18/19` on `PSS 5 cM`,
+`40/41` on `PSS 10 cM`, `16/16` on `PDDS 5 cM`, `32/32` on `PDDS 10 cM`,
+`18/18` on `PPS 5 cM`, `27/27` on `PPS 10 cM`), where a single sparse
+participant left only a `~1–2 cM` nonshared tail with few opposing alleles—
+showing that short-tail extension error is an information limit of sparse
+single-allele tails rather than solely a phase artifact.
 
 ---
 
@@ -223,27 +234,35 @@ inference on buckets `3–4` and allele readout on bucket `2`.
   [outputs/emp_control_summary.tsv](outputs/emp_control_summary.tsv)). On the
   `23` (`5 cM`) and `21` (`10 cM`) real Mendelian sibling crossovers
   ([outputs/emp_crossover_summary.tsv](outputs/emp_crossover_summary.tsv)),
-  `sumprod` localized `21/23` (`91.3%`, `MAE 0.23 cM`) natural `5 cM`
-  crossovers within `0.5 cM` versus `18/23` (`78.3%`) for Study 39; when a
-  controlled phase switch was placed `1.5 cM` away on `10 cM PDS`, `sumprod`
-  recovered `16/21` (`76.2%`) boundaries and `16/21` (`76.2%`) phase switches
-  within `0.5 cM`, whereas unchanged Study 39 fell to `3/21` (`14.3%`). Placing
-  the controlled switch directly on the real crossover (`0.0 cM`) shifted
-  `18/23` (`5 cM`) and `14/21` (`10 cM`) calls to `genuine_boundary` while
-  keeping boundary localization at `82.6–90.5%`, empirically reproducing
-  Identifiability Theorem 2 on real human chromosomes.
+  `sumprod` localized `21/23` (`91.3%`, `MAE 0.23 cM`) natural `5 cM` and
+  `18/21` (`85.7%`) natural `10 cM` crossovers within `0.5 cM` versus `18/23`
+  (`78.3%`) and `13/21` (`61.9%`) for Study 39; when a controlled phase switch
+  was placed `1.5 cM` away on `10 cM PDS`, `sumprod` recovered `16/21`
+  (`76.2%`) boundaries and `16/21` (`76.2%`) phase switches marginally within
+  `0.5 cM` (vs. `3/21`, `14.3%`, for Study 39), and localized **both events
+  jointly within `0.5 cM` in the same window** in `14/21` trials at `1.5 cM`
+  separation (`15/19` at `5 cM`), `8/21` at `0.5 cM` (`14/23` at `5 cM`), and
+  `0/21` at coincidence (`1/23` at `5 cM`). Placing the controlled switch
+  directly on the real crossover (`0.0 cM`) shifted `18/23` (`5 cM`) and
+  `14/21` (`10 cM`) calls to `genuine_boundary` while keeping boundary
+  localization at `82.6–90.5%`, empirically reproducing Identifiability
+  Theorem 2 on real human chromosomes.
 - **External pairwise comparison (`ancIBD`):** Running `ancIBD`
   (`hapBLOCK_chrom`, 5-state HMM with phase-jump transitions) on the same
   `chr20` family pairs ([outputs/emp_ancibd.tsv](outputs/emp_ancibd.tsv),
   [outputs/emp_ancibd_comparison.tsv](outputs/emp_ancibd_comparison.tsv))
   showed complete invariance to three controlled `25 cM`-spaced phase switches
   (because `ancIBD` itself uses a pairwise phase-jump HMM). Across the `15`
-  real nuclear crossovers visible as pairwise `IBD0 <-> IBD1` transitions,
+  real nuclear crossovers with a matched `ancIBD` endpoint within `3 cM`,
   multi-person `sumprod` (using unphased `D` and `80%`-sparse `S`) localized
   `15/15` within `0.5 cM` (mean `0.22 cM`) alongside full-phased-diploid
-  `ancIBD`'s `12/15` (mean `0.26 cM`), while also resolving all `8` parental
-  `IBD1 <-> IBD2` crossovers (`sumprod` error `< 0.20 cM` on all `8/8`) that
-  are invisible to standard 5-state pairwise `ancIBD`.
+  `ancIBD`'s `12/15` (mean `0.26 cM`). Among the remaining `8` crossovers with
+  no `ancIBD` endpoint within `3 cM`, `sumprod` localized `7/8` within
+  `0.20 cM` (`0.01–0.18 cM`) and missed `1/8` (`HG03642` father at `108.51 cM`,
+  near the telomere) by `1.28 cM`. Defining visibility via `3 cM` endpoint
+  proximity is a geometric matching rule and does not by itself independently
+  determine whether an unmatched crossover was an `IBD1 <-> IBD2` transition or
+  an endpoint missed near the chromosome end.
 - **Independent pedigree-free GLIMPSE2 ancient family (Västerhus, `chr14` &
   `chr22`):** Unlike trio-phased 1000 Genomes genomes, the medieval Västerhus
   parents (`mbv190`, `mbv111`, tested with son `mbv250` unphased and daughter

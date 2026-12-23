@@ -279,25 +279,24 @@ def fig3_empirical_families():
         [float(r["ancibd_err_cm"]) for r in vis],
         [float(r["sp_err_cm"]) for r in vis],
         c="#1b6ca8", s=45, edgecolor="white", lw=0.6, zorder=3,
-        label=f"IBD0↔IBD1 visible to ancIBD (n={len(vis)})",
+        label=f"Matched ancIBD endpoint ≤3 cM (n={len(vis)})",
     )
-    # Plot IBD1<->IBD2 crossovers along right margin showing ancIBD cannot detect them
     y_inv = [float(r["sp_err_cm"]) for r in invis]
     axB.scatter(
         [1.92] * len(y_inv), y_inv,
         c="#d95f02", marker="D", s=42, edgecolor="white", lw=0.6, zorder=3,
-        label=f"IBD1↔IBD2 (unseen by 5-state ancIBD, n={len(invis)})",
+        label=f"No ancIBD endpoint ≤3 cM (n={len(invis)})",
     )
     axB.axvline(0.5, color="#888888", ls=":", lw=1.0)
     axB.axhline(0.5, color="#888888", ls=":", lw=1.0)
     axB.axvline(1.85, color="#bbbbbb", ls="--", lw=0.9)
-    axB.text(1.92, 0.96, "unseen\nby ancIBD", ha="center", va="top", fontsize=6.8, color="#d95f02")
-    axB.set_xlim(-0.05, 2.08)
-    axB.set_ylim(-0.04, 1.05)
+    axB.text(1.92, 0.72, "no nearby\nancIBD\nendpoint", ha="center", va="center", fontsize=6.6, color="#d95f02")
+    axB.set_xlim(-0.05, 2.12)
+    axB.set_ylim(-0.05, 1.45)
     axB.set_xlabel("ancIBD endpoint error vs. Mendelian bracket (cM)")
     axB.set_ylabel("Study 40 sumprod error (cM)")
     axB.set_title("B. External ancIBD vs. sumprod (chr20, 5 cM)")
-    axB.legend(loc="upper center", fontsize=6.8, frameon=False)
+    axB.legend(loc="upper center", fontsize=6.7, frameon=True, facecolor="white", framealpha=0.9, edgecolor="none")
     axB.grid(alpha=0.22)
 
     # Panel C: Withheld-allele transmission accuracy (1000G chr20 & Västerhus GLIMPSE2)

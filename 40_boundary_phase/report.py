@@ -647,22 +647,28 @@ def build_all(folder):
     if emp_xo:
         for k, g in group_by(emp_xo, "source", "boundary_kind", "layout", "length", "condition", "truth_class"):
             n = len(g)
-            sp_b_ok05 = s39_b_ok05 = sp_s_ok05 = 0
+            sp_b_ok05 = s39_b_ok05 = sp_s_ok05 = sp_both_ok05 = 0
             b_errs = []
             for r in g:
                 b_true = float(r["b_cm"])
                 L = float(r["length"])
+                b_hit = False
                 if r["sp_b_map"] != "NA":
                     err = abs(float(r["sp_b_map"]) - b_true)
                     b_errs.append(err)
                     if r["sp_map"] in ("genuine_boundary", "combined") and r["sp_side"] == r["truth_side"] and err <= 0.5 + 1e-9:
                         sp_b_ok05 += 1
+                        b_hit = True
                 if r["s39_alt"] == r["truth_side"] and float(r["s39_pooled"]) < 0:
                     if abs(int(r["s39_altcut"]) * L / 8.0 - b_true) <= 0.5 + 1e-9:
                         s39_b_ok05 += 1
+                s_hit = False
                 if r["s_cm"] != "NA" and r["sp_s_map"] != "NA":
                     if r["sp_map"] in ("phase_error", "combined") and abs(float(r["sp_s_map"]) - float(r["s_cm"])) <= 0.5 + 1e-9:
                         sp_s_ok05 += 1
+                        s_hit = True
+                if b_hit and s_hit:
+                    sp_both_ok05 += 1
             out["emp_crossover_summary"].append(
                 dict(
                     **k,
@@ -677,6 +683,8 @@ def build_all(folder):
                     s39_b_ok05=ratio(s39_b_ok05, n),
                     sp_b_mae=mean_std(b_errs)[0],
                     sp_s_ok05=ratio(sp_s_ok05, n) if k["truth_class"] == "combined" else "NA",
+                    sp_both_ok05=ratio(sp_both_ok05, n) if k["truth_class"] == "combined" else "NA",
+                    sp_both_n=sp_both_ok05 if k["truth_class"] == "combined" else "NA",
                 )
             )
 
