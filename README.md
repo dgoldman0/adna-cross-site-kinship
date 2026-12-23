@@ -126,6 +126,8 @@ The [Study 28 follow-up](03_adaptive_kinship/followup/README.md) compared 152 po
 
 - [Study 39. Which chromosome copy did they inherit?](39_phased_copy/README.md) tested phased and sparse observations together. In five modern families the model chose the transmitted parental allele correctly at 98.9% of informative sites in 5 cM windows already labeled as shared. It often missed the boundary when sharing ended inside a window.
 
+- [Study 40. Distinguishing inheritance boundaries from phase errors](40_boundary_phase/README.md) factors inheritance state from phase orientation on a 0.125 cM grid using linear-time cutpoint-marginalized DP and an unconstrained factorial HMM. Across held-out chromosome 20 simulations, 1000 Genomes nuclear/three-generation/half-sibling families, external ancIBD checks, and pedigree-free GLIMPSE2 Västerhus genomes, the factored model reduces boundary-vs-phase confusion to near zero and rescues combined-event localization and allele readout while identifying topological unidentifiability limits and showing that whole-interval discovery remains bounded by short-tail sparse extensions.
+
 ### Proposed regional studies
 
 | Study | Proposed investigations |

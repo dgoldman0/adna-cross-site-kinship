@@ -1,0 +1,5 @@
+layout	tau	pen_b	pen_s	rho_z	rho_phi	theta_conf	theta_tv	cal_resolved_cov	cal_resolved_acc
+PDS	0.5	4.0	4.0	0.04	0.04	0.55	0.05	0.963737	0.934281
+PSS	0.6	4.5	4.5	0.08	0.08	0.55	0.05	0.914052	0.911813
+PDDS	0.5	5.0	5.0	0.04	0.04	0.55	0.05	0.970925	0.936285
+PPS	0.5	4.0	4.0	0.04	0.04	0.55	0.05	0.975785	0.930515

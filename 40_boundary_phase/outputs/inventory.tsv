@@ -1,0 +1,7 @@
+pop	split	superpop	eligible	frequency	donors
+JPT	train	EAS	104	40	64
+TSI	train	EUR	107	40	67
+CDX	test	EAS	93	40	53
+FIN	test	EUR	99	40	59
+STU	test	SAS	88	40	48
+ACB	test	AFR	56	40	16
