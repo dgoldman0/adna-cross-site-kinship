@@ -35,6 +35,8 @@ def prepare(inputs,out):
         require(r["sha256"]==FROZEN[r["file"]],r)
     files.extend(record(PREVIOUS/(s+".py"),"Study 38") for s in
                  ("prepare","simulate","likelihood","families"))
+    require(files[2]["sha256"]=="a925c112a1085faf01332bef0707b7f0304079fbd974a82de402d248037ea48b",
+            "chromosome 21 file differs from the validated archive")
     people,pool,pops,families=pedigree(inputs)
     counts=Counter(pops[p][0] for p in pool)
     inventory=[]

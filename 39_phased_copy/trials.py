@@ -43,7 +43,7 @@ def observe(h,layout,rand,missing,errors,flip,bad=False):
     return y
 
 
-def replicate(panel,pop,length,layout,case,rep):
+def replicate(panel,pop,length,layout,case,rep,supplement=None):
     n=len(layout)
     cases=patterns(n)
     rng=np.random.default_rng([SEED,(TRAIN+TEST).index(pop),length,
@@ -75,6 +75,9 @@ def replicate(panel,pop,length,layout,case,rep):
         y=observe(h,layout,rand,missing,errors,direction^(exchange&(x>=switch)),cond=="combined")
         f=badref if cond in ("reference","combined") else freq
         key=dict(pop=pop,length=length,layout=layout,case=case,rep=rep,condition=cond)
+        if supplement is not None:
+            supplement(key,y,f,tv,x,count,copies)
+            return
         record,_=model(layout).compare(y[:count],f[:count],tv[:count],x[:count])
         row=dict(**key,start=start,direction=direction,truth_side=side,
                  endpoint=round(boundary,8) if side!="none" else "NA",

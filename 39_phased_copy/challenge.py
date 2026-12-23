@@ -2,7 +2,6 @@
 from pathlib import Path
 import argparse
 from hashlib import sha256
-from collections import Counter
 import numpy as np
 
 from panel import ROOT,hashed,record,read,save,require
@@ -110,7 +109,7 @@ def flip(a,b,r,t):
     return False if x==(t,r) else True if x==(r,t) else None
 
 
-def regions(a,chrom,targets,fields,raw,names,snp,loci,diploids):
+def regions(a,chrom,targets,fields,raw,names,snp,loci,diploids,direct):
     import h5py
     pops={r["sample"]:r["pop"] for r in read(a.reference/"meta_df_all.csv")}
     with h5py.File(a.reference/f"chr{chrom}.hdf5") as f:
@@ -177,6 +176,13 @@ def regions(a,chrom,targets,fields,raw,names,snp,loci,diploids):
                     v[usable]=np.where(r==3,-1,r==0)
                     columns.append(v)
             y=np.column_stack(columns)
+            for person,kind,obs in zip(who,layout,columns):
+                if kind=="S":
+                    valid=keep&(obs>=0)
+                    direct.append(dict(case=row["case"],span=row["span"],library=library,
+                                       target=who[0],burial=person,n=int(valid.sum()),
+                                       h0=int((obs[valid]!=anchor[valid,0]).sum()),
+                                       h1=int((obs[valid]!=anchor[valid,1]).sum())))
             observed=keep&(columns[-1]>=0)
             pair=dict(case=row["case"],span=row["span"],library=library,layout=layout,
                       length=round(float(span),5),polarity=round(float(corr),5),pair_n=int(observed.sum()),
@@ -211,13 +217,14 @@ def run(a):
     required=sorted({p for r in targets for p,k in zip(r["people"].split(","),r["layout"]) if k=="D"})
     loci,dip=load_array(a,required)
     snp=manifest(a.snp)
-    pairs,all_scores=[],[]
+    pairs,all_scores,direct=[],[],[]
     for c in (2,1,3,7):
         rows=[r for r in targets if int(r["chrom"])==c]
-        for pair,scores in regions(a,c,rows,fields,raw,names,snp[c],loci[c],dip):
+        for pair,scores in regions(a,c,rows,fields,raw,names,snp[c],loci[c],dip,direct):
             pairs.append(pair)
             if scores:
                 all_scores.extend(scores)
+    save(a.out/"direct.tsv",direct)
     save(a.out/"challenges.tsv",all_scores)
     save(a.out/"libraries.tsv",pairs)
     print(len(pairs),len(all_scores))

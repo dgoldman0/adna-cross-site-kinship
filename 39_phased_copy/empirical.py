@@ -11,7 +11,7 @@ def encoded(h,x,change):
     return np.where(x>=change,h[:,0]+2*h[:,1],2*h[:,0]+h[:,1])
 
 
-def run(a):
+def run(a,supplement=None):
     panel=Panel(a.inputs,a.panel)
     groups=group_ids(panel.families)
     refs={k:frequency(panel.h,[panel.idx[p] for p in panel.eligible
@@ -64,11 +64,15 @@ def run(a):
                                 # The third column is hidden. Only the first child is a predictor.
                                 withheld=np.column_stack((encoded(h[held,arm],z,change),first[held],
                                                            np.full(len(held),-1)))
+                                if supplement is not None and condition=="ordinary":
+                                    supplement(key,withheld,freq[held],tv[held],t,g[held,arm]==1)
                                 for stats in allele_loss(withheld,layout,freq[held],tv[held],z,t,
                                                          g[held,arm]==1,result,family=True):
                                     check.append(dict(**key,**stats))
     require(len(who)==len(set(r["family"] for r in who))==5,"two-child families")
     require(len(control)==1194 and len(set(r["family"] for r in control))==594,"controls")
+    if supplement is not None:
+        return
     for name,rows in (("siblings",outcomes),("families",who),("controls",control),("transmissions",check)):
         print(name,len(rows))
         save(a.out/(name+".tsv"),rows)

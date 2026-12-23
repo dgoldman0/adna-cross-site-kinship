@@ -6,6 +6,8 @@ import numpy as np
 from panel import LAYOUTS
 from model import model,orient,allele_loss
 from likelihood import signature,Scores
+from supplement import combined,masses
+from likelihood import posterior,channels
 from trials import patterns,POS,observe
 
 
@@ -101,6 +103,24 @@ class Checks(unittest.TestCase):
         b=losses()
         self.assertEqual(a["joint"],b["joint"])
         self.assertNotEqual(a["correct"],b["correct"])
+
+    def test_secondary_sharing(self):
+        for l in ("DS","SS","DDS"):
+            y=np.array(list(product(*(range(3 if k=="D" else 2) for k in l))))
+            f=np.full(len(y),.34)
+            a,b=masses(y,l,f)
+            self.assertAlmostEqual(a.sum(),1.)
+            self.assertAlmostEqual(b.sum(),1.)
+            np.testing.assert_allclose(combined(y,l,f,0.),posterior(y,l.count("D"),f))
+            joint=np.zeros_like(b)
+            for pattern in product([0,1],repeat=len(l)):
+                target=pattern[0]
+                mass=np.full(len(y),np.prod([.34 if x else .66 for x in pattern]))
+                for j,kind in enumerate(l):
+                    other=pattern[min(j+1,len(l)-1)]
+                    mass*=channels(kind=="D",.01)[target+other,y[:,j]]
+                joint[:,target]+=mass
+            np.testing.assert_allclose(b,joint)
 
     def test_exchange_preserves_dosage(self):
         h=np.array([[[0,1],[1,1],[0,1]],[[1,0],[0,1],[1,1]]])

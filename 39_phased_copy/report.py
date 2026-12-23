@@ -153,6 +153,26 @@ def build(folder):
             ts_margin=ts["phase"],tv_margin=tv["phase"],weaker=weakest,pooled=pooled["phase"],
             pooled_alt=pooled["alt"],cut=pooled["altcut"],tv_alt=tv["alt"],tv_cut=tv["altcut"],
             exclude_last=pooled[last],exclude_last_tv=tv[last]))
+    for k,g in group(trials,*DIMS):
+        if k["condition"]!="ordinary":
+            continue
+        for m in METHODS:
+            calls=[r for r in g if r["eligible"]=="1" and float(r[m])>0]
+            tp=sum(r["case"] in POS for r in calls)
+            pos=sum(r["case"] in POS for r in g)
+            tables["zero"].append(dict(**k,method=m,positives=pos,calls=len(calls),recovered=tp,
+                                      recall=ratio(tp,pos),fdf=ratio(len(calls)-tp,len(calls))))
+    for k,g in group(sib,*DIMS,"truth"):
+        tables["paired_family"].append(dict(**k,windows=len(g),
+                    both=sum(r["phase_hit"] and r["unordered_hit"] for r in g),
+                    phase_only=sum(r["phase_hit"] and not r["unordered_hit"] for r in g),
+                    unordered_only=sum(not r["phase_hit"] and r["unordered_hit"] for r in g),
+                    neither=sum(not r["phase_hit"] and not r["unordered_hit"] for r in g)))
+    for k,g in group(read(folder,"masked"),"source","length","layout","case","mask","view","method"):
+        n,h,y=(sum(int(r[t]) for r in g) for t in ("sites","high","right"))
+        tables["hidden"].append(dict(**k,windows=sum(int(r["windows"]) for r in g),
+                sites=n,high=h,right=y,brier=ratio(math.fsum(float(r["loss"]) for r in g),n),
+                yield90=ratio(h,n),accuracy90=ratio(y,h)))
     return tables
 
 

@@ -124,6 +124,8 @@ The [Study 28 follow-up](03_adaptive_kinship/followup/README.md) compared 152 po
 
 - [Study 38. Reconstructing a shared chromosome copy](38_shared_copy/README.md) tests whether people who match in one region inherited the same copy. Combining their observations improved allele predictions in simulations and family checks. In ordinary simulations, 58 of 60 false calls extended genuine sharing beyond its boundary.
 
+- [Study 39. Which chromosome copy did they inherit?](39_phased_copy/README.md) tested phased and sparse observations together. In five modern families the model chose the transmitted parental allele correctly at 98.9% of informative sites in 5 cM windows already labeled as shared. It often missed the boundary when sharing ended inside a window.
+
 ### Proposed regional studies
 
 | Study | Proposed investigations |
