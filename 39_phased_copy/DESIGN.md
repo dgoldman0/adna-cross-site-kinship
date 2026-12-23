@@ -160,3 +160,13 @@ Preserve the distinction between score sensitivity, transmission
 checks and actual genealogy. Even a favorable study requires independent
 families, matched negative controls and external caller comparisons
 before implementation.
+
+### Eligibility correction before scoring
+
+A pedigree-only inventory after registration found 20 eligible PJL and
+10 YRI individuals. Neither can supply 40 frequency references plus
+eight donors. Replace them with ITU (98) and MSL (66) from the same
+broad regions. KHV (59) and GBR (91) qualify as specified. The final
+test groups are KHV, GBR, ITU and MSL. Calibration groups, minimums,
+windows and all outcome criteria are unchanged. No chromosome scores
+were available for this decision.
