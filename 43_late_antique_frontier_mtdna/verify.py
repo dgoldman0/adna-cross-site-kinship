@@ -58,7 +58,57 @@ def main() -> None:
         "Top cline-adjusted drift residual check failed")
     req(float(short["R10667"]["Z_vs_ImpRome_SG"]) < -10.0, "R10667 negative control check failed")
 
-    print("Study 43 Phase 1 (43_late_antique_frontier_mtdna) offline verification PASSED.")
+    # Phase 2 offline checks
+    p2_prov = rd("phase2_ena_provenance.tsv")
+    req(len(p2_prov) == 8, f"Expected 8 Phase 2 provenance rows, got {len(p2_prov)}")
+
+    p2_qc = {r["sample_id"]: r for r in rd("phase2_bam_imputation_qc.tsv")}
+    req(len(p2_qc) == 8, f"Expected 8 Phase 2 QC rows, got {len(p2_qc)}")
+    for sid, r in p2_qc.items():
+        req(float(r["aut_gp99_frac"]) >= 0.90, f"{sid} aut_gp99 below 0.90")
+        req(float(r["chr3_gp99_frac"]) >= 0.90, f"{sid} chr3_gp99 below 0.90")
+        req(float(r["aadr_imp_gp99_tv_conc"]) >= 0.999, f"{sid} AADR GP99 TV concordance below 0.999")
+        if r["inferred_sex"] == "M":
+            req(float(r["male_chrX_contam_est_pct"]) < 1.0, f"{sid} male chrX contam >= 1%")
+
+    p2_pairs = rd("phase2_ancibd_pair_summary.tsv")
+    req(len(p2_pairs) == 303, f"Expected 303 Phase 2 pairs, got {len(p2_pairs)}")
+    ctrls_p2 = {r["pair_class"]: r for r in p2_pairs if r["pair_class"].startswith("positive_control:")}
+    req(len(ctrls_p2) == 3, "Missing Phase 2 positive controls")
+    req(float(ctrls_p2["positive_control:Erfurt_1st_deg"]["sum_ge12_cm"]) > 2500.0, "Erfurt 1st-deg control failed")
+    req(float(ctrls_p2["positive_control:Erfurt_Tarrega_2nd_deg"]["sum_ge12_cm"]) > 650.0, "Erfurt-Tarrega control failed")
+    req(float(ctrls_p2["positive_control:Norwich_distant_74cM"]["sum_ge12_cm"]) >= 70.0, "Norwich 74cM control failed")
+
+    tj_pairs = [r for r in p2_pairs if r["pair_class"] == "target_x_jewish"]
+    req(len(tj_pairs) == 272, f"Expected 272 target_x_jewish pairs, got {len(tj_pairs)}")
+    req(all(int(r["n_ge8"]) == 0 and int(r["n_ge12"]) == 0 for r in tj_pairs),
+        "Unexpected >=8 cM target_x_jewish tract after >=220 SNPs/cM density filter")
+
+    p2_targ = {r["master_id"]: r for r in rd("phase2_target_summary.tsv")}
+    req(len(p2_targ) == 8, "Expected 8 Phase 2 target summary rows")
+    req(sum(int(r["tracts_jewish_ge6"]) for r in p2_targ.values()) == 9, "Expected 9 clean >=6 cM target_x_jewish tracts")
+
+    p2_nc = rd("phase2_negative_control_calibration.tsv")
+    req(len(p2_nc) == 4, f"Expected 4 Scandinavian negative-control rows, got {len(p2_nc)}")
+    req(sum(int(r["tracts_jewish_ge6"]) for r in p2_nc) == 7, "Unexpected Scandinavian negative-control >=6 cM count")
+
+    p2_aud = rd("phase2_tract_raw_bam_audit.tsv")
+    req(len(p2_aud) >= 10, "Expected audited >=5.5 cM tracts")
+    top_bg = [r for r in p2_aud if r["pair_class"] == "target_x_target_bg"]
+    req(len(top_bg) == 1, f"Expected 1 clean target_x_target_bg >=5.5 cM tract, got {len(top_bg)}")
+    hit = top_bg[0]
+    req({hit["target_id"], hit["partner_id"]} == {"R11109.SG", "R10668.SG"} and int(hit["chrom"]) == 7,
+        "R11109 x R10668 chr7 hit mismatch")
+    req(float(hit["len_cm"]) > 10.0 and float(hit["snp_per_cm"]) > 500.0 and int(hit["gp99_oh_count"]) == 0,
+        "R11109 x R10668 chr7 metrics mismatch")
+    req(float(hit["phase_free_gp_llr"]) > 12.0 and float(hit["raw_in_R_tv"]) < 0.75 and float(hit["raw_out_R_tv"]) > 0.90,
+        "R11109 x R10668 raw-BAM audit check failed")
+
+    w7 = rd("phase2_r11109_r10668_chr7_windows.tsv")
+    req(len(w7) >= 30 and any(int(r["in_ancibd_tract"]) == 1 and int(r["gp99_oh_n"]) == 0 for r in w7),
+        "chr7 sliding-window table check failed")
+
+    print("Study 43 Phase 1 + Phase 2 (43_late_antique_frontier_mtdna) offline verification PASSED.")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,9 @@
+master_id	genetic_id	tier	note	pairs_jewish_ge4	tracts_jewish_ge4	pairs_jewish_ge6	tracts_jewish_ge6	pairs_jewish_ge8	pairs_jewish_ge12	tot_jewish_ge4_cm	cm_per_jewish_pair_ge4	uniq_jewish_ge4_loci	uniq_jewish_ge4_cm	erfurt_cm_per_pair	tarrega_cm_per_pair	norwich_cm_per_pair	tot_jewish_ge6_cm	tot_jewish_ge8_cm	max_jewish_cm	best_jewish_partner	bg_pairs_ge4	bg_pairs_ge6	bg_pairs_ge8	bg_max_cm
+R1557	R1557.SG	Tier1A	Urbino IT 125CE mt=K1a1	21	46	1	1	0	0	213.9	6.29	41	196.68	6.48	6.74	2.39	6.63	0.0	6.63	I14737.AG	5	0	0	4.9
+R11109	R11109.SG	Tier1A	IsolaSacra Rome 200CE Y=J-Y15222	18	48	2	2	0	0	216.51	6.37	42	201.61	5.84	8.87	4.16	12.46	0.0	6.39	I14739.AG	1	1	1	10.43
+R1291	R1291.SG	Tier1A	PalazzoCancelleria Rome 950CE mt=K1a	15	29	1	1	0	0	133.85	3.94	28	129.89	3.97	4.3	2.23	7.99	0.0	7.99	I13870.AG	3	0	0	5.45
+R3481	R3481.SG	Tier1B	Doclea ME 251CE oAegean mt=U6a2 #1drift	25	51	0	0	0	0	234.95	6.91	41	196.85	6.51	9.71	2.08	0.0	0.0	5.98	I14897.AG.TW	2	0	0	4.93
+R11563	R11563.SG	Tier1B	PonsSaravi FR 208CE oLevant	15	32	0	0	0	0	141.87	4.17	27	123.6	4.65	3.66	0.0	0.0	0.0	5.33	I14739.AG	4	0	0	5.34
+R9919	R9919.SG	Tier1A	Doclea ME 990CE exact mt=U4a2->ROQ2	16	29	1	1	0	0	131.81	3.88	25	119.58	4.01	4.52	0.0	6.22	0.0	6.22	I14853.AG	3	0	0	4.83
+R11832	R11832.SG	Tier1A	SantImbenia Sardinia 297CE basal mt=K2a2a	16	40	2	3	0	0	187.25	5.51	34	165.76	5.49	6.5	2.26	18.63	0.0	6.4	ROQ5	3	0	0	4.93
+R10668	R10668.SG	Tier1B	Ovilava AT 215CE oLevant Y=J-Z39726	15	34	1	1	0	0	153.54	4.52	29	135.38	4.66	5.28	0.0	6.02	0.0	6.02	I14850.AG	3	1	1	10.43

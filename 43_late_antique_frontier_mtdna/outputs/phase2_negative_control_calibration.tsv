@@ -1,0 +1,5 @@
+control_id	cohort	tracts_jewish_ge4	tracts_jewish_ge6	tracts_jewish_ge8	tot_jewish_ge4_cm	cm_per_jewish_pair_ge4	uniq_jewish_ge4_loci	uniq_jewish_ge4_cm	erfurt_cm_per_pair	tarrega_cm_per_pair	norwich_cm_per_pair	max_jewish_cm
+CGG_2_105934.SG	IronAge_Scandinavia_PRJEB87274	42	0	0	186.02	5.47	33	151.44	6.12	4.7	0.0	5.65
+CGG_2_106718.SG	IronAge_Scandinavia_PRJEB87274	34	5	1	168.21	4.95	25	137.15	5.68	3.74	0.0	8.56
+CGG_2_106749.SG	IronAge_Scandinavia_PRJEB87274	32	2	0	150.0	4.41	26	124.99	4.63	4.91	0.0	6.53
+CGG_2_107501.SG	IronAge_Scandinavia_PRJEB87274	31	0	0	136.6	4.02	27	120.88	3.7	6.3	0.0	5.37
