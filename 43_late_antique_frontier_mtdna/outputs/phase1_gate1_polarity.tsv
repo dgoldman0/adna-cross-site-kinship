@@ -1,0 +1,4 @@
+check	n_tv	value	threshold	passed
+norwich_clean2m_vs_aadr_SB605.SG	185724	0.929223	>=0.88	1
+norwich_clean2m_vs_aadr_SB676.SG	165899	0.918432	>=0.88	1
+tarrega_roq7_vs_erfurt_i14852_tv_mismatch	45810	0.149771	<0.25	1
