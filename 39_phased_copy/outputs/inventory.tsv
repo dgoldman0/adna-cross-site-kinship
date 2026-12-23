@@ -1,0 +1,9 @@
+pop	split	eligible	frequency	donors
+JPT	train	104	40	64
+TSI	train	107	40	67
+KHV	test	59	40	19
+GBR	test	91	40	51
+ITU	test	98	40	58
+MSL	test	66	40	26
+PJL	too_few	20	0	0
+YRI	too_few	10	0	0
