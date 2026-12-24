@@ -1,0 +1,32 @@
+genetic_id	master_id	group	site	date	markers	assessment	reason
+I0589.SG	I0589	focal	Kuumbi Cave (Kusini District, Zanzibar)	586-652 calCE (1479±23 BP, OxA-31427)	17974	Pass	alternate_assay
+I0595.AG	I0595	focal	Panga ya Saidi (Kilifi County)	1459-1628 calCE (388±27 BP, OxA-30803)	152106	Questionable	assessment
+I0595.AG.BY	I0595	focal	Panga ya Saidi (Kilifi County)	1459-1628 calCE (388±27 BP, OxA-30803)	152016	Questionable	assessment
+I12391.AG	I12391	focal	Kasiole 2 (Narok County)	903-1023 calCE (1110±15 BP, PSUAMS-4942)	23596	CRITICAL	assessment
+I13763.AG	I13763	focal	Gishimangeda Cave (Karatu District, Eyasi Basin)	200 BCE - 250 CE	105348	Questionable	assessment
+I13970.AG	I13970	focal	Gishimangeda Cave (Karatu District, Eyasi Basin)	50 calBCE - 60 calCE (2030±20 BP, PSUAMS-5650)	41889	CRITICAL	assessment
+I17403.AG	I17403	focal	Makwasinyi (Taita-Taveta)	1650-1950 CE	638053	PROVISIONAL_QUESTIONABLE	assessment
+I17406.AG	I17406	focal	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	1250-1650 CE	2868	Questionable	assessment
+I17419.AG	I17419	focal	Manda (Lamu)	800-1500 CE	4500	CRITICAL	assessment
+I19383.AG	I19383	focal	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	1250-1650 CE	131684	PROVISIONAL_CRITICAL	assessment
+I19383_d.AG	I19383	focal	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	1250-1650 CE	5709	Questionable	assessment
+I19385.AG	I19385	focal	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	1250-1650 CE	4581	Questionable	assessment
+I19390.AG	I19390	focal	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	1250-1650 CE	19516	Questionable	assessment
+I19394.AG	I19394	focal	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	1300-1500 CE	207517	Questionable	assessment
+I19395.AG	I19395	focal	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	1250-1650 CE	4381	Questionable	assessment
+I19398.AG	I19398	focal	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	1508-1654 calCE (320±20 BP, PSUAMS-11927)	139191	PROVISIONAL_CRITICAL	assessment
+I19404.AG	I19404	focal	Bungule (Taita-Taveta)	1400-1700 CE	113313	Questionable	assessment
+I19418.AG	I19418	focal	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	1497-1640 calCE (360±20 BP, PSUAMS-12670)	125277	CRITICAL	assessment
+I19419.AG	I19419	focal	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	1350-1700 CE	130640	CRITICAL	assessment
+I19420.AG	I19420	focal	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	1446-1614 calCE (445±20 BP, PSUAMS-11928)	199556	Questionable	assessment
+I19549.AG	I19549	focal	Songo Mnara (Kilwa District, Songo Mnara Island)	1629-1794 calCE (285±15 BP, PSUAMS-8445)	253887	CRITICAL	assessment
+I24661.AG	I24661	focal	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	1250-1650 CE	4359	Questionable	assessment
+I1048.SG	I1048	focal	Makangale Cave (Zanzibar, Pemba Island)	539-643 calCE (1520±30 BP, Beta-434912)	5871	Pass	coverage
+I13876.AG	I13876	focal	Makwasinyi (Taita-Taveta)	1650-1950 CE	6282	Pass	coverage
+I14780.AG	I14780	focal	Makwasinyi (Taita-Taveta)	1650-1950 CE	9546	Pass	coverage
+I23554.AG	I23554	focal	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	1250-1650 CE	8573	Pass	coverage
+I23657.AG	I23657	focal	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	1250-1650 CE	5342	Pass	coverage
+I24662.AG	I24662	focal	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	1250-1650 CE	6376	Pass	coverage
+I24665.AG	I24665	focal	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	1250-1650 CE	7340	Pass	coverage
+I7943.AG	I7943	focal	Manda (Lamu)	1400-1650 CE	9498	Pass	coverage
+I19398_d.AG	I19398	focal	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	1508-1654 calCE (320±20 BP, PSUAMS-11927)	8002	Pass	damage_restricted

@@ -1,0 +1,41 @@
+a	b	group_a	group_b	archive_relation
+I13611	I19401	focal	focal	2.5d
+I13872	I13873	focal	focal	1.0d son-father
+I13872	I13875	focal	focal	2.5d
+I13872	I17402	focal	focal	2.5d
+I13873	I13875	focal	focal	1.0d brothers
+I13873	I17402	focal	focal	2.5d
+I13875	I17402	focal	focal	2.5d
+I17409	I19391	focal	focal	2.5d
+I17409	I19393	focal	focal	2.5d
+I17409	I23550	focal	focal	1.0d
+I19384	I21475	focal	focal	2.5d
+I19388	I19423	focal	focal	2.0d
+I19391	I19393	focal	focal	1.0d siblings
+I19391	I23550	focal	focal	2.0d
+I19407	I7934	focal	focal	1.0d
+I19407	I7942	focal	focal	1.0d
+I19414	I19415	focal	focal	2.5d
+I19416	I19417	focal	focal	2.5d
+I19423	I23558	focal	focal	2.0d
+I20692	I20693	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I20692	I20694	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I20692	I20697	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I20692	I20708	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I20693	I20694	indian_ocean_anchor	indian_ocean_anchor	1.0d daughter-father
+I20693	I20708	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I20694	I20697	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I20694	I20708	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I20696	I20697	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I20697	I20704	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I20698	I20704	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I20698	I20705	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I20698	I20707	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I20698	I20710	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I20701	I20705	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I20702	I20707	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I20702	I21108	indian_ocean_anchor	indian_ocean_anchor	1.0d son-mother
+I20704	I20705	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I20704	I20710	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I20705	I20710	indian_ocean_anchor	indian_ocean_anchor	2.5d
+I7934	I7942	focal	focal	1.0d

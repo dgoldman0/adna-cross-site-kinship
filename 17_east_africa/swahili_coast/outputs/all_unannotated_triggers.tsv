@@ -1,0 +1,4 @@
+a	b	group_a	group_b	country_a	country_b	site_a	site_b	pub_a	pub_b	cross_pub	km	geography	date_a	date_b	date_gap_yr	overlap	tv	ratio	ratio_tv	z	z_tv	trigger
+I6324	I6336	indian_ocean_anchor	indian_ocean_anchor	Sudan	Sudan	Kulubnarti 21-S-46	Kulubnarti 21-S-46	SirakReichNatComm2021	SirakReichNatComm2021	0	0.0	within_site	710-886 calCE (1210±22 BP, UGAMS-34396)	773-978 calCE (1150±23 BP, UGAMS-34402)	0	224002	46667	0.948412	0.960907	7.2809	3.7531	1
+I13611	I19417	focal	focal	Kenya	Kenya	Mtwapa	Mtwapa	BrielleKusimbaNature2023	BrielleKusimbaNature2023	0	0.0	within_site	1350-1550 CE	1633-1794 calCE (280±15 BP, ISGS-A2151)	83	81278	16713	0.941399	0.941567	5.9483	3.9132	1
+I19388	I23558	focal	focal	Kenya	Kenya	Mtwapa	Mtwapa	BrielleKusimbaNature2023	BrielleKusimbaNature2023	0	0.0	within_site	1200-1450 CE	1300-1500 CE	0	15845	3239	0.90707	0.867961	5.321	3.958	1

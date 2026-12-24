@@ -1,0 +1,4 @@
+a	b	group_a	group_b	country_a	country_b	site_a	site_b	km	pub_a	pub_b	cross_pub	skel_a	skel_b	sex_a	sex_b	mt_a	mt_b	y_a	y_b	autosomes	minimum	median	maximum	n_le65	status
+I19393	I24663	focal	focal	Kenya	Kenya	Mtwapa	Mtwapa	0.0	BrielleKusimbaNature2023	BrielleKusimbaNature2023	0	MT10.2.44	MT 10, Loc.10, SQ.A/B / L4, OP.8	F	F	L0a2a2a	n/a (<2x)	n/a (female)	n/a (female)	21	0.0	0.783566	2.679856	9	hold
+I20693	I20694	indian_ocean_anchor	indian_ocean_anchor	Yemen	Yemen	Zaflah	Zaflah	0.0	SirakReichNatEcolEvol2024	SirakReichNatEcolEvol2024	0	SHP216/SK3/3	SHP216/SK5/4	F	M	N1a1a3	R2c	n/a (female)	J-FT263689	22	0.568205	0.622582	0.677091	16	close_usable
+I20702	I21108	indian_ocean_anchor	indian_ocean_anchor	Yemen	Yemen	Zaflah	Zaflah	0.0	SirakReichNatEcolEvol2024	SirakReichNatEcolEvol2024	0	SHP354/SK3/1	SHP359/SK2/2	M	F	U1a1	U1a1	J-Y45076	n/a (female)	22	0.4614	0.603457	0.653328	21	close_usable
