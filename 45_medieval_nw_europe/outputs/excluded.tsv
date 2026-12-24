@@ -1,0 +1,197 @@
+genetic_id	master_id	group	site	date	markers	assessment	reason
+I3011.AG	I3011	focal	Lincoln Castle (England, Lincolnshire, Lincoln)	997-1152 calCE (988±16 BP, SUERC-54034)	383015	Questionable	assessment
+I3037.AG	I3037	focal	Wolverton (England, Buckinghamshire)	641-775 calCE (1350±30 BP, SUERC-31579)	631201	Questionable	assessment
+I3045.AG	I3045	focal	Lincoln Castle (England, Lincolnshire, Lincoln)	1025-1154 calCE (972±18 BP, SUERC-54026)	40166	Questionable	assessment
+I3056.AG	I3056	focal	Selside Grike (England, North Yorkshire, Ribblesdale)	663-777 calCE (1282±26 BP, OxA-27201)	414348	Questionable	assessment
+EAS005.AG	EAS005	focal	Eastry (England, Kent)	600-700 CE	12579	Pass	coverage
+HAD001.AG	HAD001	focal	Hatherdene (England, Cambridgeshire)	400-1100 CE	795545	Questionable	assessment
+KIL002.AG	KIL002	focal	Kilteasheen (Roscommon County)	700-1300 CE	147700	Questionable	assessment
+KIL007.AG	KIL007	focal	Kilteasheen (Roscommon County)	700-1300 CE	78459	CRITICAL	assessment
+KIL014.AG	KIL014	focal	Kilteasheen (Roscommon County)	700-1300 CE	476152	Questionable	assessment
+KIL015.AG	KIL015	focal	Kilteasheen (Roscommon County)	700-1300 CE	187975	Questionable	assessment
+KIL017.AG	KIL017	focal	Kilteasheen (Roscommon County)	700-1300 CE	19172	Pass	coverage
+KIL018.AG	KIL018	focal	Kilteasheen (Roscommon County)	700-1300 CE	31436	Pass	coverage
+KIL019.AG	KIL019	focal	Kilteasheen (Roscommon County)	700-1300 CE	36577	Pass	coverage
+KIL030.AG	KIL030	focal	Kilteasheen (Roscommon County)	700-1300 CE	90290	CRITICAL	assessment
+KIL045.AG	KIL045	focal	Kilteasheen (Roscommon County)	700-1300 CE	46549	Pass	coverage
+LAK003.AG	LAK003	focal	Lakenheath (England, Suffolk)	400-1100 CE	735993	Questionable	assessment
+LAK006.AG	LAK006	focal	Lakenheath (England, Suffolk)	400-1100 CE	837609	CRITICAL	assessment
+LAK013.AG	LAK013	focal	Lakenheath (England, Suffolk)	400-1100 CE	763970	Questionable	assessment
+LAK016.AG	LAK016	focal	Lakenheath (England, Suffolk)	410-535 calCE (1626±15 BP)	3797	Questionable	assessment
+SED001.AG	SED001	focal	Sedgeford (England, Norfolk)	700-800 CE	17303	Pass	coverage
+SED011.AG	SED011	focal	Sedgeford (England, Norfolk)	700-800 CE	23234	Pass	coverage
+SB696.SG	SB696	jewish_anchor	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	1150-1250 CE	219725	Questionable	assessment
+VK149.SG	VK149	focal	St John's College Oxford (England, Oxford)	850-1000 CE	3429	Questionable	assessment
+VK163.SG	VK163	focal	St John's College Oxford (England, Oxford)	850-1000 CE	9906	Pass	coverage
+VK176.SG	VK176	focal	St John's College Oxford (England, Oxford)	850-1000 CE	1047767	Questionable	assessment
+VK201.AG	VK201	focal	Buckquoy (Scotland, Orkney)	415-571 calCE (1580±40 BP, TO-6693)	666641	Pass	alternate_assay
+VK202.SG	VK202	focal	Buckquoy (Scotland, Orkney)	900-1000 CE	787204	Pass	alternate_assay
+VK206.SG	VK206	focal	Newark Deerness (Scotland, Orkney)	900-1000 CE	10761	Pass	coverage
+VK263.SG	VK263	focal	Ridgeway Hill Mass Grave (England, Dorset, Weymouth)	950-1050 CE	866012	Questionable	assessment
+I0157.AG	I0157	focal	Hinxton Quarry (England, South Cambridgeshire, East Anglia)	665-775 calCE (1288±25 BP, OxA-29574)	976617	Pass	alternate_assay
+I0159.AG	I0159	focal	Hinxton Quarry (England, South Cambridgeshire, East Anglia)	643-821 calCE (1320±45 BP, OxA-X-2565-12)	933627	Pass	alternate_assay
+I0161.SG	I0161	focal	Hinxton Quarry (England, South Cambridgeshire, East Anglia)	686-883 calCE (1230±25 BP, OxA-29572)	619770	Pass	alternate_assay
+I0769.AG	I0769	focal	Oakington (England, South Cambridgeshire)	426-575 calCE (1560±30 BP, Beta-397731)	875299	Pass	alternate_assay
+I0773.SG	I0773	focal	Oakington (England, South Cambridgeshire)	406-543 calCE (1620±30 BP, Beta-397732)	852383	Pass	alternate_assay
+I0774.AG	I0774	focal	Oakington (England, South Cambridgeshire)	416-545 calCE (1600±30 BP, Beta-397733)	1053277	Pass	alternate_assay
+I0777.AG	I0777	focal	Oakington (England, South Cambridgeshire)	419-548 calCE (1590±30 BP, Beta-397734)	1048551	Pass	alternate_assay
+I11568.AG	I11568	focal	Worth Matravers (England, Dorset)	599-670 calCE (1396±31 BP, SUERC-61179)	31898	Pass	coverage
+I11570.AG	I11570	focal	Worth Matravers (England, Dorset)	601-652 calCE (1429±19 BP, OxA-43401)	36686	Pass	coverage
+I11572.AG	I11572	focal	Worth Matravers (England, Dorset)	645-775 calCE (1340±31 BP, SUERC-61177)	55013	CRITICAL	assessment
+I11575.AG	I11575	focal	Worth Matravers (England, Dorset)	500-700 CE	7681	Pass	coverage
+I11578.AG	I11578	focal	Worth Matravers (England, Dorset)	550-700 CE	49416	Pass	coverage
+I11580.AG	I11580	focal	Worth Matravers (England, Dorset)	500-700 CE	27274	Pass	coverage
+I11582.AG	I11582	focal	Worth Matravers (England, Dorset)	500-700 CE	26272	Pass	coverage
+I14540.AG	I14540	focal	Rookery Hill (England, Sussex, Bishopstone)	500-700 CE	29094	Pass	coverage
+NO3423.AG	NO3423	focal	Norton East Mill/Bishops Mill (England, North Yorkshire, Stockton-on-Tees, Norton)	600-900 CE	636295	Pass	alternate_assay
+I17269.AG	I17269	focal	Norton East Mill/Bishops Mill (England, North Yorkshire, Stockton-on-Tees, Norton)	600-900 CE	672877	Questionable	assessment
+I20597.AG	I20597	focal	Apple Down (England, West Sussex, Chichester)	550-600 CE	47668	Pass	coverage
+I20598.AG	I20598	focal	Apple Down (England, West Sussex, Chichester)	450-650 CE	18029	Pass	coverage
+I20600.AG	I20600	focal	Apple Down (England, West Sussex, Chichester)	450-650 CE	6074	Pass	coverage
+I20602.AG	I20602	focal	Apple Down (England, West Sussex, Chichester)	550-700 CE	97509	Questionable	assessment
+I20603.AG	I20603	focal	Apple Down (England, West Sussex, Chichester)	600-700 CE	39546	Pass	coverage
+I20604.AG	I20604	focal	Apple Down (England, West Sussex, Chichester)	400-600 CE	2963	Questionable	assessment
+I20636.AG	I20636	focal	Worth Matravers (England, Dorset)	550-700 CE	34306	Questionable	assessment
+I20648_d.AG	I20648	focal	West Heslerton (England, North Yorkshire, Vale of Pickering)	400-600 CE	20008	Pass	damage_restricted
+I20657_d.AG	I20657	focal	West Heslerton (England, North Yorkshire, Vale of Pickering)	400-600 CE	15152	Pass	damage_restricted
+I20663.AG	I20663	focal	West Heslerton (England, North Yorkshire, Vale of Pickering)	400-600 CE	11462	Questionable	assessment
+I20665_d.AG	I20665	focal	West Heslerton (England, North Yorkshire, Vale of Pickering)	400-600 CE	27874	Pass	damage_restricted
+I16383_alt.AG	I16383	focal	Tregear Vean (England, Cornwall, St. Mawes)	500-900 CE	66685	MERGE_PASS	alternate_assay
+I16385.TW	I16385	focal	Crantock (England, Cornwall, Newquay)	500-900 CE	765753	Questionable	assessment
+I16385.AG.TW	I16385	focal	Crantock (England, Cornwall, Newquay)	500-900 CE	784425	Questionable	assessment
+LAR14.SG	LAR14	focal	Lariey-Puy-Saint-Pierre (Provence-Alpes-Côte d'Azur, Hautes-Alpes Department)	1629-1630 CE	29105	Pass	coverage
+LAR23.SG	LAR23	focal	Lariey-Puy-Saint-Pierre (Provence-Alpes-Côte d'Azur, Hautes-Alpes Department)	1629-1630 CE	38832	Pass	coverage
+LAR24.SG	LAR24	focal	Lariey-Puy-Saint-Pierre (Provence-Alpes-Côte d'Azur, Hautes-Alpes Department)	1629-1630 CE	34443	Pass	coverage
+LAR26.SG	LAR26	focal	Lariey-Puy-Saint-Pierre (Provence-Alpes-Côte d'Azur, Hautes-Alpes Department)	1629-1630 CE	23203	Pass	coverage
+LAR27.SG	LAR27	focal	Lariey-Puy-Saint-Pierre (Provence-Alpes-Côte d'Azur, Hautes-Alpes Department)	1629-1630 CE	21174	Pass	coverage
+LAR30.SG	LAR30	focal	Lariey-Puy-Saint-Pierre (Provence-Alpes-Côte d'Azur, Hautes-Alpes Department)	1629-1630 CE	32752	Pass	coverage
+LAR31.SG	LAR31	focal	Lariey-Puy-Saint-Pierre (Provence-Alpes-Côte d'Azur, Hautes-Alpes Department)	1629-1630 CE	26542	Pass	coverage
+LAR9.SG	LAR9	focal	Lariey-Puy-Saint-Pierre (Provence-Alpes-Côte d'Azur, Hautes-Alpes Department)	1629-1630 CE	20738	Pass	coverage
+GRO007.AG	GRO007	focal	Martinikerkhof (Groningen)	900-1050 calCE	873564	Pass	alternate_assay
+VK264.SG	VK264	focal	Ridgeway Hill Mass Grave (England, Dorset, Weymouth)	950-1050 CE	741267	Questionable	assessment
+VK264_d.SG	VK264	focal	Ridgeway Hill Mass Grave (England, Dorset, Weymouth)	950-1050 CE	159313	Pass	damage_restricted
+GRO005.AG	GRO005	focal	Martinikerkhof (Groningen)	1000-1100 CE	770940	Pass	alternate_assay
+GRO010.AG	GRO010	focal	Martinikerkhof (Groningen)	900-1100 CE	919693	Pass	alternate_assay
+GRO013.AG	GRO013	focal	Martinikerkhof (Groningen)	850-1000 CE	898167	Pass	alternate_assay
+GRO015.AG	GRO015	focal	Martinikerkhof (Groningen)	1000-1050 CE	842328	Pass	alternate_assay
+GRO012.AG	GRO012	focal	Martinikerkhof (Groningen)	900-950 CE	861291	Pass	alternate_assay
+GRO016.AG	GRO016	focal	Martinikerkhof (Groningen)	900-1100 CE	829225	Pass	alternate_assay
+GRO017.AG	GRO017	focal	Martinikerkhof (Groningen)	800-1000 CE	824580	Pass	alternate_assay
+GRO019.AG	GRO019	focal	Martinikerkhof (Groningen)	900-1000 CE	370677	Pass	alternate_assay
+GRO023.AG	GRO023	focal	Martinikerkhof (Groningen)	700-800 CE	937270	Pass	alternate_assay
+GRO021.AG	GRO021	focal	Martinikerkhof (Groningen)	850-1000 CE	751757	Pass	alternate_assay
+GRO001.AG	GRO001	focal	Martinikerkhof (Groningen)	1000-1100 CE	707969	Pass	alternate_assay
+GRO002.AG	GRO002	focal	Martinikerkhof (Groningen)	900-1000 CE	763881	Pass	alternate_assay
+GRO004.AG	GRO004	focal	Martinikerkhof (Groningen)	900-1100 CE	187896	Pass	alternate_assay
+GRO006.AG	GRO006	focal	Martinikerkhof (Groningen)	900-1100 CE	301982	Pass	alternate_assay
+cambridgeshire106.SG	cambridgeshire106	focal	Cambridgeshire (England)	1000-1500 CE	42994	Pass	coverage
+cambridgeshire1156.SG	cambridgeshire1156	focal	Cambridgeshire (England)	1000-1500 CE	36452	Pass	coverage
+cambridgeshire1157.SG	cambridgeshire1157	focal	Cambridgeshire (England)	1000-1500 CE	6807	Pass	coverage
+cambridgeshire1203.SG	cambridgeshire1203	focal	Cambridgeshire (England)	1000-1500 CE	11338	Pass	coverage
+cambridgeshire1207.SG	cambridgeshire1207	focal	Cambridgeshire (England)	1000-1500 CE	3956	Questionable	assessment
+cambridgeshire1219.SG	cambridgeshire1219	focal	Cambridgeshire (England)	1000-1500 CE	4098	Questionable	assessment
+cambridgeshire1222.SG	cambridgeshire1222	focal	Cambridgeshire (England)	1000-1500 CE	5283	Pass	coverage
+cambridgeshire1238.SG	cambridgeshire1238	focal	Cambridgeshire (England)	1000-1500 CE	18282	Pass	coverage
+cambridgeshire1251.SG	cambridgeshire1251	focal	Cambridgeshire (England)	1000-1500 CE	9781	Pass	coverage
+cambridgeshire1262.SG	cambridgeshire1262	focal	Cambridgeshire (England)	1000-1500 CE	14129	Pass	coverage
+cambridgeshire1263.SG	cambridgeshire1263	focal	Cambridgeshire (England)	1000-1500 CE	5312	Pass	coverage
+cambridgeshire1267.SG	cambridgeshire1267	focal	Cambridgeshire (England)	1000-1500 CE	13936	Pass	coverage
+cambridgeshire1270.SG	cambridgeshire1270	focal	Cambridgeshire (England)	1000-1500 CE	3412	Questionable	assessment
+cambridgeshire1272.SG	cambridgeshire1272	focal	Cambridgeshire (England)	1000-1500 CE	11668	Pass	coverage
+cambridgeshire1274.SG	cambridgeshire1274	focal	Cambridgeshire (England)	1000-1500 CE	10106	Pass	coverage
+cambridgeshire131.SG	cambridgeshire131	focal	Cambridgeshire (England)	1000-1500 CE	22997	Pass	coverage
+cambridgeshire154.SG	cambridgeshire154	focal	Cambridgeshire (England)	1000-1500 CE	8081	Pass	coverage
+cambridgeshire223.SG	cambridgeshire223	focal	Cambridgeshire (England)	1000-1500 CE	48283	Pass	coverage
+cambridgeshire339.SG	cambridgeshire339	focal	Cambridgeshire (England)	1000-1500 CE	44817	Pass	coverage
+cambridgeshire347.SG	cambridgeshire347	focal	Cambridgeshire (England)	1000-1500 CE	3482	Questionable	assessment
+cambridgeshire410.SG	cambridgeshire410	focal	Cambridgeshire (England)	1000-1500 CE	23891	Pass	coverage
+cambridgeshire411.SG	cambridgeshire411	focal	Cambridgeshire (England)	1000-1500 CE	14453	Pass	coverage
+cambridgeshire418.SG	cambridgeshire418	focal	Cambridgeshire (England)	1000-1500 CE	7317	Pass	coverage
+cambridgeshire439.SG	cambridgeshire439	focal	Cambridgeshire (England)	1000-1500 CE	2612	Questionable	assessment
+cambridgeshire441.SG	cambridgeshire441	focal	Cambridgeshire (England)	1000-1500 CE	2711	Questionable	assessment
+cambridgeshire497.SG	cambridgeshire497	focal	Cambridgeshire (England)	1000-1500 CE	4629	Questionable	assessment
+cambridgeshire498.SG	cambridgeshire498	focal	Cambridgeshire (England)	1000-1500 CE	10097	Pass	coverage
+cambridgeshire500.SG	cambridgeshire500	focal	Cambridgeshire (England)	1000-1500 CE	12935	Pass	coverage
+cambridgeshire504.SG	cambridgeshire504	focal	Cambridgeshire (England)	1000-1500 CE	15570	Pass	coverage
+cambridgeshire507.SG	cambridgeshire507	focal	Cambridgeshire (England)	1000-1500 CE	26111	Pass	coverage
+cambridgeshire513.SG	cambridgeshire513	focal	Cambridgeshire (England)	1000-1500 CE	5359	Pass	coverage
+cambridgeshire517.SG	cambridgeshire517	focal	Cambridgeshire (England)	1000-1500 CE	5365	Pass	coverage
+cambridgeshire522.SG	cambridgeshire522	focal	Cambridgeshire (England)	1000-1500 CE	41026	Pass	coverage
+cambridgeshire523.SG	cambridgeshire523	focal	Cambridgeshire (England)	1000-1500 CE	4999	Questionable	assessment
+cambridgeshire524.SG	cambridgeshire524	focal	Cambridgeshire (England)	1000-1500 CE	13493	Pass	coverage
+cambridgeshire525.SG	cambridgeshire525	focal	Cambridgeshire (England)	1000-1500 CE	49772	Pass	coverage
+cambridgeshire701.SG	cambridgeshire701	focal	Cambridgeshire (England)	1000-1500 CE	29310	Pass	coverage
+cambridgeshire709.SG	cambridgeshire709	focal	Cambridgeshire (England)	1000-1500 CE	4076	Questionable	assessment
+cambridgeshire710.SG	cambridgeshire710	focal	Cambridgeshire (England)	1000-1500 CE	5126	Pass	coverage
+cambridgeshire716.SG	cambridgeshire716	focal	Cambridgeshire (England)	1000-1500 CE	12932	Pass	coverage
+cambridgeshire731.SG	cambridgeshire731	focal	Cambridgeshire (England)	1000-1500 CE	15454	Pass	coverage
+cambridgeshire735.SG	cambridgeshire735	focal	Cambridgeshire (England)	1000-1500 CE	4272	Questionable	assessment
+cambridgeshire738.SG	cambridgeshire738	focal	Cambridgeshire (England)	1000-1500 CE	2526	Questionable	assessment
+cambridgeshire752.SG	cambridgeshire752	focal	Cambridgeshire (England)	1000-1500 CE	16321	Pass	coverage
+cambridgeshire755.SG	cambridgeshire755	focal	Cambridgeshire (England)	1000-1500 CE	4176	Questionable	assessment
+cambridgeshire766.SG	cambridgeshire766	focal	Cambridgeshire (England)	1000-1500 CE	27648	Pass	coverage
+cambridgeshire775.SG	cambridgeshire775	focal	Cambridgeshire (England)	1000-1500 CE	8809	Pass	coverage
+cambridgeshire781.SG	cambridgeshire781	focal	Cambridgeshire (England)	1000-1500 CE	49342	Pass	coverage
+cambridgeshire783.SG	cambridgeshire783	focal	Cambridgeshire (England)	1000-1500 CE	7350	Pass	coverage
+cambridgeshire908.SG	cambridgeshire908	focal	Cambridgeshire (England)	1000-1500 CE	4117	Questionable	assessment
+cambridgeshire909B.SG	cambridgeshire909B	focal	Cambridgeshire (England)	1000-1500 CE	10288	Pass	coverage
+cambridgeshire910.SG	cambridgeshire910	focal	Cambridgeshire (England)	1000-1500 CE	33794	Pass	coverage
+cambridgeshire913.SG	cambridgeshire913	focal	Cambridgeshire (England)	1000-1500 CE	22577	Pass	coverage
+cambridgeshire917.SG	cambridgeshire917	focal	Cambridgeshire (England)	1000-1500 CE	5834	Pass	coverage
+cambridgeshire933.SG	cambridgeshire933	focal	Cambridgeshire (England)	1000-1500 CE	23368	Pass	coverage
+cambridgeshire934.SG	cambridgeshire934	focal	Cambridgeshire (England)	1000-1500 CE	22201	Pass	coverage
+cambridgeshire935.SG	cambridgeshire935	focal	Cambridgeshire (England)	1000-1500 CE	9169	Pass	coverage
+cambridgeshire942.SG	cambridgeshire942	focal	Cambridgeshire (England)	1000-1500 CE	21768	Pass	coverage
+cambridgeshire948.SG	cambridgeshire948	focal	Cambridgeshire (England)	1000-1500 CE	12259	Pass	coverage
+cambridgeshire951.SG	cambridgeshire951	focal	Cambridgeshire (England)	1000-1500 CE	16025	Pass	coverage
+cambridgeshire953.SG	cambridgeshire953	focal	Cambridgeshire (England)	1000-1500 CE	31145	Pass	coverage
+cambridgeshire954.SG	cambridgeshire954	focal	Cambridgeshire (England)	1000-1500 CE	8154	Pass	coverage
+CAM006.SG	CAM006	focal	Cambridgeshire (England)	1550-1900 CE	6088	Pass	coverage
+CAM007.SG	CAM007	focal	Cambridgeshire (England)	1550-1900 CE	19503	Pass	coverage
+J03.SG	J03	focal	Cambridgeshire (England)	1550-1900 CE	19145	Pass	coverage
+J13.SG	J13	focal	Cambridgeshire (England)	1550-1900 CE	6116	Pass	coverage
+J17_Hui.SG	J17_Hui	focal	Cambridgeshire (England)	1550-1900 CE	2635	Questionable	assessment
+J19.SG	J19	focal	Cambridgeshire (England)	1550-1900 CE	22271	Pass	coverage
+J24.SG	J24	focal	Cambridgeshire (England)	1550-1900 CE	20810	Pass	coverage
+J25.SG	J25	focal	Cambridgeshire (England)	1550-1900 CE	19180	Pass	coverage
+J26.SG	J26	focal	Cambridgeshire (England)	1550-1900 CE	9115	Pass	coverage
+J31.SG	J31	focal	Cambridgeshire (England)	1550-1900 CE	8061	Pass	coverage
+J33_Hui.SG	J33_Hui	focal	Cambridgeshire (England)	1550-1900 CE	16728	Pass	coverage
+J36_Hui.SG	J36_Hui	focal	Cambridgeshire (England)	1550-1900 CE	6164	Pass	coverage
+J41.SG	J41	focal	Cambridgeshire (England)	1550-1900 CE	10645	Pass	coverage
+J43.SG	J43	focal	Cambridgeshire (England)	1550-1900 CE	8159	Pass	coverage
+J53.SG	J53	focal	Cambridgeshire (England)	1550-1900 CE	9415	Pass	coverage
+J54.SG	J54	focal	Cambridgeshire (England)	1550-1900 CE	5462	Pass	coverage
+J57.SG	J57	focal	Cambridgeshire (England)	1550-1900 CE	6520	Pass	coverage
+J64.SG	J64	focal	Cambridgeshire (England)	1550-1900 CE	12472	Pass	coverage
+J72.SG	J72	focal	Cambridgeshire (England)	1550-1900 CE	7477	Pass	coverage
+J74.SG	J74	focal	Cambridgeshire (England)	1550-1900 CE	4019	Questionable	assessment
+J79.SG	J79	focal	Cambridgeshire (England)	1550-1900 CE	5051	Pass	coverage
+J81.SG	J81	focal	Cambridgeshire (England)	1550-1900 CE	6162	Pass	coverage
+J82.SG	J82	focal	Cambridgeshire (England)	1550-1900 CE	27618	Pass	coverage
+J84.SG	J84	focal	Cambridgeshire (England)	1550-1900 CE	6683	Pass	coverage
+J85.SG	J85	focal	Cambridgeshire (England)	1550-1900 CE	4333	Questionable	assessment
+J86.SG	J86	focal	Cambridgeshire (England)	1550-1900 CE	30667	Pass	coverage
+J87.SG	J87	focal	Cambridgeshire (England)	1550-1900 CE	16136	Pass	coverage
+JDS136.SG	JDS136	focal	Cambridgeshire (England)	1550-1900 CE	24999	Pass	coverage
+PSN027.SG	PSN027	focal	Cambridgeshire (England)	1550-1900 CE	27483	Pass	coverage
+STI004.SG	STI004	focal	Cambridgeshire (England)	1550-1900 CE	3724	Questionable	assessment
+STI006.SG	STI006	focal	Cambridgeshire (England)	1550-1900 CE	3186	Questionable	assessment
+STI007.SG	STI007	focal	Cambridgeshire (England)	1550-1900 CE	13395	Pass	coverage
+fra004_France.SG	fra004_France	focal	Saint Lupien Rezé (Pays de la Loire)	414-553 calCE	272172	Questionable	assessment
+fra004_France_d.SG	fra004_France	focal	Saint Lupien Rezé (Pays de la Loire)	414-553 calCE	27102	Pass	damage_restricted
+fra008_France.SG	fra008_France	focal	Chaussé Saint Pierre (Pays de la Loire, Maine-et-Loire, Angers)	900-1050 CE	98572	CRITICAL	assessment
+fra008_France_d.SG	fra008_France	focal	Chaussé Saint Pierre (Pays de la Loire, Maine-et-Loire, Angers)	900-1050 CE	17022	Pass	damage_restricted
+fra009_France.SG	fra009_France	focal	Chaussé Saint Pierre (Pays de la Loire, Maine-et-Loire, Angers)	400-550 CE	277767	Questionable	assessment
+fra009_France_d.SG	fra009_France	focal	Chaussé Saint Pierre (Pays de la Loire, Maine-et-Loire, Angers)	400-550 CE	53897	Pass	damage_restricted
+fra017_France.SG	fra017_France	focal	Chémeré (Pays de la Loire Region, Chaumes-en-Retz commune)	600-700 CE	143239	CRITICAL	assessment
+fra017_France_d.SG	fra017_France	focal	Chémeré (Pays de la Loire Region, Chaumes-en-Retz commune)	600-700 CE	9769	Pass	damage_restricted
+GRO020.AG	GRO020	focal	Martinikerkhof (Groningen)	900-1100 CE	188087	Pass	alternate_assay
+KOS005.SG	KOS005	focal	Koksijde (Abbey of Saint Idesbald)	650-750 CE	37799	Pass	coverage
+KOS018.SG	KOS018	focal	Koksijde (Abbey of Saint Idesbald)	650-750 CE	2530	Pass	coverage
+KOS039.SG	KOS039	focal	Koksijde (Abbey of Saint Idesbald)	669-821 calCE (1269±24 BP, RICH-26488)	23052	Pass	coverage
+OLV051.SG	OLV051	focal	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)	700-1300 CE	215294	CRITICAL	assessment
+CGG_2_023635.SG	CGG_2_023635	focal	Vix_tumulus_3 (Bourgogne_Franche_Compt)	566-640 calCE (1347±37 BP, UCIAMS-222835)	40288	PROVISIONAL_PASS	coverage
+I20648.AG	I20648	focal	West Heslerton (England, North Yorkshire, Vale of Pickering)	400-600 CE	203023	PROVISIONAL_CRITICAL	assessment
+I20657.AG	I20657	focal	West Heslerton (England, North Yorkshire, Vale of Pickering)	400-600 CE	447357	PROVISIONAL_CRITICAL	assessment
+I20665.AG	I20665	focal	West Heslerton (England, North Yorkshire, Vale of Pickering)	400-600 CE	288716	PROVISIONAL_CRITICAL	assessment

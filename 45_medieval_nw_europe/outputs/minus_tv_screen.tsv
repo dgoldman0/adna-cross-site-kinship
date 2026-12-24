@@ -1,0 +1,19 @@
+a	b	group_a	group_b	lib_a	lib_b	site_a	site_b	geography	km	recorded	trigger	joint	original	ratio	ratio_tv	z	z_tv	tv_pass	priority_votes_fwd	priority_votes_rev
+SB676	STR067	jewish_anchor	focal	ds.half	ds.minus	Norwich	St Rombout's	cross_site	281.93	-	0	0	asymmetric	0.966588	0.97545	5.0294	2.8399	0	NA	NA
+SB605	STR067	jewish_anchor	focal	ds.half	ds.minus	Norwich	St Rombout's	cross_site	281.93	-	0	0	asymmetric	0.968652	0.980372	4.7197	2.313	0	NA	NA
+SB605	STR025	jewish_anchor	focal	ds.half	ds.minus	Norwich	St Rombout's	cross_site	281.93	-	0	0	asymmetric	0.971815	0.980472	4.2526	2.3194	0	NA	NA
+EAS003	EAS006	focal	focal	ds.half	ss.minus	Eastry	Eastry	within_site	0.0	-	1	0	asymmetric	0.945025	0.936818	7.9929	6.8354	1	NA	NA
+ADN005	ADN009	carp_de_anchor	carp_de_anchor	ss.minus	ss.minus,ss.minus	Anderten	Anderten	within_site	0.0	1.0d brothers	1	1	segment	0.740947	0.739945	39.544	32.4335	1	20	20
+ADN003	ADN009	carp_de_anchor	carp_de_anchor	ss.minus	ss.minus,ss.minus	Anderten	Anderten	within_site	0.0	1.0d siblings	1	1	segment	0.74522	0.745256	38.6403	31.323	1	20	20
+ADN003	ADN005	carp_de_anchor	carp_de_anchor	ss.minus	ss.minus	Anderten	Anderten	within_site	0.0	1.0d siblings	1	1	segment	0.747427	0.744386	37.9995	30.9962	1	20	20
+LAK002	LAK009	focal	focal	ss.minus	ss.minus	Lakenheath	Lakenheath	within_site	0.0	1.0d father-son	1	1	segment	0.75174	0.757064	37.7774	30.1049	1	20	20
+LAK002	LAK014	focal	focal	ss.minus	ss.minus	Lakenheath	Lakenheath	within_site	0.0	1.0d father-daughter	1	1	segment	0.747929	0.74351	37.7632	30.8273	1	20	20
+LAK009	LAK014	focal	focal	ss.minus	ss.minus	Lakenheath	Lakenheath	within_site	0.0	1.0d siblings	1	1	segment	0.746445	0.751198	37.7592	29.5414	1	20	20
+ADN001	ADN009	carp_de_anchor	carp_de_anchor	ss.minus	ss.minus,ss.minus	Anderten	Anderten	within_site	0.0	1.0d father-son	1	1	segment	0.751903	0.750161	37.6913	30.7925	1	20	20
+ADN001	ADN003	carp_de_anchor	carp_de_anchor	ss.minus	ss.minus	Anderten	Anderten	within_site	0.0	1.0d father-daughter	1	1	segment	0.751072	0.7426	37.2805	30.8857	1	20	20
+ADN001	ADN005	carp_de_anchor	carp_de_anchor	ss.minus	ss.minus	Anderten	Anderten	within_site	0.0	1.0d father-son	1	1	segment	0.753276	0.751642	37.1845	30.1684	1	20	20
+EAS001	EAS006	focal	focal	ds.half	ss.minus	Eastry	Eastry	within_site	0.0	1.0d daughter-father	1	1	segment	0.755495	0.752599	36.2089	28.0836	1	20	20
+IND001	IND008	carp_de_anchor	carp_de_anchor	ss.minus	ss.minus	Alt-Inden	Alt-Inden	within_site	0.0	1.0d father-son(orderUnknown)	1	1	segment	0.749735	0.745334	35.4156	27.132	1	20	20
+DRU015	DRU018	carp_de_anchor	carp_de_anchor	ss.minus	ss.minus	Drantum	Drantum	within_site	0.0	2.5d	1	1	segment	0.870026	0.86927	19.2099	15.2624	1	20	20
+VK167	VK168	focal	focal	ds.minus	ds.minus	St John's College Oxford	St John's College Oxford	within_site	0.0	2.0d	1	1	segment	0.874611	0.868564	18.3981	14.3949	1	20	20
+EAS002	EAS006	focal	focal	ds.half	ss.minus	Eastry	Eastry	within_site	0.0	2.5d	1	1	segment	0.908214	0.915828	12.1803	7.4763	1	20	20

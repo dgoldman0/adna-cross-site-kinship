@@ -1,0 +1,37 @@
+cluster_id	size	countries	sites	cross_site	cross_pub	n_edges	n_panel_links	n_archive	members
+NW_C001	6	United Kingdom	West Heslerton	0	0	8	8	8	I11588,I20638,I20649,I20677,I20679,I20680
+NW_C002	4	United Kingdom	Cambridgeshire	0	0	3	3	2	cambridgeshire911,cambridgeshire914,cambridgeshire923,cambridgeshire945
+NW_C003	4	United Kingdom	Eastry	0	0	6	5	3	EAS001,EAS002,EAS003,EAS006
+NW_C004	4	United Kingdom	Ely	0	0	3	3	2	ELY001,ELY002,ELY004,ELY005
+NW_C005	4	United Kingdom	West Heslerton	0	0	3	3	3	I11585,I20646,I20654,I20655
+NW_C006	3	Belgium	Koksijde	0	0	2	1	2	KOS012,KOS034,KOS035A
+NW_C007	3	Belgium	Koksijde	0	0	2	1	2	KOS015,KOS028,KOS033
+NW_C008	3	Belgium	Trudoplein	0	0	2	2	2	ST0008,ST0070,ST0141
+NW_C009	3	United Kingdom	Cambridgeshire	0	0	3	1	3	cambridgeshire702,cambridgeshire734,cambridgeshire794
+NW_C010	3	United Kingdom	Lakenheath	0	0	3	3	3	LAK002,LAK009,LAK014
+NW_C011	3	United Kingdom	Sedgeford	0	0	3	3	3	SED018,SED020,SED021
+NW_C012	2	Belgium	Koksijde	0	0	1	0	1	KOS022,KOS024
+NW_C013	2	Belgium	Sint-Truiden Groenmarkt	0	0	1	1	1	ST0186,ST0348
+NW_C014	2	Belgium	Sint-Truiden Groenmarkt	0	0	1	1	1	ST0287,ST1248
+NW_C015	2	Belgium	Sint-Truiden Groenmarkt	0	0	1	1	1	ST0657,ST1319
+NW_C016	2	Belgium	Sint-Truiden Groenmarkt	0	0	1	1	1	ST1279,ST1334
+NW_C017	2	Belgium	Sint-Truiden Groenmarkt	0	0	1	1	1	ST2000,ST2228
+NW_C018	2	Belgium	Sint-Truiden Groenmarkt	0	0	1	1	1	ST2257,ST2435
+NW_C019	2	Belgium	Trudoplein	0	0	1	1	1	ST0011,ST0103
+NW_C020	2	Belgium	Sint-Truiden Groenmarkt;Trudoplein	1	0	1	1	0	ST0027,ST2101
+NW_C021	2	Belgium	Trudoplein	0	0	1	0	1	ST0032,ST0037
+NW_C022	2	Belgium	Trudoplein	0	0	1	1	1	ST0083,ST0140
+NW_C023	2	Netherlands	Martinikerkhof	0	0	1	1	1	GRO015,GRO016
+NW_C024	2	United Kingdom	Cambridgeshire	0	0	1	0	1	cambridgeshire732,cambridgeshire741
+NW_C025	2	United Kingdom	Cambridgeshire	0	0	1	1	0	cambridgeshire905,cambridgeshire950
+NW_C026	2	United Kingdom	Cambridgeshire	0	0	1	0	1	cambridgeshire916,cambridgeshire943
+NW_C027	2	United Kingdom	Cambridgeshire	0	0	1	0	1	cambridgeshire919,cambridgeshire947
+NW_C028	2	United Kingdom	Cambridgeshire	0	0	1	1	0	cambridgeshire936,cambridgeshire952
+NW_C029	2	United Kingdom	Hatherdene	0	0	1	1	1	HAD004,HAD010
+NW_C030	2	United Kingdom	Hatherdene	0	0	1	0	1	HAD005,HAD014
+NW_C031	2	United Kingdom	Oakington	0	1	1	0	0	I0769,OAI006
+NW_C032	2	United Kingdom	Rookery Hill	0	0	1	1	1	I14534,I14541
+NW_C033	2	United Kingdom	Rookery Hill	0	0	1	1	1	I14535,I14536
+NW_C034	2	United Kingdom	St John's College Oxford	0	0	1	1	1	VK167,VK168
+NW_C035	2	United Kingdom	West Heslerton	0	0	1	1	1	I20640,I20656
+NW_C036	2	United Kingdom	Worth Matravers	0	0	1	0	1	I11573,I11574

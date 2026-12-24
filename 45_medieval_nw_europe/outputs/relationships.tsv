@@ -1,0 +1,70 @@
+a	b	group_a	group_b	country_a	country_b	site_a	site_b	pub_a	pub_b	cross_pub	archive_relation
+ADN001	ADN003	carp_de_anchor	carp_de_anchor	Germany	Germany	Anderten	Anderten	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	1.0d father-daughter
+ADN001	ADN005	carp_de_anchor	carp_de_anchor	Germany	Germany	Anderten	Anderten	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	1.0d father-son
+ADN001	ADN009	carp_de_anchor	carp_de_anchor	Germany	Germany	Anderten	Anderten	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	1.0d father-son
+ADN003	ADN005	carp_de_anchor	carp_de_anchor	Germany	Germany	Anderten	Anderten	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	1.0d siblings
+ADN003	ADN009	carp_de_anchor	carp_de_anchor	Germany	Germany	Anderten	Anderten	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	1.0d siblings
+ADN005	ADN009	carp_de_anchor	carp_de_anchor	Germany	Germany	Anderten	Anderten	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	1.0d brothers
+DRU015	DRU018	carp_de_anchor	carp_de_anchor	Germany	Germany	Drantum	Drantum	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.5d
+EAS001	EAS002	focal	focal	United Kingdom	United Kingdom	Eastry	Eastry	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	1.0d mother-daughter
+EAS001	EAS006	focal	focal	United Kingdom	United Kingdom	Eastry	Eastry	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	1.0d daughter-father
+EAS002	EAS006	focal	focal	United Kingdom	United Kingdom	Eastry	Eastry	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.5d
+ELY001	ELY005	focal	focal	United Kingdom	United Kingdom	Ely	Ely	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.0d
+ELY004	ELY005	focal	focal	United Kingdom	United Kingdom	Ely	Ely	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.0d
+GRO015	GRO016	focal	focal	Netherlands	Netherlands	Martinikerkhof	Martinikerkhof	AkbariReichNature2026	AkbariReichNature2026	0	1.0d brothers
+HAD004	HAD010	focal	focal	United Kingdom	United Kingdom	Hatherdene	Hatherdene	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.0d
+HAD005	HAD014	focal	focal	United Kingdom	United Kingdom	Hatherdene	Hatherdene	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.5d
+I11573	I11574	focal	focal	United Kingdom	United Kingdom	Worth Matravers	Worth Matravers	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.5d
+I11585	I20655	focal	focal	United Kingdom	United Kingdom	West Heslerton	West Heslerton	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.5d
+I11588	I20638	focal	focal	United Kingdom	United Kingdom	West Heslerton	West Heslerton	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	1.0d son-father
+I11588	I20649	focal	focal	United Kingdom	United Kingdom	West Heslerton	West Heslerton	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.5d
+I14534	I14541	focal	focal	United Kingdom	United Kingdom	Rookery Hill	Rookery Hill	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.5d
+I14535	I14536	focal	focal	United Kingdom	United Kingdom	Rookery Hill	Rookery Hill	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	1.0d father-daughter
+I20638	I20649	focal	focal	United Kingdom	United Kingdom	West Heslerton	West Heslerton	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	1.0d father-son
+I20638	I20677	focal	focal	United Kingdom	United Kingdom	West Heslerton	West Heslerton	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.5d
+I20638	I20679	focal	focal	United Kingdom	United Kingdom	West Heslerton	West Heslerton	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.5d
+I20638	I20680	focal	focal	United Kingdom	United Kingdom	West Heslerton	West Heslerton	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.5d
+I20640	I20656	focal	focal	United Kingdom	United Kingdom	West Heslerton	West Heslerton	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.5d
+I20646	I20654	focal	focal	United Kingdom	United Kingdom	West Heslerton	West Heslerton	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.5d
+I20646	I20655	focal	focal	United Kingdom	United Kingdom	West Heslerton	West Heslerton	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.5d
+I20649	I20680	focal	focal	United Kingdom	United Kingdom	West Heslerton	West Heslerton	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.5d
+I20677	I20680	focal	focal	United Kingdom	United Kingdom	West Heslerton	West Heslerton	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.5d
+IND001	IND008	carp_de_anchor	carp_de_anchor	Germany	Germany	Alt-Inden	Alt-Inden	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	1.0d father-son(orderUnknown)
+KOS012	KOS034	focal	focal	Belgium	Belgium	Koksijde	Koksijde	SassoKivisildPNAS2024	SassoKivisildPNAS2024	0	2.0d
+KOS015	KOS033	focal	focal	Belgium	Belgium	Koksijde	Koksijde	SassoKivisildPNAS2024	SassoKivisildPNAS2024	0	2.0d
+KOS022	KOS024	focal	focal	Belgium	Belgium	Koksijde	Koksijde	SassoKivisildPNAS2024	SassoKivisildPNAS2024	0	1.0d
+KOS028	KOS033	focal	focal	Belgium	Belgium	Koksijde	Koksijde	SassoKivisildPNAS2024	SassoKivisildPNAS2024	0	3.0d
+KOS034	KOS035A	focal	focal	Belgium	Belgium	Koksijde	Koksijde	SassoKivisildPNAS2024	SassoKivisildPNAS2024	0	1.0d
+LAK002	LAK009	focal	focal	United Kingdom	United Kingdom	Lakenheath	Lakenheath	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	1.0d father-son
+LAK002	LAK014	focal	focal	United Kingdom	United Kingdom	Lakenheath	Lakenheath	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	1.0d father-daughter
+LAK009	LAK014	focal	focal	United Kingdom	United Kingdom	Lakenheath	Lakenheath	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	1.0d siblings
+NIEcap1	NIEcap3a	carp_de_anchor	carp_de_anchor	Germany	Germany	Niederstotzingen	Niederstotzingen	O’SullivanMaixnerSciAdv2018	O’SullivanMaixnerSciAdv2018	0	1.0d brothers
+NIEcap1	NIEcap6	carp_de_anchor	carp_de_anchor	Germany	Germany	Niederstotzingen	Niederstotzingen	O’SullivanMaixnerSciAdv2018	O’SullivanMaixnerSciAdv2018	0	1.0d father-son
+NIEcap1	NIEcap9	carp_de_anchor	carp_de_anchor	Germany	Germany	Niederstotzingen	Niederstotzingen	O’SullivanMaixnerSciAdv2018	O’SullivanMaixnerSciAdv2018	0	1.0d son-father
+NIEcap12b	NIEcap9	carp_de_anchor	carp_de_anchor	Germany	Germany	Niederstotzingen	Niederstotzingen	O’SullivanMaixnerSciAdv2018	O’SullivanMaixnerSciAdv2018	0	1.0d brothers
+NIEcap3a	NIEcap6	carp_de_anchor	carp_de_anchor	Germany	Germany	Niederstotzingen	Niederstotzingen	O’SullivanMaixnerSciAdv2018	O’SullivanMaixnerSciAdv2018	0	2.5d
+NIEcap3a	NIEcap9	carp_de_anchor	carp_de_anchor	Germany	Germany	Niederstotzingen	Niederstotzingen	O’SullivanMaixnerSciAdv2018	O’SullivanMaixnerSciAdv2018	0	1.0d son-father
+NIEcap6	NIEcap9	carp_de_anchor	carp_de_anchor	Germany	Germany	Niederstotzingen	Niederstotzingen	O’SullivanMaixnerSciAdv2018	O’SullivanMaixnerSciAdv2018	0	2.5d
+SED018	SED020	focal	focal	United Kingdom	United Kingdom	Sedgeford	Sedgeford	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	1.0d son-father
+SED018	SED021	focal	focal	United Kingdom	United Kingdom	Sedgeford	Sedgeford	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	2.0d
+SED020	SED021	focal	focal	United Kingdom	United Kingdom	Sedgeford	Sedgeford	GretzingerSchiffelsNature2022	GretzingerSchiffelsNature2022	0	1.0d brothers
+ST0008	ST0141	focal	focal	Belgium	Belgium	Trudoplein	Trudoplein	BenekerKivisildGenomeBiol2025	BenekerKivisildGenomeBiol2025	0	3.0d
+ST0011	ST0103	focal	focal	Belgium	Belgium	Trudoplein	Trudoplein	BenekerKivisildGenomeBiol2025	BenekerKivisildGenomeBiol2025	0	3.0d
+ST0032	ST0037	focal	focal	Belgium	Belgium	Trudoplein	Trudoplein	BenekerKivisildGenomeBiol2025	BenekerKivisildGenomeBiol2025	0	1.0d Parent-offspring(orderUnknown)
+ST0070	ST0141	focal	focal	Belgium	Belgium	Trudoplein	Trudoplein	BenekerKivisildGenomeBiol2025	BenekerKivisildGenomeBiol2025	0	2.0d
+ST0083	ST0140	focal	focal	Belgium	Belgium	Trudoplein	Trudoplein	BenekerKivisildGenomeBiol2025	BenekerKivisildGenomeBiol2025	0	2.0d
+ST0186	ST0348	focal	focal	Belgium	Belgium	Sint-Truiden Groenmarkt	Sint-Truiden Groenmarkt	BenekerKivisildGenomeBiol2025	BenekerKivisildGenomeBiol2025	0	2.0d
+ST0287	ST1248	focal	focal	Belgium	Belgium	Sint-Truiden Groenmarkt	Sint-Truiden Groenmarkt	BenekerKivisildGenomeBiol2025	BenekerKivisildGenomeBiol2025	0	2.0d
+ST0657	ST1319	focal	focal	Belgium	Belgium	Sint-Truiden Groenmarkt	Sint-Truiden Groenmarkt	BenekerKivisildGenomeBiol2025	BenekerKivisildGenomeBiol2025	0	2.0d
+ST1279	ST1334	focal	focal	Belgium	Belgium	Sint-Truiden Groenmarkt	Sint-Truiden Groenmarkt	BenekerKivisildGenomeBiol2025	BenekerKivisildGenomeBiol2025	0	1.0d siblings
+ST2000	ST2228	focal	focal	Belgium	Belgium	Sint-Truiden Groenmarkt	Sint-Truiden Groenmarkt	BenekerKivisildGenomeBiol2025	BenekerKivisildGenomeBiol2025	0	3.0d
+ST2257	ST2435	focal	focal	Belgium	Belgium	Sint-Truiden Groenmarkt	Sint-Truiden Groenmarkt	BenekerKivisildGenomeBiol2025	BenekerKivisildGenomeBiol2025	0	1.0d Parent-offspring(orderUnknown)
+VK167	VK168	focal	focal	United Kingdom	United Kingdom	St John's College Oxford	St John's College Oxford	MargaryanWillerslevNature2020	MargaryanWillerslevNature2020	0	2.0d
+cambridgeshire702	cambridgeshire734	focal	focal	United Kingdom	United Kingdom	Cambridgeshire	Cambridgeshire	HuiKivisildSciAdv2024	HuiKivisildSciAdv2024	0	1.0d
+cambridgeshire702	cambridgeshire794	focal	focal	United Kingdom	United Kingdom	Cambridgeshire	Cambridgeshire	HuiKivisildSciAdv2024	HuiKivisildSciAdv2024	0	2.0d
+cambridgeshire732	cambridgeshire741	focal	focal	United Kingdom	United Kingdom	Cambridgeshire	Cambridgeshire	HuiKivisildSciAdv2024	HuiKivisildSciAdv2024	0	2.0d
+cambridgeshire734	cambridgeshire794	focal	focal	United Kingdom	United Kingdom	Cambridgeshire	Cambridgeshire	HuiKivisildSciAdv2024	HuiKivisildSciAdv2024	0	1.0d
+cambridgeshire911	cambridgeshire945	focal	focal	United Kingdom	United Kingdom	Cambridgeshire	Cambridgeshire	HuiKivisildSciAdv2024	HuiKivisildSciAdv2024	0	2.0d
+cambridgeshire914	cambridgeshire923	focal	focal	United Kingdom	United Kingdom	Cambridgeshire	Cambridgeshire	HuiKivisildSciAdv2024	HuiKivisildSciAdv2024	0	2.0d
+cambridgeshire916	cambridgeshire943	focal	focal	United Kingdom	United Kingdom	Cambridgeshire	Cambridgeshire	HuiKivisildSciAdv2024	HuiKivisildSciAdv2024	0	1.0d
+cambridgeshire919	cambridgeshire947	focal	focal	United Kingdom	United Kingdom	Cambridgeshire	Cambridgeshire	HuiKivisildSciAdv2024	HuiKivisildSciAdv2024	0	1.0d
