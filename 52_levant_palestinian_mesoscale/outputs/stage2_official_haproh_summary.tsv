@@ -1,0 +1,10 @@
+genetic_id	era	n_1240k_raw_called	n_roh_ge4	sum_roh_ge4_cm	n_roh_ge8	sum_roh_ge8_cm	n_roh_ge12	sum_roh_ge12_cm	n_roh_ge20	sum_roh_ge20_cm	max_roh_cm	elapsed_s
+I11095.AG	Ottoman_Palestine_1550CE	659766	10	74.01	2	30.38	1	19.34	0	0.0	19.34	0.0
+I11094.AG	Ottoman_Palestine_1550CE	349774	10	76.84	5	52.96	2	24.81	0	0.0	12.76	11.1
+R3361.SG	Medieval_Syria_1222CE	691775	3	45.75	2	40.21	1	31.58	1	31.58	31.58	17.5
+R3359.SG	Byzantine_Syria_741CE	579361	0	0.0	0	0.0	0	0.0	0	0.0	0.0	13.9
+R12229.SG	Medieval_Lebanon	829238	6	62.18	4	51.44	2	28.57	0	0.0	14.66	16.8
+R3473.SG	EarlyMed_Lebanon_671CE	459676	0	0.0	0	0.0	0	0.0	0	0.0	0.0	13.2
+I20705.AG	Medieval_Yemen_Soqotra	811984	21	264.97	13	216.83	9	179.22	3	80.23	34.16	16.7
+I20703.AG	Medieval_Yemen_Soqotra	622951	2	29.13	1	24.0	1	24.0	1	24.0	24.0	14.8
+I6326.AG	Christian_Nubia_Kulubnarti	689251	0	0.0	0	0.0	0	0.0	0	0.0	0.0	14.2

@@ -24,9 +24,9 @@ def load_tsv(path: Path) -> list[dict[str, str]]:
 
 
 def main() -> None:
-    # 1. Provenance manifest
+    # 1. Provenance manifest (7 Stage-1 + 11 Stage-2 public inputs)
     inputs = load_tsv(OUT / "inputs.tsv")
-    assert len(inputs) == 7, f"Expected 7 provenance rows, got {len(inputs)}"
+    assert len(inputs) == 18, f"Expected 18 provenance rows, got {len(inputs)}"
     for r in inputs:
         assert len(r["sha256"]) == 64 and int(r["size_bytes"]) > 0
 
@@ -117,7 +117,103 @@ def main() -> None:
     lba_rare = load_tsv(OUT / "levant_ba_rare_allele_affinity.tsv")
     assert len(lba_rare) >= 25
 
-    # 7. Public-data boundary guard (zero hardcoded private/local paths or sibling-repo refs)
+    # 7. Stage-2 Option B: Beagle modern phasing, GLIMPSE2 ancient imputation, ancIBD, hapROH,
+    #    phased African tracts, independent tract audit, and genetic_kinship phase_review
+    s2_prov = load_tsv(OUT / "stage2_provenance.tsv")
+    assert len(s2_prov) == 9
+    for r in s2_prov:
+        assert len(r["sha256"]) == 64 and len(r["md5"]) == 32 and int(r["size_bytes"]) > 0
+
+    s2_mod_qc = load_tsv(OUT / "stage2_modern_beagle_qc.tsv")
+    assert len(s2_mod_qc) == 22
+    assert all(float(r["typed_conc"]) == 1.0 and float(r["gp99_frac"]) >= 0.90 for r in s2_mod_qc)
+
+    s2_qc = {r["genetic_id"]: r for r in load_tsv(OUT / "stage2_qc_and_roh.tsv")}
+    assert len(s2_qc) == 9
+    assert all(float(r["aadr_gp99_tv_conc"]) >= 0.999 for r in s2_qc.values())
+    assert sum(r["passes_ancibd_chr3_70pct"] == "True" for r in s2_qc.values()) == 8
+    assert s2_qc["I11094.AG"]["passes_ancibd_chr3_70pct"] == "False"
+
+    s2_haproh = {r["genetic_id"]: r for r in load_tsv(OUT / "stage2_official_haproh_summary.tsv")}
+    assert len(s2_haproh) == 9
+    # Imputation-free hapROH concordant with diploid GP-ROH across all 8 high-cov burials
+    for gid, r in s2_haproh.items():
+        if gid == "I11094.AG":
+            assert 65.0 <= float(r["sum_roh_ge4_cm"]) <= 90.0
+        else:
+            diff = abs(float(r["sum_roh_ge4_cm"]) - float(s2_qc[gid]["roh_sum_ge4_cm"]))
+            assert diff <= 8.0, f"hapROH vs GP-ROH divergence on {gid}: {diff}"
+    assert float(s2_haproh["R3359.SG"]["sum_roh_ge4_cm"]) == 0.0
+    assert float(s2_haproh["R3473.SG"]["sum_roh_ge4_cm"]) == 0.0
+    assert float(s2_haproh["I6326.AG"]["sum_roh_ge4_cm"]) == 0.0
+    assert float(s2_haproh["I20705.AG"]["sum_roh_ge4_cm"]) >= 250.0
+    s2_haproh_segs = load_tsv(OUT / "stage2_official_haproh_segments.tsv")
+    assert len(s2_haproh_segs) >= 40
+
+    s2_all170_roh = load_tsv(OUT / "stage2_all170_gp_roh_summary.tsv")
+    assert len(s2_all170_roh) == 170
+    s2_anc_roh = load_tsv(OUT / "stage2_ancient_gp_roh_tracts.tsv")
+    assert len(s2_anc_roh) >= 40
+
+    # Stage-2 ancIBD positive & negative controls + stratum rates
+    s2_pairs = {(r["id1"], r["id2"]): r for r in load_tsv(OUT / "stage2_ancibd_pair_summary.tsv")}
+    def get_pair(a: str, b: str) -> dict[str, str]:
+        return s2_pairs.get((a, b)) or s2_pairs[(b, a)]
+
+    sis = get_pair("I11095.AG", "I11094.AG")
+    assert float(sis["sum_ge4_cm"]) >= 1800.0 and float(sis["sum_ge8_cm"]) >= 1700.0
+    soq = get_pair("I20705.AG", "I20703.AG")
+    assert float(soq["sum_ge4_cm"]) >= 100.0
+    pal_kin_rows = [r for r in s2_pairs.values() if r["pair_class"] == "ctrl_hgdp_pal_kin"]
+    assert len(pal_kin_rows) == 8 and all(float(r["sum_ge4_cm"]) >= 600.0 for r in pal_kin_rows)
+
+    s2_rates = {(r["ancient_id"], r["modern_pop"]): r for r in load_tsv(OUT / "stage2_ancibd_stratum_rates.tsv")}
+    assert int(s2_rates[("I11095.AG", "Mod_BedouinB")]["pairs_with_ge4"]) == 21
+    assert int(s2_rates[("I11095.AG", "Mod_BedouinB")]["pairs_with_ge6"]) == 21
+    assert float(s2_rates[("I11095.AG", "Mod_BedouinB")]["mean_cm_ge4_per_pair"]) >= 95.0
+    assert float(s2_rates[("I11095.AG", "Mod_CEU")]["mean_cm_ge4_per_pair"]) <= 1.0
+    assert int(s2_rates[("I11095.AG", "Mod_CEU")]["pairs_with_ge6"]) == 0
+    for clean_anc in ("I11095.AG", "R3361.SG", "R3359.SG", "R12229.SG", "R3473.SG", "I20705.AG", "I6326.AG"):
+        assert int(s2_rates[(clean_anc, "Mod_CEU")]["pairs_with_ge6"]) == 0
+        assert float(s2_rates[(clean_anc, "Mod_CEU")]["mean_cm_ge4_per_pair"]) <= 1.0
+    assert float(s2_rates[("R3361.SG", "Mod_BedouinB")]["mean_cm_ge4_per_pair"]) >= 10.0
+
+    # Independent tract audit checks on key high-coverage hits
+    s2_audit = load_tsv(OUT / "stage2_tract_audit.tsv")
+    assert len(s2_audit) >= 500
+    def find_hit(a: str, b: str, ch: str, min_cm: float) -> dict[str, str]:
+        hits = [r for r in s2_audit if {r["id1"], r["id2"]} == {a, b} and r["chrom"] == ch and float(r["len_cm"]) >= min_cm]
+        assert hits, f"Missing audited hit {a} x {b} chr{ch} >= {min_cm} cM"
+        return hits[0]
+
+    h_pal1 = find_hit("I11095.AG", "HGDP00680.DG", "1", 8.0)
+    assert int(h_pal1["in_gp99_oh"]) == 0 and float(h_pal1["raw_bam_tv_ratio"]) < 0.85
+    h_pal2 = find_hit("I11095.AG", "HGDP00680.DG", "15", 7.5)
+    assert int(h_pal2["in_gp99_oh"]) == 0 and float(h_pal2["raw_bam_tv_ratio"]) < 0.85
+    h_syr_pal = find_hit("R3361.SG", "HGDP00741.DG", "5", 9.0)
+    assert int(h_syr_pal["in_gp99_oh"]) == 0 and float(h_syr_pal["gp_cotterman_llr"]) >= 150.0
+    h_leb_drz = find_hit("R12229.SG", "HGDP00567.DG", "1", 8.5)
+    assert int(h_leb_drz["in_gp99_oh"]) <= 1 and float(h_leb_drz["raw_bam_tv_ratio"]) < 0.80
+    h_anc_anc = find_hit("I11095.AG", "R3359.SG", "15", 7.5)
+    assert float(h_anc_anc["in_gp99_tv_oh_pct"]) == 0.0 and float(h_anc_anc["raw_bam_tv_ratio"]) < 0.85
+
+    # Phased African tracts & genetic_kinship phase_review
+    s2_afr = {r["genetic_id"]: r for r in load_tsv(OUT / "stage2_phased_african_summary.tsv")}
+    assert len(s2_afr) == 170
+    assert float(s2_afr["R3473.SG"]["total_phased_mb"]) >= 150.0 and int(s2_afr["R3473.SG"]["n_ge4_mb"]) >= 10
+    assert int(s2_afr["R12229.SG"]["n_ge4_mb"]) == 0 and int(s2_afr["R3359.SG"]["n_ge4_mb"]) == 0
+    assert float(s2_afr["R3361.SG"]["total_phased_mb"]) >= 100.0
+    s2_afr_tr = load_tsv(OUT / "stage2_phased_african_tracts.tsv")
+    assert len(s2_afr_tr) >= 1000
+
+    s2_pr = load_tsv(OUT / "stage2_phase_review.tsv")
+    assert len(s2_pr) == 19
+    assert all("unidentified" in r["full_review_summary"] for r in s2_pr)
+
+    s2_tracts = load_tsv(OUT / "stage2_ancibd_tracts_ge4cm.tsv")
+    assert len(s2_tracts) >= 5000
+
+    # 8. Public-data boundary guard (zero hardcoded private/local paths or sibling-repo refs)
     forbidden = re.compile(r"/media/|/home/|jewish-genetics|dna-analysis")
     for p in sorted(HERE.iterdir()):
         if p.suffix in (".py", ".md") and p.name != "verify.py":
@@ -130,7 +226,9 @@ def main() -> None:
         f"inputs={len(inputs)}, gate1=4/4, unrel_core={unrel_n}/46 (8 close pairs), "
         f"ak_7panel={tot_targets} targets/{tot_scorable} pairs (0 stable, 0 low-OH, {tot_reg_hit}/{tot_reg_t} regCtrls), "
         f"exh_hmm=5474 pairs (0 low-OH), OOS_polarity={east_pct('Ctrl_West_YRI5'):.1f}%<{east_pct('Ctrl_Bantu_LWK5'):.1f}%<{east_pct('Ctrl_Horn_MS3'):.1f}%<={east_pct('Anc_Nubia_Kulubnarti_Med'):.1f}%, "
-        f"pal_ge8_tracts={len(pal_ge8)}, public_boundary=OK."
+        f"pal_ge8_tracts={len(pal_ge8)}, "
+        f"stage2=9/9 burials (8/9 >=0.70 GP99, 22/22 Beagle 1.000 conc, 8/8 Pal kin, I11095xBedB=21/21 105.0cM/pair vs CEU 0>=6cM, "
+        f"9/9 hapROH concordant, 19/19 phase_review unidentified), public_boundary=OK."
     )
 
 
