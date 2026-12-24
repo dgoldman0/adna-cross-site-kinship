@@ -1,0 +1,47 @@
+a	b	cluster_id	representative	site_a	site_b	country_a	country_b	km	snps_a	snps_b	sex_a	sex_b	mt_a	mt_b	y_a	y_b	observed_chroms	n_le65	min_ratio	median_ratio	max_ratio	janno_identical	status	note
+BBC003	BBC010	DUP01	BBC003	Bubi's cave	Bubi's cave	Croatia	Croatia	0.0	715723	327759	F	F	H33c	H33c	n/a	n/a	22	22	0.416	0.4754	0.5257	1	hold	annotated_duplicate
+BBC003	BBC016	DUP01	BBC003	Bubi's cave	Bubi's cave	Croatia	Croatia	0.0	715723	622062	F	F	H33c	H33c	n/a	n/a	22	22	0.458	0.4794	0.5169	1	hold	annotated_duplicate
+BBC004	BBC024	DUP02	BBC004	Bubi's cave	Bubi's cave	Croatia	Croatia	0.0	781935	775218	M	M	I5c	I5c	G2a2b2a1a1b1	G2a	22	22	0.4551	0.4877	0.5194	1	hold	annotated_duplicate
+BBC004	BBC033	DUP02	BBC004	Bubi's cave	Bubi's cave	Croatia	Croatia	0.0	781935	627060	M	M	I5c	I5c	G2a2b2a1a1b1	G2a	22	22	0.447	0.4826	0.5422	1	hold	annotated_duplicate
+BBC006	BBC030	DUP03	BBC006	Bubi's cave	Bubi's cave	Croatia	Croatia	0.0	71206	33482	F	F	HV0e	HV0e	n/a	n/a	22	20	0.345	0.4998	0.8295	1	hold	annotated_duplicate
+BBC008	BBC018	DUP04	BBC008	Bubi's cave	Bubi's cave	Croatia	Croatia	0.0	62048	21599	M	M	H7c1	n/a	J2b2a1a1a~	J2b~	18	15	0.224	0.4396	0.8031	0	sparse_hold	unannotated_duplicate_hold
+BBC010	BBC016	DUP01	BBC003	Bubi's cave	Bubi's cave	Croatia	Croatia	0.0	327759	622062	F	F	H33c	H33c	n/a	n/a	22	22	0.4346	0.4784	0.5207	1	hold	annotated_duplicate
+BBC014	BBC021	DUP05	BBC022	Bubi's cave	Bubi's cave	Croatia	Croatia	0.0	26659	46625	M	M	H3+16311	n/a	G	G2a	16	15	0.1399	0.4443	0.7271	1	sparse_hold	annotated_duplicate
+BBC014	BBC022	DUP05	BBC022	Bubi's cave	Bubi's cave	Croatia	Croatia	0.0	26659	208942	M	M	H3+16311	H3+16311	G	G2a2b	22	22	0.3305	0.46	0.6474	1	hold	annotated_duplicate
+BBC017	BBC032	DUP06	BBC017	Bubi's cave	Bubi's cave	Croatia	Croatia	0.0	176897	82797	M	M	n/a	K1a3a3	J2b2a1a1a1a1a	J2b2a~	22	22	0.2429	0.4329	0.6123	1	hold	annotated_duplicate
+BBC021	BBC022	DUP05	BBC022	Bubi's cave	Bubi's cave	Croatia	Croatia	0.0	46625	208942	M	M	n/a	H3+16311	G2a	G2a2b	22	22	0.3692	0.5004	0.6216	1	hold	annotated_duplicate
+BBC024	BBC033	DUP02	BBC004	Bubi's cave	Bubi's cave	Croatia	Croatia	0.0	775218	627060	M	M	I5c	I5c	G2a	G2a	22	22	0.4473	0.4802	0.5335	0	hold	unannotated_duplicate_hold
+BBC031	BBC034	DUP07	BBC034	Bubi's cave	Bubi's cave	Croatia	Croatia	0.0	273697	787681	M	M	I5c	n/a	G2a	G2a2b2a1a1b	22	22	0.4341	0.4788	0.5264	1	hold	annotated_duplicate
+BRC036_Brucken	BRC064_Brucken	DUP08	BRC036_Brucken	Brücken	Brücken	Germany	Germany	0.0	721686	696185	M	M	T2b	T2b	I1a1a~	I1~	22	22	0.4468	0.4762	0.5142	1	hold	annotated_duplicate
+DRH022	DRH023	DUP09	DRH023	Deersheim	Deersheim	Germany	Germany	0.0	317823	682482	F	F	H7b	H7b	n/a	n/a	22	22	0.4648	0.5057	0.5714	1	hold	annotated_duplicate
+NDW003	NDW018	DUP10	NDW003	Niederwünsch	Niederwünsch	Germany	Germany	0.0	618004	164928	M	M	H1c	H1c	R1a1a1b1a2b3a4a2~	R1a1a1b~	22	22	0.4313	0.4665	0.5019	1	hold	annotated_duplicate
+NDW003	NDW131	DUP10	NDW003	Niederwünsch	Niederwünsch	Germany	Germany	0.0	618004	130317	M	M	H1c	n/a	R1a1a1b1a2b3a4a2~	R1a1a1~	22	22	0.3906	0.4955	0.5523	1	hold	annotated_duplicate
+NDW018	NDW131	DUP10	NDW003	Niederwünsch	Niederwünsch	Germany	Germany	0.0	164928	130317	M	M	H1c	n/a	R1a1a1b~	R1a1a1~	22	22	0.3603	0.488	0.5963	1	hold	annotated_duplicate
+NDW025	NDW130	DUP11	NDW025	Niederwünsch	Niederwünsch	Germany	Germany	0.0	598116	347541	M	M	U3b2a	U3b	R1a1a1b1a2b3a	R1a1a1b1a2b3a~	22	22	0.4171	0.4899	0.5301	1	hold	annotated_duplicate
+NDW049	NDW108	DUP12	NDW108	Niederwünsch	Niederwünsch	Germany	Germany	0.0	23118	49316	F	F	W1e1	n/a	n/a	n/a	16	14	0.174	0.4105	0.6593	1	sparse_hold	annotated_duplicate
+NDW082	NDW142	DUP13	NDW082	Niederwünsch	Niederwünsch	Germany	Germany	0.0	852135	87975	F	F	U5a2e	n/a	n/a	n/a	22	22	0.3979	0.4826	0.5684	1	hold	annotated_duplicate
+NDW082	NDW199	DUP13	NDW082	Niederwünsch	Niederwünsch	Germany	Germany	0.0	852135	622406	F	F	U5a2e	U5a2e	n/a	n/a	22	22	0.4409	0.4823	0.5232	1	hold	annotated_duplicate
+NDW094	NDW177	DUP14	NDW094	Niederwünsch	Niederwünsch	Germany	Germany	0.0	41991	28755	M	M	H11a	H11a	R1a1a1b~	R1a1a1~	16	12	0.0	0.5416	1.0311	0	sparse_hold	unannotated_duplicate_hold
+NDW106	NDW170	DUP15	NDW170	Niederwünsch	Niederwünsch	Germany	Germany	0.0	238200	741332	F	F	n/a	U8b1b2	n/a	n/a	22	22	0.402	0.473	0.5473	1	hold	annotated_duplicate
+NDW112	NDW161	DUP16	NDW163	Niederwünsch	Niederwünsch	Germany	Germany	0.0	618835	784405	F	F	n/a	H1c	n/a	n/a	22	22	0.4333	0.4818	0.5293	1	hold	annotated_duplicate
+NDW112	NDW163	DUP16	NDW163	Niederwünsch	Niederwünsch	Germany	Germany	0.0	618835	840359	F	F	n/a	W1e1	n/a	n/a	22	22	0.4438	0.4868	0.5239	1	hold	annotated_duplicate
+NDW112	NDW167	DUP16	NDW163	Niederwünsch	Niederwünsch	Germany	Germany	0.0	618835	208808	F	F	n/a	U2e2a1d	n/a	n/a	22	22	0.4237	0.4823	0.5596	1	hold	annotated_duplicate
+NDW117	NDW164	DUP17	NDW164	Niederwünsch	Niederwünsch	Germany	Germany	0.0	29842	104306	F	F	n/a	U5a1b	n/a	n/a	21	20	0.1318	0.5461	0.7757	1	hold	annotated_duplicate
+NDW126	NDW185	DUP18	NDW126	Niederwünsch	Niederwünsch	Germany	Germany	0.0	722254	219521	F	F	H1a	H1a	n/a	n/a	22	22	0.4477	0.5033	0.5452	0	hold	unannotated_duplicate_hold
+NDW142	NDW199	DUP13	NDW082	Niederwünsch	Niederwünsch	Germany	Germany	0.0	87975	622406	F	F	n/a	U5a2e	n/a	n/a	22	22	0.3974	0.4697	0.5314	1	hold	annotated_duplicate
+NDW157	NDW178	DUP19	NDW157	Niederwünsch	Niederwünsch	Germany	Germany	0.0	716792	136233	F	F	H2a2a1	H1b1+16362	n/a	n/a	22	22	0.4312	0.4861	0.5229	1	hold	annotated_duplicate
+NDW161	NDW163	DUP16	NDW163	Niederwünsch	Niederwünsch	Germany	Germany	0.0	784405	840359	F	F	H1c	W1e1	n/a	n/a	22	22	0.4579	0.4898	0.5236	1	hold	annotated_duplicate
+NDW161	NDW167	DUP16	NDW163	Niederwünsch	Niederwünsch	Germany	Germany	0.0	784405	208808	F	F	H1c	U2e2a1d	n/a	n/a	22	22	0.4083	0.4808	0.5239	1	hold	annotated_duplicate
+NDW163	NDW167	DUP16	NDW163	Niederwünsch	Niederwünsch	Germany	Germany	0.0	840359	208808	F	F	W1e1	U2e2a1d	n/a	n/a	22	22	0.451	0.4915	0.5491	1	hold	annotated_duplicate
+OBM005	OBM012	DUP20	OBM005	Obermöllern	Obermöllern	Germany	Germany	0.0	885481	301319	M	M	W3a1	W3a1	I1a2a1a1~	I1a2	22	22	0.4167	0.4903	0.5358	1	hold	annotated_duplicate
+OBM019	OBM020	DUP21	OBM020	Obermöllern	Obermöllern	Germany	Germany	0.0	22501	698976	F	F	n/a	H1u	n/a	n/a	22	21	0.3783	0.5568	0.711	1	hold	annotated_duplicate
+OBM030	OBM031	DUP22	OBM031	Obermöllern	Obermöllern	Germany	Germany	0.0	195545	912535	M	M	T1a1a1	T1a1a1	I2a1a2b1a1	I2a1a2b1a1a	22	22	0.4181	0.487	0.591	0	hold	unannotated_duplicate_hold
+OBM032	OBM033	DUP23	OBM033	Obermöllern	Obermöllern	Germany	Germany	0.0	848626	899784	F	F	R1a1a2	R1a1a2	n/a	n/a	22	22	0.4431	0.4805	0.5042	0	hold	unannotated_duplicate_hold
+OBM043	OBM045	DUP24	OBM045	Obermöllern	Obermöllern	Germany	Germany	0.0	578791	648116	M	M	H6a1a4	H6a1a4	I2a1a2b1a1a	I2a1a2b1a1a	22	22	0.4381	0.5031	0.5351	0	hold	unannotated_duplicate_hold
+PC1004	PC1005	DUP25	PC1005	Zarska	Zarska	Poland	Poland	0.0	180337	385748	M	M	H2a2a1	K1c1	I1	I1~	22	22	0.3879	0.4888	0.5404	1	hold	annotated_duplicate
+PDH011	PDH012	DUP26	PDH012	Pidhirtsi (Podhorce)	Pidhirtsi (Podhorce)	Ukraine	Ukraine	0.0	685422	782179	M	M	H49	H49	R1a1a1b1a2b3a~	R1a1a1b1a2b3a~	22	22	0.4508	0.5038	0.5394	1	hold	annotated_duplicate
+RTW009	RTW010	DUP27	RTW010	Rathewitz	Rathewitz	Germany	Germany	0.0	168768	577147	F	F	HV9a1a	H2a2a	n/a	n/a	22	22	0.3738	0.4783	0.5671	1	hold	annotated_duplicate
+BBC033	OBM004	NONE	DISTINCT	Bubi's cave	Obermöllern	Croatia	Germany	705.43	627060	137319	M	F	I5c	J1c7	G2a	n/a	22	0	NA	NA	NA	1	janno_typo_unrelated	janno_Relation_To_identical_refuted_by_autosomes
+NDW039	NDW106	NONE	DISTINCT	Niederwünsch	Niederwünsch	Germany	Germany	0.0	112450	238200	M	F	U3b1b	n/a	R1a1a1b1a2b3~	n/a	22	0	NA	NA	NA	1	janno_typo_unrelated	janno_Relation_To_identical_refuted_by_autosomes
+NDW039	NDW170	NONE	DISTINCT	Niederwünsch	Niederwünsch	Germany	Germany	0.0	112450	741332	M	F	U3b1b	U8b1b2	R1a1a1b1a2b3~	n/a	22	0	NA	NA	NA	1	janno_typo_unrelated	janno_Relation_To_identical_refuted_by_autosomes
+NDW118	NDW131	NONE	DISTINCT	Niederwünsch	Niederwünsch	Germany	Germany	0.0	336628	130317	F	M	n/a	n/a	n/a	R1a1a1~	22	0	NA	NA	NA	1	janno_typo_unrelated	janno_Relation_To_identical_refuted_by_autosomes
