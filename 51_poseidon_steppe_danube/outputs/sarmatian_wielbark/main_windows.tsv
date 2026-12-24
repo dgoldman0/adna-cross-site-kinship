@@ -1,0 +1,17 @@
+a	b	window	start_bp	end_bp	all_sites	all_observed	all_expected	all_ratio	tv_sites	tv_observed	tv_expected	tv_ratio	r00_excess	r11_excess	both_alleles_excess	scope	geography	published_status	priority_votes
+AND-128_MNT	AND-131_MNT	5:52.61:64.61	33954880	53784380	2198	448.0	597.7088	0.7495	470	90.0	130.3518	0.6904	70.05	92.82	1	within_cohort	within_site	published_control	11
+AND-128_MNT	AND-138_MNT	1:115.23:127.23	88251957	101677732	1498	150.0	415.6889	0.3608	294	24.0	84.5544	0.2838	115.37	157.68	1	within_cohort	within_site	published_control	20
+AND-131_MNT	AND-138_MNT	9:45.25:57.25	23173122	32258266	1628	283.0	446.0052	0.6345	363	59.0	101.5618	0.5809	48.75	121.27	1	within_cohort	within_site	published_control	19
+AND-145_MNT	MIJ-4_MNT	5:80.95:92.95	72654304	80483574	1120	254.0	337.7006	0.7521	221	43.0	64.8216	0.6634	67.11	21.3	1	within_cohort	within_site	unannotated	18
+DZS-1_MNT	DZS-48_MNT	4:91.22:103.22	79961845	91660639	1412	280.0	387.1697	0.7232	274	48.0	74.9295	0.6406	37.62	72.35	1	within_cohort	within_site	published_control	20
+DZS-3_MNT	DZS-5_MNT	1:175.94:187.94	167473820	179794602	1215	265.0	344.769	0.7686	241	44.0	68.3759	0.6435	63.23	21.5	1	within_cohort	within_site	published_control	20
+DZS-43_MNT	DZS-6_MNT	14:27.48:39.48	33832911	44947997	966	183.0	269.2076	0.6798	204	42.0	58.2159	0.7215	17.46	72.92	1	within_cohort	within_site	published_control	15
+HVF-15_MNT	HVF-8_MNT	8:58.26:70.26	29527339	50938043	1002	188.0	266.7777	0.7047	210	40.0	55.3184	0.7231	16.89	65.72	1	within_cohort	within_site	published_control	17
+HVF-2_MNT	MIJ-7_MNT	3:31.80:43.80	13908071	24223206	1208	264.0	354.5484	0.7446	242	45.0	68.0663	0.6611	63.78	28.33	1	within_cohort	cross_site	published_control	12
+KDS-138_MNT	CGG_2_021922.SG	4:111.01:123.01	102016486	114855972	1319	247.0	359.0311	0.688	275	39.0	78.3224	0.4979	58.61	56.01	1	poseidon_x_aadr	cross_site	unannotated	19
+KM-3679_MNT	KM-747_MNT	1:178.75:190.75	168713243	182112106	1075	237.0	306.7612	0.7726	198	44.0	54.6301	0.8054	19.67	54.25	1	within_cohort	within_site	published_control	20
+MDH-48_MNT	MDH-661_MNT	6:63.48:75.48	41863743	52739537	359	61.0	103.9371	0.5869	73	10.0	22.4389	0.4457	9.41	35.89	1	within_cohort	within_site	published_control	19
+MDH-656_MNT	MDH-661_MNT	1:18.67:30.67	9511569	15421785	584	115.0	146.5578	0.7847	84	7.0	20.2751	0.3453	14.92	18.86	1	within_cohort	within_site	published_control	20
+OFU-168_MNT	TMH-509.SG	9:50.19:62.19	25977417	37627872	1465	286.0	389.6028	0.7341	293	55.0	78.4688	0.7009	53.96	56.15	1	poseidon_x_aadr	cross_site	published_control	20
+OFU-422_MNT	TMH-199.SG	4:133.54:145.54	129709109	141999582	1034	266.0	299.3323	0.8886	213	55.0	63.1108	0.8715	21.17	20.23	1	poseidon_x_aadr	cross_site	published_control	14
+PLG-4_MNT	PLG-5_MNT	14:62.81:74.81	69830974	80007980	861	162.0	232.359	0.6972	161	31.0	46.751	0.6631	23.05	49.38	1	within_cohort	within_site	published_control	20

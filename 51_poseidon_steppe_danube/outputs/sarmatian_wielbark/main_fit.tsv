@@ -1,0 +1,7 @@
+fit	people	floor	sites	tv	held	train	validate	markers	pairs	flat_rmse	adaptive_rmse	leaves	stable
+sarmatian_wielbark	895	50	567605	108340	0	1	2	all	399575	0.0186696	0.0126909	11	1
+sarmatian_wielbark	895	50	567605	108340	0	1	2	tv	399559	0.0261373	0.0220989	11	1
+sarmatian_wielbark	895	50	567605	108340	1	2	0	all	399543	0.0187611	0.0129549	9	1
+sarmatian_wielbark	895	50	567605	108340	1	2	0	tv	399542	0.0266057	0.0225515	9	1
+sarmatian_wielbark	895	50	567605	108340	2	0	1	all	399418	0.0191376	0.0133336	11	1
+sarmatian_wielbark	895	50	567605	108340	2	0	1	tv	399424	0.0274545	0.023492	11	1

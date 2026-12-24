@@ -1,0 +1,4 @@
+cohort	n_packed	snp_sha256	matched_direct	matched_polarity_flip	allele_mismatch	raw_heterozygotes	out_hom_alt_2	out_hom_ref_0	out_missing_3
+schuetz_sarmatians	156	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0	711580	0	0	0	56708867	20192026	34105587
+ghalichi_nomads	46	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0	711580	0	0	0	8075595	2825714	21831371
+golubinski_maslomecz	37	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0	700585	0	0	0	11261411	3925700	10734534

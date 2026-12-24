@@ -1,0 +1,7 @@
+fit	people	floor	sites	tv	held	train	validate	markers	pairs	flat_rmse	adaptive_rmse	leaves	stable
+kazakh_elite_nomads	650	50	556448	106043	0	1	2	all	205436	0.0232801	0.0168306	5	1
+kazakh_elite_nomads	650	50	556448	106043	0	1	2	tv	205078	0.0379211	0.0341581	5	1
+kazakh_elite_nomads	650	50	556448	106043	1	2	0	all	205079	0.0232137	0.0171425	6	1
+kazakh_elite_nomads	650	50	556448	106043	1	2	0	tv	204786	0.0380644	0.0345939	6	1
+kazakh_elite_nomads	650	50	556448	106043	2	0	1	all	204203	0.0240617	0.0179076	5	1
+kazakh_elite_nomads	650	50	556448	106043	2	0	1	tv	203718	0.0398916	0.0362297	5	1

@@ -1,0 +1,12 @@
+a	b	window	start_bp	end_bp	all_sites	all_observed	all_expected	all_ratio	tv_sites	tv_observed	tv_expected	tv_ratio	r00_excess	r11_excess	both_alleles_excess	scope	geography	published_status	priority_votes
+AKB003	AKB001.AG	16:108.77:120.77	81541587	85085159	928	181.0	267.3286	0.6771	193	40.0	57.1843	0.6995	49.54	37.47	1	poseidon_x_aadr	cross_site	unannotated	13
+AKB003	NUR002.AG	8:132.84:144.84	123954718	130274403	740	144.0	205.2134	0.7017	127	25.0	35.48	0.7046	27.39	34.6	1	poseidon_x_aadr	cross_site	unannotated	13
+BIR004	BIR005	8:63.56:75.56	37161343	57772576	222	37.0	63.625	0.5815	33	5.0	8.9559	0.5583	17.39	8.96	1	within_cohort	within_site	unannotated	20
+BIR004	BIR007	11:63.37:75.37	44496552	68807112	967	195.0	265.0232	0.7358	158	27.0	42.3624	0.6374	43.97	27.48	1	within_cohort	within_site	unannotated	20
+BIR004	DA17.SG	11:43.96:55.96	25337780	36310677	198	35.0	54.797	0.6387	37	5.0	8.7998	0.5682	0.92	19.1	1	poseidon_x_aadr	cross_site	unannotated	20
+BKB002	BKB003	2:166.19:178.19	155652357	170857424	613	124.0	159.9759	0.7751	113	14.0	26.9359	0.5198	9.77	25.61	1	within_cohort	within_site	unannotated	20
+BRE027	I0562.AG	7:139.99:151.99	132030716	141133804	823	156.0	223.5125	0.6979	145	20.0	36.6368	0.5459	54.22	14.06	1	poseidon_x_aadr	cross_site	unannotated	16
+ESZ011	ESZ012	1:24.26:36.26	12698246	18511260	524	99.0	144.2301	0.6864	120	17.0	34.2148	0.4969	33.09	17.58	1	within_cohort	within_site	published_control	20
+KOT002	ESZ001.AG	9:105.31:117.31	100930947	110954891	695	125.0	190.4923	0.6562	196	37.0	57.091	0.6481	28.54	39.07	1	poseidon_x_aadr	cross_site	unannotated	20
+KOT002	ESZ003.AG	2:178.22:190.22	170966684	180717321	498	94.0	133.772	0.7027	121	23.0	32.8266	0.7007	19.61	21.73	1	poseidon_x_aadr	cross_site	unannotated	19
+SHI008	C4255.AG.SG	1:70.29:82.29	44508975	57771899	435	42.0	112.0534	0.3748	103	11.0	26.035	0.4225	20.94	49.64	1	poseidon_x_aadr	cross_site	unannotated	11
