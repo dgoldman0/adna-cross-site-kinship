@@ -62,6 +62,14 @@ All `10` genomes (`GLIMPSE2_phase_avx512`, `1000G` GRCh37 panel; `0/16` cross-co
 | `sarmatian_wielbark` | `192` (`155` Schütz + `37` Golubiński) | `1` (`MDH-342_MNT`) | `7` | `69` | `1` | `70` | `6` | `f269bf3500c3` |
 | `kazakh_elite_nomads` | `43` (*Ghalichi 2026*) | `2` (`BIR003`, `BIR007`) | `1` | `1` | `4` | `5` | `15` | `08d507a48ca8` |
 
+### Audited Non-AADR / Poseidon Y-DNA Crosswalk (`outputs/y_crosswalk.tsv` & `outputs/trees.tsv`)
+
+Following `genetic-network-discovery`'s provenance-bound crosswalk projection contract (`b0f0666`), [`build_y_crosswalk.py`](build_y_crosswalk.py) audits all `287` unflagged, non-`uncertain` `tree=(None, None)` archive Y observations across the 26-panel collection against `genid/Yleaf@eaf7b30` (`y.json`, `new_positions.txt`, `isogg_positions_hg19.txt`) and extends `outputs/trees.tsv` monotonically (`5,581 -> 5,610`, `+29` `Yleaf YFull 14` nodes):
+
+* **Exact-name placements (`184`, projected via `observations` without relabeling):** `2026_Sirak_Colombia` (`107/107`), `Carrión et al. 2026` (`74/74`), `PRJEB107193` Tàrrega (`2/3`: `ROQ2`, `ROQ7`), and `2026_Ghalichi_IAEliteNomads` (`1/20`: `SHI004` `R`).
+* **Audited marker-anchored crosswalk (`80` `status=mapped` rows in [`outputs/y_crosswalk.tsv`](outputs/y_crosswalk.tsv)):** `2025_Schuetz_Sarmatians` (`66/68` anchored via `y_marker` against `y.json` / `new_positions.txt` / `hg19` coordinate match), `2026_Golubinski_Maslomecz` (`13/14` clade-prefixed YFull labels), and `PRJEB107193` Tàrrega (`1/3`: `ROQ4` `G-PH1944*(xG-Y286694,G-Y107250)` → `G-PH1944`). Calls carrying `*(x...)` negative exclusions (`56` Schütz + `ROQ4`) are explicitly flagged so any downstream sweep hit can be audited directly against the preserved raw exclusion list.
+* **Conservatively unmapped (`23` `status=unmapped` audit rows):** `19` ISOGG-only `Ghalichi 2026` calls lacking defining `y_marker` annotations in `.janno`, `1` single-SNP `pathPhynder` `Feldman 2026` call (`SIG002.A_merged` `O2a2b2a`), `1` absent/probable-typo `Golubiński 2026` label (`PL082` `I1-Z0241`), and `2` `Schütz 2025` calls (`CSO-502_MNT` `E-BY6500` absent from `new_positions.txt`, and `MIJ-3_MNT` `E-FGC11422/etc*(xL142.1)` where positive `FGC11422` and excluded `L142.1` both map to `E-V13` in `Yleaf@eaf7b30`).
+
 ---
 
 ## Reproducibility & File Index
@@ -72,5 +80,6 @@ All `10` genomes (`GLIMPSE2_phase_avx512`, `1000G` GRCh37 panel; `0/16` cross-co
 * [`audit_global_dups_and_new_hits.py`](audit_global_dups_and_new_hits.py) — Part C: Corrected global `7,657`-profile uniform-mask 22-autosome duplicate audit, ancestry-matched regional Stage-2 validation, and cross-archive uniparental (`Y` + `mt`) sweep.
 * [`stage3_bam_validation.py`](stage3_bam_validation.py) — Stage 3: Dual-channel AWS S3 / ENA BAM acquisition, damage masking, `GLIMPSE2_phase_avx512` imputation, `ancIBD v0.8 (IBD2=True)`, `hapROH`, raw-BAM tract verification, and `SHI008 × C4255.AG.SG` `chr1` `IBS0` audit (`1A + 1B + 2A`).
 * [`build_panels.py`](build_panels.py) — Portable GRCh37 `schema:1` panel, `evidence.jsonl`, `seam_bridges.tsv`, and monotonic `trees.tsv` exporter (`sarmatian_wielbark/` and `kazakh_elite_nomads/`).
-* [`verify.py`](verify.py) — Standalone offline regression verifier covering Parts A–C, Stage-3 diploid outputs, portable panels, `trees.tsv`, and public-data path boundaries (`python3 51_poseidon_steppe_danube/verify.py [--builder PATH]`).
+* [`build_y_crosswalk.py`](build_y_crosswalk.py) — Audited marker-anchored `Yleaf YFull 14` crosswalk builder (`outputs/y_crosswalk.tsv`) and monotonic `outputs/trees.tsv` extender (`5,581 -> 5,610`).
+* [`verify.py`](verify.py) — Standalone offline regression verifier covering Parts A–C, Stage-3 diploid outputs, portable panels, `trees.tsv`, `y_crosswalk.tsv`, and public-data path boundaries (`python3 51_poseidon_steppe_danube/verify.py [--builder PATH]`).
 * [`outputs/`](outputs/), [`sarmatian_wielbark/outputs/`](sarmatian_wielbark/outputs/), [`kazakh_elite_nomads/outputs/`](kazakh_elite_nomads/outputs/) — Complete provenance, global, regional, Stage-3, portable panel, and monotonic tree outputs.

@@ -8,3 +8,5 @@ v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b
 v66.p1_2M_compatibility.aadr.patch.PUB.ind	AADR v66.p1 doi:10.7910/DVN/FFIDCW	1017856	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b
 v66.p1_2M_compatibility.aadr.patch.PUB.snp	AADR v66.p1 doi:10.7910/DVN/FFIDCW	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
 2M.geno.zst	AADR v66.p1 doi:10.7910/DVN/FFIDCW	3798700047	298918b354106031b568d552e5655219a7e919c05c7f15060c5c7eb447c1bd92
+yleaf_new_positions.txt	https://raw.githubusercontent.com/genid/Yleaf/eaf7b30fd50ec015360f2e0d64b23be7e0929d2f/yleaf/data/hg19/new_positions.txt	9548973	1c259a8a093fbe11a604ad971c5002d5bf1e7b579fec9fa0b641c2979ef96af0
+yleaf_isogg_positions_hg19.txt	https://raw.githubusercontent.com/genid/Yleaf/eaf7b30fd50ec015360f2e0d64b23be7e0929d2f/yleaf/data/hg19/isogg_positions_hg19.txt	3806059	e7618742e240b114948a5e8a67ed84bbbdee832195428b760eb38cf9af464409

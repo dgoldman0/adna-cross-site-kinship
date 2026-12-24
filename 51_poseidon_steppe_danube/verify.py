@@ -39,7 +39,7 @@ def main() -> None:
 
     # 1. Provenance & pack_panel.py harmonization audit
     inputs = load_tsv(OUT / "inputs.tsv")
-    assert len(inputs) == 9, f"Expected 9 provenance inputs, got {len(inputs)}"
+    assert len(inputs) == 11, f"Expected 11 provenance inputs, got {len(inputs)}"
     for r in inputs:
         assert len(r["sha256"]) == 64 and int(r["size_bytes"]) > 0
 
@@ -209,8 +209,21 @@ def main() -> None:
     assert all({r["a"], r["b"]} != {"BIR002", "SHI002"} for r in ke_rels)
 
     trees = load_tsv(OUT / "trees.tsv")
-    assert len(trees) == 5581, f"Expected 5581 tree nodes, got {len(trees)}"
-    assert len({(r["system"], r["branch"]) for r in trees}) == 5581
+    assert len(trees) == 5610, f"Expected 5610 tree nodes, got {len(trees)}"
+    assert len({(r["system"], r["branch"]) for r in trees}) == 5610
+    y_tree_nodes = {r["branch"] for r in trees if r["system"] == "Y"}
+
+    # Audited Y-DNA crosswalk for non-AADR/Poseidon archive Y observations (Discovery b0f0666 contract)
+    cw = load_tsv(OUT / "y_crosswalk.tsv")
+    mapped = [r for r in cw if r["status"] == "mapped"]
+    unmapped = [r for r in cw if r["status"] == "unmapped"]
+    assert len(mapped) == 80 and len(unmapped) == 23, f"Unexpected y_crosswalk counts: {len(mapped)}/{len(unmapped)}"
+    assert len({(r["source_sha256"], r["observation_id"]) for r in cw}) == len(cw)
+    for r in mapped:
+        assert r["target_branch"] in y_tree_nodes, f"Crosswalk target missing from trees.tsv: {r['target_branch']}"
+        assert r["target_branch"] != r["raw_branch"], f"Identical branch inside crosswalk: {r['raw_branch']}"
+    unmapped_people = {r["person"] for r in unmapped}
+    assert {"PL082", "CSO-502_MNT", "MIJ-3_MNT", "SIG002.A_merged"} <= unmapped_people
 
     # 7. Public-data path boundary guard across all code & docs
     bad_tokens = ["/" + "media/", "/" + "home/", "jewish-" + "genetics", "dna-" + "analysis"]
