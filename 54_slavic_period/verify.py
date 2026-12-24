@@ -170,7 +170,36 @@ def main() -> None:
     assert sum(int(r["cross_site"]) for r in clusters) == 2
 
     trees = load_tsv(OUT / "trees.tsv")
-    assert len(trees) == 5777 and int(summary["trees_added_mt"]) == 56
+    assert len(trees) == 5804 and int(summary["trees_added_mt"]) == 56 and int(summary["trees_added_y"]) == 27
+
+    # 5b. Follow-up audits: ISOGG v15.73 Y crosswalk, cross-panel uniparental sweep, SP_C008/C010 trios & fold diagnostic
+    ycw = load_tsv(OUT / "y_crosswalk_isogg1573.tsv")
+    assert len(ycw) == 228
+    assert sum(1 for r in ycw if r["status"] == "exact_observation") == 6
+    assert sum(1 for r in ycw if r["status"] == "mapped") == 194
+    assert sum(1 for r in ycw if r["status"] == "unmapped") == 28
+    ycw_by = {r["person"]: r for r in ycw}
+    assert ycw_by["NDW068"]["target_yfull14"] == "R-Y2608"
+    assert ycw_by["SDN009"]["target_yfull14"] == "I-CTS10228"
+    assert ycw_by["DRH031"]["status"] == "unmapped"  # rejected coarse macro-clade R1
+
+    uni = load_tsv(OUT / "uniparental_cross_panel.tsv")
+    assert len(uni) == 2294
+    assert sum(1 for r in uni if r["system"] == "Y") == 702
+    assert sum(1 for r in uni if r["system"] == "mt") == 1592
+    assert len({(r["slavic_id"], r["ext_id"]) for r in uni if r["dual_exact"] == "1"}) == 1
+
+    trios = load_tsv(OUT / "sp_c008_c010_trios.tsv")
+    assert len(trios) == 130
+    t_top = {(r["trio"], r["mode"]): r for r in trios if r["rank"] == "1"}
+    assert t_top[("SDN008,SDN009,SDN010", "tv")]["model"] == "ACB/separate_1_1" and int(t_top[("SDN008,SDN009,SDN010", "tv")]["n_within_2ll"]) == 1
+    assert t_top[("SDN008,SDN009,NDW159", "tv")]["model"] == "BAC/separate_2_2"
+    assert t_top[("SDN013,SDN012,SDN014", "tv")]["model"] == "ABC/parent_siblings" and int(t_top[("SDN013,SDN012,SDN014", "tv")]["n_within_2ll"]) == 1
+
+    fdiag = load_tsv(OUT / "niederwuensch_fold_diagnostic.tsv")
+    assert len(fdiag) == 53
+    assert sum(1 for r in fdiag if r["main_reason"] == "unstable_prediction") == 33
+    assert any(r["leaf_a_f2"] == "R101" or r["leaf_b_f2"] == "R101" for r in fdiag)
 
     fig_path = HERE / "figures" / "slavic_period_summary.png"
     assert fig_path.exists() and fig_path.stat().st_size > 50_000
