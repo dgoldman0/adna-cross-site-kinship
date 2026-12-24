@@ -1,0 +1,105 @@
+genetic_id	master_id	group	site	date	markers	assessment	reason
+ALN002.AG	ALN002	focal	Alai / Nura I, II, Tuyuk II Mounds (Osh Province, Alai Valley)	130-324 calCE (1822±25 BP)	146949	Questionable	assessment
+ARS004.AG	ARS004	focal	Arbulag-2006-6 (Khövsgöl Province, Arbulag District)	1211-901 calBCE (2857±54 BP, A-)	434277	CRITICAL	assessment
+BGD002.AG	BGD002	focal	Bogdanovka (Bashkortostan, Zianchurinsky District)	200-1 BCE	308823	Questionable	assessment
+BIY001.AG	BIY001	focal	Bitiya (Omsk Oblast, Sargatsky District, Uval'naya Bitiya Village)	404-232 calBCE (2295±22 BP)	118204	CRITICAL	assessment
+BIY003.AG	BIY003	focal	Bitiya (Omsk Oblast, Sargatsky District, Uval'naya Bitiya Village)	383-202 calBCE (2227±23 BP)	578631	Questionable	assessment
+BIY006.AG	BIY006	focal	Bitiya (Omsk Oblast, Sargatsky District, Uval'naya Bitiya Village)	300-100 BCE	6364	Pass	coverage
+BRE021.AG	BRE021	focal	Berel (East Kazakhstan Region, Katonkaragay District)	100-500 CE	164878	CRITICAL	assessment
+C1194.AG	C1194	focal	Jierzankale (Jirzankal) (Xinjiang, Kashi (Kashgar) Region, Tashikuergan (Taxkorgan) County)	750-350 BCE	563305	Questionable	assessment
+C1206.AG	C1206	focal	Jierzankale (Jirzankal) (Xinjiang, Kashi (Kashgar) Region, Tashikuergan (Taxkorgan) County)	800-1 BCE	545963	Questionable	assessment
+C1221.AG	C1221	focal	Jierzankale (Jirzankal) (Xinjiang, Kashi (Kashgar) Region, Tashikuergan (Taxkorgan) County)	750-350 BCE	511662	Questionable	assessment
+C1222.AG	C1222	focal	Jierzankale (Jirzankal) (Xinjiang, Kashi (Kashgar) Region, Tashikuergan (Taxkorgan) County)	750-350 BCE	550816	Questionable	assessment
+C1229.AG	C1229	focal	Jierzankale (Jirzankal) (Xinjiang, Kashi (Kashgar) Region, Tashikuergan (Taxkorgan) County)	750-350 BCE	582985	Questionable	assessment
+C1246.AG	C1246	focal	Liushui (Xinjiang, Hetian(Hotan / Khotan) Region, Yutian (Keriya) County)	893-795 calBCE	316523	Questionable	assessment
+C1364.AG	C1364	focal	Jirentaigoukou (Xinjiang, Yili Region, Nileke County)	400-100 BCE	452421	Questionable	assessment
+C1366.AG	C1366	focal	Jirentaigoukou (Xinjiang, Yili Region, Nileke County)	400-100 BCE	478015	Questionable	assessment
+C1637.AG	C1637	focal	Wutulan (Xinjiang, Yili Region, Nileke County)	349-57 calBCE	220796	Questionable	assessment
+C1658.AG	C1658	focal	Ayousaigoukou (Xinjiang, Yili Region, Xinyuan County)	392-204 calBCE	449662	MERGE_QUESTIONABLE	assessment
+C1658_alt.AG	C1658	focal	Ayousaigoukou (Xinjiang, Yili Region, Xinyuan County)	392-204 calBCE	522380	PROVISIONAL_CRITICAL	assessment
+C1658_d.AG	C1658	focal	Ayousaigoukou (Xinjiang, Yili Region, Xinyuan County)	392-204 calBCE	27290	PROVISIONAL_PASS	damage_restricted
+C1660.AG	C1660	focal	Ayousaigoukou (Xinjiang, Yili Region, Xinyuan County)	800-400 BCE	208380	CRITICAL	assessment
+C1664.AG	C1664	focal	Kuokesuxi (Xinjiang, Yili Region, Tekesi County)	144-24 calBCE	529560	Questionable	assessment
+C1668.AG	C1668	focal	Kuokesuxi (Xinjiang, Yili Region, Tekesi County)	350-58 calBCE	498708	Questionable	assessment
+C1672.AG	C1672	focal	Kuokesuxi (Xinjiang, Yili Region, Tekesi County)	396-198 calBCE	319185	Questionable	assessment
+C1711.AG	C1711	focal	Dongtalede (Xinjiang, Aletai Region, Habahe County)	800-400 BCE	885273	PROVISIONAL_QUESTIONABLE	assessment
+C2057.AG	C2057	focal	Sandaohaizi (Xinjiang, Aletai Region, Qinghe County)	800-1 BCE	4823	CRITICAL	assessment
+C3316.AG	C3316	focal	Guanjingtai (Xinjiang, Yili Region, Nileke County)	200 BCE - 50 CE	812468	Questionable	assessment
+C3319.AG	C3319	focal	Caishichang (Xinjiang, Yili Region, Nileke County)	800-1 BCE	544558	CRITICAL	assessment
+C3324.AG	C3324	focal	G218 (Xinjiang, Yili Region, Nileke County)	386-203 calBCE	817992	Questionable	assessment
+C3324_d.AG	C3324	focal	G218 (Xinjiang, Yili Region, Nileke County)	386-203 calBCE	9380	Pass	damage_restricted
+C3325.AG	C3325	focal	G218 (Xinjiang, Yili Region, Nileke County)	200 BCE - 50 CE	689951	Questionable	assessment
+C3359.AG	C3359	focal	Zeketai (Xinjiang, Yili Region, Xinyuan County)	200 BCE - 50 CE	510601	Questionable	assessment
+C3363.AG	C3363	focal	Axile (Xinjiang, Yili Region, Xinyuan County)	397-209 calBCE	694344	Questionable	assessment
+C3625.AG	C3625	focal	Shanpula (Sampula) (Xinjiang, Hetian Region, Luopu County)	50-250 BCE	199123	CRITICAL	assessment
+C3666.AG	C3666	focal	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	200 BCE - 50 CE	496841	Questionable	assessment
+C628.AG	C628	focal	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	355-114 calBCE	236046	CRITICAL	assessment
+C792.AG	C792	focal	Dongmaili (Xinjiang, Yili Region, Nileke County)	750-350 BCE	325272	Questionable	assessment
+C818.AG	C818	focal	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	550 BCE - 100 CE	279869	Questionable	assessment
+C836.AG	C836	focal	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	550 BCE - 100 CE	454933	Questionable	assessment
+CHN007.AG	CHN007	focal	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	500-150 BCE	753704	Questionable	assessment
+CLK001.AG	CLK001	focal	Chelkar (West Kazakhstan Region, Terekti District)	600-300 BCE	143887	CRITICAL	assessment
+DA27.SG	DA27	focal	Halvay (Kostanay Region, Beimbet Mylin District)	265-539 calCE (1641±33 BP, UBA-31149)	1011642	Questionable	assessment
+DA27_d.SG	DA27	focal	Halvay (Kostanay Region, Beimbet Mylin District)	265-539 calCE (1641±33 BP, UBA-31149)	256277	Pass	damage_restricted
+DA30.SG	DA30	focal	Naurzum (Kostanay Region, Nauyrzym District)	96 calBCE - 114 calCE (2013±32 BP, UBA-31152)	852101	Questionable	assessment
+DA30_d.SG	DA30	focal	Naurzum (Kostanay Region, Nauyrzym District)	96 calBCE - 114 calCE (2013±32 BP, UBA-31152)	331412	Pass	damage_restricted
+DA41.SG	DA41	focal	Unknown, IKh-Uul (Khövsgöl Province, IKh-Uul District)	351-54 calBCE (2147±27 BP, UBA-31154)	649295	CRITICAL	assessment
+DA41_d.SG	DA41	focal	Unknown, IKh-Uul (Khövsgöl Province, IKh-Uul District)	351-54 calBCE (2147±27 BP, UBA-31154)	257582	Pass	damage_restricted
+DA43.SG	DA43	focal	Omnogobi (Ömnögovi Province, Nomgon District)	400 BCE - 100 CE	925610	Questionable	assessment
+DA43_d.SG	DA43	focal	Omnogobi (Ömnögovi Province, Nomgon District)	400 BCE - 100 CE	279258	Pass	damage_restricted
+DA45.SG	DA45	focal	Omnogobi (Ömnögovi Province, Nomgon District)	172 calBCE - 3 calCE (2083±27 BP, UBA-31155)	1148752	Questionable	assessment
+DA45_d.SG	DA45	focal	Omnogobi (Ömnögovi Province, Nomgon District)	172 calBCE - 3 calCE (2083±27 BP, UBA-31155)	896919	Pass	damage_restricted
+DA54.SG	DA54	focal	Uchkun (Tian Shan, Central Steppe, Naryn Region, Naryn)	255-421 calCE (1693±31 BP, UBA-31163)	227443	Questionable	assessment
+DA59.SG	DA59	focal	Kuibysheva 2 (Tian Shan, Central Steppe, Naryn Region, Naryn)	354-53 calBCE (2148±32 BP, UBA-31168)	607624	Questionable	assessment
+DA92.SG	DA92	focal	Kenjekol' (Pavlodar Region, Pavlodar Municipality)	51 calBCE - 204 calCE (1972±47 BP, UBA-31207)	376530	CRITICAL	assessment
+I0247.SG	I0247	focal	Nadezhdinka (Saratov Oblast, Pugachyovsky District, Nadezhdinka Village)	385-197 calBCE (2220±30 BP, Beta-392493)	706601	Pass	alternate_assay
+I10141.SG	I10141	focal	Becentshitobe (South Kazakhstan Region, Otrar District)	252-402 calCE (1729±15 BP) [R_combine: (1685±39 BP, UBA-33603), (1735±15 BP, PSUAMS-9160)]	724797	Questionable	assessment
+I12257.AG	I12257	focal	Ksirov (Khatlon Region, Qabodiyon District)	200 BCE - 100 CE	5152	Pass	coverage
+I12956.AG	I12956	focal	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	405-235 calBCE (2305±20 BP, UCIAMS-226544, PSUG-5459)	7994	Pass	coverage
+I19264.AG	I19264	focal	Birsk 2 (Bashkortostan Republic of, Birsky District, Birsk Municipality)	200-800 CE	14743	Pass	coverage
+I19264.TW	I19264	focal	Birsk 2 (Bashkortostan Republic of, Birsky District, Birsk Municipality)	200-800 CE	8343	Pass	coverage
+I3453.AG	I3453	focal	Tasbas-Byan-Zherek (Jetisu Region, Aqsu District)	1300-1000 BCE	8996	CRITICAL	assessment
+I3456.AG	I3456	focal	Tasbas-Byan-Zherek (Jetisu Region, Aqsu District)	1121-936 calBCE (2870±20 BP, PSUAMS-2538)	21458	CRITICAL	assessment
+I4153.AG	I4153	focal	Burial Kashkarchi (Ferghana Region)	1200-1000 BCE	429083	Questionable	assessment
+I4785.AG	I4785	focal	Myrzhyk (Pavlodar Region, Terengkol District)	810-551 calBCE (2570±35 BP, PSUAMS-7609)	3661	CRITICAL	assessment
+I6225.AG	I6225	focal	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	400-150 BCE	430532	Questionable	assessment
+I6230.AG	I6230	focal	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	346-57 calBCE (2140±20 BP, PSUAMS-7396)	799010	Questionable	assessment
+I6230_d.AG	I6230	focal	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	346-57 calBCE (2140±20 BP, PSUAMS-7396)	86981	Pass	damage_restricted
+I6231.AG	I6231	focal	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	357-167 calBCE (2180±20 BP, PSUAMS-7397)	548786	Questionable	assessment
+KEN003.AG	KEN003	focal	Ken-Su #556 (Issyk-Kul Region, Ken-Su Village)	400-1 BCE	315748	Questionable	assessment
+KHI001.AG	KHI001	focal	Tarvagatain-Am (Khovd Province, Mankhan District)	1104-904 calBCE (2828±28 BP, OxA-36227)	702020	Questionable	assessment
+KHO006.AG	KHO006	focal	Tarvagatain-Am (Khovd Province, Mankhan District)	1150 BCE - 1300 CE	535815	Questionable	assessment
+L5138.AG	L5138	focal	Rabat (Surxondaryo Region, Boysun District, Boysun City)	200-1 BCE	779274	PROVISIONAL_CRITICAL	assessment
+L5138_d.AG	L5138	focal	Rabat (Surxondaryo Region, Boysun District, Boysun City)	200-1 BCE	279158	PROVISIONAL_CRITICAL	assessment
+L6299.AG	L6299	focal	Rabat (Surxondaryo Region, Boysun District, Boysun City)	150 BCE - 50 CE	4624	Questionable	assessment
+L8000.AG	L8000	focal	Rabat (Surxondaryo Region, Boysun District, Boysun City)	150 BCE - 50 CE	13827	Pass	coverage
+L8631.AG	L8631	focal	Rabat (Surxondaryo Region, Boysun District, Boysun City)	50 BCE - 100 CE	10100	Pass	coverage
+L8633.AG	L8633	focal	Rabat (Surxondaryo Region, Boysun District, Boysun City)	150 BCE - 50 CE	5960	Pass	coverage
+L8662.AG	L8662	focal	Serkharakat (Surxondaryo Region, Uzun)	400-650 BCE	12059	Pass	coverage
+L8666.AG	L8666	focal	Dehkan (Surxondaryo Region)	150 BCE - 50 CE	8780	Pass	coverage
+MJ-39.SG	MJ-39	focal	Ivanovka-1 (Bashkortostan, Khaybullinsky District)	387-200 calBCE (2230±30 BP, Poz-)	120714	Questionable	assessment
+NAI002.AG	NAI002	focal	Naimaa-Tolgoi (Arkhangai Province, Khairkhan District)	200 BCE - 100 CE	880002	Questionable	assessment
+RISE492.SG	RISE492	focal	Sabinka-2 (Khakassia Republic of, Beysky District)	393-207 calBCE (2257±27 BP, OxA-31210)	146815	Pass	alternate_assay
+RISE524.SG	RISE524	focal	Kapova-Cave (Bashkortostan, Burzyansky District)	1300-800 BCE	15562	Pass	coverage
+RISE525.SG	RISE525	focal	Kapova-Cave (Bashkortostan, Burzyansky District)	1300-800 BCE	242036	Questionable	assessment
+RISE554.SG	RISE554	focal	Afontova-Gora (Krasnoyarsk Krai, Krasnoyarsk Municipality)	1077-920 calBCE (2840±20 BP) [R_Combine: (2880±25 BP, UCIAMS-147675), (2782±30 BP, OxA-31141)]	1094381	MERGE_PASS	alternate_assay
+RISE554_d.SG	RISE554	focal	Afontova-Gora (Krasnoyarsk Krai, Krasnoyarsk Municipality)	1077-920 calBCE (2840±20 BP) [R_Combine: (2880±25 BP, UCIAMS-147675), (2782±30 BP, OxA-31141)]	370190	PROVISIONAL_PASS	damage_restricted
+SHD002.AG	SHD002	focal	Shadrinsk (Kurgan Oblast, Dalmatovsky District)	500-200 BCE	5901	Pass	coverage
+SKT012.AG	SKT012	focal	Salkhityn-Am (Khövsgöl Province, Rashaant District)	200-1 BCE	629659	Questionable	assessment
+VOR003a.AG	VOR003a	focal	Vorobyevo-1 (Kurgan Oblast, Dalmatovsky District)	500-100 BCE	12265	Pass	coverage
+yak030.SG	yak030	focal	Dyupsya (Sakha Republic, Ust-Aldansky Ulus)	789-544 calBCE (2520±30 BP, Beta-422228)	74979	CRITICAL	assessment
+AYIM22BN.AG	AYIM22BN	steppe_seam_anchor	Ayituohan (Xinjiang, Aletai Region, Habahe County)	2850-2650 BCE	105821	Pass	alternate_assay
+C390_alt1.AG	C390	steppe_seam_anchor	Hetian (Xinjiang, Hetian Region, Luopu County)	200-400 CE	560000	MERGE_PASS	alternate_assay
+C390_alt2.AG	C390	steppe_seam_anchor	Hetian (Xinjiang, Hetian Region, Luopu County)	200-400 CE	734581	PROVISIONAL_CRITICAL	assessment
+C390_d.AG	C390	steppe_seam_anchor	Hetian (Xinjiang, Hetian Region, Luopu County)	200-400 CE	177962	PROVISIONAL_PASS	damage_restricted
+C627.AG	C627	steppe_seam_anchor	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	400-50 BCE	564088	PROVISIONAL_PASS	alternate_assay
+C627.AG.SG	C627	steppe_seam_anchor	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	400-50 BCE	229347	Pass	alternate_assay
+C785.AG.SG	C785	steppe_seam_anchor	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	400-50 BCE	811612	MERGE_PASS	alternate_assay
+CHN003_alt.AG	CHN003	steppe_seam_anchor	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	356-172 calBCE (2186±16 BP) [R_Combine: (2155±20 BP, PSUAMS-3877), (2231±24 BP, MAMS-41123)]	390792	MERGE_PASS	alternate_assay
+CHN004_alt.AG	CHN004	steppe_seam_anchor	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	361-170 calBCE (2190±25 BP, PSUAMS-7270)	36248	MERGE_PASS	alternate_assay
+DA13.AG	DA13	steppe_seam_anchor	Taldy-2 (Karaganda Region, Qarqaralı District)	767-422 calBCE (2471±31 BP, UBA-31138)	905946	Pass	alternate_assay
+DA14.SG	DA14	steppe_seam_anchor	Karashoky-1 (Karaganda Region, Qarqaralı District)	767-419 calBCE (2468±39 BP, UBA-31139)	559975	Pass	alternate_assay
+DA15.SG	DA15	steppe_seam_anchor	Karashoky-6 (Karaganda Region, Aqtoğay District)	769-418 calBCE (2470±43 BP, UBA-31140)	280935	Pass	alternate_assay
+DA202.SG	DA202	steppe_seam_anchor	Tengiz (Atyrau Region, Zhylyoi District)	769-236 calBCE (2384±71 BP, UBA-33608)	363196	Pass	alternate_assay
+UGU002_alt1.AG	UGU002	steppe_seam_anchor	Uguumur-Uul (Selenge Province, Sant District)	41 calBCE - 106 calCE (1990±16 BP, GrM-12989)	41709	MERGE_PASS	alternate_assay
+UGU002_alt2.AG	UGU002	steppe_seam_anchor	Uguumur-Uul (Selenge Province, Sant District)	41 calBCE - 106 calCE (1990±16 BP, GrM-12989)	108382	PROVISIONAL_CRITICAL	assessment

@@ -1,0 +1,21 @@
+a	b	group_a	group_b	lib_a	lib_b	site_a	site_b	geography	km	recorded	trigger	joint	ratio	ratio_tv	z	z_tv	tv_pass	priority_votes_fwd	priority_votes_rev
+BSB002	MJ-56	steppe_seam_anchor	focal	..	ds.minus	Bisoba	Perevolochan-2	cross_site	160.46	-	1	1	0.864526	0.840632	14.9325	9.5453	1	20	20
+ATS001	DA39	steppe_seam_anchor	steppe_seam_anchor	ds.half	ds.minus	Atsyn-Am	Unknown, IKh-Tamir	cross_site	348.37	-	0	1	0.956045	0.948935	6.3371	6.4118	1	20	20
+RISE497	RISE554	focal	focal	ds.minus	..	Arban-1	Afontova-Gora	cross_site	385.32	-	0	0	0.973604	0.971274	4.1718	3.8964	0	NA	NA
+DA38	SKT001	steppe_seam_anchor	steppe_seam_anchor	ds.minus	ds.half	Unknown, IKh-Uul	Salkhityn-Am	cross_site	24.57	-	0	0	0.972712	0.971024	4.1266	3.3589	0	NA	NA
+BB.K.12	BB.K.15	focal	focal	ss.minus,ss.minus	ss.minus,ss.minus	Boz-Barmak	Boz-Barmak	unknown	NA	-	1	1	0.862974	0.852618	19.8863	16.1561	1	20	20
+BB.K.10.1	BB.K.12	focal	focal	ss.minus,ss.minus	ss.minus,ss.minus	Boz-Barmak	Boz-Barmak	unknown	NA	-	1	1	0.874879	0.866789	17.464	13.5003	1	20	20
+BB.K.10.1	BB.K.6	focal	focal	ss.minus,ss.minus	ss.minus,ss.minus	Boz-Barmak	Boz-Barmak	unknown	NA	-	1	1	0.889013	0.886632	15.5126	11.3332	1	20	20
+BB.K.10.2	BB.K.6	focal	focal	ss.minus,ss.minus	ss.minus,ss.minus	Boz-Barmak	Boz-Barmak	unknown	NA	-	1	0	0.751772	0.724141	15.4218	9.3023	1	NA	NA
+BB.K.10.1	BB.K.15	focal	focal	ss.minus,ss.minus	ss.minus,ss.minus	Boz-Barmak	Boz-Barmak	unknown	NA	-	1	1	0.927986	0.917649	10.3615	8.8023	1	20	20
+BB.K.12	BB.K.6	focal	focal	ss.minus,ss.minus	ss.minus,ss.minus	Boz-Barmak	Boz-Barmak	unknown	NA	-	1	1	0.933915	0.929002	9.3363	7.3073	1	20	20
+M820	M827	focal	focal	ds.minus	ds.minus	Shirenzigou	Shirenzigou	within_site	0.0	-	1	0	0.934266	0.939533	5.3994	2.6771	1	NA	NA
+DA55	DA56	focal	focal	ds.minus	ds.minus	Uchkun	Utrabat	cross_site	610.48	2.0d	1	1	0.81048	0.80094	28.1587	23.3725	1	20	20
+DA13	TAL003	steppe_seam_anchor	steppe_seam_anchor	ds.minus	..	Taldy-2	Taldy-2	within_site	0.0	1.0d father-son(orderUnknown)	1	1	0.753265	0.746875	38.187	31.7205	1	20	20
+DA13	MJ-51	steppe_seam_anchor	steppe_seam_anchor	ds.minus	ds.minus	Taldy-2	Taldy-2	within_site	0.0	1.0d father-son(orderUnknown)	1	1	0.748913	0.72148	26.9529	17.1682	1	20	20
+DA385	DA71	focal	focal	ds.minus	ds.minus	Kuibysheva 1	Kuibysheva 1	within_site	0.0	1.0d father-daughter	1	1	0.76363	0.754532	36.1383	30.3408	1	20	20
+DA104	DA105	focal	focal	ds.minus	ds.minus	Jeti-Oguz	Jeti-Oguz	within_site	0.0	1.0d mother-son	1	1	0.757031	0.750866	35.4331	27.3398	1	20	20
+tem002	tem003	focal	focal	ds.minus	ds.minus	Temyaysovo-1	Temyaysovo-1	within_site	0.0	2.5d	1	1	0.881632	0.872406	16.5121	12.7526	1	20	20
+M819	M827	focal	focal	ds.minus	ds.minus	Shirenzigou	Shirenzigou	within_site	0.0	2.5d	1	1	0.848274	0.828412	16.3018	10.8251	1	19	19
+C390	C402	steppe_seam_anchor	steppe_seam_anchor	ss.minus	ss.minus	Hetian	Hetian	within_site	0.0	1.0d	1	0	0.761711	0.796014	12.1379	4.9556	1	NA	NA
+tem001	tem003	focal	focal	ds.minus	ds.minus	Temyaysovo-1	Temyaysovo-1	within_site	0.0	2.5d	1	1	0.899561	0.884227	11.1724	7.8142	1	19	19

@@ -1,0 +1,15 @@
+cluster_id	size	countries	sites	cross_site	cross_pub	n_edges	n_panel_links	n_archive	members
+SA_C001	4	Kyrgyzstan	Boz-Barmak	0	0	5	5	0	BB.K.10.1,BB.K.12,BB.K.15,BB.K.6
+SA_C002	3	Russia	Bogdanovka;Bogdanovo-2	1	1	3	2	0	BGD001,I30386,I30387
+SA_C003	3	Russia	Il'movaya-Pad'	0	0	3	2	3	IMA002,IMA003,IMA005
+SA_C004	3	Russia	Temyaysovo-1	0	0	2	2	2	tem001,tem002,tem003
+SA_C005	2	China	Shirenzigou	0	0	1	1	1	M819,M827
+SA_C006	2	Kazakhstan	Berel	0	0	1	0	1	BRE006,BRE007
+SA_C007	2	Kazakhstan	Berel	0	1	1	1	0	BRE013,BRE018
+SA_C008	2	Kyrgyzstan	Jeti-Oguz	0	0	1	1	1	DA104,DA105
+SA_C009	2	Kyrgyzstan	Kuibysheva 1	0	0	1	1	1	DA385,DA71
+SA_C010	2	Kyrgyzstan	Uchkun;Utrabat	1	0	1	1	1	DA55,DA56
+SA_C011	2	Russia	Afontova-Gora;Arban-1	1	1	1	0	0	RISE497,RISE554
+SA_C012	2	Russia	Aymyrlyg	0	0	1	1	0	CGG_2_021493,CGG_2_021495
+SA_C013	2	Tajikistan	Ksirov	0	0	1	1	1	I12260,I12292
+SA_C014	2	Uzbekistan	Rabat	0	0	1	0	1	L8001,L8005

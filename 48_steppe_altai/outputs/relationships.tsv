@@ -1,0 +1,39 @@
+a	b	group_a	group_b	archive_relation
+AKB001	KSH001	steppe_seam_anchor	steppe_seam_anchor	2.0d
+AKB001	KSH003	steppe_seam_anchor	steppe_seam_anchor	2.0d
+AKB001	NUR002	steppe_seam_anchor	steppe_seam_anchor	1.0d
+AST001	SKT003	steppe_seam_anchor	steppe_seam_anchor	2.0d
+AST001	SKT010	steppe_seam_anchor	steppe_seam_anchor	2.0d
+BRE003	BRE009	steppe_seam_anchor	steppe_seam_anchor	2.5d
+BRE005	BRE009	steppe_seam_anchor	steppe_seam_anchor	2.5d
+BRE006	BRE007	focal	focal	2.5d
+BSB001	BSB003	steppe_seam_anchor	steppe_seam_anchor	1.0d siblings
+BUR003	TMI001	steppe_seam_anchor	steppe_seam_anchor	1.0d
+C1699	C1703	steppe_seam_anchor	steppe_seam_anchor	2.0d
+C390	C402	steppe_seam_anchor	steppe_seam_anchor	1.0d
+CHN016	I7028	steppe_seam_anchor	steppe_seam_anchor	1.5d
+CSP003	CSP004	steppe_seam_anchor	steppe_seam_anchor	2.5d
+DA104	DA105	focal	focal	1.0d mother-son
+DA13	MJ-51	steppe_seam_anchor	steppe_seam_anchor	1.0d father-son(orderUnknown)
+DA13	TAL003	steppe_seam_anchor	steppe_seam_anchor	1.0d father-son(orderUnknown)
+DA385	DA71	focal	focal	1.0d father-daughter
+DA55	DA56	focal	focal	2.0d
+ESZ001	ESZ003	steppe_seam_anchor	steppe_seam_anchor	1.0d siblings
+I12260	I12292	focal	focal	1.0d
+IMA002	IMA003	focal	focal	2.0d
+IMA002	IMA005	focal	focal	1.0d mother-son
+IMA003	IMA005	focal	focal	2.5d
+JAA001	JAG001	steppe_seam_anchor	steppe_seam_anchor	1.0d
+KSH001	KSH003	steppe_seam_anchor	steppe_seam_anchor	1.0d siblings
+KSH001	NUR002	steppe_seam_anchor	steppe_seam_anchor	2.5d
+KSH003	NUR002	steppe_seam_anchor	steppe_seam_anchor	2.5d
+KZL001	KZL003	steppe_seam_anchor	steppe_seam_anchor	1.0d
+L8001	L8005	focal	focal	1.0d daughter-father
+M819	M827	focal	focal	2.5d
+SKT002	SKT006	steppe_seam_anchor	steppe_seam_anchor	1.0d
+SKT003	SKT009	steppe_seam_anchor	steppe_seam_anchor	2.5d
+SKT003	SKT010	steppe_seam_anchor	steppe_seam_anchor	2.0d
+SKT009	SKT010	steppe_seam_anchor	steppe_seam_anchor	2.0d
+TUH001	TUH002	steppe_seam_anchor	steppe_seam_anchor	2.5d
+tem001	tem003	focal	focal	2.5d
+tem002	tem003	focal	focal	2.5d
