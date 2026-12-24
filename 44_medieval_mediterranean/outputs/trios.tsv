@@ -1,0 +1,13 @@
+cluster_id	members	sites	markers	sites_n	refs	peak_ll	top_templates	n_within_2ll	centres_within_2ll	within_2ll_models	gain_over_single_pair
+MM_C03	I13833,I13835,I13836	Barç	all	44032	100	90.4685	I13835:descent_4_4,I13835:reverse_4_4	6	I13835	I13835:descent_4_4,I13835:reverse_4_4,I13835:branches_4_4,I13835:descent_3_3,I13835:reverse_3_3,I13835:branches_3_3	41.7347
+MM_C03	I13833,I13835,I13836	Barç	tv	30228	100	67.5659	I13835:descent_4_4,I13835:reverse_4_4	6	I13835	I13835:descent_4_4,I13835:reverse_4_4,I13835:branches_4_4,I13835:descent_3_3,I13835:reverse_3_3,I13835:branches_3_3	31.0712
+MM_C03	I13833,I13835,I13837	Barç	all	43960	100	1124.625	I13837:branches_3_1	3	I13837	I13837:branches_3_1,I13837:descent_3_1,I13837:reverse_3_1	94.5527
+MM_C03	I13833,I13835,I13837	Barç	tv	30150	100	825.5108	I13837:branches_3_1	3	I13837	I13837:branches_3_1,I13837:descent_3_1,I13837:reverse_3_1	52.7281
+MM_C03	I13833,I13836,I13837	Barç	all	44147	100	101.7532	I13833:branches_4_4	6	I13833	I13833:branches_4_4,I13833:descent_4_4,I13833:reverse_4_4,I13833:branches_3_3,I13833:descent_3_3,I13833:reverse_3_3	42.5206
+MM_C03	I13833,I13836,I13837	Barç	tv	30376	100	70.848	I13833:descent_4_4,I13833:reverse_4_4	3	I13833	I13833:descent_4_4,I13833:reverse_4_4,I13833:branches_4_4	29.4466
+MM_C03	I13835,I13836,I13837	Barç	all	43888	100	1123.5355	I13835:branches_3_1	3	I13835	I13835:branches_3_1,I13835:descent_3_1,I13835:reverse_3_1	62.1529
+MM_C03	I13835,I13836,I13837	Barç	tv	29979	100	839.6813	I13835:branches_3_1	3	I13835	I13835:branches_3_1,I13835:descent_3_1,I13835:reverse_3_1	46.1775
+MM_C09	I20327,I20329,I20570	Çapalıbağ	all	42335	100	397.372	I20329:separate_3_2	1	I20329	I20329:separate_3_2	101.5688
+MM_C09	I20327,I20329,I20570	Çapalıbağ	tv	27731	100	237.364	I20329:branches_3_2	3	I20329	I20329:branches_3_2,I20329:descent_3_2,I20329:reverse_3_2	77.2319
+MM_C12	LP114_3,LP114_4,LP114_5	São Miguel de Odrinhas	all	38145	100	731.0026	LP114_3:separate_1_3	1	LP114_3	LP114_3:separate_1_3	56.691
+MM_C12	LP114_3,LP114_4,LP114_5	São Miguel de Odrinhas	tv	22655	100	464.2014	LP114_3:separate_1_3	1	LP114_3	LP114_3:separate_1_3	33.1436

@@ -1,0 +1,32 @@
+a	b	group_a	group_b	archive_relation
+COR001	COR002	seam_anchor	seam_anchor	1.0d
+I11094	I11095	focal	focal	1.0d sisters
+I12514	I12515	focal	focal	2.5d
+I13835	I13837	focal	focal	1.0d daughter-mother
+I14650	I14651	focal	focal	1.0d father-son
+I14790	I14791	seam_anchor	focal	1.0d mother-daughter
+I15463	I15741	seam_anchor	seam_anchor	2.5d
+I15463	I15743	seam_anchor	seam_anchor	2.5d
+I15741	I15743	seam_anchor	seam_anchor	2.5d
+I20140	I20141	focal	focal	1.0d sisters
+I20142	I20143	focal	focal	2.5d
+I20327	I20329	focal	focal	2.5d
+I20329	I20570	focal	focal	2.5d
+I28390	I34800	seam_anchor	seam_anchor	1.0d mother-son
+I34980	I35012	seam_anchor	seam_anchor	1.0d
+R12229	R12233	ref_bg	ref_bg	2.5d
+R12245	R12246	ref_bg	ref_bg	2.5d
+ldo037	ldo057	seam_anchor	seam_anchor	3.0d
+ldo037	ldo062	seam_anchor	seam_anchor	1.0d brothers
+ldo038	ldo048	seam_anchor	seam_anchor	1.0d siblings
+ldo038	ldo160	seam_anchor	seam_anchor	1.0d siblings
+ldo038	ldo249	seam_anchor	seam_anchor	2.0d
+ldo039	ldo066	seam_anchor	seam_anchor	3.0d
+ldo044	ldo059	seam_anchor	seam_anchor	2.5d
+ldo044	ldo254	seam_anchor	seam_anchor	2.0d
+ldo048	ldo160	seam_anchor	seam_anchor	1.0d brothers
+ldo048	ldo249	seam_anchor	seam_anchor	1.0d son-mother
+ldo057	ldo060	seam_anchor	seam_anchor	3.0d
+ldo057	ldo062	seam_anchor	seam_anchor	2.5d
+ldo058	ldo263	seam_anchor	seam_anchor	1.0d father-son(orderUnknown)
+ldo160	ldo249	seam_anchor	seam_anchor	2.0d

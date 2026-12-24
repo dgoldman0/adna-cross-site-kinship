@@ -1,0 +1,38 @@
+genetic_id	master_id	group	site	date	markers	assessment	reason
+I10854.AG	I10854	focal	Sant Juilà de Ramis (Catalonia, Girona)	990-1154 calCE (1010±30 BP, Beta-448952)	4285	Questionable	assessment
+I1116.DG	I1116	seam_anchor	Gomolava (Srem District, Sremska Mitrovica Municipality, Hrtkovci)	775-994 calCE (1125±26 BP, OxA-X-2648-37)	1119335	Pass	alternate_assay
+I1116.TW	I1116	seam_anchor	Gomolava (Srem District, Sremska Mitrovica Municipality, Hrtkovci)	775-994 calCE (1125±26 BP, OxA-X-2648-37)	1110269	Pass	alternate_assay
+I12645.AG	I12645	focal	Carrer Sagunto 49 (Valencia)	1100-1300 CE	44904	Pass	coverage
+I12646.AG	I12646	focal	Carrer Sagunto 49 (Valencia)	1100-1300 CE	9219	Pass	coverage
+I12648.AG	I12648	focal	Carrer Sagunto 49 (Valencia)	1100-1300 CE	29315	Pass	coverage
+I12650.AG	I12650	focal	Carrer Sagunto 49 (Valencia)	1100-1300 CE	7692	Pass	coverage
+I13833.AG	I13833	focal	Barç (Korçë County, Korçë Municipality)	1450-1800 CE	1010071	Pass	alternate_assay
+I13836.AG	I13836	focal	Barç (Korçë County, Korçë Municipality)	1452-1619 calCE (385±15 BP, PSUAMS-8300)	1033638	Pass	alternate_assay
+I13836.TW	I13836	focal	Barç (Korçë County, Korçë Municipality)	1452-1619 calCE (385±15 BP, PSUAMS-8300)	129482	Pass	alternate_assay
+I20322.AG	I20322	focal	Çapalıbağ (Aegean, Muğla, Yatağan )	1300-1650 CE	859598	PROVISIONAL_CRITICAL	assessment
+I20322_d.AG	I20322	focal	Çapalıbağ (Aegean, Muğla, Yatağan )	1300-1650 CE	283772	Pass	damage_restricted
+I28394.AG	I28394	seam_anchor	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	700-900 CE	840762	Pass	alternate_assay
+I28394.TW	I28394	seam_anchor	Nuštar (Vukovar-Syrmia County, Općina Nuštar, Dvorac)	700-900 CE	91703	Pass	alternate_assay
+I32297.TW	I32297	focal	Viminacium-Svetinja (Braničevo District, Požarevac Municipality, Kostolac)	1100-1300 CE	3876	Questionable	assessment
+I3807.AG	I3807	focal	Nécropolis de Torna Alta (Andalusia, Granada, Lecrín, Mondújar)	1500-1600 CE	152206	CRITICAL	assessment
+I4533.AG	I4533	seam_anchor	Dara (Mardin, Artuklu)	774-884 calCE (1200±15 BP, PSUAMS-4142)	792488	Pass	alternate_assay
+I5404.AG	I5404	focal	Lepenski-Vir (Bor District, Majdanpek Municipality, Boljetin)	1432-1611 calCE (421±23 BP, OxA-25212)	388480	Questionable	assessment
+I7426.AG	I7426	focal	Nécropolis de Torna Alta (Andalusia, Granada, Lecrín, Mondújar)	1500-1600 CE	9845	Pass	coverage
+I7457.AG	I7457	focal	Casa Cuartel Guardia Civil (Andalusia, Granada, Alhama de Granada)	1100-1300 CE	505255	Questionable	assessment
+I7458.AG	I7458	focal	Casa Cuartel Guardia Civil (Andalusia, Granada, Alhama de Granada)	1100-1300 CE	5912	Questionable	assessment
+I8145.AG	I8145	focal	Necrópolis de Cobertizo Viejo (Andalusia, Granada, La Zubia)	1300-1500 CE	47858	Pass	coverage
+I8147.AG	I8147	focal	Necrópolis de Cobertizo Viejo (Andalusia, Granada, La Zubia)	1300-1500 CE	33805	Questionable	assessment
+LP112_14.TW	LP112_14	focal	Castelo de Montemor o Velho (Coimbra, Montemor-o-Velho)	1701-1800 CE	3841	PROVISIONAL_PASS	coverage
+LP113_10.TW	LP113_10	focal	Monte da Cabida (Évora)	500-1800 calCE	46386	PROVISIONAL_PASS	coverage
+LP114_8.TW	LP114_8	focal	São Miguel de Odrinhas (Odrinhas)	1101-1500 CE	9081	PROVISIONAL_PASS	coverage
+LP115_13.TW	LP115_13	focal	Santarém - Rua dos Barcos (Oeste e Vale do Tejo)	1200-1400 CE	6216	PROVISIONAL_PASS	coverage
+LP115_14.TW	LP115_14	focal	Monte da Cabida (Évora)	500-1800 calCE	8727	PROVISIONAL_PASS	coverage
+LP116_4.TW	LP116_4	focal	Santarém - Rua dos Barcos (Oeste e Vale do Tejo)	1200-1400 CE	3429	PROVISIONAL_PASS	coverage
+LP116_6.TW	LP116_6	focal	Monte da Cabida (Évora)	500-1800 calCE	13863	PROVISIONAL_PASS	coverage
+LP116_7.TW	LP116_7	focal	Santarém - Rua dos Barcos (Oeste e Vale do Tejo)	1101-1200 CE	16258	PROVISIONAL_PASS	coverage
+LP123_14.TW	LP123_14	focal	Torre Velha (Alentejo region)	500-1800 calCE	31604	PROVISIONAL_PASS	coverage
+LP128_1.TW	LP128_1	focal	Castelo Branco - Church of São Miguel (Centro Region, Castelo Branco District, Castelo Branco Arrondissement)	1450-1850 CE	5033	PROVISIONAL_PASS	coverage
+MS060.SG	MS060	focal	Segorbe Islamic Necropolis (Valencian Community, Castellón, Segorbe)	1000-1300 CE	96392	Questionable	assessment
+R54.SG	R54	focal	Villa Magna (Lazio, Rome)	1280-1430 calCE	724966	Questionable	assessment
+VK534.SG	VK534	focal	San Lorenzo (Sud, Puglia, Foggia)	1047-1268 calCE (860±35 BP, LTL-14331A)	820910	Questionable	assessment
+VK534_d.SG	VK534	focal	San Lorenzo (Sud, Puglia, Foggia)	1047-1268 calCE (860±35 BP, LTL-14331A)	176190	Pass	damage_restricted

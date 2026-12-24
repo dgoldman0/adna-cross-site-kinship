@@ -1,0 +1,3 @@
+fit	people	focal_people	focal_triggered	focal_reproducible	focal_within_site	focal_cross_site	focal_x_seam_triggered	focal_controls	focal_controls_triggered	focal_controls_reproducible	seam_controls	seam_controls_triggered
+main	344	170	14	11	13	1	1	8	8	8	1	1
+focal_only	288	170	11	10	10	1	2	8	7	7	1	1

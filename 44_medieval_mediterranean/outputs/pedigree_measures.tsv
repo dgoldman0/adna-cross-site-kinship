@@ -1,0 +1,46 @@
+a	b	site_a	site_b	mode	refs	markers	segments	total8	total12	n12	longest
+I3810	LP115_5	Nécropolis de Torna Alta	Loulé - Quinta da Boavista	all	100	23210	0	0.0	0.0	0	0.0
+I3810	LP115_5	Nécropolis de Torna Alta	Loulé - Quinta da Boavista	ts	100	20257	0	0.0	0.0	0	0.0
+I3810	LP115_5	Nécropolis de Torna Alta	Loulé - Quinta da Boavista	tv	100	5914	0	0.0	0.0	0	0.0
+I13835	I13837	Barç	Barç	all	100	76898	32	3189.0	3189.0	32	221.5
+I13835	I13837	Barç	Barç	ts	100	72535	33	3184.5	3184.5	33	223.5
+I13835	I13837	Barç	Barç	tv	100	42526	31	2704.0	2704.0	31	201.0
+I11094	I11095	Tell el-Hesi	Tell el-Hesi	all	100	53533	38	2341.0	2341.0	38	171.5
+I11094	I11095	Tell el-Hesi	Tell el-Hesi	ts	100	49315	36	2211.0	2199.5	35	167.0
+I11094	I11095	Tell el-Hesi	Tell el-Hesi	tv	100	20831	14	381.5	370.5	13	47.5
+LP114_3	LP114_4	São Miguel de Odrinhas	São Miguel de Odrinhas	all	100	57620	29	2779.5	2779.5	29	202.5
+LP114_3	LP114_4	São Miguel de Odrinhas	São Miguel de Odrinhas	ts	100	53001	28	2731.0	2731.0	28	211.0
+LP114_3	LP114_4	São Miguel de Odrinhas	São Miguel de Odrinhas	tv	100	25650	16	820.5	820.5	16	135.0
+LP111_5	LP111_6	Torre Velha	Torre Velha	all	100	55230	33	2889.5	2889.5	33	224.0
+LP111_5	LP111_6	Torre Velha	Torre Velha	ts	100	50670	31	2755.0	2755.0	31	219.5
+LP111_5	LP111_6	Torre Velha	Torre Velha	tv	100	23744	10	504.0	504.0	10	112.0
+I20140	I20141	Stratonikeia-and-Lagina	Stratonikeia-and-Lagina	all	100	66332	37	2148.0	2148.0	37	220.5
+I20140	I20141	Stratonikeia-and-Lagina	Stratonikeia-and-Lagina	ts	100	61975	34	2086.5	2086.5	34	222.0
+I20140	I20141	Stratonikeia-and-Lagina	Stratonikeia-and-Lagina	tv	100	31339	25	1225.5	1225.5	25	112.0
+I14790	I14791	Oylum Höyük	Oylum Höyük	all	100	51855	31	2851.0	2851.0	31	220.5
+I14790	I14791	Oylum Höyük	Oylum Höyük	ts	100	47413	34	2570.5	2570.5	34	200.5
+I14790	I14791	Oylum Höyük	Oylum Höyük	tv	100	20021	2	51.0	51.0	2	26.0
+I14650	I14651	Tilbeşar Höyük	Tilbeşar Höyük	all	100	42960	35	2668.0	2668.0	35	191.5
+I14650	I14651	Tilbeşar Höyük	Tilbeşar Höyük	ts	100	38918	32	2295.5	2295.5	32	175.5
+I14650	I14651	Tilbeşar Höyük	Tilbeşar Höyük	tv	100	14175	0	0.0	0.0	0	0.0
+I20329	I20570	Çapalıbağ	Çapalıbağ	all	100	71185	29	1233.0	1223.5	28	135.0
+I20329	I20570	Çapalıbağ	Çapalıbağ	ts	100	66874	29	1225.0	1199.0	26	135.0
+I20329	I20570	Çapalıbağ	Çapalıbağ	tv	100	36346	11	587.5	587.5	11	107.5
+I20142	I20143	Stratonikeia-West-Church	Stratonikeia-West-Church	all	100	54103	14	682.5	682.5	14	103.5
+I20142	I20143	Stratonikeia-West-Church	Stratonikeia-West-Church	ts	100	49785	13	669.0	669.0	13	102.0
+I20142	I20143	Stratonikeia-West-Church	Stratonikeia-West-Church	tv	100	21267	0	0.0	0.0	0	0.0
+I13833	I13837	Barç	Barç	all	100	77672	9	202.0	202.0	9	52.5
+I13833	I13837	Barç	Barç	ts	100	73260	11	265.5	244.5	9	55.5
+I13833	I13837	Barç	Barç	tv	100	43469	5	191.0	191.0	5	104.5
+LP114_3	LP114_5	São Miguel de Odrinhas	São Miguel de Odrinhas	all	100	44265	11	617.5	617.5	11	163.0
+LP114_3	LP114_5	São Miguel de Odrinhas	São Miguel de Odrinhas	ts	100	39802	10	531.0	531.0	10	136.5
+LP114_3	LP114_5	São Miguel de Odrinhas	São Miguel de Odrinhas	tv	100	16326	0	0.0	0.0	0	0.0
+I20327	I20329	Çapalıbağ	Çapalıbağ	all	100	71268	17	607.5	587.0	15	73.0
+I20327	I20329	Çapalıbağ	Çapalıbağ	ts	100	66911	16	588.0	588.0	16	73.5
+I20327	I20329	Çapalıbağ	Çapalıbağ	tv	100	36387	7	315.5	315.5	7	83.0
+I13833	I13835	Barç	Barç	all	100	77218	9	153.0	126.5	6	32.0
+I13833	I13835	Barç	Barç	ts	100	72803	6	95.0	66.5	3	27.0
+I13833	I13835	Barç	Barç	tv	100	42877	1	44.0	44.0	1	44.0
+I12514	I12515	Palau Castell de Betxí	Palau Castell de Betxí	all	100	51420	9	496.0	496.0	9	99.5
+I12514	I12515	Palau Castell de Betxí	Palau Castell de Betxí	ts	100	47113	7	442.0	442.0	7	105.5
+I12514	I12515	Palau Castell de Betxí	Palau Castell de Betxí	tv	100	19900	0	0.0	0.0	0	0.0
