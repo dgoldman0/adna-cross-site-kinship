@@ -37,7 +37,26 @@ In 47A, the three pairs logged in [`maghreb_canaries/outputs/identity.tsv`](magh
 
 ---
 
-## 3. Uniparental Comparison Against the `19`-Panel Network & Reference Tree Extension
+## 3. Stage 3 Raw-BAM Diploid Validation (`14` Genomes, `GLIMPSE2` + `ancIBD v0.8` + Raw-BAM Pileups)
+
+To separate biological kinship from insular and Pleistocene founder endogamy without relying on pseudo-haploid `AADR` calls, [`stage3_bam_validation.py`](stage3_bam_validation.py) imputed **`14` public-ENA/SRA genomes** via AWS S3 aligned `SRA Normalized` mirrors (`3.49 GB` total transfer; [`outputs/stage3_provenance.tsv`](outputs/stage3_provenance.tsv)), damage-aware terminal BQ masking (`7 bp` non-UDG, `2 bp` UDG), `GLIMPSE2_phase_avx512`, official `ancIBD v0.8` (`min_cm = 4.0`, `IBD2 = True`, `>= 220 SNPs/cM`), Bayes-ratio diploid `GP-ROH`, phase-free `GP-Cotterman`, and imputation-free raw-BAM `R_tv` / `>= 2× IBS0` ([`outputs/stage3_qc_and_roh.tsv`](outputs/stage3_qc_and_roh.tsv), [`outputs/stage3_pair_summary.tsv`](outputs/stage3_pair_summary.tsv), [`outputs/stage3_tract_audit.tsv`](outputs/stage3_tract_audit.tsv)). All `14` genomes matched their `AADR v66.p1` transversion genotypes (`GP >= 0.99` TV concordance `99.74%–99.98%`), and none of the `57` cross-region negative pairs reached `>= 12 cM`.
+
+![Study 47 Stage 3 raw-BAM diploid validation](figures/study47_stage3_bam_validation.png)
+
+| Module | Pair (`class`) | `ancIBD >= 4 / >= 8 / >= 12 cM` (`max`) | Raw `R_tv` | Raw `2× IBS0` | Interpretation & `evidence.jsonl` status |
+|---|---|---|---:|---:|---|
+| **1A Canaries** | `gun005 × gun008` (lead) | `55 (380.1)` / `15 (169.4)` / `6 (85.5)` (`15.2 cM`) | `0.8212` | `0.1340` | `5.5×–10.4×` above Tenerife inter-island controls (`36.5–69.4 cM` `>= 4`, `0` `>= 12`, `R_tv = 0.939–0.941`), with raw-BAM-supported `chr10` (`14.8 cM`, `R_tv = 0.263`, `IBD2 = +2.1`) and `chr15` (`8.1 cM`, `IBD2 = +13.6`) tracts. Many `4–15 cM` segments plus `50–87 cM` ROH point to multi-path Gran Canaria founder/community kinship rather than a single 2nd-degree path; added to `maghreb_canaries/outputs/evidence.jsonl` as `lead` (`panel.jsonl` kept at `0` links). |
+| **1C Nubia** | `I18509 × I6324` (`1.0d` ctrl) | `105 (1,757.5)` / `67 (1,558.7)` / `50 (1,398.3)` (`79.7 cM`) | `0.7321` | `0.1074` | Archive positive control recovered (`3/3` archive controls: `I18525 × I6336 = 1,077.0 cM`, `I18507 × I18522 = 452.9 cM` `>= 8 cM`). |
+| **1C Nubia** | `I6324 × I6336` (lead) | `37 (468.6)` / `22 (390.2)` / `17 (340.5)` (`31.3 cM`) | `0.9289` | `0.1708` | Ranks above all `22` `21-S-46` background pairs (`max 166.7 cM` `>= 8`, `IBS0 = 0.180–0.196`); recovers Stage 2 `chr2: 201–228 cM` (`27.3 cM`, `IBD1 LLR = +66.9`, raw `R_tv = 0.624`) plus `4` further `22–31 cM` tracts linking `F_I18509` and `F_I17481`; added to `evidence.jsonl` as `lead`. |
+| **1C Nubia** | `I18521 × I18522` (lead) | `51 (474.5)` / `17 (292.1)` / `11 (227.2)` (`36.5 cM`) | `0.9069` | `0.1688` | Above all `22` cemetery background pairs on `ancIBD` and raw-BAM `IBS0`/`R_tv`; supports expanding `F_I17449` to four burials; added to `evidence.jsonl` as `lead`. |
+| **1C Nubia** | `I18518 × I6336` (lead) | `47 (411.7)` / `18 (254.5)` / `10 (171.3)` (`25.9 cM`) | `0.9170` | `0.1738` | Above all `22` background pairs; recovers Stage 2 `chr10: 148–174 cM` (`25.9 cM`, `IBD1 LLR = +28.4`, `IBD2 = +11.8`, raw `R_tv = 0.559`); added to `evidence.jsonl` as `lead`. |
+| **1D Taforalt** | `TAF012 × TAF014` (lead) | `91 (900.1)` / `28 (564.3)` / `18 (470.7)` (`54.1 cM`) | `0.6554` | `0.0859` | Low raw `>= 2×` TV heterozygosity (`0.078–0.102`) and heavy sharing in same-cave controls (`TAF009 × TAF012 = 499.0 cM`, `R_tv = 0.700`; `TAF009 × TAF014 = 199.8 cM`, `R_tv = 0.718`) indicate deep Pleistocene small-band endogamy with moderate closer sharing (`TAF012 × TAF014`); kept out of Holocene pedigree arms. |
+
+*Stage 3 calibration note for `1C_kulubnarti`:* Several Kulubnarti burials carry long individual ROH (`I18507`: `197.6 cM`, `I18522`: `192.3 cM`, `I6336`: `174.1 cM` `>= 4 cM`, `max 57.0 cM`), and `0.33–0.49×` capture Nubian `chr3_GP99` sits at `0.29–0.44` (vs. `0.65–0.74` for `I6324`/`I6336`), so inference rests on their separation above all `22` within-cemetery background pairs on both `ancIBD` and imputation-free raw-BAM `IBS0`/`R_tv`.
+
+---
+
+## 4. Uniparental Comparison Against the `19`-Panel Network & Reference Tree Extension
 
 Projecting both focal panels against the `6,088`-profile `19`-panel release (`cd1cc150...`) via [`lineages.py`](lineages.py) yields:
 - **`47A maghreb_canaries`:** `574` branch matches (`561` within `180 yr`, `33` exact `<= 180 yr`, e.g., Gran Canaria `CAN.018` `R-M269` and indigenous Maghreb `E-M78 / E-L19 / U6a / M1b` lineages; [`maghreb_canaries/outputs/lineage_matches.tsv`](maghreb_canaries/outputs/lineage_matches.tsv)).
@@ -46,7 +65,7 @@ Projecting both focal panels against the `6,088`-profile `19`-panel release (`cd
 
 ---
 
-## 4. Reproducibility & Verification
+## 5. Reproducibility & Verification
 
 ```bash
 python3 -B 47_north_africa/verify.py --builder ../genetic-network-discovery

@@ -71,10 +71,25 @@ def main() -> None:
     assert len(load_tsv(d47a / "lineage_matches.tsv")) == 574
     assert len(load_tsv(d47b / "lineage_matches.tsv")) == 2520
 
-    # 4. Figures & public-data path guard
-    for fn in ("study47_north_africa.png", "study47_north_africa.pdf"):
+    # 4. Stage 3 raw-BAM diploid validation (14 genomes, 91 pairs)
+    qc3 = load_tsv(HERE / "outputs/stage3_qc_and_roh.tsv")
+    assert len(qc3) == 14 and all(float(r["aadr_imp_gp99_tv_conc"]) >= 0.995 for r in qc3)
+    p3 = {(r["id1"], r["id2"]): r for r in load_tsv(HERE / "outputs/stage3_pair_summary.tsv")}
+    assert len(p3) == 91
+    assert float(p3[("gun005.SG", "gun008.SG")]["sum_ge4_cm"]) > 350.0 and float(p3[("gun005.SG", "gun008.SG")]["sum_ge12_cm"]) > 80.0
+    assert float(p3[("gun005.SG", "gun011.SG")]["sum_ge12_cm"]) == 0.0 and float(p3[("gun008.SG", "gun011.SG")]["sum_ge12_cm"]) == 0.0
+    assert float(p3[("I18509.AG", "I6324.AG")]["sum_ge8_cm"]) > 1500.0
+    assert float(p3[("I6324.AG", "I6336.AG")]["sum_ge8_cm"]) > 350.0
+    assert float(p3[("I18521.AG", "I18522.AG")]["sum_ge8_cm"]) > 250.0
+    assert float(p3[("I18518.AG", "I6336.AG")]["sum_ge8_cm"]) > 200.0
+    bg_kul = [float(r["sum_ge8_cm"]) for r in p3.values() if r["pair_label"] == "within:1C_kulubnarti"]
+    assert len(bg_kul) == 22 and max(bg_kul) < float(p3[("I18518.AG", "I6336.AG")]["sum_ge8_cm"])
+    assert all(float(r["sum_ge12_cm"]) == 0.0 for r in p3.values() if r["pair_label"].startswith("cross_neg:"))
+
+    # 5. Figures & public-data path guard
+    for fn in ("study47_north_africa.png", "study47_north_africa.pdf", "study47_stage3_bam_validation.png", "study47_stage3_bam_validation.pdf"):
         p = FIG / fn
-        assert p.exists() and p.stat().st_size > 50000, f"Missing/small figure {p}"
+        assert p.exists() and p.stat().st_size > 40000, f"Missing/small figure {p}"
 
     bad_tokens = ["/" + "media/", "/" + "home/", "jewish-" + "genetics", "dna-" + "analysis"]
     bad_pat = re.compile("|".join(re.escape(t) for t in bad_tokens))

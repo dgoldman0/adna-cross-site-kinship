@@ -41,7 +41,21 @@ Full tables: [`outputs/seam_bridges.tsv`](outputs/seam_bridges.tsv), [`outputs/d
 
 ---
 
-## 3. Standalone Panel, Uniparental Projection & Reference Tree Extension
+## 3. Stage 3 Raw-BAM Diploid Validation (`5` Genomes, `GLIMPSE2` + `ancIBD v0.8` + Raw-BAM Pileups)
+
+[`stage3_bam_validation.py`](stage3_bam_validation.py) imputed **`5` public-ENA/SRA genomes** via AWS S3 aligned `SRA Normalized` mirrors (`10.19 GB` total transfer vs. `33.1 GB` raw ENA BAMs; [`outputs/stage3_provenance.tsv`](outputs/stage3_provenance.tsv)), damage-aware terminal BQ masking (`7 bp` non-UDG, `2 bp` UDG), `GLIMPSE2_phase_avx512`, official `ancIBD v0.8` (`min_cm = 4.0`, `IBD2 = True`, `>= 220 SNPs/cM`), Bayes-ratio diploid `GP-ROH`, phase-free `GP-Cotterman`, and imputation-free raw-BAM `R_tv` / `>= 2× IBS0` ([`outputs/stage3_qc_and_roh.tsv`](outputs/stage3_qc_and_roh.tsv), [`outputs/stage3_pair_summary.tsv`](outputs/stage3_pair_summary.tsv), [`outputs/stage3_tract_audit.tsv`](outputs/stage3_tract_audit.tsv)). All `5` genomes matched `AADR v66.p1` transversion genotypes (`GP >= 0.99` TV concordance `99.81%–99.99%`), and none of the `8` Karasuk or cross-region negative control pairs reached `>= 8 cM`.
+
+![Study 48 Stage 3 raw-BAM diploid validation](figures/study48_stage3_bam_validation.png)
+
+| Module | Pair (`class`) | `ancIBD >= 4 / >= 8 / >= 12 cM` (`max`) | Raw `R_tv` | Raw `2× IBS0` | Resolution |
+|---|---|---|---:|---:|---|
+| **1B Sarmatian (`160.5 km`)** | `BSB002.AG × MJ-56.SG` (`iron_age_kazakhstan × steppe_altai`) | `65 (1,683.1)` / `54 (1,622.5)` / `43 (1,510.1)` (`105.2 cM`) | `0.7924` | `0.1284` | **2nd-degree cross-border, cross-publication Sarmatian relatives** (`mt = U5b2c`, both female, minimal ROH `7.0–8.4 cM`), with raw-BAM-supported tracts up to `105.2 cM` (`chr17`, `IBD1 LLR = +147.1`), `89.6 cM` (`chr12`, `LLR = +121.7`), and `83.4 cM` (`chr20`, `LLR = +113.5`). Spans two separate panels (`iron_age_kazakhstan` and `steppe_altai`). |
+| **2 Yenisei (`385.3 km`)** | `RISE497.SG × RISE554_alt.SG` (`Arban-1 × Afontova-Gora`) | `21 (112.3)` / `2 (19.5)` / `0 (0.0)` (`10.9 cM`) | `0.8314` | `0.1293` | **Sub-`12 cM` `Cisbaikal_LNBA` founder IBD (or `>= 6th`-degree sharing), not close kinship:** zero `>= 12 cM` segments, while `21` short `4–10.9 cM` tracts (including Stage 2 `chr11: 60.8–71.7 cM`, `10.9 cM`, raw `R_tv = 0.553`, and `chr6: 130.5–139.0 cM`, `8.5 cM`, `R_tv = 0.585`) sit `5.6×–8.3×` above local Karasuk controls (`RISE502 × RISE554`: `19.9 cM`; `RISE497 × RISE502`: `13.5 cM`, both `0` `>= 8 cM`), alongside `61.1 cM` ROH in `RISE497`. Kept out of `panel.jsonl` and `evidence.jsonl`. |
+| **Neg. controls (`8` pairs)** | `RISE502 × RISE554/RISE497` + `6` cross-region pairs | `0–7 (0.0–29.4)` / `0 (0.0)` / `0 (0.0)` (`max 6.5 cM`) | `0.902–0.949` | `0.149–0.199` | Zero false `>= 8 cM` calls across all `8` Siberian and cross-region control pairs. |
+
+---
+
+## 4. Standalone Panel, Uniparental Projection & Reference Tree Extension
 
 - **Standalone focal panel:** [`outputs/panel.jsonl`](outputs/panel.jsonl) (`280` disjoint people, `18` reproducible `12 cM` links, `21` arms in [`outputs/evidence.jsonl`](outputs/evidence.jsonl), `14` clusters in [`outputs/clusters.tsv`](outputs/clusters.tsv)). Note that `BGD001 × I30387` enters `panel.jsonl` as a genuine two-publication Omsk Sargat biological link (`20/20` stability, `6/6` sub), with its `AADR` coordinate discrepancy documented in this report.
 - **Lineage projection ([`outputs/lineage_matches.tsv`](outputs/lineage_matches.tsv)):** Comparing all `280` focal profiles against the `6,088`-profile `19`-panel release (`cd1cc150...`) returns `14,664` branch matches (`14,320` within `180 yr`, `931` exact `<= 180 yr` including `320` exact Y-DNA matches).
@@ -49,7 +63,7 @@ Full tables: [`outputs/seam_bridges.tsv`](outputs/seam_bridges.tsv), [`outputs/d
 
 ---
 
-## 4. Reproducibility & Verification
+## 5. Reproducibility & Verification
 
 ```bash
 python3 -B 48_steppe_altai/verify.py --builder ../genetic-network-discovery

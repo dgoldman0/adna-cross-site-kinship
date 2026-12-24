@@ -1,0 +1,11 @@
+pair_label	id1	id2	group1	group2	n_ge4	sum_ge4_cm	n_ge8	sum_ge8_cm	n_ge12	sum_ge12_cm	max_cm	gw_raw_tv_n	gw_raw_R_tv	gw_raw_2x_hom_n	gw_raw_2x_ibs0	gw_gp99_hom_n	gw_gp99_ibs0
+focal_lead:sarmatian_kz_ru_160km	BSB002.AG	MJ-56.SG	1B_sarmatian	1B_sarmatian	65	1683.05	54	1622.48	43	1510.14	105.25	15861	0.7924	2967	0.12841	435508	0.02218
+focal_lead:yenisei_385km_cisbaikal	RISE497.SG	RISE554_alt.SG	2_yenisei	2_yenisei	21	112.3	2	19.46	0	0.0	10.94	25971	0.8314	6730	0.12927	427126	0.04683
+cross_neg:1B_sarmatian_x_2_yenisei	BSB002.AG	RISE502.SG	1B_sarmatian	2_yenisei	7	29.36	0	0.0	0	0.0	4.52	46490	0.9202	31507	0.17161	437913	0.05891
+cross_neg:1B_sarmatian_x_2_yenisei	BSB002.AG	RISE554_alt.SG	1B_sarmatian	2_yenisei	5	22.63	0	0.0	0	0.0	5.19	8452	0.9251	883	0.19932	336981	0.04049
+cross_neg:1B_sarmatian_x_2_yenisei	MJ-56.SG	RISE502.SG	1B_sarmatian	2_yenisei	4	20.53	0	0.0	0	0.0	6.45	29389	0.9087	8503	0.16641	529080	0.07602
+neg_ctrl:yenisei_karasuk	RISE502.SG	RISE554_alt.SG	2_yenisei	2_yenisei	4	19.93	0	0.0	0	0.0	5.58	16094	0.9017	2339	0.18298	402110	0.05087
+neg_ctrl:khakassia_karasuk	RISE497.SG	RISE502.SG	2_yenisei	2_yenisei	3	13.46	0	0.0	0	0.0	5.31	128078	0.9187	206244	0.14868	602958	0.10312
+cross_neg:1B_sarmatian_x_2_yenisei	MJ-56.SG	RISE554_alt.SG	1B_sarmatian	2_yenisei	3	12.62	0	0.0	0	0.0	4.35	5710	0.944	246	0.1626	388343	0.05407
+cross_neg:1B_sarmatian_x_2_yenisei	BSB002.AG	RISE497.SG	1B_sarmatian	2_yenisei	0	0.0	0	0.0	0	0.0	0.0	67509	0.942	67716	0.16655	455004	0.081
+cross_neg:1B_sarmatian_x_2_yenisei	MJ-56.SG	RISE497.SG	1B_sarmatian	2_yenisei	0	0.0	0	0.0	0	0.0	0.0	45658	0.9487	21109	0.1678	556629	0.10268
