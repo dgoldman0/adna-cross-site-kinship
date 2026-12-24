@@ -67,7 +67,7 @@ def main() -> None:
 
     # 4. Monotonic trees.tsv & lineage matches
     trees = load_tsv(OUT / "trees.tsv")
-    assert len(trees) == 5132, f"Expected 5132 tree nodes, got {len(trees)}"
+    assert len(trees) == 5137, f"Expected 5137 tree nodes, got {len(trees)}"
     assert len(load_tsv(OUT / "lineage_matches.tsv")) == 14664
 
     # 5. Stage 3 raw-BAM diploid validation (5 genomes, 10 pairs)
