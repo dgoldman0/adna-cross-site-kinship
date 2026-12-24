@@ -1,0 +1,24 @@
+bucket	a	b	panels_b	country_b	site_b	km	date_b	min_birth_gap_yr	y_b	mt_b	overlap_all	overlap_tv	oof_ratio_all	oof_ratio_tv	oof_z_all	oof_z_tv
+top_contemporary_250yr	SB604.SG	LP123_8.TW	medieval_mediterranean	Portugal	São Miguel de Odrinhas (Odrinhas)	1732.67	1100-1600 calCE	0	..	..	124162	29367	0.95955	0.95934	6.137	2.843
+top_contemporary_250yr	SB604.SG	RKF199.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	1485.44	600-800 CE	250	J-CTS11760	H5a1	755406	186081	0.9839	0.99622	5.99	0.649
+top_contemporary_250yr	SB604.SG	LP113_8.TW	medieval_mediterranean	Portugal	Monte da Cabida (Évora)	1727.07	500-1800 calCE	0	R-BY27831	..	524234	128881	0.98117	0.98287	5.897	2.528
+top_contemporary_250yr	SB604.SG	ST1633.SG	medieval_nw_europe	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)	335.34	1276-1386 calCE (685±22 BP, RICH-29585)	0	n/a (sex unknown)	..	597521	152236	0.98192	0.99185	5.528	1.212
+top_contemporary_250yr	SB604.SG	I4533.SG	roman_anatolia	Turkey	Dara (Mardin, Artuklu)	3503.72	774-884 calCE (1200±15 BP, PSUAMS-4142)	166	J-Y147362	X4	1085342	277645	0.98758	0.98912	5.502	2.316
+top_contemporary_250yr	SB604.SG	I1116.SG	roman_balkans	Serbia	Gomolava (Srem District, Sremska Mitrovica Municipality, Hrtkovci)	1595.58	775-994 calCE (1125±26 BP, OxA-X-2648-37)	56	I-FT42350	T2	1134668	290838	0.98866	0.99156	5.192	1.858
+top_contemporary_250yr	SB604.SG	I35010.TW	carpathian_migration	Croatia	Sveta-Ana (Lika-Senj County, Općina Perušić, Gornji Kosinj)	1348.31	1000-1250 CE	0	n/a (female)	U5b1f	1087840	277415	0.98914	0.99064	4.839	2.003
+top_contemporary_250yr	SB604.SG	LP115_7.TW	medieval_mediterranean	Portugal	Loulé - Quinta da Boavista	1868.03	1000-1400 calCE	0	..	..	160229	38033	0.97202	0.97988	4.792	1.597
+top_contemporary_250yr	SB604.SG	LP123_11.TW	medieval_mediterranean	Portugal	Outeiro Alto (Serpa, Brinches)	1760.15	500-1800 calCE	0	R-Y247861	..	310467	74483	0.98081	0.98349	4.657	1.861
+top_contemporary_250yr	SB604.SG	LP115_6.TW	medieval_mediterranean	Portugal	Loulé - Quinta da Boavista	1868.03	1200-1500 calCE	0	E-Y6720	..	242351	58920	0.97898	0.9859	4.49	1.41
+top_contemporary_250yr	SB604.SG	LP112_16.TW	medieval_mediterranean	Portugal	Santarém - Rua dos Barcos (Oeste e Vale do Tejo)	1674.05	1200-1500 calCE	0	..	..	498525	121845	0.98594	0.98108	4.34	2.736
+top_contemporary_250yr	SB604.SG	LP115_1.TW	medieval_mediterranean	Portugal	Loulé - Quinta da Boavista	1868.03	1200-1400 calCE	0	..	..	157609	38092	0.97574	0.98589	4.209	1.145
+top_contemporary_250yr	SB604.SG	I4803.SG	carpathian_migration	Slovakia	Bratislava-Mlynská-dolina (Bratislava Region, Bratislava IV District)	1211.04	708-884 calCE (1215±20 BP, PSUAMS-4351)	166	R-S6285	H3	1098371	281090	0.99072	0.99787	4.152	0.464
+top_contemporary_250yr	SB604.SG	RKF016.AG	carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	1485.44	650-800 CE	250	J-CTS11760	T2c1d	769114	190426	0.98916	0.99897	4.092	0.186
+top_contemporary_250yr	SB604.SG	LP113_5.TW	medieval_mediterranean	Portugal	Monte da Cabida (Évora)	1727.07	500-1800 calCE	0	R-P297	..	172334	41376	0.97714	0.97528	4.076	2.042
+top_all_dates	SB604.SG	I2514.SG	middle_east	Iran	Tepe Hissar (Semnan Province, Damghan)	4476.19	2471-2299 calBCE (3915±25 BP, PSUAMS-1918)	3349	T-Y13280	W3b	1129848	289496	0.98195	0.98861	8.258	2.514
+top_all_dates	SB604.SG	CGG_2_011889.SG	iron_age_nw_europe	Denmark	Rosenaeen (Sjaelland)	797.28	155 calBCE - 0 calCE (2028±78 BP, UCIAMS-233748)	1050	..	..	1090792	281473	0.98602	0.9937	6.156	1.351
+top_all_dates	SB604.SG	I33891.TW	roman_balkans	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	1537.24	300-500 CE	550	n/a (female)	K1c1	1102673	281607	0.98691	0.99049	5.851	2.05
+top_all_dates	SB604.SG	I3567.SG	iron_age_nw_europe	United Kingdom	Applecross (Scotland, Highland)	699.9	149 calBCE - 21 calCE (2050±21 BP) [R_combine: (2030±28 BP, SUERC-67656), (2075±31 BP, SUERC-73991)]	1029	R-A14	J1c3b	1106050	283108	0.98788	0.9913	5.443	1.882
+top_all_dates	SB604.SG	LP112_9.TW	medieval_mediterranean	Portugal	Castelo de Montemor o Velho (Coimbra, Montemor-o-Velho)	1578.18	1700-1800 calCE	350	..	..	377636	91186	0.97964	0.98672	5.374	1.643
+top_all_dates	SB604.SG	NIEcap3b.AG	carpathian_migration	Germany	Niederstotzingen (Baden-Württemberg, Stuttgart, Heidenheim)	776.8	550-650 CE	400	G-M3317	I5a1b	600780	144814	0.98291	0.99138	5.361	1.234
+top_all_dates	SB604.SG	LP111_2.TW	roman_iberia	Portugal	Castro de Avelãs - Torre Velha	1348.3	500-700 calCE	350	..	..	243643	58902	0.97534	0.9841	5.27	1.593
+top_all_dates	SB604.SG	CGG_2_023270.SG	iron_age_nw_europe	Denmark	Tollestrup_Mose (Jutland)	764.98	776-425 calBCE (2550±176 BP, UBA-39167)	1475	I-PF3086	..	600856	161618	0.98461	0.98621	4.955	2.183
