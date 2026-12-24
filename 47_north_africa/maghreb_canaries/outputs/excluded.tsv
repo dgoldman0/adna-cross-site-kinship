@@ -1,0 +1,38 @@
+genetic_id	master_id	group	site	date	markers	assessment	reason
+CAN.009.SG	CAN.009	focal	El Hormiguero (Canary Islands Islands, Gran Canaria Region)	1225-1290 calCE (750±30 BP, Beta-571820)	7032	PROVISIONAL_PASS	coverage
+CAN.010.SG	CAN.010	focal	El Hormiguero (Canary Islands Islands, Gran Canaria Region)	262-537 calCE (1650±30 BP, Beta-571821)	4131	PROVISIONAL_PASS	coverage
+CAN.013.SG	CAN.013	focal	Guayadeque (Canary Islands Islands, Gran Canaria Region)	703-887 calCE (1218±27 BP, SUERC-96319)	4562	PROVISIONAL_PASS	coverage
+CAN.020.SG	CAN.020	focal	Cuermeja (Canary Islands Islands, Gran Canaria Region)	1299-1404 calCE (610±30 BP, Beta-571826)	2963	PROVISIONAL_PASS	coverage
+CAN.028.SG	CAN.028	focal	Barranco Majona (Canary Islands Islands, La Gomera Region)	1399-1446 calCE (508±27 BP, SUERC-96324)	7212	PROVISIONAL_PASS	coverage
+CAN.035.SG	CAN.035	focal	Los Pasitos (Canary Islands Islands, Gran Canaria Region)	1157-1264 calCE (854±27 BP, SUERC-96332)	3701	PROVISIONAL_PASS	coverage
+CAN.040.SG	CAN.040	focal	Angostura (Canary Islands Islands, Tenerife Region)	1276-1389 calCE (680±27 BP, SUERC-96339)	3954	PROVISIONAL_PASS	coverage
+CAN.041.SG	CAN.041	focal	Arenas (Canary Islands Islands, La Gomera Region)	1228-1297 calCE (740±27 BP, SUERC-96340)	8384	PROVISIONAL_PASS	coverage
+CAN.045.SG	CAN.045	focal	El Portillo (Canary Islands Islands, Tenerife Region)	1444-1625 calCE (390±27 BP, SUERC-96341)	5439	PROVISIONAL_PASS	coverage
+HG01694.DG	HG01694	focal	Canary Islands	present	1101652	Pass	missing_or_modern_date
+HG01695.DG	HG01695	focal	Canary Islands	present	1101671	Pass	missing_or_modern_date
+IAM.6.WGC.SG	IAM.6	focal	Ifri n’Amr o’Moussa (Oued Beth Basin, Zemmour Plateau, near Khemisset)	4937-4786 calBCE (5970±30; Beta-443596)	51941	Pass	alternate_assay
+IAM.6_alt.WGC.SG	IAM.6	focal	Ifri n’Amr o’Moussa (Oued Beth Basin, Zemmour Plateau, near Khemisset)	4937-4786 calBCE (5970±30; Beta-443596)	314470	PROVISIONAL_CRITICAL	assessment
+IAM.6_d.WGC.SG	IAM.6	focal	Ifri n’Amr o’Moussa (Oued Beth Basin, Zemmour Plateau, near Khemisset)	4937-4786 calBCE (5970±30; Beta-443596)	68266	PROVISIONAL_CRITICAL	assessment
+S_Saharawi-1.DG	S_Saharawi-1	focal	Close to the Algerian border (Western Sahara)	present	1120109	PROVISIONAL_PASS	missing_or_modern_date
+S_Saharawi-2.DG	S_Saharawi-2	focal	Close to the Algerian border (Western Sahara)	present	1119977	PROVISIONAL_PASS	missing_or_modern_date
+TAF010.AG	TAF010	focal	Taforalt Cave (Oriental, Cercle d'Aklim, Tafoughalt, Lotissement Riyad Al Istiyaf)	13137-12252 calBCE (12470±100 BP, OxA-16663)	708642	Questionable	assessment
+TAF010_d.AG	TAF010	focal	Taforalt Cave (Oriental, Cercle d'Aklim, Tafoughalt, Lotissement Riyad Al Istiyaf)	13137-12252 calBCE (12470±100 BP, OxA-16663)	410381	Pass	damage_restricted
+TAF011.AG	TAF011	focal	Taforalt Cave (Oriental, Cercle d'Aklim, Tafoughalt, Lotissement Riyad Al Istiyaf)	12900-12100 BCE	936390	Questionable	assessment
+TAF013.AG	TAF013	focal	Taforalt Cave (Oriental, Cercle d'Aklim, Tafoughalt, Lotissement Riyad Al Istiyaf)	13200-11900 BCE	879314	Questionable	assessment
+gun002_Rodriguez.SG	gun002_Rodriguez	focal	Tenerife (Canary Islands, Canarias, Santa Cruz de Tenerife)	1031-1159 calCE (951±26 BP)	198767	CRITICAL	assessment
+gun012.SG	gun012	focal	Tenerife (Canary Islands, Canarias, Santa Cruz de Tenerife)	593-660 calCE (1421±28 BP)	428384	CRITICAL	assessment
+ktg006.SG	ktg006	focal	Kaf Taht el-Ghar (Mediterranean coast, Jebal Gharghez, between Mechrouha and Yarrhite)	5298-5046calBCE (6206±33; Ua-56455)	724194	Questionable	assessment
+skh002.SG	skh002	focal	Skhirat-Rouazi (Atlantic shore, 30 km southwest Rabat)	4780-4550calBCE (5818±33; Ua-58120)	641817	CRITICAL	assessment
+skh003.SG	skh003	focal	Skhirat-Rouazi (Atlantic shore, 30 km southwest Rabat)	4350-4230calBCE (5425±35; Ua-56837)	80920	CRITICAL	assessment
+I24215.AG	I24215	maghreb_seam_anchor	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	744-413 calBCE (2440±15 BP, UCIAMS-237821)	718133	Pass	alternate_assay
+I24215.TW	I24215	maghreb_seam_anchor	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	744-413 calBCE (2440±15 BP, UCIAMS-237821)	1082698	Pass	alternate_assay
+R11746.AG	R11746	maghreb_seam_anchor	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	735-413 calBCE (2435±15 BP, UCIAMS-235940)	638812	Pass	alternate_assay
+R11749.AG	R11749	maghreb_seam_anchor	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	750-350 BCE	636345	Pass	alternate_assay
+R11753.SG	R11753	maghreb_seam_anchor	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	658-407 calBCE (2415±15 BP, UCIAMS-237819)	771828	Pass	alternate_assay
+R11755.SG	R11755	maghreb_seam_anchor	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	410-378 calBCE (2325±20 BP, PSUAMS-14127)	606263	Pass	alternate_assay
+R11759.AG	R11759	maghreb_seam_anchor	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	763-542 calBCE (2485±15 BP, UCIAMS-235908)	657154	Pass	alternate_assay
+R11776.SG	R11776	maghreb_seam_anchor	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	749-407 calBCE (2435±25 BP, PSUAMS-14115)	668965	Pass	alternate_assay
+R11778.SG	R11778	maghreb_seam_anchor	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	516-387 calBCE (2360±25 BP, PSUAMS-14113)	632274	Pass	alternate_assay
+R11780.AG	R11780	maghreb_seam_anchor	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	750-416 calBCE (2450±15 BP, UCIAMS-237820)	714132	Pass	alternate_assay
+R11790.SG	R11790	maghreb_seam_anchor	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	364-197 calBCE (2205±20 BP, PSUAMS-11774)	694783	Pass	alternate_assay
+R11791.SG	R11791	maghreb_seam_anchor	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	737-416 calBCE (2440±12 BP) [R_Combine: (2440±15 BP, UCIAMS-237821), (2440±20 BP, PSUAMS-14114)]	697800	Pass	alternate_assay

@@ -1,0 +1,9 @@
+cluster_id	size	countries	sites	cross_site	cross_pub	n_edges	n_panel_links	n_archive	members
+NA_NK001	7	Sudan	Kulubnarti 21-S-46	0	0	7	2	5	I17481,I18509,I18518,I18525,I18538,I6324,I6336
+NA_NK002	4	Sudan	Kulubnarti 21-S-46	0	0	4	1	3	I17449,I18507,I18521,I18522
+NA_NK003	3	Sudan	Kulubnarti 21-S-46	0	0	2	0	2	I18514,I6255,I6333
+NA_NK004	2	Sudan	Kulubnarti 21-R-2	0	0	1	0	1	I6138,I6331
+NA_NK005	2	Sudan	Kulubnarti 21-R-2	0	0	1	0	1	I6250,I6251
+NA_NK006	2	Sudan	Kulubnarti 21-R-2;Kulubnarti 21-S-46	1	0	1	0	1	I17450,I19015
+NA_NK007	2	Sudan	Kulubnarti 21-S-46	0	0	1	1	1	I17475,I6256
+NA_NK008	2	Sudan	Kulubnarti 21-S-46	0	0	1	0	1	I18610,I18612

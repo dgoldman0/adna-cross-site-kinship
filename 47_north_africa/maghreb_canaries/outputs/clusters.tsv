@@ -1,0 +1,5 @@
+cluster_id	size	countries	sites	cross_site	cross_pub	n_edges	n_panel_links	n_archive	members
+NA_MC001	3	Canary Islands	Punta Azul	0	0	3	0	0	CAN.001,CAN.003,CAN.004
+NA_MC002	2	Canary Islands	Cascajo;Tenerife	1	1	1	0	0	CAN.042,gun011
+NA_MC003	2	Canary Islands	Gran Canaria	0	0	1	0	0	gun005,gun008
+NA_MC004	2	Morocco	Taforalt Cave	0	0	1	0	0	TAF012,TAF014

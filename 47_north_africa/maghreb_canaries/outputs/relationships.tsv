@@ -1,0 +1,8 @@
+a	b	group_a	group_b	archive_relation
+I24193	I24194	maghreb_seam_anchor	maghreb_seam_anchor	2.5d
+I24193	I24494	maghreb_seam_anchor	maghreb_seam_anchor	2.0d
+I24193	R11780	maghreb_seam_anchor	maghreb_seam_anchor	2.0d
+I24194	I24494	maghreb_seam_anchor	maghreb_seam_anchor	2.5d
+I24194	R11780	maghreb_seam_anchor	maghreb_seam_anchor	2.5d
+I24199	I24200	maghreb_seam_anchor	maghreb_seam_anchor	1.0d
+I24494	R11780	maghreb_seam_anchor	maghreb_seam_anchor	1.0d mother-daughter

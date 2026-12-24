@@ -1,0 +1,16 @@
+a	b	group_a	group_b	archive_relation
+I17449	I18507	focal	focal	2.5d
+I17449	I18522	focal	focal	2.5d
+I17450	I19015	focal	focal	2.5d
+I17475	I6256	focal	focal	1.0d siblings
+I17481	I6336	focal	focal	2.5d
+I18507	I18522	focal	focal	2.5d
+I18509	I18538	focal	focal	2.5d
+I18509	I6324	focal	focal	1.0d sisters
+I18514	I6333	focal	focal	2.5d
+I18525	I6336	focal	focal	2.5d
+I18538	I6324	focal	focal	2.5d
+I18610	I18612	focal	focal	1.0d
+I6138	I6331	focal	focal	1.0d brothers
+I6250	I6251	focal	focal	2.5d
+I6255	I6333	focal	focal	2.5d

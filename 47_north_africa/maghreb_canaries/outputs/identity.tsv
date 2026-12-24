@@ -1,0 +1,4 @@
+a	b	group_a	group_b	country_a	country_b	site_a	site_b	km	pub_a	pub_b	cross_pub	skel_a	skel_b	sex_a	sex_b	mt_a	mt_b	y_a	y_b	autosomes	minimum	median	maximum	n_le65	status
+CAN.012	ktg001	focal	focal	Canary Islands	Morocco	El Hormiguero	Kaf Taht el-Ghar	NA	SerranoFregelNatCommun2023	SimõesJakobssonNature2023	1	CAN.012	KTG’2012, UE 1103	M	M	..	U6	C	G-Z39310	21	0.0	1.220847	2.488122	7	hold
+CAN.030	ktg001	focal	focal	Canary Islands	Morocco	Barranco Majona	Kaf Taht el-Ghar	NA	SerranoFregelNatCommun2023	SimõesJakobssonNature2023	1	CAN.030	KTG’2012, UE 1103	M	M	..	U6	CT	G-Z39310	20	0.0	1.165929	4.088078	6	hold
+CAN.030	CAN.034	focal	focal	Canary Islands	Canary Islands	Barranco Majona	Huerto de los Morales	NA	SerranoFregelNatCommun2023	SerranoFregelNatCommun2023	0	CAN.030	CAN.034	M	F	..	..	CT	..	21	0.0	0.944326	2.109549	7	hold

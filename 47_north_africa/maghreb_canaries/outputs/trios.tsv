@@ -1,0 +1,3 @@
+lead_pair	anchor_host	anchor_rel	anchor_deg	members	sites	markers	sites_n	refs	peak_ll	top_templates	n_within_2ll	centres_within_2ll	gain_over_single_pair
+CAN.001xCAN.004	CAN.001	CAN.003	validated	CAN.001,CAN.003,CAN.004	Punta Azul	all	10896	70	197.5038	siblings	1	none	72.9786
+CAN.001xCAN.004	CAN.001	CAN.003	validated	CAN.001,CAN.003,CAN.004	Punta Azul	tv	3551	70	77.0084	CAN.001:branches_1_1	5	CAN.001,CAN.004	35.0026

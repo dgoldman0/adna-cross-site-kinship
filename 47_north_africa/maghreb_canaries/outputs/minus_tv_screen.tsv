@@ -1,0 +1,11 @@
+a	b	group_a	group_b	lib_a	lib_b	site_a	site_b	geography	km	recorded	trigger	joint	ratio	ratio_tv	z	z_tv	tv_pass	priority_votes_fwd	priority_votes_rev
+IAM.6	ktg004	focal	focal	ds.minus	ds.minus	Ifri n’Amr o’Moussa	Kaf Taht el-Ghar	cross_site	165.89	-	0	0	0.974204	0.977156	3.5796	2.2221	0	NA	NA
+gun005	gun008	focal	focal	ds.minus	ds.minus	Gran Canaria	Gran Canaria	within_site	0.0	-	1	1	0.861762	0.850902	16.1731	11.0196	1	20	20
+CAN.001	CAN.004	focal	focal	ds.minus,ds.minus	ds.minus	Punta Azul	Punta Azul	unknown	NA	-	1	0	0.760952	0.738247	12.8067	7.4483	1	NA	NA
+CAN.001	CAN.003	focal	focal	ds.minus,ds.minus	ds.minus	Punta Azul	Punta Azul	unknown	NA	-	1	0	0.820646	0.790604	8.741	5.51	1	NA	NA
+CAN.003	CAN.004	focal	focal	ds.minus	ds.minus	Punta Azul	Punta Azul	unknown	NA	-	1	0	0.820373	0.847021	7.7476	3.399	1	NA	NA
+CAN.048	gun011	focal	focal	ds.minus	ds.minus	Salitre	Tenerife	unknown	NA	-	0	0	0.955497	0.961708	4.6191	2.3658	0	NA	NA
+CAN.042	gun011	focal	focal	ds.minus,ds.minus	ds.minus	Cascajo	Tenerife	unknown	NA	-	0	0	0.960689	0.946541	4.3935	3.5444	1	NA	NA
+TAF012	TAF014	focal	focal	ss.minus	ss.minus	Taforalt Cave	Taforalt Cave	within_site	0.0	-	0	1	0.915681	0.927423	3.6065	3.4664	1	20	20
+CAN.008	gun005	focal	focal	ds.minus	ds.minus	El Agujero	Gran Canaria	unknown	NA	-	0	0	0.952936	0.935726	3.5724	2.6667	1	NA	NA
+CAN.019	KEB.4	focal	focal	ds.minus	ds.minus	La Fortaleza	Kehf el Baroud	unknown	NA	-	0	0	0.903615	0.885889	3.5385	2.0525	1	NA	NA
