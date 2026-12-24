@@ -3,21 +3,28 @@
 Verifies provenance manifests, pack_panel.py harmonization audit, global 7,657-profile
 uniform 1240K x 2M duplicate-skeleton holds, regional Adaptive Kinship screens (51A & 51B)
 with schedule-replay invariance, ancestry-matched regional Stage-2 audits, uniparental
-matches, and public-data path boundaries.
+matches, Stage-3 raw-BAM diploid validation (1A + 1B + 2A), portable genetic-networks
+panel exports (sarmatian_wielbark & kazakh_elite_nomads), monotonic trees.tsv extension,
+and public-data path boundaries.
 """
 from __future__ import annotations
 
+import argparse
 import csv
+import json
 from pathlib import Path
 import re
+import sys
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "outputs"
+SW_OUT = HERE / "sarmatian_wielbark" / "outputs"
+KE_OUT = HERE / "kazakh_elite_nomads" / "outputs"
 
 
 def load_tsv(path: Path) -> list[dict[str, str]]:
     assert path.exists(), f"Missing required TSV: {path}"
-    with path.open(encoding="utf-8") as f:
+    with path.open(encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f, delimiter="\t"))
 
 
@@ -26,6 +33,10 @@ def pair_lookup(rows: list[dict[str, str]], k1: str = "a", k2: str = "b") -> dic
 
 
 def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--builder", type=Path, default=None, help="Optional path to genetic-network-discovery checkout")
+    args = ap.parse_args()
+
     # 1. Provenance & pack_panel.py harmonization audit
     inputs = load_tsv(OUT / "inputs.tsv")
     assert len(inputs) == 9, f"Expected 9 provenance inputs, got {len(inputs)}"
@@ -101,7 +112,6 @@ def main() -> None:
     assert int(leads_51b[("AKB003", "NUR002.AG")]["priority_votes_fwd"]) == 13
     assert int(leads_51b[("ESZ011", "ESZ012")]["priority_votes_fwd"]) == 20
 
-    # Ghalichi structure-confounded .janno 2nd-degree pairs collapse to ~1.00 in Steppe screen
     assert float(leads_51b[("BIR002", "SHI002")]["ratio"]) > 0.995 and int(leads_51b[("BIR002", "SHI002")]["joint"]) == 0
     assert float(leads_51b[("BIR012.AG", "SHI002")]["ratio"]) > 0.990 and int(leads_51b[("BIR012.AG", "SHI002")]["joint"]) == 0
 
@@ -117,7 +127,92 @@ def main() -> None:
     uni = load_tsv(OUT / "uniparental_matches.tsv")
     assert len(uni) >= 60
 
-    # 5. Public-data path boundary guard across all code & docs
+    # 5. Stage-3 raw-BAM diploid validation (1A + 1B + 2A)
+    s3_prov = load_tsv(OUT / "stage3_provenance.tsv")
+    assert len(s3_prov) == 10
+    for r in s3_prov:
+        assert len(r["sha256"]) == 64 and len(r["md5"]) == 32 and int(r["size_bytes"]) > 0
+
+    s3_qc = {r["genetic_id"]: r for r in load_tsv(OUT / "stage3_qc_and_roh.tsv")}
+    assert len(s3_qc) == 10
+    for gid, r in s3_qc.items():
+        assert float(r["panel_imp_gp99_tv_conc"]) >= 0.998, f"Low GP99 TV conc on {gid}"
+    assert float(s3_qc["SHI008"]["roh_sum_ge4_cm"]) >= 450.0
+    assert float(s3_qc["AKB001.AG"]["roh_sum_ge4_cm"]) >= 290.0
+    assert float(s3_qc["NUR002.AG"]["roh_sum_ge4_cm"]) <= 25.0
+    assert float(s3_qc["KDS-138_MNT"]["roh_sum_ge4_cm"]) >= 180.0
+
+    s3_pairs = load_tsv(OUT / "stage3_pair_summary.tsv")
+    assert len(s3_pairs) == 45
+    s3_by_pair = pair_lookup(s3_pairs, "id1", "id2")
+    assert float(s3_by_pair[("CGG_2_021922.SG", "KDS-138_MNT")]["sum_ge8_cm"]) >= 260.0
+    assert float(s3_by_pair[("BRE027", "I0562.AG")]["sum_ge8_cm"]) >= 280.0
+    assert float(s3_by_pair[("BRE016", "BRE027")]["sum_ge12_cm"]) >= 45.0
+    assert float(s3_by_pair[("AKB001.AG", "NUR002.AG")]["sum_ge8_cm"]) >= 1940.0
+    assert float(s3_by_pair[("I0562.AG", "NUR002.AG")]["sum_ge12_cm"]) >= 25.0
+    assert float(s3_by_pair[("I0562.AG", "SHI008")]["sum_ge12_cm"]) >= 20.0
+    assert float(s3_by_pair[("NUR002.AG", "SHI008")]["sum_ge8_cm"]) >= 25.0
+
+    # Zero cross-continental negative control pairs >= 8 cM
+    cross_cont = [r for r in s3_pairs if "2A_sarmatian" in (r["group1"], r["group2"]) and r["group1"] != r["group2"]]
+    assert len(cross_cont) == 16
+    assert all(int(r["n_ge8"]) == 0 for r in cross_cont)
+
+    # AKB001 x NUR002 has 0.0 cM of IBD2 >= 8 cM
+    s3_tracts = load_tsv(OUT / "stage3_ancibd_tracts_ge4cm.tsv")
+    akb_ibd2_ge8 = [
+        r for r in s3_tracts
+        if {r["iid1"], r["iid2"]} == {"AKB001.AG", "NUR002.AG"}
+        and r["segment_type"] == "IBD2"
+        and r["passes_snp_cm_220"] == "1"
+        and float(r["len_cm"]) >= 8.0
+    ]
+    assert len(akb_ibd2_ge8) == 0
+
+    # SHI008 x C4255 chr1 IBS0 depression across 44.5-57.8 Mb and 57.8-72 Mb vs 30-44.5 Mb ROH flank
+    shi_audit = {(r["target_id"], r["region"]): r for r in load_tsv(OUT / "stage3_shi008_c4255_audit.tsv")}
+    assert float(shi_audit[("SHI008", "chr1_flank_30_44.5Mb")]["gp99_ibs0_rate_tv"]) >= 0.20
+    assert float(shi_audit[("SHI008", "chr1_shi008_win_44.5_57.8Mb")]["gp99_ibs0_rate_tv"]) <= 0.07
+    assert float(shi_audit[("SHI008", "chr1_flank_57.8_72Mb")]["gp99_ibs0_rate_tv"]) <= 0.07
+    assert float(shi_audit[("SHI008", "chr1_flank_57.8_72Mb")]["gp_mean_het"]) >= 0.20
+
+    assert len(load_tsv(OUT / "stage3_roh_tracts.tsv")) >= 80
+    assert len(load_tsv(OUT / "stage3_tract_audit.tsv")) >= 500
+
+    # 6. Portable genetic-networks panels & monotonic trees.tsv extension
+    psumm = {r["panel"]: r for r in load_tsv(OUT / "panel_summary.tsv")}
+    assert set(psumm) == {"sarmatian_wielbark", "kazakh_elite_nomads"}
+
+    for slug, out_dir, exp_people, exp_links, exp_arms, exp_seams in (
+        ("sarmatian_wielbark", SW_OUT, 192, 7, 70, 6),
+        ("kazakh_elite_nomads", KE_OUT, 43, 1, 5, 15),
+    ):
+        prows = [r for r in load_tsv(out_dir / "people.tsv") if r["group"] == "focal"]
+        assert len(prows) == exp_people, f"{slug} people count mismatch"
+        p_lines = [json.loads(l) for l in (out_dir / "panel.jsonl").read_text(encoding="utf-8").splitlines()]
+        assert sum(r["kind"] == "person" for r in p_lines) == exp_people
+        assert sum(r["kind"] == "link" for r in p_lines) == exp_links
+        ev_lines = [json.loads(l) for l in (out_dir / "evidence.jsonl").read_text(encoding="utf-8").splitlines()]
+        assert sum(r["kind"] == "birth" for r in ev_lines) == exp_people
+        assert sum(r["kind"] == "arm" for r in ev_lines) == exp_arms
+        assert sum(r.get("evidence") == "hold" for r in ev_lines) == 0
+        assert len(load_tsv(out_dir / "seam_bridges.tsv")) == exp_seams
+        if args.builder is not None:
+            sys.path.insert(0, str(args.builder.resolve()))
+            from genetic_network.model import Panel
+            pnl = Panel.read(out_dir / "panel.jsonl")
+            assert pnl.digest == psumm[slug]["panel_digest"]
+            assert {r["release"] for r in ev_lines} == {pnl.digest}
+
+    # Verify BIR002 x SHI002 excluded from kazakh_elite_nomads relationships/arms
+    ke_rels = load_tsv(KE_OUT / "relationships.tsv")
+    assert all({r["a"], r["b"]} != {"BIR002", "SHI002"} for r in ke_rels)
+
+    trees = load_tsv(OUT / "trees.tsv")
+    assert len(trees) == 5581, f"Expected 5581 tree nodes, got {len(trees)}"
+    assert len({(r["system"], r["branch"]) for r in trees}) == 5581
+
+    # 7. Public-data path boundary guard across all code & docs
     bad_tokens = ["/" + "media/", "/" + "home/", "jewish-" + "genetics", "dna-" + "analysis"]
     bad_pat = re.compile("|".join(re.escape(t) for t in bad_tokens))
     for p in sorted(HERE.glob("*.py")) + [HERE / "README.md", HERE / "DESIGN.md"]:

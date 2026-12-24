@@ -1,0 +1,3 @@
+a	b	genetic_a	genetic_b	group_a	group_b	panel_a	panel_b	site_a	site_b	km	skel_a	skel_b	sex_a	sex_b	y_a	y_b	mt_a	mt_b	autosomes	minimum	median	maximum	n_le65	status
+PCA0113	PL085	PCA0113.SG	PL085	anchor	focal	aadr_unowned_seam	golubinski_maslomecz	Poland_IA_Wielbark-oEEF	Masłomęcz	0.31	M15/260	Masłomęcz stan. 15 gr. 260	M	M	J	J2b-Z38241	V	V (?)	22	0.40258	0.48228	0.57603	22	hold
+CGG_2_021898	MDH-342	CGG_2_021898.SG	MDH-342_MNT	anchor	duplicate_owned	iron_age_nw_europe	schuetz_sarmatians	Madaras (Madaras-Halmok)	Halmok	2.67	Madaras_342	342	F	F	..	n/a	..	J1c2k	22	0.47544	0.51177	0.54851	22	hold

@@ -1,0 +1,70 @@
+a	b	group_a	group_b	relation	source	site_a	site_b	km
+AFM-1861	AFM-213	focal	focal	Schuetz2025_S6a_ancIBD(max=16.5,sum8=46.1,sum12=46.1)	Schuetz2025_S6a_ancIBD(max=16.5,sum8=46.1,sum12=46.1)	Farkas-major	Farkas-major	0.0
+AFM-1861	KDS-148	focal	focal	Schuetz2025_S6a_ancIBD(max=16.5,sum8=44.5,sum12=44.5)	Schuetz2025_S6a_ancIBD(max=16.5,sum8=44.5,sum12=44.5)	Farkas-major	Subasa 26/80	170.7
+AFM-1861	MDH-656	focal	focal	Schuetz2025_S6a_ancIBD(max=15.0,sum8=28.2,sum12=28.2)	Schuetz2025_S6a_ancIBD(max=15.0,sum8=28.2,sum12=28.2)	Farkas-major	Halmok	197.29
+AFM-1861	MDH-661	focal	focal	Schuetz2025_S6a_ancIBD(max=15.6,sum8=38.1,sum12=28.5)	Schuetz2025_S6a_ancIBD(max=15.6,sum8=38.1,sum12=28.5)	Farkas-major	Halmok	197.29
+AFM-213	CSK-126	focal	focal	Schuetz2025_S6a_ancIBD(max=22.4,sum8=22.4,sum12=22.4)	Schuetz2025_S6a_ancIBD(max=22.4,sum8=22.4,sum12=22.4)	Farkas-major	Kenderföldek	123.39
+AFM-213	HGY-14	focal	focal	Schuetz2025_S6a_ancIBD(max=17.2,sum8=40.1,sum12=31.6)	Schuetz2025_S6a_ancIBD(max=17.2,sum8=40.1,sum12=31.6)	Farkas-major	Hévízgyörk	22.33
+AFM-213	MDH-656	focal	focal	Schuetz2025_S6a_ancIBD(max=25.1,sum8=25.1,sum12=25.1)	Schuetz2025_S6a_ancIBD(max=25.1,sum8=25.1,sum12=25.1)	Farkas-major	Halmok	197.29
+AFM-213	NKL-1038	focal	focal	Schuetz2025_S6a_ancIBD(max=22.9,sum8=22.9,sum12=22.9)	Schuetz2025_S6a_ancIBD(max=22.9,sum8=22.9,sum12=22.9)	Farkas-major	Kis Ludas-tó dűlő	161.07
+AFM-273	HGY-14	focal	focal	Schuetz2025_S6a_ancIBD(max=18.2,sum8=30.9,sum12=30.9)	Schuetz2025_S6a_ancIBD(max=18.2,sum8=30.9,sum12=30.9)	Farkas-major	Hévízgyörk	22.33
+AFM-273	KM-3679	focal	focal	Schuetz2025_S6a_ancIBD(max=26.6,sum8=39.5,sum12=39.5)	Schuetz2025_S6a_ancIBD(max=26.6,sum8=39.5,sum12=39.5)	Farkas-major	Mindszenti-dűlő I, Mercedes RL 11	102.96
+AND-128	AND-131	focal	focal	Schuetz2025_S1d_correctKin:4th degree; Schuetz2025_S6a_ancIBD(max=61.2,sum8=254.9,sum12=254.9)	Schuetz2025_S1d_correctKin:4th degree; Schuetz2025_S6a_ancIBD(max=61.2,sum8=254.9,sum12=254.9)	Nagyút dűlő M43, 43. lh	Nagyút dűlő M43, 43. lh	0.0
+AND-128	AND-138	focal	focal	Schuetz2025_S1d_correctKin:1st degree; Schuetz2025_S6a_ancIBD(max=158.2,sum8=2390.4,sum12=2308.9)	Schuetz2025_S1d_correctKin:1st degree; Schuetz2025_S6a_ancIBD(max=158.2,sum8=2390.4,sum12=2308.9)	Nagyút dűlő M43, 43. lh	Nagyút dűlő M43, 43. lh	0.0
+AND-128	DZS-43	focal	focal	Schuetz2025_S6a_ancIBD(max=28.6,sum8=28.6,sum12=28.6)	Schuetz2025_S6a_ancIBD(max=28.6,sum8=28.6,sum12=28.6)	Nagyút dűlő M43, 43. lh	Zsidótemető	168.07
+AND-131	AND-138	focal	focal	Schuetz2025_S1d_correctKin:4th degree; Schuetz2025_S6a_ancIBD(max=61.2,sum8=260.8,sum12=250.6)	Schuetz2025_S1d_correctKin:4th degree; Schuetz2025_S6a_ancIBD(max=61.2,sum8=260.8,sum12=250.6)	Nagyút dűlő M43, 43. lh	Nagyút dűlő M43, 43. lh	0.0
+AND-138	MDH-462	focal	focal	Schuetz2025_S6a_ancIBD(max=22.0,sum8=22.0,sum12=22.0)	Schuetz2025_S6a_ancIBD(max=22.0,sum8=22.0,sum12=22.0)	Nagyút dűlő M43, 43. lh	Halmok	105.29
+AND-145	DZS-48	focal	focal	Schuetz2025_S6a_ancIBD(max=21.2,sum8=21.2,sum12=21.2)	Schuetz2025_S6a_ancIBD(max=21.2,sum8=21.2,sum12=21.2)	Nagyút dűlő M43, 43. lh	Zsidótemető	168.07
+AND-145	MIJ-7	focal	focal	Schuetz2025_S6a_ancIBD(max=51.0,sum8=170.0,sum12=139.1)	Schuetz2025_S6a_ancIBD(max=51.0,sum8=170.0,sum12=139.1)	Nagyút dűlő M43, 43. lh	Igási Járandó	8.81
+AND-145	NKL-1038	focal	focal	Schuetz2025_S6a_ancIBD(max=68.0,sum8=142.5,sum12=116.2)	Schuetz2025_S6a_ancIBD(max=68.0,sum8=142.5,sum12=116.2)	Nagyút dűlő M43, 43. lh	Kis Ludas-tó dűlő	206.24
+AND-177	DZS-43	focal	focal	Schuetz2025_S6a_ancIBD(max=23.7,sum8=23.7,sum12=23.7)	Schuetz2025_S6a_ancIBD(max=23.7,sum8=23.7,sum12=23.7)	Nagyút dűlő M43, 43. lh	Zsidótemető	168.07
+AND-177	DZS-48	focal	focal	Schuetz2025_S6a_ancIBD(max=24.7,sum8=36.1,sum12=24.7)	Schuetz2025_S6a_ancIBD(max=24.7,sum8=36.1,sum12=24.7)	Nagyút dűlő M43, 43. lh	Zsidótemető	168.07
+AND-177	RAK-136	focal	focal	Schuetz2025_S6a_ancIBD(max=28.6,sum8=28.6,sum12=28.6)	Schuetz2025_S6a_ancIBD(max=28.6,sum8=28.6,sum12=28.6)	Nagyút dűlő M43, 43. lh	Rákoscsaba, Péceli út	172.79
+CSK-126	KM-1005	focal	focal	Schuetz2025_S6a_ancIBD(max=21.9,sum8=21.9,sum12=21.9)	Schuetz2025_S6a_ancIBD(max=21.9,sum8=21.9,sum12=21.9)	Kenderföldek	Mercedes RL 15	35.59
+CSO-507	DZS-1	focal	focal	Schuetz2025_S6a_ancIBD(max=24.4,sum8=24.4,sum12=24.4)	Schuetz2025_S6a_ancIBD(max=24.4,sum8=24.4,sum12=24.4)	Országhatár	Zsidótemető	166.21
+CSU2-43	KDS-138	focal	focal	Schuetz2025_S6a_ancIBD(max=24.3,sum8=57.6,sum12=36.6)	Schuetz2025_S6a_ancIBD(max=24.3,sum8=57.6,sum12=36.6)	Csongrádi út	Subasa 26/79	10.69
+DZS-1	DZS-43	focal	focal	Schuetz2025_S6a_ancIBD(max=24.5,sum8=37.8,sum12=37.8)	Schuetz2025_S6a_ancIBD(max=24.5,sum8=37.8,sum12=37.8)	Zsidótemető	Zsidótemető	0.0
+DZS-1	DZS-48	focal	focal	Schuetz2025_S1d_correctKin:3rd degree; Schuetz2025_S6a_ancIBD(max=167.4,sum8=980.3,sum12=961.0)	Schuetz2025_S1d_correctKin:3rd degree; Schuetz2025_S6a_ancIBD(max=167.4,sum8=980.3,sum12=961.0)	Zsidótemető	Zsidótemető	0.0
+DZS-1	MDH-661	focal	focal	Schuetz2025_S6a_ancIBD(max=15.6,sum8=30.7,sum12=30.7)	Schuetz2025_S6a_ancIBD(max=15.6,sum8=30.7,sum12=30.7)	Zsidótemető	Halmok	205.96
+DZS-1	MM2-245	focal	focal	Schuetz2025_S6a_ancIBD(max=30.2,sum8=30.2,sum12=30.2)	Schuetz2025_S6a_ancIBD(max=30.2,sum8=30.2,sum12=30.2)	Zsidótemető	Mikócsa dűlő M43, 31. lh.	167.77
+DZS-3	DZS-43	focal	focal	Schuetz2025_S6a_ancIBD(max=20.7,sum8=52.7,sum12=40.7)	Schuetz2025_S6a_ancIBD(max=20.7,sum8=52.7,sum12=40.7)	Zsidótemető	Zsidótemető	0.0
+DZS-3	DZS-5	focal	focal	Schuetz2025_S1d_correctKin:3rd degree; Schuetz2025_S6a_ancIBD(max=100.6,sum8=1267.7,sum12=1236.4)	Schuetz2025_S1d_correctKin:3rd degree; Schuetz2025_S6a_ancIBD(max=100.6,sum8=1267.7,sum12=1236.4)	Zsidótemető	Zsidótemető	0.0
+DZS-3	PLG-5	focal	focal	Schuetz2025_S6a_ancIBD(max=23.7,sum8=23.7,sum12=23.7)	Schuetz2025_S6a_ancIBD(max=23.7,sum8=23.7,sum12=23.7)	Zsidótemető	Görepart	68.39
+DZS-43	DZS-48	focal	focal	Schuetz2025_S6a_ancIBD(max=23.8,sum8=82.5,sum12=53.9)	Schuetz2025_S6a_ancIBD(max=23.8,sum8=82.5,sum12=53.9)	Zsidótemető	Zsidótemető	0.0
+DZS-43	DZS-5	focal	focal	Schuetz2025_S6a_ancIBD(max=72.2,sum8=113.2,sum12=113.2)	Schuetz2025_S6a_ancIBD(max=72.2,sum8=113.2,sum12=113.2)	Zsidótemető	Zsidótemető	0.0
+DZS-43	DZS-6	focal	focal	Schuetz2025_S1d_correctKin:4th degree; Schuetz2025_S6a_ancIBD(max=51.9,sum8=408.2,sum12=378.4)	Schuetz2025_S1d_correctKin:4th degree; Schuetz2025_S6a_ancIBD(max=51.9,sum8=408.2,sum12=378.4)	Zsidótemető	Zsidótemető	0.0
+DZS-48	KM-1005	focal	focal	Schuetz2025_S6a_ancIBD(max=20.3,sum8=20.3,sum12=20.3)	Schuetz2025_S6a_ancIBD(max=20.3,sum8=20.3,sum12=20.3)	Zsidótemető	Mercedes RL 15	108.9
+FKD-140	ZZ-1	focal	focal	Schuetz2025_S6a_ancIBD(max=54.5,sum8=54.5,sum12=54.5)	Schuetz2025_S6a_ancIBD(max=54.5,sum8=54.5,sum12=54.5)	Kastélydűlő	Zákánydűlő NY/69	168.87
+FKD-60	HVF-2	focal	focal	Schuetz2025_S6a_ancIBD(max=20.0,sum8=20.0,sum12=20.0)	Schuetz2025_S6a_ancIBD(max=20.0,sum8=20.0,sum12=20.0)	Kastélydűlő	Fehértó	148.67
+HGY-14	KM-1005	focal	focal	Schuetz2025_S6a_ancIBD(max=33.7,sum8=43.3,sum12=33.7)	Schuetz2025_S6a_ancIBD(max=33.7,sum8=43.3,sum12=33.7)	Hévízgyörk	Mercedes RL 15	85.98
+HVF-15	HVF-8	focal	focal	Schuetz2025_S6a_ancIBD(max=122.9,sum8=252.9,sum12=241.7)	Schuetz2025_S6a_ancIBD(max=122.9,sum8=252.9,sum12=241.7)	Fehértó	Fehértó	0.0
+HVF-17	TMA-2	focal	focal	Schuetz2025_S6a_ancIBD(max=22.5,sum8=43.8,sum12=43.8)	Schuetz2025_S6a_ancIBD(max=22.5,sum8=43.8,sum12=43.8)	Fehértó	Malajdok A	19.92
+HVF-2	MIJ-7	focal	focal	Schuetz2025_S6a_ancIBD(max=50.7,sum8=141.6,sum12=123.6)	Schuetz2025_S6a_ancIBD(max=50.7,sum8=141.6,sum12=123.6)	Fehértó	Igási Járandó	22.86
+KDS-138	MDH-82	focal	focal	Schuetz2025_S6a_ancIBD(max=22.8,sum8=22.8,sum12=22.8)	Schuetz2025_S6a_ancIBD(max=22.8,sum8=22.8,sum12=22.8)	Subasa 26/79	Halmok	62.07
+KDS-138	MDH-84	focal	focal	Schuetz2025_S6a_ancIBD(max=18.0,sum8=33.5,sum12=33.5)	Schuetz2025_S6a_ancIBD(max=18.0,sum8=33.5,sum12=33.5)	Subasa 26/79	Halmok	62.07
+KDS-138	TMA-9	focal	focal	Schuetz2025_S6a_ancIBD(max=30.4,sum8=30.4,sum12=30.4)	Schuetz2025_S6a_ancIBD(max=30.4,sum8=30.4,sum12=30.4)	Subasa 26/79	Malajdok A	13.82
+KM-1005	PLG-1	focal	focal	Schuetz2025_S6a_ancIBD(max=39.1,sum8=39.1,sum12=39.1)	Schuetz2025_S6a_ancIBD(max=39.1,sum8=39.1,sum12=39.1)	Mercedes RL 15	Görepart	115.51
+KM-3679	KM-747	focal	focal	Schuetz2025_S1d_correctKin:1st degree; Schuetz2025_S6a_ancIBD(max=158.4,sum8=2319.1,sum12=2270.5)	Schuetz2025_S1d_correctKin:1st degree; Schuetz2025_S6a_ancIBD(max=158.4,sum8=2319.1,sum12=2270.5)	Mindszenti-dűlő I, Mercedes RL 11	Mercedes RL 15	0.0
+KM-3679	MDH-221	focal	focal	Schuetz2025_S6a_ancIBD(max=44.3,sum8=44.3,sum12=44.3)	Schuetz2025_S6a_ancIBD(max=44.3,sum8=44.3,sum12=44.3)	Mindszenti-dűlő I, Mercedes RL 11	Halmok	97.66
+KM-747	MDH-221	focal	focal	Schuetz2025_S6a_ancIBD(max=44.6,sum8=58.5,sum12=58.5)	Schuetz2025_S6a_ancIBD(max=44.6,sum8=58.5,sum12=58.5)	Mercedes RL 15	Halmok	97.66
+KM-747	MM2-245	focal	focal	Schuetz2025_S6a_ancIBD(max=22.5,sum8=22.5,sum12=22.5)	Schuetz2025_S6a_ancIBD(max=22.5,sum8=22.5,sum12=22.5)	Mercedes RL 15	Mikócsa dűlő M43, 31. lh.	94.95
+KSZN-10321	MDH-592	focal	focal	Schuetz2025_S6a_ancIBD(max=21.6,sum8=21.6,sum12=21.6)	Schuetz2025_S6a_ancIBD(max=21.6,sum8=21.6,sum12=21.6)	Nyakvágócsárda	Halmok	104.17
+LMF-7	PLG-1	focal	focal	Schuetz2025_S6a_ancIBD(max=23.0,sum8=23.0,sum12=23.0)	Schuetz2025_S6a_ancIBD(max=23.0,sum8=23.0,sum12=23.0)	Moș Filon (Brăila county)	Görepart	559.7
+MDH-291	MDH-444	focal	focal	Schuetz2025_S6a_ancIBD(max=23.0,sum8=23.0,sum12=23.0)	Schuetz2025_S6a_ancIBD(max=23.0,sum8=23.0,sum12=23.0)	Halmok	Halmok	0.0
+MDH-48	MDH-656	focal	focal	Schuetz2025_S1d_correctKin:uncertain	Schuetz2025_S1d_correctKin:uncertain	Halmok	Halmok	0.0
+MDH-48	MDH-661	focal	focal	Schuetz2025_S1d_correctKin:3rd degree	Schuetz2025_S1d_correctKin:3rd degree	Halmok	Halmok	0.0
+MDH-656	MDH-661	focal	focal	Schuetz2025_S1d_correctKin:1st degree; Schuetz2025_S6a_ancIBD(max=274.3,sum8=3314.0,sum12=3314.0)	Schuetz2025_S1d_correctKin:1st degree; Schuetz2025_S6a_ancIBD(max=274.3,sum8=3314.0,sum12=3314.0)	Halmok	Halmok	0.0
+MEH-2p	TAR-196	focal	focal	Schuetz2025_S6a_ancIBD(max=29.6,sum8=29.6,sum12=29.6)	Schuetz2025_S6a_ancIBD(max=29.6,sum8=29.6,sum12=29.6)	Hörcsögös	Târgșor, 1960 (Prahova county)	505.18
+MM2-215	MM2-245	focal	focal	Schuetz2025_S1d_correctKin:5th degree; Schuetz2025_S6a_ancIBD(max=40.0,sum8=281.5,sum12=270.6)	Schuetz2025_S1d_correctKin:5th degree; Schuetz2025_S6a_ancIBD(max=40.0,sum8=281.5,sum12=270.6)	Mikócsa dűlő M43, 31. lh.	Mikócsa dűlő M43, 31. lh.	0.0
+NKL-135	NKL-7	focal	focal	Schuetz2025_S6a_ancIBD(max=24.5,sum8=24.5,sum12=24.5)	Schuetz2025_S6a_ancIBD(max=24.5,sum8=24.5,sum12=24.5)	Kis Ludas-tó dűlő	Kis Ludas-tó dűlő	0.0
+PL040	PL042	focal	focal	Golubinski2026_PMC12924530_READv2_3rd_grave20	Golubinski2026_PMC12924530_READv2_3rd_grave20	Masłomęcz	Masłomęcz	0.0
+PL041	PL042	focal	focal	Golubinski2026_PMC12924530_READv2_3rd_grave20	Golubinski2026_PMC12924530_READv2_3rd_grave20	Masłomęcz	Masłomęcz	0.0
+PL048	PL070	focal	focal	Golubinski2026_PMC12924530_ancIBD_1x12cM	Golubinski2026_PMC12924530_ancIBD_1x12cM	Gródek	Moroczyn	4.64
+PL054	PL060	focal	focal	Golubinski2026_PMC12924530_ancIBD_ge2x12cM	Golubinski2026_PMC12924530_ancIBD_ge2x12cM	Gródek	Masłomęcz	9.42
+PL060	PL063	focal	focal	Golubinski2026_PMC12924530_ancIBD_ge2x12cM	Golubinski2026_PMC12924530_ancIBD_ge2x12cM	Masłomęcz	Masłomęcz	0.0
+PL062	PL063	focal	focal	Golubinski2026_PMC12924530_ancIBD_ge2x12cM	Golubinski2026_PMC12924530_ancIBD_ge2x12cM	Masłomęcz	Masłomęcz	0.0
+PL067	PL083	focal	focal	Golubinski2026_PMC12924530_ancIBD_ge2x12cM	Golubinski2026_PMC12924530_ancIBD_ge2x12cM	Masłomęcz	Masłomęcz	0.0
+PLG-4	PLG-5	focal	focal	Schuetz2025_S1d_correctKin:2nd degree; Schuetz2025_S6a_ancIBD(max=108.9,sum8=1514.1,sum12=1487.7)	Schuetz2025_S1d_correctKin:2nd degree; Schuetz2025_S6a_ancIBD(max=108.9,sum8=1514.1,sum12=1487.7)	Görepart	Görepart	0.0
+PRO-37	PRO-47	focal	focal	Schuetz2025_S6a_ancIBD(max=40.1,sum8=129.3,sum12=103.8)	Schuetz2025_S6a_ancIBD(max=40.1,sum8=129.3,sum12=103.8)	Probota (Iași county)	Probota (Iași county)	0.0
+RAK-136	TMA-10	focal	focal	Schuetz2025_S6a_ancIBD(max=21.2,sum8=21.2,sum12=21.2)	Schuetz2025_S6a_ancIBD(max=21.2,sum8=21.2,sum12=21.2)	Rákoscsaba, Péceli út	Malajdok A	151.72
+TIV-13	TIV-6	focal	focal	Schuetz2025_S6a_ancIBD(max=52.3,sum8=199.2,sum12=191.0)	Schuetz2025_S6a_ancIBD(max=52.3,sum8=199.2,sum12=191.0)	Tiszavalk	Tiszavalk	0.0

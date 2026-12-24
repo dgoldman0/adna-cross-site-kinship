@@ -1,0 +1,4 @@
+input_id	public_source_accession	size_bytes	sha256
+v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+v66.p1_2M_compatibility.aadr.patch.PUB.snp	AADR v66.p1 doi:10.7910/DVN/FFIDCW	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+ghalichi_nomads.zip	Poseidon community-archive 2026_Ghalichi_IAEliteNomads 1.0.1 doi:10.1126/sciadv.aef0108	25501534	a49443b449c26e043d12df169383e3a484473f2133ffdbdddb545041b40b4add

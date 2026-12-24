@@ -1,0 +1,16 @@
+a	b	panel_a	panel_b	site_a	site_b	km	published_status	published_note	ak_ratio	ak_z	ak_z_tv	ak_votes	stage2_gk_best	stage2_gk_llr	stage2_t4_cm	stage3_sum_ge4_cm	stage3_sum_ge12_cm	stage3_max_cm
+BRE016	BRE024.AG	kazakh_elite_nomads	steppe_altai	Berel	Berel (East Kazakhstan Region, Katonkaragay District)	NA	stage3_diploid	within:1B_berel	NA	NA	NA	NA	NA	NA	NA	221.12	74.67	19.51
+BRE016	BRE026.AG	kazakh_elite_nomads	steppe_altai	Berel	Berel (East Kazakhstan Region, Katonkaragay District)	65.53	unannotated	none	0.92849	8.627	5.842	NA	onlyAB_3	71.61/24.87	0	443.24	156.17	26.73
+BRE016	I0562.AG	kazakh_elite_nomads	iron_age_kazakhstan	Berel	Berel (East Kazakhstan Region, Katonkaragay District)	NA	stage3_diploid	within:1B_berel	NA	NA	NA	NA	NA	NA	NA	72.38	18.27	18.27
+BRE024.AG	BRE027	steppe_altai	kazakh_elite_nomads	Berel (East Kazakhstan Region, Katonkaragay District)	Berel	65.53	unannotated	none	0.94831	5.855	4.12	NA	onlyAB_3	46.97/13.78	0	437.89	233.58	25.8
+BRE026.AG	BRE027	steppe_altai	kazakh_elite_nomads	Berel (East Kazakhstan Region, Katonkaragay District)	Berel	NA	stage3_diploid	within:1B_berel	NA	NA	NA	NA	NA	NA	NA	145.44	43.15	17.38
+BRE027	I0562.AG	kazakh_elite_nomads	iron_age_kazakhstan	Berel	Berel (East Kazakhstan Region, Katonkaragay District)	65.53	unannotated	none	0.96922	4.484	2.784	16	onlyAB_4	55.5/12.9	58.44	307.96	265.94	48.5
+I0562.AG	SHI008	iron_age_kazakhstan	kazakh_elite_nomads	Berel (East Kazakhstan Region, Katonkaragay District)	Shilikty	NA	stage3_diploid	cross_neg:1B_berel_x_1A_steppe_elite	NA	NA	NA	NA	NA	NA	NA	27.96	20.37	20.37
+NUR002.AG	SHI008	iron_age_kazakhstan	kazakh_elite_nomads	Nurken-2 (Karaganda Region, Qarqaralı District)	Shilikty	NA	stage3_diploid	focal_steppe:nurken_x_shilikty	NA	NA	NA	NA	NA	NA	NA	65.83	15.43	15.43
+AKB001.AG	AKB003	iron_age_kazakhstan	kazakh_elite_nomads	Akbeit-1 (Karaganda Region, Qarqaralı District)	Akbeit I	47.58	unannotated	none	0.974	3.884	2.924	13	onlyAB_4	15.28/1.15	0	NA	NA	NA
+AKB003	BDY003.AG	kazakh_elite_nomads	iron_age_kazakhstan	Akbeit I	Bidayk (Karaganda Region, Qarqaralı District)	98.21	unannotated	none	0.96423	4.765	2.888	NA	onlyAB_4	57.59/16.47	0	NA	NA	NA
+AKB003	NUR002.AG	kazakh_elite_nomads	iron_age_kazakhstan	Akbeit I	Nurken-2 (Karaganda Region, Qarqaralı District)	79.79	unannotated	none	0.96328	5.379	2.523	13	onlyAB_4	48.08/20.09	0	NA	NA	NA
+BIR004	DA17.SG	kazakh_elite_nomads	iron_age_kazakhstan	Birlik	Birlik (Almaty Region, Talgar District)	21.36	unannotated	none	0.91599	9.066	6.025	20	onlyAB_3	75.03/17.78	0	NA	NA	NA
+C4255.AG.SG	SHI008	xinjiang	kazakh_elite_nomads	Eminhuojierte (Xinjiang, Tacheng Region, Emin County)	Shilikty	87.35	unannotated	none	0.96496	4.418	2.073	11	onlyAB_4	38.11/1.18	0	NA	NA	NA
+ESZ001.AG	KOT002	iron_age_kazakhstan	kazakh_elite_nomads	Eleke-Sazy-2 (Abay Region, Tarbağatay District)	Koktubek	406.27	unannotated	none	0.91814	11.4	7.418	20	onlyAB_3	167.59/74.38	359.13	NA	NA	NA
+ESZ003.AG	KOT002	iron_age_kazakhstan	kazakh_elite_nomads	Eleke-Sazy-2 (Abay Region, Tarbağatay District)	Koktubek	406.27	unannotated	none	0.93642	8.672	6.734	19	onlyAB_3	97.85/37.86	63.64	NA	NA	NA

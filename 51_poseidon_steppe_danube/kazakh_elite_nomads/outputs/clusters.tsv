@@ -1,0 +1,5 @@
+cluster_id	size	countries	sites	cross_site	cross_pub	n_edges	n_panel_links	n_archive	n_leads	members
+KE_C001	3	Kazakhstan	Birlik	0	0	2	0	0	2	BIR004,BIR005,BIR006
+KE_C002	2	Kazakhstan	Bakybulak	0	0	1	0	0	1	BKB002,BKB003
+KE_C003	2	Kazakhstan	Berel	0	0	1	0	0	1	BRE016,BRE027
+KE_C004	2	Kazakhstan	Eleke Sazy	0	0	1	1	1	0	ESZ011,ESZ012

@@ -1,0 +1,4 @@
+a	b	window	start_bp	end_bp	all_sites	all_observed	all_expected	all_ratio	tv_sites	tv_observed	tv_expected	tv_ratio	r00_excess	r11_excess	both_alleles_excess	geography	cross_pub	recorded	priority_votes_fwd
+BIR004	BIR005	8:63.56:75.56	37161343	57772576	222	37.0	63.625	0.5815	33	5.0	8.9559	0.5583	17.39	8.96	1	within_site	0	-	20
+BKB002	BKB003	2:166.19:178.19	155652357	170857424	613	124.0	159.9759	0.7751	113	14.0	26.9359	0.5198	9.77	25.61	1	within_site	0	-	20
+ESZ011	ESZ012	1:24.26:36.26	12698246	18511260	524	99.0	144.2301	0.6864	120	17.0	34.2148	0.4969	33.09	17.58	1	within_site	0	Ghalichi2026_janno:first	20

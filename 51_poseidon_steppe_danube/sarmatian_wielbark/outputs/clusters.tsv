@@ -1,0 +1,16 @@
+cluster_id	size	countries	sites	cross_site	cross_pub	n_edges	n_panel_links	n_archive	n_leads	members
+SW_C001	39	Hungary;Romania	Farkas-major;Fehértó;Görepart;Halmok;Hévízgyörk;Igási Járandó;Kastélydűlő;Kenderföldek;Kis Ludas-tó dűlő;Malajdok A;Mercedes RL 15;Mikócsa dűlő M43, 31. lh.;Mindszenti-dűlő I, Mercedes RL 11;Moș Filon (Brăila county);Nagyút dűlő M43, 43. lh;Országhatár;Rákoscsaba, Péceli út;Subasa 26/80;Zsidótemető	1	0	50	7	49	1	AFM-1861,AFM-213,AFM-273,AND-128,AND-131,AND-138,AND-145,AND-177,CSK-126,CSO-507,DZS-1,DZS-3,DZS-43,DZS-48,DZS-5,DZS-6,FKD-60,HGY-14,HVF-2,KDS-148,KM-1005,KM-3679,KM-747,LMF-7,MDH-221,MDH-462,MDH-48,MDH-656,MDH-661,MIJ-4,MIJ-7,MM2-215,MM2-245,NKL-1038,PLG-1,PLG-4,PLG-5,RAK-136,TMA-10
+SW_C002	5	Hungary	Csongrádi út;Halmok;Malajdok A;Subasa 26/79	1	0	4	0	4	0	CSU2-43,KDS-138,MDH-82,MDH-84,TMA-9
+SW_C003	4	Poland	Gródek;Masłomęcz	1	0	3	0	3	0	PL054,PL060,PL062,PL063
+SW_C004	3	Poland	Masłomęcz	0	0	2	0	2	0	PL040,PL041,PL042
+SW_C005	2	Hungary	Fehértó	0	0	1	0	1	0	HVF-15,HVF-8
+SW_C006	2	Hungary	Fehértó;Malajdok A	1	0	1	0	1	0	HVF-17,TMA-2
+SW_C007	2	Hungary	Halmok	0	0	1	0	1	0	MDH-291,MDH-444
+SW_C008	2	Hungary;Romania	Hörcsögös;Târgșor, 1960 (Prahova county)	1	0	1	0	1	0	MEH-2p,TAR-196
+SW_C009	2	Hungary	Kastélydűlő;Zákánydűlő NY/69	1	0	1	0	1	0	FKD-140,ZZ-1
+SW_C010	2	Hungary	Kis Ludas-tó dűlő	0	0	1	0	1	0	NKL-135,NKL-7
+SW_C011	2	Hungary	Halmok;Nyakvágócsárda	1	0	1	0	1	0	KSZN-10321,MDH-592
+SW_C012	2	Hungary	Tiszavalk	0	0	1	0	1	0	TIV-13,TIV-6
+SW_C013	2	Poland	Gródek;Moroczyn	1	0	1	0	1	0	PL048,PL070
+SW_C014	2	Poland	Masłomęcz	0	0	1	0	1	0	PL067,PL083
+SW_C015	2	Romania	Probota (Iași county)	0	0	1	0	1	0	PRO-37,PRO-47

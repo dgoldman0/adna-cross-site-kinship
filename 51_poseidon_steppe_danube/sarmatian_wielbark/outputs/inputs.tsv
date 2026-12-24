@@ -1,0 +1,7 @@
+input_id	public_source_accession	size_bytes	sha256
+v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+v66.p1_2M_compatibility.aadr.patch.PUB.snp	AADR v66.p1 doi:10.7910/DVN/FFIDCW	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+schuetz_sarmatians.zip	Poseidon minotaur-archive 2025_Schuetz_Sarmatians 0.2.7 doi:10.1016/j.cell.2025.05.009	52490270	7e06084e5c2f8902c8f564cb13bf38ccd9a5883be5fa0f1ab00ec5a1f8f7c881
+schuetz_mmc2.xlsx	Schuetz et al. Cell 2025 doi:10.1016/j.cell.2025.05.009 mmc2 Tables S1a-f	131612	ebdf7b8cad577f73b6b32a042767c2f205d2d4cbd322dbf93cb8c7ff1412a62a
+schuetz_mmc7.xlsx	Schuetz et al. Cell 2025 doi:10.1016/j.cell.2025.05.009 mmc7 Tables S6a-c	1434239	3bdd0fa23481ff7a23437148019a456f16c212dca35b81a2810796ae5506cbcc
+golubinski_maslomecz.zip	Poseidon community-archive 2026_Golubinski_Maslomecz 1.0.2 doi:10.1186/s13059-026-03969-4	24325505	1abd20c8a7fb5f1894f8030f3ecc4326ae8c694f2dad193780f8d4e8b2e01f76
