@@ -45,7 +45,7 @@ def main() -> None:
 
     # 1. Provenance & exclusions
     inputs = load_tsv(OUT / "inputs.tsv")
-    assert len(inputs) == 11, f"Expected 11 provenance inputs, got {len(inputs)}"
+    assert len(inputs) == 12, f"Expected 12 provenance inputs, got {len(inputs)}"
     for r in inputs:
         assert len(r["sha256"]) == 64 and int(r["size_bytes"]) > 0
 
@@ -182,6 +182,11 @@ def main() -> None:
     assert ycw_by["NDW068"]["target_yfull14"] == "R-Y2608"
     assert ycw_by["SDN009"]["target_yfull14"] == "I-CTS10228"
     assert ycw_by["DRH031"]["status"] == "unmapped"  # rejected coarse macro-clade R1
+
+    cum_cw = load_tsv(OUT / "y_crosswalk.tsv")
+    assert len(cum_cw) > 250
+    sp_cw = [r for r in cum_cw if r["panel"] == "slavic_period"]
+    assert sum(1 for r in sp_cw if r["status"] == "mapped") >= 180
 
     uni = load_tsv(OUT / "uniparental_cross_panel.tsv")
     assert len(uni) == 2294

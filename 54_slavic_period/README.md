@@ -38,7 +38,7 @@ Consistent with Gretzinger et al.'s finding of heightened patrilocality and fema
 | Monotonic `trees.tsv` extension (PhyloTree 17-FU1 mtDNA + YFull 14 crosswalk) | `5,721 → 5,804` (`+56` mt, `+27` Y nodes) | [outputs/trees.tsv](outputs/trees.tsv) |
 | Audited `ISOGG v15.73 → YFull 14` Y-DNA crosswalk (`228` focal males) | `6` exact + `194` mapped (`170` 1-to-1 + `24` nested LCA) / `28` unmapped | [outputs/y_crosswalk_isogg1573.tsv](outputs/y_crosswalk_isogg1573.tsv) |
 | Exact `<= 180 yr` cross-panel uniparental matches vs `27`-panel release | `2,294` (`702` Y across `42` branches, `1,592` mt across `134`, `1` dual-exact) | [outputs/uniparental_cross_panel.tsv](outputs/uniparental_cross_panel.tsv) |
-| Portable `panel.jsonl` SHA-256 digest | `691cc567176ab1f4974dbac2fcbfc4b402f4a9c14f93c426e8a1faf54bbd8d58` | [outputs/panel_summary.tsv](outputs/panel_summary.tsv) |
+| Portable `panel.jsonl` SHA-256 digest | `7fc2c5ffc12f81143d160a717ae2d10be8261f7f70e8ba459aae3bb0cf88d751` | [outputs/panel_summary.tsv](outputs/panel_summary.tsv) |
 
 ---
 

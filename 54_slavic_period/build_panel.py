@@ -71,6 +71,12 @@ PUBLIC_INPUTS = [
         "8fc293780edad93d209e146a03b17c70f290c19e0ef0504140d9a272be97ce2f",
     ),
     (
+        "v66.p1_1240K.aadr.PUB.anno",
+        "AADR v66.p1 doi:10.7910/DVN/FFIDCW",
+        13443726,
+        "4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a",
+    ),
+    (
         "v66.p1_2M_compatibility.aadr.patch.PUB.snp",
         "AADR v66.p1 public 2M compatibility SNP map (doi:10.7910/DVN/FFIDCW)",
         78342453,
@@ -218,6 +224,16 @@ def main() -> None:
 
     # 2. People (all 526 >=20k: 492 deduplicated focal + 34 duplicate_within_pkg), identity, clusters
     people_all = read_tsv(reg / "people_all526.tsv")
+    for p in people_all:
+        p["locality"] = p["site"]
+        p["skeletal_code"] = p["genetic_id"]
+        p["assessment"] = "Pass" if p["janno_note"] in ("", "n/a") else "Questionable"
+        warn_parts = []
+        if p["janno_note"] not in ("", "n/a"):
+            warn_parts.append(p["janno_note"])
+        if "mt_discordant_across_replicates" in p["qc_flags"]:
+            warn_parts.append("mt_discordant_across_replicates")
+        p["warnings"] = "; ".join(warn_parts) if warn_parts else ".."
     people_all.sort(key=lambda r: (r["group"] != "focal", r["country"], r["site"], r["genetic_id"]))
     write_tsv(args.out / "people.tsv", people_all)
 
@@ -330,15 +346,9 @@ def main() -> None:
     ]
     for gid in sorted(focal_by_id):
         p = focal_by_id[gid]
-        rev_parts = []
-        if p["janno_note"] not in ("", "n/a"):
-            rev_parts.append("archive note")
-        if "mt_discordant_across_replicates" in p["qc_flags"]:
-            rev_parts.append("mt discordant across replicates")
-        if "inverted_janno_date_corrected" in p["qc_flags"]:
-            rev_parts.append("janno inverted date fixed")
-        if p["udg"] == "minus":
-            rev_parts.append("UDG=minus (TV-gated)")
+        rev_parts = [] if p["assessment"] == "Pass" else [p["assessment"]]
+        if p["warnings"] not in ("", ".."):
+            rev_parts.append("archive warning")
         panel_rows.append(dict(
             kind="person",
             id=gid,
@@ -347,7 +357,7 @@ def main() -> None:
             mean_ce=str(p["mean_ce"]),
             site=p["site"],
             assay=p["assay"],
-            archive_assessment="Pass" if p["janno_note"] in ("", "n/a") else "Questionable",
+            archive_assessment=p["assessment"],
             review=", ".join(rev_parts) if rev_parts else "none",
             root=True,
             reserved=False,

@@ -125,6 +125,7 @@ def main() -> None:
     ap.add_argument("--refs", type=Path, required=True, help="Directory holding y.json and mt.xml")
     ap.add_argument("--registry", type=Path, required=True, help="genetic-networks checkout")
     ap.add_argument("--builder", type=Path, required=True, help="genetic-network-discovery checkout")
+    ap.add_argument("--base-y-crosswalk", type=Path, default=None, help="Optional prior cumulative y_crosswalk.tsv to extend")
     args = ap.parse_args()
 
     sys.path.insert(0, str(args.builder.resolve()))
@@ -234,6 +235,60 @@ def main() -> None:
 
     write_tsv(args.out / "y_crosswalk_isogg1573.tsv", cw_rows)
     print(f"Y crosswalk audit ({len(cw_rows)} focal males): {dict(status_cnt)}")
+
+    # 2b. Export cumulative genetic-networks y_crosswalk.tsv (exact extensions.py contract:
+    # only unflagged non-exact archive Y observations enter; exact y.json matches project via observations)
+    GRETZINGER_ZIP_SHA256 = "15c4fd6f91e4c19a3d10573ea3ab6394a20fee3a083370dc3336ef2f84963749"
+    pby_focal = {r["genetic_id"]: r for r in people}
+    base_cw_path = args.base_y_crosswalk or (args.registry / "releases" / RELEASE / "context/merged/y_crosswalk.tsv")
+    cum_cw = read_tsv(base_cw_path)
+    n_base_cw = len(cum_cw)
+    n_added_mapped = n_added_unmapped = n_skipped_flagged = 0
+    for r in cw_rows:
+        if r["status"] == "exact_observation":
+            continue
+        pr = pby_focal[r["person"]]
+        if pr.get("warnings", "..") not in ("", ".."):
+            n_skipped_flagged += 1
+            continue
+        raw = r["raw_isogg1573"]
+        if ";" in raw or raw.endswith("?") or "(?)" in raw:
+            n_skipped_flagged += 1
+            continue
+        st = r["status"]
+        assert st in ("mapped", "unmapped")
+        if st == "mapped":
+            n_added_mapped += 1
+        else:
+            n_added_unmapped += 1
+        cum_cw.append(dict(
+            status=st,
+            panel="slavic_period",
+            cohort="gretzinger_slavic_period",
+            person=r["person"],
+            observation_id=f"{r['person']}/Y",
+            source_sha256=GRETZINGER_ZIP_SHA256,
+            raw_branch=raw,
+            evidence_marker=raw,
+            target_branch=r["target_yfull14"] if st == "mapped" else "..",
+            resolution_method=r["resolution_method"],
+            has_negative_exclusion="0",
+            negative_exclusions="..",
+            audit_note=r["audit_note"],
+        ))
+    write_tsv(
+        args.out / "y_crosswalk.tsv",
+        cum_cw,
+        [
+            "status", "panel", "cohort", "person", "observation_id", "source_sha256",
+            "raw_branch", "evidence_marker", "target_branch", "resolution_method",
+            "has_negative_exclusion", "negative_exclusions", "audit_note",
+        ],
+    )
+    print(
+        f"Exported cumulative y_crosswalk.tsv: {n_base_cw} -> {len(cum_cw)} "
+        f"(slavic_period: +{n_added_mapped} mapped, +{n_added_unmapped} unmapped, {n_skipped_flagged} flagged skipped)"
+    )
 
     # 3. Monotonically extend outputs/trees.tsv to include all mapped YFull 14 nodes & ancestors
     base_tree_rows = read_tsv(args.out / "trees.tsv")
