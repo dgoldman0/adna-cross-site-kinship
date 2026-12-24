@@ -1,0 +1,9 @@
+trio	markers	sites_n	best_model	best_ll	best_one_pair_model	best_one_pair_ll	delta_over_one_pair	models_within_2ll	centres_within_2ll	top3
+AKB001.AG,C4255.AG.SG,NUR002.AG	all	40535	siblingsAC	728.434	siblingsAC	728.434	0.0	1	none	siblingsAC(728.43)
+AKB001.AG,C4255.AG.SG,NUR002.AG	tv	25512	siblingsAC	439.057	siblingsAC	439.057	0.0	1	none	siblingsAC(439.06)
+AKB001.AG,C4255.AG.SG,KSH001.AG	all	41274	KSH001.AG:branches_2_3	426.272	siblingsAC	425.324	0.948	5	AKB001.AG,KSH001.AG,none	KSH001.AG:branches_2_3(426.27);KSH001.AG:descent_2_3(426.27);KSH001.AG:reverse_2_3(426.27)
+AKB001.AG,C4255.AG.SG,KSH001.AG	tv	26572	AKB001.AG:branches_3_2	268.384	onlyAC_2	261.659	6.725	4	AKB001.AG	AKB001.AG:branches_3_2(268.38);AKB001.AG:descent_3_2(268.30);AKB001.AG:reverse_3_2(268.30)
+C4255.AG.SG,KSH001.AG,NUR002.AG	all	40300	NUR002.AG:separate_4_4	124.561	onlyBC_3	117.002	7.558	11	KSH001.AG,NUR002.AG	NUR002.AG:separate_4_4(124.56);KSH001.AG:descent_4_4(124.30);KSH001.AG:reverse_4_4(124.30)
+C4255.AG.SG,KSH001.AG,NUR002.AG	tv	24995	onlyBC_3	63.482	onlyBC_3	63.482	0.0	10	NUR002.AG,none	onlyBC_3(63.48);onlyCB_3(63.48);NUR002.AG:separate_3_3(62.22)
+C4255.AG.SG,KSH001.AG,KSH003.AG	all	40493	siblingsBC	1393.716	siblingsBC	1393.716	0.0	1	none	siblingsBC(1393.72)
+C4255.AG.SG,KSH001.AG,KSH003.AG	tv	25299	siblingsBC	912.244	siblingsBC	912.244	0.0	1	none	siblingsBC(912.24)
