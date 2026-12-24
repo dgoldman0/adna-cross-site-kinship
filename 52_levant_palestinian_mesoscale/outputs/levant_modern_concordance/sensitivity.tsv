@@ -1,0 +1,6 @@
+minimum_cm	movable_only	excluded	obs_trios	null_trios_mean	null_trios_p025	null_trios_p975	null_trios_max	trios_ge	trios_upper_tail	obs_loci	null_loci_mean	null_loci_p025	null_loci_p975	null_loci_max	loci_ge	loci_upper_tail	obs_participants	null_participants_mean	null_participants_p025	null_participants_p975	null_participants_max	participants_ge	participants_upper_tail	draws	seed
+any_chrom	0	none	3	0.1485	0	3	3	99	0.0500	3	0.1485	0	3	3	99	0.0500	6	0.2970	0	6	6	99	0.0500	2000	52
+4	0	none	2	0.0990	0	2	2	99	0.0500	2	0.0990	0	2	2	99	0.0500	4	0.1980	0	4	4	99	0.0500	2000	52
+6	0	none	2	0.0990	0	2	2	99	0.0500	2	0.0990	0	2	2	99	0.0500	4	0.1980	0	4	4	99	0.0500	2000	52
+8	0	none	2	0.0990	0	2	2	99	0.0500	2	0.0990	0	2	2	99	0.0500	4	0.1980	0	4	4	99	0.0500	2000	52
+12	0	none	1	0.0495	0	1	1	99	0.0500	1	0.0495	0	1	1	99	0.0500	2	0.0990	0	2	2	99	0.0500	2000	52

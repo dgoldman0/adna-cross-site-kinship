@@ -27,6 +27,7 @@ TARGETS = [
     ("I20705", "I20705.AG", "Medieval_Yemen_Soqotra"),
     ("I20703", "I20703.AG", "Medieval_Yemen_Soqotra"),
     ("I6326", "I6326.AG", "Christian_Nubia_Kulubnarti"),
+    ("syr013", "syr013.SG", "Umayyad_Syria_715CE"),
 ]
 
 
@@ -115,7 +116,7 @@ def run_haproh(args: argparse.Namespace) -> None:
     names = [gid for _, gid, _ in TARGETS]
     geno_mat = np.vstack([np.concatenate(geno_blocks[sid]) for sid, _, _ in TARGETS])
 
-    es_base = args.work / "haproh_es9"
+    es_base = args.work / "haproh_es10"
     write_packed_eigenstrat(es_base, names, geno_mat, chrs, cms, bps, refs, alts)
     log(f"[hapROH] Wrote raw-BAM 1240K EIGENSTRAT ({len(names)} x {geno_mat.shape[1]:,}) in {time.time()-t0:.1f}s.")
 
@@ -217,7 +218,7 @@ def run_phasereview(args: argparse.Namespace) -> None:
         return
 
     # Load 1240K site map from haproh_es9.snp (exact 1:1 grid with modern_chr{ch}.npz & checkpoints/{sid}.npz)
-    snp_path = args.work / "haproh_es9.snp"
+    snp_path = args.work / "haproh_es10.snp"
     site_by_ch = defaultdict(lambda: ([], [], []))  # cm, bp, tv
     with snp_path.open(encoding="utf-8") as f:
         for line in f:

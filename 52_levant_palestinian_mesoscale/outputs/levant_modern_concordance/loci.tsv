@@ -1,0 +1,3 @@
+locus_bin	chrom	bin_start_cm	bin_end_cm	trios	seeds	historical_pairs	participants	max_overlap_cm	earliest_start_bp	latest_end_bp	historical_people	modern_participants
+chr1:50	1	50	60	1	1	1	2	9.45	28697305	36653677	I11094.AG,I11095.AG	HGDP00641.DG,HGDP00701.DG
+chr1:130	1	130	140	1	1	1	2	26.35	111036717	156148165	I11094.AG,I11095.AG	HGDP00610.DG,HGDP00612.DG

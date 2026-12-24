@@ -164,6 +164,7 @@ I11095.AG	Ottoman_Palestine_1550CE	0	6	44.0	48.0	4.0	63	8	0.127	1.62	East_Niloti
 I6326.AG	Christian_Nubia_Kulubnarti	0	6	18.0	22.0	4.0	48	6	0.125	-0.38	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	6	0.0	4.0	4.0	73	9	0.1233	-0.95	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	6	104.0	108.0	4.0	48	7	0.1458	0.05	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	0	6	44.0	48.0	4.0	63	8	0.127	2.02	East_Nilotic_Mota
 I11095.AG	Ottoman_Palestine_1550CE	0	7	106.0	110.0	4.0	62	11	0.1774	-2.64	West_African
 I11095.AG	Ottoman_Palestine_1550CE	0	7	134.0	138.0	4.0	51	10	0.1961	4.86	East_Nilotic_Mota
 I6326.AG	Christian_Nubia_Kulubnarti	1	7	132.0	136.0	4.0	50	16	0.32	1.05	Shared_SSA
@@ -251,6 +252,9 @@ I6326.AG	Christian_Nubia_Kulubnarti	1	1	152.0	154.0	2.0	43	5	0.1163	-1.8	West_Af
 I6326.AG	Christian_Nubia_Kulubnarti	1	1	192.0	194.0	2.0	28	8	0.2857	-2.15	West_African
 I6326.AG	Christian_Nubia_Kulubnarti	1	1	204.0	206.0	2.0	25	3	0.12	0.0	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	1	234.0	236.0	2.0	27	3	0.1111	0.0	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	0	1	116.0	118.0	2.0	43	6	0.1395	2.44	East_Nilotic_Mota
+syr013.SG	Umayyad_Syria_715CE	1	1	116.0	118.0	2.0	43	5	0.1163	1.95	East_Nilotic_Mota
+syr013.SG	Umayyad_Syria_715CE	1	1	178.0	180.0	2.0	28	6	0.2143	-0.24	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	0	2	102.0	104.0	2.0	21	3	0.1429	0.0	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	0	2	120.0	122.0	2.0	41	9	0.2195	0.44	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	0	2	158.0	160.0	2.0	32	5	0.1562	-1.13	Shared_SSA
@@ -299,6 +303,8 @@ I6326.AG	Christian_Nubia_Kulubnarti	0	2	238.0	240.0	2.0	33	6	0.1818	1.32	Shared_
 I6326.AG	Christian_Nubia_Kulubnarti	1	2	68.0	70.0	2.0	34	4	0.1176	0.21	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	2	148.0	150.0	2.0	31	4	0.129	0.62	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	2	192.0	194.0	2.0	37	6	0.1622	-2.34	West_African
+syr013.SG	Umayyad_Syria_715CE	0	2	102.0	104.0	2.0	21	3	0.1429	0.0	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	1	2	128.0	130.0	2.0	27	3	0.1111	0.0	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	0	3	34.0	36.0	2.0	23	3	0.1304	0.0	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	1	3	52.0	54.0	2.0	23	3	0.1304	0.0	Shared_SSA
 I11094.AG	Ottoman_Palestine_1550CE	0	3	34.0	36.0	2.0	23	11	0.4783	-1.71	West_African
@@ -337,6 +343,10 @@ I6326.AG	Christian_Nubia_Kulubnarti	1	3	96.0	98.0	2.0	20	3	0.15	0.0	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	3	170.0	172.0	2.0	29	5	0.1724	2.55	East_Nilotic_Mota
 I6326.AG	Christian_Nubia_Kulubnarti	1	3	190.0	192.0	2.0	21	5	0.2381	0.78	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	3	196.0	198.0	2.0	16	3	0.1875	0.0	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	0	3	108.0	110.0	2.0	27	4	0.1481	0.43	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	0	3	152.0	154.0	2.0	19	3	0.1579	0.0	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	0	3	176.0	178.0	2.0	21	3	0.1429	0.0	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	1	3	162.0	164.0	2.0	8	3	0.375	0.0	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	0	4	14.0	16.0	2.0	28	3	0.1071	0.0	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	0	4	20.0	22.0	2.0	19	8	0.4211	-0.74	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	0	4	84.0	86.0	2.0	39	7	0.1795	2.16	East_Nilotic_Mota
@@ -363,6 +373,8 @@ I6326.AG	Christian_Nubia_Kulubnarti	1	4	102.0	104.0	2.0	15	5	0.3333	1.62	East_Ni
 I6326.AG	Christian_Nubia_Kulubnarti	1	4	118.0	120.0	2.0	10	3	0.3	0.0	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	4	166.0	168.0	2.0	22	5	0.2273	-2.11	West_African
 I6326.AG	Christian_Nubia_Kulubnarti	1	4	178.0	180.0	2.0	40	4	0.1	1.41	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	0	4	84.0	86.0	2.0	39	4	0.1026	2.16	East_Nilotic_Mota
+syr013.SG	Umayyad_Syria_715CE	1	4	86.0	88.0	2.0	32	4	0.125	0.07	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	0	5	76.0	78.0	2.0	20	3	0.15	0.0	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	0	5	106.0	108.0	2.0	33	4	0.1212	-0.04	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	0	5	118.0	120.0	2.0	34	4	0.1176	-2.33	West_African
@@ -404,6 +416,9 @@ I6326.AG	Christian_Nubia_Kulubnarti	1	5	80.0	82.0	2.0	17	4	0.2353	-0.27	Shared_S
 I6326.AG	Christian_Nubia_Kulubnarti	1	5	86.0	88.0	2.0	11	3	0.2727	0.0	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	5	132.0	134.0	2.0	34	4	0.1176	0.31	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	5	146.0	148.0	2.0	44	6	0.1364	-5.59	West_African
+syr013.SG	Umayyad_Syria_715CE	0	5	100.0	102.0	2.0	20	4	0.2	1.17	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	1	5	58.0	60.0	2.0	31	6	0.1935	2.95	East_Nilotic_Mota
+syr013.SG	Umayyad_Syria_715CE	1	5	118.0	120.0	2.0	34	5	0.1471	0.68	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	1	6	20.0	22.0	2.0	29	3	0.1034	0.0	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	1	6	40.0	42.0	2.0	31	5	0.1613	1.0	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	1	6	92.0	94.0	2.0	23	3	0.1304	0.0	Shared_SSA
@@ -436,6 +451,9 @@ I6326.AG	Christian_Nubia_Kulubnarti	1	6	72.0	74.0	2.0	28	3	0.1071	0.0	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	6	94.0	96.0	2.0	9	3	0.3333	0.0	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	6	120.0	122.0	2.0	14	3	0.2143	0.0	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	6	156.0	158.0	2.0	19	4	0.2105	0.15	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	0	6	112.0	114.0	2.0	32	7	0.2188	0.06	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	1	6	72.0	74.0	2.0	28	4	0.1429	-0.19	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	1	6	142.0	144.0	2.0	27	3	0.1111	0.0	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	0	7	96.0	98.0	2.0	33	4	0.1212	2.14	East_Nilotic_Mota
 I11095.AG	Ottoman_Palestine_1550CE	1	7	42.0	44.0	2.0	37	5	0.1351	4.15	East_Nilotic_Mota
 I11095.AG	Ottoman_Palestine_1550CE	1	7	114.0	116.0	2.0	10	3	0.3	0.0	Shared_SSA
@@ -487,6 +505,10 @@ I6326.AG	Christian_Nubia_Kulubnarti	0	8	30.0	32.0	2.0	32	4	0.125	1.33	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	0	8	38.0	40.0	2.0	15	5	0.3333	2.01	East_Nilotic_Mota
 I6326.AG	Christian_Nubia_Kulubnarti	1	8	68.0	70.0	2.0	25	7	0.28	-2.89	West_African
 I6326.AG	Christian_Nubia_Kulubnarti	1	8	100.0	102.0	2.0	20	3	0.15	0.0	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	0	8	4.0	6.0	2.0	40	6	0.15	-0.09	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	0	8	38.0	40.0	2.0	15	3	0.2	0.0	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	1	8	22.0	24.0	2.0	28	4	0.1429	-1.23	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	1	8	78.0	80.0	2.0	25	3	0.12	0.0	Shared_SSA
 R3361.SG	Medieval_Syria_1222CE	1	9	22.0	24.0	2.0	32	5	0.1562	-3.59	West_African
 R3361.SG	Medieval_Syria_1222CE	1	9	78.0	80.0	2.0	27	3	0.1111	0.0	Shared_SSA
 I20705.AG	Medieval_Yemen_Soqotra	0	9	96.0	98.0	2.0	23	3	0.1304	0.0	Shared_SSA
@@ -501,6 +523,10 @@ I6326.AG	Christian_Nubia_Kulubnarti	1	9	74.0	76.0	2.0	19	5	0.2632	0.07	Shared_SS
 I6326.AG	Christian_Nubia_Kulubnarti	1	9	80.0	82.0	2.0	16	3	0.1875	0.0	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	9	132.0	134.0	2.0	28	5	0.1786	-0.39	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	9	140.0	142.0	2.0	8	5	0.625	-0.44	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	0	9	32.0	34.0	2.0	26	9	0.3462	4.87	East_Nilotic_Mota
+syr013.SG	Umayyad_Syria_715CE	0	9	110.0	112.0	2.0	29	3	0.1034	0.0	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	1	9	24.0	26.0	2.0	24	5	0.2083	0.53	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	1	9	110.0	112.0	2.0	29	3	0.1034	0.0	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	0	10	6.0	8.0	2.0	33	4	0.1212	1.86	East_Nilotic_Mota
 I11095.AG	Ottoman_Palestine_1550CE	0	10	54.0	56.0	2.0	40	4	0.1	-1.6	West_African
 I11095.AG	Ottoman_Palestine_1550CE	1	10	30.0	32.0	2.0	34	4	0.1176	-0.15	Shared_SSA
@@ -622,6 +648,7 @@ I6326.AG	Christian_Nubia_Kulubnarti	1	15	26.0	28.0	2.0	29	4	0.1379	0.93	Shared_S
 I6326.AG	Christian_Nubia_Kulubnarti	1	15	68.0	70.0	2.0	37	9	0.2432	2.63	East_Nilotic_Mota
 I6326.AG	Christian_Nubia_Kulubnarti	1	15	74.0	76.0	2.0	30	5	0.1667	-2.27	West_African
 I6326.AG	Christian_Nubia_Kulubnarti	1	15	80.0	82.0	2.0	28	7	0.25	-4.38	West_African
+syr013.SG	Umayyad_Syria_715CE	0	15	70.0	72.0	2.0	42	5	0.119	-2.45	West_African
 I11095.AG	Ottoman_Palestine_1550CE	0	16	18.0	20.0	2.0	14	4	0.2857	-0.53	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	1	16	6.0	8.0	2.0	67	7	0.1045	0.36	Shared_SSA
 I11094.AG	Ottoman_Palestine_1550CE	1	16	18.0	20.0	2.0	14	3	0.2143	0.0	Shared_SSA
@@ -635,6 +662,7 @@ I6326.AG	Christian_Nubia_Kulubnarti	0	16	10.0	12.0	2.0	35	4	0.1143	0.17	Shared_S
 I6326.AG	Christian_Nubia_Kulubnarti	0	16	54.0	56.0	2.0	30	4	0.1333	-1.19	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	0	16	86.0	88.0	2.0	42	9	0.2143	2.0	East_Nilotic_Mota
 I6326.AG	Christian_Nubia_Kulubnarti	1	16	24.0	26.0	2.0	24	3	0.125	0.0	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	1	16	22.0	24.0	2.0	26	4	0.1538	-0.65	Shared_SSA
 I11094.AG	Ottoman_Palestine_1550CE	0	17	0.0	2.0	2.0	14	3	0.2143	0.0	Shared_SSA
 I11094.AG	Ottoman_Palestine_1550CE	1	17	2.0	4.0	2.0	33	7	0.2121	3.69	East_Nilotic_Mota
 R3361.SG	Medieval_Syria_1222CE	0	17	50.0	52.0	2.0	32	4	0.125	-1.24	Shared_SSA
@@ -647,6 +675,8 @@ I20703.AG	Medieval_Yemen_Soqotra	1	17	58.0	60.0	2.0	42	7	0.1667	-0.46	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	0	17	4.0	6.0	2.0	12	4	0.3333	1.38	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	0	17	64.0	66.0	2.0	22	3	0.1364	0.0	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	17	28.0	30.0	2.0	15	4	0.2667	-0.96	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	0	17	28.0	30.0	2.0	15	4	0.2667	-0.28	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	1	17	50.0	52.0	2.0	32	4	0.125	-1.24	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	1	18	6.0	8.0	2.0	32	5	0.1562	1.37	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	1	18	40.0	42.0	2.0	23	6	0.2609	-0.33	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	1	18	52.0	54.0	2.0	37	4	0.1081	2.0	East_Nilotic_Mota
@@ -660,7 +690,9 @@ I6326.AG	Christian_Nubia_Kulubnarti	1	18	22.0	24.0	2.0	30	6	0.2	0.47	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	18	42.0	44.0	2.0	35	5	0.1429	-0.95	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	18	66.0	68.0	2.0	55	6	0.1091	-0.81	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	18	72.0	74.0	2.0	56	8	0.1429	0.65	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	0	18	68.0	70.0	2.0	38	4	0.1053	-1.41	Shared_SSA
 I20703.AG	Medieval_Yemen_Soqotra	1	19	6.0	8.0	2.0	22	4	0.1818	1.02	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	1	19	6.0	8.0	2.0	22	3	0.1364	0.0	Shared_SSA
 I11095.AG	Ottoman_Palestine_1550CE	1	20	8.0	10.0	2.0	32	4	0.125	2.74	East_Nilotic_Mota
 I11094.AG	Ottoman_Palestine_1550CE	1	20	58.0	60.0	2.0	31	4	0.129	1.73	East_Nilotic_Mota
 R3473.SG	EarlyMed_Lebanon_671CE	0	20	24.0	26.0	2.0	33	5	0.1515	0.27	Shared_SSA
@@ -683,6 +715,7 @@ I6326.AG	Christian_Nubia_Kulubnarti	0	21	46.0	48.0	2.0	16	4	0.25	-0.04	Shared_SS
 I6326.AG	Christian_Nubia_Kulubnarti	1	21	28.0	30.0	2.0	25	3	0.12	0.0	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	21	36.0	38.0	2.0	34	4	0.1176	-0.91	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	1	21	46.0	48.0	2.0	16	3	0.1875	0.0	Shared_SSA
+syr013.SG	Umayyad_Syria_715CE	1	21	34.0	36.0	2.0	17	3	0.1765	0.0	Shared_SSA
 R12229.SG	Medieval_Lebanon	1	22	32.0	34.0	2.0	38	4	0.1053	1.35	Shared_SSA
 I20705.AG	Medieval_Yemen_Soqotra	1	22	46.0	48.0	2.0	31	6	0.1935	-1.31	Shared_SSA
 I6326.AG	Christian_Nubia_Kulubnarti	0	22	38.0	40.0	2.0	31	5	0.1613	0.13	Shared_SSA

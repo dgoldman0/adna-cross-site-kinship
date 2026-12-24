@@ -116,6 +116,15 @@ TARGETS: list[dict] = [
         ena_bytes=416401401, ena_md5="1bc31fff3cc14aaafa88bc289bc0e305", non_udg=False,
         note="Christian Kulubnarti Nubia Sudan (1.67x 1240k ds.half, Sirak 2021)",
     ),
+    dict(
+        sample_id="syr013", genetic_id="syr013.SG",
+        era="Umayyad_Syria_715CE", site="Tell_Qarassa_Syria",
+        study="PRJEB38008", run="ERR4337738",
+        filename="syr013_90perc_libr_170822.merge.hs37d5.fa.bam",
+        ena_url="http://ftp.sra.ebi.ac.uk/vol1/run/ERR433/ERR4337738/syr013_90perc_libr_170822.merge.hs37d5.fa.bam",
+        ena_bytes=14382571570, ena_md5="1fbb46f3255197be5465491fcb243a0b", non_udg=False,
+        note="Umayyad Tell Qarassa Syria 665-766 calCE (7.10x SG, Srigyan 2022)",
+    ),
 ]
 
 
@@ -1222,11 +1231,11 @@ def main() -> None:
     if not all((mod_ckpt_dir / f"modern_chr{c}.npz").exists() for c in AUTOSOMES):
         raise RuntimeError("Missing modern Beagle checkpoints; run stage2_phase_moderns.py first.")
 
-    raw_anc_npz_path = args.work / "raw_ancient_9.npz"
+    raw_anc_npz_path = args.work / "raw_ancient_10.npz"
     ensure_raw_aadr_ancient(args.aadr_dir, TARGETS, raw_anc_npz_path)
     raw_npz = np.load(str(raw_anc_npz_path))
 
-    log("Querying NCBI efetch XML for 9 Option-B AWS S3 SRA Normalized runs...")
+    log("Querying NCBI efetch XML for 10 Stage-2 AWS S3 SRA Normalized runs...")
     ncbi_cat = fetch_ncbi_sra_catalog([r["run"] for r in TARGETS])
 
     dl_dir = args.work / "bams_raw"
@@ -1305,15 +1314,15 @@ def main() -> None:
         for r in csv.DictReader(f, delimiter="\t"):
             pop_map[r["genetic_id"]] = f"Mod_{r['pop']}"
 
-    # Diploid GP-ROH across all 170 genomes
-    log("[GP-ROH] Calling diploid GP-ROH (>=4 cM) across all 170 genomes...")
+    # Diploid GP-ROH across all 171 genomes
+    log(f"[GP-ROH] Calling diploid GP-ROH (>=4 cM) across all {len(all_gids)} genomes...")
     roh_summ, roh_tracts = call_diploid_gp_roh(h5_dir, all_gids)
     for r in qc_rows:
         r.update(roh_summ[r["genetic_id"]])
     write_tsv(args.out / "stage2_qc_and_roh.tsv", qc_rows, list(qc_rows[0].keys()))
 
     mod_roh_rows = [dict(genetic_id=g, group=pop_map[g], **roh_summ[g]) for g in all_gids]
-    write_tsv(args.out / "stage2_all170_gp_roh_summary.tsv", mod_roh_rows, list(mod_roh_rows[0].keys()))
+    write_tsv(args.out / "stage2_all_gp_roh_summary.tsv", mod_roh_rows, list(mod_roh_rows[0].keys()))
     anc_roh_tracts = [rt for rt in roh_tracts if rt["genetic_id"] in set(anc_gids)]
     if anc_roh_tracts:
         write_tsv(args.out / "stage2_ancient_gp_roh_tracts.tsv", anc_roh_tracts, list(anc_roh_tracts[0].keys()))
