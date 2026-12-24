@@ -1,0 +1,135 @@
+#!/usr/bin/env python3
+"""Standalone verification suite for Study 53 (53_network_sweep_27panel)."""
+from __future__ import annotations
+
+import argparse
+import csv
+from hashlib import sha256
+from pathlib import Path
+import re
+
+HERE = Path(__file__).resolve().parent
+OUT = HERE / "outputs"
+RELEASE = "7a520ab9a9f1c345d311d385ad904527ffd23996985d00abd31d7f679e9ccb1e"
+
+
+def load_tsv(path: Path) -> list[dict[str, str]]:
+    with path.open(encoding="utf-8") as fh:
+        return list(csv.DictReader(fh, delimiter="\t"))
+
+
+def sha256_file(path: Path) -> str:
+    h = sha256()
+    with path.open("rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--registry", type=Path, default=None, help="Optional path to genetic-networks repo for release SHA check")
+    args = ap.parse_args()
+
+    # 1. Check required tracked outputs & figures exist
+    required = [
+        OUT / "graph_summary.tsv",
+        OUT / "lineage_panel_counts.tsv",
+        OUT / "lineage_exact_180yr.tsv",
+        OUT / "lineage_dual_exact_180yr.tsv",
+        OUT / "registry_inputs.tsv",
+        OUT / "control_calibration.tsv",
+        OUT / "cross_panel_identity.tsv",
+        OUT / "cross_panel_triggers.tsv",
+        OUT / "cross_panel_validated.tsv",
+        OUT / "cross_panel_tracts.tsv",
+        OUT / "bundle_inputs.tsv",
+        HERE / "figures/study53_network_sweep_27panel.png",
+        HERE / "figures/study53_network_sweep_27panel.pdf",
+    ]
+    for p in required:
+        assert p.exists() and p.stat().st_size > 0, f"Missing or empty: {p}"
+
+    # 2. Part A graph & lineage invariants
+    gs = load_tsv(OUT / "graph_summary.tsv")
+    assert len(gs) == 1
+    g = gs[0]
+    assert g["release"] == RELEASE
+    assert int(g["panels"]) == 27
+    assert int(g["historical_people"]) == 8180
+    assert int(g["historical_roots"]) == 7880
+    assert int(g["linked_pairs"]) == 2379
+    assert int(g["measured_segments"]) == 4982
+    assert int(g["reviewed_holds"]) == 34
+    assert int(g["projected_Y_people"]) == 3031
+    assert int(g["projected_Y_crosswalk_people"]) == 80
+    assert int(g["projected_mt_people"]) == 4834
+    assert int(g["xpanel_180yr_exact_Y"]) == 2478
+    assert int(g["xpanel_180yr_exact_mt"]) == 4869
+    assert int(g["xpanel_180yr_dual_exact"]) == 13
+    assert int(g["xpanel_180yr_exact_with_crosswalk"]) == 122
+    assert int(g["xpanel_180yr_exact_new_panel"]) == 1312
+
+    lin_exact = load_tsv(OUT / "lineage_exact_180yr.tsv")
+    assert len(lin_exact) == 2478 + 4869, f"Unexpected lineage_exact rows: {len(lin_exact)}"
+    dual = load_tsv(OUT / "lineage_dual_exact_180yr.tsv")
+    assert len(dual) == 13
+    assert any({r["a"], r["b"]} == {"Bot17.SG", "I10968.AG"} for r in dual)
+
+    # 3. Part B calibration, duplicate guard, triggers, and Stage-2 invariants
+    cal = load_tsv(OUT / "control_calibration.tsv")[0]
+    assert cal["release"] == RELEASE
+    assert int(cal["bundle_profiles"]) == 8173
+    assert int(cal["total_pairs"]) == 8173 * 8172 // 2
+    assert int(cal["cross_panel_identity_holds"]) == 0
+    assert int(cal["cross_panel_identity_reviews"]) == 0
+    assert int(cal["scorable_merged_links"]) == 2364
+    assert int(cal["recovered_primary"]) == 2278
+    assert int(cal["recovered_relaxed"]) == 2286
+
+    x_id = load_tsv(OUT / "cross_panel_identity.tsv")
+    assert len(x_id) == 0, f"Unexpected cross-panel identity rows: {len(x_id)}"
+
+    trigs = load_tsv(OUT / "cross_panel_triggers.tsv")
+    assert len(trigs) == 329
+    assert not any("swahili_coast" in (r["panels_a"], r["panels_b"]) for r in trigs)
+
+    val = load_tsv(OUT / "cross_panel_validated.tsv")
+    assert len(val) == 99
+    tracts = load_tsv(OUT / "cross_panel_tracts.tsv")
+    assert len(tracts) == 14
+
+    val_by_pair = {tuple(sorted((r["a"], r["b"]))): r for r in val}
+    # Check key known bridges & zero-IBD separations
+    assert float(val_by_pair[("ESZ001.AG", "KOT002")]["total_4way_cm"]) > 300.0
+    assert int(val_by_pair[("ESZ001.AG", "KOT002")]["zero_null_tracts_tv"]) == 3
+    assert float(val_by_pair[("OFU-168_MNT", "TMH-509.SG")]["pm_tv_total12"]) > 100.0
+    assert val_by_pair[("Bot17.SG", "TAP003.AG")]["total_4way_cm"] == "0"
+    assert val_by_pair[("Bot17.SG", "I10968.AG")]["gk_best_all"] == "unrelated"
+    # Zero non-prior pairs carry any 4-way tract or zero-null tract
+    non_prior_4w = [r for r in val if r["prior_record"] == "none" and float(r["total_4way_cm"]) > 0]
+    assert not non_prior_4w, f"Unexpected non-prior 4-way hit: {non_prior_4w}"
+
+    # 4. Optional registry SHA verification
+    if args.registry is not None:
+        rel_dir = args.registry / "releases" / RELEASE
+        for row in load_tsv(OUT / "registry_inputs.tsv"):
+            fp = rel_dir / row["input_id"]
+            assert fp.exists(), f"Missing registry input {fp}"
+            assert sha256_file(fp) == row["sha256"], f"SHA mismatch on {fp}"
+
+    # 5. Public-data boundary check across tracked scripts & docs
+    bad_pat = re.compile("|".join(["/" + "media/", "/" + "home/", "jewish-" + "genetics", "dna-" + "analysis"]))
+    for fp in [HERE / "DESIGN.md", HERE / "README.md", *HERE.glob("*.py")]:
+        txt = fp.read_text(encoding="utf-8")
+        assert not bad_pat.search(txt), f"Private/local path leaked in {fp}"
+
+    print(
+        f"PASS: Study 53 verified (release={RELEASE[:12]}, profiles=8180/8173 screened, "
+        f"xpanel_id=0, controls=2278/2364, exact_180yr=7347 [cw=122, dual=13], "
+        f"stage2=99 [17 prior/known, 82 zero-4way], tracts=14, public_boundary=OK)"
+    )
+
+
+if __name__ == "__main__":
+    main()

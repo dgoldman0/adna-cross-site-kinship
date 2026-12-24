@@ -1,0 +1,2 @@
+release	bundle_profiles	total_pairs	uniform_autosomal_snps	svd_autosomal_snps	identity_total_rows	cross_panel_identity_holds	cross_panel_identity_reviews	all_med_z	all_mad_scale	tv_med_z	tv_mad_scale	scorable_merged_links	recovered_primary	recovered_relaxed	control_median_z
+7a520ab9a9f1c345d311d385ad904527ffd23996985d00abd31d7f679e9ccb1e	8173	33394878	691051	1229976	113	0	0	-0.0093	0.909	-0.0045	0.8024	2364	2278	2286	30.38
