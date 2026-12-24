@@ -1,0 +1,4 @@
+partition	targets	markers	pairs_scored	coinc_ge12	low_oh_ge12	coinc_8_12	low_oh_8_12	top_pair	top_reg_z
+maghreb_canaries	47	1243531	2162	0	0	0	0	HGDP00691.DG x I22577.AG	1.64
+nubia_kulubnarti	65	1243531	2990	0	0	0	0	HGDP00727.DG x I6258.AG	1.45
+unowned_soqotra_yemen	7	1243531	322	0	0	0	0	HGDP00723.DG x I21111.AG	2.1

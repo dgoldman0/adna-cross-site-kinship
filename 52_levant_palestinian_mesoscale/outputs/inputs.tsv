@@ -1,0 +1,8 @@
+input_id	public_source_accession	size_bytes	sha256
+v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+v66.p1_2M_compatibility.aadr.patch.PUB.ind	AADR v66.p1 doi:10.7910/DVN/FFIDCW	1017856	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b
+v66.p1_2M_compatibility.aadr.patch.PUB.snp	AADR v66.p1 doi:10.7910/DVN/FFIDCW	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+2M.geno.zst	AADR v66.p1 doi:10.7910/DVN/FFIDCW	3798700047	298918b354106031b568d552e5655219a7e919c05c7f15060c5c7eb447c1bd92
+genetic_networks_26panel_merged.jsonl	genetic-networks release d149e9c352d16064bcd1be39a5c7b49091a1bb405d7d447d692cfa22ad037003	3823912	47c8402db1ebab9d1315ae61a92030f5f845c33f28677fe22939ec2eeca0383b
+study51_poseidon_panel.tsv	Study 51 Poseidon 2025_Schuetz_Sarmatians + 2026_Ghalichi_IAEliteNomads + 2026_Golubinski_Maslomecz (1240K x 2M harmonized)	11722	2bbae173d199fdb38f2d03ccc10074cd2a32a50d8114426c2117cc6fe9e13f2b
+study51_poseidon_panel.npz	Study 51 Poseidon 2025_Schuetz_Sarmatians + 2026_Ghalichi_IAEliteNomads + 2026_Golubinski_Maslomecz (1240K x 2M harmonized)	73071699	1f976ab4d9579461137a0f1c4a8868facb1550b512d5b5f59c65407409f99777
