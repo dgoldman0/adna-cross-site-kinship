@@ -1,0 +1,88 @@
+cluster_id	size	countries	sites	cross_site	cross_pub	n_edges	n_panel_links	n_archive	members
+AM_C001	18	Colombia	Nueva Esperanza (Cundinamarca, Bogotá)	0	0	35	1	35	I22637,I22638,I22695,I22704,I22709,I22710,I22712,I22714,I22715,I23720,I23729,I23730,I23733,I23735,I23970,I24390,I25418,I25423
+AM_C002	12	Brazil	Jabuticabeira II (South Santa Catarina, Jaguaruna Municipality)	0	1	22	21	5	I9058,JBT009,JBT010,JBT011,JBT012,JBT013,JBT018,JBT021,JBT022,JBT023,JBT025,JBT026
+AM_C003	11	Colombia	Marín (Boyacá, Valle de Samacá)	0	0	26	16	26	I22491,I22492,I22493,I22494,I22495,I22496,I22497,I22801,I22802,I22804,I22805
+AM_C004	11	Dominican Republic	La Caleta (Santo Domingo, Boca Chica)	0	0	13	5	13	I15595,I15596,I15599,I15671,I15675,I15678,I15682,I15964,I15965,I15977,I16556
+AM_C005	7	Colombia	Candelaria La Nueva (Cundinamarca, Soacha);Portalegre (Cundinamarca, Bogotá);Tibanica (Cundinamarca, Bogotá)	1	0	7	1	7	I22465,I22701,I22810,I22812,I23739,I24397,I24400
+AM_C006	6	USA	San Clemente Island (California, Los Angeles County)	0	0	6	6	0	I0750,I0751,I0752,I0756,I0758,I0760
+AM_C007	6	Venezuela	Las Locas (Lara State, Jiménez Municipality, Quíbor Valley)	0	0	9	9	0	I17889,I17890,I17891,I17892,I17893,I17895
+AM_C008	5	Argentina	Punta de la Peña 13 (Catamarca Province, Antofagasta de la Sierra Dpto.);Punta de la Peña 9 (Catamarca Province, Antofagasta de la Sierra Dpto.)	1	0	6	6	3	ARG_22640,ARG_22647,I12758,I12759,I12763
+AM_C009	5	Colombia	Checua (Cundinamarca, Nemocón)	0	0	6	5	6	I22317,I22319,I22323,I22328,I22622
+AM_C010	5	Dominican Republic	La Caleta (Santo Domingo, Boca Chica)	0	0	4	3	4	I15050,I15051,I15604,I15970,I16540
+AM_C011	5	Dominican Republic	La Caleta (Santo Domingo, Boca Chica)	0	0	7	7	7	I15590,I15598,I16520,I16539,I16687
+AM_C012	5	Dominican Republic	Atajadizo (Southeast Coast, Altagracia, Yuma River Mouth of the);La Caleta (Santo Domingo, Boca Chica)	1	0	5	5	5	I15597,I15601,I15602,I17903,I17906
+AM_C013	5	Mexico	La Playa (Sonora, Cerro Trincheras)	0	0	6	6	2	I23707,I23708,I23709,I23710,I23712
+AM_C014	5	Mexico	Tayopa (Sonora, Sahuaripa)	0	0	4	4	2	I17109,I17125,I8236,I8237,I8239
+AM_C015	4	Colombia	Nueva Esperanza (Cundinamarca, Bogotá)	0	0	5	5	5	I23722,I23723,I23726,I24389
+AM_C016	4	Dominican Republic	Macao (Eastern, Altagracia, Higüey)	0	0	3	1	3	I7972,I7973,I7974,I7976
+AM_C017	4	Peru	Chinchawas (Ancash Region, Huaraz Province, Yupash)	0	0	3	3	1	I2250,I2251,I2252,I2264
+AM_C018	3	Belize	Mayahak Cab Pek (Toledo District, Maya Mountains, Bladen Nature Reserve);Saki Tzul (Toledo District, Maya Mountains, Bladen Nature Reserve)	1	0	2	2	1	I6235,I6236,I7544
+AM_C019	3	Brazil	Lapa do Santo (Central Minas Gerais, Matozinhos)	0	0	2	2	1	Lapa01,Lapa15,Lapa25
+AM_C020	3	Colombia	Checua (Cundinamarca, Nemocón)	0	0	2	2	2	PREC002,PREC005,PREC007
+AM_C021	3	Colombia	La Muela (Boyacá, Tunja)	0	0	2	2	2	I22483,I22484,I22632
+AM_C022	3	Colombia	Laguna de La Herrera (Madrid)	0	0	2	2	2	FORM004,FORM006,FORM008
+AM_C023	3	Colombia	Portalegre (Cundinamarca, Bogotá)	0	0	3	3	3	I22813,I22816,I22818
+AM_C024	3	Dominican Republic	La Caleta (Santo Domingo, Boca Chica)	0	0	2	2	2	I15082,I16175,I16181
+AM_C025	3	Greenland	64 (Eastern Settlement)	0	0	3	0	3	VK1,VK11,VK9
+AM_C026	3	Saint Lucia	Lavoutte (Cas-en-Bas)	0	0	2	2	0	LAV007,LAV008,LAV010
+AM_C027	3	USA	CA-SRI-3 (California, Santa Rosa Island, Tecolote Point)	0	0	3	0	3	I2710,I2711,I2712
+AM_C028	3	USA	Cemetery for Enslaved at Catoctin Furnace (Maryland)	0	0	3	0	3	I15339,I8092,I8093
+AM_C029	3	USA	Cemetery for Enslaved at Catoctin Furnace (Maryland)	0	0	3	0	3	I8085,I8096,I8097
+AM_C030	3	USA	Tochak McGrath (Alaska, western interior, Upper Kuskokwim River)	0	1	3	3	3	I5319,I5320,I5321
+AM_C031	2	Argentina	Averías (Santiago del Estero Province, Avellaneda Dpto.);Cañitas (Santiago del Estero Province, Avellaneda Dpto., Bañados de Añatuya, Río Salado)	1	0	1	0	1	I12716,I14566
+AM_C032	2	Argentina	Bañados de Añatuya (Santiago del Estero Province, General Taboada Dpto.);Laguna Muyoj (Santiago del Estero Province, Avellaneda Dpto.)	1	0	1	1	1	I12738,I12742
+AM_C033	2	Argentina	Caleta Falsa (Tierra del Fuego, Mitre Peninusula)	0	0	1	1	1	I12358,I12360
+AM_C034	2	Argentina	Chilca Pozo (Santiago del Estero Province, Avellaneda Dpto.)	0	0	1	0	1	I12735,I14559
+AM_C035	2	Argentina	El Diquecito (Córdoba Province, San Justo Dpto.)	0	0	1	1	1	I12719,I17025
+AM_C036	2	Argentina	La Lechuza (Santa Fe Province, San Javier)	0	0	1	1	1	I30896,I30898
+AM_C037	2	Argentina	Loteo 5 Santa Rosa de Calamuchita (Córdoba Province, Calamuchita Dpto.)	0	0	1	1	1	I12724,I12725
+AM_C038	2	Argentina	Media Flor-Vilmer (Santiago del Estero Province, Robles/Banda Dpto.)	0	0	1	1	1	I35527,I35528
+AM_C039	2	Argentina	Potrero de Garay (Córdoba Province, Santa María Dpto.)	0	0	1	0	1	I17039,I40460
+AM_C040	2	Argentina	Punta de la Peña 9 (Catamarca Province, Antofagasta de la Sierra Dpto.)	0	0	1	1	1	I12757,I12760
+AM_C041	2	Argentina	Santa Rosa de Tastil (Salta Province, Rosario de Lerma Dpto.)	0	0	1	1	1	I19260,I19261
+AM_C042	2	Argentina	Pozo del Medio (Santiago del Estero Province, Avellaneda Dpto.);Tulip Lomán (Santiago del Estero Province, Avellaneda Dpto.)	1	0	1	1	1	I14560,I14567
+AM_C043	2	Bahamas	Sanctuary Blue Hole (Andros, South Andros)	0	0	1	1	1	I13558,I14883
+AM_C044	2	Belize	Mayahak Cab Pek (Toledo District, Maya Mountains, Bladen Nature Reserve)	0	0	1	0	1	I19169,I19170
+AM_C045	2	Belize	Saki Tzul (Toledo District, Maya Mountains, Bladen Nature Reserve)	0	0	1	1	1	I5456,I5457
+AM_C046	2	Brazil	Jabuticabeira II (South Santa Catarina, Jaguaruna Municipality)	0	0	1	1	0	I9054,I9055
+AM_C047	2	Brazil	Lapa do Santo (Central Minas Gerais, Matozinhos)	0	0	1	1	0	Lapa22,Lapa24
+AM_C048	2	Brazil	Sambaqui do Limão (East Espírito Santo, Serra Municipality)	0	0	1	1	0	EPS003,EPS011
+AM_C049	2	Chile	Precordillera (Atacama Desert)	0	0	1	0	1	I14009,I17497
+AM_C050	2	Colombia	Aguazuque (Cundinamarca, Soacha);Vista Hermosa (Cundinamarca, Mosquera)	1	0	1	1	0	I23672,I23895
+AM_C051	2	Colombia	Aguazuque (Cundinamarca, Soacha)	0	0	1	1	0	I23787,I23789
+AM_C052	2	Colombia	Cable Bogotá (Cundinamarca, Bogotá)	0	0	1	1	1	I10928,I10929
+AM_C053	2	Colombia	Cable Bogotá (Cundinamarca, Bogotá)	0	0	1	1	0	I10930,I11199
+AM_C054	2	Colombia	Candelaria La Nueva (Cundinamarca, Soacha)	0	0	1	0	1	I22457,I22460
+AM_C055	2	Colombia	Checua (Cundinamarca, Nemocón)	0	0	1	0	1	I22320,I22329
+AM_C056	2	Colombia	Checua (Cundinamarca, Nemocón)	0	0	1	0	1	I22322,I22621
+AM_C057	2	Colombia	El Venado (Boyacá, Valle de Samacá)	0	0	1	1	0	I22473,I22474
+AM_C058	2	Colombia	Nueva Esperanza (Cundinamarca, Bogotá)	0	0	1	0	1	I23727,I23737
+AM_C059	2	Colombia	Portalegre (Cundinamarca, Bogotá)	0	0	1	1	1	I22811,I22814
+AM_C060	2	Colombia	San Francisco (Cundinamarca, Bogotá)	0	0	1	0	1	I10931,I11772
+AM_C061	2	Colombia	Tibanica (Cundinamarca, Bogotá)	0	0	1	0	1	I22698,I22699
+AM_C062	2	Colombia	Zanja Eléctrica (Boyacá, Tunja)	0	0	1	1	1	I22820,I22821
+AM_C063	2	Cuba	Canimar Abajo (Northwestern Cuba, Matanzas);Cueva Del Perico 1 (Western Cuba, Pinar Del Rio)	1	0	1	0	1	CAO031,CIP010
+AM_C064	2	Dominican Republic	El Soco (Southeast Coast, San Pedro de Macorís, Ramón Santana, Playa Nueva Romana)	0	0	1	1	1	I13189,I13203
+AM_C065	2	Dominican Republic	La Caleta (Santo Domingo, Boca Chica)	0	0	1	1	1	I15594,I16180
+AM_C066	2	Dominican Republic	La Caleta (Santo Domingo, Boca Chica)	0	0	1	1	1	I15674,I15973
+AM_C067	2	Dominican Republic	La Caleta (Santo Domingo, Boca Chica)	0	0	1	1	1	I15971,I16173
+AM_C068	2	Greenland	029a (Eastern Settlement);64 (Eastern Settlement)	1	0	1	0	1	VK183,VK187
+AM_C069	2	Haiti	Diale 1 (Nord-Est Department, Fort-Liberté, Phaeton)	0	0	1	1	1	I12575,I12576
+AM_C070	2	Mexico	Chichén Itzá (Yucatán)	0	0	1	0	1	YCH009,YCH017
+AM_C071	2	Mexico	Cueva De Los Muertos Chiquitos (Rio Zape)	0	0	1	1	1	I11984,I11985
+AM_C072	2	Mexico	Toluquilla (Querétaro, Sierra Gorda)	0	0	1	1	0	2417J,333B
+AM_C073	2	Peru	Antaura (Arequipa, Castilla, Pampacolca District);Cullcunche (Arequipa Region, Castilla Province)	1	0	1	0	1	CO001,CO154
+AM_C074	2	Peru	Rio Uncallane (Rio Ilave Basin)	0	0	1	1	0	IL3,IL5
+AM_C075	2	USA	CA-SBA-46A (California, Santa Barbara County, Goleta, Mescalitan Island)	0	0	1	0	1	I21250,I21452
+AM_C076	2	USA	CA-SBA-7 (California, Carpinteria, Mishopshnow)	0	0	1	1	0	I11291,I15476
+AM_C077	2	USA	CA-SRI-3 (California, Santa Rosa Island, Tecolote Point)	0	0	1	1	0	I11557,I11558
+AM_C078	2	USA	Cave of Skulls (California, Calaveras County)	0	0	1	1	1	I15172,I15173
+AM_C079	2	USA	Cemetery for Enslaved at Catoctin Furnace (Maryland)	0	0	1	0	1	I15330,I15331
+AM_C080	2	USA	Cemetery for Enslaved at Catoctin Furnace (Maryland)	0	0	1	0	1	I15335,I8089
+AM_C081	2	USA	Cemetery for Enslaved at Catoctin Furnace (Maryland)	0	0	1	0	1	I15336,I15337
+AM_C082	2	USA	Pueblo Bonito (New Mexico)	0	0	1	0	1	I2715,I2717
+AM_C083	2	USA	San Nicolas Island (California)	0	0	1	0	1	SN-17,SN-58
+AM_C084	2	USA	San Nicolas Island (California)	0	0	1	1	1	SN-50,SN-51
+AM_C085	2	USA	Upward Sun River (Alaska, Southeast Fairbanks, Big Delta)	0	0	1	1	0	USR1,USR2
+AM_C086	2	Uruguay	CH2D01-A (San Miguel Region, Rocha)	0	0	1	0	1	CH13,CH19B
+AM_C087	2	Venezuela	Las Locas (Lara State, Jiménez Municipality, Quíbor Valley)	0	0	1	1	0	I17894,I17896

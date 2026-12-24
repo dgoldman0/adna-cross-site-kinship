@@ -1,0 +1,2 @@
+a	b	group_a	group_b	country_a	country_b	site_a	site_b	km	pub_a	pub_b	cross_pub	skel_a	skel_b	sex_a	sex_b	mt_a	mt_b	y_a	y_b	autosomes	minimum	median	maximum	n_le65	status	note
+UC12_25	UC8_8173	focal	focal	Peru	Peru	UC-012 (Chincha Valley)	UC-008 (Chincha Valley)	0.94	BongersFehren-SchmitzPNAS2020	BongersFehren-SchmitzPNAS2020	0	UC12_25	UC8_8173	U	U	..	..	n/a (sex unknown)	n/a (sex unknown)	22	0.684219	0.734547	0.798984	0	hold	Unresolved Chincha Valley cross-assay disagreement (Study 5 chincha.tsv)

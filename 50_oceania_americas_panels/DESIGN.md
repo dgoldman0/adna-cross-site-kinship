@@ -1,0 +1,28 @@
+# Study 50 — Portable Network Packaging for Oceania/ISEA (`oceania_isea`) and the Americas (`americas`) (`DESIGN.md`)
+
+## 1. Objective & Disjoint Ownership
+
+This housekeeping study packages two previously screened, already-ingested public cohorts from Studies 2, 3, and 5—including both Poseidon community-archive datasets (`2026_Feldman_Oceania` and `2026_Sirak_Colombia`)—into standalone `schema: 1` `GRCh37` portable `genetic-networks` panels (`panel.jsonl`, `evidence.jsonl`, `people.tsv`, `relationships.tsv`, `identity.tsv`, `main_leads.tsv`, `main_windows.tsv`, `clusters.tsv`) and monotonically extends the `genetic-networks` reference tree (`outputs/trees.tsv`):
+
+1. **`oceania_isea` (`182` focal primary profiles, `0` overlap with `pacific.jsonl` or any other panel):** All `182` primary individuals from Study 2 (`02_pacific/outputs/roster.tsv`) not already owned by the `120`-person Mariana Islands panel (`pacific.jsonl`): `61` `2026_Feldman_Oceania` (`Feldman et al. Cell 2026`, `doi:10.1016/j.cell.2026.07.044`, Fiji/Vanuatu/Tonga/Solomon Islands) plus `121` `AADR v66.p1` Remote Oceania, Micronesia, Papua New Guinea, Taiwan, and Island Southeast Asia burials. The `120` Guam/Saipan profiles enter the adaptive fit strictly as read-only `pacific_anchor` context (`302` primary profiles total, excluding the `SELF_CTRL` replicate `SIG050.A0101.TF1.1`).
+2. **`americas` (`1,223` focal primary profiles, `0` overlap with any existing panel):** The complete identity-corrected continental Americas roster from Study 5 (`05_americas/continent/outputs/people.tsv`): `212` `2026_Sirak_Colombia` (`Sirak et al. Cell 2026`, `doi:10.1016/j.cell.2026.10.010`, Eastern Colombian Andes) plus `1,011` `AADR v66.p1` burials across North, Central, Caribbean, and South America (already deduplicating `I9056/JBT019`, `I9057/JBT013`, `PI-51/PDI010` and retaining the separated `I9054_alt.AG` tooth assay).
+
+## 2. Pre-Registered Identity, Window, and Panel Admittance Rules
+
+Both panels follow the exact standard protocol established across Studies 44–48 for `genetic-networks` integration:
+
+1. **22-autosome duplicate-skeleton guard (`identity.tsv`):** Flag any pair meeting the duplicate-skeleton criterion (`max_ratio <= 0.65`, or `observed == 22 & median <= 0.58 & n_le65 >= 20`) as `status = "hold"` (excluding `< 22`-autosome ultra-sparse cross-continental pairs whose per-chromosome maxima exceed `1.0`). In `americas`, explicitly carry forward Study 5's documented Chincha Valley cross-assay disagreement (`UC12_25 × UC8_8173`, `05_americas/sweep/outputs/chincha.tsv`) as an audited `status = "hold"` pair so no kinship link is admitted on unresolved assay discordance.
+2. **Adaptive screen & 20-seed stability (`main_leads.tsv`, `main_windows.tsv`):**
+   - `oceania_isea`: Re-run `moments` + `cross_fit` + `apply_quality` on the `302` primary profiles from the cached `03_adaptive_kinship/work/pacific.npz`, execute 20-seed forward and reverse stability (`schedule_replay.check_schedule`) on all focal triggers and focal controls (`19` controls: `8` AADR + `11` Feldman `Table S1Q`), and run `window_audit` on every pair with `priority_votes_fwd >= 11`.
+   - `americas`: Load the cached Study 5 corrected `1,223`-person matrix (`05_americas/continent/work/unique/all.npz`) and `moments.npz`, run `cross_fit` + `apply_quality`, verify exact alignment with `05_americas/continent/outputs/evidence.tsv` (`panel == "all"`), carry forward all `196` controls and all `panel == "all"` screened pairs (`773` rows), and run `window_audit` on every pair with `priority_votes_fwd >= 11` (`393` pairs).
+3. **Panel link admittance (`panel.jsonl`, `min_cm = "4"`, `build = "GRCh37"`):** A focal pair enters `panel.jsonl` as a measured `12 cM` link if and only if:
+   - Not in `identity.tsv` `status == "hold"`,
+   - `trigger == 1` and `joint == 1`,
+   - `priority_votes_fwd >= 11` (for `oceania_isea`, `reproducible` across forward/reverse schedules; for `americas`, also `regional_result == "stable"` in Study 5's regional fit `05_americas/continent/outputs/pairs.tsv`, filtering out continental-only population-isolate drift artifacts such as California Channel Islands and collapsed Jabuticabeira II pairs),
+   - `date_gap_yr <= 100`,
+   - `all_observed < all_expected`, `tv_observed < tv_expected`, and `both_alleles_excess == 1` in `main_windows.tsv`.
+4. **Pedigree evidence (`evidence.jsonl`) & uniparental metadata:**
+   - Every focal person receives a `birth` record (`early - 100 .. late`) pinned to `panel.digest`. For the two `AADR v66.p1` `americas` records whose `lo`/`hi` were left `NA` in Study 5 (`I5456.AG`: `5479–5419 calBCE`; `19651.SG`: `3984–3368 calBCE` union range, correcting AADR's `"calCE"` typo), exact calibrated bounds from `full_date` are supplied.
+   - All admitted links, all recorded controls (`AADR` / `Feldman S1Q` / `Sirak S1` / Study 5 controls), and all focal identity holds enter `evidence.jsonl` as `recorded`, `screen_segment`, or `hold` arms.
+   - `FeldmanCell2026` multi-branch semicolon-delimited `pathPhynder` Y calls (e.g. `M1a1a2a1;M1a1a2a`) are preserved verbatim in `people.tsv` and treated conservatively during `genetic-networks` lineage emission (`uncertain` with an explicit multi-branch flag when `;` is present; single unambiguous labels and clean `HaploGrep` mtDNA labels kept as `reported`).
+5. **Monotonic reference tree (`outputs/trees.tsv`):** Strictly extends the current `5,142`-node `genetic-networks` `trees.tsv` (`f4dde947...`) with every new `YFull 14` (`y.json`) and `PhyloTree RSRS 17.2` (`mt.xml`) branch present in `oceania_isea` and `americas`, without modifying or removing any existing node.

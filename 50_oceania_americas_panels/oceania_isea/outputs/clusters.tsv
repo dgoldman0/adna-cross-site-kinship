@@ -1,0 +1,18 @@
+cluster_id	size	countries	sites	cross_site	cross_pub	n_edges	n_panel_links	n_archive	members
+OC_C001	15	Fiji	Sigatoka	0	0	33	30	8	SIG001,SIG002,SIG003,SIG007,SIG008,SIG009,SIG011,SIG012,SIG013,SIG018,SIG020,SIG022,SIG024,SIG027,SIG050_053
+OC_C002	4	Fiji	Bourewa	0	0	3	3	0	BOU002,BOU010,BOU012,BOU015
+OC_C003	4	Fiji	Sigatoka	0	0	3	1	2	SIG015,SIG017,SIG023,SIG051
+OC_C004	4	Papua New Guinea	Nebira (South Coast, Lea Lea)	0	0	6	6	0	NBR002,NBR011,NBR012,NBR023
+OC_C005	3	Federated States of Micronesia	Man Nadol - Peinioar (Caroline Islands, Pohnpei, Temwen Island)	0	0	3	3	3	I30480,I30481,I30482
+OC_C006	3	Taiwan	Blihun site (Eastern Taiwan, Hanben)	0	0	3	2	3	I3734,I3735,I8078
+OC_C007	2	Fiji	Bourewa	0	0	1	1	0	BOU001,BOU008
+OC_C008	2	Fiji	Bourewa	0	0	1	1	0	BOU003,BOU004
+OC_C009	2	Fiji	Bourewa	0	0	1	1	1	BOU014,BOU016
+OC_C010	2	Fiji	Sigatoka	0	0	1	1	0	SIG014,SIG025
+OC_C011	2	Papua New Guinea	Eriama (Central Province, Kanobaba'a 1)	0	0	1	1	0	ERI003,ERI006
+OC_C012	2	Papua New Guinea	Nebira (South Coast, Lea Lea)	0	0	1	1	0	NBR003,NBR020
+OC_C013	2	Papua New Guinea	Nebira (South Coast, Lea Lea)	0	0	1	1	0	NBR009,NBR010
+OC_C014	2	Taiwan	Blihun site (Eastern Taiwan, Hanben)	0	0	1	1	0	I14934,I3728
+OC_C015	2	Taiwan	Blihun site (Eastern Taiwan, Hanben)	0	0	1	0	1	I15156,I8072
+OC_C016	2	Taiwan	Blihun site (Eastern Taiwan, Hanben)	0	0	1	1	1	I3611,I3612
+OC_C017	2	Tonga	Mound J28 (Ha‘ateiho)	0	0	1	1	0	APN001,APN005

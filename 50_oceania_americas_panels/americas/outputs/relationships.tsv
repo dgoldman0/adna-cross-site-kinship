@@ -1,0 +1,197 @@
+a	b	group_a	group_b	relation	source	site_a	site_b	km
+CAO031	CIP010	focal	focal	2.5d	AADR v66.p1 2.5d	Canimar Abajo (Northwestern Cuba, Matanzas)	Cueva Del Perico 1 (Western Cuba, Pinar Del Rio)	182.2
+CH13	CH19B	focal	focal	1.0d	AADR v66.p1 1.0d	CH2D01-A (San Miguel Region, Rocha)	CH2D01-A (San Miguel Region, Rocha)	0.0
+CO001	CO154	focal	focal	2.5d	AADR v66.p1 2.5d	Cullcunche (Arequipa Region, Castilla Province)	Antaura (Arequipa, Castilla, Pampacolca District)	15.33
+FORM004	FORM006	focal	focal	1.0d	AADR v66.p1 1.0d	Laguna de La Herrera (Madrid)	Laguna de La Herrera (Madrid)	0.0
+FORM004	FORM008	focal	focal	2.5d	AADR v66.p1 2.5d	Laguna de La Herrera (Madrid)	Laguna de La Herrera (Madrid)	0.0
+I10928	I10929	focal	focal	1.0d sisters	Sirak et al. Cell 2026 Table S1 1.0d sisters	Cable Bogotá (Cundinamarca, Bogotá)	Cable Bogotá (Cundinamarca, Bogotá)	0.0
+I10931	I11772	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	San Francisco (Cundinamarca, Bogotá)	San Francisco (Cundinamarca, Bogotá)	0.0
+I11984	I11985	focal	focal	2.5d	AADR v66.p1 2.5d	Cueva De Los Muertos Chiquitos (Rio Zape)	Cueva De Los Muertos Chiquitos (Rio Zape)	0.0
+I12358	I12360	focal	focal	1.5d|2.5d	AADR v66.p1 1.5d|2.5d	Caleta Falsa (Tierra del Fuego, Mitre Peninusula)	Caleta Falsa (Tierra del Fuego, Mitre Peninusula)	0.0
+I12575	I12576	focal	focal	2.5d	AADR v66.p1 2.5d	Diale 1 (Nord-Est Department, Fort-Liberté, Phaeton)	Diale 1 (Nord-Est Department, Fort-Liberté, Phaeton)	0.0
+I12716	I14566	focal	focal	1.5d	AADR v66.p1 1.5d	Averías (Santiago del Estero Province, Avellaneda Dpto.)	Cañitas (Santiago del Estero Province, Avellaneda Dpto., Bañados de Añatuya, Río Salado)	13.38
+I12719	I17025	focal	focal	1.0d son-father	AADR v66.p1 1.0d son-father	El Diquecito (Córdoba Province, San Justo Dpto.)	El Diquecito (Córdoba Province, San Justo Dpto.)	0.0
+I12724	I12725	focal	focal	1.0d sisters	AADR v66.p1 1.0d sisters	Loteo 5 Santa Rosa de Calamuchita (Córdoba Province, Calamuchita Dpto.)	Loteo 5 Santa Rosa de Calamuchita (Córdoba Province, Calamuchita Dpto.)	0.0
+I12735	I14559	focal	focal	2.5d	AADR v66.p1 2.5d	Chilca Pozo (Santiago del Estero Province, Avellaneda Dpto.)	Chilca Pozo (Santiago del Estero Province, Avellaneda Dpto.)	0.0
+I12738	I12742	focal	focal	2.5d	AADR v66.p1 2.5d	Bañados de Añatuya (Santiago del Estero Province, General Taboada Dpto.)	Laguna Muyoj (Santiago del Estero Province, Avellaneda Dpto.)	116.04
+I12757	I12760	focal	focal	1.0d siblings	AADR v66.p1 1.0d siblings	Punta de la Peña 9 (Catamarca Province, Antofagasta de la Sierra Dpto.)	Punta de la Peña 9 (Catamarca Province, Antofagasta de la Sierra Dpto.)	0.0
+I12758	I12759	focal	focal	2.5d	AADR v66.p1 2.5d	Punta de la Peña 9 (Catamarca Province, Antofagasta de la Sierra Dpto.)	Punta de la Peña 9 (Catamarca Province, Antofagasta de la Sierra Dpto.)	0.0
+I12758	I12763	focal	focal	2.5d	AADR v66.p1 2.5d	Punta de la Peña 9 (Catamarca Province, Antofagasta de la Sierra Dpto.)	Punta de la Peña 9 (Catamarca Province, Antofagasta de la Sierra Dpto.)	0.0
+I12759	I12763	focal	focal	1.0d mother-son	AADR v66.p1 1.0d mother-son	Punta de la Peña 9 (Catamarca Province, Antofagasta de la Sierra Dpto.)	Punta de la Peña 9 (Catamarca Province, Antofagasta de la Sierra Dpto.)	0.0
+I13189	I13203	focal	focal	1.0d siblings	AADR v66.p1 1.0d siblings	El Soco (Southeast Coast, San Pedro de Macorís, Ramón Santana, Playa Nueva Romana)	El Soco (Southeast Coast, San Pedro de Macorís, Ramón Santana, Playa Nueva Romana)	0.0
+I13558	I14883	focal	focal	2.5d	AADR v66.p1 2.5d	Sanctuary Blue Hole (Andros, South Andros)	Sanctuary Blue Hole (Andros, South Andros)	0.0
+I14009	I17497	focal	focal	2.5d	AADR v66.p1 2.5d	Precordillera (Atacama Desert)	Precordillera (Atacama Desert)	0.0
+I14560	I14567	focal	focal	1.0d	AADR v66.p1 1.0d	Tulip Lomán (Santiago del Estero Province, Avellaneda Dpto.)	Pozo del Medio (Santiago del Estero Province, Avellaneda Dpto.)	4.44
+I15050	I16540	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15051	I15604	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15051	I16540	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15082	I16181	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15172	I15173	focal	focal	2.5d	AADR v66.p1 2.5d	Cave of Skulls (California, Calaveras County)	Cave of Skulls (California, Calaveras County)	0.0
+I15330	I15331	focal	focal	1.0d son1-son2-mother	AADR v66.p1 1.0d son1-son2-mother	Cemetery for Enslaved at Catoctin Furnace (Maryland)	Cemetery for Enslaved at Catoctin Furnace (Maryland)	0.0
+I15335	I8089	focal	focal	2.5d	AADR v66.p1 2.5d	Cemetery for Enslaved at Catoctin Furnace (Maryland)	Cemetery for Enslaved at Catoctin Furnace (Maryland)	0.0
+I15336	I15337	focal	focal	1.0d siblings	AADR v66.p1 1.0d siblings	Cemetery for Enslaved at Catoctin Furnace (Maryland)	Cemetery for Enslaved at Catoctin Furnace (Maryland)	0.0
+I15339	I8092	focal	focal	1.0d	AADR v66.p1 1.0d	Cemetery for Enslaved at Catoctin Furnace (Maryland)	Cemetery for Enslaved at Catoctin Furnace (Maryland)	0.0
+I15339	I8093	focal	focal	1.0d	AADR v66.p1 1.0d	Cemetery for Enslaved at Catoctin Furnace (Maryland)	Cemetery for Enslaved at Catoctin Furnace (Maryland)	0.0
+I15590	I15598	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15590	I16520	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15590	I16687	focal	focal	1.0d siblings	AADR v66.p1 1.0d siblings	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15594	I16180	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15595	I15596	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15595	I15678	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15596	I15671	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15596	I15678	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15597	I15601	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15597	I15602	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15598	I16520	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15598	I16687	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15599	I15964	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15601	I15602	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15601	I17906	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	Atajadizo (Southeast Coast, Altagracia, Yuma River Mouth of the)	113.72
+I15604	I15970	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15671	I15678	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15671	I15965	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15671	I15977	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15674	I15973	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15675	I15678	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15682	I16556	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15964	I15977	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15965	I15977	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15971	I16173	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I15977	I16556	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I16175	I16181	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I16520	I16539	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I16520	I16687	focal	focal	2.5d	AADR v66.p1 2.5d	La Caleta (Santo Domingo, Boca Chica)	La Caleta (Santo Domingo, Boca Chica)	0.0
+I17039	I40460	focal	focal	2.5d	AADR v66.p1 2.5d	Potrero de Garay (Córdoba Province, Santa María Dpto.)	Potrero de Garay (Córdoba Province, Santa María Dpto.)	0.0
+I17109	I8239	focal	focal	1.0d daughter-father	AADR v66.p1 1.0d daughter-father	Tayopa (Sonora, Sahuaripa)	Tayopa (Sonora, Sahuaripa)	0.0
+I17125	I8236	focal	focal	2.5d	AADR v66.p1 2.5d	Tayopa (Sonora, Sahuaripa)	Tayopa (Sonora, Sahuaripa)	0.0
+I17903	I17906	focal	focal	1.0d father-son(orderUnknown)	AADR v66.p1 1.0d father-son(orderUnknown)	Atajadizo (Southeast Coast, Altagracia, Yuma River Mouth of the)	Atajadizo (Southeast Coast, Altagracia, Yuma River Mouth of the)	0.0
+I19169	I19170	focal	focal	1.0d	AADR v66.p1 1.0d	Mayahak Cab Pek (Toledo District, Maya Mountains, Bladen Nature Reserve)	Mayahak Cab Pek (Toledo District, Maya Mountains, Bladen Nature Reserve)	0.0
+I19260	I19261	focal	focal	1.0d	AADR v66.p1 1.0d	Santa Rosa de Tastil (Salta Province, Rosario de Lerma Dpto.)	Santa Rosa de Tastil (Salta Province, Rosario de Lerma Dpto.)	0.0
+I21250	I21452	focal	focal	3.0d	AADR v66.p1 3.0d	CA-SBA-46A (California, Santa Barbara County, Goleta, Mescalitan Island)	CA-SBA-46A (California, Santa Barbara County, Goleta, Mescalitan Island)	0.0
+I22317	I22319	focal	focal	1.0d father-daughter	Sirak et al. Cell 2026 Table S1 1.0d father-daughter	Checua (Cundinamarca, Nemocón)	Checua (Cundinamarca, Nemocón)	0.0
+I22317	I22323	focal	focal	1.0d son-mother	Sirak et al. Cell 2026 Table S1 1.0d son-mother	Checua (Cundinamarca, Nemocón)	Checua (Cundinamarca, Nemocón)	0.0
+I22317	I22622	focal	focal	1.0d son-father	Sirak et al. Cell 2026 Table S1 1.0d son-father	Checua (Cundinamarca, Nemocón)	Checua (Cundinamarca, Nemocón)	0.0
+I22319	I22323	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Checua (Cundinamarca, Nemocón)	Checua (Cundinamarca, Nemocón)	0.0
+I22319	I22328	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Checua (Cundinamarca, Nemocón)	Checua (Cundinamarca, Nemocón)	0.0
+I22319	I22622	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Checua (Cundinamarca, Nemocón)	Checua (Cundinamarca, Nemocón)	0.0
+I22320	I22329	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Checua (Cundinamarca, Nemocón)	Checua (Cundinamarca, Nemocón)	0.0
+I22322	I22621	focal	focal	3.0d	Sirak et al. Cell 2026 Table S1 3.0d	Checua (Cundinamarca, Nemocón)	Checua (Cundinamarca, Nemocón)	0.0
+I22457	I22460	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Candelaria La Nueva (Cundinamarca, Soacha)	Candelaria La Nueva (Cundinamarca, Soacha)	0.0
+I22465	I22701	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Candelaria La Nueva (Cundinamarca, Soacha)	Tibanica (Cundinamarca, Bogotá)	5.35
+I22483	I22484	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	La Muela (Boyacá, Tunja)	La Muela (Boyacá, Tunja)	0.0
+I22483	I22632	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	La Muela (Boyacá, Tunja)	La Muela (Boyacá, Tunja)	0.0
+I22491	I22492	focal	focal	1.0d mother-daughter	Sirak et al. Cell 2026 Table S1 1.0d mother-daughter	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22491	I22804	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22492	I22496	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22492	I22804	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22493	I22494	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22493	I22495	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22493	I22496	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22493	I22497	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22493	I22802	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22493	I22804	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22493	I22805	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22494	I22497	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22494	I22802	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22494	I22804	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22495	I22496	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22495	I22497	focal	focal	1.0d father-son or brothers	Sirak et al. Cell 2026 Table S1 1.0d father-son or brothers	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22495	I22804	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22495	I22805	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22496	I22497	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22496	I22804	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22496	I22805	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22497	I22801	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22497	I22802	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22497	I22804	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22497	I22805	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I2250	I2264	focal	focal	2.5d	AADR v66.p1 2.5d	Chinchawas (Ancash Region, Huaraz Province, Yupash)	Chinchawas (Ancash Region, Huaraz Province, Yupash)	0.0
+I22637	I22715	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22638	I22710	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22638	I22715	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22695	I23729	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22695	I23730	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22698	I22699	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Tibanica (Cundinamarca, Bogotá)	Tibanica (Cundinamarca, Bogotá)	0.0
+I22701	I22812	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Tibanica (Cundinamarca, Bogotá)	Portalegre (Cundinamarca, Bogotá)	2.06
+I22701	I23739	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Tibanica (Cundinamarca, Bogotá)	Tibanica (Cundinamarca, Bogotá)	0.0
+I22701	I24397	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Tibanica (Cundinamarca, Bogotá)	Tibanica (Cundinamarca, Bogotá)	0.0
+I22701	I24400	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Tibanica (Cundinamarca, Bogotá)	Tibanica (Cundinamarca, Bogotá)	0.0
+I22704	I24390	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22709	I24390	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22710	I22714	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22710	I22715	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22710	I23720	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22710	I23729	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22710	I23730	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22710	I23733	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22710	I23735	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22710	I23970	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22710	I24390	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22710	I25423	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22712	I23733	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22714	I23720	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22714	I23729	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22714	I23730	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22714	I25423	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22715	I25423	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I22804	I22805	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Marín (Boyacá, Valle de Samacá)	Marín (Boyacá, Valle de Samacá)	0.0
+I22810	I22812	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Portalegre (Cundinamarca, Bogotá)	Portalegre (Cundinamarca, Bogotá)	0.0
+I22811	I22814	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Portalegre (Cundinamarca, Bogotá)	Portalegre (Cundinamarca, Bogotá)	0.0
+I22813	I22816	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Portalegre (Cundinamarca, Bogotá)	Portalegre (Cundinamarca, Bogotá)	0.0
+I22813	I22818	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Portalegre (Cundinamarca, Bogotá)	Portalegre (Cundinamarca, Bogotá)	0.0
+I22816	I22818	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Portalegre (Cundinamarca, Bogotá)	Portalegre (Cundinamarca, Bogotá)	0.0
+I22820	I22821	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Zanja Eléctrica (Boyacá, Tunja)	Zanja Eléctrica (Boyacá, Tunja)	0.0
+I23708	I23710	focal	focal	2.5d	AADR v66.p1 2.5d	La Playa (Sonora, Cerro Trincheras)	La Playa (Sonora, Cerro Trincheras)	0.0
+I23709	I23712	focal	focal	2.5d	AADR v66.p1 2.5d	La Playa (Sonora, Cerro Trincheras)	La Playa (Sonora, Cerro Trincheras)	0.0
+I23720	I23729	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I23720	I23730	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I23720	I23733	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I23720	I24390	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I23720	I25418	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I23720	I25423	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I23722	I23723	focal	focal	2.0d	Sirak et al. Cell 2026 Table S1 2.0d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I23722	I23726	focal	focal	1.0d siblings	Sirak et al. Cell 2026 Table S1 1.0d siblings	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I23722	I24389	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I23723	I23726	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I23726	I24389	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I23727	I23737	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I23729	I23730	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I23730	I23733	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I23730	I25418	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I23733	I25423	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I23735	I25423	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I24390	I25423	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Nueva Esperanza (Cundinamarca, Bogotá)	Nueva Esperanza (Cundinamarca, Bogotá)	0.0
+I24397	I24400	focal	focal	2.5d	Sirak et al. Cell 2026 Table S1 2.5d	Tibanica (Cundinamarca, Bogotá)	Tibanica (Cundinamarca, Bogotá)	0.0
+I2710	I2711	focal	focal	2.5d	AADR v66.p1 2.5d	CA-SRI-3 (California, Santa Rosa Island, Tecolote Point)	CA-SRI-3 (California, Santa Rosa Island, Tecolote Point)	0.0
+I2710	I2712	focal	focal	2.5d	AADR v66.p1 2.5d	CA-SRI-3 (California, Santa Rosa Island, Tecolote Point)	CA-SRI-3 (California, Santa Rosa Island, Tecolote Point)	0.0
+I2711	I2712	focal	focal	2.5d	AADR v66.p1 2.5d	CA-SRI-3 (California, Santa Rosa Island, Tecolote Point)	CA-SRI-3 (California, Santa Rosa Island, Tecolote Point)	0.0
+I2715	I2717	focal	focal	1.0d	AADR v66.p1 1.0d	Pueblo Bonito (New Mexico)	Pueblo Bonito (New Mexico)	0.0
+I30896	I30898	focal	focal	2.5d	AADR v66.p1 2.5d	La Lechuza (Santa Fe Province, San Javier)	La Lechuza (Santa Fe Province, San Javier)	0.0
+I35527	I35528	focal	focal	1.0d	AADR v66.p1 1.0d	Media Flor-Vilmer (Santiago del Estero Province, Robles/Banda Dpto.)	Media Flor-Vilmer (Santiago del Estero Province, Robles/Banda Dpto.)	0.0
+I5319	I5320	focal	focal	1.0d father-son(orderUnknown)	AADR v66.p1 1.0d father-son(orderUnknown)	Tochak McGrath (Alaska, western interior, Upper Kuskokwim River)	Tochak McGrath (Alaska, western interior, Upper Kuskokwim River)	0.0
+I5319	I5321	focal	focal	2.5d	AADR v66.p1 2.5d	Tochak McGrath (Alaska, western interior, Upper Kuskokwim River)	Tochak McGrath (Alaska, western interior, Upper Kuskokwim River)	0.0
+I5320	I5321	focal	focal	2.5d	AADR v66.p1 2.5d	Tochak McGrath (Alaska, western interior, Upper Kuskokwim River)	Tochak McGrath (Alaska, western interior, Upper Kuskokwim River)	0.0
+I5456	I5457	focal	focal	2.5d	AADR v66.p1 2.5d	Saki Tzul (Toledo District, Maya Mountains, Bladen Nature Reserve)	Saki Tzul (Toledo District, Maya Mountains, Bladen Nature Reserve)	0.0
+I6235	I6236	focal	focal	2.5d	AADR v66.p1 2.5d	Mayahak Cab Pek (Toledo District, Maya Mountains, Bladen Nature Reserve)	Saki Tzul (Toledo District, Maya Mountains, Bladen Nature Reserve)	4.79
+I7972	I7974	focal	focal	2.5d	AADR v66.p1 2.5d	Macao (Eastern, Altagracia, Higüey)	Macao (Eastern, Altagracia, Higüey)	0.0
+I7972	I7976	focal	focal	2.5d	AADR v66.p1 2.5d	Macao (Eastern, Altagracia, Higüey)	Macao (Eastern, Altagracia, Higüey)	0.0
+I7973	I7976	focal	focal	1.5d	AADR v66.p1 1.5d	Macao (Eastern, Altagracia, Higüey)	Macao (Eastern, Altagracia, Higüey)	0.0
+I8085	I8096	focal	focal	2.5d	AADR v66.p1 2.5d	Cemetery for Enslaved at Catoctin Furnace (Maryland)	Cemetery for Enslaved at Catoctin Furnace (Maryland)	0.0
+I8085	I8097	focal	focal	1.0d siblings	AADR v66.p1 1.0d siblings	Cemetery for Enslaved at Catoctin Furnace (Maryland)	Cemetery for Enslaved at Catoctin Furnace (Maryland)	0.0
+I8092	I8093	focal	focal	1.0d siblings	AADR v66.p1 1.0d siblings	Cemetery for Enslaved at Catoctin Furnace (Maryland)	Cemetery for Enslaved at Catoctin Furnace (Maryland)	0.0
+I8096	I8097	focal	focal	1.0d son-mother	AADR v66.p1 1.0d son-mother	Cemetery for Enslaved at Catoctin Furnace (Maryland)	Cemetery for Enslaved at Catoctin Furnace (Maryland)	0.0
+JBT009	JBT018	focal	focal	2.0d	AADR v66.p1 2.0d	Jabuticabeira II (South Santa Catarina, Jaguaruna Municipality)	Jabuticabeira II (South Santa Catarina, Jaguaruna Municipality)	0.0
+JBT009	JBT026	focal	focal	2.0d	AADR v66.p1 2.0d	Jabuticabeira II (South Santa Catarina, Jaguaruna Municipality)	Jabuticabeira II (South Santa Catarina, Jaguaruna Municipality)	0.0
+JBT010	JBT023	focal	focal	2.0d	AADR v66.p1 2.0d	Jabuticabeira II (South Santa Catarina, Jaguaruna Municipality)	Jabuticabeira II (South Santa Catarina, Jaguaruna Municipality)	0.0
+JBT011	JBT022	focal	focal	1.0d	AADR v66.p1 1.0d	Jabuticabeira II (South Santa Catarina, Jaguaruna Municipality)	Jabuticabeira II (South Santa Catarina, Jaguaruna Municipality)	0.0
+JBT012	JBT018	focal	focal	2.0d	AADR v66.p1 2.0d	Jabuticabeira II (South Santa Catarina, Jaguaruna Municipality)	Jabuticabeira II (South Santa Catarina, Jaguaruna Municipality)	0.0
+Lapa01	Lapa25	focal	focal	1.0d	AADR v66.p1 1.0d	Lapa do Santo (Central Minas Gerais, Matozinhos)	Lapa do Santo (Central Minas Gerais, Matozinhos)	0.0
+PREC002	PREC005	focal	focal	2.5d	AADR v66.p1 2.5d	Checua (Cundinamarca, Nemocón)	Checua (Cundinamarca, Nemocón)	0.0
+PREC005	PREC007	focal	focal	2.5d	AADR v66.p1 2.5d	Checua (Cundinamarca, Nemocón)	Checua (Cundinamarca, Nemocón)	0.0
+SN-17	SN-58	focal	focal	1.0d	AADR v66.p1 1.0d	San Nicolas Island (California)	San Nicolas Island (California)	0.0
+SN-50	SN-51	focal	focal	1.0d	AADR v66.p1 1.0d	San Nicolas Island (California)	San Nicolas Island (California)	0.0
+VK1	VK11	focal	focal	1.0d	AADR v66.p1 1.0d	64 (Eastern Settlement)	64 (Eastern Settlement)	0.0
+VK1	VK9	focal	focal	1.0d	AADR v66.p1 1.0d	64 (Eastern Settlement)	64 (Eastern Settlement)	0.0
+VK11	VK9	focal	focal	1.0d	AADR v66.p1 1.0d	64 (Eastern Settlement)	64 (Eastern Settlement)	0.0
+VK183	VK187	focal	focal	3.0d	AADR v66.p1 3.0d	029a (Eastern Settlement)	64 (Eastern Settlement)	25.33
+YCH009	YCH017	focal	focal	0.5d	AADR v66.p1 0.5d	Chichén Itzá (Yucatán)	Chichén Itzá (Yucatán)	0.0

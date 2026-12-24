@@ -1,0 +1,130 @@
+a	b	group_a	group_b	relation	source	site_a	site_b	km
+BOU014	BOU016	focal	focal	Parent-Child	Feldman et al. Cell 2026 Table S1Q Parent-Child	Bourewa	Bourewa	0.0
+I15156	I8072	focal	focal	1.0d	AADR v66.p1 1.0d	Blihun site (Eastern Taiwan, Hanben)	Blihun site (Eastern Taiwan, Hanben)	0.0
+I24230	I24249	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24236	I24247	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24236	I24583	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24236	I24614	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24237	I24238	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24237	I24243	pacific_anchor	pacific_anchor	1.0d	AADR v66.p1 1.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24237	I24260	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24237	I24520	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24237	I24610	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24238	I24243	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24238	I24257	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24238	I24520	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24238	I24532	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24238	I24610	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24240	I24252	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24240	I24526	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24240	I24530	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24243	I24260	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24243	I24520	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24243	I24610	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24246	I24258	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24246	I24264	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24246	I24518	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24247	I24525	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24247	I24527	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24247	I24574	pacific_anchor	pacific_anchor	1.0d sisters	AADR v66.p1 1.0d sisters	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24247	I24577	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24247	I24583	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24247	I24585	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24247	I24612	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24252	I24526	pacific_anchor	pacific_anchor	1.0d mother-daughter	AADR v66.p1 1.0d mother-daughter	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24253	I24526	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24255	I24525	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24255	I24568	pacific_anchor	pacific_anchor	1.0d	AADR v66.p1 1.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24255	I24577	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24255	I24613	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24256	I24265	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24257	I24525	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24257	I24532	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24257	I24610	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24260	I24520	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24261	I24529	pacific_anchor	pacific_anchor	1.0d brothers	AADR v66.p1 1.0d brothers	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24262	I24525	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24262	I24527	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24262	I24528	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24262	I24614	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24264	I24518	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24297	I24348	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24297	I24499	pacific_anchor	pacific_anchor	1.0d mother-son	AADR v66.p1 1.0d mother-son	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24297	I24503	pacific_anchor	pacific_anchor	1.0d mother-son	AADR v66.p1 1.0d mother-son	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24339	I24346	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24339	I24502	pacific_anchor	pacific_anchor	1.0d siblings	AADR v66.p1 1.0d siblings	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24346	I24502	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24348	I24503	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24348	I24511	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24499	I24503	pacific_anchor	pacific_anchor	1.0d brothers	AADR v66.p1 1.0d brothers	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24500	I24504	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24500	I24507	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24504	I24507	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24504	I24508	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24507	I24508	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24507	I24607	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24512	I24608	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24515	I24608	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24517	I24576	pacific_anchor	pacific_anchor	1.0d son-mother	AADR v66.p1 1.0d son-mother	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24517	I24596	pacific_anchor	pacific_anchor	1.0d father-son	AADR v66.p1 1.0d father-son	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24517	I24614	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24518	I24519	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24518	I24531	pacific_anchor	pacific_anchor	1.0d mother-daughter	AADR v66.p1 1.0d mother-daughter	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24518	I24573	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24518	I24579	pacific_anchor	pacific_anchor	1.0d	AADR v66.p1 1.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24518	I24581	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24518	I24617	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24519	I24531	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24519	I24573	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24519	I24579	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24519	I24617	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24520	I24532	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24525	I24527	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24525	I24574	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24525	I24577	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24525	I24585	pacific_anchor	pacific_anchor	1.0d sisters	AADR v66.p1 1.0d sisters	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24525	I24594	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24527	I24585	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24531	I24573	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24531	I24579	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24531	I24581	pacific_anchor	pacific_anchor	1.0d daughter-mother	AADR v66.p1 1.0d daughter-mother	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24531	I24617	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24532	I24582	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24532	I24610	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24567	I24574	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24567	I24583	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24569	I24593	pacific_anchor	pacific_anchor	1.0d mother-son	AADR v66.p1 1.0d mother-son	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I24573	I24579	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24573	I24617	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24574	I24577	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24574	I24583	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24574	I24585	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24574	I24612	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24576	I24596	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24577	I24585	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24577	I24594	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24579	I24581	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24579	I24617	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24580	I24595	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24582	I24587	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24583	I24612	pacific_anchor	pacific_anchor	2.0d	AADR v66.p1 2.0d	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0
+I24605	I24606	pacific_anchor	pacific_anchor	1.0d brothers	AADR v66.p1 1.0d brothers	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	Best Sunshine Casino (Northern Mariana Islands, Saipan, Garapan)	0.0
+I25188	I25191	pacific_anchor	pacific_anchor	1.0d	AADR v66.p1 1.0d	Haputo (Finegayan Station)	Haputo (Finegayan Station)	0.0
+I25190	I25191	pacific_anchor	pacific_anchor	2.5d	AADR v66.p1 2.5d	Haputo (Finegayan Station)	Haputo (Finegayan Station)	0.0
+I30480	I30481	focal	focal	1.0d brothers	AADR v66.p1 1.0d brothers	Man Nadol - Peinioar (Caroline Islands, Pohnpei, Temwen Island)	Man Nadol - Peinioar (Caroline Islands, Pohnpei, Temwen Island)	0.0
+I30480	I30482	focal	focal	2.0d	AADR v66.p1 2.0d	Man Nadol - Peinioar (Caroline Islands, Pohnpei, Temwen Island)	Man Nadol - Peinioar (Caroline Islands, Pohnpei, Temwen Island)	0.0
+I30481	I30482	focal	focal	2.5d	AADR v66.p1 2.5d	Man Nadol - Peinioar (Caroline Islands, Pohnpei, Temwen Island)	Man Nadol - Peinioar (Caroline Islands, Pohnpei, Temwen Island)	0.0
+I3611	I3612	focal	focal	2.5d	AADR v66.p1 2.5d	Blihun site (Eastern Taiwan, Hanben)	Blihun site (Eastern Taiwan, Hanben)	0.0
+I3734	I3735	focal	focal	2.5d	AADR v66.p1 2.5d	Blihun site (Eastern Taiwan, Hanben)	Blihun site (Eastern Taiwan, Hanben)	0.0
+I3734	I8078	focal	focal	2.5d	AADR v66.p1 2.5d	Blihun site (Eastern Taiwan, Hanben)	Blihun site (Eastern Taiwan, Hanben)	0.0
+I3735	I8078	focal	focal	1.0d	AADR v66.p1 1.0d	Blihun site (Eastern Taiwan, Hanben)	Blihun site (Eastern Taiwan, Hanben)	0.0
+SIG001	SIG003	focal	focal	Parent-Child	Feldman et al. Cell 2026 Table S1Q Parent-Child	Sigatoka	Sigatoka	0.0
+SIG001	SIG050_053	focal	focal	Parent-Child	Feldman et al. Cell 2026 Table S1Q Parent-Child	Sigatoka	Sigatoka	0.0
+SIG002	SIG024	focal	focal	Parent-Child	Feldman et al. Cell 2026 Table S1Q Parent-Child	Sigatoka	Sigatoka	0.0
+SIG003	SIG022	focal	focal	Parent-Child	Feldman et al. Cell 2026 Table S1Q Parent-Child	Sigatoka	Sigatoka	0.0
+SIG003	SIG050_053	focal	focal	Parent-Child	Feldman et al. Cell 2026 Table S1Q Parent-Child	Sigatoka	Sigatoka	0.0
+SIG007	SIG008	focal	focal	Parent-Child	Feldman et al. Cell 2026 Table S1Q Parent-Child	Sigatoka	Sigatoka	0.0
+SIG009	SIG013	focal	focal	Parent-Child	Feldman et al. Cell 2026 Table S1Q Parent-Child	Sigatoka	Sigatoka	0.0
+SIG013	SIG024	focal	focal	Parent-Child	Feldman et al. Cell 2026 Table S1Q Parent-Child	Sigatoka	Sigatoka	0.0
+SIG015	SIG017	focal	focal	Siblings	Feldman et al. Cell 2026 Table S1Q Siblings	Sigatoka	Sigatoka	0.0
+SIG017	SIG051	focal	focal	Parent-Child	Feldman et al. Cell 2026 Table S1Q Parent-Child	Sigatoka	Sigatoka	0.0

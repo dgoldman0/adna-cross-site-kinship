@@ -1,0 +1,6 @@
+input_id	public_source_accession	size_bytes	sha256
+v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+v66.p1_2M_compatibility.aadr.patch.PUB.snp	AADR v66.p1 doi:10.7910/DVN/FFIDCW	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+colombia.zip	Poseidon 2026_Sirak_Colombia 1.0.0 PRJEB110479	90399735	36cced09edc37a0a2d4342fcdecc0b389db5d31066ce19e5206079a366078e98
+all.npz	Study 5 cached unique continental Americas 2-bit bundle (05_americas/continent)	380362595	e755fedd68cb442a7b22a53de406c9a02b676d617dab55b9bced25b7e975d936
+evidence.tsv	Study 5 continental Americas adaptive + 20-seed stability table	395538	e86e521cb425f2bd8dd47a00209ca0a7f5c7a1eb1ae8aab140093159e45187f2
