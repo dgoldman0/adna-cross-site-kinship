@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import csv
+import hashlib
+import json
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -108,7 +110,22 @@ def main() -> None:
     req(len(w7) >= 30 and any(int(r["in_ancibd_tract"]) == 1 and int(r["gp99_oh_n"]) == 0 for r in w7),
         "chr7 sliding-window table check failed")
 
-    print("Study 43 Phase 1 + Phase 2 (43_late_antique_frontier_mtdna) offline verification PASSED.")
+    # Supplemental-lineage network handoff & extended reference tree
+    supp = rd("supplemental_lineages.tsv")
+    req(len(supp) == 119, f"Expected 119 supplemental lineage rows, got {len(supp)}")
+    mt_sha = hashlib.sha256((OUT / "phase1_mt_calls.tsv").read_bytes()).hexdigest()
+    req(all(r["system"] == "mt" and r["method"] == "markers" and r["source_sha256"] == mt_sha for r in supp),
+        "Supplemental lineage provenance mismatch")
+    req(sum(r["support"] == "supported" and not json.loads(r["flags"]) for r in supp) == 105,
+        "Expected 105 HIGH supported supplemental mt calls")
+    req(sum(r["support"] == "reported" and not json.loads(r["flags"]) for r in supp) == 12,
+        "Expected 12 MODERATE reported supplemental mt calls")
+    req(sum(r["support"] == "uncertain" and json.loads(r["flags"]) == ["LOW_QC"] for r in supp) == 2,
+        "Expected 2 LOW_QC uncertain flagged supplemental mt calls")
+    trees = rd("trees.tsv")
+    req(len(trees) == 4522, f"Expected 4522 extended reference tree nodes, got {len(trees)}")
+
+    print("Study 43 Phase 1 + Phase 2 + supplemental handoff (43_late_antique_frontier_mtdna) offline verification PASSED.")
 
 
 if __name__ == "__main__":
