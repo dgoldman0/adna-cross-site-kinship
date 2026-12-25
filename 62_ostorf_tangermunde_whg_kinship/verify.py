@@ -98,13 +98,29 @@ def main() -> int:
             assert float(r["ancibd_sum16_cm"]) == 0.0, f"Unexpected >=16 cM high-cov control: {pk}"
             assert float(r["ancibd_sum8_cm"]) <= 40.0, f"Unexpected >=8 cM high-cov control: {pk}"
 
-    # 5. Phased haplotype WHG enrichment & zero GP99 OH on OST003 x TGM009
+    # 5. Phased haplotype WHG enrichment & GP99 OH checks across high-cov focal pairs
     pt = read_tsv(MOD_B / "stage3_phased_tract_ancestry.tsv")
     o3_t9 = [r for r in pt if r["pair"] == "OST003 x TGM009"]
     assert len(o3_t9) == 10
     assert sum(r["shared_hap_ancestry"] == "WHG" for r in o3_t9) == 9
     assert sum(r["shared_hap_ancestry"] == "EEF" for r in o3_t9) == 0
     assert sum(int(r["gp99_oh"]) for r in o3_t9) == 0
+    assert sum(int(r["gp99_both_hom"]) for r in o3_t9) == 30531
+
+    o2_o3 = [r for r in pt if r["pair"] == "OST002 x OST003"]
+    assert len(o2_o3) == 25
+    assert sum(r["shared_hap_ancestry"] == "WHG" for r in o2_o3) == 16
+    assert sum(r["shared_hap_ancestry"] == "EEF" for r in o2_o3) == 0
+
+    o2_t9 = [r for r in pt if r["pair"] == "OST002 x TGM009"]
+    assert len(o2_t9) == 9
+    assert sum(r["shared_hap_ancestry"] == "WHG" for r in o2_t9) == 5
+    assert sum(r["shared_hap_ancestry"] == "EEF" for r in o2_t9) == 0
+
+    # 5b. TGM008 raw-BAM unrelated check
+    tg8 = {r["pair"]: r for r in read_tsv(MOD_B / "stage3_tgm008_raw_audit.tsv")}
+    assert float(tg8["TGM008 x TGM009"]["oh_pct_tv"]) >= 20.0
+    assert float(tg8["TGM008 x OST003"]["oh_pct_tv"]) >= 20.0
 
     # 6. Raw-BAM IBS0 & R_tv validation inside vs outside
     rb = {(r["pair"], r["region"]): r for r in read_tsv(MOD_B / "stage3_raw_bam_verification.tsv")}
@@ -141,9 +157,10 @@ def main() -> int:
 
     print(
         "Study 62 verify.py PASSED: 7 public BAMs audited (5 high-cov GP99 83.1-95.0%, "
-        "TV conc 99.94-99.98%, OST002 ENA swap verified), OST003xTGM009 142.9 cM (9/10 WHG, 0 OH), "
-        "OST002xTGM009 116.2 cM, OST002xOST003 497.3 cM (4th deg), 0.0 cM >=16 cM in 7/7 high-cov WHG controls, "
-        "TGM009 mt=J1c* (ancestral 13934/12358/12895), OST001 mt=H1."
+        "TV conc 99.94-99.98%, OST002 ENA swap guard 99.2% vs 85.3%), OST003xTGM009 142.9 cM (9/10 WHG, 0/30531 OH), "
+        "OST002xTGM009 116.2 cM (5/9 WHG), OST002xOST003 497.3 cM (4th deg, 16/25 WHG), "
+        "0.0 cM >=16 cM in 7/7 high-cov WHG controls, TGM009 mt=J1c* (ancestral 13934/12358/12895), "
+        "OST001 mt=H1, TGM008 unrelated."
     )
     return 0
 
