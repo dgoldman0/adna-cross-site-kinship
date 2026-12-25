@@ -1,0 +1,209 @@
+genetic_id	master_id	country	site	mean_ce	snps_1240k	assessment	publication	reason	detail
+I20516.AG	I20516	Czechia	Praha-Zličín	-1050	6016	Pass	PattersonReichNature2021	below_min_snps_20000	snps_1240k=6016
+I4947.AG	I4947	Czechia	Praha-Jinonice-Butovická	-2350	6831	Pass	OlaldeReichNature2018	below_min_snps_20000	snps_1240k=6831
+AITI_3.AG.SG	AITI_3	Germany	Kleinaitingen-Gewerbegebiet-Nord	-1978	13265	Pass	MittnikKrauseScience2019	below_min_snps_20000	snps_1240k=13265
+AITI_35.AG.SG	AITI_35	Germany	Kleinaitingen-Gewerbegebiet-Nord	-1935	12252	Pass	MittnikKrauseScience2019	below_min_snps_20000	snps_1240k=12252
+AITI_53.AG.SG	AITI_53	Germany	Kleinaitingen-Gewerbegebiet-Nord	-1813	10474	Pass	MittnikKrauseScience2019	below_min_snps_20000	snps_1240k=10474
+AITI_62A.AG.SG	AITI_62A	Germany	Kleinaitingen-Gewerbegebiet-Nord	-1782	17893	Pass	MittnikKrauseScience2019	below_min_snps_20000	snps_1240k=17893
+AITI_65child.AG.SG	AITI_65child	Germany	Kleinaitingen-Gewerbegebiet-Nord	-1597	9176	Pass	MittnikKrauseScience2019	below_min_snps_20000	snps_1240k=9176
+ALT_2.AG	ALT_2	Germany	Althausen	-2475	10755	Pass	MittnikKrauseScience2019	below_min_snps_20000	snps_1240k=10755
+HUGO_167.AG	HUGO_167	Germany	Augsburg-Hugo-Eckener-Straße	-2139	19199	Pass	MittnikKrauseScience2019	below_min_snps_20000	snps_1240k=19199
+I3607.AG	I3607	Germany	Kunzing-Bruck	-2250	10344	Pass	OlaldeReichNature2018	below_min_snps_20000	snps_1240k=10344
+I5522.AG	I5522	Germany	Augsburg-Hugo-Eckener-Straße	-2300	10300	Pass	OlaldeReichNature2018	below_min_snps_20000	snps_1240k=10300
+I5526.AG	I5526	Germany	DGF-Lan	-2300	10708	Pass	OlaldeReichNature2018	below_min_snps_20000	snps_1240k=10708
+I6481.AG	I6481	Germany	Weichering	-2300	6479	Pass	OlaldeReichNature2018	below_min_snps_20000	snps_1240k=6479
+I6482.AG	I6482	Germany	Weichering	-2300	17830	Pass	OlaldeReichNature2018	below_min_snps_20000	snps_1240k=17830
+OBKR_82.AG	OBKR_82	Germany	Königsbrunn-Obere-Kreuzstraße	-1958	16236	Pass	MittnikKrauseScience2019	below_min_snps_20000	snps_1240k=16236
+OBKR_93_alt.AG	OBKR_93	Germany	Königsbrunn-Obere-Kreuzstraße	-1983	18286	PROVISIONAL_PASS	MittnikKrauseScience2019	below_min_snps_20000	snps_1240k=18286
+OTTM_100.AG.SG	OTTM_100	Germany	Oberottmarshausen-Kiesgrube-Lauter	-1485	10010	Pass	MittnikKrauseScience2019	below_min_snps_20000	snps_1240k=10010
+OTTM_110.AG.SG	OTTM_110	Germany	Oberottmarshausen-Kiesgrube-Lauter	-1471	7913	Pass	MittnikKrauseScience2019	below_min_snps_20000	snps_1240k=7913
+OTTM_141A.AG.SG	OTTM_141A	Germany	Oberottmarshausen-Kiesgrube-Lauter	-1565	5437	Pass	MittnikKrauseScience2019	below_min_snps_20000	snps_1240k=5437
+OTTM_79.AG.SG	OTTM_79	Germany	Oberottmarshausen-Kiesgrube-Lauter	-1485	13484	Pass	MittnikKrauseScience2019	below_min_snps_20000	snps_1240k=13484
+OTTM_92.AG.SG	OTTM_92	Germany	Oberottmarshausen-Kiesgrube-Lauter	-1392	16785	Pass	MittnikKrauseScience2019	below_min_snps_20000	snps_1240k=16785
+OTTM_94.AG.SG	OTTM_94	Germany	Oberottmarshausen-Kiesgrube-Lauter	-1383	10261	Pass	MittnikKrauseScience2019	below_min_snps_20000	snps_1240k=10261
+POST_12_alt.AG	POST_12	Germany	Haunstetten-Postillionstraße	-2086	6587	PROVISIONAL_PASS	MittnikKrauseScience2019	below_min_snps_20000	snps_1240k=6587
+UNTA58_147_alt.AG	UNTA58_147	Germany	Haunstetten-Unterer-Talweg-58-62	-1972	12536	PROVISIONAL_PASS	MittnikKrauseScience2019	below_min_snps_20000	snps_1240k=12536
+WEZ48.SG	WEZ48	Germany	Tollense-battlefield	-1250	14391	Pass	BurgerWegmannCurrBiol2020	below_min_snps_20000	snps_1240k=14391
+BK2.SG	BK2	Hungary	Balatonkeresztúr-Réti-dűlő	-1970	14312	PROVISIONAL_PASS	GerberSzécsényi-NagyMolBiolEvol2023	below_min_snps_20000	snps_1240k=14312
+GEN94.SG	GEN94	Hungary	Balatonkeresztúr-Réti-dűlő	-1674	3693	PROVISIONAL_PASS	GerberSzécsényi-NagyMolBiolEvol2023	below_min_snps_20000	snps_1240k=3693
+I25523.AG	I25523	Hungary	Kútvölgyi-dűlő-Zamárdi-56-89	-1000	15450	Pass	PattersonReichNature2021	below_min_snps_20000	snps_1240k=15450
+I2407.AG	I2407	Poland	Kierzkowo	-3005	16115	Pass	PattersonReichNature2021	below_min_snps_20000	snps_1240k=16115
+RISE1.SG	RISE1	Poland	Oblaczkowo	-2725	16250	Pass	AllentoftWillerslevNature2015	below_min_snps_20000	snps_1240k=16250
+pcw062.SG	pcw062	Poland	Święte	-2350	16392	Pass	LinderholmKrzewińskaSciRep2020	below_min_snps_20000	snps_1240k=16392
+I7889.AG	I7889	Slovakia	Michalovce	-2800	6416	Pass	LazaridisReichNature2025	below_min_snps_20000	snps_1240k=6416
+MX298.AG	MX298	Switzerland	Wartau	-2511	19241	Pass	FurtwänglerHerbigBioTechniques2020	below_min_snps_20000	snps_1240k=19241
+MX283_d.AG	MX283	Germany	Singen	-1996	66516	Pass	FurtwänglerHerbigBioTechniques2020	damage_restricted_d	excluded_damage_restricted_suffix
+MX286_d.AG	MX286	Germany	Singen	-1963	55011	Pass	FurtwänglerHerbigBioTechniques2020	damage_restricted_d	excluded_damage_restricted_suffix
+I18101_d.AG	I18101	Hungary	Kunhegyes-Nagyállás-halom	-2775	12353	Pass	LazaridisReichNature2025	damage_restricted_d	excluded_damage_restricted_suffix
+poz529_d.SG	poz529	Poland	Świniary Stare-1	-1949	76345	PROVISIONAL_PASS	ChyleńskiMalmströmNatComm2023	damage_restricted_d	excluded_damage_restricted_suffix
+AITI_62B.AG.SG	AITI_62B	Germany	Kleinaitingen-Gewerbegebiet-Nord	-1802	34102	Pass	MittnikKrauseScience2019	duplicate_within_cohort	cluster=DUP01;representative=OTTM_156.AG.SG;cross_site_nuclear_dup_304yr_mt_discordant
+I17612.AG	I17612	Czechia	Hostivice-Palouky	-1100	3082	Questionable	PattersonReichNature2021	non_pass_assessment	assessment=Questionable
+I17670.AG	I17670	Czechia	Konobrže	-1375	2724	Questionable	PattersonReichNature2021	non_pass_assessment	assessment=Questionable
+I17671.AG	I17671	Czechia	Konobrže	-1050	3944	Questionable	PattersonReichNature2021	non_pass_assessment	assessment=Questionable
+I7250.AG	I7250	Czechia	Brandýsek	-2250	164410	Questionable	OlaldeReichNature2018	non_pass_assessment	assessment=Questionable
+MIG012.AG	MIG012	Czechia	Mikulovice	-1850	322040	CRITICAL	PapacHaakSciAdv2021	non_pass_assessment	assessment=CRITICAL
+PNL001.AG	PNL001	Czechia	Plotiště-nad-Labem	-2893	630657	Questionable	PapacHaakSciAdv2021	non_pass_assessment	assessment=Questionable
+ROU005.AG	ROU005	Czechia	Roudnice-nad-Labem	-2050	445878	Questionable	PapacHaakSciAdv2021	non_pass_assessment	assessment=Questionable
+AITI_32.AG.SG	AITI_32	Germany	Kleinaitingen-Gewerbegebiet-Nord	-1778	41263	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+AITI_33.AG.SG	AITI_33	Germany	Kleinaitingen-Gewerbegebiet-Nord	-1646	66045	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+AITI_37.AG.SG	AITI_37	Germany	Kleinaitingen-Gewerbegebiet-Nord	-1900	62714	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+AITI_5.AG.SG	AITI_5	Germany	Kleinaitingen-Gewerbegebiet-Nord	-1814	154347	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+AITI_55.AG.SG	AITI_55	Germany	Kleinaitingen-Gewerbegebiet-Nord	-1822	48556	CRITICAL	MittnikKrauseScience2019	non_pass_assessment	assessment=CRITICAL
+AITI_77A.AG.SG	AITI_77A	Germany	Kleinaitingen-Gewerbegebiet-Nord	-1878	257612	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+AITI_87.AG.SG	AITI_87	Germany	Kleinaitingen-Gewerbegebiet-Nord	-1742	222237	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+ALT_3.AG	ALT_3	Germany	Althausen	-2475	107143	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+ALT_4.AG	ALT_4	Germany	Althausen	-2503	204731	CRITICAL	MittnikKrauseScience2019	non_pass_assessment	assessment=CRITICAL
+AMP_1_alt.AG.SG	AMP_1	Germany	Königsbrunn-Ampack	-2406	772533	CRITICAL	MittnikKrauseScience2019	non_pass_assessment	assessment=CRITICAL
+HUGO_169Sk1_alt.AG.SG	HUGO_169Sk1	Germany	Augsburg-Hugo-Eckener-Straße	-2435	563792	CRITICAL	MittnikKrauseScience2019	non_pass_assessment	assessment=CRITICAL
+HUGO_180Sk1_alt.AG	HUGO_180Sk1	Germany	Augsburg-Hugo-Eckener-Straße	-2339	682018	CRITICAL	MittnikKrauseScience2019	non_pass_assessment	assessment=CRITICAL
+HUGO_180Sk2_alt.AG.SG	HUGO_180Sk2	Germany	Augsburg-Hugo-Eckener-Straße	-2357	277533	CRITICAL	MittnikKrauseScience2019	non_pass_assessment	assessment=CRITICAL
+I0116.SG	I0116	Germany	Esperstedt	-2028	451806	Questionable	AkbariReichNature2026	non_pass_assessment	assessment=Questionable
+I0805.AG	I0805	Germany	Quedlinburg-7	-2302	230191	Questionable	MathiesonReichNature2015	non_pass_assessment	assessment=Questionable
+I3587.AG	I3587	Germany	Stkr -Straubing	-2225	8280	CRITICAL	OlaldeReichNature2018	non_pass_assessment	assessment=CRITICAL
+I3592.AG	I3592	Germany	Stkr -Straubing	-2310	18186	CRITICAL	OlaldeReichNature2018	non_pass_assessment	assessment=CRITICAL
+I5019.AG	I5019	Germany	Kunzing-Bruck	-2250	9765	Questionable	OlaldeReichNature2018	non_pass_assessment	assessment=Questionable
+I5530.AG	I5530	Germany	Weichering	-2300	3423	Questionable	OlaldeReichNature2018	non_pass_assessment	assessment=Questionable
+I5656.AG	I5656	Germany	Irlbach-LKR	-2250	3737	Questionable	OlaldeReichNature2018	non_pass_assessment	assessment=Questionable
+I5657.AG	I5657	Germany	Irlbach-LKR	-2250	119877	Questionable	SjögrenHeydPLosOne2020	non_pass_assessment	assessment=Questionable
+MX252.AG	MX252	Germany	Singen	-1858	422337	Questionable	FurtwänglerHerbigBioTechniques2020	non_pass_assessment	assessment=Questionable
+MX257.AG	MX257	Germany	Singen	-1792	411043	Questionable	FurtwänglerHerbigBioTechniques2020	non_pass_assessment	assessment=Questionable
+MX283.AG	MX283	Germany	Singen	-1996	649078	Questionable	FurtwänglerHerbigBioTechniques2020	non_pass_assessment	assessment=Questionable
+MX286.AG	MX286	Germany	Singen	-1963	521819	Questionable	FurtwänglerHerbigBioTechniques2020	non_pass_assessment	assessment=Questionable
+OBKR_117_alt.AG.SG	OBKR_117	Germany	Königsbrunn-Obere-Kreuzstraße	-1933	563074	CRITICAL	MittnikKrauseScience2019	non_pass_assessment	assessment=CRITICAL
+OBKR_2.AG	OBKR_2	Germany	Königsbrunn-Obere-Kreuzstraße	-1956	363798	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OBKR_47.AG	OBKR_47	Germany	Königsbrunn-Obere-Kreuzstraße	-2062	52592	CRITICAL	MittnikKrauseScience2019	non_pass_assessment	assessment=CRITICAL
+OBKR_50.AG	OBKR_50	Germany	Königsbrunn-Obere-Kreuzstraße	-1985	690606	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OBKR_66.AG	OBKR_66	Germany	Königsbrunn-Obere-Kreuzstraße	-1968	352925	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OBKR_67_alt.AG.SG	OBKR_67	Germany	Königsbrunn-Obere-Kreuzstraße	-1956	340541	CRITICAL	MittnikKrauseScience2019	non_pass_assessment	assessment=CRITICAL
+OBKR_73.AG	OBKR_73	Germany	Königsbrunn-Obere-Kreuzstraße	-1961	103866	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OBKR_81.AG	OBKR_81	Germany	Königsbrunn-Obere-Kreuzstraße	-1960	62730	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OBKR_86_alt.AG.SG	OBKR_86	Germany	Königsbrunn-Obere-Kreuzstraße	-1976	466089	CRITICAL	MittnikKrauseScience2019	non_pass_assessment	assessment=CRITICAL
+OBKR_93.AG	OBKR_93	Germany	Königsbrunn-Obere-Kreuzstraße	-1983	222268	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OBKR_95.AG	OBKR_95	Germany	Königsbrunn-Obere-Kreuzstraße	-1967	28984	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OBKR_96.AG	OBKR_96	Germany	Königsbrunn-Obere-Kreuzstraße	-1913	104792	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OBKR_9A.AG	OBKR_9A	Germany	Königsbrunn-Obere-Kreuzstraße	-1952	588291	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OTTM_141.AG.SG	OTTM_141	Germany	Oberottmarshausen-Kiesgrube-Lauter	-1566	156870	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OTTM_142.AG.SG	OTTM_142	Germany	Oberottmarshausen-Kiesgrube-Lauter	-1577	287563	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OTTM_151ind1.AG.SG	OTTM_151ind1	Germany	Oberottmarshausen-Kiesgrube-Lauter	-1652	450013	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OTTM_151ind2.AG.SG	OTTM_151ind2	Germany	Oberottmarshausen-Kiesgrube-Lauter	-1557	615747	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OTTM_152.AG.SG	OTTM_152	Germany	Oberottmarshausen-Kiesgrube-Lauter	-1563	53268	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OTTM_165.AG.SG	OTTM_165	Germany	Oberottmarshausen-Kiesgrube-Lauter	-1622	151604	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OTTM_81.AG.SG	OTTM_81	Germany	Oberottmarshausen-Kiesgrube-Lauter	-1547	41201	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OTTM_84.AG.SG	OTTM_84	Germany	Oberottmarshausen-Kiesgrube-Lauter	-1553	200427	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OTTM_87.AG.SG	OTTM_87	Germany	Oberottmarshausen-Kiesgrube-Lauter	-1590	441377	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+OTTM_91.AG.SG	OTTM_91	Germany	Oberottmarshausen-Kiesgrube-Lauter	-1333	73914	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+POST_1.AG	POST_1	Germany	Haunstetten-Postillionstraße	-1936	47704	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+POST_12.AG	POST_12	Germany	Haunstetten-Postillionstraße	-2086	81656	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+POST_131.AG	POST_131	Germany	Haunstetten-Postillionstraße	-2000	46690	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+POST_140.AG.SG	POST_140	Germany	Haunstetten-Postillionstraße	-1994	340698	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+POST_32.AG	POST_32	Germany	Haunstetten-Postillionstraße	-1980	97726	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+POST_35.AG	POST_35	Germany	Haunstetten-Postillionstraße	-1982	835264	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+POST_44.AG	POST_44	Germany	Haunstetten-Postillionstraße	-2073	861950	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+POST_50.AG	POST_50	Germany	Haunstetten-Postillionstraße	-2095	776324	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+POST_6.AG	POST_6	Germany	Haunstetten-Postillionstraße	-1923	944495	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+POST_99.AG	POST_99	Germany	Haunstetten-Postillionstraße	-2012	1002547	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+UNTA58_147.AG	UNTA58_147	Germany	Haunstetten-Unterer-Talweg-58-62	-1972	175069	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+UNTA58_152.AG	UNTA58_152	Germany	Haunstetten-Unterer-Talweg-58-62	-1898	70763	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+UNTA58_67.AG	UNTA58_67	Germany	Haunstetten-Unterer-Talweg-58-62	-2292	66181	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+UNTA58_68Sk2.AG	UNTA58_68Sk2	Germany	Haunstetten-Unterer-Talweg-58-62	-2397	813303	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+UNTA85_1336.AG	UNTA85_1336	Germany	Haunstetten-Unterer-Talweg-85-1	-2384	123305	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+UNTA85_1412.AG	UNTA85_1412	Germany	Haunstetten-Unterer-Talweg-85	-1960	302625	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+WEHR_1193.AG	WEHR_1193	Germany	Wehringen-Hochfeld	-1873	69396	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+WEHR_1414.AG.SG	WEHR_1414	Germany	Wehringen-Hochfeld	-1958	176674	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+WEHR_1415adult.AG	WEHR_1415adult	Germany	Wehringen-Hochfeld	-1922	886529	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+WEHR_1415child.AG	WEHR_1415child	Germany	Wehringen-Hochfeld	-1952	530904	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+WEHR_1474_alt.AG.SG	WEHR_1474	Germany	Wehringen-Hochfeld	-1974	498463	CRITICAL	MittnikKrauseScience2019	non_pass_assessment	assessment=CRITICAL
+WEHR_1564.AG.SG	WEHR_1564	Germany	Wehringen-Hochfeld	-1949	308267	CRITICAL	MittnikKrauseScience2019	non_pass_assessment	assessment=CRITICAL
+WEHR_1586.AG	WEHR_1586	Germany	Wehringen-Hochfeld	-1885	964011	Questionable	MittnikKrauseScience2019	non_pass_assessment	assessment=Questionable
+I18101.AG	I18101	Hungary	Kunhegyes-Nagyállás-halom	-2775	160403	Questionable	LazaridisReichNature2025	non_pass_assessment	assessment=Questionable
+RISE374.SG	RISE374	Hungary	Szőreg-C	-1693	132993	Questionable	AllentoftWillerslevNature2015	non_pass_assessment	assessment=Questionable
+I6535.AG	I6535	Poland	Kornice	-2334	2980	Questionable	OlaldeReichNature2018	non_pass_assessment	assessment=Questionable
+I6580.AG	I6580	Poland	Jordanów-Śląski	-2225	662922	Questionable	OlaldeReichNature2018	non_pass_assessment	assessment=Questionable
+RISE431.SG	RISE431	Poland	Leki-Male	-2175	109494	Questionable	AllentoftWillerslevNature2015	non_pass_assessment	assessment=Questionable
+pcw430.SG	pcw430	Poland	Bosutów	-2350	127124	Questionable	LinderholmKrzewińskaSciRep2020	non_pass_assessment	assessment=Questionable
+poz1039.SG	poz1039	Poland	Mokrzec	-2163	280576	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz230.SG	poz230	Poland	Stryjów-30	-1873	407777	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz462.SG	poz462	Poland	Gąsawa-6	-1865	37670	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz498.SG	poz498	Poland	Karczyn	-1283	687947	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz502.SG	poz502	Poland	Łojewo-4	-1865	186759	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz506.SG	poz506	Poland	Bocheniec-2	-1257	45551	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz507.SG	poz507	Poland	Bocheniec-2	-1313	474825	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz514.SG	poz514	Poland	Świniary Stare-1	-1350	46446	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz529_alt2.SG	poz529	Poland	Świniary Stare-1	-1949	269659	PROVISIONAL_CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=PROVISIONAL_CRITICAL
+poz533.SG	poz533	Poland	Świniary Stare-1	-2163	31254	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz534.SG	poz534	Poland	Świniary Stare-1	-1200	33353	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz535.SG	poz535	Poland	Świniary Stare-1	-1200	30162	Questionable	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=Questionable
+poz537.SG	poz537	Poland	Świniary Stare-1	-1979	36650	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz543.SG	poz543	Poland	Koszyce-3	-1348	46235	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz555.SG	poz555	Poland	Brodzica-19	-1400	43557	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz556.SG	poz556	Poland	Zubowice-1A	-2205	116401	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz557.SG	poz557	Poland	Zubowice-1A	-2062	87064	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz583.SG	poz583	Poland	Dacharzów-1	-1399	108118	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz649.SG	poz649	Poland	Żerniki Górne-1	-1375	85496	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz651.SG	poz651	Poland	Żerniki Górne-1	-1470	133603	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz655.SG	poz655	Poland	Żerniki Górne-1	-1409	218522	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz658.SG	poz658	Poland	Żerniki Górne-1	-1336	490903	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz667.SG	poz667	Poland	Żerniki Górne-1	-1521	217611	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz675.SG	poz675	Poland	Żerniki Górne-1	-1500	270547	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz684.SG	poz684	Poland	Żerniki Górne-1	-1321	279832	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz690.SG	poz690	Poland	Gustorzyn	-1336	257786	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz693.SG	poz693	Poland	Gustorzyn	-1500	276317	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz694.SG	poz694	Poland	Gustorzyn	-1327	293557	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz700.SG	poz700	Poland	Gustorzyn	-1308	666056	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz711.SG	poz711	Poland	Pielgrzymowice-9	-1467	351850	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz712.SG	poz712	Poland	Pielgrzymowice-9	-1336	231019	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz715.SG	poz715	Poland	Pielgrzymowice-9	-1350	94541	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz717.SG	poz717	Poland	Pielgrzymowice-9	-1295	112247	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz719.SG	poz719	Poland	Pielgrzymowice-9	-1352	285382	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz720.SG	poz720	Poland	Pielgrzymowice-9	-1289	442338	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz745.SG	poz745	Poland	Żerniki Górne-1	-1425	46788	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz746.SG	poz746	Poland	Żerniki Górne-1	-1425	54778	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz747.SG	poz747	Poland	Żerniki Górne-1	-1379	282390	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz748.SG	poz748	Poland	Żerniki Górne-1	-1480	240799	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz758.SG	poz758	Poland	Strzyżów-27	-2175	132173	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz788.SG	poz788	Poland	Hrebenne-31	-1838	816949	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz790.SG	poz790	Poland	Hrebenne-10	-2172	853142	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz792.SG	poz792	Poland	Hrebenne-34	-1778	136890	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+poz794.SG	poz794	Poland	Raciborowice Kolonia-2	-1815	1021604	CRITICAL	ChyleńskiMalmströmNatComm2023	non_pass_assessment	assessment=CRITICAL
+I4888.AG	I4888	Czechia	Praha-Kobylisy-Ke-Stírce	-2088	827573	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I4888.SG(snps=1072420,udg=ds.half)
+I4889.AG	I4889	Czechia	Praha-Kobylisy-Ke-Stírce	-2181	841855	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I4889.SG(snps=1070408,udg=ds.half)
+I4892.AG	I4892	Czechia	Praha-Kobylisy-Ke-Stírce	-1804	820058	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I4892.SG(snps=1062874,udg=ds.half)
+I6696.AG	I6696	Czechia	Velké-Žernoseky	-2625	846544	Pass	NarasimhanReichScience2019	same_master_id_replicate	kept=I6696.SG(snps=1092907,udg=ds.half)
+I7198.AG	I7198	Czechia	Praha-Zahradnictví	-2076	780486	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I7198.SG(snps=1120947,udg=ds.half)
+I7211.AG	I7211	Czechia	Radovesice	-2233	766197	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I7211.SG(snps=1123738,udg=ds.half)
+I7212.AG	I7212	Czechia	Radovesice	-2297	744909	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I7212.SG(snps=1113790,udg=ds.half)
+I7213.AG	I7213	Czechia	Radovesice	-2281	751493	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I7213.SG(snps=1107421,udg=ds.half)
+I7249.AG	I7249	Czechia	Brandýsek	-2061	776719	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I7249.SG(snps=1110024,udg=ds.half)
+I7278.AG	I7278	Czechia	Brandýsek	-2383	792748	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I7278.SG(snps=1127495,udg=ds.half)
+I7281.AG	I7281	Czechia	Praha-Stodůlky-Malá-Ohrada	-2244	758184	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I7281.SG(snps=1116162,udg=ds.half)
+I7286.AG	I7286	Czechia	Radovesice	-2271	795455	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I7286.SG(snps=1127888,udg=ds.half)
+I7289.AG	I7289	Czechia	Radovesice	-2339	765723	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I7289.SG(snps=1101405,udg=ds.half)
+RISE566.AG	RISE566	Czechia	Kněževes	-2139	94946	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=RISE566.SG(snps=111793,udg=ds.minus)
+RISE567.SG	RISE567	Czechia	Kněževes	-2300	29441	Pass	AllentoftWillerslevNature2015	same_master_id_replicate	kept=RISE567.AG(snps=252571,udg=ds.half)
+RISE577.SG	RISE577	Czechia	Velké-Přílepy	-2200	700454	Pass	AllentoftWillerslevNature2015	same_master_id_replicate	kept=RISE577.AG(snps=706203,udg=ds.half)
+RISE586.SG	RISE586	Czechia	Moravská-Nová-Ves	-2300	176101	Pass	AllentoftWillerslevNature2015	same_master_id_replicate	kept=RISE586.AG(snps=232661,udg=ds.half)
+I0103.SG	I0103	Germany	Esperstedt	-2522	1014668	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I0103.AG(snps=1075792,udg=ds.plus,ds.half,ds.half)
+I0104.SG	I0104	Germany	Esperstedt	-2408	892652	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I0104.AG(snps=960963,udg=ds.plus,ds.plus,ds.plus)
+I0108.SG	I0108	Germany	Rothenschirmbach	-2449	357206	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I0108.AG(snps=738224,udg=ds.plus,ds.half,ds.plus)
+I0112.AG	I0112	Germany	Quedlinburg-12	-2274	960366	Pass	MathiesonReichNature2015	same_master_id_replicate	kept=I0112.SG(snps=1131022,udg=ds.plus)
+I0118.AG	I0118	Germany	Alberstedt	-2375	1058301	Pass	MathiesonReichNature2015	same_master_id_replicate	kept=I0118.SG(snps=1078062,udg=ds.plus)
+I0164.AG	I0164	Germany	Quedlinburg-8	-1956	845500	Pass	MathiesonReichNature2015	same_master_id_replicate	kept=I0164.SG(snps=1058919,udg=ds.plus)
+I4132.SG	I4132	Germany	Augsburg-Hugo-Eckener-Straße	-2250	52010	Pass	AllentoftWillerslevNature2015	same_master_id_replicate	kept=I4132.AG(snps=277550,udg=ds.half)
+RISE559.SG	RISE559	Germany	Augsburg-Hugo-Eckener-Straße	-2328	128185	Pass	AllentoftWillerslevNature2015	same_master_id_replicate	kept=RISE559.AG(snps=213934,udg=ds.half)
+RISE562.SG	RISE562	Germany	Dingolfing-Landau	-2317	61277	Pass	AllentoftWillerslevNature2015	same_master_id_replicate	kept=RISE562.AG(snps=120263,udg=ds.half)
+RISE563.SG	RISE563	Germany	Osterhofen-Altenmarkt	-2461	221056	Pass	AllentoftWillerslevNature2015	same_master_id_replicate	kept=RISE563.AG(snps=100649,udg=ds.half)
+RISE564.SG	RISE564	Germany	Osterhofen-Altenmarkt	-2250	58522	Pass	AllentoftWillerslevNature2015	same_master_id_replicate	kept=RISE564.AG(snps=67782,udg=ds.half)
+BR1.SG	BR1	Hungary	Kompolt-Kigyoser	-2076	1073935	MERGE_PASS	AkbariReichNature2026	same_master_id_replicate	kept=BR1.AG(snps=808388,udg=ds.half)
+BR1.SG.AG	BR1	Hungary	Kompolt-Kigyoser	-2076	986274	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=BR1.AG(snps=808388,udg=ds.half)
+BR1_alt.SG	BR1	Hungary	Kompolt-Kigyoser	-2076	567998	MERGE_PASS	GambaPinhasiNatComm2014	same_master_id_replicate	kept=BR1.AG(snps=808388,udg=ds.half)
+I11665_alt.AG	I11665	Hungary	Felsődobsza-2 lelőhely	-1150	816695	Pass	MarciniakPerryPNAS2022	same_master_id_replicate	kept=I11665.AG(snps=819299,udg=ds.half,ds.half)
+I20751.AG	I20751	Hungary	Köröm-Kápolnadomb	-1250	865186	Pass	HarneyPinhasiGenomeRes2021	same_master_id_replicate	kept=I20751.AG.TW(snps=922638,udg=ds.half,ss.USER,ss.USER,ss.USER)
+I20751.TW	I20751	Hungary	Köröm-Kápolnadomb	-1250	307402	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I20751.AG.TW(snps=922638,udg=ds.half,ss.USER,ss.USER,ss.USER)
+I5120.AG	I5120	Hungary	Mezőcsát-Hörcsögös	-2889	214031	Pass	LazaridisReichNature2025	same_master_id_replicate	kept=I5120.AG.TW(snps=774770,udg=ds.half,ds.half,ds.half,ds.half)
+I5120.TW	I5120	Hungary	Mezőcsát-Hörcsögös	-2889	709860	Pass	LazaridisReichNature2025	same_master_id_replicate	kept=I5120.AG.TW(snps=774770,udg=ds.half,ds.half,ds.half,ds.half)
+I5126.AG	I5126	Hungary	Nagyhegyes-Elep-Mikelapos	-2883	818271	Pass	LazaridisReichNature2025	same_master_id_replicate	kept=I5126.SG(snps=1072519,udg=ds.half)
+I7043.AG	I7043	Hungary	Szigetszentmiklós-Üdülősor	-2061	797884	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I7043.SG(snps=1134037,udg=ds.half)
+I7045.AG	I7045	Hungary	Szigetszentmiklós-Üdülősor	-2281	768359	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I7045.SG(snps=1127746,udg=ds.half)
+I6579.AG	I6579	Poland	Iwiny	-2205	803131	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I6579.SG(snps=1114490,udg=ds.half)
+I6583.AG	I6583	Poland	Żerniki-Wielkie	-2188	841834	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I6583.SG(snps=1091930,udg=ds.half)
+poz529_alt1.SG	poz529	Poland	Świniary Stare-1	-1949	84547	MERGE_PASS	ChyleńskiMalmströmNatComm2023	same_master_id_replicate	kept=poz529.SG(snps=200626,udg=..)

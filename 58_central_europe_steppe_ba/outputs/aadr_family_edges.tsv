@@ -1,0 +1,309 @@
+a	b	master_a	master_b	site_a	site_b	country_a	country_b	aadr_relation	raw_token
+Aes1.AG	Aes12.AG	Aes1	Aes12	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes1:Aes12
+Aes1.AG	Aes19.AG	Aes1	Aes19	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes1:Aes19
+Aes1.AG	Aes20.AG	Aes1	Aes20	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes1:Aes20
+Aes1.AG	Aes21.AG	Aes1	Aes21	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes1:Aes21
+Aes1.AG	Aes5.AG	Aes1	Aes5	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes1:Aes5
+Aes10.AG	Aes12.AG	Aes10	Aes12	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes10:Aes12
+Aes10.AG	Aes19.AG	Aes10	Aes19	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes10:Aes19
+Aes10.AG	Aes23.AG	Aes10	Aes23	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes10:Aes23
+Aes11.AG	Aes17.AG	Aes11	Aes17	Aesch	Aesch	Switzerland	Switzerland	1.0d	1.0d:Aes11:Aes17
+Aes11.AG	Aes6.AG	Aes11	Aes6	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes11:Aes6
+Aes12.AG	Aes19.AG	Aes12	Aes19	Aesch	Aesch	Switzerland	Switzerland	1.0d	1.0d:Aes12:Aes19
+Aes12.AG	Aes23.AG	Aes12	Aes23	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes12:Aes23
+Aes12.AG	Aes24.AG	Aes12	Aes24	Aesch	Aesch	Switzerland	Switzerland	1.0d father-son	1.0d father-son:Aes12:Aes24
+Aes12.AG	Aes3.AG	Aes12	Aes3	Aesch	Aesch	Switzerland	Switzerland	1.0d	1.0d:Aes12:Aes3
+Aes12.AG	Aes8.AG	Aes12	Aes8	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes12:Aes8
+Aes13.AG	Aes18.AG	Aes13	Aes18	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes13:Aes18
+Aes14.AG	Aes15.AG	Aes14	Aes15	Aesch	Aesch	Switzerland	Switzerland	1.0d	1.0d:Aes14:Aes15
+Aes14.AG	Aes2.AG	Aes14	Aes2	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes14:Aes2
+Aes14.AG	Aes22.AG	Aes14	Aes22	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes14:Aes22
+Aes17.AG	Aes6.AG	Aes17	Aes6	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes17:Aes6
+Aes18.AG	Aes4.AG	Aes18	Aes4	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes18:Aes4
+Aes19.AG	Aes23.AG	Aes19	Aes23	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes19:Aes23
+Aes19.AG	Aes24.AG	Aes19	Aes24	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes19:Aes24
+Aes19.AG	Aes3.AG	Aes19	Aes3	Aesch	Aesch	Switzerland	Switzerland	1.0d	1.0d:Aes19:Aes3
+Aes19.AG	Aes8.AG	Aes19	Aes8	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes19:Aes8
+Aes2.AG	Aes22.AG	Aes2	Aes22	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes2:Aes22
+Aes20.AG	Aes21.AG	Aes20	Aes21	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes20:Aes21
+Aes20.AG	Aes9.AG	Aes20	Aes9	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes20:Aes9
+Aes21.AG	Aes5.AG	Aes21	Aes5	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes21:Aes5
+Aes21.AG	Aes9.AG	Aes21	Aes9	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes21:Aes9
+Aes23.AG	Aes24.AG	Aes23	Aes24	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes23:Aes24
+Aes23.AG	Aes3.AG	Aes23	Aes3	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes23:Aes3
+Aes23.AG	Aes8.AG	Aes23	Aes8	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes23:Aes8
+Aes24.AG	Aes3.AG	Aes24	Aes3	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes24:Aes3
+Aes3.AG	Aes8.AG	Aes3	Aes8	Aesch	Aesch	Switzerland	Switzerland	2.5d	2.5d:Aes3:Aes8
+BLS001.AG	BLS002.AG	BLS001	BLS002	Blšany	Blšany	Czechia	Czechia	1.0d mother-daughter	1.0d mother-daughter:BLS001:BLS002
+BNL001.AG	BNL002.AG	BNL001	BNL002	Brandýs-nad-Labem	Brandýs-nad-Labem	Czechia	Czechia	2.5d	2.5d:BNL001:BNL002
+BNL001.AG	BNL003.AG	BNL001	BNL003	Brandýs-nad-Labem	Brandýs-nad-Labem	Czechia	Czechia	1.0d siblings	1.0d siblings:BNL001:BNL003
+BNL001.AG	BNL007.AG	BNL001	BNL007	Brandýs-nad-Labem	Brandýs-nad-Labem	Czechia	Czechia	2.5d	2.5d:BNL001:BNL007
+BNL002.AG	BNL003.AG	BNL002	BNL003	Brandýs-nad-Labem	Brandýs-nad-Labem	Czechia	Czechia	2.5d	2.5d:BNL002:BNL003
+BNL002.AG	BNL005.AG	BNL002	BNL005	Brandýs-nad-Labem	Brandýs-nad-Labem	Czechia	Czechia	2.5d	2.5d:BNL002:BNL005
+BNL002.AG	BNL006.AG	BNL002	BNL006	Brandýs-nad-Labem	Brandýs-nad-Labem	Czechia	Czechia	2.5d	2.5d:BNL002:BNL006
+BNL002.AG	BNL007.AG	BNL002	BNL007	Brandýs-nad-Labem	Brandýs-nad-Labem	Czechia	Czechia	2.0d	2.0d:BNL002:BNL007
+BNL003.AG	BNL006.AG	BNL003	BNL006	Brandýs-nad-Labem	Brandýs-nad-Labem	Czechia	Czechia	2.5d	2.5d:BNL003:BNL006
+BNL003.AG	BNL007.AG	BNL003	BNL007	Brandýs-nad-Labem	Brandýs-nad-Labem	Czechia	Czechia	2.5d	2.5d:BNL003:BNL007
+BNL005.AG	BNL006.AG	BNL005	BNL006	Brandýs-nad-Labem	Brandýs-nad-Labem	Czechia	Czechia	2.5d	2.5d:BNL005:BNL006
+BNL005.AG	BNL007.AG	BNL005	BNL007	Brandýs-nad-Labem	Brandýs-nad-Labem	Czechia	Czechia	2.5d	2.5d:BNL005:BNL007
+BNL006.AG	BNL007.AG	BNL006	BNL007	Brandýs-nad-Labem	Brandýs-nad-Labem	Czechia	Czechia	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):BNL006:BNL007
+BNL008.AG	BNL009.AG	BNL008	BNL009	Brandýs-nad-Labem	Brandýs-nad-Labem	Czechia	Czechia	2.5d	2.5d:BNL008:BNL009
+BNL008.AG	BNL010.AG	BNL008	BNL010	Brandýs-nad-Labem	Brandýs-nad-Labem	Czechia	Czechia	2.5d	2.5d:BNL008:BNL010
+CHL001.AG	CHL006.AG	CHL001	CHL006	Chleby	Chleby	Czechia	Czechia	2.0d	2.0d:CHL001:CHL006
+CHL002.AG	KO7002.AG	CHL002	KO7002	Chleby	Kolín-7	Czechia	Czechia	2.5d	2.5d:CHL002:KO7002
+CHL003.AG	CHL006.AG	CHL003	CHL006	Chleby	Chleby	Czechia	Czechia	2.5d	2.5d:CHL003:CHL006
+CHL003.AG	CHL008.AG	CHL003	CHL008	Chleby	Chleby	Czechia	Czechia	2.0d	2.0d:CHL003:CHL008
+CHL006.AG	CHL008.AG	CHL006	CHL008	Chleby	Chleby	Czechia	Czechia	2.0d	2.0d:CHL006:CHL008
+I0104.AG	I1540.AG	I0104	I1540	Esperstedt	Esperstedt	Germany	Germany	2.5d	2.5d:I0104:I1540
+I0104.AG	I1541.AG	I0104	I1541	Esperstedt	Esperstedt	Germany	Germany	2.5d	2.5d:I0104:I1541
+I0111.AG	I1530.AG	I0111	I1530	Rothenschirmbach	Rothenschirmbach	Germany	Germany	1.0d	1.0d:I0111:I1530
+I0114.AG	I0117.AG	I0114	I0117	Esperstedt	Esperstedt	Germany	Germany	1.0d	1.0d:I0114:I0117
+I11158.AG	I14193.AG	I11158	I14193	Praha-Jinonice	Praha-Jinonice	Czechia	Czechia	1.0d son-father	1.0d son-father:I11158:I14193
+I11158.AG	I15825.AG	I11158	I15825	Praha-Jinonice	Praha-Jinonice	Czechia	Czechia	2.5d	2.5d:I11158:I15825
+I11158.AG	I7198.SG	I11158	I7198	Praha-Jinonice	Praha-Zahradnictví	Czechia	Czechia	1.0d mother-son	1.0d mother-son:I11158:I7198
+I11160.AG	I14185.AG	I11160	I14185	Praha-Jinonice	Praha-Jinonice	Czechia	Czechia	1.0d brothers	1.0d brothers:I11160:I14185
+I13470.AG	I15646.AG	I13470	I15646	Praha-Stodůlky-Malá-Ohrada	Praha-Stodůlky-Malá-Ohrada	Czechia	Czechia	1.0d mother-son	1.0d mother-son:I13470:I15646
+I14188.AG	I14585.AG	I14188	I14585	Praha-Jinonice	Praha-Jinonice	Czechia	Czechia	1.0d siblings	1.0d siblings:I14188:I14585
+I14193.AG	I15825.AG	I14193	I15825	Praha-Jinonice	Praha-Jinonice	Czechia	Czechia	2.5d	2.5d:I14193:I15825
+I1532.AG	I1539.AG	I1532	I1539	Esperstedt	Esperstedt	Germany	Germany	2.5d	2.5d:I1532:I1539
+I1538.AG	I1540.AG	I1538	I1540	Esperstedt	Esperstedt	Germany	Germany	2.5d	2.5d:I1538:I1540
+I1538.AG	I1541.AG	I1538	I1541	Esperstedt	Esperstedt	Germany	Germany	1.0d	1.0d:I1538:I1541
+I1540.AG	I1541.AG	I1540	I1541	Esperstedt	Esperstedt	Germany	Germany	1.0d	1.0d:I1540:I1541
+I15642.AG	I7960.AG	I15642	I7960	Praha-Stodůlky-Malá-Ohrada	Praha-Stodůlky-Malá-Ohrada	Czechia	Czechia	2.5d	2.5d:I15642:I7960
+I15643.AG	I15646.AG	I15643	I15646	Praha-Stodůlky-Malá-Ohrada	Praha-Stodůlky-Malá-Ohrada	Czechia	Czechia	2.5d	2.5d:I15643:I15646
+I15824.AG	I7202.AG	I15824	I7202	Praha-Jinonice	Praha-Jinonice-Butovická	Czechia	Czechia	2.5d	2.5d:I15824:I7202
+I16110.AG	I7958.AG	I16110	I7958	Praha-Stodůlky-Malá-Ohrada	Praha-Stodůlky-Malá-Ohrada	Czechia	Czechia	1.0d siblings	1.0d siblings:I16110:I7958
+I2433.AG	I2435.AG	I2433	I2435	Kierzkowo	Kierzkowo	Poland	Poland	1.0d	1.0d:I2433:I2435
+I2435.AG	I2440.AG	I2435	I2440	Kierzkowo	Kierzkowo	Poland	Poland	1.0d	1.0d:I2435:I2440
+I3510.AG	I3525.AG	I3510	I3525	Sárrétudvari-Őrhalom	Sárrétudvari-Őrhalom	Hungary	Hungary	1.0d	1.0d:I3510:I3525
+I3588.AG	I3590.AG	I3588	I3590	Stkr -Straubing	Stkr -Straubing	Germany	Germany	2.5d	2.5d:I3588:I3590
+I3588.AG	I3599.AG	I3588	I3599	Stkr -Straubing	Stkr -Straubing	Germany	Germany	1.0d	1.0d:I3588:I3599
+I3590.AG	I3593.AG	I3590	I3593	Stkr -Straubing	Stkr -Straubing	Germany	Germany	1.0d	1.0d:I3590:I3593
+I3590.AG	I3597.AG	I3590	I3597	Stkr -Straubing	Stkr -Straubing	Germany	Germany	2.5d	2.5d:I3590:I3597
+I3590.AG	I3599.AG	I3590	I3599	Stkr -Straubing	Stkr -Straubing	Germany	Germany	2.5d	2.5d:I3590:I3599
+I3594.AG	I3597.AG	I3594	I3597	Stkr -Straubing	Stkr -Straubing	Germany	Germany	1.0d	1.0d:I3594:I3597
+I4132.AG	I5519.AG	I4132	I5519	Augsburg-Hugo-Eckener-Straße	Augsburg-Hugo-Eckener-Straße	Germany	Germany	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):I4132:I5519
+I4132.AG	I5520.AG	I4132	I5520	Augsburg-Hugo-Eckener-Straße	Augsburg-Hugo-Eckener-Straße	Germany	Germany	2.5d	2.5d:I5520:I4132
+I4248.AG	I5658.AG	I4248	I5658	Irlbach-LKR	Irlbach-LKR	Germany	Germany	1.0d	1.0d:I4248:I5658
+I4885.AG	I4886.AG	I4885	I4886	Praha-Kobylisy-Ke-Stírce	Praha-Kobylisy-Ke-Stírce	Czechia	Czechia	2.5d	2.5d:I4885:I4886
+I4887.AG	I4888.SG	I4887	I4888	Praha-Kobylisy-Ke-Stírce	Praha-Kobylisy-Ke-Stírce	Czechia	Czechia	1.0d brothers	1.0d brothers:I4887:I4888
+I5520.AG	RISE559.AG	I5520	RISE559	Augsburg-Hugo-Eckener-Straße	Augsburg-Hugo-Eckener-Straße	Germany	Germany	2.5d	2.5d:I5520:RISE559
+I5660.AG	I5835.AG	I5660	I5835	Irlbach-LKR	Irlbach-LKR	Germany	Germany	2.5d	2.5d:I5660:I5835
+I5660.AG	I6624.AG	I5660	I6624	Irlbach-LKR	Irlbach-LKR	Germany	Germany	1.0d	1.0d:I5660:I6624
+I5833.AG	I5835.AG	I5833	I5835	Irlbach-LKR	Irlbach-LKR	Germany	Germany	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):I5833:I5835
+I5835.AG	I6624.AG	I5835	I6624	Irlbach-LKR	Irlbach-LKR	Germany	Germany	2.5d	2.5d:I5835:I6624
+I6581.AG	I6582.AG	I6581	I6582	Kornice	Kornice	Poland	Poland	1.0d father-daughter	1.0d father-daughter:I6581:I6582
+I7041.AG	I7043.SG	I7041	I7043	Szigetszentmiklós-Üdülősor	Szigetszentmiklós-Üdülősor	Hungary	Hungary	1.0d brothers	1.0d brothers:I7041:I7043
+I7210.AG	I7212.SG	I7210	I7212	Radovesice	Radovesice	Czechia	Czechia	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):I7210:I7212
+I7214.AG	I7289.SG	I7214	I7289	Radovesice	Radovesice	Czechia	Czechia	1.0d siblings	1.0d siblings:I7214:I7289
+I7271.AG	I7278.SG	I7271	I7278	Brandýsek	Brandýsek	Czechia	Czechia	1.0d brothers	1.0d brothers:I7271:I7278
+I7282.AG	I7283.AG	I7282	I7283	Radovesice	Radovesice	Czechia	Czechia	1.0d mother-son	1.0d mother-son:I7282:I7283
+KNE001.AG	KNE003.AG	KNE001	KNE003	Kněževes	Kněževes	Czechia	Czechia	2.0d	2.0d:KNE001:KNE003
+KNE001.AG	KNE004.AG	KNE001	KNE004	Kněževes	Kněževes	Czechia	Czechia	1.0d daughter-mother	1.0d daughter-mother:KNE001:KNE004
+KNE001.AG	KNE005.AG	KNE001	KNE005	Kněževes	Kněževes	Czechia	Czechia	1.0d sisters	1.0d sisters:KNE001:KNE005
+KNE003.AG	KNE004.AG	KNE003	KNE004	Kněževes	Kněževes	Czechia	Czechia	2.0d	2.0d:KNE003:KNE004
+KNE003.AG	KNE005.AG	KNE003	KNE005	Kněževes	Kněževes	Czechia	Czechia	2.0d	2.0d:KNE003:KNE005
+KNE004.AG	KNE005.AG	KNE004	KNE005	Kněževes	Kněževes	Czechia	Czechia	1.0d mother-daughter	1.0d mother-daughter:KNE004:KNE005
+KO1001.AG	KO1016.AG	KO1001	KO1016	Kolín-1	Kolín-1	Czechia	Czechia	1.0d mother-daughter	1.0d mother-daughter:KO1001:KO1016
+KO1003.AG	KO1005.AG	KO1003	KO1005	Kolín-2	Kolín-2	Czechia	Czechia	2.5d	2.5d:KO1003:KO1005
+KO1009.AG	KO1010.AG	KO1009	KO1010	Kolín-1	Kolín-1	Czechia	Czechia	2.0d	2.0d:KO1009:KO1010
+KO1013.AG	KO1014.AG	KO1013	KO1014	Kolín-1	Kolín-1	Czechia	Czechia	2.0d	2.0d:KO1013:KO1014
+KO7001.AG	KO7003.AG	KO7001	KO7003	Kolín-7	Kolín-7	Czechia	Czechia	2.5d	2.5d:KO7001:KO7003
+KON001.AG	KON003.AG	KON001	KON003	Konobrže-#?	Konobrže-#?	Czechia	Czechia	2.0d	2.0d:KON001:KON003
+KON003.AG	KON005.AG	KON003	KON005	Konobrže-#?	Konobrže-#?	Czechia	Czechia	2.0d	2.0d:KON003:KON005
+KOP002.AG	KOP003.AG	KOP002	KOP003	Kolín-6	Kolín-6	Czechia	Czechia	2.5d	2.5d:KOP002:KOP003
+LEU008.AG	LEU009.AG	LEU008	LEU009	Leubingen-1	Leubingen-1	Germany	Germany	1.0d son-father	1.0d son-father:LEU008:LEU009
+LEU008.AG	LEU010.AG	LEU008	LEU010	Leubingen-1	Leubingen-1	Germany	Germany	1.0d brothers	1.0d brothers:LEU008:LEU010
+LEU008.AG	LEU011.AG	LEU008	LEU011	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU008:LEU011
+LEU008.AG	LEU013.AG	LEU008	LEU013	Leubingen-1	Leubingen-1	Germany	Germany	1.0d siblings	1.0d siblings:LEU008:LEU013
+LEU008.AG	LEU018.AG	LEU008	LEU018	Leubingen-1	Leubingen-1	Germany	Germany	1.0d son-mother	1.0d son-mother:LEU008:LEU018
+LEU008.AG	LEU021.AG	LEU008	LEU021	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU008:LEU021
+LEU008.AG	LEU031.AG	LEU008	LEU031	Leubingen-1	Leubingen-1	Germany	Germany	2.5d	2.5d:LEU008:LEU031
+LEU008.AG	LEU034.AG	LEU008	LEU034	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU008:LEU034
+LEU009.AG	LEU010.AG	LEU009	LEU010	Leubingen-1	Leubingen-1	Germany	Germany	1.0d father-son	1.0d father-son:LEU009:LEU010
+LEU009.AG	LEU011.AG	LEU009	LEU011	Leubingen-1	Leubingen-1	Germany	Germany	1.0d father-son	1.0d father-son:LEU009:LEU011
+LEU009.AG	LEU013.AG	LEU009	LEU013	Leubingen-1	Leubingen-1	Germany	Germany	1.0d father-daughter	1.0d father-daughter:LEU009:LEU013
+LEU009.AG	LEU021.AG	LEU009	LEU021	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU009:LEU021
+LEU009.AG	LEU031.AG	LEU009	LEU031	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU009:LEU031
+LEU009.AG	LEU034.AG	LEU009	LEU034	Leubingen-1	Leubingen-1	Germany	Germany	1.0d brothers	1.0d brothers:LEU009:LEU034
+LEU010.AG	LEU011.AG	LEU010	LEU011	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU010:LEU011
+LEU010.AG	LEU013.AG	LEU010	LEU013	Leubingen-1	Leubingen-1	Germany	Germany	1.0d siblings	1.0d siblings:LEU010:LEU013
+LEU010.AG	LEU018.AG	LEU010	LEU018	Leubingen-1	Leubingen-1	Germany	Germany	1.0d son-mother	1.0d son-mother:LEU010:LEU018
+LEU010.AG	LEU021.AG	LEU010	LEU021	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU010:LEU021
+LEU010.AG	LEU031.AG	LEU010	LEU031	Leubingen-1	Leubingen-1	Germany	Germany	2.5d	2.5d:LEU010:LEU031
+LEU010.AG	LEU034.AG	LEU010	LEU034	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU010:LEU034
+LEU011.AG	LEU013.AG	LEU011	LEU013	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU011:LEU013
+LEU011.AG	LEU021.AG	LEU011	LEU021	Leubingen-1	Leubingen-1	Germany	Germany	2.5d	2.5d:LEU011:LEU021
+LEU011.AG	LEU031.AG	LEU011	LEU031	Leubingen-1	Leubingen-1	Germany	Germany	2.5d	2.5d:LEU011:LEU031
+LEU011.AG	LEU034.AG	LEU011	LEU034	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU011:LEU034
+LEU012.AG	LEU025.AG	LEU012	LEU025	Leubingen-1	Leubingen-1	Germany	Germany	2.5d	2.5d:LEU012:LEU025
+LEU012.AG	LEU056.AG	LEU012	LEU056	Leubingen-1	Leubingen-1	Germany	Germany	2.5d	2.5d:LEU012:LEU056
+LEU012.AG	LEU064.AG	LEU012	LEU064	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU012:LEU064
+LEU012.AG	LEU065.AG	LEU012	LEU065	Leubingen-1	Leubingen-1	Germany	Germany	2.5d	2.5d:LEU012:LEU065
+LEU013.AG	LEU018.AG	LEU013	LEU018	Leubingen-1	Leubingen-1	Germany	Germany	1.0d daughter-mother	1.0d daughter-mother:LEU013:LEU018
+LEU013.AG	LEU021.AG	LEU013	LEU021	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU013:LEU021
+LEU013.AG	LEU031.AG	LEU013	LEU031	Leubingen-1	Leubingen-1	Germany	Germany	2.5d	2.5d:LEU013:LEU031
+LEU013.AG	LEU034.AG	LEU013	LEU034	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU013:LEU034
+LEU014.AG	LEU024.AG	LEU014	LEU024	Leubingen-1	Leubingen-1	Germany	Germany	1.0d mother-son	1.0d mother-son:LEU014:LEU024
+LEU014.AG	LEU02651.AG	LEU014	LEU02651	Leubingen-1	Leubingen-1	Germany	Germany	1.0d mother-son	1.0d mother-son:LEU014:LEU02651
+LEU014.AG	LEU030.AG	LEU014	LEU030	Leubingen-1	Leubingen-1	Germany	Germany	1.0d mother-daughter	1.0d mother-daughter:LEU014:LEU030
+LEU014.AG	LEU052.AG	LEU014	LEU052	Leubingen-1	Leubingen-1	Germany	Germany	1.0d mother-daughter	1.0d mother-daughter:LEU014:LEU052
+LEU014.AG	LEU055.AG	LEU014	LEU055	Leubingen-1	Leubingen-1	Germany	Germany	1.0d mother-son	1.0d mother-son:LEU014:LEU055
+LEU017.AG	LEU046.AG	LEU017	LEU046	Leubingen-1	Leubingen-1	Germany	Germany	1.0d father-daughter	1.0d father-daughter:LEU017:LEU046
+LEU018.AG	LEU021.AG	LEU018	LEU021	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU018:LEU021
+LEU024.AG	LEU02651.AG	LEU024	LEU02651	Leubingen-1	Leubingen-1	Germany	Germany	1.0d brothers	1.0d brothers:LEU024:LEU02651
+LEU024.AG	LEU030.AG	LEU024	LEU030	Leubingen-1	Leubingen-1	Germany	Germany	1.0d siblings	1.0d siblings:LEU024:LEU030
+LEU024.AG	LEU052.AG	LEU024	LEU052	Leubingen-1	Leubingen-1	Germany	Germany	1.0d siblings	1.0d siblings:LEU024:LEU052
+LEU024.AG	LEU053.AG	LEU024	LEU053	Leubingen-1	Leubingen-1	Germany	Germany	1.0d son-father	1.0d son-father:LEU024:LEU053
+LEU024.AG	LEU055.AG	LEU024	LEU055	Leubingen-1	Leubingen-1	Germany	Germany	1.0d brothers	1.0d brothers:LEU024:LEU055
+LEU025.AG	LEU029.AG	LEU025	LEU029	Leubingen-1	Leubingen-1	Germany	Germany	1.0d son-mother	1.0d son-mother:LEU025:LEU029
+LEU025.AG	LEU032.AG	LEU025	LEU032	Leubingen-1	Leubingen-1	Germany	Germany	2.5d	2.5d:LEU025:LEU032
+LEU025.AG	LEU056.AG	LEU025	LEU056	Leubingen-1	Leubingen-1	Germany	Germany	2.5d	2.5d:LEU025:LEU056
+LEU025.AG	LEU064.AG	LEU025	LEU064	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU025:LEU064
+LEU025.AG	LEU065.AG	LEU025	LEU065	Leubingen-1	Leubingen-1	Germany	Germany	2.5d	2.5d:LEU025:LEU065
+LEU02651.AG	LEU030.AG	LEU02651	LEU030	Leubingen-1	Leubingen-1	Germany	Germany	1.0d siblings	1.0d siblings:LEU02651:LEU030
+LEU02651.AG	LEU052.AG	LEU02651	LEU052	Leubingen-1	Leubingen-1	Germany	Germany	1.0d siblings	1.0d siblings:LEU02651:LEU052
+LEU02651.AG	LEU053.AG	LEU02651	LEU053	Leubingen-1	Leubingen-1	Germany	Germany	1.0d son-father	1.0d son-father:LEU02651:LEU053
+LEU02651.AG	LEU055.AG	LEU02651	LEU055	Leubingen-1	Leubingen-1	Germany	Germany	1.0d brothers	1.0d brothers:LEU02651:LEU055
+LEU030.AG	LEU052.AG	LEU030	LEU052	Leubingen-1	Leubingen-1	Germany	Germany	1.0d sisters	1.0d sisters:LEU030:LEU052
+LEU030.AG	LEU053.AG	LEU030	LEU053	Leubingen-1	Leubingen-1	Germany	Germany	1.0d daughter-father	1.0d daughter-father:LEU030:LEU053
+LEU030.AG	LEU055.AG	LEU030	LEU055	Leubingen-1	Leubingen-1	Germany	Germany	1.0d siblings	1.0d siblings:LEU030:LEU055
+LEU031.AG	LEU034.AG	LEU031	LEU034	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU031:LEU034
+LEU031.AG	LEU050.AG	LEU031	LEU050	Leubingen-1	Leubingen-1	Germany	Germany	1.0d son-mother	1.0d son-mother:LEU031:LEU050
+LEU032.AG	LEU040.AG	LEU032	LEU040	Leubingen-1	Leubingen-1	Germany	Germany	1.0d siblings	1.0d siblings:LEU032:LEU040
+LEU032.AG	LEU056.AG	LEU032	LEU056	Leubingen-1	Leubingen-1	Germany	Germany	1.0d daughter-father	1.0d daughter-father:LEU032:LEU056
+LEU032.AG	LEU064.AG	LEU032	LEU064	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU032:LEU064
+LEU032.AG	LEU065.AG	LEU032	LEU065	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU032:LEU065
+LEU040.AG	LEU056.AG	LEU040	LEU056	Leubingen-1	Leubingen-1	Germany	Germany	1.0d son-father	1.0d son-father:LEU040:LEU056
+LEU040.AG	LEU064.AG	LEU040	LEU064	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU040:LEU064
+LEU040.AG	LEU065.AG	LEU040	LEU065	Leubingen-1	Leubingen-1	Germany	Germany	2.0d	2.0d:LEU040:LEU065
+LEU044.AG	LEU059.AG	LEU044	LEU059	Leubingen-2	Leubingen-2	Germany	Germany	2.0d	2.0d:LEU044:LEU059
+LEU044.AG	LEU060.AG	LEU044	LEU060	Leubingen-2	Leubingen-2	Germany	Germany	1.0d siblings	1.0d siblings:LEU044:LEU060
+LEU052.AG	LEU053.AG	LEU052	LEU053	Leubingen-1	Leubingen-1	Germany	Germany	1.0d daughter-father	1.0d daughter-father:LEU052:LEU053
+LEU052.AG	LEU055.AG	LEU052	LEU055	Leubingen-1	Leubingen-1	Germany	Germany	1.0d siblings	1.0d siblings:LEU052:LEU055
+LEU053.AG	LEU055.AG	LEU053	LEU055	Leubingen-1	Leubingen-1	Germany	Germany	1.0d father-son	1.0d father-son:LEU053:LEU055
+LEU056.AG	LEU064.AG	LEU056	LEU064	Leubingen-1	Leubingen-1	Germany	Germany	1.0d son-father	1.0d son-father:LEU056:LEU064
+LEU056.AG	LEU065.AG	LEU056	LEU065	Leubingen-1	Leubingen-1	Germany	Germany	1.0d brothers	1.0d brothers:LEU056:LEU065
+LEU059.AG	LEU060.AG	LEU059	LEU060	Leubingen-2	Leubingen-2	Germany	Germany	2.0d	2.0d:LEU059:LEU060
+LEU059.AG	LEU061.AG	LEU059	LEU061	Leubingen-2	Leubingen-2	Germany	Germany	2.5d	2.5d:LEU059:LEU061
+LEU060.AG	LEU061.AG	LEU060	LEU061	Leubingen-2	Leubingen-2	Germany	Germany	2.0d	2.0d:LEU060:LEU061
+LEU064.AG	LEU065.AG	LEU064	LEU065	Leubingen-1	Leubingen-1	Germany	Germany	1.0d father-son	1.0d father-son:LEU064:LEU065
+MIB003.AG	MIB004.AG	MIB003	MIB004	Mikulovice	Mikulovice	Czechia	Czechia	2.0d	2.0d:MIB003:MIB004
+MIS001.AG	MIS002.AG	MIS001	MIS002	Mikulovice	Mikulovice	Czechia	Czechia	2.0d	2.0d:MIS001:MIS002
+MX188.AG	MX190.AG	MX188	MX190	Spreitenbach CWC	Spreitenbach CWC	Switzerland	Switzerland	1.0d brother	1.0d brother:MX188:MX190
+MX188.AG	MX191.AG	MX188	MX191	Spreitenbach CWC	Spreitenbach CWC	Switzerland	Switzerland	2.5d	2.5d:MX188:MX191
+MX190.AG	MX191.AG	MX190	MX191	Spreitenbach CWC	Spreitenbach CWC	Switzerland	Switzerland	2.5d	2.5d:MX190:MX191
+MX192.AG	MX195.AG	MX192	MX195	Spreitenbach CWC	Spreitenbach CWC	Switzerland	Switzerland	1.0d	1.0d:MX192:MX195
+MX192.AG	MX197.AG	MX192	MX197	Spreitenbach CWC	Spreitenbach CWC	Switzerland	Switzerland	1.0d	1.0d:MX192:MX197
+MX195.AG	MX197.AG	MX195	MX197	Spreitenbach CWC	Spreitenbach CWC	Switzerland	Switzerland	1.0d	1.0d:MX195:MX197
+MX254.AG	MX270.AG	MX254	MX270	Singen	Singen	Germany	Germany	2.5d	2.5d:MX254:MX270
+MX254.AG	MX275.AG	MX254	MX275	Singen	Singen	Germany	Germany	2.5d	2.5d:MX254:MX275
+MX270.AG	MX275.AG	MX270	MX275	Singen	Singen	Germany	Germany	1.0d brothers	1.0d brothers:MX270:MX275
+MX270.AG	MX279.AG	MX270	MX279	Singen	Singen	Germany	Germany	2.5d	2.5d:MX270:MX279
+MX270.AG	MX288.AG	MX270	MX288	Singen	Singen	Germany	Germany	2.5d	2.5d:MX270:MX288
+MX275.AG	MX288.AG	MX275	MX288	Singen	Singen	Germany	Germany	2.5d	2.5d:MX275:MX288
+MX279.AG	MX280.AG	MX279	MX280	Singen	Singen	Germany	Germany	2.5d	2.5d:MX279:MX280
+N44.SG	N45.SG	N44	N45	Pikutkowo	Pikutkowo	Poland	Poland	2.5d	2.5d:N44:N45
+OBR001.AG	OBR002.AG	OBR001	OBR002	Obříství	Obříství	Czechia	Czechia	1.0d	1.0d:OBR001:OBR002
+PDA001.AG	PDA002.AG	PDA001	PDA002	Praha-Ďáblice	Praha-Ďáblice	Czechia	Czechia	1.0d siblings	1.0d siblings:PDA001:PDA002
+PDA001.AG	PDA003.AG	PDA001	PDA003	Praha-Ďáblice	Praha-Ďáblice	Czechia	Czechia	1.0d sisters	1.0d sisters:PDA001:PDA003
+PDA001.AG	PDA004.AG	PDA001	PDA004	Praha-Ďáblice	Praha-Ďáblice	Czechia	Czechia	1.0d sisters	1.0d sisters:PDA001:PDA004
+PDA001.AG	PDA005.AG	PDA001	PDA005	Praha-Ďáblice	Praha-Ďáblice	Czechia	Czechia	1.0d father-daughter	1.0d father-daughter:PDA001:PDA005
+PDA002.AG	PDA003.AG	PDA002	PDA003	Praha-Ďáblice	Praha-Ďáblice	Czechia	Czechia	1.0d siblings	1.0d siblings:PDA002:PDA003
+PDA002.AG	PDA004.AG	PDA002	PDA004	Praha-Ďáblice	Praha-Ďáblice	Czechia	Czechia	1.0d siblings	1.0d siblings:PDA002:PDA004
+PDA002.AG	PDA005.AG	PDA002	PDA005	Praha-Ďáblice	Praha-Ďáblice	Czechia	Czechia	1.0d father-son	1.0d father-son:PDA002:PDA005
+PDA003.AG	PDA004.AG	PDA003	PDA004	Praha-Ďáblice	Praha-Ďáblice	Czechia	Czechia	1.0d sisters	1.0d sisters:PDA003:PDA004
+PDA003.AG	PDA005.AG	PDA003	PDA005	Praha-Ďáblice	Praha-Ďáblice	Czechia	Czechia	1.0d father-daughter	1.0d father-daughter:PDA003:PDA005
+PDA004.AG	PDA005.AG	PDA004	PDA005	Praha-Ďáblice	Praha-Ďáblice	Czechia	Czechia	1.0d father-daughter	1.0d father-daughter:PDA004:PDA005
+PRU002.AG	PRU004.AG	PRU002	PRU004	Praha-Ruzyně	Praha-Ruzyně	Czechia	Czechia	2.0d	2.0d:PRU002:PRU004
+PRU002.AG	PRU005.AG	PRU002	PRU005	Praha-Ruzyně	Praha-Ruzyně	Czechia	Czechia	3.0d	3.0d:PRU002:PRU005
+PRU004.AG	PRU005.AG	PRU004	PRU005	Praha-Ruzyně	Praha-Ruzyně	Czechia	Czechia	3.0d	3.0d:PRU004:PRU005
+RA63.AG	RA64.AG	RA63	RA64	Zuzach	Zuzach	Switzerland	Switzerland	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):RA63:RA64
+RISE1159.SG	RISE1160.SG	RISE1159	RISE1160	Koszyce-3	Koszyce-3	Poland	Poland	1.0d mother-son	1.0d mother-son:RISE1159:RISE1160
+RISE1160.SG	RISE1162.SG	RISE1160	RISE1162	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1160:RISE1162
+RISE1160.SG	RISE1163.SG	RISE1160	RISE1163	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1160:RISE1163
+RISE1160.SG	RISE1164.SG	RISE1160	RISE1164	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1160:RISE1164
+RISE1160.SG	RISE1165.SG	RISE1160	RISE1165	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1160:RISE1165
+RISE1160.SG	RISE1168.SG	RISE1160	RISE1168	Koszyce-3	Koszyce-3	Poland	Poland	1.0d son-father	1.0d son-father:RISE1160:RISE1168
+RISE1160.SG	RISE1169.SG	RISE1160	RISE1169	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1160:RISE1169
+RISE1160.SG	RISE1172.SG	RISE1160	RISE1172	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1160:RISE1172
+RISE1160.SG	RISE1173.SG	RISE1160	RISE1173	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1160:RISE1173
+RISE1160.SG	RISE1250.SG	RISE1160	RISE1250	Koszyce-3	Sandomierz-78	Poland	Poland	2.5d	2.5d:RISE1160:RISE1250
+RISE1162.SG	RISE1163.SG	RISE1162	RISE1163	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1162:RISE1163
+RISE1162.SG	RISE1164.SG	RISE1162	RISE1164	Koszyce-3	Koszyce-3	Poland	Poland	1.0d siblings	1.0d siblings:RISE1162:RISE1164
+RISE1162.SG	RISE1165.SG	RISE1162	RISE1165	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1162:RISE1165
+RISE1162.SG	RISE1167.SG	RISE1162	RISE1167	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1162:RISE1167
+RISE1162.SG	RISE1168.SG	RISE1162	RISE1168	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1162:RISE1168
+RISE1162.SG	RISE1169.SG	RISE1162	RISE1169	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1162:RISE1169
+RISE1162.SG	RISE1170.SG	RISE1162	RISE1170	Koszyce-3	Koszyce-3	Poland	Poland	1.0d daughter-mother	1.0d daughter-mother:RISE1162:RISE1170
+RISE1162.SG	RISE1172.SG	RISE1162	RISE1172	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1162:RISE1172
+RISE1162.SG	RISE1173.SG	RISE1162	RISE1173	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1162:RISE1173
+RISE1163.SG	RISE1164.SG	RISE1163	RISE1164	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1163:RISE1164
+RISE1163.SG	RISE1165.SG	RISE1163	RISE1165	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1163:RISE1165
+RISE1163.SG	RISE1167.SG	RISE1163	RISE1167	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1163:RISE1167
+RISE1163.SG	RISE1168.SG	RISE1163	RISE1168	Koszyce-3	Koszyce-3	Poland	Poland	1.0d brothers	1.0d brothers:RISE1163:RISE1168
+RISE1163.SG	RISE1169.SG	RISE1163	RISE1169	Koszyce-3	Koszyce-3	Poland	Poland	1.0d brothers	1.0d brothers:RISE1163:RISE1169
+RISE1163.SG	RISE1171.SG	RISE1163	RISE1171	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1163:RISE1171
+RISE1163.SG	RISE1172.SG	RISE1163	RISE1172	Koszyce-3	Koszyce-3	Poland	Poland	1.0d son-mother	1.0d son-mother:RISE1163:RISE1172
+RISE1163.SG	RISE1173.SG	RISE1163	RISE1173	Koszyce-3	Koszyce-3	Poland	Poland	1.0d brothers	1.0d brothers:RISE1163:RISE1173
+RISE1164.SG	RISE1165.SG	RISE1164	RISE1165	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1164:RISE1165
+RISE1164.SG	RISE1167.SG	RISE1164	RISE1167	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1164:RISE1167
+RISE1164.SG	RISE1168.SG	RISE1164	RISE1168	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1164:RISE1168
+RISE1164.SG	RISE1169.SG	RISE1164	RISE1169	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1164:RISE1169
+RISE1164.SG	RISE1170.SG	RISE1164	RISE1170	Koszyce-3	Koszyce-3	Poland	Poland	1.0d son-mother	1.0d son-mother:RISE1164:RISE1170
+RISE1164.SG	RISE1171.SG	RISE1164	RISE1171	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1164:RISE1171
+RISE1164.SG	RISE1172.SG	RISE1164	RISE1172	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1164:RISE1172
+RISE1164.SG	RISE1173.SG	RISE1164	RISE1173	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1164:RISE1173
+RISE1165.SG	RISE1167.SG	RISE1165	RISE1167	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1165:RISE1167
+RISE1165.SG	RISE1168.SG	RISE1165	RISE1168	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1165:RISE1168
+RISE1165.SG	RISE1169.SG	RISE1165	RISE1169	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1165:RISE1169
+RISE1165.SG	RISE1171.SG	RISE1165	RISE1171	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1165:RISE1171
+RISE1165.SG	RISE1172.SG	RISE1165	RISE1172	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1165:RISE1172
+RISE1165.SG	RISE1173.SG	RISE1165	RISE1173	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1165:RISE1173
+RISE1166.SG	RISE1167.SG	RISE1166	RISE1167	Koszyce-3	Koszyce-3	Poland	Poland	1.0d mother-daughter	1.0d mother-daughter:RISE1166:RISE1167
+RISE1166.SG	RISE1171.SG	RISE1166	RISE1171	Koszyce-3	Koszyce-3	Poland	Poland	1.0d mother-son	1.0d mother-son:RISE1166:RISE1171
+RISE1167.SG	RISE1168.SG	RISE1167	RISE1168	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1167:RISE1168
+RISE1167.SG	RISE1169.SG	RISE1167	RISE1169	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1167:RISE1169
+RISE1167.SG	RISE1171.SG	RISE1167	RISE1171	Koszyce-3	Koszyce-3	Poland	Poland	1.0d siblings	1.0d siblings:RISE1167:RISE1171
+RISE1167.SG	RISE1172.SG	RISE1167	RISE1172	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1167:RISE1172
+RISE1167.SG	RISE1173.SG	RISE1167	RISE1173	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1167:RISE1173
+RISE1167.SG	RISE1252.SG	RISE1167	RISE1252	Koszyce-3	Mierzanowice-1	Poland	Poland	2.5d	2.5d:RISE1167:RISE1252
+RISE1168.SG	RISE1169.SG	RISE1168	RISE1169	Koszyce-3	Koszyce-3	Poland	Poland	1.0d brothers	1.0d brothers:RISE1168:RISE1169
+RISE1168.SG	RISE1171.SG	RISE1168	RISE1171	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1168:RISE1171
+RISE1168.SG	RISE1172.SG	RISE1168	RISE1172	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1168:RISE1172
+RISE1168.SG	RISE1173.SG	RISE1168	RISE1173	Koszyce-3	Koszyce-3	Poland	Poland	1.0d brothers	1.0d brothers:RISE1168:RISE1173
+RISE1169.SG	RISE1171.SG	RISE1169	RISE1171	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1169:RISE1171
+RISE1169.SG	RISE1172.SG	RISE1169	RISE1172	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1169:RISE1172
+RISE1169.SG	RISE1173.SG	RISE1169	RISE1173	Koszyce-3	Koszyce-3	Poland	Poland	1.0d brothers	1.0d brothers:RISE1169:RISE1173
+RISE1171.SG	RISE1172.SG	RISE1171	RISE1172	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1171:RISE1172
+RISE1171.SG	RISE1173.SG	RISE1171	RISE1173	Koszyce-3	Koszyce-3	Poland	Poland	2.5d	2.5d:RISE1171:RISE1173
+RISE1172.SG	RISE1173.SG	RISE1172	RISE1173	Koszyce-3	Koszyce-3	Poland	Poland	1.0d mother-son	1.0d mother-son:RISE1172:RISE1173
+RISE1241.SG	RISE1250.SG	RISE1241	RISE1250	Sandomierz-78	Sandomierz-78	Poland	Poland	2.5d	2.5d:RISE1241:RISE1250
+RISE1243.SG	RISE1246.SG	RISE1243	RISE1246	Ksiaznice-2	Ksiaznice-2	Poland	Poland	2.5d	2.5d:RISE1243:RISE1246
+RISE1243.SG	RISE1247.SG	RISE1243	RISE1247	Ksiaznice-2	Ksiaznice-2	Poland	Poland	2.5d	2.5d:RISE1243:RISE1247
+RISE1243.SG	RISE1249.SG	RISE1243	RISE1249	Ksiaznice-2	Ksiaznice-2	Poland	Poland	1.0d mother-daughter(orderUnknown)	1.0d mother-daughter(orderUnknown):RISE1243:RISE1249
+RISE1246.SG	RISE1247.SG	RISE1246	RISE1247	Ksiaznice-2	Ksiaznice-2	Poland	Poland	2.5d	2.5d:RISE1246:RISE1247
+RISE1246.SG	RISE1248.SG	RISE1246	RISE1248	Ksiaznice-2	Ksiaznice-2	Poland	Poland	2.5d	2.5d:RISE1246:RISE1248
+RISE1247.SG	RISE1248.SG	RISE1247	RISE1248	Ksiaznice-2	Ksiaznice-2	Poland	Poland	1.0d mother-daughter(orderUnknown)	1.0d mother-daughter(orderUnknown):RISE1247:RISE1248
+ROU002.AG	ROU003.AG	ROU002	ROU003	Roudnice-nad-Labem	Roudnice-nad-Labem	Czechia	Czechia	1.0d mother-daughter	1.0d mother-daughter:ROU002:ROU003
+ROU002.AG	ROU004.AG	ROU002	ROU004	Roudnice-nad-Labem	Roudnice-nad-Labem	Czechia	Czechia	1.0d mother-daughter	1.0d mother-daughter:ROU002:ROU004
+ROU003.AG	ROU004.AG	ROU003	ROU004	Roudnice-nad-Labem	Roudnice-nad-Labem	Czechia	Czechia	2.0d	2.0d:ROU003:ROU004
+TRM003.AG	TRM006.AG	TRM003	TRM006	Trmice	Trmice	Czechia	Czechia	2.0d	2.0d:TRM003:TRM006
+TUC001.AG	TUC004.AG	TUC001	TUC004	Tuchoměřice	Tuchoměřice	Czechia	Czechia	1.0d siblings	1.0d siblings:TUC001:TUC004
+VLI011.AG	VLI015.AG	VLI011	VLI015	Vliněves	Vliněves	Czechia	Czechia	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):VLI011:VLI015
+VLI031.AG	VLI032.AG	VLI031	VLI032	Vliněves	Vliněves	Czechia	Czechia	3.0d	3.0d:VLI031:VLI032
+VLI031.AG	VLI033.AG	VLI031	VLI033	Vliněves	Vliněves	Czechia	Czechia	3.0d	3.0d:VLI031:VLI033
+VLI032.AG	VLI033.AG	VLI032	VLI033	Vliněves	Vliněves	Czechia	Czechia	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):VLI032:VLI033
+VLI058.AG	VLI064.AG	VLI058	VLI064	Vliněves	Vliněves	Czechia	Czechia	1.0d mother-daughter	1.0d mother-daughter:VLI058:VLI064
+pcw040.SG	pcw041.SG	pcw040	pcw041	Święte	Święte	Poland	Poland	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):pcw040:pcw041
+pcw211.SG	pcw212.SG	pcw211	pcw212	Chłopice	Chłopice	Poland	Poland	2.5d	2.5d:pcw211:pcw212
+poz552.SG	poz554.SG	poz552	poz554	Brodzica-19	Brodzica-19	Poland	Poland	1.0d	1.0d:poz552:poz554
+poz659.SG	poz660.SG	poz659	poz660	Żerniki Górne-1	Żerniki Górne-1	Poland	Poland	1.0d	1.0d:poz659:poz660
+poz660.SG	poz662.SG	poz660	poz662	Żerniki Górne-1	Żerniki Górne-1	Poland	Poland	2.0d	2.0d:poz660:poz662
+poz660.SG	poz663.SG	poz660	poz663	Żerniki Górne-1	Żerniki Górne-1	Poland	Poland	2.0d	2.0d:poz660:poz663
+poz660.SG	poz665.SG	poz660	poz665	Żerniki Górne-1	Żerniki Górne-1	Poland	Poland	2.0d	2.0d:poz660:poz665
+poz662.SG	poz663.SG	poz662	poz663	Żerniki Górne-1	Żerniki Górne-1	Poland	Poland	1.0d	1.0d:poz662:poz663
+poz662.SG	poz665.SG	poz662	poz665	Żerniki Górne-1	Żerniki Górne-1	Poland	Poland	1.0d	1.0d:poz662:poz665
+poz670.SG	poz671.SG	poz670	poz671	Żerniki Górne-1	Żerniki Górne-1	Poland	Poland	2.0d	2.0d:poz670:poz671
+poz671.SG	poz680.SG	poz671	poz680	Żerniki Górne-1	Żerniki Górne-1	Poland	Poland	2.5d	2.5d:poz671:poz680
+poz671.SG	poz682.SG	poz671	poz682	Żerniki Górne-1	Żerniki Górne-1	Poland	Poland	2.5d	2.5d:poz671:poz682

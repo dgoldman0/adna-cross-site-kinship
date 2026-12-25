@@ -1,0 +1,2 @@
+cluster_id	size	representative	dropped	site	country	sex	skeletal_codes	snps_by_member	mt_by_member	y_by_member	mt_discordant	y_discordant
+DUP01	2	OTTM_156.AG.SG	AITI_62B.AG.SG	Oberottmarshausen-Kiesgrube-Lauter	Germany	M	OTTM_156.AG.SG:OTTM_156;AITI_62B.AG.SG:AITI_62B	OTTM_156.AG.SG:137032;AITI_62B.AG.SG:34102	OTTM_156.AG.SG:V1b;AITI_62B.AG.SG:H1e	OTTM_156.AG.SG:R1;AITI_62B.AG.SG:CT	1	1

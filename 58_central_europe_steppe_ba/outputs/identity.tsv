@@ -1,0 +1,2 @@
+a	b	cluster_id	representative	site_a	site_b	country_a	country_b	km	snps_a	snps_b	sex_a	sex_b	skeletal_a	skeletal_b	mt_a	mt_b	y_a	y_b	pub_a	pub_b	observed_chroms	n_le65	min_ratio	median_ratio	max_ratio	status	note
+AITI_62B.AG.SG	OTTM_156.AG.SG	DUP01	OTTM_156.AG.SG	Kleinaitingen-Gewerbegebiet-Nord	Oberottmarshausen-Kiesgrube-Lauter	Germany	Germany	0.44	34102	137032	M	M	AITI_62B	OTTM_156	H1e	V1b	CT	R1	MittnikKrauseScience2019	MittnikKrauseScience2019	22	20	0.4011	0.5383	0.6959	hold	within_cohort_duplicate_skeleton_hold

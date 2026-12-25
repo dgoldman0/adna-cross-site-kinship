@@ -1,0 +1,17 @@
+trio_label	members	sites	peer_pool	refs	markers	sites_n	peak_ll	top_templates	n_within_2ll	centres_within_2ll	gain_over_single_pair
+Lech_OBKR80_OBKR86_WEHR1586	OBKR_80.AG,OBKR_86.AG.SG,WEHR_1586_alt.AG	Königsbrunn-Obere-Kreuzstraße;Wehringen-Hochfeld	out_local_ce	30	all	34271	659.717	OBKR_86.AG.SG:descent_2_2,OBKR_86.AG.SG:reverse_2_2	6	OBKR_86.AG.SG	9.594
+Lech_OBKR80_OBKR86_WEHR1586	OBKR_80.AG,OBKR_86.AG.SG,WEHR_1586_alt.AG	Königsbrunn-Obere-Kreuzstraße;Wehringen-Hochfeld	out_local_ce	30	tv	16973	299.0326	siblingsAB	1	none	0.0
+Lech_OBKR80_OBKR67_WEHR1586	OBKR_67.AG.SG,OBKR_80.AG,WEHR_1586_alt.AG	Königsbrunn-Obere-Kreuzstraße;Wehringen-Hochfeld	out_local_ce	30	all	33269	129.3102	OBKR_80.AG:branches_3_3	3	OBKR_80.AG	66.0713
+Lech_OBKR80_OBKR67_WEHR1586	OBKR_67.AG.SG,OBKR_80.AG,WEHR_1586_alt.AG	Königsbrunn-Obere-Kreuzstraße;Wehringen-Hochfeld	out_local_ce	30	tv	15929	55.2656	OBKR_80.AG:descent_3_3,OBKR_80.AG:reverse_3_3	3	OBKR_80.AG	28.4378
+Lech_OBKR80_WEHR1586_WEHR1474	OBKR_80.AG,WEHR_1474.AG.SG,WEHR_1586_alt.AG	Königsbrunn-Obere-Kreuzstraße;Wehringen-Hochfeld	out_local_ce	30	all	34534	385.869	WEHR_1586_alt.AG:branches_3_1	3	WEHR_1586_alt.AG	89.3033
+Lech_OBKR80_WEHR1586_WEHR1474	OBKR_80.AG,WEHR_1474.AG.SG,WEHR_1586_alt.AG	Königsbrunn-Obere-Kreuzstraße;Wehringen-Hochfeld	out_local_ce	30	tv	17313	174.6623	WEHR_1586_alt.AG:branches_3_1	3	WEHR_1586_alt.AG	27.349
+GAC_RISE1166_1167_1249	RISE1166.SG,RISE1167.SG,RISE1249.SG	Koszyce-3;Ksiaznice-2	out_neo_gac	25	all	33180	713.764	RISE1167.SG:branches_1_3	3	RISE1167.SG	19.8846
+GAC_RISE1166_1167_1249	RISE1166.SG,RISE1167.SG,RISE1249.SG	Koszyce-3;Ksiaznice-2	out_neo_gac	25	tv	16298	384.4843	RISE1166.SG:descent_1_3,RISE1166.SG:reverse_1_3	8	RISE1166.SG,RISE1167.SG,none	1.6062
+GAC_RISE1166_1171_1249	RISE1166.SG,RISE1171.SG,RISE1249.SG	Koszyce-3;Ksiaznice-2	out_neo_gac	25	all	33227	803.7543	RISE1171.SG:branches_1_3	3	RISE1171.SG	21.6443
+GAC_RISE1166_1171_1249	RISE1166.SG,RISE1171.SG,RISE1249.SG	Koszyce-3;Ksiaznice-2	out_neo_gac	25	tv	16346	402.5205	RISE1171.SG:branches_1_3	6	RISE1166.SG,RISE1171.SG	2.9126
+GAC_RISE1168_1173_1246	RISE1168.SG,RISE1173.SG,RISE1246.SG	Koszyce-3;Ksiaznice-2	out_neo_gac	25	all	31481	692.6932	siblingsAB	1	none	0.0
+GAC_RISE1168_1173_1246	RISE1168.SG,RISE1173.SG,RISE1246.SG	Koszyce-3;Ksiaznice-2	out_neo_gac	25	tv	14502	373.4605	siblingsAB	1	none	0.0
+GAC_RISE1170_1162_1250	RISE1162.SG,RISE1170.SG,RISE1250.SG	Koszyce-3;Sandomierz-78	out_neo_gac	25	all	31664	782.2925	RISE1170.SG:descent_1_3,RISE1170.SG:reverse_1_3	3	RISE1170.SG	16.4145
+GAC_RISE1170_1162_1250	RISE1162.SG,RISE1170.SG,RISE1250.SG	Koszyce-3;Sandomierz-78	out_neo_gac	25	tv	14668	396.4358	RISE1162.SG:descent_1_3,RISE1162.SG:reverse_1_3	8	RISE1162.SG,RISE1170.SG,none	1.6546
+Muttenz_RA61_RA62_RA57	RA57.AG,RA61.AG,RA62.AG	Muttenz	out_neo_gac	25	all	28939	152.0022	RA62.AG:branches_3_3	6	RA62.AG	75.8011
+Muttenz_RA61_RA62_RA57	RA57.AG,RA61.AG,RA62.AG	Muttenz	out_neo_gac	25	tv	11906	53.2868	RA62.AG:branches_3_3	6	RA62.AG	23.1466
