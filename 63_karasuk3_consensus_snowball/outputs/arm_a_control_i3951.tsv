@@ -1,0 +1,3 @@
+target_id	relation	side	n_two_half_hits	n_low_oh	n_continuous	median_full_z	median_full_ztv	median_in_oh_pct	median_out_oh_pct	median_worst_oh_ratio_all	n_chroms_hit
+I3951.SG	Paternal grandmother (1st-deg to I3950.DG; 2nd-deg to sons)	PAT	849	95	28	9.441	4.46	4.545	6.155	1.037	22
+I3951.SG	Paternal grandmother (1st-deg to I3950.DG; 2nd-deg to sons)	MAT	144	34	9	5.892	2.96	4.661	7.241	0.8818	20

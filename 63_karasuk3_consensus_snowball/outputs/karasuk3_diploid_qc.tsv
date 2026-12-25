@@ -1,0 +1,11 @@
+record_type	id_or_pair	role_or_relation	sex	mean_ce	coverage_1240k	snps_1240k	aut_called	aut_total	aut_call_rate_pct	n_hom0	n_het1	n_hom2	het_rate_pct	sg_shared_hom	sg_hom_concordance	pair_both_hom	pair_oh	pair_oh_pct
+individual	I3950.DG	Father	M	-2757.0	27.5	1139326	1232964	1243531	99.15	136336	182832	913796	14.829	1050052	0.99774			
+individual	I3388.DG	Mother	F	-2700.0	11.46	1057406	1149477	1243531	92.44	134383	161749	853345	14.072	987581	0.99751			
+individual	I3949.DG	Son1	M	-2619.0	27.05	1133178	1227276	1243531	98.69	136151	181758	909367	14.81	1045429	0.99766			
+individual	I6714.DG	Son2	M	-2529.0	22.74	1143228	1236208	1243531	99.41	134644	187421	914143	15.161	1048764	0.99723			
+mendelian_pair	I3950.DG x I3949.DG	Father x Son1						1243531								949410	1718	0.181
+mendelian_pair	I3950.DG x I6714.DG	Father x Son2						1243531								950342	1087	0.114
+mendelian_pair	I3388.DG x I3949.DG	Mother x Son1						1243531								893557	4159	0.465
+mendelian_pair	I3388.DG x I6714.DG	Mother x Son2						1243531								893259	3979	0.445
+mendelian_pair	I3950.DG x I3388.DG	Father x Mother						1243531								874230	35129	4.018
+mendelian_pair	I3949.DG x I6714.DG	Son1 x Son2						1243531								960314	10734	1.118
