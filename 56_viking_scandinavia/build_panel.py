@@ -178,7 +178,7 @@ def main() -> None:
         fn = rd.fieldnames or []
         for row in rd:
             aadr_y_auto[row[fn[0]].strip()] = row[fn[34]].strip()
-    people_all = read_tsv(reg / "people_all579.tsv")
+    people_all = [{k: v.strip() for k, v in r.items()} for r in read_tsv(reg / "people_all579.tsv")]
     for p in people_all:
         if p["genetic_id"] in aadr_y_auto:
             p["y"] = aadr_y_auto[p["genetic_id"]]

@@ -183,9 +183,10 @@ def main() -> None:
         c_warn = fnames[48]
 
         for row in rd:
-            gid = row[c_gid]
+            gid = row[c_gid].strip()
             if gid in wanted_gids:
-                anno_by_gid[gid] = dict(
+                anno_by_gid[gid] = {
+                    k: v.strip() for k, v in dict(
                     genetic_id=gid,
                     master_id=row[c_mid],
                     skeletal_code=row[c_skel],
@@ -212,7 +213,7 @@ def main() -> None:
                     udg=row[c_udg],
                     assessment=row[c_ass],
                     warnings=row[c_warn],
-                )
+                ).items()}
 
     if len(anno_by_gid) != len(wanted_gids):
         missing = sorted(wanted_gids - set(anno_by_gid))
