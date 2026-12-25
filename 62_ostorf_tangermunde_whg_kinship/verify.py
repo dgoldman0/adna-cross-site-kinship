@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import csv
+import hashlib
+import json
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -29,8 +31,11 @@ def main() -> int:
         HERE / "README.md",
         HERE / "run_module_a_aadr.py",
         HERE / "run_module_b_stage3.py",
+        HERE / "export_network_layer.py",
         HERE / "make_figure.py",
         HERE / "outputs" / "inputs.tsv",
+        HERE / "outputs" / "evidence_layer.jsonl",
+        HERE / "outputs" / "supplemental_lineages.tsv",
         MOD_A / "genome_ancestry_f4.tsv",
         MOD_A / "local_ancestry_tracts.tsv",
         MOD_A / "local_ancestry_chr11_chr18_windows.tsv",
@@ -144,6 +149,29 @@ def main() -> int:
     ov = read_tsv(MOD_B / "stage3_transitive_overlaps.tsv")
     hc_chr7 = [r for r in ov if r["chrom"] == "7" and r["high_cov_only"] == "1"]
     assert len(hc_chr7) == 6  # 2 loci x 3 pair combinations
+
+    # 8b. Portable canonical-registry-v1 evidence_layer.jsonl (>=8 cM) & supplemental_lineages.tsv
+    ev_recs = [json.loads(ln) for ln in (HERE / "outputs" / "evidence_layer.jsonl").read_text(encoding="utf-8").splitlines()]
+    hdr = ev_recs[0]
+    assert hdr["kind"] == "evidence_layer" and hdr["schema"] == 1
+    assert hdr["build"] == "GRCh37" and hdr["min_cm"] == "4" and hdr["map_id"] == "grch37_1240k_std"
+    checks = [r for r in ev_recs[1:] if r["kind"] == "person_check"]
+    links = [r for r in ev_recs[1:] if r["kind"] == "link"]
+    arms = [r for r in ev_recs[1:] if r["kind"] == "arm"]
+    assert {r["id"] for r in checks} == {"OST002.AG", "OST003.AG", "TGM009.AG"}
+    assert len(links) == 45  # 26 OST002xOST003 + 10 OST003xTGM009 + 9 OST002xTGM009
+    assert len({(r["a"], r["b"]) for r in links}) == 3
+    assert len(arms) == 3
+    for lk in links:
+        ch, sbp, ebp, scm, ecm = lk["span"]
+        assert 1 <= ch <= 22 and 0 < sbp < ebp and float(ecm) - float(scm) >= 8.0 - 1e-6
+
+    supp = read_tsv(HERE / "outputs" / "supplemental_lineages.tsv")
+    assert len(supp) == 1
+    srow = supp[0]
+    assert srow["genetic_id"] == "OST001.AG" and srow["master_id"] == "OST001"
+    assert srow["system"] == "mt" and srow["branch"] == "H1" and srow["support"] == "reported"
+    assert srow["source_sha256"] == hashlib.sha256((MOD_B / "stage3_mt_haplogrep3.tsv").read_bytes()).hexdigest()
 
     # 9. Privacy & public-path hygiene across all tracked text files
     for p in sorted(HERE.rglob("*")):

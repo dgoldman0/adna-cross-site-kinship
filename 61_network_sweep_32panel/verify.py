@@ -140,19 +140,20 @@ def main() -> int:
     checks = [r for r in recs[1:] if r["kind"] == "person_check"]
     links = [r for r in recs[1:] if r["kind"] == "link"]
     arms = [r for r in recs[1:] if r["kind"] == "arm"]
-    assert len(checks) == 65
-    assert len(links) == 80
-    assert len({(r["a"], r["b"]) for r in links}) == 32
-    assert len(arms) == 36
+    assert len(checks) == 63
+    assert len(links) == 79
+    assert len({(r["a"], r["b"]) for r in links}) == 31
+    assert len(arms) == 35
     checked_ids = {r["id"] for r in checks}
     for lk in links:
         assert lk["a"] < lk["b"] and lk["a"] in checked_ids and lk["b"] in checked_ids
         ch, sbp, ebp, scm, ecm = lk["span"]
         assert 1 <= ch <= 22 and 0 < sbp < ebp and 0.0 <= float(scm) < float(ecm)
         assert float(ecm) - float(scm) >= 12.0
-    # Verify Barc collapsed pair is absent from evidence_layer.jsonl
+    # Verify Barc collapsed pair and Study 62-superseded OST003xTGM009 are absent from Study 61 evidence_layer.jsonl
     ev_pairs = {(r["a"], r["b"]) for r in arms}
     assert ("I13833.AG.TW", "I13836.AG.TW") not in ev_pairs
+    assert ("OST003.AG", "TGM009.AG") not in ev_pairs
 
     # 7. Privacy & public-path hygiene across all tracked text files in Study 61
     for p in sorted(HERE.rglob("*")):
@@ -167,7 +168,7 @@ def main() -> int:
     print(
         f"Study 61 verify.py PASSED: 32 panels (11,510 people, 11,503 genotyped, 8,470 basis), "
         f"0 cross-panel holds, 97.1% link recall, 156 Stage-2 targets, 50 trio rows, "
-        f"evidence_layer.jsonl ({len(checks)} person_check, {len(links)} links/32 pairs, {len(arms)} arms)."
+        f"evidence_layer.jsonl ({len(checks)} person_check, {len(links)} links/31 pairs, {len(arms)} arms; OST003xTGM009 handed off to Study 62)."
     )
     return 0
 

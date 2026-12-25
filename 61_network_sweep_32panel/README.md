@@ -56,7 +56,7 @@ Across `156` prioritized unaudited Stage-2 targets spanning cross-panel seams, c
 
 | Pair (`panels`) | Scope (`km`) | `4`-Way IBD (`Global → Local`, cM) | Local `GK` (`LLR all/TV`, LOCO) | Trio TV Gain (Hub) | Export Disposition |
 |---|---|---:|---|---:|---|
-| `OST003.AG × TGM009.AG` (`ce_neo`) | Cross-site (`125.2`, x-pub) | `62.5 → 62.5` (HG) / `119.3` (WHG) | `onlyAB_3` (`+57.2/+31.6`, `22/22`) | `+27.5` / `+41.0` (`OST003`) | Measured `grch37_1240k_std` |
+| `OST003.AG × TGM009.AG` (`ce_neo`) | Cross-site (`125.2`, x-pub) | `62.5 → 62.5` (HG) / `119.3` (WHG) | `onlyAB_3` (`+57.2/+31.6`, `22/22`) | `+27.5` / `+41.0` (`OST003`) | Handed off to Study 62 diploid `>= 8 cM` layer |
 | `ATS001.AG × DA39.SG` (`xiongnu`) | Cross-site (`348.4`, x-pub, *Lee 2023*) | `171.2 → 129.7` (`3/3`, `6/6` sub) | `onlyAB_3` (`+64.6/+62.2`, `21/22`) | — | Measured (`cross_site_udg_minus`) |
 | `CGG_2_023678.SG × 023691.SG` (`ia_nw`) | Cross-site (`2.1`, Jura expand) | `132.0 → 134.1` (`3` TV 0-null) | `onlyAB_4` (`+91.2/+71.1`, `20/22`) | `+85.0` (`023678`) | Measured (`jura_expand`, 3 edges) |
 | `I19117.AG × I25535.AG` (`carpath`) | Cross-site (`205.1`, `mt=N1a1a1a1a`) | `55.3 → 40.0` (`chr1`) | `onlyAB_4` (`+32.5/+36.9`, `22/22`) | `+13.7` (`I19117`) | Measured `grch37_1240k_std` |
@@ -79,7 +79,7 @@ Across `156` prioritized unaudited Stage-2 targets spanning cross-panel seams, c
 
 ## 3. Portable `canonical-registry-v1` Evidence Layer (`outputs/evidence_layer.jsonl`)
 
-[`export_evidence_layer.py`](export_evidence_layer.py) packages the `32` locally validated `0/135`-null `>= 12 cM` `grch37_1240k_std` pairs (`80` measured link segments across `65` `person_check` records) plus `4` conservative `arm`-only `lead` records (`36` total pedigree arms) into [`outputs/evidence_layer.jsonl`](outputs/evidence_layer.jsonl) (`kind: "evidence_layer"`, `schema: 1`, `build: "GRCh37"`, `min_cm: "4"`, `map_id: "grch37_1240k_std"`). Dry-run merge validation against `genetic-networks` release `ca634257` records `0` map, hold, or arm conflicts, raising unique measured linked pairs from `3,431` to `3,463` (`+32`), reducing family-graph singletons from `8,471` to `8,446` (`-25`), and expanding the top pedigrees (`Csokorgasse/Mödling 424 → 425`, `Rákóczifalva 164 → 166`, `Hallstatt Jura 20 → 22`, `Polgár-Basatanya 10+6 → 16`, `Polgár-Ferenci-hát 6+5 → 11`, `Aesch 5+6+1 → 12`).
+[`export_evidence_layer.py`](export_evidence_layer.py) packages `31` locally validated `0/135`-null `>= 12 cM` `grch37_1240k_std` pairs (`79` measured link segments across `63` `person_check` records) plus `4` conservative `arm`-only `lead` records (`35` total pedigree arms) into [`outputs/evidence_layer.jsonl`](outputs/evidence_layer.jsonl) (`kind: "evidence_layer"`, `schema: 1`, `build: "GRCh37"`, `min_cm: "4"`, `map_id: "grch37_1240k_std"`). The `32nd` validated pair (`OST003.AG × TGM009.AG`) is superseded by Study 62's diploid `GLIMPSE2`/`ancIBD` `>= 8 cM` evidence layer (`../62_ostorf_tangermunde_whg_kinship/outputs/evidence_layer.jsonl`), which replaces Study 61's over-bridged `chr11:52–115 cM` pseudo-haploid interval with `10` diploid `>= 8 cM` tracts (`142.88 cM`) and adds `OST002.AG × TGM009.AG` (`116.24 cM`). Together with Study 62, the two layers merge with `0` map, hold, or arm conflicts against `genetic-networks` release `ca634257`.
 
 ---
 

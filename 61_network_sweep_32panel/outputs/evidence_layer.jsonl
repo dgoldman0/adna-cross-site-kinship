@@ -54,7 +54,6 @@
 {"assay":"Shotgun","id":"KH150189_KH150632_KH150636.SG","kind":"person_check","master_id":"KH150189_KH150632_KH150636"}
 {"assay":"Shotgun","id":"KH150627.SG","kind":"person_check","master_id":"KH150627"}
 {"assay":"1240k","id":"MK5001.AG","kind":"person_check","master_id":"MK5001"}
-{"assay":"1240k","id":"OST003.AG","kind":"person_check","master_id":"OST003"}
 {"assay":"Shotgun","id":"PCA0051.SG","kind":"person_check","master_id":"PCA0051"}
 {"assay":"Shotgun","id":"PCA0059.SG","kind":"person_check","master_id":"PCA0059"}
 {"assay":"R11536.SG","id":"R11536.SG","kind":"person_check","master_id":"R11536"}
@@ -62,9 +61,7 @@
 {"assay":"1240k","id":"RKF007.AG","kind":"person_check","master_id":"RKF007"}
 {"assay":"1240k","id":"RKF047.AG","kind":"person_check","master_id":"RKF047"}
 {"assay":"1240k","id":"RKF150.AG","kind":"person_check","master_id":"RKF150"}
-{"assay":"1240k","id":"TGM009.AG","kind":"person_check","master_id":"TGM009"}
 {"assay":"1240k","id":"VS5001.AG","kind":"person_check","master_id":"VS5001"}
-{"a":"OST003.AG","b":"TGM009.AG","kind":"link","ref":"study61/ostorf_tangermunde/OST003.AG_TGM009.AG_c11_t1","span":[11,34357036,109816569,"52.09","114.63"]}
 {"a":"ATS001.AG","b":"DA39.SG","kind":"link","ref":"study61/cross_site_udg_minus/ATS001.AG_DA39.SG_c4_t1","span":[4,3647071,32223689,"4.06","50.04"]}
 {"a":"ATS001.AG","b":"DA39.SG","kind":"link","ref":"study61/cross_site_udg_minus/ATS001.AG_DA39.SG_c5_t2","span":[5,173192,18789976,"0.13","35.51"]}
 {"a":"ATS001.AG","b":"DA39.SG","kind":"link","ref":"study61/cross_site_udg_minus/ATS001.AG_DA39.SG_c5_t3","span":[5,133418697,172253184,"136.8","185.1"]}
@@ -176,7 +173,6 @@
 {"a":"I8450.AG","b":"I8455.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":731924,"parent":"unknown","source":"Study 61 Murzikha-2 component merge (43.2 cM chr7 on 30 Pontic-Volga peers, all 6 sub ratios 0.69-0.81, 22/22 TV LOCO, shared Y Q-Y570, trio with I8448 uniquely centers I8448 +62.3 TV, AADR 2.5d)"}
 {"a":"KH150189_KH150632_KH150636.SG","b":"KH150627.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1175652,"parent":"unknown","source":"Study 61 Niedertiefenbach rescue (19.3 cM chr11 on 30 CE Neolithic peers, all 6 sub ratios 0.54-0.82, 22/22 TV LOCO, overlapping direct C14)"}
 {"a":"MK5001.AG","b":"VS5001.AG","copy":"unknown","detection":null,"evidence":"lead","kind":"arm","markers":531374,"parent":"unknown","source":"Study 61 cross-pub Maykop lead (Maryinskaya-5 x Vinsady-5 48.0 km, Wang 2019 x Ghalichi 2024, 25.2 cM chr5 across global/PV/Caucasus/PV-allUDG peers, 21/22 TV LOCO, trio with ESY005 centers ESY005 +17.9 TV; arm-only due to ss.minus + 149 yr contextual-vs-C14 gap)"}
-{"a":"OST003.AG","b":"TGM009.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":457305,"parent":"unknown","source":"Study 61 cross-pub Late Neolithic/WHG bridge (Ostorf x Tangermunde 125.2 km, Posth 2023 x Rivollat 2020, 62.5 cM chr11 on 30 pre-4800 BCE HG peers [sub=0.987] and 119.3 cM on 30 CE-WHG peers, overlapping direct C14 3364-3102 vs 3483-3104 calBCE, 22/22 TV LOCO, trios center OST003 +27.5/+41.0 TV)"}
 {"a":"PCA0051.SG","b":"PCA0059.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":117998,"parent":"unknown","source":"Study 61 Kowalewko 3-sibling triad rescue (456.0 cM across 3 zero-null tracts on 30 NW EU peers, all 6 sub ratios 0.63-0.88, 22/22 TV LOCO, shared mt K2a, trio with PCA0031 uniquely fits full siblings +95.8 TV)"}
 {"a":"RKC022.AG","b":"RKF150.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":814939,"parent":"unknown","source":"Study 61 Rakoczifalva dynasty attachment (365.1 cM across 4 zero-null tracts on 30 Central EU peers, 6/6 sub, trio with RKC044 uniquely centers RKF150 +64.2 TV)"}
 {"a":"RKF007.AG","b":"RKF047.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":476116,"parent":"unknown","source":"Study 61 Rakoczifalva within-site pair (42.4 cM chr1 on 30 Central EU peers, 5/6 sub, 22/22 TV LOCO)"}

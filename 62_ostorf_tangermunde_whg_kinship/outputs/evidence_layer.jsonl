@@ -1,0 +1,52 @@
+{"build":"GRCh37","kind":"evidence_layer","map_id":"grch37_1240k_std","min_cm":"4","name":"Study 62 diploid GLIMPSE2/ancIBD (>=8 cM) Ostorf-Tangermunde WHG Late Neolithic kinship network","schema":1}
+{"assay":"1240k","id":"OST002.AG","kind":"person_check","master_id":"OST002"}
+{"assay":"1240k","id":"OST003.AG","kind":"person_check","master_id":"OST003"}
+{"assay":"1240k","id":"TGM009.AG","kind":"person_check","master_id":"TGM009"}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c1_t1","span":[1,26757680,44922707,"51.84","72.69"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c1_t2","span":[1,49006786,82146102,"75.76","110.38"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c1_t3","span":[1,112135958,162319524,"141.41","175.06"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c1_t4","span":[1,181390797,204347944,"197.06","218.01"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c4_t5","span":[4,29061341,60314238,"50.38","78.08"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c4_t6","span":[4,89313982,103212864,"103.25","114.24"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c4_t7","span":[4,119890772,135580589,"128.2","139.61"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c4_t8","span":[4,165153650,176663870,"169.02","182.22"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c5_t9","span":[5,60885180,71236411,"70.35","79.37"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c5_t10","span":[5,164325241,169498748,"169.85","179.04"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c6_t11","span":[6,153787225,164316375,"161.43","177.83"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c7_t12","span":[7,24152917,30726959,"41.61","50.66"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c7_t13","span":[7,47764737,70690718,"72.62","85.66"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c7_t14","span":[7,129709979,148357580,"136.87","161.48"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c8_t15","span":[8,19976816,30128040,"42.09","59.1"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c8_t16","span":[8,139309607,146296414,"156.33","168"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c9_t17","span":[9,4344464,8699017,"11.77","20.16"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c9_t18","span":[9,27483959,86630034,"51.87","86.17"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c10_t19","span":[10,53731491,69947648,"75.89","91.16"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c11_t20","span":[11,7566887,24084018,"15.64","41.41"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c12_t21","span":[12,48315466,62383827,"62.32","75.32"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c13_t22","span":[13,105477136,115103150,"103.13","125.7"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c14_t23","span":[14,36752544,70277900,"34.63","63.95"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c15_t24","span":[15,70137216,94848368,"86.43","120.84"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c16_t25","span":[16,12615802,21081479,"28.88","42.16"]}
+{"a":"OST002.AG","b":"OST003.AG","kind":"link","ref":"study62/ostorf_within_site/OST002.AG_OST003.AG_c17_t26","span":[17,49627135,64890292,"73.37","90.95"]}
+{"a":"OST003.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST003.AG_TGM009.AG_c1_t1","span":[1,230983374,236296950,"248.62","259.27"]}
+{"a":"OST003.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST003.AG_TGM009.AG_c2_t2","span":[2,121674413,154048152,"140.65","169.75"]}
+{"a":"OST003.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST003.AG_TGM009.AG_c3_t3","span":[3,13139968,21499213,"29.79","39.65"]}
+{"a":"OST003.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST003.AG_TGM009.AG_c5_t4","span":[5,148810746,159176616,"153.04","164.15"]}
+{"a":"OST003.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST003.AG_TGM009.AG_c7_t5","span":[7,56945070,80306350,"80.39","96.68"]}
+{"a":"OST003.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST003.AG_TGM009.AG_c7_t6","span":[7,114298708,137798426,"127.99","146.44"]}
+{"a":"OST003.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST003.AG_TGM009.AG_c8_t7","span":[8,101803629,117129410,"112.49","123.59"]}
+{"a":"OST003.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST003.AG_TGM009.AG_c11_t8","span":[11,44887757,72946020,"63.44","79.66"]}
+{"a":"OST003.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST003.AG_TGM009.AG_c13_t9","span":[13,80188702,95467605,"76.75","87.91"]}
+{"a":"OST003.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST003.AG_TGM009.AG_c21_t10","span":[21,41899191,44810756,"48.82","57.76"]}
+{"a":"OST002.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST002.AG_TGM009.AG_c5_t1","span":[5,33983370,54853491,"51.91","64.84"]}
+{"a":"OST002.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST002.AG_TGM009.AG_c6_t2","span":[6,143973810,156910285,"147.65","166.96"]}
+{"a":"OST002.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST002.AG_TGM009.AG_c7_t3","span":[7,54912662,78105973,"78.91","93.93"]}
+{"a":"OST002.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST002.AG_TGM009.AG_c7_t4","span":[7,129199328,137774235,"136.47","146.43"]}
+{"a":"OST002.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST002.AG_TGM009.AG_c13_t5","span":[13,44249358,58245954,"44.2","56.05"]}
+{"a":"OST002.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST002.AG_TGM009.AG_c14_t6","span":[14,98170611,103193028,"102.84","112.66"]}
+{"a":"OST002.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST002.AG_TGM009.AG_c17_t7","span":[17,16384063,33690466,"41.64","55.94"]}
+{"a":"OST002.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST002.AG_TGM009.AG_c18_t8","span":[18,34175582,45925582,"54.85","65.29"]}
+{"a":"OST002.AG","b":"TGM009.AG","kind":"link","ref":"study62/ostorf_tangermunde/OST002.AG_TGM009.AG_c20_t9","span":[20,23753552,42079587,"49.3","61.92"]}
+{"a":"OST002.AG","b":"OST003.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":478950,"parent":"unknown","source":"Study 62 diploid GLIMPSE2/ancIBD Ostorf within-site kinship (497.25 cM >=8 cM across 26 tracts, 427.52 cM >=12 cM, max 34.63 cM, 0.0 cM IBD2; 16/25 phased WHG, 0 EEF; raw-BAM >=2x TV IBS0 9.88%->4.30%, R_tv 0.79->0.61; diploid posterior 4th-deg 0.738 / 3rd 0.261; ENA ERR10693165 alias-swap guard 99.18% raw TV vs OST002.AG)"}
+{"a":"OST002.AG","b":"TGM009.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":486263,"parent":"unknown","source":"Study 62 diploid GLIMPSE2/ancIBD newly recovered Ostorf x Tangermunde bridge (125.2 km, Posth 2023 x Rivollat 2020; 116.24 cM >=8 cM across 9 tracts on 8 autosomes, 74.17 cM >=12 cM, max 19.31 cM chr6; 5/9 phased WHG, 0 EEF; raw-BAM >=2x TV IBS0 10.33%->4.03%, R_tv 0.82->0.57; two independent 3-way chr7 overlaps with OST003 at 80.4-85.7 and 136.9-146.4 cM; diploid posterior 5th-6th deg [6th 0.498, 5th 0.271]; 0.0 cM >=16 cM in 7/7 high-cov WHG controls)"}
+{"a":"OST003.AG","b":"TGM009.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":462602,"parent":"unknown","source":"Study 62 diploid GLIMPSE2/ancIBD Ostorf x Tangermunde bridge (125.2 km, Posth 2023 x Rivollat 2020; 142.88 cM >=8 cM across 10 tracts on 9 autosomes, 80.06 cM >=12 cM, max 29.10 cM chr2, 0/30,531 GP99 OH; 9/10 tracts = 92.2% phased WHG, 0 EEF; raw-BAM >=2x TV IBS0 9.76%->4.29%, R_tv 0.80->0.59; supersedes Study 61 bridged chr11 span; diploid posterior 5th-6th deg [6th 0.487, 5th 0.317]; 0.0 cM >=16 cM in 7/7 high-cov WHG controls; TGM009 mt refined to basal J1c* ancestral at OST003 13934/12358/12895)"}

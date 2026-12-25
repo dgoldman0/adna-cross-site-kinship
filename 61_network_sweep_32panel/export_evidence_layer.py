@@ -8,10 +8,13 @@ Stage-2 4-way pHMM tracts (`>= 12 cM`, `0/135`-null on both all-SNP and TV) in
 `outputs/local_sensitivity/local_sensitivity_tracts.tsv`.
 
 Exported structure:
-  - 32 locally validated grch37_1240k_std measured pairs:
-      * 6 cross-site bridges (Ostorf <-> Tangermunde 125.2 km, Atsyn-Am <-> Gol Mod 2
-        348.4 km, Uelgi <-> Karanayevo 205.1 km, and 3 Hallstatt Jura Les Moidons <->
-        Parancot 2.1 km attachments extending Study 57's 20-person kindred).
+  - 31 locally validated grch37_1240k_std measured pairs (OST003.AG x TGM009.AG
+    is superseded by Study 62's diploid GLIMPSE2/ancIBD >=8 cM layer
+    `62_ostorf_tangermunde_whg_kinship/outputs/evidence_layer.jsonl` so `merged.jsonl`
+    does not retain Study 61's bridged pseudo-haploid chr11:52-115 cM span):
+      * 5 cross-site bridges (Atsyn-Am <-> Gol Mod 2 348.4 km, Uelgi <-> Karanayevo
+        205.1 km, and 3 Hallstatt Jura Les Moidons <-> Parancot 2.1 km attachments
+        extending Study 57's 20-person kindred).
       * 16 within-site Studies 58-60 pedigree merges & rescues (Brandýsek, Radovesice,
         Aesch dolmen, Polgar-Ferenci-hat, Polgar-Basatanya, Niedertiefenbach, Evdyk-1,
         Ekaterinovskiy-Mys, Sakhtysh-2/2a, Murzikha-2).
@@ -76,9 +79,7 @@ def load_local_zero_null_tracts(path: Path) -> dict[tuple[str, str, str], list[d
 
 # (local_pool, a, b, ref_prefix, arm_evidence, arm_source)
 MEASURED_SPECS: list[tuple[str, str, str, str, str, str]] = [
-    # Cross-site bridges (6)
-    ("local_pure_whg", "OST003.AG", "TGM009.AG", "study61/ostorf_tangermunde", "screen_segment",
-     "Study 61 cross-pub Late Neolithic/WHG bridge (Ostorf x Tangermunde 125.2 km, Posth 2023 x Rivollat 2020, 62.5 cM chr11 on 30 pre-4800 BCE HG peers [sub=0.987] and 119.3 cM on 30 CE-WHG peers, overlapping direct C14 3364-3102 vs 3483-3104 calBCE, 22/22 TV LOCO, trios center OST003 +27.5/+41.0 TV)"),
+    # Cross-site bridges (5; Ostorf x Tangermunde OST003.AG x TGM009.AG superseded by Study 62 diploid >=8 cM layer)
     ("local_steppe_east", "ATS001.AG", "DA39.SG", "study61/cross_site_udg_minus", "screen_segment",
      "Study 61 Xiongnu imperial elite bridge (Atsyn-Am x Gol Mod 2/Ikh-Tamir 348.4 km, Jeong 2020 x Damgaard 2018, Lee et al. 2023 published elite tie, 129.7 cM 4-way across 3 zero-null tracts on 30 East Steppe/Xiongnu non-minus peers, 6/6 sub, 21/22 TV LOCO, overlapping IntCal20 C14; DA39.SG ds.minus)"),
     ("local_steppe_east", "I19117.AG", "I25535.AG", "study61/uralic_xsite", "screen_segment",
