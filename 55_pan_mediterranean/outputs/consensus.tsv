@@ -1,0 +1,4 @@
+path	rotation0	rotation1	rotation2	mass	min_overlap	decision
+R	R	R	R	1606.0	0.8364814	split
+R0	R0	R0	R0	864.578956	NA	terminal
+R1	R1	R1	R1	741.421044	0.3557154	weak_agreement

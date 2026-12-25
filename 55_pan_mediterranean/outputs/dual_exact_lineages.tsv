@@ -1,0 +1,5 @@
+a	b	panel_a	panel_b	cross_panel	site_a	site_b	mean_ce_a	mean_ce_b	y_branch	mt_branch	gap_years	in_graph_links	ak_status	ak_overlap	ak_adjusted	ak_z	ak_z_tv
+HGC032.AG	HGC037.AG	aegean_anatolia_ba	aegean_anatolia_ba	0	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)	-2100.0	-2100.0	J-PF5119	H	0	0	scored	25348	0.987633	1.006545	-0.308402
+I21964.AG	TAQ004.AG	roman_italy	punic_greek_med	1	Tharros (Sardinia, Oristano, Cabras)	Tarquinia (Lazio, Viterbo)	-115.0	-201.0	R-L151	H	0	0	scored	341591	0.997449	0.382169	-0.288973
+I24555.AG	TAQ002.AG	punic_greek_med	roman_italy	1	Birgi (Sicily, Trapani, Marsala)	Tarquinia (Lazio, Viterbo)	-288.0	-10.0	R-L2	H	8	0	scored	400857	0.999161	0.127504	-0.375728
+TAQ017.AG	TAQ024.AG	punic_greek_med	punic_greek_med	0	Tarquinia (Lazio, Viterbo)	Tarquinia (Lazio, Viterbo)	-225.0	-217.0	R-BY61900	T2e	0	1	scored	364994	0.778916	33.330832	26.611138

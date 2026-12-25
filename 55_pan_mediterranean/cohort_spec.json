@@ -1,0 +1,40 @@
+{
+  "cohort_schema": 1,
+  "name": "pan_mediterranean_historical",
+  "description": "Unified historical Pan-Mediterranean cohort (3000 BCE to 1850 CE) spanning the 8 Mediterranean panels in genetic-networks plus 4 Mediterranean-basin burials owned exclusively by the jewish panel; excludes maghreb_canaries (Paleolithic-Neolithic Maghreb < -3000 BCE and Atlantic Canary Islands).",
+  "roles": [
+    {
+      "role": "focal",
+      "where": {
+        "panels_any": [
+          "aegean_anatolia_ba",
+          "mediterranean",
+          "punic_greek_med",
+          "roman_iberia",
+          "roman_italy",
+          "roman_balkans",
+          "roman_anatolia",
+          "medieval_mediterranean"
+        ]
+      }
+    },
+    {
+      "role": "anchor",
+      "where": {
+        "ids": [
+          "I33809.TW",
+          "I33893.TW",
+          "I19500.AG",
+          "I5696.SG"
+        ]
+      }
+    }
+  ],
+  "graph": {
+    "name": "Pan-Mediterranean Historical Cohort",
+    "min_cm": 4,
+    "include_participants": false,
+    "include_proposals": false,
+    "keep_cross_map_tags": true
+  }
+}

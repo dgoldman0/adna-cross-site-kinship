@@ -1,0 +1,10 @@
+panel	n_profiles	graph_links	graph_links_pm_stable	sp_triggers	pm_triggers_recovered	sp_triggers_lost	sp_stable	pm_stable_recovered	sp_stable_lost	pm_total_triggers	pm_total_stable	pm_gained_triggers	pm_gained_stable	note
+aegean_anatolia_ba	203	30	29	35	35	0	31	30	1	52	40	17	10	Sole dropped stable link is I13518 x I19364 (8/20 votes); +17 triggers mainly Lasithi cave kindred
+mediterranean	85	5	5	NA	NA	NA	NA	NA	NA	14	11	NA	NA	Earlier multi-stage panel without unified main_leads.tsv; benchmarked against merged.jsonl links
+punic_greek_med	396	26	26	34	34	0	29	29	0	36	31	2	2	+2 is duplicate hold EV19xEV7A + Smiljan I23995xI23996
+roman_iberia	296	36	36	45	45	0	36	36	0	50	40	5	4	+5 includes 3 endogamous holds (I3983xI4054, ldo048x249, ldo058x263) + Lucena I35948xI37207 + asymmetric I35898xI35943
+roman_italy	187	22	22	25	25	0	23	23	0	26	23	1	0	
+roman_balkans	186	12	12	13	13	0	12	12	0	13	12	0	0	
+roman_anatolia	79	3	3	6	6	0	3	3	0	6	5	0	2	
+medieval_mediterranean	170	11	11	14	13	1	11	11	0	13	11	0	0	Sole lost trigger is I3810 x LP115_5 (asymmetric cross-site false trigger in Study 44)
+TOTAL_7_REGIONAL	1517	140	139	172	171	1	145	144	1	196	162	25	18	Excludes mediterranean (no main_leads.tsv), 3 cross-panel cemetery seams, and 1 jewish-anchor Hvar link
