@@ -68,9 +68,15 @@ Comparison against the seven regional studies with unified `main_leads.tsv` outp
 
 ---
 
+## Portable `genetic-networks` Evidence Layer (`outputs/evidence_layer.jsonl`)
+
+Validated cross-panel seams, rescued distant-kin links, and newly promoted recorded controls are packaged as a standalone `canonical-registry-v1` `role: evidence` layer (`kind: "evidence_layer"`, `schema: 1`, `build: "GRCh37"`, `min_cm: "4"`, `map_id: "grch37_1240k_std"`) via [`export_evidence_layer.py`](export_evidence_layer.py). It carries `37` `person_check` records, `20` measured `12 cM` `link` intervals (`3` cross-panel cemetery seams at Tarquinia and Oylum Höyük, `3` rescued `Baq'ah` pairs whose endpoints carry no legacy map conflict, `6` Aegean-validated `Lasithi` pairs, `Smiljan` `I23995 × I23996`, and `7` newly `stable` recorded controls), and `16` new pedigree `arm` records (`14` `screen_segment` arms including arm-only `I3703.AG × I6567.AG` to respect `I3703.AG`'s `grch37_mediterranean_legacy` map, plus `2` conservative `lead` arms for `HGC005 × HGC011` and `syr005 × syr013`), excluding all `4` held pairs and all `5` coarse-leaf/peer-drift collapses.
+
+---
+
 ## Reproducibility & Offline Verification
 
-All summary tables, manifests, scripts, and figures are tracked in Git without hardcoded private paths. Verify all outputs offline:
+All summary tables, manifests, scripts, portable evidence-layer JSONL, and figures are tracked in Git without hardcoded private paths. Verify all outputs offline:
 
 ```bash
 python3 -B 55_pan_mediterranean/verify.py
@@ -79,6 +85,7 @@ python3 -B 55_pan_mediterranean/verify.py
 Key files:
 - [`DESIGN.md`](DESIGN.md) & [`cohort_spec.json`](cohort_spec.json) — Pre-registered `cohort_schema: 1` specification and protocol.
 - [`build_summary_tables.py`](build_summary_tables.py) — Curated table assembly and seven-study comparison builder.
+- [`export_evidence_layer.py`](export_evidence_layer.py) — Exports [`outputs/evidence_layer.jsonl`](outputs/evidence_layer.jsonl) (`role: evidence`, `map_id: grch37_1240k_std`).
 - [`make_figure.py`](make_figure.py) — Rebuilds [`figures/study55_pan_mediterranean.png`](figures/study55_pan_mediterranean.png) and [`.pdf`](figures/study55_pan_mediterranean.pdf).
 - [`verify.py`](verify.py) — Standalone offline integrity and consistency verifier.
-- [`outputs/`](outputs/) — `inputs.tsv`, `cohort_manifest.tsv`, `screen_summary.tsv`, `stability_summary.tsv`, `validation.tsv`, `agreement.tsv`, `consensus.tsv`, `nodes.tsv`, `iterations.tsv`, `leaf_summary.tsv`, `within_site_baselines.tsv`, `single_panel_comparison.tsv`, `triggers.tsv`, `stage2_audit.tsv`, `pedigree_arms_audit.tsv`, `lineage_summary.tsv`, `dual_exact_lineages.tsv`.
+- [`outputs/`](outputs/) — `evidence_layer.jsonl`, `inputs.tsv`, `cohort_manifest.tsv`, `screen_summary.tsv`, `stability_summary.tsv`, `validation.tsv`, `agreement.tsv`, `consensus.tsv`, `nodes.tsv`, `iterations.tsv`, `leaf_summary.tsv`, `within_site_baselines.tsv`, `single_panel_comparison.tsv`, `triggers.tsv`, `stage2_audit.tsv`, `pedigree_arms_audit.tsv`, `lineage_summary.tsv`, `dual_exact_lineages.tsv`.

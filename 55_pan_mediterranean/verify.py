@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+from decimal import Decimal
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -30,6 +31,7 @@ REQUIRED_OUTPUTS = [
     "pedigree_arms_audit.tsv",
     "lineage_summary.tsv",
     "dual_exact_lineages.tsv",
+    "evidence_layer.jsonl",
 ]
 
 
@@ -136,13 +138,48 @@ def main() -> int:
     unlinked_duals = [r for r in duals if r["in_graph_links"] == "0"]
     check(len(unlinked_duals) == 3 and all(float(r["ak_z"]) < 1.5 for r in unlinked_duals), "All 3 unlinked dual-exact pairs must be unrelated autosomally")
 
+    # 8b. Portable canonical-registry-v1 evidence_layer.jsonl contract
+    ev_lines = [json.loads(line) for line in (OUT / "evidence_layer.jsonl").read_text(encoding="utf-8").splitlines() if line.strip()]
+    check(len(ev_lines) > 1, "evidence_layer.jsonl is empty")
+    hdr = ev_lines[0]
+    check(
+        hdr.get("kind") == "evidence_layer"
+        and hdr.get("schema") == 1
+        and hdr.get("build") == "GRCh37"
+        and hdr.get("map_id") == "grch37_1240k_std"
+        and hdr.get("min_cm") == "4",
+        f"Invalid evidence_layer.jsonl header: {hdr}",
+    )
+    pchecks = [r for r in ev_lines[1:] if r.get("kind") == "person_check"]
+    elinks = [r for r in ev_lines[1:] if r.get("kind") == "link"]
+    earms = [r for r in ev_lines[1:] if r.get("kind") == "arm"]
+    check(len(pchecks) == 37 and len(elinks) == 20 and len(earms) == 16,
+          f"Unexpected evidence_layer counts: person_check={len(pchecks)}, link={len(elinks)}, arm={len(earms)}")
+    check(len(ev_lines) == 1 + len(pchecks) + len(elinks) + len(earms), "Unknown record kinds in evidence_layer.jsonl")
+    checked_ids = {r["id"] for r in pchecks}
+    # Legacy-map endpoints I3703.AG / I3707.AG must never carry grch37_1240k_std links
+    for lk in elinks:
+        check({lk["a"], lk["b"]} <= checked_ids, f"Link endpoints missing person_check: {lk}")
+        check("I3703.AG" not in (lk["a"], lk["b"]) and "I3707.AG" not in (lk["a"], lk["b"]),
+              f"Legacy-map conflict in link: {lk}")
+        c, sbp, ebp, scm, ecm = lk["span"]
+        check(1 <= int(c) <= 22 and int(sbp) < int(ebp) and Decimal(str(ecm)) - Decimal(str(scm)) >= Decimal("12"), f"Invalid span: {lk}")
+    # Arm-only legacy-map pair I3703.AG x I6567.AG and conservative leads present
+    arm_pairs = {tuple(sorted((r["a"], r["b"]))) for r in earms}
+    check(("I3703.AG", "I6567.AG") in arm_pairs, "Missing arm-only Baq'ah pair I3703.AG x I6567.AG")
+    check(("HGC005.AG", "HGC011.AG") in arm_pairs and ("syr005.SG", "syr013.SG") in arm_pairs, "Missing conservative lead arms")
+    # Zero reviewed holds emitted as links
+    hold_pairs = {tuple(sorted((r["a"], r["b"]))) for r in holds}
+    link_pairs = {tuple(sorted((r["a"], r["b"]))) for r in elinks}
+    check(not (hold_pairs & link_pairs), f"evidence_layer.jsonl link crosses held pair: {hold_pairs & link_pairs}")
+
     # 9. Public-data boundary: no private paths leaked in tracked text/TSVs
     banned = (
         "/media/" + "projectspace/" + "dna-analysis",
         "/media/" + "projectspace/" + "jewish-genetics",
         "/home/" + "kir/",
     )
-    for p in list(HERE.glob("*.md")) + list(HERE.glob("*.py")) + list(HERE.glob("*.json")) + list(OUT.glob("*.tsv")):
+    for p in list(HERE.glob("*.md")) + list(HERE.glob("*.py")) + list(HERE.glob("*.json")) + list(OUT.glob("*.tsv")) + list(OUT.glob("*.jsonl")):
         txt = p.read_text(encoding="utf-8")
         for b in banned:
             check(b not in txt, f"Private path {b!r} found in {p.name}")

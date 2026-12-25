@@ -62,9 +62,15 @@ Running `pack_panel.py` + `merge_panels.py` (`34 s`), `prescreen_global.py --uni
 
 ---
 
-## 3. Reproducibility & Verification
+## 3. Portable `genetic-networks` Cross-Panel Evidence Layer (`outputs/evidence_layer.jsonl`)
 
-All outputs and provenance manifests (`outputs/registry_inputs.tsv`, `outputs/bundle_inputs.tsv`) are tracked in Git. Re-verify standalone without network access or hardcoded paths:
+Validated Steppe–Altai–Xinjiang–Sarmatian–Carpathian cross-panel bridges compiled across Studies 46, 48, 51, and 53 are packaged via [`export_evidence_layer.py`](export_evidence_layer.py) as a standalone `canonical-registry-v1` `role: evidence` layer (`kind: "evidence_layer"`, `schema: 1`, `build: "GRCh37"`, `min_cm: "4"`, `map_id: "grch37_1240k_std"`). It emits `33` `person_check` records, `62` measured `>= 12 cM` `link` segments across `17` cross-panel pairs (`5` Study 48 `Adaptive Kinship` windows for `AKB001 × C4255`, `C2042 × I6263`, `BRE024 × I0562`, `BRE025 × I0563`, and `BSB002 × MJ-56`; `4` Study 53 `0/135`-null `4`-way Saka tracts for `ESZ001/ESZ003 × KOT002`; and `53` Study 51 Stage-3 diploid `ancIBD` non-MHC `>= 12 cM` `>= 220` SNP/cM tracts across `10` Stage-3-only bridges), and `27` pedigree `arm` records (`17` `screen_segment`, `4` Schütz 2025 `recorded` Sarmatian–Avar controls kept arm-only where endpoints carry `grch37_jewish_imputed` links, and `6` Stage-2 validated Steppe `lead` arms).
+
+---
+
+## 4. Reproducibility & Verification
+
+All outputs, portable evidence-layer JSONL, and provenance manifests (`outputs/registry_inputs.tsv`, `outputs/bundle_inputs.tsv`) are tracked in Git. Re-verify standalone without network access or hardcoded paths:
 
 ```bash
 python3 -B 53_network_sweep_27panel/verify.py --registry ../genetic-networks
@@ -75,5 +81,6 @@ Scripts:
 - [`build_27panel_bundle.py`](build_27panel_bundle.py) — Part B1 multi-archive `8,173`-profile harmonization via `tools/experimental/{pack_panel.py, merge_panels.py}`.
 - [`triage_prescreen.py`](triage_prescreen.py) — Part B2 duplicate-guard audit, built-in calibration, and trigger triage on `prescreen_global.py` outputs.
 - [`finalize_outputs.py`](finalize_outputs.py) — Part B3 assembly of tracked Stage-2 diagnostic and tract tables from `stage2_validate.py`.
+- [`export_evidence_layer.py`](export_evidence_layer.py) — Exports [`outputs/evidence_layer.jsonl`](outputs/evidence_layer.jsonl) (`role: evidence`, `map_id: grch37_1240k_std`).
 - [`make_figure.py`](make_figure.py) — Rebuilds [`figures/study53_network_sweep_27panel.png`](figures/study53_network_sweep_27panel.png) and [`.pdf`](figures/study53_network_sweep_27panel.pdf).
 - [`verify.py`](verify.py) — Standalone regression and provenance verifier.

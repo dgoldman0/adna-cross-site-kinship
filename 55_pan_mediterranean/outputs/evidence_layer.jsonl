@@ -1,0 +1,74 @@
+{"build":"GRCh37","kind":"evidence_layer","map_id":"grch37_1240k_std","min_cm":"4","name":"Study 55 Pan-Mediterranean seams and rescued distant kin","schema":1}
+{"assay":"1240k","id":"HGC001.AG","kind":"person_check","master_id":"HGC001"}
+{"assay":"1240k","id":"HGC003.AG","kind":"person_check","master_id":"HGC003"}
+{"assay":"1240k","id":"HGC005.AG","kind":"person_check","master_id":"HGC005"}
+{"assay":"1240k","id":"HGC006-035.AG","kind":"person_check","master_id":"HGC006-035"}
+{"assay":"1240k","id":"HGC011.AG","kind":"person_check","master_id":"HGC011"}
+{"assay":"1240k","id":"HGC017-023-029.AG","kind":"person_check","master_id":"HGC017-023-029"}
+{"assay":"1240k","id":"HGC018.AG","kind":"person_check","master_id":"HGC018"}
+{"assay":"1240k","id":"HGC020.AG","kind":"person_check","master_id":"HGC020"}
+{"assay":"1240k","id":"HGC040.AG","kind":"person_check","master_id":"HGC040"}
+{"assay":"1240k","id":"HGC063.AG","kind":"person_check","master_id":"HGC063"}
+{"assay":"1240k","id":"I0073.AG","kind":"person_check","master_id":"I0073"}
+{"assay":"1240k","id":"I14790.AG","kind":"person_check","master_id":"I14790"}
+{"assay":"1240k","id":"I14791.AG","kind":"person_check","master_id":"I14791"}
+{"assay":"1240K,Twist1.4M","id":"I18199.AG.TW","kind":"person_check","master_id":"I18199"}
+{"assay":"Twist1.4M","id":"I18201.TW","kind":"person_check","master_id":"I18201"}
+{"assay":"1240k,Twist1.4M","id":"I18202.AG.TW","kind":"person_check","master_id":"I18202"}
+{"assay":"1240K,Twist1.4M","id":"I18203.AG.TW","kind":"person_check","master_id":"I18203"}
+{"assay":"1240k","id":"I23995.AG","kind":"person_check","master_id":"I23995"}
+{"assay":"1240k","id":"I23996.AG","kind":"person_check","master_id":"I23996"}
+{"assay":"Twist1.4M","id":"I35948.TW","kind":"person_check","master_id":"I35948"}
+{"assay":"1240k","id":"I3703.AG","kind":"person_check","master_id":"I3703"}
+{"assay":"Twist1.4M","id":"I37207.TW","kind":"person_check","master_id":"I37207"}
+{"assay":"1240k","id":"I3987.AG","kind":"person_check","master_id":"I3987"}
+{"assay":"1240k","id":"I6459.AG","kind":"person_check","master_id":"I6459"}
+{"assay":"1240k","id":"I6460.AG","kind":"person_check","master_id":"I6460"}
+{"assay":"1240k","id":"I6566.AG","kind":"person_check","master_id":"I6566"}
+{"assay":"1240k","id":"I6567.AG","kind":"person_check","master_id":"I6567"}
+{"assay":"1240k","id":"I6570.AG","kind":"person_check","master_id":"I6570"}
+{"assay":"1240k","id":"MYG002.AG","kind":"person_check","master_id":"MYG002"}
+{"assay":"1240k","id":"MYG005.AG","kind":"person_check","master_id":"MYG005"}
+{"assay":"Shotgun","id":"R12245.SG","kind":"person_check","master_id":"R12245"}
+{"assay":"Shotgun","id":"R12246.SG","kind":"person_check","master_id":"R12246"}
+{"assay":"1240k","id":"TAQ005.AG","kind":"person_check","master_id":"TAQ005"}
+{"assay":"1240k","id":"TAQ015.AG","kind":"person_check","master_id":"TAQ015"}
+{"assay":"1240k","id":"TAQ018.AG","kind":"person_check","master_id":"TAQ018"}
+{"assay":"Shotgun","id":"syr005.SG","kind":"person_check","master_id":"syr005"}
+{"assay":"Shotgun","id":"syr013.SG","kind":"person_check","master_id":"syr013"}
+{"a":"TAQ005.AG","b":"TAQ015.AG","kind":"link","ref":"study55/seam_tarquinia_1","span":[1,81618807,91917479,"107.32","119.32"]}
+{"a":"I14790.AG","b":"I14791.AG","kind":"link","ref":"study55/seam_oylum_hoyuk","span":[1,58337219,66591873,"82.88","94.88"]}
+{"a":"TAQ015.AG","b":"TAQ018.AG","kind":"link","ref":"study55/seam_tarquinia_2","span":[6,38614198,45527132,"57.87","69.87"]}
+{"a":"I6566.AG","b":"I6570.AG","kind":"link","ref":"study55/rescue_baqah_1","span":[2,16372318,26928811,"33.16","45.16"]}
+{"a":"I6459.AG","b":"I6566.AG","kind":"link","ref":"study55/rescue_baqah_2","span":[2,185405580,204814676,"193.84","205.84"]}
+{"a":"I3987.AG","b":"I6460.AG","kind":"link","ref":"study55/rescue_baqah_3","span":[5,14075268,25495542,"29.16","41.16"]}
+{"a":"HGC006-035.AG","b":"HGC017-023-029.AG","kind":"link","ref":"study55/rescue_lasithi_1","span":[4,120012991,136543440,"126.27","138.27"]}
+{"a":"HGC011.AG","b":"I0073.AG","kind":"link","ref":"study55/rescue_lasithi_2","span":[1,164659590,175424814,"171.89","183.89"]}
+{"a":"HGC011.AG","b":"HGC018.AG","kind":"link","ref":"study55/rescue_lasithi_3","span":[1,20498664,30892456,"41.35","53.35"]}
+{"a":"HGC001.AG","b":"HGC017-023-029.AG","kind":"link","ref":"study55/rescue_lasithi_4","span":[7,82065915,96886435,"98.18","110.18"]}
+{"a":"HGC001.AG","b":"HGC040.AG","kind":"link","ref":"study55/rescue_lasithi_5","span":[12,101832092,113766317,"116.99","128.99"]}
+{"a":"HGC003.AG","b":"I0073.AG","kind":"link","ref":"study55/rescue_lasithi_6","span":[6,71667115,90123995,"84.61","96.61"]}
+{"a":"I23995.AG","b":"I23996.AG","kind":"link","ref":"study55/rescue_smiljan_1","span":[13,88419191,99266781,"82.44","94.44"]}
+{"a":"HGC020.AG","b":"HGC063.AG","kind":"link","ref":"study55/control_lasithi_1","span":[1,112816851,147786766,"140.13","152.13"]}
+{"a":"I18199.AG.TW","b":"I18201.TW","kind":"link","ref":"study55/control_punic_1","span":[8,2975550,6930798,"6.52","18.52"]}
+{"a":"I18201.TW","b":"I18202.AG.TW","kind":"link","ref":"study55/control_punic_2","span":[8,94950721,103806914,"105.65","117.65"]}
+{"a":"I18201.TW","b":"I18203.AG.TW","kind":"link","ref":"study55/control_punic_3","span":[14,43170632,56257851,"38.12","50.12"]}
+{"a":"I35948.TW","b":"I37207.TW","kind":"link","ref":"study55/control_lucena_1","span":[1,206315933,216057646,"214.24","226.24"]}
+{"a":"MYG002.AG","b":"MYG005.AG","kind":"link","ref":"study55/control_mygdalia_1","span":[4,122361249,137989419,"127.88","139.88"]}
+{"a":"R12245.SG","b":"R12246.SG","kind":"link","ref":"study55/control_anatolia_1","span":[20,12667678,19614524,"32.68","44.68"]}
+{"a":"TAQ005.AG","b":"TAQ015.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":377698,"parent":"unknown","source":"Study 55 Pan-Med cross-panel Tarquinia seam (20/20 votes, 3375.5 cM 4-way)"}
+{"a":"I14790.AG","b":"I14791.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":167983,"parent":"unknown","source":"Study 55 Pan-Med cross-panel Oylum Hoyuk seam (20/20 votes, 2583.9 cM 4-way)"}
+{"a":"TAQ015.AG","b":"TAQ018.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":382163,"parent":"unknown","source":"Study 55 Pan-Med cross-panel Tarquinia seam (20/20 votes, 1274.4 cM 4-way)"}
+{"a":"I6566.AG","b":"I6570.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":359041,"parent":"unknown","source":"Study 55 Pan-Med Baq'ah rescue (20/20 votes, 538.4 cM 4-way, 9/30 local peers)"}
+{"a":"I6459.AG","b":"I6566.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":367865,"parent":"unknown","source":"Study 55 Pan-Med Baq'ah rescue (20/20 votes, 271.9 cM 4-way, 8/30 local peers)"}
+{"a":"I3987.AG","b":"I6460.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":290051,"parent":"unknown","source":"Study 55 Pan-Med cross-pub Baq'ah rescue (20/20 votes, 209.2 cM 4-way, 8/30 local peers)"}
+{"a":"HGC006-035.AG","b":"HGC017-023-029.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":460670,"parent":"unknown","source":"Study 55 Pan-Med Lasithi rescue (20/20 votes, 389.1 cM 4-way)"}
+{"a":"HGC011.AG","b":"I0073.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":296479,"parent":"unknown","source":"Study 55 Pan-Med cross-pub Lasithi rescue (20/20 votes, 358.7 cM 4-way Aegean peers)"}
+{"a":"HGC011.AG","b":"HGC018.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":300057,"parent":"unknown","source":"Study 55 Pan-Med Lasithi rescue (20/20 votes, 280.0 cM 4-way)"}
+{"a":"HGC001.AG","b":"HGC017-023-029.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":456187,"parent":"unknown","source":"Study 55 Pan-Med Lasithi rescue (20/20 votes, 187.5 cM 4-way)"}
+{"a":"HGC001.AG","b":"HGC040.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":138361,"parent":"unknown","source":"Study 55 Pan-Med Lasithi rescue (17/20 votes, 129.1 cM 4-way, 30/30 Greek peers)"}
+{"a":"HGC003.AG","b":"I0073.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":176914,"parent":"unknown","source":"Study 55 Pan-Med cross-pub Lasithi rescue (16/20 votes, 86.3 cM 4-way Aegean peers)"}
+{"a":"I23995.AG","b":"I23996.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":385395,"parent":"unknown","source":"Study 55 Pan-Med Smiljan rescue (20/20 votes, 78.5 cM 4-way)"}
+{"a":"I3703.AG","b":"I6567.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":219667,"parent":"unknown","source":"Study 55 Pan-Med Baq'ah rescue (20/20 votes, 103.8 cM 4-way; link withheld from grch37_1240k_std because I3703.AG holds grch37_mediterranean_legacy link)"}
+{"a":"HGC005.AG","b":"HGC011.AG","copy":"unknown","detection":null,"evidence":"lead","kind":"arm","markers":177699,"parent":"unknown","source":"Study 55 Pan-Med Lasithi Stage-2 distant lead (34.4 cM 4-way, 0/135 null, GK onlyAB_3 +61.7/+23.0 LL)"}
+{"a":"syr005.SG","b":"syr013.SG","copy":"unknown","detection":null,"evidence":"lead","kind":"arm","markers":121093,"parent":"unknown","source":"Study 55 Pan-Med Tell Qarassa lead (20/20 votes, 45.4 cM 4-way; retained as lead pending Arabian-peer and high-ROH caveats)"}

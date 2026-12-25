@@ -1,0 +1,123 @@
+{"build":"GRCh37","kind":"evidence_layer","map_id":"grch37_1240k_std","min_cm":"4","name":"Eurasian Steppe and Danube cross-panel bridges (Studies 46-53)","schema":1}
+{"assay":"1240k","id":"AKB001.AG","kind":"person_check","master_id":"AKB001"}
+{"assay":"1240K","id":"AKB003","kind":"person_check","master_id":"AKB003"}
+{"assay":"1240k","id":"BDY003.AG","kind":"person_check","master_id":"BDY003"}
+{"assay":"1240K","id":"BIR004","kind":"person_check","master_id":"BIR004"}
+{"assay":"1240K","id":"BRE016","kind":"person_check","master_id":"BRE016"}
+{"assay":"1240k","id":"BRE024.AG","kind":"person_check","master_id":"BRE024"}
+{"assay":"1240k","id":"BRE025.AG","kind":"person_check","master_id":"BRE025"}
+{"assay":"1240k","id":"BRE026.AG","kind":"person_check","master_id":"BRE026"}
+{"assay":"1240K","id":"BRE027","kind":"person_check","master_id":"BRE027"}
+{"assay":"1240k","id":"BSB002.AG","kind":"person_check","master_id":"BSB002"}
+{"assay":"1240k","id":"C2042.AG","kind":"person_check","master_id":"C2042"}
+{"assay":"1240k,Shotgun","id":"C4255.AG.SG","kind":"person_check","master_id":"C4255"}
+{"assay":"Shotgun","id":"CGG_2_021922.SG","kind":"person_check","master_id":"CGG_2_021922"}
+{"assay":"Shotgun","id":"DA17.SG","kind":"person_check","master_id":"DA17"}
+{"assay":"1240k","id":"ESZ001.AG","kind":"person_check","master_id":"ESZ001"}
+{"assay":"1240k","id":"ESZ003.AG","kind":"person_check","master_id":"ESZ003"}
+{"assay":"1240k","id":"I0562.AG","kind":"person_check","master_id":"I0562"}
+{"assay":"1240k","id":"I0563.AG","kind":"person_check","master_id":"I0563"}
+{"assay":"1240k","id":"I19121.AG","kind":"person_check","master_id":"I19121"}
+{"assay":"Twist1.4M","id":"I33844.TW","kind":"person_check","master_id":"I33844"}
+{"assay":"1240k","id":"I6263.AG","kind":"person_check","master_id":"I6263"}
+{"assay":"Shotgun","id":"KDS-138_MNT","kind":"person_check","master_id":"KDS-138"}
+{"assay":"1240K","id":"KOT002","kind":"person_check","master_id":"KOT002"}
+{"assay":"1240k","id":"KSH001.AG","kind":"person_check","master_id":"KSH001"}
+{"assay":"Shotgun","id":"MJ-56.SG","kind":"person_check","master_id":"MJ-56"}
+{"assay":"1240k","id":"NUR002.AG","kind":"person_check","master_id":"NUR002"}
+{"assay":"Shotgun","id":"OFU-168_MNT","kind":"person_check","master_id":"OFU-168"}
+{"assay":"Shotgun","id":"OFU-422_MNT","kind":"person_check","master_id":"OFU-422"}
+{"assay":"1240K","id":"SHI008","kind":"person_check","master_id":"SHI008"}
+{"assay":"Shotgun","id":"SZOD1-829.SG","kind":"person_check","master_id":"SZOD1-829"}
+{"assay":"Shotgun","id":"TMH-199.SG","kind":"person_check","master_id":"TMH-199"}
+{"assay":"Shotgun","id":"TMH-509.SG","kind":"person_check","master_id":"TMH-509"}
+{"assay":"Shotgun","id":"TMH-798.SG","kind":"person_check","master_id":"TMH-798"}
+{"a":"AKB001.AG","b":"C4255.AG.SG","kind":"link","ref":"study48/ak_window/AKB001.AG_C4255.AG.SG_c10","span":[10,29516516,46159356,"53.87","65.87"]}
+{"a":"BRE024.AG","b":"I0562.AG","kind":"link","ref":"study48/ak_window/BRE024.AG_I0562.AG_c1","span":[1,167443423,179579038,"175.73","187.73"]}
+{"a":"BRE025.AG","b":"I0563.AG","kind":"link","ref":"study48/ak_window/BRE025.AG_I0563.AG_c4","span":[4,131062970,143204051,"134.57","146.57"]}
+{"a":"BSB002.AG","b":"MJ-56.SG","kind":"link","ref":"study48/ak_window/BSB002.AG_MJ-56.SG_c12","span":[12,83580301,96009983,"98.35","110.35"]}
+{"a":"C2042.AG","b":"I6263.AG","kind":"link","ref":"study48/ak_window/C2042.AG_I6263.AG_c1","span":[1,167869334,181108029,"177.12","189.12"]}
+{"a":"ESZ001.AG","b":"KOT002","kind":"link","ref":"study53/4way_phmm/ESZ001.AG_KOT002_c9","span":[9,345560,116991845,"0.35","126.45"]}
+{"a":"ESZ001.AG","b":"KOT002","kind":"link","ref":"study53/4way_phmm/ESZ001.AG_KOT002_c14","span":[14,20480547,107147269,"0.7","117.03"]}
+{"a":"ESZ001.AG","b":"KOT002","kind":"link","ref":"study53/4way_phmm/ESZ001.AG_KOT002_c16","span":[16,235490,77917328,"0.15","98.6"]}
+{"a":"ESZ003.AG","b":"KOT002","kind":"link","ref":"study53/4way_phmm/ESZ003.AG_KOT002_c2","span":[2,171665662,217530952,"180.45","220.71"]}
+{"a":"BRE016","b":"BRE024.AG","kind":"link","ref":"study51/stage3_ancibd/BRE016_BRE024.AG_t1","span":[1,15101344,26003756,"31.63","51.14"]}
+{"a":"BRE016","b":"BRE024.AG","kind":"link","ref":"study51/stage3_ancibd/BRE016_BRE024.AG_t2","span":[1,182589427,202107627,"198.42","214.15"]}
+{"a":"BRE016","b":"BRE024.AG","kind":"link","ref":"study51/stage3_ancibd/BRE016_BRE024.AG_t3","span":[15,66466436,78534110,"81.17","93.2"]}
+{"a":"BRE016","b":"BRE024.AG","kind":"link","ref":"study51/stage3_ancibd/BRE016_BRE024.AG_t4","span":[15,80759588,91659842,"96.83","110.62"]}
+{"a":"BRE016","b":"BRE024.AG","kind":"link","ref":"study51/stage3_ancibd/BRE016_BRE024.AG_t5","span":[17,54899945,65744345,"79.04","92.66"]}
+{"a":"BRE016","b":"BRE026.AG","kind":"link","ref":"study51/stage3_ancibd/BRE016_BRE026.AG_t1","span":[1,92067107,108090641,"121.25","135.51"]}
+{"a":"BRE016","b":"BRE026.AG","kind":"link","ref":"study51/stage3_ancibd/BRE016_BRE026.AG_t2","span":[2,184814661,207437207,"198.42","214.87"]}
+{"a":"BRE016","b":"BRE026.AG","kind":"link","ref":"study51/stage3_ancibd/BRE016_BRE026.AG_t3","span":[2,236067386,243044147,"255.06","268.83"]}
+{"a":"BRE016","b":"BRE026.AG","kind":"link","ref":"study51/stage3_ancibd/BRE016_BRE026.AG_t4","span":[3,10571102,20065662,"25.6","38.18"]}
+{"a":"BRE016","b":"BRE026.AG","kind":"link","ref":"study51/stage3_ancibd/BRE016_BRE026.AG_t5","span":[4,76985488,104763949,"90.36","115.16"]}
+{"a":"BRE016","b":"BRE026.AG","kind":"link","ref":"study51/stage3_ancibd/BRE016_BRE026.AG_t6","span":[5,160105779,169870247,"165.84","180.18"]}
+{"a":"BRE016","b":"BRE026.AG","kind":"link","ref":"study51/stage3_ancibd/BRE016_BRE026.AG_t7","span":[6,7505244,24166233,"18.78","45.5"]}
+{"a":"BRE016","b":"BRE026.AG","kind":"link","ref":"study51/stage3_ancibd/BRE016_BRE026.AG_t8","span":[8,64916524,77749820,"81.49","94.66"]}
+{"a":"BRE016","b":"BRE026.AG","kind":"link","ref":"study51/stage3_ancibd/BRE016_BRE026.AG_t9","span":[9,126176183,137392705,"135.49","155.55"]}
+{"a":"BRE016","b":"I0562.AG","kind":"link","ref":"study51/stage3_ancibd/BRE016_I0562.AG_t1","span":[1,31706352,48977584,"57.39","75.66"]}
+{"a":"BRE024.AG","b":"BRE027","kind":"link","ref":"study51/stage3_ancibd/BRE024.AG_BRE027_t1","span":[1,95351497,112591674,"124.11","142.09"]}
+{"a":"BRE024.AG","b":"BRE027","kind":"link","ref":"study51/stage3_ancibd/BRE024.AG_BRE027_t2","span":[3,4797781,10512428,"11.97","25.33"]}
+{"a":"BRE024.AG","b":"BRE027","kind":"link","ref":"study51/stage3_ancibd/BRE024.AG_BRE027_t3","span":[3,97791448,117237561,"110.38","128.42"]}
+{"a":"BRE024.AG","b":"BRE027","kind":"link","ref":"study51/stage3_ancibd/BRE024.AG_BRE027_t4","span":[3,120392326,134684301,"131.23","145.69"]}
+{"a":"BRE024.AG","b":"BRE027","kind":"link","ref":"study51/stage3_ancibd/BRE024.AG_BRE027_t5","span":[3,175118346,191108107,"184.54","210.34"]}
+{"a":"BRE024.AG","b":"BRE027","kind":"link","ref":"study51/stage3_ancibd/BRE024.AG_BRE027_t6","span":[5,134472374,147640718,"137.39","151.04"]}
+{"a":"BRE024.AG","b":"BRE027","kind":"link","ref":"study51/stage3_ancibd/BRE024.AG_BRE027_t7","span":[5,165137559,172016544,"171.04","184.28"]}
+{"a":"BRE024.AG","b":"BRE027","kind":"link","ref":"study51/stage3_ancibd/BRE024.AG_BRE027_t8","span":[10,71155633,81015896,"92.28","105.39"]}
+{"a":"BRE024.AG","b":"BRE027","kind":"link","ref":"study51/stage3_ancibd/BRE024.AG_BRE027_t9","span":[13,30271528,46288145,"23.5","46.66"]}
+{"a":"BRE024.AG","b":"BRE027","kind":"link","ref":"study51/stage3_ancibd/BRE024.AG_BRE027_t10","span":[14,69259502,81768974,"62.93","77.23"]}
+{"a":"BRE024.AG","b":"BRE027","kind":"link","ref":"study51/stage3_ancibd/BRE024.AG_BRE027_t11","span":[17,14464810,31746675,"38.07","51.4"]}
+{"a":"BRE024.AG","b":"BRE027","kind":"link","ref":"study51/stage3_ancibd/BRE024.AG_BRE027_t12","span":[18,59466730,71027541,"82.73","100.39"]}
+{"a":"BRE024.AG","b":"BRE027","kind":"link","ref":"study51/stage3_ancibd/BRE024.AG_BRE027_t13","span":[21,23508014,39269452,"20.15","43.03"]}
+{"a":"BRE024.AG","b":"BRE027","kind":"link","ref":"study51/stage3_ancibd/BRE024.AG_BRE027_t14","span":[21,41146524,46035601,"46.75","59.37"]}
+{"a":"BRE026.AG","b":"BRE027","kind":"link","ref":"study51/stage3_ancibd/BRE026.AG_BRE027_t1","span":[2,20655076,35955580,"43.24","60.63"]}
+{"a":"BRE026.AG","b":"BRE027","kind":"link","ref":"study51/stage3_ancibd/BRE026.AG_BRE027_t2","span":[2,46227925,59860928,"73.91","86.73"]}
+{"a":"BRE026.AG","b":"BRE027","kind":"link","ref":"study51/stage3_ancibd/BRE026.AG_BRE027_t3","span":[16,63919656,77762087,"83.22","96.16"]}
+{"a":"BRE026.AG","b":"I0562.AG","kind":"link","ref":"study51/stage3_ancibd/BRE026.AG_I0562.AG_t1","span":[3,124131844,139679616,"134.74","148.99"]}
+{"a":"BRE026.AG","b":"I0562.AG","kind":"link","ref":"study51/stage3_ancibd/BRE026.AG_I0562.AG_t2","span":[16,73384193,81888905,"90.18","108.41"]}
+{"a":"BRE026.AG","b":"I0562.AG","kind":"link","ref":"study51/stage3_ancibd/BRE026.AG_I0562.AG_t3","span":[18,26789086,50173001,"48.4","71.07"]}
+{"a":"BRE026.AG","b":"I0562.AG","kind":"link","ref":"study51/stage3_ancibd/BRE026.AG_I0562.AG_t4","span":[18,54983554,62032809,"74.11","86.45"]}
+{"a":"BRE027","b":"I0562.AG","kind":"link","ref":"study51/stage3_ancibd/BRE027_I0562.AG_t1","span":[3,28907429,62650124,"50.02","82.55"]}
+{"a":"BRE027","b":"I0562.AG","kind":"link","ref":"study51/stage3_ancibd/BRE027_I0562.AG_t2","span":[3,175121109,197815087,"184.56","223.25"]}
+{"a":"BRE027","b":"I0562.AG","kind":"link","ref":"study51/stage3_ancibd/BRE027_I0562.AG_t3","span":[7,135848396,151092775,"144.27","166.36"]}
+{"a":"BRE027","b":"I0562.AG","kind":"link","ref":"study51/stage3_ancibd/BRE027_I0562.AG_t4","span":[9,78551222,116867054,"74.24","122.74"]}
+{"a":"BRE027","b":"I0562.AG","kind":"link","ref":"study51/stage3_ancibd/BRE027_I0562.AG_t5","span":[10,26218395,53001872,"49.03","74.59"]}
+{"a":"BRE027","b":"I0562.AG","kind":"link","ref":"study51/stage3_ancibd/BRE027_I0562.AG_t6","span":[10,56218932,81166815,"79.53","105.8"]}
+{"a":"BRE027","b":"I0562.AG","kind":"link","ref":"study51/stage3_ancibd/BRE027_I0562.AG_t7","span":[16,11547873,21165220,"27.14","42.19"]}
+{"a":"BRE027","b":"I0562.AG","kind":"link","ref":"study51/stage3_ancibd/BRE027_I0562.AG_t8","span":[16,28490517,77758702,"56.62","96.15"]}
+{"a":"BRE027","b":"I0562.AG","kind":"link","ref":"study51/stage3_ancibd/BRE027_I0562.AG_t9","span":[17,16460969,35843050,"41.97","59.66"]}
+{"a":"CGG_2_021922.SG","b":"KDS-138_MNT","kind":"link","ref":"study51/stage3_ancibd/CGG_2_021922.SG_KDS-138_MNT_t1","span":[2,233995065,241167913,"249.17","265.95"]}
+{"a":"CGG_2_021922.SG","b":"KDS-138_MNT","kind":"link","ref":"study51/stage3_ancibd/CGG_2_021922.SG_KDS-138_MNT_t2","span":[4,94721315,173666450,"107.2","177.95"]}
+{"a":"CGG_2_021922.SG","b":"KDS-138_MNT","kind":"link","ref":"study51/stage3_ancibd/CGG_2_021922.SG_KDS-138_MNT_t3","span":[10,21290435,45695906,"43.11","64.21"]}
+{"a":"CGG_2_021922.SG","b":"KDS-138_MNT","kind":"link","ref":"study51/stage3_ancibd/CGG_2_021922.SG_KDS-138_MNT_t4","span":[13,26306434,67889386,"15.21","62.82"]}
+{"a":"CGG_2_021922.SG","b":"KDS-138_MNT","kind":"link","ref":"study51/stage3_ancibd/CGG_2_021922.SG_KDS-138_MNT_t5","span":[15,70852148,97585020,"88.35","128.12"]}
+{"a":"CGG_2_021922.SG","b":"KDS-138_MNT","kind":"link","ref":"study51/stage3_ancibd/CGG_2_021922.SG_KDS-138_MNT_t6","span":[17,16779412,36044277,"42.24","60"]}
+{"a":"I0562.AG","b":"SHI008","kind":"link","ref":"study51/stage3_ancibd/I0562.AG_SHI008_t1","span":[10,26896432,50372347,"50.22","70.59"]}
+{"a":"NUR002.AG","b":"SHI008","kind":"link","ref":"study51/stage3_ancibd/NUR002.AG_SHI008_t1","span":[7,47110803,71643055,"71.38","86.81"]}
+{"a":"AKB001.AG","b":"C4255.AG.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":518717,"parent":"unknown","source":"Study 48 cross-panel Adaptive Kinship 12 cM window (16/20 votes, both_alleles_excess=1)"}
+{"a":"AKB003","b":"BDY003.AG","copy":"unknown","detection":null,"evidence":"lead","kind":"arm","markers":159834,"parent":"unknown","source":"Study 51/53 cross-panel Kazakhstan bridge (GK onlyAB_4 +57.6/+16.5 LL)"}
+{"a":"AKB003","b":"NUR002.AG","copy":"unknown","detection":null,"evidence":"lead","kind":"arm","markers":303546,"parent":"unknown","source":"Study 51/53 cross-panel Tasmola bridge (pm TV 49.5 cM, GK onlyAB_4 +48.1/+20.6 LL, 22/22 LOCO)"}
+{"a":"BIR004","b":"DA17.SG","copy":"unknown","detection":null,"evidence":"lead","kind":"arm","markers":65258,"parent":"unknown","source":"Study 51/53 cross-panel Birlik-Kazakhstan bridge (GK onlyAB_3 +75.0/+19.6 LL)"}
+{"a":"BRE016","b":"BRE024.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":0,"parent":"unknown","source":"Study 51 Stage-3 GLIMPSE2+ancIBD cross-panel bridge (5 tracts >=12 cM, 74.7 cM total, raw-BAM verified)"}
+{"a":"BRE016","b":"BRE026.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":97414,"parent":"unknown","source":"Study 51 Stage-3 GLIMPSE2+ancIBD cross-panel bridge (9 tracts >=12 cM, 156.2 cM total, raw-BAM verified)"}
+{"a":"BRE016","b":"I0562.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":0,"parent":"unknown","source":"Study 51 Stage-3 GLIMPSE2+ancIBD cross-panel bridge (1 tracts >=12 cM, 18.3 cM total, raw-BAM verified)"}
+{"a":"BRE024.AG","b":"BRE027","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":76789,"parent":"unknown","source":"Study 51 Stage-3 GLIMPSE2+ancIBD cross-panel bridge (14 tracts >=12 cM, 233.6 cM total, raw-BAM verified)"}
+{"a":"BRE024.AG","b":"I0562.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":183638,"parent":"unknown","source":"Study 48 cross-panel Adaptive Kinship 12 cM window (20/20 votes, both_alleles_excess=1)"}
+{"a":"BRE025.AG","b":"I0563.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":416037,"parent":"unknown","source":"Study 48 cross-panel Adaptive Kinship 12 cM window (20/20 votes, both_alleles_excess=1)"}
+{"a":"BRE026.AG","b":"BRE027","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":0,"parent":"unknown","source":"Study 51 Stage-3 GLIMPSE2+ancIBD cross-panel bridge (3 tracts >=12 cM, 43.1 cM total, raw-BAM verified)"}
+{"a":"BRE026.AG","b":"I0562.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":0,"parent":"unknown","source":"Study 51 Stage-3 GLIMPSE2+ancIBD cross-panel bridge (4 tracts >=12 cM, 67.5 cM total, raw-BAM verified)"}
+{"a":"BRE027","b":"I0562.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":290166,"parent":"unknown","source":"Study 51 Stage-3 GLIMPSE2+ancIBD cross-panel bridge (9 tracts >=12 cM, 265.9 cM total, raw-BAM verified)"}
+{"a":"BSB002.AG","b":"MJ-56.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":101977,"parent":"unknown","source":"Study 48 cross-panel Adaptive Kinship 12 cM window (20/20 votes, both_alleles_excess=1)"}
+{"a":"C2042.AG","b":"I6263.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":516818,"parent":"unknown","source":"Study 48 cross-panel Adaptive Kinship 12 cM window (15/20 votes, both_alleles_excess=1)"}
+{"a":"C4255.AG.SG","b":"KSH001.AG","copy":"unknown","detection":null,"evidence":"lead","kind":"arm","markers":0,"parent":"unknown","source":"Study 46/48 cross-border Tasmola-Xinjiang clan bridge (TV trio AKB001:branches_3_2 +6.73 LL, 0/135-null tracts)"}
+{"a":"C4255.AG.SG","b":"NUR002.AG","copy":"unknown","detection":null,"evidence":"lead","kind":"arm","markers":0,"parent":"unknown","source":"Study 46/48 cross-border Tasmola-Xinjiang clan bridge (32.4 cM 4-way chr10, 0/135 null, GK +28.5/+8.3 LL)"}
+{"a":"CGG_2_021922.SG","b":"KDS-138_MNT","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":390464,"parent":"unknown","source":"Study 51 Stage-3 GLIMPSE2+ancIBD cross-panel bridge (6 tracts >=12 cM, 213.8 cM total, raw-BAM verified)"}
+{"a":"ESZ001.AG","b":"KOT002","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":206302,"parent":"unknown","source":"Study 51/53 cross-panel Kazakhstan Saka bridge (0/135-null 4-way pHMM, 22/22 TV LOCO)"}
+{"a":"ESZ003.AG","b":"KOT002","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":181167,"parent":"unknown","source":"Study 51/53 cross-panel Kazakhstan Saka bridge (0/135-null 4-way pHMM, 22/22 TV LOCO)"}
+{"a":"I0562.AG","b":"SHI008","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":0,"parent":"unknown","source":"Study 51 Stage-3 GLIMPSE2+ancIBD cross-panel bridge (1 tracts >=12 cM, 20.4 cM total, raw-BAM verified)"}
+{"a":"I19121.AG","b":"I33844.TW","copy":"unknown","detection":null,"evidence":"lead","kind":"arm","markers":583726,"parent":"unknown","source":"Study 49/53 ~600-yr diachronic Uralic ancestral haplotype bridge (pm 102.5/88.5 cM, GK +7.8/+11.5 LL, 22/22 LOCO)"}
+{"a":"NUR002.AG","b":"SHI008","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":0,"parent":"unknown","source":"Study 51 Stage-3 GLIMPSE2+ancIBD cross-panel bridge (1 tracts >=12 cM, 15.4 cM total, raw-BAM verified)"}
+{"a":"OFU-168_MNT","b":"TMH-509.SG","copy":"unknown","detection":null,"evidence":"recorded","kind":"arm","markers":399436,"parent":"unknown","source":"Schuetz 2025 4th-degree Sarmatian-Avar control (506.2 cM ancIBD >=12 cM; Study 51/53 blind recovery, GK +100.8/+54.3 LL)"}
+{"a":"OFU-168_MNT","b":"TMH-798.SG","copy":"unknown","detection":null,"evidence":"recorded","kind":"arm","markers":0,"parent":"unknown","source":"Schuetz 2025 5th-degree Sarmatian-Avar control (258.8 cM ancIBD >=12 cM; Study 51 GK +31.9/+6.8 LL)"}
+{"a":"OFU-422_MNT","b":"SZOD1-829.SG","copy":"unknown","detection":null,"evidence":"recorded","kind":"arm","markers":0,"parent":"unknown","source":"Schuetz 2025 Sarmatian-Avar control (123.1 cM ancIBD >=12 cM; Study 51 GK +22.9/+11.7 LL)"}
+{"a":"OFU-422_MNT","b":"TMH-199.SG","copy":"unknown","detection":null,"evidence":"recorded","kind":"arm","markers":0,"parent":"unknown","source":"Schuetz 2025 4th-degree Sarmatian-Avar control (341.5 cM ancIBD >=12 cM; Study 51 14/20 votes, GK +45.2/+15.5 LL)"}

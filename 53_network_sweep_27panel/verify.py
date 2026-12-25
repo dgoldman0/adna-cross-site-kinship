@@ -4,7 +4,9 @@ from __future__ import annotations
 
 import argparse
 import csv
+from decimal import Decimal
 from hashlib import sha256
+import json
 from pathlib import Path
 import re
 
@@ -44,6 +46,7 @@ def main() -> None:
         OUT / "cross_panel_validated.tsv",
         OUT / "cross_panel_tracts.tsv",
         OUT / "bundle_inputs.tsv",
+        OUT / "evidence_layer.jsonl",
         HERE / "figures/study53_network_sweep_27panel.png",
         HERE / "figures/study53_network_sweep_27panel.pdf",
     ]
@@ -110,6 +113,34 @@ def main() -> None:
     non_prior_4w = [r for r in val if r["prior_record"] == "none" and float(r["total_4way_cm"]) > 0]
     assert not non_prior_4w, f"Unexpected non-prior 4-way hit: {non_prior_4w}"
 
+    # 3b. Portable canonical-registry-v1 evidence_layer.jsonl contract
+    ev_lines = [json.loads(line) for line in (OUT / "evidence_layer.jsonl").read_text(encoding="utf-8").splitlines() if line.strip()]
+    assert len(ev_lines) > 1
+    hdr = ev_lines[0]
+    assert hdr.get("kind") == "evidence_layer" and hdr.get("schema") == 1
+    assert hdr.get("build") == "GRCh37" and hdr.get("map_id") == "grch37_1240k_std" and hdr.get("min_cm") == "4"
+    pchecks = [r for r in ev_lines[1:] if r.get("kind") == "person_check"]
+    elinks = [r for r in ev_lines[1:] if r.get("kind") == "link"]
+    earms = [r for r in ev_lines[1:] if r.get("kind") == "arm"]
+    assert len(pchecks) == 33 and len(elinks) == 62 and len(earms) == 27, (
+        f"Unexpected evidence_layer counts: pchecks={len(pchecks)}, links={len(elinks)}, arms={len(earms)}"
+    )
+    assert len(ev_lines) == 1 + len(pchecks) + len(elinks) + len(earms)
+    checked_ids = {r["id"] for r in pchecks}
+    link_pairs = set()
+    for lk in elinks:
+        assert {lk["a"], lk["b"]} <= checked_ids
+        c, sbp, ebp, scm, ecm = lk["span"]
+        assert 1 <= int(c) <= 22 and int(sbp) < int(ebp) and Decimal(str(ecm)) - Decimal(str(scm)) >= Decimal("12")
+        link_pairs.add(tuple(sorted((lk["a"], lk["b"]))))
+    assert len(link_pairs) == 17, f"Expected 17 linked cross-panel pairs, got {len(link_pairs)}"
+    assert ("ESZ001.AG", "KOT002") in link_pairs and ("ESZ003.AG", "KOT002") in link_pairs
+    assert ("BRE024.AG", "I0562.AG") in link_pairs and ("BRE025.AG", "I0563.AG") in link_pairs
+    # TMH-509.SG carries grch37_jewish_imputed links so OFU-168_MNT x TMH-509.SG must be arm-only
+    assert ("OFU-168_MNT", "TMH-509.SG") not in link_pairs
+    arm_pairs = {tuple(sorted((r["a"], r["b"]))) for r in earms}
+    assert ("OFU-168_MNT", "TMH-509.SG") in arm_pairs
+
     # 4. Optional registry SHA verification
     if args.registry is not None:
         rel_dir = args.registry / "releases" / RELEASE
@@ -120,14 +151,15 @@ def main() -> None:
 
     # 5. Public-data boundary check across tracked scripts & docs
     bad_pat = re.compile("|".join(["/" + "media/", "/" + "home/", "jewish-" + "genetics", "dna-" + "analysis"]))
-    for fp in [HERE / "DESIGN.md", HERE / "README.md", *HERE.glob("*.py")]:
+    for fp in [HERE / "DESIGN.md", HERE / "README.md", *HERE.glob("*.py"), OUT / "evidence_layer.jsonl"]:
         txt = fp.read_text(encoding="utf-8")
         assert not bad_pat.search(txt), f"Private/local path leaked in {fp}"
 
     print(
         f"PASS: Study 53 verified (release={RELEASE[:12]}, profiles=8180/8173 screened, "
         f"xpanel_id=0, controls=2278/2364, exact_180yr=7347 [cw=122, dual=13], "
-        f"stage2=99 [17 prior/known, 82 zero-4way], tracts=14, public_boundary=OK)"
+        f"stage2=99 [17 prior/known, 82 zero-4way], tracts=14, "
+        f"evidence_layer=33pc/62links/27arms, public_boundary=OK)"
     )
 
 
