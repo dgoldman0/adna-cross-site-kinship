@@ -1,0 +1,17 @@
+trio_label	members	sites	peer_pool	refs	markers	sites_n	peak_ll	top_templates	n_within_2ll	centres_within_2ll	gain_over_single_pair
+Polgar_I16551_I16560_I29888	I16551.AG,I16560.AG,I29888.TW	Polgár-Csöszhalom;Polgár-Nagy-Kasziba, M3-12	out_local_ce_neo	30	all		1357.7629	I29888.TW:separate_1_1	1	I29888.TW	1357.7629
+Polgar_I16551_I16560_I29888	I16551.AG,I16560.AG,I29888.TW	Polgár-Csöszhalom;Polgár-Nagy-Kasziba, M3-12	out_local_ce_neo	30	tv		729.465	I29888.TW:separate_1_1	1	I29888.TW	729.465
+Gorzsa_HGO26_I0449_NEO148	HGO-26.SG,I0449.AG,NEO148.SG	Gorzsa Cukormajor;Hódmezővásárhely-Gorzsa-Homokbánya;Hódmezővásárhely-Gorzsa-unknown-site-2	out_local_ce_neo	30	all		397.5308	I0449.AG:branches_2_1	3	I0449.AG	125.8796
+Gorzsa_HGO26_I0449_NEO148	HGO-26.SG,I0449.AG,NEO148.SG	Gorzsa Cukormajor;Hódmezővásárhely-Gorzsa-Homokbánya;Hódmezővásárhely-Gorzsa-unknown-site-2	out_local_ce_neo	30	tv		245.8155	I0449.AG:branches_2_1	3	I0449.AG	87.6624
+Oberbipp_MX150_MX187_MX182	MX150.AG,MX182.AG,MX187.AG	Oberbipp Horgen	out_local_ce_neo	30	all		480.7365	MX150.AG:branches_2_1	3	MX150.AG	407.1393
+Oberbipp_MX150_MX187_MX182	MX150.AG,MX182.AG,MX187.AG	Oberbipp Horgen	out_local_ce_neo	30	tv		183.5381	MX187.AG:descent_1_2,MX187.AG:reverse_1_2	4	MX150.AG,MX187.AG	161.1545
+Oberbipp_MX150_MX187_MX183	MX150.AG,MX183.AG,MX187.AG	Oberbipp Horgen	out_local_ce_neo	30	all		384.054	MX150.AG:branches_2_1	3	MX150.AG	330.32
+Oberbipp_MX150_MX187_MX183	MX150.AG,MX183.AG,MX187.AG	Oberbipp Horgen	out_local_ce_neo	30	tv		146.1697	MX150.AG:branches_2_1	3	MX150.AG	120.8496
+Oberbipp_MX150_MX187_MX209	MX150.AG,MX187.AG,MX209.AG	Oberbipp Horgen	out_local_ce_neo	30	all		460.7581	MX150.AG:descent_1_2,MX150.AG:reverse_1_2	3	MX150.AG	208.5818
+Oberbipp_MX150_MX187_MX209	MX150.AG,MX187.AG,MX209.AG	Oberbipp Horgen	out_local_ce_neo	30	tv		176.9284	MX150.AG:branches_1_1	1	MX150.AG	79.6299
+Oberbipp_MX183_MX187_MX211	MX183.AG,MX187.AG,MX211.AG	Oberbipp Horgen	out_local_ce_neo	30	all		547.3718	MX183.AG:descent_3_2,MX183.AG:reverse_3_2	8	MX183.AG,MX211.AG	473.1513
+Oberbipp_MX183_MX187_MX211	MX183.AG,MX187.AG,MX211.AG	Oberbipp Horgen	out_local_ce_neo	30	tv		242.8711	MX183.AG:descent_2_2,MX183.AG:reverse_2_2	8	MX183.AG,MX211.AG	215.3406
+Oberbipp_MX150_MX187_MX212	MX150.AG,MX187.AG,MX212.AG	Oberbipp Horgen	out_local_ce_neo	30	all		757.265	MX187.AG:descent_1_1,MX187.AG:reverse_1_1	3	MX187.AG	489.0901
+Oberbipp_MX150_MX187_MX212	MX150.AG,MX187.AG,MX212.AG	Oberbipp Horgen	out_local_ce_neo	30	tv		296.9104	MX187.AG:branches_1_1	3	MX187.AG	196.6527
+GrossFredenwalde_GFW001_007_008	GFW001.AG,GFW007.AG,GFW008.AG	Gross Fredenwalde	out_local_ce_neo	30	all		1126.4255	siblings	1	none	44.9987
+GrossFredenwalde_GFW001_007_008	GFW001.AG,GFW007.AG,GFW008.AG	Gross Fredenwalde	out_local_ce_neo	30	tv		566.3153	GFW007.AG:branches_1_2	3	GFW007.AG	29.0698

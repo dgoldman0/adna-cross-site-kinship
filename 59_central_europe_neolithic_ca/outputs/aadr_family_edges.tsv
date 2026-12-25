@@ -1,0 +1,261 @@
+a	b	master_a	master_b	site_a	site_b	country_a	country_b	aadr_relation	raw_token
+DER002.SG	DER006.AG	DER002	DER006	Derenburg-Meerenstieg-2	Derenburg-Meerenstieg-2	Germany	Germany	2.0d	2.0d:DER002:DER006
+DER002.SG	DER013.AG	DER002	DER013	Derenburg-Meerenstieg-2	Derenburg-Meerenstieg-2	Germany	Germany	2.0d	2.0d:DER002:DER013
+DER003.AG	DER006.AG	DER003	DER006	Derenburg-Meerenstieg-2	Derenburg-Meerenstieg-2	Germany	Germany	2.0d	2.0d:DER003:DER006
+DER011.AG	DER022.AG	DER011	DER022	Derenburg-Meerenstieg-2	Derenburg-Meerenstieg-2	Germany	Germany	1.0d mother-son	1.0d mother-son:DER011:DER022
+DER012.AG	DER014.AG	DER012	DER014	Derenburg-Meerenstieg-2	Derenburg-Meerenstieg-2	Germany	Germany	2.0d	2.0d:DER012:DER014
+DER012.AG	DER015.AG	DER012	DER015	Derenburg-Meerenstieg-2	Derenburg-Meerenstieg-2	Germany	Germany	2.0d	2.0d:DER012:DER015
+DER014.AG	DER015.AG	DER014	DER015	Derenburg-Meerenstieg-2	Derenburg-Meerenstieg-2	Germany	Germany	1.0d siblings	1.0d siblings:DER014:DER015
+DER018.AG	DER019.AG	DER018	DER019	Derenburg-Meerenstieg-2	Derenburg-Meerenstieg-2	Germany	Germany	1.0d	1.0d:DER018:DER019
+DER026.AG	DER035.AG	DER026	DER035	Derenburg-Meerenstieg-2	Derenburg-Meerenstieg-2	Germany	Germany	2.5d	2.5d:DER026:DER035
+GFW001.AG	GFW007.AG	GFW001	GFW007	Gross Fredenwalde	Gross Fredenwalde	Germany	Germany	1.0d	1.0d:GFW001:GFW007
+HGO-26.SG	I0449.AG	HGO-26	I0449	Hódmezővásárhely-Gorzsa-unknown-site-2	Hódmezővásárhely-Gorzsa-Homokbánya	Hungary	Hungary	2.0d	2.0d:HGO-26:I0449
+I10006.AG	I5102.SG	I10006	I5102	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10006:I5102
+I10007.AG	I10008.AG	I10007	I10008	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10007:I10008
+I10007.AG	I10009.AG	I10007	I10009	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	1.0d father-son	1.0d father-son:I10007:I10009
+I10007.AG	I10010.AG	I10007	I10010	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10007:I10010
+I10007.AG	I10356.AG	I10007	I10356	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	1.0d father-daughter	1.0d father-daughter:I10007:I10356
+I10007.AG	I21849.AG	I10007	I21849	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	3.0d	3.0d:I10007:I21849
+I10007.AG	I5106.AG	I10007	I5106	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10007:I5106
+I10007.AG	I8799.AG	I10007	I8799	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10007:I8799
+I10008.AG	I10009.AG	I10008	I10009	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10008:I10009
+I10008.AG	I10012.AG	I10008	I10012	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10008:I10012
+I10008.AG	I10356.AG	I10008	I10356	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10008:I10356
+I10008.AG	I21849.AG	I10008	I21849	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	3.0d	3.0d:I10008:I21849
+I10009.AG	I10010.AG	I10009	I10010	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10009:I10010
+I10009.AG	I10012.AG	I10009	I10012	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	1.0d son-mother	1.0d son-mother:I10009:I10012
+I10009.AG	I10356.AG	I10009	I10356	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	1.0d siblings	1.0d siblings:I10009:I10356
+I10009.AG	I21849.AG	I10009	I21849	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	3.0d	3.0d:I10009:I21849
+I10009.AG	I5106.AG	I10009	I5106	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10009:I5106
+I10009.AG	I5107.SG	I10009	I5107	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10009:I5107
+I10009.AG	I8799.AG	I10009	I8799	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10009:I8799
+I10010.AG	I10356.AG	I10010	I10356	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10010:I10356
+I10010.AG	I21849.AG	I10010	I21849	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	3.0d	3.0d:I10010:I21849
+I10010.AG	I5106.AG	I10010	I5106	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10010:I5106
+I10010.AG	I8799.AG	I10010	I8799	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10010:I8799
+I10012.AG	I10356.AG	I10012	I10356	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	1.0d mother-daughter	1.0d mother-daughter:I10012:I10356
+I10012.AG	I21849.AG	I10012	I21849	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	3.0d	3.0d:I10012:I21849
+I10012.AG	I5107.SG	I10012	I5107	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10012:I5107
+I10014.AG	I10129.AG	I10014	I10129	Polgár-Csőszhalom	Polgár-Csőszhalom	Hungary	Hungary	1.0d sisters	1.0d sisters:I10014:I10129
+I10014.AG	I18693.AG	I10014	I18693	Polgár-Csőszhalom	Polgár-Csőszhalom	Hungary	Hungary	2.5d	2.5d:I10014:I18693
+I10016.AG	I10131.AG	I10016	I10131	Polgár-Csőszhalom	Polgár-Csőszhalom	Hungary	Hungary	1.0d son-mother	1.0d son-mother:I10016:I10131
+I10016.AG	I16541.AG	I10016	I16541	Polgár-Csőszhalom	Polgár-Csőszhalom	Hungary	Hungary	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):I10016:I16541
+I10017.AG	I16529.AG	I10017	I16529	Polgár-Csőszhalom	Polgár-Csőszhalom	Hungary	Hungary	1.0d sisters	1.0d sisters:I10017:I16529
+I10129.AG	I18693.AG	I10129	I18693	Polgár-Csőszhalom	Polgár-Csőszhalom	Hungary	Hungary	2.5d	2.5d:I10129:I18693
+I10356.AG	I21849.AG	I10356	I21849	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	3.0d	3.0d:I10356:I21849
+I10356.AG	I5106.AG	I10356	I5106	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10356:I5106
+I10356.AG	I8799.AG	I10356	I8799	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I10356:I8799
+I11873.AG	I14178.AG	I11873	I14178	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I11873:I14178
+I11873.AG	I16007.AG	I11873	I16007	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I11873:I16007
+I11929.AG	I17909.AG	I11929	I17909	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	2.5d	2.5d:I11929:I17909
+I11929.AG	I17910.AG	I11929	I17910	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	2.5d	2.5d:I11929:I17910
+I11933.AG	I17910.AG	I11933	I17910	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	2.5d	2.5d:I11933:I17910
+I11933.AG	I21824.AG	I11933	I21824	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	1.0d	1.0d:I11933:I21824
+I11933.AG	I21897.AG	I11933	I21897	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	2.5d	2.5d:I11933:I21897
+I14147.AG	I16522.AG	I14147	I16522	Aszód-Papiföldek	Aszód-Papiföldek	Hungary	Hungary	1.0d siblings	1.0d siblings:I14147:I16522
+I14151.AG	I14154.AG	I14151	I14154	Aszód-Papiföldek	Aszód-Papiföldek	Hungary	Hungary	2.5d	2.5d:I14151:I14154
+I14152.AG	I16534.AG	I14152	I16534	Aszód-Papiföldek	Aszód-Papiföldek	Hungary	Hungary	2.5d	2.5d:I14152:I16534
+I14177.AG	I16245.AG	I14177	I16245	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I14177:I16245
+I14178.AG	I16007.AG	I14178	I16007	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	1.0d siblings	1.0d siblings:I14178:I16007
+I14180.AG	I14183.AG	I14180	I14183	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I14180:I14183
+I14180.AG	I14600.AG	I14180	I14600	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I14180:I14600
+I14180.AG	I17538.AG	I14180	I17538	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):I14180:I17538
+I14183.AG	I14600.AG	I14183	I14600	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I14183:I14600
+I14183.AG	I18091.AG	I14183	I18091	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I14183:I18091
+I14183.AG	I18144.AG	I14183	I18144	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I14183:I18144
+I14190.AG	I7197.AG	I14190	I7197	Praha-Jinonice	Praha-Zahradnictví	Czechia	Czechia	2.5d	2.5d:I14190:I7197
+I14599.AG	I16009.AG	I14599	I16009	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	1.0d mother-daughter	1.0d mother-daughter:I14599:I16009
+I14600.AG	I16011.AG	I14600	I16011	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I14600:I16011
+I14600.AG	I18091.AG	I14600	I18091	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	1.0d	1.0d:I14600:I18091
+I14600.AG	I18144.AG	I14600	I18144	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I14600:I18144
+I1550.AG	I2020.AG	I1550	I2020	Halberstadt-Sonntagsfeld	Halberstadt-Sonntagsfeld	Germany	Germany	1.5d	1.5d:I1550:I2020
+I16008.AG	I16246.AG	I16008	I16246	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	1.0d mother-daughter	1.0d mother-daughter:I16008:I16246
+I16009.AG	I17339.AG	I16009	I17339	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I16009:I17339
+I16011.AG	I18091.AG	I16011	I18091	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I16011:I18091
+I16011.AG	I18144.AG	I16011	I18144	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I16011:I18144
+I16013.AG	I16015.AG	I16013	I16015	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I16013:I16015
+I16016.AG	I17345.SG	I16016	I17345	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I16016:I17345
+I16241.AG	I17545.AG	I16241	I17545	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	1.0d son-mother	1.0d son-mother:I16241:I17545
+I16542.AG	I16543.SG	I16542	I16543	Polgár-Csőszhalom	Polgár-Csőszhalom	Hungary	Hungary	2.5d	2.5d:I16542:I16543
+I16551.AG	I29888.TW	I16551	I29888	Polgár-Nagy-Kasziba, M3-12	Polgár-Csöszhalom	Hungary	Hungary	1.0d mother-daughter	1.0d mother-daughter:I16551:I29888
+I16560.AG	I29888.TW	I16560	I29888	Polgár-Nagy-Kasziba, M3-12	Polgár-Csöszhalom	Hungary	Hungary	1.0d father-daughter	1.0d father-daughter:I16560:I29888
+I17344.AG	I17345.SG	I17344	I17345	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I17344:I17345
+I17538.AG	I18093.AG	I17538	I18093	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I17538:I18093
+I17545.AG	I18144.AG	I17545	I18144	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I17545:I18144
+I17909.AG	I17910.AG	I17909	I17910	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	2.5d	2.5d:I17909:I17910
+I17909.AG	I21897.AG	I17909	I21897	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	2.5d	2.5d:I17909:I21897
+I17910.AG	I21824.AG	I17910	I21824	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	3.0d	3.0d:I17910:I21824
+I17910.AG	I21897.AG	I17910	I21897	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	1.0d siblings	1.0d siblings:I17910:I21897
+I17911.AG	I18695.AG	I17911	I18695	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	2.5d	2.5d:I17911:I18695
+I17933.AG	I17941.AG	I17933	I17941	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	2.5d	2.5d:I17933:I17941
+I17934.AG	I17936.AG	I17934	I17936	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	2.5d	2.5d:I17934:I17936
+I17934.AG	I18640.AG	I17934	I18640	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	2.5d	2.5d:I17934:I18640
+I17934.AG	I29883.TW	I17934	I29883	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	2.5d	2.5d:I17934:I29883
+I17934.AG	I29884.TW	I17934	I29884	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	2.5d	2.5d:I17934:I29884
+I17934.AG	I29885.TW	I17934	I29885	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	2.5d	2.5d:I17934:I29885
+I17936.AG	I17937.AG	I17936	I17937	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	2.5d	2.5d:I17936:I17937
+I17936.AG	I18640.AG	I17936	I18640	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	2.5d	2.5d:I17936:I18640
+I17939.AG	I17941.AG	I17939	I17941	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	2.5d	2.5d:I17939:I17941
+I17940.AG	I18637.AG	I17940	I18637	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	1.0d brothers	1.0d brothers:I17940:I18637
+I17950.AG	I21847.AG	I17950	I21847	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	3.0d	3.0d:I17950:I21847
+I18091.AG	I18144.AG	I18091	I18144	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	1.0d	1.0d:I18091:I18144
+I18097.AG	I18144.AG	I18097	I18144	Nitra-Horné-Krškany	Nitra-Horné-Krškany	Slovakia	Slovakia	2.5d	2.5d:I18097:I18144
+I18640.AG	I29883.TW	I18640	I29883	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	2.0d	2.0d:I18640:I29883
+I18640.AG	I29884.TW	I18640	I29884	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	2.0d	2.0d:I18640:I29884
+I18640.AG	I29885.TW	I18640	I29885	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	2.0d	2.0d:I18640:I29885
+I18641.AG	I29883.TW	I18641	I29883	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	2.0d	2.0d:I18641:I29883
+I18641.AG	I29884.TW	I18641	I29884	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	2.0d	2.0d:I18641:I29884
+I18641.AG	I29885.TW	I18641	I29885	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	2.0d	2.0d:I18641:I29885
+I18656.AG	I18696.AG	I18656	I18696	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	2.5d	2.5d:I18656:I18696
+I18656.AG	I21842.AG	I18656	I21842	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	2.0d	2.0d:I18656:I21842
+I18657.AG	I21847.AG	I18657	I21847	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	3.0d	3.0d:I18657:I21847
+I18658.AG	I18662.AG	I18658	I18662	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	2.5d	2.5d:I18658:I18662
+I18658.AG	I21825.AG	I18658	I21825	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	1.0d father-son	1.0d father-son:I18658:I21825
+I18659.AG	I18662.AG	I18659	I18662	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	2.5d	2.5d:I18659:I18662
+I18659.AG	I21840.AG	I18659	I21840	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	3.0d	3.0d:I18659:I21840
+I18660.AG	I21898.AG	I18660	I21898	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	1.0d daughter-father	1.0d daughter-father:I18660:I21898
+I18660.AG	I21902.AG	I18660	I21902	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	1.0d siblings	1.0d siblings:I18660:I21902
+I18662.AG	I21840.AG	I18662	I21840	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	1.0d son-mother	1.0d son-mother:I18662:I21840
+I18662.AG	I21844.AG	I18662	I21844	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	2.0d	2.0d:I18662:I21844
+I18695.AG	I21827.AG	I18695	I21827	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	1.0d mother-son	1.0d mother-son:I18695:I21827
+I2016.AG	I2036.AG	I2016	I2036	Halberstadt-Sonntagsfeld	Halberstadt-Sonntagsfeld	Germany	Germany	1.5d	1.5d:I2016:I2036
+I21765.AG	I21767.AG	I21765	I21767	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	3.0d	3.0d:I21765:I21767
+I21824.AG	I21897.AG	I21824	I21897	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	3.0d	3.0d:I21824:I21897
+I21825.AG	I21826.AG	I21825	I21826	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	1.0d son-mother	1.0d son-mother:I21825:I21826
+I21840.AG	I21844.AG	I21840	I21844	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	2.0d	2.0d:I21840:I21844
+I21841.AG	I21843.AG	I21841	I21843	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	1.0d brothers	1.0d brothers:I21841:I21843
+I21843.AG	I21901.AG	I21843	I21901	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	3.0d	3.0d:I21843:I21901
+I21849.AG	I5106.AG	I21849	I5106	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	3.0d	3.0d:I21849:I5106
+I21849.AG	I5107.SG	I21849	I5107	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	3.0d	3.0d:I21849:I5107
+I21849.AG	I8799.AG	I21849	I8799	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	3.0d	3.0d:I21849:I8799
+I21896.AG	I21910.AG	I21896	I21910	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I21896:I21910
+I21898.AG	I21902.AG	I21898	I21902	Polgár-Ferenci-hát	Polgár-Ferenci-hát	Hungary	Hungary	1.0d father-son	1.0d father-son:I21898:I21902
+I21910.AG	I5099.SG	I21910	I5099	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I21910:I5099
+I2368.AG	I2369.AG	I2368	I2369	Budakalász-Luppa-csárda	Budakalász-Luppa-csárda	Hungary	Hungary	2.5d	2.5d:I2368:I2369
+I24016.AG	I30411.TW	I24016	I30411	Asparn Schletz	Asparn Schletz	Austria	Austria	1.0d siblings	1.0d siblings:I24016:I30411
+I24018.AG	I24026.AG	I24018	I24026	Asparn Schletz	Asparn Schletz	Austria	Austria	2.5d	2.5d:I24018:I24026
+I24021.AG	I24904.AG	I24021	I24904	Asparn Schletz	Asparn Schletz	Austria	Austria	2.0d	2.0d:I24021:I24904
+I24027.AG	I30411.TW	I24027	I30411	Asparn Schletz	Asparn Schletz	Austria	Austria	2.5d	2.5d:I24027:I30411
+I24272.AG	I24884.AG	I24272	I24884	Asparn Schletz	Asparn Schletz	Austria	Austria	2.0d	2.0d:I24272:I24884
+I24280.AG.TW	I24892.AG	I24280	I24892	Asparn Schletz	Asparn Schletz	Austria	Austria	1.0d	1.0d:I24280:I24892
+I24906.AG	I25332.AG	I24906	I25332	Asparn Schletz	Asparn Schletz	Austria	Austria	1.0d siblings	1.0d siblings:I24906:I25332
+I2746.AG	VM-33.SG	I2746	VM-33	Vésztő-Mágor	Vésztő‒Mágori-halom	Hungary	Hungary	2.0d	2.0d:I2746:VM-33
+I2752.AG	I2755.AG	I2752	I2755	Balatonlelle-Felső-Gamász	Balatonlelle-Felső-Gamász	Hungary	Hungary	2.5d	2.5d:I2752:I2755
+I29883.TW	I29884.TW	I29883	I29884	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	1.0d brothers	1.0d brothers:I29883:I29884
+I29883.TW	I29885.TW	I29883	I29885	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	1.0d brothers	1.0d brothers:I29883:I29885
+I29884.TW	I29885.TW	I29884	I29885	Rákóczifalva-Bivaly-Tó	Rákóczifalva-Bivaly-Tó	Hungary	Hungary	1.0d brothers	1.0d brothers:I29884:I29885
+I5099.SG	I8793.AG	I5099	I8793	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	1.0d mother-son	1.0d mother-son:I5099:I8793
+I5099.SG	I8794.AG	I5099	I8794	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	1.0d mother-son	1.0d mother-son:I5099:I8794
+I5099.SG	I8795.AG	I5099	I8795	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I5099:I8795
+I5106.AG	I8799.AG	I5106	I8799	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I5106:I8799
+I8793.AG	I8794.AG	I8793	I8794	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	1.0d brothers	1.0d brothers:I8793:I8794
+I8793.AG	I8795.AG	I8793	I8795	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I8793:I8795
+I8794.AG	I8795.AG	I8794	I8795	Polgár-Basatanya	Polgár-Basatanya	Hungary	Hungary	2.5d	2.5d:I8794:I8795
+KH150189_KH150632_KH150636.SG	KH150197.SG	KH150189_KH150632_KH150636	KH150197	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150189_KH150632_KH150636:KH150197
+KH150189_KH150632_KH150636.SG	KH150198.SG	KH150189_KH150632_KH150636	KH150198	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150189_KH150632_KH150636:KH150198
+KH150189_KH150632_KH150636.SG	KH150630.SG	KH150189_KH150632_KH150636	KH150630	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150189_KH150632_KH150636:KH150630
+KH150189_KH150632_KH150636.SG	KH150639.SG	KH150189_KH150632_KH150636	KH150639	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150189_KH150632_KH150636:KH150639
+KH150189_KH150632_KH150636.SG	KH150641.SG	KH150189_KH150632_KH150636	KH150641	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150189_KH150632_KH150636:KH150641
+KH150189_KH150632_KH150636.SG	KH180045.SG	KH150189_KH150632_KH150636	KH180045	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150189_KH150632_KH150636:KH180045
+KH150190.SG	KH150208_KH150210.SG	KH150190	KH150208_KH150210	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150190:KH150208_KH150210
+KH150190.SG	KH150418.SG	KH150190	KH150418	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150190:KH150418
+KH150190.SG	KH150613_KH180043.SG	KH150190	KH150613_KH180043	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150190:KH150613_KH180043
+KH150190.SG	KH150629.SG	KH150190	KH150629	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150190:KH150629
+KH150190.SG	KH150633.SG	KH150190	KH150633	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.0d	2.0d:KH150190:KH150633
+KH150193_KH150286.SG	KH150640.SG	KH150193_KH150286	KH150640	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.0d	2.0d:KH150193_KH150286:KH150640
+KH150195_KH150196_KH150616.SG	KH150204_KH150634.SG	KH150195_KH150196_KH150616	KH150204_KH150634	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150195_KH150196_KH150616:KH150204_KH150634
+KH150195_KH150196_KH150616.SG	KH150626.SG	KH150195_KH150196_KH150616	KH150626	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150195_KH150196_KH150616:KH150626
+KH150197.SG	KH150198.SG	KH150197	KH150198	Niedertiefenbach	Niedertiefenbach	Germany	Germany	1.0d	1.0d:KH150197:KH150198
+KH150197.SG	KH150418.SG	KH150197	KH150418	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150197:KH150418
+KH150197.SG	KH150422.SG	KH150197	KH150422	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150197:KH150422
+KH150197.SG	KH150613_KH180043.SG	KH150197	KH150613_KH180043	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150197:KH150613_KH180043
+KH150197.SG	KH150620.SG	KH150197	KH150620	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150197:KH150620
+KH150197.SG	KH150622.SG	KH150197	KH150622	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150197:KH150622
+KH150197.SG	KH150623.SG	KH150197	KH150623	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150197:KH150623
+KH150197.SG	KH150630.SG	KH150197	KH150630	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.0d	2.0d:KH150197:KH150630
+KH150197.SG	KH150639.SG	KH150197	KH150639	Niedertiefenbach	Niedertiefenbach	Germany	Germany	1.0d	1.0d:KH150197:KH150639
+KH150197.SG	KH150640.SG	KH150197	KH150640	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150197:KH150640
+KH150197.SG	KH150641.SG	KH150197	KH150641	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150197:KH150641
+KH150197.SG	KH180045.SG	KH150197	KH180045	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.0d	2.0d:KH150197:KH180045
+KH150198.SG	KH150418.SG	KH150198	KH150418	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150198:KH150418
+KH150198.SG	KH150621.SG	KH150198	KH150621	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150198:KH150621
+KH150198.SG	KH150630.SG	KH150198	KH150630	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.0d	2.0d:KH150198:KH150630
+KH150198.SG	KH150639.SG	KH150198	KH150639	Niedertiefenbach	Niedertiefenbach	Germany	Germany	1.0d	1.0d:KH150198:KH150639
+KH150198.SG	KH150641.SG	KH150198	KH150641	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150198:KH150641
+KH150198.SG	KH180045.SG	KH150198	KH180045	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.0d	2.0d:KH150198:KH180045
+KH150204_KH150634.SG	KH150418.SG	KH150204_KH150634	KH150418	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150204_KH150634:KH150418
+KH150204_KH150634.SG	KH150610.SG	KH150204_KH150634	KH150610	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.0d	2.0d:KH150204_KH150634:KH150610
+KH150208_KH150210.SG	KH150418.SG	KH150208_KH150210	KH150418	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.0d	2.0d:KH150208_KH150210:KH150418
+KH150208_KH150210.SG	KH150613_KH180043.SG	KH150208_KH150210	KH150613_KH180043	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.0d	2.0d:KH150208_KH150210:KH150613_KH180043
+KH150208_KH150210.SG	KH150626.SG	KH150208_KH150210	KH150626	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150208_KH150210:KH150626
+KH150208_KH150210.SG	KH150640.SG	KH150208_KH150210	KH150640	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150208_KH150210:KH150640
+KH150418.SG	KH150610.SG	KH150418	KH150610	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150418:KH150610
+KH150418.SG	KH150613_KH180043.SG	KH150418	KH150613_KH180043	Niedertiefenbach	Niedertiefenbach	Germany	Germany	1.0d	1.0d:KH150418:KH150613_KH180043
+KH150418.SG	KH150614_KH150615.SG	KH150418	KH150614_KH150615	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150418:KH150614_KH150615
+KH150418.SG	KH150618.SG	KH150418	KH150618	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150418:KH150618
+KH150418.SG	KH150619.SG	KH150418	KH150619	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150418:KH150619
+KH150418.SG	KH150621.SG	KH150418	KH150621	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150418:KH150621
+KH150418.SG	KH150625.SG	KH150418	KH150625	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150418:KH150625
+KH150418.SG	KH150626.SG	KH150418	KH150626	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.0d	2.0d:KH150418:KH150626
+KH150418.SG	KH150629.SG	KH150418	KH150629	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150418:KH150629
+KH150418.SG	KH150639.SG	KH150418	KH150639	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150418:KH150639
+KH150418.SG	KH150640.SG	KH150418	KH150640	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.0d	2.0d:KH150418:KH150640
+KH150418.SG	KH180045.SG	KH150418	KH180045	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.0d	2.0d:KH150418:KH180045
+KH150422.SG	KH180045.SG	KH150422	KH180045	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150422:KH180045
+KH150610.SG	KH150618.SG	KH150610	KH150618	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150610:KH150618
+KH150610.SG	KH150621.SG	KH150610	KH150621	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150610:KH150621
+KH150613_KH180043.SG	KH150618.SG	KH150613_KH180043	KH150618	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150613_KH180043:KH150618
+KH150613_KH180043.SG	KH150621.SG	KH150613_KH180043	KH150621	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150613_KH180043:KH150621
+KH150613_KH180043.SG	KH150626.SG	KH150613_KH180043	KH150626	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150613_KH180043:KH150626
+KH150613_KH180043.SG	KH150629.SG	KH150613_KH180043	KH150629	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150613_KH180043:KH150629
+KH150613_KH180043.SG	KH150640.SG	KH150613_KH180043	KH150640	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.0d	2.0d:KH150613_KH180043:KH150640
+KH150613_KH180043.SG	KH180045.SG	KH150613_KH180043	KH180045	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.0d	2.0d:KH150613_KH180043:KH180045
+KH150614_KH150615.SG	KH180045.SG	KH150614_KH150615	KH180045	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150614_KH150615:KH180045
+KH150618.SG	KH150621.SG	KH150618	KH150621	Niedertiefenbach	Niedertiefenbach	Germany	Germany	1.0d	1.0d:KH150618:KH150621
+KH150618.SG	KH150640.SG	KH150618	KH150640	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150618:KH150640
+KH150619.SG	KH150625.SG	KH150619	KH150625	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150619:KH150625
+KH150620.SG	KH150622.SG	KH150620	KH150622	Niedertiefenbach	Niedertiefenbach	Germany	Germany	1.0d siblings	1.0d siblings:KH150620:KH150622
+KH150620.SG	KH150623.SG	KH150620	KH150623	Niedertiefenbach	Niedertiefenbach	Germany	Germany	1.0d siblings	1.0d siblings:KH150620:KH150623
+KH150620.SG	KH150629.SG	KH150620	KH150629	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150620:KH150629
+KH150620.SG	KH180045.SG	KH150620	KH180045	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150620:KH180045
+KH150621.SG	KH150640.SG	KH150621	KH150640	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150621:KH150640
+KH150622.SG	KH150623.SG	KH150622	KH150623	Niedertiefenbach	Niedertiefenbach	Germany	Germany	1.0d siblings	1.0d siblings:KH150622:KH150623
+KH150622.SG	KH150629.SG	KH150622	KH150629	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150622:KH150629
+KH150622.SG	KH150640.SG	KH150622	KH150640	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150622:KH150640
+KH150622.SG	KH180045.SG	KH150622	KH180045	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150622:KH180045
+KH150623.SG	KH150629.SG	KH150623	KH150629	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150623:KH150629
+KH150625.SG	KH180045.SG	KH150625	KH180045	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150625:KH180045
+KH150626.SG	KH150640.SG	KH150626	KH150640	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150626:KH150640
+KH150629.SG	KH180045.SG	KH150629	KH180045	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150629:KH180045
+KH150630.SG	KH150639.SG	KH150630	KH150639	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.0d	2.0d:KH150630:KH150639
+KH150630.SG	KH150641.SG	KH150630	KH150641	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150630:KH150641
+KH150630.SG	KH180045.SG	KH150630	KH180045	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150630:KH180045
+KH150635.SG	KH180045.SG	KH150635	KH180045	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150635:KH180045
+KH150639.SG	KH150640.SG	KH150639	KH150640	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150639:KH150640
+KH150639.SG	KH150641.SG	KH150639	KH150641	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.0d	2.0d:KH150639:KH150641
+KH150639.SG	KH180045.SG	KH150639	KH180045	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150639:KH180045
+KH150640.SG	KH180045.SG	KH150640	KH180045	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.0d	2.0d:KH150640:KH180045
+KH150641.SG	KH180045.SG	KH150641	KH180045	Niedertiefenbach	Niedertiefenbach	Germany	Germany	2.5d	2.5d:KH150641:KH180045
+KOB001.AG	KOB002.AG	KOB001	KOB002	Kolín-Šťáralka	Kolín-Šťáralka	Czechia	Czechia	1.0d	1.0d:KOB001:KOB002
+KOB001.AG	KOB007.AG	KOB001	KOB007	Kolín-Šťáralka	Kolín-Šťáralka	Czechia	Czechia	1.0d	1.0d:KOB001:KOB007
+KOB002.AG	KOB007.AG	KOB002	KOB007	Kolín-Šťáralka	Kolín-Šťáralka	Czechia	Czechia	1.0d	1.0d:KOB002:KOB007
+MX150.AG	MX182.AG	MX150	MX182	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	2.5d	2.5d:MX150:MX182
+MX150.AG	MX183.AG	MX150	MX183	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	2.5d	2.5d:MX150:MX183
+MX150.AG	MX187.AG	MX150	MX187	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):MX150:MX187
+MX150.AG	MX209.AG	MX150	MX209	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	2.5d	2.5d:MX150:MX209
+MX150.AG	MX211.AG	MX150	MX211	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	2.5d	2.5d:MX150:MX211
+MX150.AG	MX212.AG	MX150	MX212	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	2.5d	2.5d:MX150:MX212
+MX150.AG	MX219.AG	MX150	MX219	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	2.5d	2.5d:MX150:MX219
+MX182.AG	MX187.AG	MX182	MX187	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	2.5d	2.5d:MX182:MX187
+MX182.AG	MX209.AG	MX182	MX209	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	2.5d	2.5d:MX182:MX209
+MX182.AG	MX212.AG	MX182	MX212	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	2.5d	2.5d:MX182:MX212
+MX183.AG	MX187.AG	MX183	MX187	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	2.5d	2.5d:MX183:MX187
+MX183.AG	MX211.AG	MX183	MX211	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	1.0d brothers	1.0d brothers:MX183:MX211
+MX187.AG	MX203.AG	MX187	MX203	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	2.5d	2.5d:MX187:MX203
+MX187.AG	MX209.AG	MX187	MX209	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	2.5d	2.5d:MX187:MX209
+MX187.AG	MX211.AG	MX187	MX211	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	2.5d	2.5d:MX187:MX211
+MX187.AG	MX212.AG	MX187	MX212	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):MX187:MX212
+MX187.AG	MX219.AG	MX187	MX219	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	2.5d	2.5d:MX187:MX219
+MX209.AG	MX219.AG	MX209	MX219	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	1.0d	1.0d:MX209:MX219
+MX213.AG	RA42.AG	MX213	RA42	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	2.5d	2.5d:MX213:RA42
+RA42.AG	RA43.AG	RA42	RA43	Oberbipp Horgen	Oberbipp Horgen	Switzerland	Switzerland	2.5d	2.5d:RA42:RA43

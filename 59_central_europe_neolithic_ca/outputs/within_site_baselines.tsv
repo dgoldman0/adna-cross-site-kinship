@@ -1,0 +1,26 @@
+country	site	n_focal	n_scored_pairs_main	main_median_ratio_all	main_median_ratio_tv	tv_only_scored_pairs	tv_only_median_ratio	main_compressed_lt_099
+Austria	Asparn Schletz	82	3314	0.99816	0.99849	3265	0.99736	0
+Hungary	Polgár-Ferenci-hát	46	1033	0.99759	0.99772	1016	0.99727	0
+Slovakia	Nitra-Horné-Krškany	44	918	0.99782	0.99754	784	0.99672	0
+Germany	Niedertiefenbach	36	630	0.99694	0.99455	619	0.99418	0
+Germany	Derenburg-Meerenstieg-2	32	496	0.99698	0.99706	491	0.99621	0
+Hungary	Polgár-Basatanya	30	435	0.9968	0.99658	435	0.99639	0
+Germany	Halberstadt-Sonntagsfeld	28	320	0.9981	0.99937	187	0.99731	0
+Hungary	Polgár-Csőszhalom	28	378	0.99831	0.99865	378	0.99858	0
+Hungary	Aszód-Papiföldek	22	229	0.99863	0.99757	204	0.99824	0
+Hungary	Rákóczifalva-Bivaly-Tó	20	190	0.99842	0.99822	190	0.99804	0
+Czechia	Makotřasy	19	171	0.99943	1.00023	171	0.99888	0
+Germany	Stuttgart-Mühlhausen-1	13	73	0.99616	1.00143	52	1.00012	0
+Switzerland	Oberbipp Horgen	13	68	0.98721	0.98146	57	0.96876	1
+Germany	Schwetzingen	9	27	0.99468	0.99608	10	0.99463	0
+Germany	Stuttgart-Mühlhausen-2	8	20	0.99397	0.98926	7	0.98386	0
+Germany	Gross Fredenwalde	7	21	0.97592	0.9738	19	0.96674	1
+Hungary	Gorzsa Cukormajor	7	20	0.99816	0.99376	11	0.99235	0
+Hungary	Pusztataskony-Ledence-I	7	21	0.99076	0.99257	20	0.99398	0
+Hungary	Gubakút	6	15	1.00001	1.00166	15	0.99881	0
+Czechia	Kolín-Šťáralka	5	10	0.97528	0.96912	6	0.98201	1
+Hungary	Balatonlelle-Felső-Gamász	5	9	0.98747	0.9886	6	0.9923	1
+Hungary	Mérnöki-telep	5	10	0.99756	1.00024	10	0.99871	0
+Hungary	Szentpéterszeg-Körtvélyes-2	5	10	0.99296	0.98893	8	0.98664	0
+Hungary	Veszprém-Jutasi-út	5	9	0.99244	1.00096	5	1.00065	0
+Poland	Oslonki	5	10	0.99471	0.99857	10	0.99823	0

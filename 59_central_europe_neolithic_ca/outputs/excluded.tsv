@@ -1,0 +1,142 @@
+genetic_id	master_id	country	site	mean_ce	snps_1240k	assessment	publication	reason	detail
+I6913.AG	I6913	Austria	Brunn-Wolfholz	-5416	7303	Pass	NikitinReichSciRep2019	below_min_snps_20000	snps_1240k=7303
+I15821.AG	I15821	Czechia	Plzeň-Křimice	-5250	6408	Pass	PattersonReichNature2021	below_min_snps_20000	snps_1240k=6408
+I2005.AG	I2005	Germany	Halberstadt-Sonntagsfeld	-5150	10817	Pass	LipsonReichNature2017	below_min_snps_20000	snps_1240k=10817
+I2014.AG	I2014	Germany	Halberstadt-Sonntagsfeld	-4996	19763	Pass	LipsonReichNature2017	below_min_snps_20000	snps_1240k=19763
+I2021.AG	I2021	Germany	Halberstadt-Sonntagsfeld	-5175	14554	Pass	LipsonReichNature2017	below_min_snps_20000	snps_1240k=14554
+SCH004.AG	SCH004	Germany	Schwetzingen	-5100	18275	Pass	RivollatHaakSciAdv2020	below_min_snps_20000	snps_1240k=18275
+TGM008.AG	TGM008	Germany	Tangermünde	-3157	14165	Pass	RivollatHaakSciAdv2020	below_min_snps_20000	snps_1240k=14165
+WEZ16.SG	WEZ16	Germany	Tollense-battlefield	-3100	17212	Pass	BurgerWegmannCurrBiol2020	below_min_snps_20000	snps_1240k=17212
+BK4.SG	BK4	Hungary	Balatonkeresztúr-Réti-dűlő	-3150	13417	PROVISIONAL_PASS	GerberSzécsényi-NagyMolBiolEvol2023	below_min_snps_20000	snps_1240k=13417
+I1894.AG	I1894	Hungary	Versend-Gilencsa	-5200	16149	Pass	LipsonReichNature2017	below_min_snps_20000	snps_1240k=16149
+I21772.AG	I21772	Hungary	Polgár-Ferenci-hát	-5125	8221	Pass	GelabertReichNatHumBehav2024	below_min_snps_20000	snps_1240k=8221
+I4181.AG	I4181	Hungary	Bölcske-Gyűrűsvölgy	-5100	11385	Pass	LipsonReichNature2017	below_min_snps_20000	snps_1240k=11385
+I4183.AG	I4183	Hungary	Szemely-Hegyes	-4793	11464	Pass	LipsonReichNature2017	below_min_snps_20000	snps_1240k=11464
+I4972.AG	I4972	Hungary	Tiszaszőlős-Domaháza_Unknown-Site-2	-5750	9532	Pass	LipsonReichNature2017	below_min_snps_20000	snps_1240k=9532
+I5116.AG	I5116	Hungary	Mezőcsát-Hörcsögös	-3150	16888	Pass	OlaldeReichNature2018	below_min_snps_20000	snps_1240k=16888
+lbk101.SG	lbk101	Poland	Ludwinowo-6	-4150	12163	Pass	MattilaJakobssonCommunBiol2023	below_min_snps_20000	snps_1240k=12163
+I11872.AG	I11872	Slovakia	Nitra-Horné-Krškany	-5150	18965	Pass	GelabertReichNatHumBehav2024	below_min_snps_20000	snps_1240k=18965
+I17539.AG	I17539	Slovakia	Nitra-Horné-Krškany	-5150	5306	Pass	GelabertReichNatHumBehav2024	below_min_snps_20000	snps_1240k=5306
+I18106.AG	I18106	Slovakia	Nitra-Horné-Krškany	-5150	7291	Pass	GelabertReichNatHumBehav2024	below_min_snps_20000	snps_1240k=7291
+I24898_d.AG	I24898	Austria	Asparn Schletz	-5150	212819	Pass	GelabertReichNatHumBehav2024	damage_restricted_d	excluded_damage_restricted_suffix
+I25332_d.AG	I25332	Austria	Asparn Schletz	-5200	252211	Pass	GelabertReichNatHumBehav2024	damage_restricted_d	excluded_damage_restricted_suffix
+I25333_d.AG	I25333	Austria	Asparn Schletz	-5200	19409	Pass	GelabertReichNatHumBehav2024	damage_restricted_d	excluded_damage_restricted_suffix
+WOL001_d.AG	WOL001	Austria	Wöllersdorf	-6834	18125	Pass	PosthKrauseNature2023	damage_restricted_d	excluded_damage_restricted_suffix
+BRM001_d.AG	BRM001	Germany	Weyhe-Dreye	-3839	13217	Pass	PosthKrauseNature2023	damage_restricted_d	excluded_damage_restricted_suffix
+KH150637_d.SG	KH150637	Germany	Niedertiefenbach	-3107	275777	Pass	ImmelKrause-KyoraCommunBiol2021	damage_restricted_d	excluded_damage_restricted_suffix
+Ofnet_d.AG	Ofnet	Germany	Ofnet	-6327	4712	Questionable	FuReichNature2016	damage_restricted_d	excluded_damage_restricted_suffix
+poz297_d.SG	poz297	Poland	Łojewo	-5550	58172	Pass	MattilaJakobssonCommunBiol2023	damage_restricted_d	excluded_damage_restricted_suffix
+I25175_d.AG	I25175	Slovakia	Nitra-Horné-Krškany	-5150	39190	Pass	GelabertReichNatHumBehav2024	damage_restricted_d	excluded_damage_restricted_suffix
+I24898.AG	I24898	Austria	Asparn Schletz	-5150	866758	Questionable	GelabertReichNatHumBehav2024	non_pass_assessment	assessment=Questionable
+I24899.AG	I24899	Austria	Asparn Schletz	-5121	614475	Questionable	GelabertReichNatHumBehav2024	non_pass_assessment	assessment=Questionable
+I25309.AG	I25309	Austria	Asparn Schletz	-5200	258487	Questionable	GelabertReichNatHumBehav2024	non_pass_assessment	assessment=Questionable
+I25322.AG	I25322	Austria	Asparn Schletz	-5200	80237	Questionable	GelabertReichNatHumBehav2024	non_pass_assessment	assessment=Questionable
+I25333.AG	I25333	Austria	Asparn Schletz	-5200	566853	PROVISIONAL_CRITICAL	GelabertReichNatHumBehav2024	non_pass_assessment	assessment=PROVISIONAL_CRITICAL
+I25347.AG	I25347	Austria	Asparn Schletz	-5150	26411	CRITICAL	GelabertReichNatHumBehav2024	non_pass_assessment	assessment=CRITICAL
+I25349.AG	I25349	Austria	Asparn Schletz	-5031	81694	CRITICAL	GelabertReichNatHumBehav2024	non_pass_assessment	assessment=CRITICAL
+I27785.AG	I27785	Austria	Asparn Schletz	-5150	67777	Questionable	GelabertReichNatHumBehav2024	non_pass_assessment	assessment=Questionable
+I27800.AG	I27800	Austria	Asparn Schletz	-5150	10595	Questionable	GelabertReichNatHumBehav2024	non_pass_assessment	assessment=Questionable
+I6912.AG	I6912	Austria	Brunn-Wolfholz	-5125	92461	Questionable	NikitinReichSciRep2019	non_pass_assessment	assessment=Questionable
+WOL001.AG	WOL001	Austria	Wöllersdorf	-6834	209539	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+I7189.AG	I7189	Czechia	Makotřasy	-3576	868295	Questionable	PapacHaakSciAdv2021	non_pass_assessment	assessment=Questionable
+I7189.SG	I7189	Czechia	Makotřasy	-3576	1115107	Questionable	AkbariReichNature2026	non_pass_assessment	assessment=Questionable
+KOB003.AG	KOB003	Czechia	Kolín-Šťáralka	-3650	287466	CRITICAL	PapacHaakSciAdv2021	non_pass_assessment	assessment=CRITICAL
+BRM001.AG	BRM001	Germany	Weyhe-Dreye	-3839	103192	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+Falkenstein.AG	Falkenstein	Germany	Falkenstein-Höhle	-7211	166783	Questionable	MathiesonReichNature2018	non_pass_assessment	assessment=Questionable
+KH150191.AG	KH150191	Germany	Niedertiefenbach	-3225	241631	Questionable	ImmelKrause-KyoraCommunBiol2021	non_pass_assessment	assessment=Questionable
+KH150287.SG	KH150287	Germany	Niedertiefenbach	-3214	314016	Questionable	ImmelKrause-KyoraCommunBiol2021	non_pass_assessment	assessment=Questionable
+KH150628.SG	KH150628	Germany	Niedertiefenbach	-3158	436487	Questionable	ImmelKrause-KyoraCommunBiol2021	non_pass_assessment	assessment=Questionable
+KH150637.SG	KH150637	Germany	Niedertiefenbach	-3107	1095742	Questionable	ImmelKrause-KyoraCommunBiol2021	non_pass_assessment	assessment=Questionable
+XN168.AG	XN168	Germany	Stuttgart-Mühlhausen-1	-5143	275887	CRITICAL	RivollatHaakSciAdv2020	non_pass_assessment	assessment=CRITICAL
+XN170.AG	XN170	Germany	Stuttgart-Mühlhausen-1	-5074	330748	Questionable	RivollatHaakSciAdv2020	non_pass_assessment	assessment=Questionable
+XN174.AG	XN174	Germany	Stuttgart-Mühlhausen-1	-4850	245890	Questionable	RivollatHaakSciAdv2020	non_pass_assessment	assessment=Questionable
+XN180.AG	XN180	Germany	Stuttgart-Mühlhausen-1	-5118	193399	CRITICAL	RivollatHaakSciAdv2020	non_pass_assessment	assessment=CRITICAL
+XN183.AG	XN183	Germany	Stuttgart-Mühlhausen-1	-5202	121717	Questionable	RivollatHaakSciAdv2020	non_pass_assessment	assessment=Questionable
+XN225.AG	XN225	Germany	Stuttgart-Mühlhausen-2	-5150	131223	Questionable	RivollatHaakSciAdv2020	non_pass_assessment	assessment=Questionable
+I1883.AG	I1883	Hungary	Tolna-Mözs-TO26	-5196	66332	Questionable	LipsonReichNature2017	non_pass_assessment	assessment=Questionable
+I2351.AG	I2351	Hungary	Tolna-Mözs-TO26	-4100	23259	Questionable	LipsonReichNature2017	non_pass_assessment	assessment=Questionable
+I2359.AG	I2359	Hungary	Pusztataskony-Ledence-I	-4750	34737	CRITICAL	LipsonReichNature2017	non_pass_assessment	assessment=CRITICAL
+I2383.AG	I2383	Hungary	Eszlári út	-5100	62056	CRITICAL	LipsonReichNature2017	non_pass_assessment	assessment=CRITICAL
+poz297.SG	poz297	Poland	Łojewo	-5550	314003	Questionable	MattilaJakobssonCommunBiol2023	non_pass_assessment	assessment=Questionable
+I17346.AG	I17346	Slovakia	Nitra-Horné-Krškany	-5150	11046	Questionable	GelabertReichNatHumBehav2024	non_pass_assessment	assessment=Questionable
+I18105.AG	I18105	Slovakia	Nitra-Horné-Krškany	-5150	39736	Questionable	GelabertReichNatHumBehav2024	non_pass_assessment	assessment=Questionable
+I24872.AG	I24872	Slovakia	Patince	-5000	631610	Questionable	AkbariReichNature2026	non_pass_assessment	assessment=Questionable
+I25175.AG	I25175	Slovakia	Nitra-Horné-Krškany	-5150	531603	Questionable	GelabertReichNatHumBehav2024	non_pass_assessment	assessment=Questionable
+I7892.AG	I7892	Slovakia	Nitra-Mlynárce	-5025	22499	Questionable	GelabertReichNatHumBehav2024	non_pass_assessment	assessment=Questionable
+Asp6.AG	Asp6	Austria	Asparn Schletz	-5578	595809	Pass	GelabertReichNatHumBehav2024	same_master_id_replicate	kept=Asp6.SG(snps=1149616,udg=plus,plus,plus)
+I24276.AG	I24276	Austria	Asparn Schletz	-5150	682924	Pass	GelabertReichNatHumBehav2024	same_master_id_replicate	kept=I24276.AG.TW(snps=1087653,udg=ds.half,ds.half)
+I24276.TW	I24276	Austria	Asparn Schletz	-5150	1057915	Pass	GelabertReichNatHumBehav2024	same_master_id_replicate	kept=I24276.AG.TW(snps=1087653,udg=ds.half,ds.half)
+I24277.AG	I24277	Austria	Asparn Schletz	-5150	696846	Pass	GelabertReichNatHumBehav2024	same_master_id_replicate	kept=I24277.AG.TW(snps=1115687,udg=ds.half,ds.half)
+I24277.TW	I24277	Austria	Asparn Schletz	-5150	1108990	Pass	GelabertReichNatHumBehav2024	same_master_id_replicate	kept=I24277.AG.TW(snps=1115687,udg=ds.half,ds.half)
+I24280.AG	I24280	Austria	Asparn Schletz	-5150	730673	Pass	GelabertReichNatHumBehav2024	same_master_id_replicate	kept=I24280.AG.TW(snps=1094567,udg=ds.half,ds.half)
+I24280.TW	I24280	Austria	Asparn Schletz	-5150	1066570	Pass	GelabertReichNatHumBehav2024	same_master_id_replicate	kept=I24280.AG.TW(snps=1094567,udg=ds.half,ds.half)
+I5069.AG	I5069	Austria	Kleinhadersdorf Flur Marchleiten	-5011	855576	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I5069.SG(snps=1106959,udg=ds.half)
+I5070.AG	I5070	Austria	Asparn Schletz	-5098	862169	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I5070.SG(snps=1104150,udg=ds.half)
+I5204.AG	I5204	Austria	Asparn Schletz	-5150	844038	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I5204.AG.TW(snps=1084502,udg=ds.half,ds.half)
+I5204.TW	I5204	Austria	Asparn Schletz	-5150	1060862	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I5204.AG.TW(snps=1084502,udg=ds.half,ds.half)
+I15818.AG	I15818	Czechia	Bžany	-5250	757108	Pass	PattersonReichNature2021	same_master_id_replicate	kept=I15818.SG(snps=1059559,udg=ss.USER)
+I4893.AG	I4893	Czechia	Praha-Kobylisy-Ke-Stírce	-4395	831246	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I4893.SG(snps=1148891,udg=ds.half)
+I4893.DG	I4893	Czechia	Praha-Kobylisy-Ke-Stírce	-4395	1144139	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I4893.SG(snps=1148891,udg=ds.half)
+I7186.AG	I7186	Czechia	Makotřasy	-3763	880823	Pass	PapacHaakSciAdv2021	same_master_id_replicate	kept=I7186.SG(snps=1121885,udg=ds.half)
+I7187.AG	I7187	Czechia	Makotřasy	-4094	866908	Pass	PapacHaakSciAdv2021	same_master_id_replicate	kept=I7187.SG(snps=1082878,udg=ds.half)
+I7188.AG	I7188	Czechia	Makotřasy	-3660	876298	Pass	PapacHaakSciAdv2021	same_master_id_replicate	kept=I7188.SG(snps=1121064,udg=ds.half)
+I7191.AG	I7191	Czechia	Makotřasy	-3707	888795	Pass	PapacHaakSciAdv2021	same_master_id_replicate	kept=I7191.SG(snps=1108294,udg=ds.half)
+I7192.AG	I7192	Czechia	Makotřasy	-3602	879603	Pass	PapacHaakSciAdv2021	same_master_id_replicate	kept=I7192.SG(snps=1129023,udg=ds.half)
+I7193.AG	I7193	Czechia	Makotřasy	-3671	855481	Pass	PapacHaakSciAdv2021	same_master_id_replicate	kept=I7193.SG(snps=1112709,udg=ds.half)
+I7194.AG	I7194	Czechia	Makotřasy	-3577	871361	Pass	PapacHaakSciAdv2021	same_master_id_replicate	kept=I7194.SG(snps=1112217,udg=ds.half)
+I7272.AG	I7272	Czechia	Brandýsek	-3467	771675	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I7272.SG(snps=1118691,udg=ds.half)
+DER002.AG	DER002	Germany	Derenburg-Meerenstieg-2	-5150	745250	Pass	ChildebayevaHaakMolBiolEvol2022	same_master_id_replicate	kept=DER002.SG(snps=1034563,udg=half)
+DER009.AG	DER009	Germany	Derenburg-Meerenstieg-2	-5078	786158	Pass	ChildebayevaHaakMolBiolEvol2022	same_master_id_replicate	kept=DER009.SG(snps=1032870,udg=half)
+I0054.SG	I0054	Germany	Unterwiederstedt	-5124	749281	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I0054.AG(snps=1013762,udg=ds.plus,ds.plus,ds.plus)
+I0100.AG	I0100	Germany	Halberstadt-Sonntagsfeld	-4994	1000633	PROVISIONAL_PASS	LipsonReichNature2017	same_master_id_replicate	kept=I0100.SG(snps=1101588,udg=ds.plus)
+I0172.AG	I0172	Germany	Esperstedt	-3205	1100971	Pass	MathiesonReichNature2015	same_master_id_replicate	kept=I0172.SG(snps=1110568,udg=ds.plus)
+I0659_alt.AG	I0659	Germany	Halberstadt-Sonntagsfeld	-5081	604892	MERGE_PASS	LipsonReichNature2017	same_master_id_replicate	kept=I0659.AG(snps=654776,udg=ds,ds)
+I1550_alt1.AG	I1550	Germany	Halberstadt-Sonntagsfeld	-5175	563248	MERGE_PASS	LipsonReichNature2017	same_master_id_replicate	kept=I1550.AG(snps=633920,udg=ds.half,ds.half)
+I1563.AG	I1563	Germany	Blätterhöhle Cave	-3498	950918	Pass	LipsonReichNature2017	same_master_id_replicate	kept=I1563.AG.TW(snps=1117534,udg=ds.half,ds.half,ds.half,ds.half,ds.half,ds.half)
+I1563.TW	I1563	Germany	Blätterhöhle Cave	-3498	1106377	Pass	OlaldeReichNature2026	same_master_id_replicate	kept=I1563.AG.TW(snps=1117534,udg=ds.half,ds.half,ds.half,ds.half,ds.half,ds.half)
+Stuttgart.AG	Stuttgart	Germany	Viesenhaeuser Hof	-5218	931235	Pass	LipsonReichNature2017	same_master_id_replicate	kept=Stuttgart.SG(snps=1150014,udg=ds.plus)
+Stuttgart.DG	Stuttgart	Germany	Viesenhaeuser Hof	-5218	1130723	Pass	LazaridisKrauseNature2014	same_master_id_replicate	kept=Stuttgart.SG(snps=1150014,udg=ds.plus)
+CO1.SG	CO1	Hungary	Apc-Berekalya-1	-3069	699367	Pass	GambaPinhasiNatComm2014	same_master_id_replicate	kept=CO1.AG(snps=827174,udg=ds.half)
+I1499.SG	I1499	Hungary	Garadna	-5127	94170	Pass	GambaPinhasiNatComm2014	same_master_id_replicate	kept=I1499.AG(snps=831137,udg=ds.half)
+I1505.SG	I1505	Hungary	Polgár-Ferenci-hát	-5107	82506	Pass	GambaPinhasiNatComm2014	same_master_id_replicate	kept=I1505.AG(snps=783863,udg=ds.half)
+I1508.SG	I1508	Hungary	Berettyóújfalu-Morotva-Liget	-5641	95684	Pass	GambaPinhasiNatComm2014	same_master_id_replicate	kept=I1508.AG(snps=583817,udg=ds.half)
+I16530.AG	I16530	Hungary	Polgár-Csőszhalom	-4634	553251	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I16530.SG(snps=864519,udg=ss.USER)
+I16541.SG	I16541	Hungary	Polgár-Csőszhalom	-4650	802944	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I16541.AG(snps=512754,udg=ss.USER)
+I16542.SG	I16542	Hungary	Polgár-Csőszhalom	-4800	627121	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I16542.AG(snps=438229,udg=ss.USER)
+I16543.AG	I16543	Hungary	Polgár-Csőszhalom	-4793	583797	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I16543.SG(snps=873039,udg=ss.USER)
+I16550.SG	I16550	Hungary	Polgár-Csőszhalom	-4760	796911	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I16550.AG(snps=545335,udg=ss.USER)
+I16559.SG	I16559	Hungary	Polgár-Csőszhalom	-4720	775370	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I16559.AG(snps=553258,udg=ss.USER)
+I16560.SG	I16560	Hungary	Polgár-Nagy-Kasziba, M3-12	-4650	716124	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I16560.AG(snps=496227,udg=ss.USER)
+I21899.SG	I21899	Hungary	Polgár-Ferenci-hát	-5125	951476	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I21899.AG(snps=860801,udg=ss.USER)
+I4187_alt.AG	I4187	Hungary	Ebes-Zsong-völgy	-5194	49090	MERGE_PASS	LipsonReichNature2017	same_master_id_replicate	kept=I4187.AG(snps=67198,udg=ss.USER)
+I5099.AG	I5099	Hungary	Polgár-Basatanya	-4145	747188	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I5099.SG(snps=1108624,udg=ds.half)
+I5100.AG	I5100	Hungary	Polgár-Basatanya	-4128	745014	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I5100.SG(snps=1096095,udg=ds.half)
+I5101.AG	I5101	Hungary	Polgár-Basatanya	-4282	750507	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I5101.SG(snps=1106272,udg=ds.half)
+I5102.AG	I5102	Hungary	Polgár-Basatanya	-4205	757684	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I5102.SG(snps=1112883,udg=ds.half)
+I5104.AG	I5104	Hungary	Polgár-Basatanya	-4148	696758	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I5104.SG(snps=1102236,udg=ds.half)
+I5105.AG	I5105	Hungary	Polgár-Basatanya	-4214	762165	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I5105.SG(snps=1149490,udg=ds.half)
+I5105.DG	I5105	Hungary	Polgár-Basatanya	-4214	1144431	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I5105.SG(snps=1149490,udg=ds.half)
+I5107.AG	I5107	Hungary	Polgár-Basatanya	-4142	762969	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I5107.SG(snps=1114659,udg=ds.half)
+I5108.AG	I5108	Hungary	Polgár-Basatanya	-4208	740696	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I5108.SG(snps=1092895,udg=ds.half)
+I5109.AG	I5109	Hungary	Polgár-Csőszhalom	-4786	695913	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I5109.SG(snps=1081512,udg=ds.half)
+I5110.AG	I5110	Hungary	Polgár-Csőszhalom	-4775	733313	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I5110.SG(snps=1050530,udg=ds.half)
+I5114.AG	I5114	Hungary	Polgár-Csőszhalom	-4777	736909	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I5114.SG(snps=1104988,udg=ds.half)
+I5115.AG	I5115	Hungary	Polgár-Csőszhalom	-4707	686724	Pass	Szécsényi-NagySiklósiNatComm2025	same_master_id_replicate	kept=I5115.SG(snps=1083905,udg=ds.half)
+I5119.AG	I5119	Hungary	Mezőcsát-Hörcsögös	-3147	700687	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I5119.SG(snps=1075765,udg=ds.half)
+I7042.AG	I7042	Hungary	Szigetszentmiklós-Üdülősor	-4136	781527	Pass	OlaldeReichNature2018	same_master_id_replicate	kept=I7042.SG(snps=1131927,udg=ds.half)
+KO1.DG	KO1	Hungary	Tiszaszőlős-Domaháza_unknown-site-2	-5711	1133465	Pass	RohlandReichGenomeRes2022	same_master_id_replicate	kept=KO1.AG(snps=797882,udg=ds.half)
+KO1.SG	KO1	Hungary	Tiszaszőlős-Domaháza_unknown-site-2	-5711	1145330	MERGE_PASS	RohlandReichGenomeRes2022	same_master_id_replicate	kept=KO1.AG(snps=797882,udg=ds.half)
+KO1_alt.SG	KO1	Hungary	Tiszaszőlős-Domaháza_unknown-site-2	-5711	774862	MERGE_PASS	GambaPinhasiNatComm2014	same_master_id_replicate	kept=KO1.AG(snps=797882,udg=ds.half)
+NE1.SG	NE1	Hungary	Polgár-Ferenci-hát	-5196	1150236	Pass	GambaPinhasiNatComm2014	same_master_id_replicate	kept=NE1.AG(snps=719963,udg=ds.half)
+NE2.SG	NE2	Hungary	Debrecen-Tocopart-Erdoalja	-5144	1044508	MERGE_PASS	AkbariReichNature2026	same_master_id_replicate	kept=NE2.AG(snps=822848,udg=ds.half)
+NE2_alt.SG	NE2	Hungary	Debrecen-Tocopart-Erdoalja	-5144	167075	MERGE_PASS	GambaPinhasiNatComm2014	same_master_id_replicate	kept=NE2.AG(snps=822848,udg=ds.half)
+NE5.SG	NE5	Hungary	Kompolt-Kigyoser	-5108	658737	Pass	GambaPinhasiNatComm2014	same_master_id_replicate	kept=NE5.AG(snps=826521,udg=ds.half)
+NE6.AG	NE6	Hungary	Apc-Berekalya-1	-5090	808893	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=NE6.SG(snps=1148043,udg=ds.half)
+NE6.DG	NE6	Hungary	Apc-Berekalya-1	-5090	1142025	Pass	RohlandReichGenomeRes2022	same_master_id_replicate	kept=NE6.SG(snps=1148043,udg=ds.half)
+NE6.SG.AG	NE6	Hungary	Apc-Berekalya-1	-5090	1029278	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=NE6.SG(snps=1148043,udg=ds.half)
+NE6_alt.SG	NE6	Hungary	Apc-Berekalya-1	-5090	749017	Pass	GambaPinhasiNatComm2014	same_master_id_replicate	kept=NE6.SG(snps=1148043,udg=ds.half)
+NE7.AG	NE7	Hungary	Apc-Berekalya-1	-4417	825319	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=NE7.SG(snps=1072986,udg=ds.half)
+NE7.SG.AG	NE7	Hungary	Apc-Berekalya-1	-4417	1036914	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=NE7.SG(snps=1072986,udg=ds.half)
+NE7_alt.SG	NE7	Hungary	Apc-Berekalya-1	-4417	724233	Pass	GambaPinhasiNatComm2014	same_master_id_replicate	kept=NE7.SG(snps=1072986,udg=ds.half)
+I17341.AG	I17341	Slovakia	Nitra-Horné-Krškany	-5150	491110	Pass	GelabertReichNatHumBehav2024	same_master_id_replicate	kept=I17341.SG(snps=994710,udg=ss.USER)
+I17345.AG	I17345	Slovakia	Nitra-Horné-Krškany	-5150	527702	Pass	GelabertReichNatHumBehav2024	same_master_id_replicate	kept=I17345.SG(snps=1087196,udg=ss.USER)
