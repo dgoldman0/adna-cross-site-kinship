@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Export Study 57 (57_isolated_connected_sweeps) validated cross-site discoveries,
-Hallstatt Jura and Cifer-Pac merges, and map-compatible cross-panel seams as a
+cross-panel seams, and local-peer-audited within-site rescues as a
 canonical-registry-v1 role=evidence layer (`outputs/evidence_layer.jsonl`,
 map_id=grch37_1240k_std).
 
@@ -18,9 +18,18 @@ Sources (all public tracked tables inside 57_isolated_connected_sweeps/outputs/)
       5 map-compatible jewish AADR-annotated Avar/Winterbourne Kingston seams
       (KUP022 x KUP026, LEO087 x LEO097, MGS047 x MGS316, MGS115 x MGS167,
       WBK34 x WBK40).
-  - deep_dive/deepdive_stage2_summary.tsv:
-      1 arm-only cross-panel seam (QED-2.SG x QED-4.SG, Mount Lebanon, withheld
-      from grch37_1240k_std links because QED-2.SG carries grch37_mediterranean_legacy).
+  - within_site_audit/withinsite_local_tracts.tsv & withinsite_local_sensitivity.tsv:
+      37 high-coverage, regional local-peer-audited within-site pairs
+      (18 non-minus across Carpathian, NW Europe, Mtwapa, Lasithi, Hatherdene,
+      and Roman Balkans; 17 higher-coverage UDG=minus slavic_period rescues
+      audited on 30 Central EU non-minus peers; 2 high-coverage ss.minus
+      Kilteasheen pairs audited on 30 NW EU non-minus peers).
+  - Arm-only bridges (6 pairs withheld from grch37_1240k_std measured links):
+      2 legacy map-isolated seams/merges (QED-2 x QED-4 on grch37_mediterranean_legacy;
+      I18470 x I18481 on grch37_armenia_offset) plus 4 caveat pairs kept as
+      pedigree arms without claiming dense segment breakpoint precision
+      (low-coverage UDG=minus NDW015 x NDW079 and NDW015 x NDW195; ds.minus
+      17/22 TV LOCO DA57 x DA58; Mtwapa 14/22 TV LOCO / C14-offset I17409 x I19401).
 """
 from __future__ import annotations
 
@@ -39,7 +48,10 @@ def encode(obj: dict) -> str:
 
 
 def norm_cm(val: str) -> str:
-    s = f"{float(val):.2f}".rstrip("0").rstrip(".")
+    # Clamp rare negative telomeric extrapolated cM values (e.g. chr17:6115 at -0.03 cM)
+    # to 0 to match genetic-networks schema_v1 (0 <= start_cm < end_cm) and merged.jsonl.
+    v = max(0.0, float(val))
+    s = f"{v:.2f}".rstrip("0").rstrip(".")
     return s if s else "0"
 
 
@@ -135,10 +147,105 @@ PHASE3_JEWISH_SEAMS: list[tuple[str, str, str, str, str]] = [
      "Study 57 cross-panel Winterbourne Kingston seam (iron_age_nw_europe x jewish, AADR 1.0d, 1741.8 cM 4-way across 14 tracts, 6/6 sub, 22/22 TV LOCO)"),
 ]
 
-# Arm-only bridges (withheld from grch37_1240k_std measured links due to legacy map isolation)
+# 18 regional local-peer-audited non-minus within-site pairs
+# (tracts from outputs/within_site_audit/withinsite_local_tracts.tsv)
+WITHINSITE_NONMINUS_SPECS: list[tuple[str, str, str, str, str]] = [
+    ("KK2-429.SG", "KK2-445.SG", "study57/within_site", "screen_segment",
+     "Study 57 Kiskundorozsma-2 within-site rescue (441.1 cM 4-way on Central EU peers, 5/5 zero-null, 6/6 sub, 22/22 TV LOCO; Study 37 single-window both_alleles_excess rescue)"),
+    ("Anapa-10.SG", "Anapa-9.SG", "study57/within_site", "screen_segment",
+     "Study 57 Anapa within-site rescue (411.3 cM 4-way on Central EU peers, 6/6 zero-null, 6/6 sub, 22/22 TV LOCO, trio centers Anapa-10 +31.8 TV; Study 37 32 yr C14 CI gap rescue)"),
+    ("ARK-36.SG", "ARK-50.SG", "study57/within_site", "screen_segment",
+     "Study 57 Arkus within-site merge (158.9 cM 4-way on Central EU peers, 2/2 zero-null, 6/6 sub, 21/22 TV LOCO, trio centers ARK-36 +48.2 TV)"),
+    ("KUP017.AG", "KUP018.AG", "study57/within_site", "screen_segment",
+     "Study 57 Kunpeszer within-site merge (119.7 cM 4-way on Central EU peers, 2/2 zero-null, 6/6 sub, 22/22 TV LOCO, trios +30.1/+31.7 TV)"),
+    ("I18222.AG", "I18744.AG", "study57/within_site", "screen_segment",
+     "Study 57 Albertirsa within-site pair (98.4 cM 4-way chr6 on Central EU peers, 1/1 zero-null, 6/6 sub, 22/22 TV LOCO, shared Y N-F4205/CTS6967)"),
+    ("MT-23.SG", "MT-29.SG", "study57/within_site", "screen_segment",
+     "Study 57 Madaras-Teglaveto within-site pair (66.8 cM 4-way chr5 on Central EU peers, 1/1 zero-null, 6/6 sub, 22/22 TV LOCO)"),
+    ("RKF063.AG", "RKF223.AG", "study57/within_site", "screen_segment",
+     "Study 57 Rakoczifalva within-site pair (55.4 cM 4-way chr9 on Central EU peers, 1/1 zero-null, all 6 sub ratios 0.45-0.84, 22/22 TV LOCO)"),
+    ("MGS220.AG", "MGS261.AG", "study57/within_site", "screen_segment",
+     "Study 57 Modling within-site merge (23.4 cM 4-way chr5 on Central EU peers, 1/1 zero-null, 6/6 sub, 22/22 TV LOCO, trio centers MGS220 +17.8 TV)"),
+    ("PCA0031.SG", "PCA0059.SG", "study57/within_site", "screen_segment",
+     "Study 57 Kowalewko 1st-degree rescue (2290.7 cM 4-way on NW EU peers, 14/14 zero-null, 6/6 sub, 22/22 TV LOCO, shared mt K2a, trios +74.3/+15.2 TV; Study 42 48 yr contextual-vs-C14 gap rescue)"),
+    ("CGG_2_022424.SG", "CGG_2_022452.SG", "study57/within_site", "screen_segment",
+     "Study 57 Bucy-le-Long 2nd-degree rescue (1211.7 cM 4-way on NW EU peers, 10/10 zero-null, 6/6 sub, 22/22 TV LOCO, trio centers BLH447 +17.0 TV; Study 42 Hallstatt-plateau C14 gap rescue)"),
+    ("CGG_2_022426.SG", "CGG_2_022436.SG", "study57/within_site", "screen_segment",
+     "Study 57 Bucy-le-Long 2nd-degree rescue (1053.1 cM 4-way on NW EU peers, 13/13 zero-null, 6/6 sub, 22/22 TV LOCO, trio centers CGG_2_022426 +132.8 TV; Study 42 30 yr C14 gap rescue)"),
+    ("WBK18.SG", "WBK20.SG", "study57/within_site", "screen_segment",
+     "Study 57 Winterbourne Kingston within-site merge (159.5 cM 4-way chr11 on NW EU peers, 1/1 zero-null, all 6 sub ratios 0.75-0.85, 22/22 TV LOCO, trio centers WBK18 +30.3 TV)"),
+    ("I20583.AG", "I21275.AG", "study57/within_site", "screen_segment",
+     "Study 57 Gravelly Guy within-site pair (141.1 cM 4-way on NW EU peers, 2/2 zero-null, 6/6 sub, 22/22 TV LOCO, shared mt K1a4a1, matching C14 2231+/-30 vs 2229+/-24 BP)"),
+    ("I17412.AG", "I19384.AG", "study57/within_site", "screen_segment",
+     "Study 57 Mtwapa within-site merge (574.6 cM 4-way on 22 local Swahili peers, 7/7 zero-null, all 6 sub ratios 0.77-0.91, 22/22 TV LOCO, trio centers I19384 +73.3 TV)"),
+    ("I17409.AG", "I23558.AG", "study57/within_site", "screen_segment",
+     "Study 57 Mtwapa within-site merge (360.3 cM 4-way on 23 local Swahili peers, 5/6 zero-null all+TV, 6/6 sub, 22/22 TV LOCO, trios +65.7/+19.1 TV)"),
+    ("HGC011.AG", "HGC017-023-029.AG", "study57/within_site", "screen_segment",
+     "Study 57 Lasithi within-site merge (282.1 cM 4-way on Aegean peers, 2/2 zero-null, all 6 sub ratios 0.76-0.86, 22/22 TV LOCO, trios +31.5/+32.0 TV)"),
+    ("HAD008.SG", "HAD015.SG", "study57/within_site", "screen_segment",
+     "Study 57 Hatherdene within-site pair (181.4 cM 4-way chr2 on NW EU peers, 1/1 zero-null, all 6 sub ratios 0.77-0.84, 22/22 TV LOCO)"),
+    ("R6693.SG", "R6701.SG", "study57/within_site", "screen_segment",
+     "Study 04/57 Svilos-Krusevlje within-site pair (65.7 cM 4-way chr11 on Central EU peers, 1/1 zero-null, 6/6 sub, 22/22 TV LOCO, burials 40 and 45)"),
+]
+
+# 19 higher-coverage UDG=minus / ss.minus within-site pairs audited on 30 local non-minus peers
+# (17 slavic_period + 2 Kilteasheen; tracts from outputs/within_site_audit/withinsite_local_tracts.tsv)
+WITHINSITE_UDG_MINUS_SPECS: list[tuple[str, str, str, str, str]] = [
+    ("BRC023_Brucken", "BRC024_Brucken", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Brucken 1st-degree UDG=minus rescue (2824.4 cM 4-way on 30 Central EU non-minus peers, 18/18 zero-null, 6/6 sub, 22/22 TV LOCO; Study 54 single-window r00_excess rescue)"),
+    ("NDW044", "NDW082", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Niederwuensch 1st-degree UDG=minus rescue (3060.0 cM 4-way on 30 Central EU non-minus peers, 19/19 zero-null, 6/6 sub, 22/22 TV LOCO, shared mt U5a2e, trio NDW044 +49.8 TV; Study 54 r00_excess rescue)"),
+    ("NDW047", "NDW107", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Niederwuensch UDG=minus merge (86.2 cM 4-way chr18 on 30 Central EU non-minus peers, 1/1 zero-null, 6/6 sub, 22/22 TV LOCO, trio NDW047 +49.1 TV; bridges NDW004[61] and NDW011[9])"),
+    ("NDW015", "NDW158", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Niederwuensch H1c/R1a UDG=minus full-brother rescue (2419.3 cM 4-way on 30 Central EU non-minus peers, 19/19 zero-null, 6/6 sub, 20/22 TV LOCO, 3-way siblings trio +1000.8 TV; Study 54 fold-2 R101 rescue)"),
+    ("NDW084", "NDW158", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Niederwuensch H1c/R1a UDG=minus full-brother rescue (2368.7 cM 4-way on 30 Central EU non-minus peers, 20/20 zero-null, 6/6 sub, 20/22 TV LOCO, 3-way siblings trio +1000.8 TV; bridges NDW012[17] and NDW013[3])"),
+    ("NDW025", "NDW040", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Niederwuensch H1c/R1a UDG=minus father-son rescue (2537.5 cM 4-way on 30 Central EU non-minus peers, 17/17 zero-null, 6/6 sub, 22/22 TV LOCO, trio NDW025:parent_siblings +56.4 TV; Study 54 fold-2 R101 rescue)"),
+    ("NDW009", "NDW158", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Niederwuensch H1c/R1a UDG=minus full-brother rescue (2185.7 cM 4-way on 30 Central EU non-minus peers, 16/16 zero-null, 6/6 sub, 21/22 TV LOCO, 3-way siblings trio +604.6 TV; Study 54 fold-2 R101 rescue)"),
+    ("NDW009", "NDW084", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Niederwuensch H1c/R1a UDG=minus full-brother rescue (2094.9 cM 4-way on 30 Central EU non-minus peers, 15/16 zero-null all+TV, 6/6 sub, 21/22 TV LOCO; Study 54 fold-2 R101 rescue)"),
+    ("NDW015", "NDW040", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Niederwuensch H1c/R1a UDG=minus full-brother rescue (1862.5 cM 4-way on 30 Central EU non-minus peers, 17/17 zero-null, 6/6 sub, 22/22 TV LOCO, 3-way siblings trio +494.1 TV; Study 54 fold-2 R101 rescue)"),
+    ("NDW015", "NDW084", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Niederwuensch H1c/R1a UDG=minus full-brother rescue (1911.6 cM 4-way on 30 Central EU non-minus peers, 19/19 zero-null, 6/6 sub, 22/22 TV LOCO, 3-way siblings trio +1000.8 TV; Study 54 fold-2 R101 rescue)"),
+    ("NDW015", "NDW128", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Niederwuensch H1c UDG=minus mother-son rescue (1713.0 cM 4-way on 30 Central EU non-minus peers, 10/10 zero-null, 6/6 sub, 22/22 TV LOCO, trio NDW128:parent_siblings +18.1 TV; Study 54 fold-2 R101 rescue)"),
+    ("NDW009", "NDW040", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Niederwuensch H1c/R1a UDG=minus full-brother rescue (1748.7 cM 4-way on 30 Central EU non-minus peers, 13/13 zero-null, 6/6 sub, 22/22 TV LOCO, 3-way siblings trio +494.1 TV; Study 54 fold-2 R101 rescue)"),
+    ("NDW009", "NDW015", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Niederwuensch H1c/R1a UDG=minus full-brother rescue (1456.4 cM 4-way on 30 Central EU non-minus peers, 12/12 zero-null, 6/6 sub, 22/22 TV LOCO, 3-way siblings trio +604.6 TV; Study 54 fold-2 R101 rescue)"),
+    ("NDW040", "NDW128", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Niederwuensch H1c UDG=minus mother-son rescue (517.0 cM 4-way on 30 Central EU non-minus peers, 4/4 zero-null, 6/6 sub, 22/22 TV LOCO; Study 54 fold-2 R101 rescue)"),
+    ("NDW009", "NDW128", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Niederwuensch H1c UDG=minus mother-son rescue (382.1 cM 4-way on 30 Central EU non-minus peers, 3/3 zero-null, 22/22 TV LOCO, trio NDW128:parent_siblings +18.1 TV; Study 54 fold-2 R101 rescue)"),
+    ("NDW003", "NDW015", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Niederwuensch H1c/R1a UDG=minus rescue (431.4 cM 4-way on 30 Central EU non-minus peers, 7/7 zero-null, 6/6 sub, 22/22 all / 13/22 TV LOCO, trio centers NDW025 +79.1 TV; Study 54 fold-2 R101 rescue)"),
+    ("NDW003", "NDW025", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Niederwuensch R1a UDG=minus rescue (334.9 cM 4-way on 30 Central EU non-minus peers, 5/5 zero-null, all 6 sub ratios 0.74-0.89, 22/22 TV LOCO, trio centers NDW025 +79.1 TV; Study 54 fold-2 R101 rescue)"),
+    ("KIL004.AG", "KIL047.AG", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Kilteasheen ss.minus within-site pair (79.7 cM 4-way chr4 on 30 NW EU non-minus peers, 1/1 zero-null, all 6 sub ratios 0.53-0.87, 22/22 TV LOCO, adjacent burials BL 135/134, trio centers KIL047 +23.5 TV)"),
+    ("KIL034.AG", "KIL047.AG", "study57/within_site_udg_minus", "screen_segment",
+     "Study 57 Kilteasheen ss.minus within-site pair (33.3 cM 4-way chr15 on 30 NW EU non-minus peers, 1/1 zero-null, 6/6 sub, 22/22 TV LOCO, trio centers KIL047 +23.5 TV)"),
+]
+
+# Arm-only bridges (withheld from grch37_1240k_std measured links due to legacy map isolation
+# or low-coverage / partial-LOCO / C14-offset caveats)
 ARM_ONLY_SPECS: list[tuple[str, str, str, str]] = [
     ("QED-2.SG", "QED-4.SG", "lead",
      "Study 04/57 cross-panel Qornet ed-Deir Mount Lebanon seam (mediterranean x roman_anatolia, 152.8 cM 4-way chr10+chr11, 6/6 sub despite ds.minus, 22/22 TV LOCO; arm-only because QED-2.SG carries grch37_mediterranean_legacy)"),
+    ("I18470.AG", "I18481.AG", "lead",
+     "Study 57 Noratus within-site merge (lake_sevan, 364.6 cM 4-way on 30 local Armenian/Caucasus peers, 4/4 zero-null, 6/6 sub, 22/22 TV LOCO, shared Y I-L596, burials 1/3 and 1/4, trio centers I18470 +88.9 TV; arm-only because I18470.AG carries grch37_armenia_offset)"),
+    ("NDW015", "NDW079", "lead",
+     "Study 57 Niederwuensch UDG=minus parent-child rescue (NDW015 -> daughter NDW079, 176.2 cM 4-way chr3 on 30 Central EU non-minus peers, 1/1 zero-null, 6/6 sub, 22/22 TV LOCO, trio NDW015:branches_1_1 with NDW025 +68.0 TV; arm-only due to sparse 24.3k/8.9k SNP overlap)"),
+    ("NDW015", "NDW195", "lead",
+     "Study 57 Niederwuensch UDG=minus father-son rescue (NDW015 -> son NDW195, 896.8 cM 4-way on 30 Central EU non-minus peers, 6/6 zero-null, 22/22 TV LOCO, trio NDW015:descent_1_1 with NDW025 +135.2 TV; arm-only due to sparse 43.2k/15.8k SNP overlap)"),
+    ("DA57.SG", "DA58.SG", "lead",
+     "Study 57 Kuibysheva 2 ds.minus within-site pair (steppe_altai, 95.0 cM 4-way on 30 local Steppe/XJ non-minus peers, 2/2 zero-null, 6/6 sub, 17/22 TV LOCO, shared Y J-Z37595, matching C14 2099+/-32 vs 2094+/-33 BP; arm-only due to ds.minus 17/22 TV LOCO without 3rd relative)"),
+    ("I17409.AG", "I19401.AG", "lead",
+     "Study 57 Mtwapa within-site merge (swahili_coast, 303.6 cM 4-way on 23 local Swahili peers, 4/4 all and 3/4 TV zero-null, 6/6 sub, 14/22 TV LOCO, shared Y J-Y15152, trios +102.7/+48.1 TV; arm-only due to 14/22 TV LOCO and 138-253 yr raw C14 offset)"),
 ]
 
 
@@ -174,19 +281,21 @@ def main() -> int:
     for sp in (
         OUT / "deep_dive/deepdive_stage2_summary.tsv",
         OUT / "deep_dive/deepdive_local_sensitivity.tsv",
+        OUT / "within_site_audit/withinsite_local_sensitivity.tsv",
         OUT / "phase2_bipartite/phase2_stage2_summary.tsv",
         OUT / "phase3_connected/phase3_stage2_summary.tsv",
     ):
         ov_all.update(load_summary_ov(sp))
 
     tracts_local = load_zero_null_tracts(OUT / "deep_dive/deepdive_local_tracts.tsv")
+    tracts_withinsite = load_zero_null_tracts(OUT / "within_site_audit/withinsite_local_tracts.tsv")
     tracts_p2 = load_zero_null_tracts(OUT / "phase2_bipartite/phase2_stage2_tracts.tsv")
     tracts_p3 = load_zero_null_tracts(OUT / "phase3_connected/phase3_stage2_tracts.tsv")
 
     header = dict(
         kind="evidence_layer",
         schema=1,
-        name="Study 57 topology-partitioned cross-site bridges and cross-panel seams",
+        name="Study 57 topology-partitioned cross-site bridges, cross-panel seams, and local-peer within-site rescues",
         build="GRCh37",
         min_cm="4",
         map_id="grch37_1240k_std",
@@ -230,6 +339,8 @@ def main() -> int:
     emit_measured_group(LOCAL_MEASURED_SPECS, tracts_local)
     emit_measured_group(PHASE2_JEWISH_SEAMS, tracts_p2)
     emit_measured_group(PHASE3_JEWISH_SEAMS, tracts_p3)
+    emit_measured_group(WITHINSITE_NONMINUS_SPECS, tracts_withinsite)
+    emit_measured_group(WITHINSITE_UDG_MINUS_SPECS, tracts_withinsite)
 
     for a_raw, b_raw, arm_ev, arm_src in ARM_ONLY_SPECS:
         a, b = sorted((a_raw, b_raw))

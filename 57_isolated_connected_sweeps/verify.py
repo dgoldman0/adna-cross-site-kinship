@@ -190,6 +190,32 @@ def check_deep_dive_and_evidence_layer() -> None:
     assert float(loc_map[("NDW022", "SDN030")]["total_4way_cm"]) == 0.0
     assert float(loc_map[("CGG_2_023660.SG", "CGG_2_023690.SG")]["total_4way_cm"]) == 0.0
 
+    # Within-site regional local-peer audit & 35 joint trios
+    ws = OUT_DIR / "within_site_audit"
+    ws_loc = _read_tsv(ws / "withinsite_local_sensitivity.tsv")
+    ws_tracts = _read_tsv(ws / "withinsite_local_tracts.tsv")
+    ws_trios = _read_tsv(ws / "withinsite_trios.tsv")
+    assert len(ws_loc) == 47, f"Expected 47 within-site local-peer rows, got {len(ws_loc)}"
+    assert len(ws_tracts) == 313, f"Expected 313 within-site local-peer tracts, got {len(ws_tracts)}"
+    assert len(ws_trios) == 70, f"Expected 70 within-site trio rows (35 trios x all/tv), got {len(ws_trios)}"
+
+    ws_map = {tuple(sorted((r["a"], r["b"]))): r for r in ws_loc}
+    # 4 pairs collapsing to 0.0 cM on regional local peers
+    for dropped in (
+        ("NDW029", "NDW141"),
+        ("CGG_2_022431.SG", "CGG_2_022461.SG"),
+        ("WBK106.SG", "WBK12.SG"),
+        ("C1646.AG.SG", "C1647.AG.SG"),
+    ):
+        assert float(ws_map[tuple(sorted(dropped))]["total_4way_cm"]) == 0.0, f"Expected 0 cM collapse for {dropped}"
+    # Key locally replicated within-site rescues
+    assert float(ws_map[("PCA0031.SG", "PCA0059.SG")]["total_4way_cm"]) > 2200.0
+    assert float(ws_map[("I17412.AG", "I19384.AG")]["total_4way_cm"]) > 550.0
+    assert float(ws_map[("I18470.AG", "I18481.AG")]["total_4way_cm"]) > 350.0
+    assert float(ws_map[("HGC011.AG", "HGC017-023-029.AG")]["total_4way_cm"]) > 270.0
+    assert float(ws_map[("BRC023_Brucken", "BRC024_Brucken")]["total_4way_cm"]) > 2800.0
+    assert float(ws_map[("NDW044", "NDW082")]["total_4way_cm"]) > 3000.0
+
     # Portable canonical-registry-v1 evidence_layer.jsonl checks
     ev_path = OUT_DIR / "evidence_layer.jsonl"
     assert ev_path.is_file(), f"Missing {ev_path}"
@@ -202,25 +228,35 @@ def check_deep_dive_and_evidence_layer() -> None:
     links = [r for r in recs[1:] if r["kind"] == "link"]
     arms = [r for r in recs[1:] if r["kind"] == "arm"]
     assert len(checks) + len(links) + len(arms) == len(recs) - 1
-    assert len(checks) == 42, f"Expected 42 person_check records, got {len(checks)}"
-    assert len(links) == 162, f"Expected 162 measured link segments, got {len(links)}"
-    assert len(arms) == 28, f"Expected 28 pedigree arms, got {len(arms)}"
+    assert len(checks) == 102, f"Expected 102 person_check records, got {len(checks)}"
+    assert len(links) == 454, f"Expected 454 measured link segments, got {len(links)}"
+    assert len(arms) == 70, f"Expected 70 pedigree arms, got {len(arms)}"
+
+    arm_only_expected = {
+        ("QED-2.SG", "QED-4.SG"),
+        ("I18470.AG", "I18481.AG"),
+        ("NDW015", "NDW079"),
+        ("NDW015", "NDW195"),
+        ("DA57.SG", "DA58.SG"),
+        ("I17409.AG", "I19401.AG"),
+    }
 
     checked_ids = {r["id"] for r in checks}
     seen_spans = set()
     link_pairs = set()
     for lk in links:
         a, b = lk["a"], lk["b"]
+        pk = tuple(sorted((a, b)))
         assert a != b and a in checked_ids and b in checked_ids
-        assert "QED-2.SG" not in (a, b), "QED-2.SG must remain arm-only (grch37_mediterranean_legacy)"
+        assert pk not in arm_only_expected, f"Arm-only pair leaked into links: {pk}"
         chrom, sbp, ebp, scm, ecm = lk["span"]
         assert 1 <= int(chrom) <= 22 and 0 < int(sbp) < int(ebp)
-        assert float(ecm) - float(scm) >= 12.0
-        key = (tuple(sorted((a, b))), tuple(lk["span"]))
+        assert 0.0 <= float(scm) < float(ecm) and float(ecm) - float(scm) >= 12.0
+        key = (pk, tuple(lk["span"]))
         assert key not in seen_spans, f"Duplicate span {key}"
         seen_spans.add(key)
-        link_pairs.add(tuple(sorted((a, b))))
-    assert len(link_pairs) == 27, f"Expected 27 measured pairs, got {len(link_pairs)}"
+        link_pairs.add(pk)
+    assert len(link_pairs) == 64, f"Expected 64 measured pairs, got {len(link_pairs)}"
 
     arm_pairs = {}
     for arm in arms:
@@ -229,7 +265,8 @@ def check_deep_dive_and_evidence_layer() -> None:
         pk = tuple(sorted((arm["a"], arm["b"])))
         assert pk[0] in checked_ids and pk[1] in checked_ids and pk not in arm_pairs
         arm_pairs[pk] = arm["evidence"]
-    assert arm_pairs[("QED-2.SG", "QED-4.SG")] == "lead"
+    for pk in arm_only_expected:
+        assert arm_pairs[pk] == "lead", f"Expected arm-only lead on {pk}, got {arm_pairs.get(pk)}"
 
 
 def check_public_path_hygiene() -> None:
