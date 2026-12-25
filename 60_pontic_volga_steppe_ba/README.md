@@ -51,7 +51,7 @@ Five empirical results define the exported panel (`813` unique focal profiles, `
 
 ## Reproducibility & Offline Verification
 
-All scripts, curated TSVs, portable `panel.jsonl` (`813` people, `137` links), `evidence.jsonl` (`813` births, `179` arms), monotonic `trees.tsv` (`6,064 → 6,146`, `+73` YFull 14 + `+9` PhyloTree RSRS 17.2 nodes), and figures are tracked in Git with zero private paths. Run the standalone offline verifier:
+All scripts, curated TSVs, portable `panel.jsonl` (`813` people, `137` links), `evidence.jsonl` (`813` births, `179` arms), cumulative monotonic `trees.tsv` (`6,064 → 6,260`, `+152` YFull 14 + `+44` PhyloTree RSRS 17.2 nodes across Studies 58–60), and figures are tracked in Git with zero private paths. Run the standalone offline verifier:
 
 ```bash
 python3 -B 60_pontic_volga_steppe_ba/verify.py

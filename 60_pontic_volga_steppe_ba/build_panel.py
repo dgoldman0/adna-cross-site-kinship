@@ -185,7 +185,7 @@ def main() -> None:
         for row in rd:
             aadr_y_auto[row[fn[0]].strip()] = row[fn[34]].strip()
 
-    people_all = [{k: v.strip() for k, v in r.items()} for r in read_tsv(reg / "people_all_candidates.tsv")]
+    people_all = [{k: re.sub(r"\s+", " ", v).strip() for k, v in r.items()} for r in read_tsv(reg / "people_all_candidates.tsv")]
     for p in people_all:
         if p["genetic_id"] in aadr_y_auto:
             p["y"] = aadr_y_auto[p["genetic_id"]]
@@ -658,11 +658,13 @@ def main() -> None:
         r["cluster_id"] = f"PVBA_C{i_c:03d}"
     write_tsv(args.out / "clusters.tsv", cluster_rows)
 
-    # 9. Monotonic trees.tsv extension
+    # 9. Monotonic cumulative trees.tsv union across Studies 58, 59, and 60 on top of base 6,064-node tree
+    s58_focal = [r for r in read_tsv(args.s58_people) if r["group"] == "focal"]
+    s59_focal = [r for r in read_tsv(args.s59_people) if r["group"] == "focal"]
     t_before, t_after, y_add, mt_add, mt_unm = extend_trees(
         args.gn_current / "context/merged/trees.tsv",
         args.refs,
-        focal_people,
+        s58_focal + s59_focal + focal_people,
         args.out / "trees.tsv",
     )
 
