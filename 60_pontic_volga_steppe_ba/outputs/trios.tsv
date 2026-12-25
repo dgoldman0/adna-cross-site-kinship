@@ -1,0 +1,21 @@
+trio_label	members	sites	peer_pool	refs	markers	sites_n	peak_ll	top_templates	n_within_2ll	centres_within_2ll	gain_over_single_pair
+Samara_I11840_I6728_I1450	I11840.AG,I1450.AG,I6728.SG	Kutuluk;Nizhnaya-Orlyanka-1;Podlesny-1	out_local_pv	30	all		170.3909	I6728.SG:separate_3_3	1	I6728.SG	170.3909
+Samara_I11840_I6728_I1450	I11840.AG,I1450.AG,I6728.SG	Kutuluk;Nizhnaya-Orlyanka-1;Podlesny-1	out_local_pv	30	tv		110.7453	I6728.SG:separate_3_3	1	I6728.SG	110.7453
+Samara_I6728_I1450_I0357	I0357.AG,I1450.AG,I6728.SG	Lopatino;Nizhnaya-Orlyanka-1;Podlesny-1	out_local_pv	30	all		154.3729	I1450.AG:branches_3_3	4	I1450.AG	71.4872
+Samara_I6728_I1450_I0357	I0357.AG,I1450.AG,I6728.SG	Lopatino;Nizhnaya-Orlyanka-1;Podlesny-1	out_local_pv	30	tv		81.2666	I1450.AG:separate_3_3	4	I1450.AG	46.8164
+Caucasus_VIN001_VS5001_ESY005	ESY005.AG,VIN001.AG,VS5001.AG	Essentukskiy-1;Vinsady-4;Vinsady-5	out_local_pv	30	all		576.7355	siblings	1	none	546.8888
+Caucasus_VIN001_VS5001_ESY005	ESY005.AG,VIN001.AG,VS5001.AG	Essentukskiy-1;Vinsady-4;Vinsady-5	out_local_pv	30	tv		272.6319	VIN001.AG:branches_2_1	3	VIN001.AG	261.0518
+Caucasus_ESY005_VS5001_MK5004	ESY005.AG,MK5004.AG,VS5001.AG	Essentukskiy-1;Maryinskaya-5;Vinsady-5	out_local_pv	30	all		237.0705	ESY005.AG:descent_3_3,ESY005.AG:reverse_3_3	6	ESY005.AG	211.0603
+Caucasus_ESY005_VS5001_MK5004	ESY005.AG,MK5004.AG,VS5001.AG	Essentukskiy-1;Maryinskaya-5;Vinsady-5	out_local_pv	30	tv		140.3706	ESY005.AG:descent_3_3,ESY005.AG:reverse_3_3	6	ESY005.AG	116.6808
+Khvalynsk_I20188_I6407_I6734	I20188.AG,I6407.AG,I6734.AG	Khvalynsk;Khvalynsk-2	out_local_pv	30	all		888.1715	I6734.AG:descent_3_2,I6734.AG:reverse_3_2	3	I6734.AG	850.7272
+Khvalynsk_I20188_I6407_I6734	I20188.AG,I6407.AG,I6734.AG	Khvalynsk;Khvalynsk-2	out_local_pv	30	tv		573.8784	siblingsBC	1	none	550.6964
+Khvalynsk_I20188_I6740_I0433	I0433.AG,I20188.AG,I6740.SG	Khvalynsk;Khvalynsk-2	out_local_pv	30	all		179.999	I6740.SG:separate_3_3	4	I6740.SG	179.999
+Khvalynsk_I20188_I6740_I0433	I0433.AG,I20188.AG,I6740.SG	Khvalynsk;Khvalynsk-2	out_local_pv	30	tv		109.9038	I6740.SG:separate_3_3	4	I6740.SG	107.8747
+Khvalynsk_I20188_I0434_I6740	I0434.AG,I20188.AG,I6740.SG	Khvalynsk;Khvalynsk-2	out_local_pv	30	all		166.8557	I6740.SG:branches_2_3	4	I6740.SG	162.593
+Khvalynsk_I20188_I0434_I6740	I0434.AG,I20188.AG,I6740.SG	Khvalynsk;Khvalynsk-2	out_local_pv	30	tv		76.9202	I0434.AG:branches_2_2	12	I0434.AG,I20188.AG,I6740.SG	70.0406
+Murzikha_I8448_MUR021_I8455	I8448.AG,I8455.AG,MUR021.AG	Murzikha-2	out_local_pv	30	all		624.8807	I8448.AG:branches_2_2	3	I8448.AG	307.3172
+Murzikha_I8448_MUR021_I8455	I8448.AG,I8455.AG,MUR021.AG	Murzikha-2	out_local_pv	30	tv		394.9648	siblings	1	none	196.0048
+Deriivka_I5879_I5890_I3718	I3718.AG,I5879.AG,I5890.AG	Deriivka	out_local_pv	30	all		631.1428	I5879.AG:branches_1_1	1	I5879.AG	410.7845
+Deriivka_I5879_I5890_I3718	I3718.AG,I5879.AG,I5890.AG	Deriivka	out_local_pv	30	tv		237.4762	I5879.AG:branches_1_1	1	I5879.AG	145.6271
+CaucSteppe_AY2003_AY2004_SA6004	AY2003.AG,AY2004.AG,SA6004.AG	Aygurskiy-2;Sharakhalsun-6	out_local_pv	30	all		30.6532	SA6004.AG:descent_4_4,SA6004.AG:reverse_4_4	4	SA6004.AG	24.8432
+CaucSteppe_AY2003_AY2004_SA6004	AY2003.AG,AY2004.AG,SA6004.AG	Aygurskiy-2;Sharakhalsun-6	out_local_pv	30	tv		13.5398	SA6004.AG:branches_4_4	10	AY2003.AG,SA6004.AG,none	12.9757

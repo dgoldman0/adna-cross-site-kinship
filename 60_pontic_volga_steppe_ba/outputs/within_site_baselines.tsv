@@ -1,0 +1,44 @@
+country	site	n_focal	n_scored_pairs_main	main_median_ratio_all	main_median_ratio_tv	tv_only_scored_pairs	tv_only_median_ratio	main_compressed_lt_099
+Russia	Ekaterinovskiy-Mys	37	663	0.99842	0.99845	604	0.99902	0
+Ukraine	Deriivka	33	523	0.99638	0.99562	458	0.99421	0
+Russia	Khvalynsk-2	26	322	0.99635	0.9945	305	0.99415	0
+Ukraine	Verteba Cave	26	320	1.00271	1.00232	296	1.00187	0
+Russia	Krivyansky-9	23	253	0.99776	0.99665	253	0.99728	0
+Russia	Sakhtysh-2a	23	253	0.99732	0.99565	253	0.99489	0
+Russia	Yuzhny Oleniy Ostrov	18	150	1.00007	0.9982	126	0.99307	0
+Russia	Murzikha-2	15	105	1.00098	0.9969	104	0.98669	0
+Ukraine	Vilnianka	15	84	1.00025	0.99993	61	0.99982	0
+Ukraine	Mayaky	14	90	0.99756	0.99972	80	0.99984	0
+Moldova	Crihana-Veche	12	63	0.9983	0.99963	48	1.0002	0
+Russia	Komsomolec 1-Marfa	12	65	0.99491	0.99337	63	0.99213	0
+Ukraine	Vovnihy-2	11	54	0.99737	0.99594	47	0.99612	0
+Russia	Bolshoy-Oleniy-Ostrov	9	36	0.97119	0.97226	36	0.97209	1
+Russia	Golubaya-Krinitsa	9	29	0.98191	0.96996	21	0.98223	1
+Russia	Karavaikha	9	36	0.99636	0.99468	36	0.98612	0
+Russia	Vasilyevskiy kordon-17	9	36	0.99616	0.99904	33	0.99238	0
+Russia	Ergeninskiy-1	8	17	0.98624	0.9824	7	1.00269	1
+Russia	Kazburun-1	8	26	0.99762	0.99469	21	0.9952	0
+Russia	Minino 1	8	28	0.99414	0.99728	25	0.99513	0
+Ukraine	Kartal	8	28	0.99622	0.9946	28	0.9954	0
+Ukraine	Vasylivka-Dnieperpetrovsk-1	8	15	0.96378	0.94117	4	1.00071	1
+Russia	Ginchi	7	15	0.98121	0.96825	6	0.98222	1
+Russia	Kurganny-1	7	21	0.99249	0.99402	17	0.99571	0
+Russia	Lopatino	7	21	0.99605	0.99221	21	0.99038	0
+Ukraine	Vovnihy-1	7	18	0.97384	0.97429	7	0.98695	1
+Ukraine	Yasynuvatka	7	12	0.9854	0.97759	7	0.96909	1
+Ukraine	Оleksandria	7	14	0.98882	0.99591	8	0.99131	1
+Russia	Boykoponura	6	14	0.99156	0.98858	5	0.98123	0
+Russia	Grachevka-2	6	15	0.99795	1.00142	11	1.00145	0
+Ukraine	Igren'-8	6	15	0.99502	0.99768	13	0.99101	0
+Russia	Berezhnovka-2	5	10	0.98967	0.9891	10	0.98854	1
+Russia	Essentukskiy-1	5	10	1.00095	1.00191	10	1.00081	0
+Russia	Khvalynsk-1	5	10	0.99239	0.99094	10	0.98743	0
+Russia	Kiziliskiy	5	10	0.99426	0.99399	10	0.99421	0
+Russia	Krasikovo	5	10	0.99542	0.99639	10	0.99405	0
+Russia	Krasnogvardeyskoe	5	10	0.99917	0.98955	7	0.98987	0
+Russia	Maryinskaya-5	5	10	0.99511	0.99911	8	0.99397	0
+Russia	Nikultsino	5	10	0.9893	0.99028	7	0.99857	1
+Russia	Sharakhalsun-6	5	10	0.99605	0.99681	10	0.99617	0
+Russia	Spiridonovka-4	5	10	0.99846	0.99279	10	0.99286	0
+Ukraine	Liubasha|Novohryhoryvka	5	8	1.00066	1.00441	5	1.00136	0
+Ukraine	Vasylivka-Zaporizhia	5	10	0.98948	0.99129	9	1.00437	1

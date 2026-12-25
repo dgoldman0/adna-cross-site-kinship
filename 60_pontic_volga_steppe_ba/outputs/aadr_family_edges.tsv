@@ -1,0 +1,143 @@
+a	b	master_a	master_b	site_a	site_b	country_a	country_b	aadr_relation	raw_token
+AY2003.AG	AY2004.AG	AY2003	AY2004	Aygurskiy-2	Aygurskiy-2	Russia	Russia	2.5d	2.5d:AY2003:AY2004
+AY2003.AG	IV3005.AG	AY2003	IV3005	Aygurskiy-2	Ipatovo-3	Russia	Russia	2.5d	2.5d:AY2003:IV3005
+AY2003.AG	ZIM002.AG	AY2003	ZIM002	Aygurskiy-2	Zimnyaya Stavka-1	Russia	Russia	2.5d	2.5d:AY2003:ZIM002
+AY2004.AG	SA6001.AG	AY2004	SA6001	Aygurskiy-2	Sharakhalsun-6	Russia	Russia	2.5d	2.5d:AY2004:SA6001
+AY2004.AG	SA6004.AG	AY2004	SA6004	Aygurskiy-2	Sharakhalsun-6	Russia	Russia	2.5d	2.5d:AY2004:SA6004
+BOK010.AG	BOK017.AG	BOK010	BOK017	Boykoponura	Boykoponura	Russia	Russia	2.0d	2.0d:BOK010:BOK017
+ESY006_ESY007.AG	ESY009.AG	ESY006_ESY007	ESY009	Essentukskiy-1	Essentukskiy-1	Russia	Russia	2.0d	2.0d:ESY006_ESY007:ESY009
+GIN006.AG	GIN008.AG	GIN006	GIN008	Ginchi	Ginchi	Russia	Russia	2.0d	2.0d:GIN006:GIN008
+I0122.AG	I6403.AG	I0122	I6403	Khvalynsk-2	Khvalynsk-2	Russia	Russia	1.0d brothers	1.0d brothers:I0122:I6403
+I0122.AG	I6406.AG	I0122	I6406	Khvalynsk-2	Khvalynsk-2	Russia	Russia	2.5d	2.5d:I0122:I6406
+I0122.AG	I6736.SG	I0122	I6736	Khvalynsk-2	Khvalynsk-2	Russia	Russia	2.5d	2.5d:I0122:I6736
+I0354.AG	I0360.AG	I0354	I0360	Spiridonovka-4	Spiridonovka-4	Russia	Russia	1.0d	1.0d:I0354:I0360
+I0421.AG	I0430.AG	I0421	I0430	Spiridonovka-2	Spiridonovka-2	Russia	Russia	1.0d	1.0d:I0421:I0430
+I0434.AG	I20188.AG	I0434	I20188	Khvalynsk-2	Khvalynsk	Russia	Russia	2.0d	2.0d:I0434:I20188
+I0443.AG	I25026.AG	I0443	I25026	Lopatino	Lopatino	Russia	Russia	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):I0443:I25026
+I10174.AG	I17744.AG.TW	I10174	I17744	Crihana-Veche	Sărăteni	Moldova	Moldova	2.5d	2.5d:I10174:I17744
+I11030.AG	I8450.AG	I11030	I8450	Murzikha-2	Murzikha-2	Russia	Russia	1.0d brothers	1.0d brothers:I11030:I8450
+I11841.AG	I8448.AG	I11841	I8448	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I11841:I8448
+I11841.AG	I8449.AG	I11841	I8449	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I11841:I8449
+I11841.AG	I8450.AG	I11841	I8450	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I11841:I8450
+I11841.AG	I8451.AG.TW	I11841	I8451	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I11841:I8451
+I11841.AG	I8452.AG	I11841	I8452	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I11841:I8452
+I11841.AG	I8453.AG	I11841	I8453	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I11841:I8453
+I11841.AG	I8454.AG	I11841	I8454	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I11841:I8454
+I11841.AG	I8455.AG	I11841	I8455	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I11841:I8455
+I11841.AG	I8456.AG	I11841	I8456	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I11841:I8456
+I11841.AG	I8744.AG.TW	I11841	I8744	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I11841:I8744
+I11842.AG	I8452.AG	I11842	I8452	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I11842:I8452
+I11842.AG	I8457.AG	I11842	I8457	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I11842:I8457
+I12685.AG	I24086.AG	I12685	I24086	Krivyansky-9	Krivyansky-9	Russia	Russia	2.5d	2.5d:I12685:I24086
+I12685.AG	I24090.AG	I12685	I24090	Krivyansky-9	Krivyansky-9	Russia	Russia	2.5d	2.5d:I12685:I24090
+I12687.AG	I24088.AG.TW	I12687	I24088	Krivyansky-9	Krivyansky-9	Russia	Russia	1.0d brothers	1.0d brothers:I12687:I24088
+I1717.AG	I1722.AG	I1717	I1722	Unakozovskaya	Unakozovskaya	Russia	Russia	2.5d	2.5d:I1717:I1722
+I1717.AG	I2055.AG	I1717	I2055	Unakozovskaya	Unakozovskaya	Russia	Russia	2.5d	2.5d:I1717:I2055
+I1717.AG	I2056.AG	I1717	I2056	Unakozovskaya	Unakozovskaya	Russia	Russia	2.5d	2.5d:I1717:I2056
+I1722.AG	I2055.AG	I1722	I2055	Unakozovskaya	Unakozovskaya	Russia	Russia	1.0d siblings	1.0d siblings:I1722:I2055
+I1722.AG	I2056.AG	I1722	I2056	Unakozovskaya	Unakozovskaya	Russia	Russia	1.0d siblings	1.0d siblings:I1722:I2056
+I20188.AG	I6407.AG	I20188	I6407	Khvalynsk	Khvalynsk-2	Russia	Russia	3.0d	3.0d:I20188:I6407
+I20188.AG	I6734.AG	I20188	I6734	Khvalynsk	Khvalynsk-2	Russia	Russia	3.0d	3.0d:I20188:I6734
+I20188.AG	I6740.SG	I20188	I6740	Khvalynsk	Khvalynsk-2	Russia	Russia	3.0d	3.0d:I20188:I6740
+I20189.AG	I20192.AG	I20189	I20192	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	2.0d	2.0d:I20189:I20192
+I20189.AG	I6057.AG	I20189	I6057	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	3.0d	3.0d:I20189:I6057
+I20298.AG	I20893.AG	I20298	I20893	Kulmetovskiy-Grot	Kulmetovskiy-Grot	Russia	Russia	2.5d	2.5d:I20298:I20893
+I2055.AG	I2056.AG	I2055	I2056	Unakozovskaya	Unakozovskaya	Russia	Russia	1.0d siblings	1.0d siblings:I2055:I2056
+I23568.AG	I23654.AG.TW	I23568	I23654	Vesely	Vesely	Russia	Russia	2.0d	2.0d:I23654:I23568
+I23568.AG	I23655.AG.TW	I23568	I23655	Vesely	Vesely	Russia	Russia	1.0d brothers	1.0d brothers:I23568:I23655
+I23648.AG	I6064.AG	I23648	I6064	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	2.5d	2.5d:I23648:I6064
+I23651.AG	I6060.AG	I23651	I6060	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	2.0d	2.0d:I23651:I6060
+I23651.AG	I8286.TW	I23651	I8286	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	2.0d	2.0d:I23651:I8286
+I23654.AG.TW	I23655.AG.TW	I23654	I23655	Vesely	Vesely	Russia	Russia	2.0d	2.0d:I23654:I23655
+I26435.AG	I26638.AG	I26435	I26638	Krivyansky-9	Krivyansky-9	Russia	Russia	2.0d	2.0d:I26435:I26638
+I26435.AG	I26780.AG	I26435	I26780	Krivyansky-9	Krivyansky-9	Russia	Russia	2.0d	2.0d:I26435:I26780
+I26435.AG	I26782.AG	I26435	I26782	Krivyansky-9	Krivyansky-9	Russia	Russia	2.5d	2.5d:I26435:I26782
+I26435.AG	I26783.AG	I26435	I26783	Krivyansky-9	Krivyansky-9	Russia	Russia	2.5d	2.5d:I26435:I26783
+I26638.AG	I26782.AG	I26638	I26782	Krivyansky-9	Krivyansky-9	Russia	Russia	2.5d	2.5d:I26638:I26782
+I26638.AG	I26783.AG	I26638	I26783	Krivyansky-9	Krivyansky-9	Russia	Russia	2.5d	2.5d:I26638:I26783
+I26780.AG	I26782.AG	I26780	I26782	Krivyansky-9	Krivyansky-9	Russia	Russia	2.5d	2.5d:I26780:I26782
+I26780.AG	I26783.AG	I26780	I26783	Krivyansky-9	Krivyansky-9	Russia	Russia	2.5d	2.5d:I26780:I26783
+I29568.TW	RISE552.SG	I29568	RISE552	Ulan-4	Ulan-5	Russia	Russia	1.0d	1.0d:I29568:RISE552
+I3716.AG.TW	NEO300.SG	I3716	NEO300	Vilnianka	Vilnianka	Ukraine	Ukraine	2.0d	2.0d:I3716:NEO300
+I3718.AG	I5879.AG	I3718	I5879	Deriivka	Deriivka	Ukraine	Ukraine	1.0d son-father	1.0d son-father:I3718:I5879
+I3718.AG	I5890.AG	I3718	I5890	Deriivka	Deriivka	Ukraine	Ukraine	2.5d	2.5d:I3718:I5890
+I3787.AG	I4000.AG	I3787	I4000	Ergeninskiy-1	Ergeninskiy-1	Russia	Russia	1.0d	1.0d:I3787:I4000
+I4114.AG	I5891.AG	I4114	I5891	Deriivka	Deriivka	Ukraine	Ukraine	1.0d	1.0d:I4114:I5891
+I5869.AG	I5870.AG.TW	I5869	I5870	Vilnianka	Vilnianka	Ukraine	Ukraine	1.0d	1.0d:I5869:I5870
+I5875.AG	I5888.AG.TW	I5875	I5888	Deriivka	Deriivka	Ukraine	Ukraine	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):I5875:I5888
+I5878.AG	I5883.AG	I5878	I5883	Deriivka	Deriivka	Ukraine	Ukraine	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):I5878:I5883
+I5879.AG	I5890.AG	I5879	I5890	Deriivka	Deriivka	Ukraine	Ukraine	1.0d brothers	1.0d brothers:I5879:I5890
+I5881.AG.TW	I5893.AG	I5881	I5893	Deriivka	Deriivka	Ukraine	Ukraine	1.0d	1.0d:I5881:I5893
+I6058.AG	I6061.AG	I6058	I6061	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	1.0d son-mother	1.0d son-mother:I6058:I6061
+I6058.AG	I6067.SG	I6058	I6067	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	1.0d brothers	1.0d brothers:I6058:I6067
+I6060.AG	I8286.TW	I6060	I8286	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	1.0d siblings	1.0d siblings:I6060:I8286
+I6061.AG	I6067.SG	I6061	I6067	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	1.0d mother-son	1.0d mother-son:I6061:I6067
+I6062.SG	I6068.SG	I6062	I6068	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	2.5d	2.5d:I6062:I6068
+I6062.SG	I8288.AG	I6062	I8288	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	2.5d	2.5d:I6062:I8288
+I6063.AG	I6065.AG	I6063	I6065	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	2.5d	2.5d:I6063:I6065
+I6063.AG	I6066.SG	I6063	I6066	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	1.0d daughter-father	1.0d daughter-father:I6063:I6066
+I6065.AG	I6066.SG	I6065	I6066	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	1.0d brothers	1.0d brothers:I6065:I6066
+I6068.SG	I8288.AG	I6068	I8288	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	1.0d brothers	1.0d brothers:I6068:I8288
+I6068.SG	I8289.AG	I6068	I8289	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	1.0d son-mother	1.0d son-mother:I6068:I8289
+I6107.SG	I6301.AG.TW	I6107	I6301	Khvalynsk-2	Khlopkov-Bugor	Russia	Russia	2.5d	2.5d:I6107:I6301
+I6299.AG	I6739.AG	I6299	I6739	Khvalynsk-2	Khvalynsk-2	Russia	Russia	1.0d brothers	1.0d brothers:I6299:I6739
+I6300.AG.TW	I6302.AG	I6300	I6302	Khlopkov-Bugor	Khlopkov-Bugor	Russia	Russia	1.0d	1.0d:I6300:I6302
+I6402.AG	I6741.SG	I6402	I6741	Khvalynsk-2	Khvalynsk-2	Russia	Russia	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):I6402:I6741
+I6403.AG	I6406.AG	I6403	I6406	Khvalynsk-2	Khvalynsk-2	Russia	Russia	1.0d father-son	1.0d father-son:I6403:I6406
+I6403.AG	I6736.SG	I6403	I6736	Khvalynsk-2	Khvalynsk-2	Russia	Russia	2.5d	2.5d:I6403:I6736
+I6407.AG	I6734.AG	I6407	I6734	Khvalynsk-2	Khvalynsk-2	Russia	Russia	1.0d siblings	1.0d siblings:I6407:I6734
+I6408.SG	I6737.SG	I6408	I6737	Khvalynsk-2	Khvalynsk-2	Russia	Russia	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):I6408:I6737
+I6904.AG.TW	I8742.AG.TW	I6904	I8742	Maksimovka-1	Maksimovka-1	Russia	Russia	1.0d	1.0d:I6904:I8742
+I7483.SG	I7484.SG	I7483	I7484	Kiziliskiy	Kiziliskiy	Russia	Russia	2.5d	2.5d:I7483:I7484
+I8282.TW	I8287.TW	I8282	I8287	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	2.5d	2.5d:I8282:I8287
+I8288.AG	I8289.AG	I8288	I8289	Ekaterinovskiy-Mys	Ekaterinovskiy-Mys	Russia	Russia	1.0d son-mother	1.0d son-mother:I8288:I8289
+I8437.AG	NEO193.AG.TW	I8437	NEO193	Sakhtysh-2	Sakhtysh-2a	Russia	Russia	2.5d	2.5d:I8437:NEO193
+I8446.AG	I8447.AG	I8446	I8447	Maksimovka-1	Maksimovka-1	Russia	Russia	1.0d	1.0d:I8446:I8447
+I8448.AG	I8449.AG	I8448	I8449	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8448:I8449
+I8448.AG	I8450.AG	I8448	I8450	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8448:I8450
+I8448.AG	I8451.AG.TW	I8448	I8451	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8448:I8451
+I8448.AG	I8454.AG	I8448	I8454	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8448:I8454
+I8448.AG	I8455.AG	I8448	I8455	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8448:I8455
+I8448.AG	I8744.AG.TW	I8448	I8744	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8448:I8744
+I8449.AG	I8453.AG	I8449	I8453	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8449:I8453
+I8449.AG	I8455.AG	I8449	I8455	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8449:I8455
+I8449.AG	I8744.AG.TW	I8449	I8744	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8449:I8744
+I8450.AG	I8452.AG	I8450	I8452	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8450:I8452
+I8450.AG	I8453.AG	I8450	I8453	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8450:I8453
+I8450.AG	I8455.AG	I8450	I8455	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8450:I8455
+I8451.AG.TW	I8452.AG	I8451	I8452	Murzikha-2	Murzikha-2	Russia	Russia	1.0d	1.0d:I8451:I8452
+I8451.AG.TW	I8454.AG	I8451	I8454	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8451:I8454
+I8451.AG.TW	I8455.AG	I8451	I8455	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8451:I8455
+I8451.AG.TW	I8456.AG	I8451	I8456	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8451:I8456
+I8451.AG.TW	I8744.AG.TW	I8451	I8744	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8451:I8744
+I8452.AG	I8744.AG.TW	I8452	I8744	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8452:I8744
+I8453.AG	I8455.AG	I8453	I8455	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8453:I8455
+I8454.AG	I8455.AG	I8454	I8455	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8454:I8455
+I8454.AG	I8456.AG	I8454	I8456	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8454:I8456
+I8454.AG	I8744.AG.TW	I8454	I8744	Murzikha-2	Murzikha-2	Russia	Russia	1.0d daughter-father	1.0d daughter-father:I8454:I8744
+I8455.AG	I8456.AG	I8455	I8456	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8455:I8456
+I8455.AG	I8744.AG.TW	I8455	I8744	Murzikha-2	Murzikha-2	Russia	Russia	1.0d father-son	1.0d father-son:I8455:I8744
+I8456.AG	I8744.AG.TW	I8456	I8744	Murzikha-2	Murzikha-2	Russia	Russia	2.5d	2.5d:I8456:I8744
+IV3005.AG	SA6001.AG	IV3005	SA6001	Ipatovo-3	Sharakhalsun-6	Russia	Russia	2.5d	2.5d:IV3005:SA6001
+KMM008.AG	KMM023.AG	KMM008	KMM023	Komsomolec 1-Marfa	Komsomolec 1-Marfa	Russia	Russia	1.0d	1.0d:KMM008:KMM023
+KNK005.AG	KNK007.AG	KNK005	KNK007	Krasnogvardeyskoe	Krasnogvardeyskoe	Russia	Russia	1.0d	1.0d:KNK005:KNK007
+MAJ004.AG	MAJ017.AG	MAJ004	MAJ017	Mayaky	Mayaky	Ukraine	Ukraine	2.5d	2.5d:MAJ004:MAJ017
+MAJ009.AG	MAJ020.AG	MAJ009	MAJ020	Mayaky	Mayaky	Ukraine	Ukraine	2.0d	2.0d:MAJ009:MAJ020
+MN2001.AG	MNN006.AG	MN2001	MNN006	Minino-2	Minino 1	Russia	Russia	2.0d	2.0d:MN2001:MNN006
+NEO168.SG	NEO171.SG	NEO168	NEO171	Vasilyevskiy kordon-17	Vasilyevskiy kordon-17	Russia	Russia	1.0d	1.0d:NEO168:NEO171
+NEO302.SG	NEO305.SG	NEO302	NEO305	Vilnianka	Vasylivka-Dnieperpetrovsk	Ukraine	Ukraine	1.0d	1.0d:NEO302:NEO305
+NEO514.SG	NEO524.SG	NEO514	NEO524	Vovnihy-2	Vovnihy-2	Ukraine	Ukraine	1.0d	1.0d:NEO514:NEO524
+NEO528.SG	NEO551.SG	NEO528	NEO551	Vovnihy-1	Vovnihy-1	Ukraine	Ukraine	1.0d	1.0d:NEO528:NEO551
+NEO551.SG	NEO552.SG	NEO551	NEO552	Vovnihy-1	Vovnihy-1	Ukraine	Ukraine	1.0d	1.0d:NEO551:NEO552
+NEO560.SG	NEO561.SG	NEO560	NEO561	Karavaikha	Karavaikha	Russia	Russia	1.0d son-mother	1.0d son-mother:NEO560:NEO561
+SA6002.AG	SIJ002.AG	SA6002	SIJ002	Sinyukha	Sinyukha	Russia	Russia	1.0d	1.0d:SIJ002:SA6002
+SA6002.AG	SIJ003.AG	SA6002	SIJ003	Sinyukha	Sinyukha	Russia	Russia	1.0d	1.0d:SIJ003:SA6002
+SA6004.AG	ZIM002.AG	SA6004	ZIM002	Sharakhalsun-6	Zimnyaya Stavka-1	Russia	Russia	2.5d	2.5d:SA6004:ZIM002
+SIJ002.AG	SIJ003.AG	SIJ002	SIJ003	Sinyukha	Sinyukha	Russia	Russia	1.0d	1.0d:SIJ002:SIJ003
+TIP001.AG	ZIM002.AG	TIP001	ZIM002	Tipki-1	Zimnyaya Stavka-1	Russia	Russia	2.5d	2.5d:TIP001:ZIM002
+VIN001.AG	VS5001.AG	VIN001	VS5001	Vinsady-4	Vinsady-5	Russia	Russia	1.0d	1.0d:VIN001:VS5001
+kzb001.SG	kzb003.SG	kzb001	kzb003	Kazburun-1	Kazburun-1	Russia	Russia	2.5d	2.5d:kzb001:kzb003
+kzb004.SG	kzb009.SG	kzb004	kzb009	Kazburun-1	Kazburun-1	Russia	Russia	2.5d	2.5d:kzb004:kzb009
+kzb005.SG	kzb008.SG	kzb005	kzb008	Kazburun-1	Kazburun-1	Russia	Russia	1.0d brothers	1.0d brothers:kzb005:kzb008
+ukr159.SG	ukr160.SG	ukr159	ukr160	Yasynuvatka	Yasynuvatka	Ukraine	Ukraine	1.0d brothers	1.0d brothers:ukr159:ukr160
+ukr159.SG	ukr161.TW	ukr159	ukr161	Yasynuvatka	Yasynuvatka	Ukraine	Ukraine	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):ukr161:ukr159
