@@ -1,0 +1,13 @@
+cluster_id	size	countries	sites	cross_site	n_edges	n_panel_links	n_other_arms	members
+VK_C001	5	Estonia	Salme	0	10	8	2	VK483.SG,VK485.SG,VK490.SG,VK497.SG,VK555.SG
+VK_C002	4	Sweden	Oland;Skomsta	1	4	4	0	VK342.SG,VK354.SG,VK517.SG,VK527.SG
+VK_C003	3	Iceland	Hofstadir	0	3	3	0	VK110.SG,VK111.SG,VK230.SG
+VK_C004	2	Denmark	Bogevej;Bogøvej	1	1	0	1	CGG_2_106778.SG,VK288.SG
+VK_C005	2	Denmark	Gerdrup	0	1	0	1	VK215.SG,VK216.SG
+VK_C006	2	Denmark	Kaagården	0	1	1	0	CGG_2_106787.SG,CGG_2_106790_rmContam.SG
+VK_C007	2	Estonia	Salme	0	1	1	0	VK484.SG,VK554.SG
+VK_C008	2	Estonia	Salme	0	1	1	0	VK489.SG,VK512.SG
+VK_C009	2	Iceland	Brimnes	0	1	1	0	DAV-A8.SG,DAV-A9.SG
+VK_C010	2	Iceland	Hofstadir	0	1	1	0	VK102.SG,VK225.SG
+VK_C011	2	Norway	Nord-Rollnes	0	1	1	0	CGG_2_107017.SG,CGG_2_107019.SG
+VK_C012	2	Sweden	Varnhem	0	1	1	0	VK33.SG,VK406.SG

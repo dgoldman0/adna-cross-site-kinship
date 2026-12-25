@@ -1,0 +1,64 @@
+{"build": "GRCh37", "kind": "evidence_layer", "map_id": "grch37_1240k_std", "min_cm": "4", "name": "Viking Scandinavia Cross-Panel Seam Bridges (Study 56)", "schema": 1}
+{"assay": "1240k", "id": "I11568.AG", "kind": "person_check", "master_id": "I11568"}
+{"assay": "1240k", "id": "I11569.AG", "kind": "person_check", "master_id": "I11569"}
+{"assay": "1240k", "id": "I11576.AG", "kind": "person_check", "master_id": "I11576"}
+{"assay": "1240k", "id": "I11578.AG", "kind": "person_check", "master_id": "I11578"}
+{"assay": "1240k", "id": "I11580.AG", "kind": "person_check", "master_id": "I11580"}
+{"assay": "1240k", "id": "I14534.AG", "kind": "person_check", "master_id": "I14534"}
+{"assay": "1240k", "id": "I14540.AG", "kind": "person_check", "master_id": "I14540"}
+{"assay": "1240k", "id": "I14541.AG", "kind": "person_check", "master_id": "I14541"}
+{"assay": "1240k", "id": "I20637.AG", "kind": "person_check", "master_id": "I20637"}
+{"assay": "Shotgun", "id": "PCA0155.SG", "kind": "person_check", "master_id": "PCA0155"}
+{"assay": "Shotgun", "id": "PCA0156.SG", "kind": "person_check", "master_id": "PCA0156"}
+{"assay": "Shotgun", "id": "PCA0186.SG", "kind": "person_check", "master_id": "PCA0186"}
+{"assay": "Shotgun", "id": "PCA0203.SG", "kind": "person_check", "master_id": "PCA0203"}
+{"assay": "Shotgun", "id": "PCA0244.SG", "kind": "person_check", "master_id": "PCA0244"}
+{"assay": "Shotgun", "id": "PCA0246.SG", "kind": "person_check", "master_id": "PCA0246"}
+{"assay": "Shotgun", "id": "PCA0247.SG", "kind": "person_check", "master_id": "PCA0247"}
+{"assay": "Shotgun", "id": "PCA0333.SG", "kind": "person_check", "master_id": "PCA0333"}
+{"assay": "Shotgun", "id": "PCA0386.SG", "kind": "person_check", "master_id": "PCA0386"}
+{"assay": "1240k", "id": "SHE002.AG", "kind": "person_check", "master_id": "SHE002"}
+{"assay": "1240k", "id": "SHE006.AG", "kind": "person_check", "master_id": "SHE006"}
+{"assay": "Shotgun", "id": "VK144.SG", "kind": "person_check", "master_id": "VK144"}
+{"assay": "Shotgun", "id": "VK153.SG", "kind": "person_check", "master_id": "VK153"}
+{"assay": "Shotgun", "id": "VK154.SG", "kind": "person_check", "master_id": "VK154"}
+{"assay": "Shotgun", "id": "VK156.SG", "kind": "person_check", "master_id": "VK156"}
+{"assay": "Shotgun", "id": "VK160.SG", "kind": "person_check", "master_id": "VK160"}
+{"assay": "Shotgun", "id": "VK161.SG", "kind": "person_check", "master_id": "VK161"}
+{"assay": "Shotgun", "id": "VK20.SG", "kind": "person_check", "master_id": "VK20"}
+{"assay": "Shotgun", "id": "VK279.SG", "kind": "person_check", "master_id": "VK279"}
+{"assay": "Shotgun", "id": "VK482.SG", "kind": "person_check"}
+{"assay": "Shotgun", "id": "VK555.SG", "kind": "person_check", "master_id": "VK555"}
+{"assay": "Shotgun", "id": "cambridgeshire934.SG", "kind": "person_check", "master_id": "cambridgeshire934"}
+{"assay": "Shotgun", "id": "cambridgeshire942.SG", "kind": "person_check", "master_id": "cambridgeshire942"}
+{"assay": "Shotgun", "id": "cambridgeshire952.SG", "kind": "person_check", "master_id": "cambridgeshire952"}
+{"assay": "Shotgun", "id": "wes056.SG", "kind": "person_check", "master_id": "wes056"}
+{"a": "VK144.SG", "b": "VK279.SG", "kind": "link", "ref": "study56/seam_vk144_vk279_ak12cm", "span": [6, 74109469, 91612079, "86.65", "98.65"]}
+{"a": "VK153.SG", "b": "VK156.SG", "kind": "link", "ref": "study56/seam_vk153_vk156_tv12cm", "span": [9, 13488608, 19554109, "28.50", "40.50"]}
+{"a": "VK20.SG", "b": "wes056.SG", "kind": "link", "ref": "study1_c1/ancibd_chr1_1", "span": [1, 175389466, 193411741, "191.04", "206.16"]}
+{"a": "VK20.SG", "b": "wes056.SG", "kind": "link", "ref": "study1_c1/ancibd_chr3_2", "span": [3, 171732927, 196379916, "178.18", "221.05"]}
+{"a": "VK20.SG", "b": "wes056.SG", "kind": "link", "ref": "study1_c1/ancibd_chr5_3", "span": [5, 24665130, 38716730, "39.72", "57.96"]}
+{"a": "VK20.SG", "b": "wes056.SG", "kind": "link", "ref": "study1_c1/ancibd_chr9_4", "span": [9, 129112119, 137489483, "138.25", "156.02"]}
+{"a": "VK20.SG", "b": "wes056.SG", "kind": "link", "ref": "study1_c1/ancibd_chr10_5", "span": [10, 112564104, 120445794, "135.62", "147.65"]}
+{"a": "VK20.SG", "b": "wes056.SG", "kind": "link", "ref": "study1_c1/ancibd_chr11_6", "span": [11, 2963612, 11361458, "6.09", "21.03"]}
+{"a": "VK20.SG", "b": "wes056.SG", "kind": "link", "ref": "study1_c1/ancibd_chr14_7", "span": [14, 30575473, 90868442, "23.23", "87.53"]}
+{"a": "VK20.SG", "b": "wes056.SG", "kind": "link", "ref": "study1_c1/ancibd_chr22_8", "span": [22, 39316732, 49178311, "48.32", "68.1"]}
+{"a": "I11568.AG", "b": "I20637.AG", "copy": "unknown", "detection": null, "evidence": "recorded", "kind": "arm", "markers": 16650, "parent": "unknown", "source": "Study 56 cross-panel seam (AADR 1.0d son-father Worth Matravers, GK onlyAB_1/onlyAB_1 22/22 LOCO)"}
+{"a": "I11569.AG", "b": "I11580.AG", "copy": "unknown", "detection": null, "evidence": "recorded", "kind": "arm", "markers": 7584, "parent": "unknown", "source": "Study 56 cross-panel seam (AADR 1.0d Worth Matravers, GK onlyAB_1/onlyAB_1 22/22 LOCO)"}
+{"a": "I11576.AG", "b": "I11578.AG", "copy": "unknown", "detection": null, "evidence": "recorded", "kind": "arm", "markers": 5728, "parent": "unknown", "source": "Study 56 cross-panel seam (AADR 1.0d Worth Matravers, GK onlyAB_1/onlyAB_1 22/22 LOCO)"}
+{"a": "I14534.AG", "b": "I14540.AG", "copy": "unknown", "detection": null, "evidence": "recorded", "kind": "arm", "markers": 23410, "parent": "unknown", "source": "Study 56 cross-panel seam (AADR 2.5d Rookery Hill, GK onlyAB_2/onlyAB_2 22/22 LOCO)"}
+{"a": "I14540.AG", "b": "I14541.AG", "copy": "unknown", "detection": null, "evidence": "recorded", "kind": "arm", "markers": 22969, "parent": "unknown", "source": "Study 56 cross-panel seam (AADR 1.0d father-daughter Rookery Hill, GK onlyAB_1/onlyAB_1 22/22 LOCO)"}
+{"a": "PCA0155.SG", "b": "PCA0156.SG", "copy": "unknown", "detection": null, "evidence": "lead", "kind": "arm", "markers": 4380, "parent": "unknown", "source": "Study 56 cross-panel seam (Stolarek Markowice 1st-deg seam (GK onlyAB_1 +36.4/+9.4, 22/22 LOCO))"}
+{"a": "PCA0186.SG", "b": "PCA0203.SG", "copy": "unknown", "detection": null, "evidence": "lead", "kind": "arm", "markers": 16451, "parent": "unknown", "source": "Study 56 cross-panel seam (Stolarek L\u0105d 2nd-deg seam (GK onlyAB_2 +34.4/+9.4, 22/22 LOCO))"}
+{"a": "PCA0244.SG", "b": "PCA0247.SG", "copy": "unknown", "detection": null, "evidence": "lead", "kind": "arm", "markers": 4863, "parent": "unknown", "source": "Study 56 cross-panel seam (Study 1 Rumin family 2nd-deg seam (GK onlyAB_2/1 +12.5/+4.3, Study 1 Rdc=0.853))"}
+{"a": "PCA0246.SG", "b": "PCA0247.SG", "copy": "unknown", "detection": null, "evidence": "lead", "kind": "arm", "markers": 4400, "parent": "unknown", "source": "Study 56 cross-panel seam (Study 1 Rumin family 1st-deg seam (GK onlyAB_1 +20.6/+9.5, 22/22 LOCO))"}
+{"a": "PCA0333.SG", "b": "PCA0386.SG", "copy": "unknown", "detection": null, "evidence": "hold", "kind": "arm", "markers": 6992, "parent": "unknown", "source": "Study 1 & 56 cross-panel hold (Ostr\u00f3w Lednicki x Santok ~40% male chrX cross-library mixture; do not link)"}
+{"a": "SHE002.AG", "b": "SHE006.AG", "copy": "unknown", "detection": null, "evidence": "recorded", "kind": "arm", "markers": 35908, "parent": "unknown", "source": "Study 56 cross-panel seam (AADR 2.0d Shekshovo-9, GK onlyAB_2/onlyAB_2 22/22 LOCO)"}
+{"a": "VK144.SG", "b": "VK279.SG", "copy": "unknown", "detection": null, "evidence": "screen_segment", "kind": "arm", "markers": 139559, "parent": "unknown", "source": "Study 56 cross-panel seam (Oxford x Galgedil 868.5 km, 20/20 main+tv_only, 117.1 cM 0/135-null 4-way, Study 1 K1)"}
+{"a": "VK153.SG", "b": "VK154.SG", "copy": "unknown", "detection": null, "evidence": "recorded", "kind": "arm", "markers": 66020, "parent": "unknown", "source": "Study 56 cross-panel seam (AADR 2.0d Bodzia, GK onlyAB_2/onlyAB_2 22/22 LOCO)"}
+{"a": "VK153.SG", "b": "VK156.SG", "copy": "unknown", "detection": null, "evidence": "screen_segment", "kind": "arm", "markers": 42500, "parent": "unknown", "source": "Study 56 cross-panel seam (Bodzia 1.0d father-son, 20/20 tv_only, 155.0 cM 0/135-null 4-way, GK +272.6/+70.1)"}
+{"a": "VK160.SG", "b": "VK161.SG", "copy": "unknown", "detection": null, "evidence": "recorded", "kind": "arm", "markers": 19317, "parent": "unknown", "source": "Study 56 cross-panel seam (AADR 1.0d Kurevanikha, GK onlyAB_1/onlyAB_1 22/22 LOCO)"}
+{"a": "VK20.SG", "b": "wes056.SG", "copy": "unknown", "detection": null, "evidence": "screen_segment", "kind": "arm", "markers": 398365, "parent": "unknown", "source": "Study 1 & 56 cross-panel seam (Staraya-Ladoga x V\u00e4sterhus 1,002.4 km, 8 ancIBD >=12 cM tracts 205.1 cM + kindred-1 Mendelian trio + GK 22/22 LOCO)"}
+{"a": "VK482.SG", "b": "VK555.SG", "copy": "unknown", "detection": null, "evidence": "lead", "kind": "arm", "markers": 450164, "parent": "unknown", "source": "Study 56 cross-panel seam (Salme ship-burial kin seam (pm=181.0 cM, GK onlyAB_4 +31.3/+18.3, 22/22 LOCO))"}
+{"a": "cambridgeshire934.SG", "b": "cambridgeshire952.SG", "copy": "unknown", "detection": null, "evidence": "recorded", "kind": "arm", "markers": 11379, "parent": "unknown", "source": "Study 56 cross-panel seam (AADR 1.0d siblings Cambridgeshire, GK onlyAB_1/onlyAB_1 22/22 LOCO)"}
+{"a": "cambridgeshire942.SG", "b": "cambridgeshire952.SG", "copy": "unknown", "detection": null, "evidence": "recorded", "kind": "arm", "markers": 10062, "parent": "unknown", "source": "Study 56 cross-panel seam (AADR 1.0d Cambridgeshire, GK onlyAB_1/onlyAB_1 22/22 LOCO)"}
