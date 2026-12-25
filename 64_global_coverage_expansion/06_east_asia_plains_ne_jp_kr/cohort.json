@@ -1,0 +1,22 @@
+{
+  "panel_name": "east_asia_plains_ne_jp_kr",
+  "bundle_name": "s64_06_ea_plne",
+  "panel_title": "East Asia Central Plains, Northeast China, Japan & Korea Horizon (AADR v66.p1)",
+  "cluster_prefix": "EAPL",
+  "min_snps": 20000,
+  "include_rules": [
+    {
+      "countries": ["Japan", "Republic of Korea", "North Korea"]
+    },
+    {
+      "countries": ["China"],
+      "exclude_regex": "xinjiang|tarim|turpan|khotan|hetian|shichengzi|nilka|dzungar|gumugou|chemurchek"
+    }
+  ],
+  "anchor_quotas": [
+    {"name": "xiongnu_mongolia", "panels": ["xiongnu_mongolia"], "limit": 55, "min_called": 150000},
+    {"name": "xinjiang", "panels": ["xinjiang"], "limit": 50, "min_called": 150000},
+    {"name": "steppe_altai", "panels": ["steppe_altai"], "limit": 40, "min_called": 150000},
+    {"name": "oceania_isea", "panels": ["oceania_isea"], "limit": 40, "min_called": 100000}
+  ]
+}

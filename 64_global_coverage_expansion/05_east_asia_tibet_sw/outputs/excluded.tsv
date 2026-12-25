@@ -1,0 +1,75 @@
+genetic_id	master_id	country	site	mean_ce	snps_1240k	assessment	publication	reason	detail
+BB2004.SG	BB2004	China	Dulan Wayan Reservoir Site	820	46473	Pass	ZhuWeniScience2022	already_owned_genetic_id	panels=dulan
+BB2005.SG	BB2005	China	Dulan Wayan Reservoir Site	718	158651	Pass	ZhuWeniScience2022	already_owned_genetic_id	panels=dulan
+BB2006.SG	BB2006	China	Dulan Wayan Reservoir Site	814	144726	Pass	ZhuWeniScience2022	already_owned_genetic_id	panels=dulan
+BB2007.SG	BB2007	China	Dulan Wayan Reservoir Site	773	237915	Pass	ZhuWeniScience2022	already_owned_genetic_id	panels=dulan
+BB2008.SG	BB2008	China	Dulan Wayan Reservoir Site	725	105920	Pass	ZhuWeniScience2022	already_owned_genetic_id	panels=dulan
+BB2009.SG	BB2009	China	Dulan Wayan Reservoir Site	718	562875	Pass	ZhuWeniScience2022	already_owned_genetic_id	panels=dulan
+BB2010.SG	BB2010	China	Dulan Wayan Reservoir Site	723	201563	Pass	ZhuWeniScience2022	already_owned_genetic_id	panels=dulan
+BB2011.SG	BB2011	China	Dulan Wayan Reservoir Site	642	300123	Pass	ZhuWeniScience2022	already_owned_genetic_id	panels=dulan
+BB2012.SG	BB2012	China	Dulan Wayan Reservoir Site	723	17041	Pass	ZhuWeniScience2022	already_owned_genetic_id	panels=dulan
+BB2013.SG	BB2013	China	Dulan Wayan Reservoir Site	726	148891	Pass	ZhuWeniScience2022	already_owned_genetic_id	panels=dulan
+BaiyangcunM17_LowCov.AG	BaiyangcunM17_LowCov	China	Baiyangcun	-1350	5366	PROVISIONAL_PASS	WangFuScience2025	below_min_snps_20000	snps_1240k=5366
+CSP134.AG	CSP134	China	Pukagongma	-925	12205	Pass	WangFuSciAdv2023	below_min_snps_20000	snps_1240k=12205
+DayindongM10_LowCov.AG	DayindongM10_LowCov	China	Dayindong	-1350	4203	PROVISIONAL_PASS	WangFuScience2025	below_min_snps_20000	snps_1240k=4203
+DayindongM11_LowCov.AG	DayindongM11_LowCov	China	Dayindong	-1350	3965	PROVISIONAL_PASS	WangFuScience2025	below_min_snps_20000	snps_1240k=3965
+DuiziM77_1_LowCov.AG	DuiziM77_1_LowCov	China	Duizi	-925	5553	PROVISIONAL_PASS	WangFuScience2025	below_min_snps_20000	snps_1240k=5553
+DuiziM77_2_Com.AG	DuiziM77_2_Com	China	Duizi	-925	11053	PROVISIONAL_PASS	WangFuScience2025	below_min_snps_20000	snps_1240k=11053
+DuiziM91_12_LowCov.AG	DuiziM91_12_LowCov	China	Duizi	-925	18745	PROVISIONAL_PASS	WangFuScience2025	below_min_snps_20000	snps_1240k=18745
+DuiziM94_2_Com.AG	DuiziM94_2_Com	China	Duizi	-925	14683	PROVISIONAL_PASS	WangFuScience2025	below_min_snps_20000	snps_1240k=14683
+GBSL7_alt4.AG	GBSL7	China	Gebusailu	-600	19485	MERGE_PASS	BaiFuCurrBiol2024	below_min_snps_20000	snps_1240k=19485
+GaofengNL23.AG	GaofengNL23	China	Gaofeng Cave	1723	11080	Pass	WangFuCell2021	below_min_snps_20000	snps_1240k=11080
+GaozhaiM3_1_Com.AG	GaozhaiM3_1_Com	China	Gaozhai	-350	12594	PROVISIONAL_PASS	WangFuScience2025	below_min_snps_20000	snps_1240k=12594
+HuatuyanNL04.AG	HuatuyanNL04	China	Huatuyan Cave	1550	14260	Pass	WangFuCell2021	below_min_snps_20000	snps_1240k=14260
+JinlianshanM15_4_8_LowCov.AG	JinlianshanM15_4_8_LowCov	China	Jinlianshan	250	11051	PROVISIONAL_PASS	WangFuScience2025	below_min_snps_20000	snps_1240k=11051
+JinlianshanM22_LowCov.AG	JinlianshanM22_LowCov	China	Jinlianshan	250	5892	PROVISIONAL_PASS	WangFuScience2025	below_min_snps_20000	snps_1240k=5892
+JinlianshanM29_4_1_LowCov.AG	JinlianshanM29_4_1_LowCov	China	Jinlianshan	250	12342	PROVISIONAL_PASS	WangFuScience2025	below_min_snps_20000	snps_1240k=12342
+L5692.AG	L5692	China	Xitoucun	-2550	15921	PROVISIONAL_PASS	YangFuScience2020	below_min_snps_20000	snps_1240k=15921
+L5696.AG	L5696	China	Tanshishan	-2400	19372	PROVISIONAL_PASS	YangFuScience2020	below_min_snps_20000	snps_1240k=19372
+L5703.AG	L5703	China	Xitoucun	-2621	19554	PROVISIONAL_PASS	YangFuScience2020	below_min_snps_20000	snps_1240k=19554
+Yinwang.AG.SG	Yinwang	China	Yinwang Cave	1550	10422	Pass	WangFuCell2021	below_min_snps_20000	snps_1240k=10422
+BaiyangcunM15_d_LowCov_d.AG	BaiyangcunM15_d_LowCov	China	Baiyangcun	-1350	19764	PROVISIONAL_PASS	WangFuScience2025	damage_restricted_d	excluded_damage_restricted_suffix
+C4779_d.AG	C4779	China	Zongri	-2650	47147	Pass	WangFuSciAdv2023	damage_restricted_d	excluded_damage_restricted_suffix
+HaibaoshanM75_d_LowCov_d.SG	HaibaoshanM75_d_LowCov	China	Haibaoshan	1809	61856	PROVISIONAL_PASS	WangFuScience2025	damage_restricted_d	excluded_damage_restricted_suffix
+HaibaoshanM76_d_d.SG	HaibaoshanM76_d	China	Haibaoshan	1663	77756	PROVISIONAL_PASS	WangFuScience2025	damage_restricted_d	excluded_damage_restricted_suffix
+JinlianshanM73_1_d_d.AG	JinlianshanM73_1_d	China	Jinlianshan	250	81145	PROVISIONAL_PASS	WangFuScience2025	damage_restricted_d	excluded_damage_restricted_suffix
+XueshanM26_1_d_d.SG	XueshanM26_1_d	China	Xueshan	-1000	243624	PROVISIONAL_PASS	WangFuScience2025	damage_restricted_d	excluded_damage_restricted_suffix
+Dadunzi_sg.SG	Dadunzi_sg	China	Dadunzi	1805	775739	PROVISIONAL_PASS	WangFuScience2025	duplicate_within_cohort	cluster=DUP01;representative=Dadunzi.AG.SG
+GaozhaiM4_17_LowCov.AG	GaozhaiM4_17_LowCov	China	Gaozhai	-350	23275	PROVISIONAL_PASS	WangFuScience2025	duplicate_within_cohort	cluster=DUP02;representative=GaozhaiM4_7.AG
+JinlianshanM15_5_1_sg.SG	JinlianshanM15_5_1_sg	China	Jinlianshan	250	367919	PROVISIONAL_PASS	WangFuScience2025	duplicate_within_cohort	cluster=DUP04;representative=JinlianshanM15_5_1.AG.SG
+JinlianshanM15_5_sg.SG	JinlianshanM15_5_sg	China	Jinlianshan	250	798178	PROVISIONAL_PASS	WangFuScience2025	duplicate_within_cohort	cluster=DUP03;representative=JinlianshanM15_5.AG.SG
+JinlianshanM29_2_4_sg.SG	JinlianshanM29_2_4_sg	China	Jinlianshan	250	836365	PROVISIONAL_PASS	WangFuScience2025	duplicate_within_cohort	cluster=DUP05;representative=JinlianshanM29_2_4.AG.SG
+JinlianshanM62_sg.SG	JinlianshanM62_sg	China	Jinlianshan	-902	663777	PROVISIONAL_PASS	WangFuScience2025	duplicate_within_cohort	cluster=DUP06;representative=JinlianshanM62.AG.SG
+JinlianshanM63_sg.SG	JinlianshanM63_sg	China	Jinlianshan	250	388986	PROVISIONAL_PASS	WangFuScience2025	duplicate_within_cohort	cluster=DUP07;representative=JinlianshanM63.AG.SG
+XingyiH4_sg.SG	XingyiH4_sg	China	Xingyi	-5073	462346	PROVISIONAL_PASS	WangFuScience2025	duplicate_within_cohort	cluster=DUP08;representative=XingyiH4.AG.SG
+BaiyangcunM12_LowCov.AG	BaiyangcunM12_LowCov	China	Baiyangcun	-1350	2735	PROVISIONAL_QUESTIONABLE	WangFuScience2025	non_pass_assessment	assessment=PROVISIONAL_QUESTIONABLE
+C205.AG	C205	China	Zongri	-2025	910615	PROVISIONAL_CRITICAL	WangFuSciAdv2023	non_pass_assessment	assessment=PROVISIONAL_CRITICAL
+C404.AG	C404	China	Sila	-629	161483	Questionable	WangFuSciAdv2023	non_pass_assessment	assessment=Questionable
+C4563.AG	C4563	China	Piyangjiweng	-300	162229	CRITICAL	WangFuSciAdv2023	non_pass_assessment	assessment=CRITICAL
+C4565.AG	C4565	China	Piyangjiweng	-309	822114	PROVISIONAL_CRITICAL	WangFuSciAdv2023	non_pass_assessment	assessment=PROVISIONAL_CRITICAL
+C4779.AG	C4779	China	Zongri	-2650	762450	Questionable	WangFuSciAdv2023	non_pass_assessment	assessment=Questionable
+DuiziM94_1_3_LowCov.AG	DuiziM94_1_3_LowCov	China	Duizi	-925	1642	PROVISIONAL_CRITICAL	WangFuScience2025	non_pass_assessment	assessment=PROVISIONAL_CRITICAL
+JinlianshanM67_1_LowCov.AG	JinlianshanM67_1_LowCov	China	Jinlianshan	250	2632	PROVISIONAL_QUESTIONABLE	WangFuScience2025	non_pass_assessment	assessment=PROVISIONAL_QUESTIONABLE
+LJM4.SG	LJM4	China	Lajia site	-1950	40275	Questionable	NingCuiNatComm2020	non_pass_assessment	assessment=Questionable
+MZR.SG	MZR	China	Red Deer Cave	-13675	50259	CRITICAL	ZhangSuCurrBiol2022	non_pass_assessment	assessment=CRITICAL
+XueshanM25_LowCov.AG	XueshanM25_LowCov	China	Xueshan	-1000	2221	PROVISIONAL_QUESTIONABLE	WangFuScience2025	non_pass_assessment	assessment=PROVISIONAL_QUESTIONABLE
+C3427.SG	C3427	China	Latuotanggu	1100	1100756	PROVISIONAL_PASS	WangFuScience2025	same_master_id_replicate	kept=C3427.AG(snps=1100749,udg=ds.minus.half)
+C4783_C202.SG	C4783_C202	China	Zongri	-3032	852639	PROVISIONAL_PASS	WangFuScience2025	same_master_id_replicate	kept=C4783_C202.AG(snps=899043,udg=ss.minus/ds.minus/ds.minus.half)
+CSP132.SG	CSP132	China	Chaxiutang	866	864800	PROVISIONAL_PASS	WangFuScience2025	same_master_id_replicate	kept=CSP132.AG(snps=622060,udg=ds.minus)
+CSP133.SG	CSP133	China	Pukagongma	-862	422205	PROVISIONAL_PASS	WangFuScience2025	same_master_id_replicate	kept=CSP133.AG(snps=266003,udg=ss.minus)
+CSP144.SG	CSP144	China	Butaxiongqu	-505	750745	PROVISIONAL_PASS	WangFuScience2025	same_master_id_replicate	kept=CSP144.AG(snps=666564,udg=ss.minus/ds.minus)
+Dadunzi.AG	Dadunzi	China	Dadunzi	1805	679737	PROVISIONAL_PASS	WangFuScience2025	same_master_id_replicate	kept=Dadunzi.AG.SG(snps=927516,udg=ss.minus)
+GBSL11_alt1.AG	GBSL11	China	Gebusailu	-600	942822	MERGE_PASS	BaiFuCurrBiol2024	same_master_id_replicate	kept=GBSL11.AG(snps=963950,udg=..)
+GBSL11_alt2.AG	GBSL11	China	Gebusailu	-600	429688	MERGE_PASS	BaiFuCurrBiol2024	same_master_id_replicate	kept=GBSL11.AG(snps=963950,udg=..)
+GBSL13_alt1.AG	GBSL13	China	Gebusailu	-600	879781	MERGE_PASS	BaiFuCurrBiol2024	same_master_id_replicate	kept=GBSL13.AG(snps=929173,udg=..)
+GBSL13_alt2.AG	GBSL13	China	Gebusailu	-600	543765	MERGE_PASS	BaiFuCurrBiol2024	same_master_id_replicate	kept=GBSL13.AG(snps=929173,udg=..)
+GBSL13_alt3.AG	GBSL13	China	Gebusailu	-600	184973	MERGE_PASS	BaiFuCurrBiol2024	same_master_id_replicate	kept=GBSL13.AG(snps=929173,udg=..)
+GBSL7_alt1.AG	GBSL7	China	Gebusailu	-600	721337	MERGE_PASS	BaiFuCurrBiol2024	same_master_id_replicate	kept=GBSL7.AG(snps=797598,udg=..)
+GBSL7_alt2.AG	GBSL7	China	Gebusailu	-600	419874	MERGE_PASS	BaiFuCurrBiol2024	same_master_id_replicate	kept=GBSL7.AG(snps=797598,udg=..)
+GBSL7_alt3.AG	GBSL7	China	Gebusailu	-600	66404	MERGE_PASS	BaiFuCurrBiol2024	same_master_id_replicate	kept=GBSL7.AG(snps=797598,udg=..)
+JinlianshanM15_5.AG	JinlianshanM15_5	China	Jinlianshan	250	912884	PROVISIONAL_PASS	WangFuScience2025	same_master_id_replicate	kept=JinlianshanM15_5.AG.SG(snps=1069401,udg=ss.minus)
+JinlianshanM15_5_1.AG	JinlianshanM15_5_1	China	Jinlianshan	250	595636	PROVISIONAL_PASS	WangFuScience2025	same_master_id_replicate	kept=JinlianshanM15_5_1.AG.SG(snps=719405,udg=ss.minus)
+JinlianshanM29_2_4.AG	JinlianshanM29_2_4	China	Jinlianshan	250	781696	PROVISIONAL_PASS	WangFuScience2025	same_master_id_replicate	kept=JinlianshanM29_2_4.AG.SG(snps=991715,udg=ss.minus)
+JinlianshanM62.AG	JinlianshanM62	China	Jinlianshan	-902	723314	PROVISIONAL_PASS	WangFuScience2025	same_master_id_replicate	kept=JinlianshanM62.AG.SG(snps=916210,udg=ss.minus)
+JinlianshanM63.AG	JinlianshanM63	China	Jinlianshan	250	843863	PROVISIONAL_PASS	WangFuScience2025	same_master_id_replicate	kept=JinlianshanM63.AG.SG(snps=932621,udg=ss.minus)
+XingyiH4.AG	XingyiH4	China	Xingyi	-5073	691251	PROVISIONAL_PASS	WangFuScience2025	same_master_id_replicate	kept=XingyiH4.AG.SG(snps=839984,udg=ss.minus)

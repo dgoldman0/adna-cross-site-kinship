@@ -1,0 +1,14 @@
+genetic_id	master_id	country	site	mean_ce	snps_1240k	assessment	publication	reason	detail
+Ma554.WGC	Ma554	Malaysia	Supu Hujung 4	1518	193811	Pass	McCollWillerslevScience2018	already_owned_genetic_id	panels=oceania_isea
+Ma555.SG	Ma555	Malaysia	Kinabatagan	1572	493550	Pass	McCollWillerslevScience2018	already_owned_genetic_id	panels=oceania_isea
+I8970.AG	I8970	Thailand	Ban Chiang	-500	18920	Pass	LipsonReichScience2018	below_min_snps_20000	snps_1240k=18920
+I8974.AG	I8974	Thailand	Ban Chiang	-1100	19435	Pass	LipsonReichScience2018	below_min_snps_20000	snps_1240k=19435
+I8977.AG	I8977	Thailand	Ban Chiang	-1100	11147	Pass	LipsonReichScience2018	below_min_snps_20000	snps_1240k=11147
+I2726.AG	I2726	Vietnam	Man Bac	-1900	11253	Pass	LipsonReichScience2018	below_min_snps_20000	snps_1240k=11253
+La368.SG	La368	Laos	Pha Faen	-5922	548312	Questionable	McCollWillerslevScience2018	non_pass_assessment	assessment=Questionable
+I8978.AG	I8978	Thailand	Ban Chiang	-1350	4869	Questionable	LipsonReichScience2018	non_pass_assessment	assessment=Questionable
+I0627.AG.BY	I0627	Vietnam	Man Bac	-1999	131222	Questionable	LipsonReichScience2018	non_pass_assessment	assessment=Questionable
+I0627_alt.AG	I0627	Vietnam	Man Bac	-1999	124689	Questionable	LipsonReichScience2018	non_pass_assessment	assessment=Questionable
+I10973.AG	I10973	Vietnam	Man Bac	-1900	5640	Questionable	LipsonReichScience2018	non_pass_assessment	assessment=Questionable
+I2947.AG	I2947	Vietnam	Man Bac	-1900	52762	CRITICAL	LipsonReichScience2018	non_pass_assessment	assessment=CRITICAL
+I0626.AG	I0626	Vietnam	Man Bac	-1900	54392	Pass	LipsonReichScience2018	same_master_id_replicate	kept=I0626.AG.BY(snps=56749,udg=ds.minus,ds.minus,ds.minus,ds.minus,ds.minus,ds.half)

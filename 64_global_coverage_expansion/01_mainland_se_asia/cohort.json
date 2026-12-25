@@ -1,0 +1,19 @@
+{
+  "panel_name": "mainland_se_asia",
+  "bundle_name": "s64_01_msea",
+  "panel_title": "Mainland Southeast Asia Horizon (AADR v66.p1)",
+  "cluster_prefix": "MSEA",
+  "min_snps": 20000,
+  "include_rules": [
+    {
+      "countries": ["Thailand", "Vietnam", "Laos", "Cambodia", "Malaysia", "Myanmar"]
+    }
+  ],
+  "anchor_quotas": [
+    {"name": "oceania_isea", "panels": ["oceania_isea"], "limit": 55, "min_called": 100000},
+    {"name": "xinjiang", "panels": ["xinjiang"], "limit": 40, "min_called": 150000},
+    {"name": "xiongnu_mongolia", "panels": ["xiongnu_mongolia"], "limit": 35, "min_called": 150000},
+    {"name": "steppe_altai", "panels": ["steppe_altai"], "limit": 30, "min_called": 150000},
+    {"name": "pacific", "panels": ["pacific"], "limit": 20, "min_called": 100000}
+  ]
+}

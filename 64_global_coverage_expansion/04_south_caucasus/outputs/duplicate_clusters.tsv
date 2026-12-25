@@ -1,0 +1,4 @@
+cluster_id	size	representative	dropped	site	country	sex	skeletal_codes	snps_by_member	mt_by_member	y_by_member	mt_discordant	y_discordant
+DUP01	2	DDN006_ss	geo029.SG	Didnauri	Georgia	M	DDN006_ss:MMKPH6;Grave No46;geo029.SG:N 14 / map number 46	DDN006_ss:884422;geo029.SG:99966	DDN006_ss:I5c;geo029.SG:I5c	DDN006_ss:R1b1a1b1b1[l584];geo029.SG:R-M12149	0	1
+DUP02	2	geo015.SG	geo015_ES25	Doghlauri	Georgia	M	geo015.SG:N 39;geo015_ES25:N17	geo015.SG:176297;geo015_ES25:40207	geo015.SG:K1a;geo015_ES25:N1a1a1a	geo015.SG:J-M410;geo015_ES25:	1	0
+DUP03	2	gur017.SG	gur017_ES25	Nazarlebi	Georgia	M	gur017.SG:N17, gur017;gur017_ES25:N 39	gur017.SG:231455;gur017_ES25:45194	gur017.SG:N1a1a1a;gur017_ES25:K1a	gur017.SG:I-Y16419;gur017_ES25:	1	0

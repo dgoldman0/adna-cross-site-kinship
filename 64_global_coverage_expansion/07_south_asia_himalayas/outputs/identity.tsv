@@ -1,0 +1,3 @@
+a	b	cluster_id	representative	site_a	site_b	country_a	country_b	km	snps_a	snps_b	sex_a	sex_b	skeletal_a	skeletal_b	mt_a	mt_b	y_a	y_b	pub_a	pub_b	observed_chroms	n_le65	min_ratio	median_ratio	max_ratio	status	note
+Suila.SG	U1.AG	DUP01	Suila.SG	Suila	Suila	Nepal	Nepal	0.0	1150109	728372	F	F	Suila	U1	..	M9a1a1c1b1a	..	n/a (female)	BandyopadhyayRaiSciAdv2025	LiuJeongNatComm2022	22	22	0.3919	0.4413	0.4688	hold	within_cohort_duplicate_skeleton_hold
+S16.AG	S18_S20_S21_S22.AG			Samdzong Tomb	Samdzong Tomb	Nepal	Nepal	0.0	80780	1066383	F	F	S16	S18_S20_S21_S22	..	M9a1a1c1b	n/a (female)	n/a (female)	LiuJeongNatComm2022	LiuJeongNatComm2022	22	21	0.5241	0.5894	0.6951	hold_non_dup_kept	bottleneck_global_baseline_non_dup_kept(svd_r=0.6112/0.5665)

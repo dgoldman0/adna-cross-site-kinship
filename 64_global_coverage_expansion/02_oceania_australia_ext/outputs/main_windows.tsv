@@ -1,0 +1,8 @@
+a	b	window	start_bp	end_bp	all_sites	all_observed	all_expected	all_ratio	tv_sites	tv_observed	tv_expected	tv_ratio	r00_excess	r11_excess	both_alleles_excess	scope	geography	priority_votes
+MH6.SG	MH8.SG	1:172.28:184.28	164741588	175564869	749	102.0	164.1594	0.6213	165	26.0	38.6811	0.6722	46.86	42.73	1	within_cohort	within_site	20
+MH6.SG	WPAH4.SG	1:58.06:70.06	34658364	44013877	612	65.0	120.5194	0.5393	130	11.0	27.8042	0.3956	22.74	55.66	1	within_cohort	cross_site	11
+MH7.SG	MH8.SG	15:92.15:104.15	87310489	93182056	258	37.0	53.0875	0.697	60	8.0	14.3637	0.557	13.63	11.74	1	within_cohort	within_site	19
+MH7.SG	WPAH4.SG	2:61.73:73.73	40575809	49150415	228	36.0	44.3141	0.8124	69	10.0	15.4354	0.6479	2.0	15.08	1	within_cohort	cross_site	17
+MH8.SG	WPAH4.SG	7:90.68:102.68	76906092	88737228	367	58.0	79.1391	0.7329	85	13.0	19.4971	0.6668	17.75	17.51	1	within_cohort	cross_site	11
+TanjungPinang2.AG	TanjungPinang4.AG	12:25.94:37.94	12042459	20524202	1118	187.0	274.4284	0.6814	219	39.0	57.5441	0.6777	37.84	51.16	1	within_cohort	within_site	15
+FUT001.AG	FUT002.AG	6:73.18:85.18	49580194	72437006	970	108.0	210.3242	0.5135	174	22.0	37.0615	0.5936	72.4	54.76	1	within_cohort	within_site	20

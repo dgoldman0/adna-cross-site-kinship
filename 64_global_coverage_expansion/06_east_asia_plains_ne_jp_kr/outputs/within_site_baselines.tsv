@@ -1,0 +1,21 @@
+country	site	n_focal	n_scored_pairs_main	main_median_ratio_all	main_median_ratio_tv	tv_only_scored_pairs	tv_only_median_ratio	main_compressed_lt_099	tv_compressed_lt_099
+China	Baligang	57	1593	0.99885	0.99897	1486	0.99736	0	0
+China	Jiangjialiang	30	373	0.99533	0.99301	228	0.99302	0	0
+China	BeiQian	28	377	0.99331	0.99023	370	0.98701	0	1
+China	Zhaodong on the northern bank of the Songhua River	19	168	0.99914	0.9992	134	1.00106	0	0
+China	LiuJiaZhuang	15	105	0.99879	0.99829	105	0.99821	0	0
+China	Dinggong	11	55	0.99411	0.99204	55	0.99275	0	0
+China	Sitaimengguying	11	53	0.9959	0.98905	45	0.99492	0	0
+China	Xisima	11	40	0.99763	0.99711	17	0.99863	0	0
+Japan	Nagabaka	9	28	0.97639	0.98446	9	0.94107	1	1
+China	TongLin	8	28	0.99902	0.99576	22	0.99582	0	0
+China	Wadian	8	26	0.99447	0.99523	18	0.99705	0	0
+China	Wangchenggang	7	20	0.99687	0.99687	18	0.99705	0	0
+China	Wanggou site	7	18	0.98335	0.98523	14	0.97931	1	1
+China	Xingfulindai	7	21	0.99896	0.99366	18	0.99622	0	0
+China	Chengziya	6	15	0.99887	1.00802	15	1.00656	0	0
+China	Wuzhuangguoliang	6	15	0.98357	0.98094	1	1.00281	1	0
+China	Xiaojingshan	6	12	0.98359	0.96303	3	0.97514	1	1
+Republic of Korea	Daeseong-dong	6	15	0.99016	0.98819	15	0.98845	0	1
+China	XinZhi	5	10	0.99812	1.00043	10	1.00117	0	0
+Japan	Rokutsu Shell Mound	5	10	0.95275	0.93882	9	0.93554	1	1

@@ -1,0 +1,157 @@
+genetic_id	master_id	country	site	mean_ce	snps_1240k	assessment	publication	reason	detail
+I12379.AG	I12379	Kenya	Emurula Ole Polos Cairns	1682	912335	Pass	PrendergastReichScience2019	already_owned_genetic_id	panels=swahili_coast
+I12381.AG	I12381	Kenya	Laikipia District Burial Site	1346	639118	Pass	PrendergastReichScience2019	already_owned_genetic_id	panels=swahili_coast
+I12384.AG	I12384	Kenya	Ol Kalou	296	446888	Pass	PrendergastReichScience2019	already_owned_genetic_id	panels=swahili_coast
+I12394.AG	I12394	Kenya	Keringet Cave	524	383005	Pass	PrendergastReichScience2019	already_owned_genetic_id	panels=swahili_coast
+I13611.AG	I13611	Kenya	Mtwapa	1450	537856	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I13871.AG	I13871	Kenya	Makwasinyi	1800	188914	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I13872.AG	I13872	Kenya	Makwasinyi	1800	611692	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I13873.AG	I13873	Kenya	Makwasinyi	1800	248083	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I13874.AG	I13874	Kenya	Makwasinyi	1877	462362	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I13875.AG	I13875	Kenya	Makwasinyi	1746	551134	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I14781.AG	I14781	Kenya	Makwasinyi	1845	546063	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I17401.AG	I17401	Kenya	Makwasinyi	1800	235574	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I17402.AG	I17402	Kenya	Makwasinyi	1800	602484	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I17404.AG	I17404	Kenya	Makwasinyi	1800	97352	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I17405.AG	I17405	Kenya	Makwasinyi	1800	114912	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I17407.AG	I17407	Kenya	Mtwapa	1450	15211	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I17409.AG	I17409	Kenya	Mtwapa	1271	646764	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I17410.AG	I17410	Kenya	Mtwapa	1475	148908	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I17412.AG	I17412	Kenya	Mtwapa	1600	978413	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I17413.AG	I17413	Kenya	Mtwapa	1592	644903	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19381.AG	I19381	Kenya	Mtwapa	1740	375495	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19384.AG	I19384	Kenya	Mtwapa	1525	474906	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19386.AG	I19386	Kenya	Mtwapa	1510	83310	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19387.AG	I19387	Kenya	Mtwapa	1543	188692	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19388.AG	I19388	Kenya	Mtwapa	1325	27130	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19391.AG	I19391	Kenya	Mtwapa	1325	228522	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19392.AG	I19392	Kenya	Mtwapa	1600	139531	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19393.AG	I19393	Kenya	Mtwapa	1325	12229	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19401.AG	I19401	Kenya	Mtwapa	1452	771399	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19407.AG	I19407	Kenya	Manda	1525	26217	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19408.AG	I19408	Kenya	Mtwapa	1450	34151	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19409.AG	I19409	Kenya	Mtwapa	1476	94156	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19411.AG	I19411	Kenya	Mtwapa	1562	168481	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19413.AG	I19413	Kenya	Mtwapa	1510	737705	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19414.AG	I19414	Kenya	Mtwapa	1655	907198	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19415.AG	I19415	Kenya	Mtwapa	1425	529910	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19416.AG	I19416	Kenya	Mtwapa	1469	125007	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19417.AG	I19417	Kenya	Mtwapa	1661	199531	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19423.AG	I19423	Kenya	Mtwapa	1386	57903	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I21475.AG	I21475	Kenya	Mtwapa	1526	934114	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I23548.AG	I23548	Kenya	Faza	1723	141449	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I23550.AG	I23550	Kenya	Mtwapa	1250	21892	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I23551.AG	I23551	Kenya	Mtwapa	1450	11875	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I23558.AG	I23558	Kenya	Mtwapa	1400	709212	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I23561.AG	I23561	Kenya	Mtwapa	1442	761938	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I23660.AG	I23660	Kenya	Mtwapa	1449	43676	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I23662.AG	I23662	Kenya	Mtwapa	1575	229815	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I24663.AG	I24663	Kenya	Mtwapa	1450	10692	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I24975.AG	I24975	Kenya	Mtwapa	1450	21652	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I7934.AG	I7934	Kenya	Manda	1522	416669	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I7938.AG	I7938	Kenya	Manda	1455	73509	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I7939.AG	I7939	Kenya	Manda	1522	46475	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I7941.AG	I7941	Kenya	Manda	1561	45662	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I7942.AG	I7942	Kenya	Manda	1543	404653	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I8802.AG	I8802	Kenya	Deloraine Farm	939	855179	Pass	PrendergastReichScience2019	already_owned_genetic_id	panels=swahili_coast
+I8805.AG	I8805	Kenya	Egerton Cave	174	888256	Pass	PrendergastReichScience2019	already_owned_genetic_id	panels=swahili_coast
+I8808.AG	I8808	Kenya	Jawuoyo Rockshelter	164	710866	Pass	PrendergastReichScience2019	already_owned_genetic_id	panels=swahili_coast
+I8892.AG	I8892	Kenya	Ilkek Mounds	937	108749	Pass	PrendergastReichScience2019	already_owned_genetic_id	panels=swahili_coast
+I8901.AG	I8901	Kenya	KFR-C4	941	25175	Pass	PrendergastReichScience2019	already_owned_genetic_id	panels=swahili_coast
+KPL002.AG	KPL002	Kenya	Kakapel	1737	704689	Pass	WangSchiffelsSciAdv2020	already_owned_genetic_id	panels=swahili_coast
+KPL003.AG	KPL003	Kenya	Kakapel	1142	79550	Pass	WangSchiffelsSciAdv2020	already_owned_genetic_id	panels=swahili_coast
+MOL001.AG	MOL001	Kenya	Molo Cave	586	859631	Pass	WangSchiffelsSciAdv2020	already_owned_genetic_id	panels=swahili_coast
+I0589.AG	I0589	Tanzania	Kuumbi Cave	619	758073	Pass	SkoglundReichCell2017	already_owned_genetic_id	panels=swahili_coast
+I1048.AG	I1048	Tanzania	Makangale Cave	593	169137	Pass	SkoglundReichCell2017	already_owned_genetic_id	panels=swahili_coast
+I13763_alt.AG	I13763	Tanzania	Gishimangeda Cave	25	50979	Pass	LipsonPrendergastNature2022	already_owned_genetic_id	panels=swahili_coast
+I13972.AG	I13972	Tanzania	Gishimangeda Cave	303	103711	Pass	PrendergastReichScience2019	already_owned_genetic_id	panels=swahili_coast
+I13977.AG	I13977	Tanzania	Gishimangeda Cave	26	282999	Pass	PrendergastReichScience2019	already_owned_genetic_id	panels=swahili_coast
+I14001.AG	I14001	Tanzania	Lindi	1614	818623	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19547.AG	I19547	Tanzania	Songo Mnara	1570	478997	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19548.AG	I19548	Tanzania	Songo Mnara	1435	81589	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19550.AG	I19550	Tanzania	Songo Mnara	1429	68455	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I19552.AG	I19552	Tanzania	Songo Mnara	1419	32343	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I2298.AG	I2298	Tanzania	Makangale Cave	1360	693994	Pass	SkoglundReichCell2017	already_owned_genetic_id	panels=swahili_coast
+I7944.AG	I7944	Tanzania	Songo Mnara	1636	650185	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I8816.AG	I8816	Tanzania	Kilwa	1450	891176	Pass	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I8932.AG	I8932	Tanzania	Kilwa	1450	136152	PROVISIONAL_PASS	BrielleKusimbaNature2023	already_owned_genetic_id	panels=swahili_coast
+I0589.SG	I0589	Tanzania	Kuumbi Cave	619	17974	Pass	SkoglundReichCell2017	already_owned_master_id	I0589.AG(swahili_coast);I0589.AG(swahili_coast)
+I1048.SG	I1048	Tanzania	Makangale Cave	593	5871	Pass	SkoglundReichCell2017	already_owned_master_id	I1048.AG(swahili_coast);I1048.AG(swahili_coast)
+I13763.AG	I13763	Tanzania	Gishimangeda Cave	25	105348	Questionable	LipsonPrendergastNature2022	already_owned_master_id	I13763_alt.AG(swahili_coast);I13763_alt.AG(swahili_coast)
+NQO002.AG	NQO002	Botswana	Nqoma	900	14802	Pass	WangSchiffelsSciAdv2020	below_min_snps_20000	snps_1240k=14802
+I13876.AG	I13876	Kenya	Makwasinyi	1800	6282	Pass	BrielleKusimbaNature2023	below_min_snps_20000	snps_1240k=6282
+I14780.AG	I14780	Kenya	Makwasinyi	1800	9546	Pass	BrielleKusimbaNature2023	below_min_snps_20000	snps_1240k=9546
+I23554.AG	I23554	Kenya	Mtwapa	1450	8573	Pass	BrielleKusimbaNature2023	below_min_snps_20000	snps_1240k=8573
+I23657.AG	I23657	Kenya	Mtwapa	1450	5342	Pass	BrielleKusimbaNature2023	below_min_snps_20000	snps_1240k=5342
+I24662.AG	I24662	Kenya	Mtwapa	1450	6376	Pass	BrielleKusimbaNature2023	below_min_snps_20000	snps_1240k=6376
+I24665.AG	I24665	Kenya	Mtwapa	1450	7340	Pass	BrielleKusimbaNature2023	below_min_snps_20000	snps_1240k=7340
+I7943.AG	I7943	Kenya	Manda	1525	9498	Pass	BrielleKusimbaNature2023	below_min_snps_20000	snps_1240k=9498
+LUK003.AG	LUK003	Kenya	Lukenya Hill	-1586	7182	Pass	WangSchiffelsSciAdv2020	below_min_snps_20000	snps_1240k=7182
+NYA003.AG	NYA003	Kenya	Nyarindi Rockshelter	-1525	19508	Pass	WangSchiffelsSciAdv2020	below_min_snps_20000	snps_1240k=19508
+I11019.AG	I11019	Malawi	Fingira Rockshelter	-2350	6031	Pass	LipsonPrendergastNature2022	below_min_snps_20000	snps_1240k=6031
+OAK015.AG	OAK015	South Africa	Oakhurst Rockshelter	-8306	8182	Pass	GretzingerSchiffelsNatEcolEvol2024	below_min_snps_20000	snps_1240k=8182
+I19383_d.AG	I19383	Kenya	Mtwapa	1450	5709	Questionable	BrielleKusimbaNature2023	damage_restricted_d	excluded_damage_restricted_suffix
+I19398_d.AG	I19398	Kenya	Mtwapa	1581	8002	Pass	BrielleKusimbaNature2023	damage_restricted_d	excluded_damage_restricted_suffix
+bab001_d.SG	bab001	South Africa	Ballito Bay	-87	104578	PROVISIONAL_PASS	SchlebuschJakobssonScience2017	damage_restricted_d	excluded_damage_restricted_suffix
+XAR002.AG	XAR002	Botswana	Xaro	850	693325	Questionable	WangSchiffelsSciAdv2020	non_pass_assessment	assessment=Questionable
+I10872_alt.AG	I10872	Cameroon	Shum Laka	-5821	1053794	Questionable	LipsonPrendergastNature2022	non_pass_assessment	assessment=Questionable
+I0595.AG	I0595	Kenya	Panga ya Saidi	1548	152106	Questionable	SkoglundReichCell2017	non_pass_assessment	assessment=Questionable
+I0595.AG.BY	I0595	Kenya	Panga ya Saidi	1548	152016	Questionable	SkoglundReichCell2017	non_pass_assessment	assessment=Questionable
+I12391.AG	I12391	Kenya	Kasiole 2	990	23596	CRITICAL	PrendergastReichScience2019	non_pass_assessment	assessment=CRITICAL
+I17403.AG	I17403	Kenya	Makwasinyi	1800	638053	PROVISIONAL_QUESTIONABLE	BrielleKusimbaNature2023	non_pass_assessment	assessment=PROVISIONAL_QUESTIONABLE
+I17406.AG	I17406	Kenya	Mtwapa	1450	2868	Questionable	BrielleKusimbaNature2023	non_pass_assessment	assessment=Questionable
+I17419.AG	I17419	Kenya	Manda	1150	4500	CRITICAL	BrielleKusimbaNature2023	non_pass_assessment	assessment=CRITICAL
+I19383.AG	I19383	Kenya	Mtwapa	1450	131684	PROVISIONAL_CRITICAL	BrielleKusimbaNature2023	non_pass_assessment	assessment=PROVISIONAL_CRITICAL
+I19385.AG	I19385	Kenya	Mtwapa	1450	4581	Questionable	BrielleKusimbaNature2023	non_pass_assessment	assessment=Questionable
+I19390.AG	I19390	Kenya	Mtwapa	1450	19516	Questionable	BrielleKusimbaNature2023	non_pass_assessment	assessment=Questionable
+I19394.AG	I19394	Kenya	Mtwapa	1400	207517	Questionable	BrielleKusimbaNature2023	non_pass_assessment	assessment=Questionable
+I19395.AG	I19395	Kenya	Mtwapa	1450	4381	Questionable	BrielleKusimbaNature2023	non_pass_assessment	assessment=Questionable
+I19398.AG	I19398	Kenya	Mtwapa	1581	139191	PROVISIONAL_CRITICAL	BrielleKusimbaNature2023	non_pass_assessment	assessment=PROVISIONAL_CRITICAL
+I19404.AG	I19404	Kenya	Bungule	1550	113313	Questionable	BrielleKusimbaNature2023	non_pass_assessment	assessment=Questionable
+I19418.AG	I19418	Kenya	Mtwapa	1562	125277	CRITICAL	BrielleKusimbaNature2023	non_pass_assessment	assessment=CRITICAL
+I19419.AG	I19419	Kenya	Mtwapa	1525	130640	CRITICAL	BrielleKusimbaNature2023	non_pass_assessment	assessment=CRITICAL
+I19420.AG	I19420	Kenya	Mtwapa	1489	199556	Questionable	BrielleKusimbaNature2023	non_pass_assessment	assessment=Questionable
+I24661.AG	I24661	Kenya	Mtwapa	1450	4359	Questionable	BrielleKusimbaNature2023	non_pass_assessment	assessment=Questionable
+I8758.AG	I8758	Kenya	Naishi Cave	-548	297191	Questionable	PrendergastReichScience2019	non_pass_assessment	assessment=Questionable
+I8804.AG	I8804	Kenya	Keringet Cave	-543	433969	Questionable	PrendergastReichScience2019	non_pass_assessment	assessment=Questionable
+KPL001.AG	KPL001	Kenya	Kakapel	-1937	593698	Questionable	WangSchiffelsSciAdv2020	non_pass_assessment	assessment=Questionable
+I2966.AG	I2966	Malawi	Hora	-6945	611593	CRITICAL	SkoglundReichCell2017	non_pass_assessment	assessment=CRITICAL
+I2966.SG	I2966	Malawi	Hora	-6945	252321	CRITICAL	SkoglundReichCell2017	non_pass_assessment	assessment=CRITICAL
+STH_213.SG	STH_213	Saint Helena	Rupert’s Valley	1890	357512	CRITICAL	Sandoval-VelescoSchroederAmJHumGenet2023	non_pass_assessment	assessment=CRITICAL
+STH_245.SG	STH_245	Saint Helena	Rupert’s Valley	1890	263468	CRITICAL	Sandoval-VelescoSchroederAmJHumGenet2023	non_pass_assessment	assessment=CRITICAL
+STH_248.SG	STH_248	Saint Helena	Rupert’s Valley	1890	200605	CRITICAL	Sandoval-VelescoSchroederAmJHumGenet2023	non_pass_assessment	assessment=CRITICAL
+STH_253.SG	STH_253	Saint Helena	Rupert’s Valley	1890	307648	CRITICAL	Sandoval-VelescoSchroederAmJHumGenet2023	non_pass_assessment	assessment=CRITICAL
+STH_254.SG	STH_254	Saint Helena	Rupert’s Valley	1890	93088	CRITICAL	Sandoval-VelescoSchroederAmJHumGenet2023	non_pass_assessment	assessment=CRITICAL
+STH_281.SG	STH_281	Saint Helena	Rupert’s Valley	1890	89964	CRITICAL	Sandoval-VelescoSchroederAmJHumGenet2023	non_pass_assessment	assessment=CRITICAL
+STH_289.SG	STH_289	Saint Helena	Rupert’s Valley	1890	178555	CRITICAL	Sandoval-VelescoSchroederAmJHumGenet2023	non_pass_assessment	assessment=CRITICAL
+STH_344.SG	STH_344	Saint Helena	Rupert’s Valley	1890	175416	CRITICAL	Sandoval-VelescoSchroederAmJHumGenet2023	non_pass_assessment	assessment=CRITICAL
+STH_351.SG	STH_351	Saint Helena	Rupert’s Valley	1890	102587	CRITICAL	Sandoval-VelescoSchroederAmJHumGenet2023	non_pass_assessment	assessment=CRITICAL
+STH_358.SG	STH_358	Saint Helena	Rupert’s Valley	1890	211970	CRITICAL	Sandoval-VelescoSchroederAmJHumGenet2023	non_pass_assessment	assessment=CRITICAL
+STH_415.SG	STH_415	Saint Helena	Rupert’s Valley	1890	102583	CRITICAL	Sandoval-VelescoSchroederAmJHumGenet2023	non_pass_assessment	assessment=CRITICAL
+STH_436.SG	STH_436	Saint Helena	Rupert’s Valley	1890	123284	CRITICAL	Sandoval-VelescoSchroederAmJHumGenet2023	non_pass_assessment	assessment=CRITICAL
+STH_441.SG	STH_441	Saint Helena	Rupert’s Valley	1890	256305	CRITICAL	Sandoval-VelescoSchroederAmJHumGenet2023	non_pass_assessment	assessment=CRITICAL
+STH_460.SG	STH_460	Saint Helena	Rupert’s Valley	1890	164340	CRITICAL	Sandoval-VelescoSchroederAmJHumGenet2023	non_pass_assessment	assessment=CRITICAL
+STH_499.SG	STH_499	Saint Helena	Rupert’s Valley	1890	163589	CRITICAL	Sandoval-VelescoSchroederAmJHumGenet2023	non_pass_assessment	assessment=CRITICAL
+STH_514.SG	STH_514	Saint Helena	Rupert’s Valley	1890	160810	CRITICAL	Sandoval-VelescoSchroederAmJHumGenet2023	non_pass_assessment	assessment=CRITICAL
+STH_520.SG	STH_520	Saint Helena	Rupert’s Valley	1890	91342	CRITICAL	Sandoval-VelescoSchroederAmJHumGenet2023	non_pass_assessment	assessment=CRITICAL
+KhoesanLeipzigHunter.SG	KhoesanLeipzigHunter	South Africa	St Helena	-295	707723	CRITICAL	SkoglundReichCell2017	non_pass_assessment	assessment=CRITICAL
+OAK003.AG	OAK003	South Africa	Oakhurst Rockshelter	-4279	732361	CRITICAL	GretzingerSchiffelsNatEcolEvol2024	non_pass_assessment	assessment=CRITICAL
+OAK004.AG	OAK004	South Africa	Oakhurst Rockshelter	-4842	473	CRITICAL	GretzingerSchiffelsNatEcolEvol2024	non_pass_assessment	assessment=CRITICAL
+OAK009.AG	OAK009	South Africa	Oakhurst Rockshelter	1338	1670	Questionable	GretzingerSchiffelsNatEcolEvol2024	non_pass_assessment	assessment=Questionable
+OAK011.AG	OAK011	South Africa	Oakhurst Rockshelter	-3615	1023	CRITICAL	GretzingerSchiffelsNatEcolEvol2024	non_pass_assessment	assessment=CRITICAL
+UCT386.SG	UCT386	South Africa	Faraoskop Rock Shelter	40	1028941	Questionable	SkoglundReichCell2017	non_pass_assessment	assessment=Questionable
+baa001.SG	baa001	South Africa	Ballito Bay	62	1149889	Questionable	SchlebuschJakobssonScience2017	non_pass_assessment	assessment=Questionable
+bab001.SG	bab001	South Africa	Ballito Bay	-87	346604	PROVISIONAL_CRITICAL	SchlebuschJakobssonScience2017	non_pass_assessment	assessment=PROVISIONAL_CRITICAL
+bab001_alt.SG	bab001	South Africa	Ballito Bay	-87	736154	CRITICAL	SchlebuschJakobssonScience2017	non_pass_assessment	assessment=CRITICAL
+doo001.SG	doo001	South Africa	Doonside	-89	1196	CRITICAL	SchlebuschJakobssonScience2017	non_pass_assessment	assessment=CRITICAL
+I13970.AG	I13970	Tanzania	Gishimangeda Cave	0	41889	CRITICAL	PrendergastReichScience2019	non_pass_assessment	assessment=CRITICAL
+I13976.AG	I13976	Tanzania	Mlambalasi Rockshelter	-16550	1353	CRITICAL	LipsonPrendergastNature2022	non_pass_assessment	assessment=CRITICAL
+I13976.SG	I13976	Tanzania	Mlambalasi Rockshelter	-16550	281	CRITICAL	LipsonPrendergastNature2022	non_pass_assessment	assessment=CRITICAL
+I19549.AG	I19549	Tanzania	Songo Mnara	1653	253887	CRITICAL	BrielleKusimbaNature2023	non_pass_assessment	assessment=CRITICAL
+I10871.AG	I10871	Cameroon	Shum Laka	-5963	1121709	Pass	LipsonPrendergastNature2022	same_master_id_replicate	kept=I10871.SG(snps=1148576,udg=ds.half,ds.half,ds.half,ds.half,ds.half,ss.USER,ds.half,ds.minus,ss.minus)
+I10871.DG	I10871	Cameroon	Shum Laka	-5963	1140138	Pass	LipsonReichNature2020	same_master_id_replicate	kept=I10871.SG(snps=1148576,udg=ds.half,ds.half,ds.half,ds.half,ds.half,ss.USER,ds.half,ds.minus,ss.minus)
+I10873.AG	I10873	Cameroon	Shum Laka	-1147	1123887	Pass	LipsonPrendergastNature2022	same_master_id_replicate	kept=I10873.SG(snps=1105672,udg=ds.half)
+mota.DG	mota	Ethiopia	Mota Cave	-2520	1145677	Pass	LipsonPrendergastNature2022	same_master_id_replicate	kept=mota.AG(snps=654586,udg=ds.half)
+mota.SG	mota	Ethiopia	Mota Cave	-2520	1149754	MERGE_PASS	LipsonPrendergastNature2022	same_master_id_replicate	kept=mota.AG(snps=654586,udg=ds.half)
+mota_alt.SG	mota	Ethiopia	Mota Cave	-2520	1149573	MERGE_PASS	LlorenteManicaScience2015	same_master_id_replicate	kept=mota.AG(snps=654586,udg=ds.half)
+I2967.SG	I2967	Malawi	Hora	-6068	30967	Pass	SkoglundReichCell2017	same_master_id_replicate	kept=I2967.AG(snps=97706,udg=ds.minus,ds.half,ds.half,ds.half)

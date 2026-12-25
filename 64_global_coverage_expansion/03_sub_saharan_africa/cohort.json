@@ -1,0 +1,25 @@
+{
+  "panel_name": "sub_saharan_africa",
+  "bundle_name": "s64_03_ssa",
+  "panel_title": "Sub-Saharan Africa Prehistoric & Historical Extension (AADR v66.p1)",
+  "cluster_prefix": "SSA",
+  "min_snps": 20000,
+  "include_rules": [
+    {
+      "countries": [
+        "Kenya", "Tanzania", "South Africa", "Malawi", "Cameroon",
+        "Democratic Republic of the Congo", "Ethiopia", "Botswana", "Zambia",
+        "Uganda", "Saint Helena", "Nigeria", "Madagascar", "Zimbabwe",
+        "Namibia", "Lesotho", "Eswatini", "Mali", "Senegal", "Ghana",
+        "Mozambique", "Somalia", "Eritrea", "Central African Republic", "Mauritius", "Cabo Verde"
+      ]
+    }
+  ],
+  "anchor_quotas": [
+    {"name": "swahili_coast", "panels": ["swahili_coast"], "limit": 50, "min_called": 100000},
+    {"name": "nubia_kulubnarti", "panels": ["nubia_kulubnarti"], "limit": 40, "min_called": 100000},
+    {"name": "maghreb_canaries", "panels": ["maghreb_canaries"], "limit": 25, "min_called": 100000},
+    {"name": "middle_east", "panels": ["middle_east"], "limit": 40, "min_called": 150000},
+    {"name": "mediterranean", "panels": ["mediterranean"], "limit": 20, "min_called": 150000}
+  ]
+}

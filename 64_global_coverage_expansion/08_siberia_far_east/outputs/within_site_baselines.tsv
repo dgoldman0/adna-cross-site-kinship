@@ -1,0 +1,28 @@
+country	site	n_focal	n_scored_pairs_main	main_median_ratio_all	main_median_ratio_tv	tv_only_scored_pairs	tv_only_median_ratio	main_compressed_lt_099	tv_compressed_lt_099
+Russia	Kamenny-Ambar-5	42	834	0.99717	0.99492	665	0.99524	0	0
+Russia	Nepluyevsky Barrow Necropolis	30	435	0.99976	1.0007	389	0.99955	0	0
+Russia	Boismana-2	17	124	0.98857	0.98665	87	0.99005	1	0
+Russia	Tuzovskie-Bugry-1	17	135	0.99777	0.99726	134	0.99523	0	0
+Russia	Shamanka-2	14	91	0.99544	0.99374	91	0.99353	0	0
+Russia	Ust'-Belaya	13	78	0.99673	0.99642	75	0.99801	0	0
+Russia	Borovyanka-17	12	66	0.9985	0.99688	66	0.99422	0	0
+Russia	Orak	11	55	0.99891	0.99879	55	0.9979	0	0
+Russia	Rostovka	11	53	0.99829	0.99601	50	0.99568	0	0
+Russia	Firsovo-11	10	45	0.99617	0.99204	45	0.9884	0	1
+Russia	Okunevo burials	10	45	0.99493	0.9979	39	0.9946	0	0
+Russia	Afanasieva Gora	9	36	0.99438	0.99791	36	0.99413	0	0
+Russia	Vengerovo-2	9	36	0.99157	0.99604	34	0.99797	0	0
+Russia	Fofonovo	8	27	0.99554	0.99061	25	0.98479	0	1
+Russia	Karasuk-3	8	28	0.99473	0.99475	28	0.99362	0	0
+Russia	Verkhny-Askiz	8	28	0.91478	0.91196	0	NA	1	0
+Russia	Glazkovo	7	21	0.99691	0.9963	21	0.99682	0	0
+Russia	Ust'-Ida	7	21	0.98728	0.98596	21	0.99084	1	0
+Russia	Chumysh-Perekat-1	6	15	0.99704	0.99042	15	0.98901	0	1
+Russia	Devil's-Gate-Cave	6	15	0.91583	0.91419	15	0.90508	1	1
+Russia	Itkul	6	15	0.99763	0.99643	15	0.99343	0	0
+Russia	Khaptsagai	6	15	0.98959	0.99323	14	0.98997	1	1
+Russia	Ust'-Isha	6	15	0.98081	0.97502	10	0.98281	1	1
+Russia	Uybat-5	6	15	0.99195	0.9901	15	0.9856	0	1
+Russia	Ivanov-Mys-1	5	10	0.99229	0.99142	10	0.98714	0	1
+Russia	Kytmanovo	5	10	0.99659	1.00099	10	1.00009	0	0
+Russia	Sosnovy-Mys	5	10	0.99636	0.99366	10	0.99446	0	0

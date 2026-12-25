@@ -1,0 +1,207 @@
+a	b	master_a	master_b	site_a	site_b	country_a	country_b	aadr_relation	raw_token
+DA334.SG	DA335.SG	DA334	DA335	Shamanka-2	Shamanka-2	Russia	Russia	2.5d	2.5d:DA334:DA335
+I0994.AG	I10965.AG	I0994	I10965	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I10965:I0994
+I0994.AG	I11405.AG	I0994	I11405	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I11405:I0994
+I0994.AG	I11747.AG	I0994	I11747	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I11747:I0994
+I0994.AG	I11748.AG	I0994	I11748	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I11748:I0994
+I0994.AG	I11750.AG	I0994	I11750	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I0994:I11750
+I0994.AG	I11751.AG	I0994	I11751	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I0994:I11751
+I0994.AG	I17682.AG	I0994	I17682	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I0994:I17682
+I0995.AG	I10965.AG	I0995	I10965	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I10965:I0995
+I0995.AG	I11405.AG	I0995	I11405	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I11405:I0995
+I0995.AG	I11747.AG	I0995	I11747	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I0995:I11747
+I0995.AG	I11748.AG	I0995	I11748	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I0995:I11748
+I0995.AG	I11750.AG	I0995	I11750	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I0995:I11750
+I0995.AG	I11751.AG	I0995	I11751	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I0995:I11751
+I1053.SG	I1054.AG	I1053	I1054	Kamenny-Ambar-5	Kamenny-Ambar-5	Russia	Russia	1.0d	1.0d:I1053:I1054
+I1056.AG	I1057.AG	I1056	I1057	Kamenny-Ambar-5	Kamenny-Ambar-5	Russia	Russia	1.0d	1.0d:I1056:I1057
+I1056.AG	I1058.AG	I1056	I1058	Kamenny-Ambar-5	Kamenny-Ambar-5	Russia	Russia	1.0d	1.0d:I1056:I1058
+I10565.AG	I6712.AG	I10565	I6712	Afanasieva Gora	Afanasieva Gora	Russia	Russia	1.0d mother-son	1.0d mother-son:I6712:I10565
+I1057.AG	I1058.AG	I1057	I1058	Kamenny-Ambar-5	Kamenny-Ambar-5	Russia	Russia	1.0d	1.0d:I1057:I1058
+I10963.AG	I11744.AG	I10963	I11744	Firsovo-11	Firsovo-11	Russia	Russia	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):I10963:I11744
+I10965.AG	I11405.AG	I10965	I11405	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I10965:I11405
+I10965.AG	I11747.AG	I10965	I11747	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I10965:I11747
+I10965.AG	I11748.AG	I10965	I11748	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I10965:I11748
+I10965.AG	I11750.AG	I10965	I11750	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I10965:I11750
+I10965.AG	I11751.AG	I10965	I11751	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I10965:I11751
+I10965.AG	I12628.AG	I10965	I12628	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I10965:I12628
+I10998.AG	I20305.AG	I10998	I20305	Tatarka-Hill	Tatarka-Hill	Russia	Russia	2.5d	2.5d:I10998:I20305
+I11405.AG	I11747.AG	I11405	I11747	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I11405:I11747
+I11405.AG	I11748.AG	I11405	I11748	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I11405:I11748
+I11405.AG	I11750.AG	I11405	I11750	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I11405:I11750
+I11405.AG	I11751.AG	I11405	I11751	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I11405:I11751
+I11747.AG	I11748.AG	I11747	I11748	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I11747:I11748
+I11747.AG	I11750.AG	I11747	I11750	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):I11747:I11750
+I11747.AG	I11751.AG	I11747	I11751	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I11747:I11751
+I11747.AG	I13100.AG	I11747	I13100	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	1.0d brothers	1.0d brothers:I11747:I13100
+I11747.AG	I13811.AG	I11747	I13811	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	1.0d brothers	1.0d brothers:I11747:I13811
+I11748.AG	I11750.AG	I11748	I11750	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I11748:I11750
+I11748.AG	I11751.AG	I11748	I11751	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I11748:I11751
+I11750.AG	I11751.AG	I11750	I11751	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I11750:I11751
+I11750.AG	I13811.AG	I11750	I13811	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I11750:I13811
+I11752.AG	I25160.AG	I11752	I25160	Inskoy-Dol	Inskoy-Dol	Russia	Russia	2.0d	2.0d:I11752:I25160
+I1191.AG	I14308.AG	I1191	I14308	Boismana-2	Boismana-2	Russia	Russia	1.0d	1.0d:I1191:I14308
+I12628.AG	I17682.AG	I12628	I17682	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	2.5d	2.5d:I12628:I17682
+I13100.AG	I13811.AG	I13100	I13811	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	Russia	Russia	1.0d brothers	1.0d brothers:I13100:I13811
+I14771.AG	I14772.AG	I14771	I14772	Boismana-2	Boismana-2	Russia	Russia	1.0d siblings	1.0d siblings:I14771:I14772
+I14771.AG	I14773.AG	I14771	I14773	Boismana-2	Boismana-2	Russia	Russia	1.0d brothers	1.0d brothers:I14771:I14773
+I14771.AG	I14774.AG	I14771	I14774	Boismana-2	Boismana-2	Russia	Russia	1.0d siblings	1.0d siblings:I14771:I14774
+I14771.AG	I14819.AG	I14771	I14819	Boismana-2	Boismana-2	Russia	Russia	1.0d son-mother	1.0d son-mother:I14771:I14819
+I14771.AG	I3356.AG	I14771	I3356	Boismana-2	Boismana-2	Russia	Russia	1.0d son-father	1.0d son-father:I14771:I3356
+I14772.AG	I14773.AG	I14772	I14773	Boismana-2	Boismana-2	Russia	Russia	1.0d siblings	1.0d siblings:I14772:I14773
+I14772.AG	I14774.AG	I14772	I14774	Boismana-2	Boismana-2	Russia	Russia	1.0d sisters	1.0d sisters:I14772:I14774
+I14772.AG	I14819.AG	I14772	I14819	Boismana-2	Boismana-2	Russia	Russia	1.0d daughter-mother	1.0d daughter-mother:I14772:I14819
+I14772.AG	I3356.AG	I14772	I3356	Boismana-2	Boismana-2	Russia	Russia	1.0d daughter-father	1.0d daughter-father:I14772:I3356
+I14773.AG	I14774.AG	I14773	I14774	Boismana-2	Boismana-2	Russia	Russia	1.0d siblings	1.0d siblings:I14773:I14774
+I14773.AG	I14819.AG	I14773	I14819	Boismana-2	Boismana-2	Russia	Russia	1.0d son-mother	1.0d son-mother:I14773:I14819
+I14773.AG	I3356.AG	I14773	I3356	Boismana-2	Boismana-2	Russia	Russia	1.0d son-father	1.0d son-father:I14773:I3356
+I14774.AG	I14819.AG	I14774	I14819	Boismana-2	Boismana-2	Russia	Russia	1.0d daughter-mother	1.0d daughter-mother:I14774:I14819
+I14774.AG	I3356.AG	I14774	I3356	Boismana-2	Boismana-2	Russia	Russia	1.0d daughter-father	1.0d daughter-father:I14774:I3356
+I1526.AG	I7780.AG	I1526	I7780	Ust'-Belaya	Ust'-Belaya	Russia	Russia	2.5d	2.5d:I7780:I1526
+I19087.AG	I19090.AG	I19087	I19090	Ivanov-Mys-1	Ivanov-Mys-1	Russia	Russia	1.0d son-mother	1.0d son-mother:I19087:I19090
+I2074.AG	I2075.AG	I2074	I2075	Vas'kovo-4	Vas'kovo-4	Russia	Russia	2.0d	2.0d:I2074:I2075
+I2133.AG	I2135.AG	I2133	I2135	Ulyarba-2	Ulyarba-2	Russia	Russia	2.5d	2.5d:I2133:I2135
+I2138.AG	I2139.SG	I2138	I2139	Zarechnoye-1	Zarechnoye-1	Russia	Russia	2.5d	2.5d:I2139:I2138
+I32499.TW	I32501.TW	I32499	I32501	Kamyshta-1	Kamyshta-1	Russia	Russia	2.0d	2.0d:I32499:I32501
+I32821.TW	I5278.AG	I32821	I5278	Nizhny-Tyumechin-1	Nizhny-Tyumechin-1	Russia	Russia	2.0d	2.0d:I32821:I5278
+I3387.SG	I6711.AG	I3387	I6711	Afanasieva Gora	Afanasieva Gora	Russia	Russia	2.5d	2.5d:I3387:I6711
+I3387.SG	I6712.AG	I3387	I6712	Afanasieva Gora	Afanasieva Gora	Russia	Russia	2.5d	2.5d:I3387:I6712
+I3387.SG	RISE511.SG	I3387	RISE511	Afanasieva Gora	Afanasieva Gora	Russia	Russia	1.0d	1.0d:I3387:RISE511
+I3388.SG	I3949.SG	I3388	I3949	Karasuk-3	Karasuk-3	Russia	Russia	1.0d	1.0d:I3388:I3949
+I3388.SG	I6714.SG	I3388	I6714	Karasuk-3	Karasuk-3	Russia	Russia	1.0d son-mother	1.0d son-mother:I3388:I6714
+I3393.AG	I3394.SG	I3393	I3394	Orak	Orak	Russia	Russia	2.5d	2.5d:I3393:I3394
+I3393.AG	I6718.SG	I3393	I6718	Orak	Orak	Russia	Russia	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):I3393:I6718
+I3949.SG	I3950.SG	I3949	I3950	Karasuk-3	Karasuk-3	Russia	Russia	1.0d	1.0d:I3949:I3950
+I3949.SG	I3951.SG	I3949	I3951	Karasuk-3	Karasuk-3	Russia	Russia	2.5d	2.5d:I3949:I3951
+I3949.SG	I6714.SG	I3949	I6714	Karasuk-3	Karasuk-3	Russia	Russia	1.0d brothers	1.0d brothers:I3949:I6714
+I3950.SG	I3951.SG	I3950	I3951	Karasuk-3	Karasuk-3	Russia	Russia	1.0d	1.0d:I3950:I3951
+I3950.SG	I6714.SG	I3950	I6714	Karasuk-3	Karasuk-3	Russia	Russia	1.0d son-father	1.0d son-father:I3950:I6714
+I3951.SG	I6714.SG	I3951	I6714	Karasuk-3	Karasuk-3	Russia	Russia	2.5d	2.5d:I3951:I6714
+I3954.SG	I6715.AG	I3954	I6715	Karasuk-3	Karasuk-3	Russia	Russia	2.5d	2.5d:I3954:I6715
+I5278.AG	I5279.SG	I5278	I5279	Nizhny-Tyumechin-1	Nizhny-Tyumechin-1	Russia	Russia	2.5d	2.5d:I5278:I5279
+I6711.AG	RISE511.SG	I6711	RISE511	Afanasieva Gora	Afanasieva Gora	Russia	Russia	1.0d mother-son	1.0d mother-son:I6711:RISE511
+I6712.AG	RISE511.SG	I6712	RISE511	Afanasieva Gora	Afanasieva Gora	Russia	Russia	2.5d	2.5d:I6712:RISE511
+I7336.AG	NEO229.SG	I7336	NEO229	Ust'-Belaya	Ust'-Belaya	Russia	Russia	2.5d	2.5d:I7336:NEO229
+NEO200.SG	NEO201.SG	NEO200	NEO201	Fofonovo	Fofonovo	Russia	Russia	1.0d	1.0d:NEO200:NEO201
+NEO235.SG	NEO240.SG	NEO235	NEO240	Devil's-Gate-Cave	Devil's-Gate-Cave	Russia	Russia	1.0d mother-daughter(orderUnknown)	1.0d mother-daughter(orderUnknown):NEO235:NEO240
+NEO236.SG	NEO238.SG	NEO236	NEO238	Devil's-Gate-Cave	Devil's-Gate-Cave	Russia	Russia	2.5d	2.5d:NEO236:NEO238
+RISE515.SG	RISE673.SG	RISE515	RISE673	Verkhny-Askiz	Verkhny-Askiz	Russia	Russia	1.0d	1.0d:RISE515:RISE673
+RISE516.SG	RISE672.SG	RISE516	RISE672	Verkhny-Askiz	Verkhny-Askiz	Russia	Russia	1.0d siblings	1.0d siblings:RISE516:RISE672
+b1-1.AG.SG	b1-2.AG.SG	b1-1	b1-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d brothers	1.0d brothers:b1-1:b1-2
+b1-1.AG.SG	b10-2.AG.SG	b1-1	b10-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b1-1:b10-2
+b1-1.AG.SG	b22-1.SG	b1-1	b22-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b1-1:b22-1
+b1-1.AG.SG	b27-1.SG	b1-1	b27-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d siblings	1.0d siblings:b1-1:b27-1
+b1-1.AG.SG	b28-1.AG.SG	b1-1	b28-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d brothers	1.0d brothers:b1-1:b28-1
+b1-1.AG.SG	b2a-1.AG.SG	b1-1	b2a-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b1-1:b2a-1
+b1-1.AG.SG	b2b-1.AG.SG	b1-1	b2b-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b1-1:b2b-1
+b1-1.AG.SG	b30-1.AG.SG	b1-1	b30-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b1-1:b30-1
+b1-1.AG.SG	b32-1.AG.SG	b1-1	b32-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d son-father	1.0d son-father:b1-1:b32-1
+b1-1.AG.SG	b32-2.AG.SG	b1-1	b32-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d son-mother	1.0d son-mother:b1-1:b32-2
+b1-1.AG.SG	b33-1.AG.SG	b1-1	b33-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b1-1:b33-1
+b1-1.AG.SG	b4-1.AG	b1-1	b4-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d brothers	1.0d brothers:b1-1:b4-1
+b1-1.AG.SG	b6-1.AG.SG	b1-1	b6-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b1-1:b6-1
+b1-1.AG.SG	b7-1.AG.SG	b1-1	b7-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b1-1:b7-1
+b1-1.AG.SG	j15-2.SG	b1-1	j15-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d siblings	1.0d siblings:b1-1:j15-2
+b1-2.AG.SG	b10-2.AG.SG	b1-2	b10-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b1-2:b10-2
+b1-2.AG.SG	b22-1.SG	b1-2	b22-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b1-2:b22-1
+b1-2.AG.SG	b27-1.SG	b1-2	b27-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d siblings	1.0d siblings:b1-2:b27-1
+b1-2.AG.SG	b28-1.AG.SG	b1-2	b28-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d brothers	1.0d brothers:b1-2:b28-1
+b1-2.AG.SG	b2a-1.AG.SG	b1-2	b2a-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b1-2:b2a-1
+b1-2.AG.SG	b2b-1.AG.SG	b1-2	b2b-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b1-2:b2b-1
+b1-2.AG.SG	b30-1.AG.SG	b1-2	b30-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b1-2:b30-1
+b1-2.AG.SG	b32-1.AG.SG	b1-2	b32-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d son-father	1.0d son-father:b1-2:b32-1
+b1-2.AG.SG	b32-2.AG.SG	b1-2	b32-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d son-mother	1.0d son-mother:b1-2:b32-2
+b1-2.AG.SG	b33-1.AG.SG	b1-2	b33-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b1-2:b33-1
+b1-2.AG.SG	b4-1.AG	b1-2	b4-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d brothers	1.0d brothers:b1-2:b4-1
+b1-2.AG.SG	b6-1.AG.SG	b1-2	b6-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b1-2:b6-1
+b1-2.AG.SG	b7-1.AG.SG	b1-2	b7-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b1-2:b7-1
+b1-2.AG.SG	j15-2.SG	b1-2	j15-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d siblings	1.0d siblings:b1-2:j15-2
+b10-2.AG.SG	b22-1.SG	b10-2	b22-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b10-2:b22-1
+b10-2.AG.SG	b27-1.SG	b10-2	b27-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b10-2:b27-1
+b10-2.AG.SG	b28-1.AG.SG	b10-2	b28-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b10-2:b28-1
+b10-2.AG.SG	b28-2.SG	b10-2	b28-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d son-mother	1.0d son-mother:b10-2:b28-2
+b10-2.AG.SG	b2a-1.AG.SG	b10-2	b2a-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b10-2:b2a-1
+b10-2.AG.SG	b2b-1.AG.SG	b10-2	b2b-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b10-2:b2b-1
+b10-2.AG.SG	b30-1.AG.SG	b10-2	b30-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b10-2:b30-1
+b10-2.AG.SG	b32-1.AG.SG	b10-2	b32-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d son-father	1.0d son-father:b10-2:b32-1
+b10-2.AG.SG	b4-1.AG	b10-2	b4-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b10-2:b4-1
+b10-2.AG.SG	b7-1.AG.SG	b10-2	b7-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b10-2:b7-1
+b10-2.AG.SG	j15-2.SG	b10-2	j15-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b10-2:j15-2
+b22-1.SG	b27-1.SG	b22-1	b27-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b22-1:b27-1
+b22-1.SG	b28-1.AG.SG	b22-1	b28-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b22-1:b28-1
+b22-1.SG	b2a-1.AG.SG	b22-1	b2a-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b22-1:b2a-1
+b22-1.SG	b2b-1.AG.SG	b22-1	b2b-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b22-1:b2b-1
+b22-1.SG	b3-1.AG	b22-1	b3-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b22-1:b3-1
+b22-1.SG	b30-1.AG.SG	b22-1	b30-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b22-1:b30-1
+b22-1.SG	b32-1.AG.SG	b22-1	b32-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b22-1:b32-1
+b22-1.SG	b33-1.AG.SG	b22-1	b33-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b22-1:b33-1
+b22-1.SG	b4-1.AG	b22-1	b4-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b22-1:b4-1
+b22-1.SG	b7-1.AG.SG	b22-1	b7-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b22-1:b7-1
+b22-1.SG	j15-2.SG	b22-1	j15-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b22-1:j15-2
+b22-1.SG	j3-1.SG	b22-1	j3-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b22-1:j3-1
+b25-1.AG.SG	b7-1.AG.SG	b25-1	b7-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d mother-son	1.0d mother-son:b25-1:b7-1
+b27-1.SG	b28-1.AG.SG	b27-1	b28-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d siblings	1.0d siblings:b27-1:b28-1
+b27-1.SG	b2a-1.AG.SG	b27-1	b2a-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b27-1:b2a-1
+b27-1.SG	b2b-1.AG.SG	b27-1	b2b-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b27-1:b2b-1
+b27-1.SG	b30-1.AG.SG	b27-1	b30-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b27-1:b30-1
+b27-1.SG	b32-1.AG.SG	b27-1	b32-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d daughter-father	1.0d daughter-father:b27-1:b32-1
+b27-1.SG	b32-2.AG.SG	b27-1	b32-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d daughter-mother	1.0d daughter-mother:b27-1:b32-2
+b27-1.SG	b4-1.AG	b27-1	b4-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d siblings	1.0d siblings:b27-1:b4-1
+b27-1.SG	b6-1.AG.SG	b27-1	b6-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b27-1:b6-1
+b27-1.SG	b7-1.AG.SG	b27-1	b7-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b27-1:b7-1
+b27-1.SG	j15-2.SG	b27-1	j15-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d sisters	1.0d sisters:b27-1:j15-2
+b28-1.AG.SG	b2a-1.AG.SG	b28-1	b2a-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b28-1:b2a-1
+b28-1.AG.SG	b2b-1.AG.SG	b28-1	b2b-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b28-1:b2b-1
+b28-1.AG.SG	b30-1.AG.SG	b28-1	b30-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b28-1:b30-1
+b28-1.AG.SG	b32-1.AG.SG	b28-1	b32-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d son-father	1.0d son-father:b28-1:b32-1
+b28-1.AG.SG	b32-2.AG.SG	b28-1	b32-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d son-mother	1.0d son-mother:b28-1:b32-2
+b28-1.AG.SG	b4-1.AG	b28-1	b4-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d brothers	1.0d brothers:b28-1:b4-1
+b28-1.AG.SG	b6-1.AG.SG	b28-1	b6-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b28-1:b6-1
+b28-1.AG.SG	b7-1.AG.SG	b28-1	b7-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b28-1:b7-1
+b28-1.AG.SG	j15-2.SG	b28-1	j15-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d siblings	1.0d siblings:b28-1:j15-2
+b2a-1.AG.SG	b2b-1.AG.SG	b2a-1	b2b-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d brothers	1.0d brothers:b2a-1:b2b-1
+b2a-1.AG.SG	b3-1.AG	b2a-1	b3-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b2a-1:b3-1
+b2a-1.AG.SG	b30-1.AG.SG	b2a-1	b30-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b2a-1:b30-1
+b2a-1.AG.SG	b32-1.AG.SG	b2a-1	b32-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d brothers	1.0d brothers:b2a-1:b32-1
+b2a-1.AG.SG	b33-1.AG.SG	b2a-1	b33-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b2a-1:b33-1
+b2a-1.AG.SG	b4-1.AG	b2a-1	b4-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b2a-1:b4-1
+b2a-1.AG.SG	b6-1.AG.SG	b2a-1	b6-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b2a-1:b6-1
+b2a-1.AG.SG	b7-1.AG.SG	b2a-1	b7-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b2a-1:b7-1
+b2a-1.AG.SG	j15-2.SG	b2a-1	j15-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b2a-1:j15-2
+b2a-1.AG.SG	j3-1.SG	b2a-1	j3-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b2a-1:j3-1
+b2a-1.AG.SG	j6-1.SG	b2a-1	j6-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b2a-1:j6-1
+b2b-1.AG.SG	b3-1.AG	b2b-1	b3-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b2b-1:b3-1
+b2b-1.AG.SG	b30-1.AG.SG	b2b-1	b30-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b2b-1:b30-1
+b2b-1.AG.SG	b32-1.AG.SG	b2b-1	b32-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d brothers	1.0d brothers:b2b-1:b32-1
+b2b-1.AG.SG	b33-1.AG.SG	b2b-1	b33-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b2b-1:b33-1
+b2b-1.AG.SG	b4-1.AG	b2b-1	b4-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b2b-1:b4-1
+b2b-1.AG.SG	b6-1.AG.SG	b2b-1	b6-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b2b-1:b6-1
+b2b-1.AG.SG	b7-1.AG.SG	b2b-1	b7-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d father-son	1.0d father-son:b2b-1:b7-1
+b2b-1.AG.SG	j15-2.SG	b2b-1	j15-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b2b-1:j15-2
+b2b-1.AG.SG	j3-1.SG	b2b-1	j3-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b2b-1:j3-1
+b2b-1.AG.SG	j6-1.SG	b2b-1	j6-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b2b-1:j6-1
+b3-1.AG	b32-1.AG.SG	b3-1	b32-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b3-1:b32-1
+b3-1.AG	b4-1.AG	b3-1	b4-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b3-1:b4-1
+b3-1.AG	j6-1.SG	b3-1	j6-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d siblings	1.0d siblings:b3-1:j6-1
+b30-1.AG.SG	b32-1.AG.SG	b30-1	b32-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b30-1:b32-1
+b30-1.AG.SG	b4-1.AG	b30-1	b4-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b30-1:b4-1
+b30-1.AG.SG	b7-1.AG.SG	b30-1	b7-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b30-1:b7-1
+b30-1.AG.SG	j15-2.SG	b30-1	j15-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b30-1:j15-2
+b32-1.AG.SG	b33-1.AG.SG	b32-1	b33-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b32-1:b33-1
+b32-1.AG.SG	b4-1.AG	b32-1	b4-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d father-son	1.0d father-son:b32-1:b4-1
+b32-1.AG.SG	b6-1.AG.SG	b32-1	b6-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b32-1:b6-1
+b32-1.AG.SG	b7-1.AG.SG	b32-1	b7-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b32-1:b7-1
+b32-1.AG.SG	j15-2.SG	b32-1	j15-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d father-daughter	1.0d father-daughter:b32-1:j15-2
+b32-1.AG.SG	j3-1.SG	b32-1	j3-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b32-1:j3-1
+b32-1.AG.SG	j6-1.SG	b32-1	j6-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b32-1:j6-1
+b32-2.AG.SG	b4-1.AG	b32-2	b4-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d mother-son	1.0d mother-son:b32-2:b4-1
+b32-2.AG.SG	b6-1.AG.SG	b32-2	b6-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b32-2:b6-1
+b32-2.AG.SG	j15-2.SG	b32-2	j15-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d mother-daughter	1.0d mother-daughter:b32-2:j15-2
+b33-1.AG.SG	b4-1.AG	b33-1	b4-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b33-1:b4-1
+b33-1.AG.SG	j15-2.SG	b33-1	j15-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b33-1:j15-2
+b4-1.AG	b6-1.AG.SG	b4-1	b6-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b4-1:b6-1
+b4-1.AG	b7-1.AG.SG	b4-1	b7-1	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b4-1:b7-1
+b4-1.AG	j15-2.SG	b4-1	j15-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	1.0d siblings	1.0d siblings:b4-1:j15-2
+b6-1.AG.SG	j15-2.SG	b6-1	j15-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.0d	2.0d:b6-1:j15-2
+b7-1.AG.SG	j15-2.SG	b7-1	j15-2	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	Russia	Russia	2.5d	2.5d:b7-1:j15-2
+yak023.SG	yak024.SG	yak023	yak024	Kamenka-2	Kamenka-2	Russia	Russia	1.0d	1.0d:yak023:yak024

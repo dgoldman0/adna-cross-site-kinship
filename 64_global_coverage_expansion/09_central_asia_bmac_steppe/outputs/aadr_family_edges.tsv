@@ -1,0 +1,30 @@
+a	b	master_a	master_b	site_a	site_b	country_a	country_b	aadr_relation	raw_token
+I11501.AG	I11531.AG	I11501	I11531	Kumsay	Kumsay	Kazakhstan	Kazakhstan	2.5d	2.5d:I11501:I11531
+I11501.AG	I11732.AG	I11501	I11732	Kumsay	Kumsay	Kazakhstan	Kazakhstan	2.5d	2.5d:I11501:I11732
+I11501.AG	I11734.AG	I11501	I11734	Kumsay	Kumsay	Kazakhstan	Kazakhstan	2.5d	2.5d:I11501:I11734
+I11501.AG	I26227.AG	I11501	I26227	Kumsay	Kumsay	Kazakhstan	Kazakhstan	2.0d	2.0d:I11501:I26227
+I11519.AG	I5604.AG	I11519	I5604	Bustan	Bustan	Uzbekistan	Uzbekistan	2.5d	2.5d:I11519:I5604
+I11531.AG	I11732.AG	I11531	I11732	Kumsay	Kumsay	Kazakhstan	Kazakhstan	2.5d	2.5d:I11531:I11732
+I11531.AG	I11734.AG	I11531	I11734	Kumsay	Kumsay	Kazakhstan	Kazakhstan	2.5d	2.5d:I11531:I11734
+I11531.AG	I26227.AG	I11531	I26227	Kumsay	Kumsay	Kazakhstan	Kazakhstan	2.0d	2.0d:I11531:I26227
+I11696.AG	I11697.AG	I11696	I11697	Marzyn-Khutul	Marzyn-Khutul	Mongolia	Mongolia	2.5d	2.5d:I11696:I11697
+I11696.AG	I11698.AG	I11696	I11698	Marzyn-Khutul	Marzyn-Khutul	Mongolia	Mongolia	2.5d	2.5d:I11696:I11698
+I11697.AG	I11698.AG	I11697	I11698	Marzyn-Khutul	Marzyn-Khutul	Mongolia	Mongolia	2.5d	2.5d:I11697:I11698
+I11732.AG	I11734.AG	I11732	I11734	Kumsay	Kumsay	Kazakhstan	Kazakhstan	2.5d	2.5d:I11732:I11734
+I11732.AG	I26227.AG	I11732	I26227	Kumsay	Kumsay	Kazakhstan	Kazakhstan	2.0d	2.0d:I11732:I26227
+I11734.AG	I26227.AG	I11734	I26227	Kumsay	Kumsay	Kazakhstan	Kazakhstan	2.0d	2.0d:I11734:I26227
+I12479.AG	I12483.AG	I12479	I12483	Geoksyur	Geoksyur	Turkmenistan	Turkmenistan	2.5d	2.5d:I12479:I12483
+I12479.AG	I12487.AG	I12479	I12487	Geoksyur	Geoksyur	Turkmenistan	Turkmenistan	2.5d	2.5d:I12479:I12487
+I12483.AG	I12487.AG	I12483	I12487	Geoksyur	Geoksyur	Turkmenistan	Turkmenistan	2.5d	2.5d:I12483:I12487
+I26230.AG	I26303.AG	I26230	I26303	Kumsay	Kumsay	Kazakhstan	Kazakhstan	1.0d brothers	1.0d brothers:I26230:I26303
+I4262.AG	I4778.AG	I4262	I4778	Karagash 2	Karagash 2	Kazakhstan	Kazakhstan	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):I4262:I4778
+OLN001.AG	OLN007.AG	OLN001	OLN007	Olon-Dov	Olon-Dov	Mongolia	Mongolia	2.5d	2.5d:OLN001:OLN007
+OLN001.AG	OLN008.AG	OLN001	OLN008	Olon-Dov	Olon-Dov	Mongolia	Mongolia	2.5d	2.5d:OLN001:OLN008
+OLN001.AG	OLN009.AG	OLN001	OLN009	Olon-Dov	Olon-Dov	Mongolia	Mongolia	2.5d	2.5d:OLN001:OLN009
+OLN002.AG	OLN003.AG	OLN002	OLN003	Olon-Dov	Olon-Dov	Mongolia	Mongolia	1.0d	1.0d:OLN002:OLN003
+OLN002.AG	OLN011.AG	OLN002	OLN011	Olon-Dov	Olon-Dov	Mongolia	Mongolia	2.0d	2.0d:OLN002:OLN011
+OLN003.AG	OLN011.AG	OLN003	OLN011	Olon-Dov	Olon-Dov	Mongolia	Mongolia	2.0d	2.0d:OLN003:OLN011
+OLN007.AG	OLN008.AG	OLN007	OLN008	Olon-Dov	Olon-Dov	Mongolia	Mongolia	2.5d	2.5d:OLN007:OLN008
+OLN009.AG	OLN010.AG	OLN009	OLN010	Olon-Dov	Olon-Dov	Mongolia	Mongolia	2.0d	2.0d:OLN009:OLN010
+TK5-2.AG	TK5-8.AG	TK5-2	TK5-8	Tavan Khailaast	Tavan Khailaast	Mongolia	Mongolia	1.0d	1.0d:TK5-2:TK5-8
+ULN001.AG	ULN015.AG	ULN001	ULN015	Ulaanzuukh	Ulaanzuukh	Mongolia	Mongolia	1.0d	1.0d:ULN001:ULN015

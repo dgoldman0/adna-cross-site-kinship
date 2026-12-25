@@ -1,0 +1,33 @@
+{
+  "panel_name": "east_asia_tibet_sw",
+  "bundle_name": "s64_05_ea_tibsw",
+  "panel_title": "Tibetan Plateau, Southwest & South China Horizon (AADR v66.p1)",
+  "cluster_prefix": "EATIB",
+  "min_snps": 20000,
+  "include_rules": [
+    {
+      "countries": ["China"],
+      "exclude_regex": "xinjiang|tarim|turpan|khotan|hetian|shichengzi|nilka|dzungar|xiaohe|gumugou|chemurchek",
+      "include_regex": "tibet|xizang|shigatse|ngari|nyingchi|chamdo|lhasa|qinghai|zongri|dulan|yunnan|guangxi|guizhou|sichuan|chongqing|fujian|guangdong|hainan|liangdao|qihe|tanshishan|xitoushan|baoban|jinlianshan|xingyi|baiyangcun|jicha|xueshan|daxi|songze|liangzhu|sangdalongguo|longsangquduo|gebusailu|qulongsazha|baimacun"
+    },
+    {
+      "countries": ["China"],
+      "max_lat": 31.5,
+      "exclude_regex": "xinjiang|tarim|turpan|khotan|hetian|shichengzi|nilka|dzungar|xiaohe|gumugou|chemurchek"
+    },
+    {
+      "countries": ["China"],
+      "min_lon": 90.0,
+      "max_lon": 103.0,
+      "max_lat": 36.5,
+      "exclude_regex": "xinjiang|tarim|turpan|khotan|hetian|shichengzi|nilka|dzungar|xiaohe|gumugou|chemurchek"
+    }
+  ],
+  "anchor_quotas": [
+    {"name": "dulan", "panels": ["dulan"], "limit": 10, "min_called": 50000},
+    {"name": "xinjiang", "panels": ["xinjiang"], "limit": 50, "min_called": 150000},
+    {"name": "xiongnu_mongolia", "panels": ["xiongnu_mongolia"], "limit": 45, "min_called": 150000},
+    {"name": "oceania_isea", "panels": ["oceania_isea"], "limit": 45, "min_called": 100000},
+    {"name": "steppe_altai", "panels": ["steppe_altai"], "limit": 35, "min_called": 150000}
+  ]
+}

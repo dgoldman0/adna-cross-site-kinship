@@ -1,0 +1,4 @@
+country	site	n_focal	n_scored_pairs_main	main_median_ratio_all	main_median_ratio_tv	tv_only_scored_pairs	tv_only_median_ratio	main_compressed_lt_099	tv_compressed_lt_099
+South Africa	Oakhurst Rockshelter	7	19	1.00165	1.00177	17	0.99924	0	0
+Tanzania	Gishimangeda Cave	7	21	1.00135	1.00072	21	0.99798	0	0
+Kenya	Naivasha Burial Ground	5	10	1.00027	1.00279	10	1.00121	0	0

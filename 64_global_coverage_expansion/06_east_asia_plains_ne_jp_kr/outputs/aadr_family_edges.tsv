@@ -1,0 +1,38 @@
+a	b	master_a	master_b	site_a	site_b	country_a	country_b	aadr_relation	raw_token
+BQ4579.AG	BQ4587.AG	BQ4579	BQ4587	BeiQian	BeiQian	China	China	2.5d	2.5d:BQ4579:BQ4587
+BQ4579.AG	BQ4623.AG	BQ4579	BQ4623	BeiQian	BeiQian	China	China	2.0d	2.0d:BQ4579:BQ4623
+BQ4579.AG	BQ4624.AG	BQ4579	BQ4624	BeiQian	BeiQian	China	China	1.0d Parent-offspring(orderUnknown)	1.0d Parent-offspring(orderUnknown):BQ4579:BQ4624
+BQ4580.AG	BQ4584.AG	BQ4580	BQ4584	BeiQian	BeiQian	China	China	2.0d	2.0d:BQ4580:BQ4584
+BQ4580.AG	BQ4649.AG	BQ4580	BQ4649	BeiQian	BeiQian	China	China	1.0d Parent-offspring(orderUnknown)	1.0d Parent-offspring(orderUnknown):BQ4580:BQ4649
+BQ4582.AG	BQ4612.AG	BQ4582	BQ4612	BeiQian	BeiQian	China	China	1.0d Parent-offspring(orderUnknown)	1.0d Parent-offspring(orderUnknown):BQ4582:BQ4612
+BQ4582.AG	BQ4613.AG	BQ4582	BQ4613	BeiQian	BeiQian	China	China	2.0d	2.0d:BQ4582:BQ4613
+BQ4582.AG	BQ4620.AG	BQ4582	BQ4620	BeiQian	BeiQian	China	China	1.0d Parent-offspring(orderUnknown)	1.0d Parent-offspring(orderUnknown):BQ4582:BQ4620
+BQ4582.AG	BQ4621.AG	BQ4582	BQ4621	BeiQian	BeiQian	China	China	1.0d Parent-offspring(orderUnknown)	1.0d Parent-offspring(orderUnknown):BQ4582:BQ4621
+BQ4582.AG	BQ4649.AG	BQ4582	BQ4649	BeiQian	BeiQian	China	China	2.0d	2.0d:BQ4582:BQ4649
+BQ4583.AG	BQ4612.AG	BQ4583	BQ4612	BeiQian	BeiQian	China	China	1.0d Parent-offspring(orderUnknown)	1.0d Parent-offspring(orderUnknown):BQ4583:BQ4612
+BQ4583.AG	BQ4620.AG	BQ4583	BQ4620	BeiQian	BeiQian	China	China	1.0d Parent-offspring(orderUnknown)	1.0d Parent-offspring(orderUnknown):BQ4583:BQ4620
+BQ4583.AG	BQ4621.AG	BQ4583	BQ4621	BeiQian	BeiQian	China	China	1.0d Parent-offspring(orderUnknown)	1.0d Parent-offspring(orderUnknown):BQ4583:BQ4621
+BQ4584.AG	BQ4649.AG	BQ4584	BQ4649	BeiQian	BeiQian	China	China	2.0d	2.0d:BQ4584:BQ4649
+BQ4585.AG	BQ4586.AG	BQ4585	BQ4586	BeiQian	BeiQian	China	China	1.0d siblings	1.0d siblings:BQ4585:BQ4586
+BQ4587.AG	BQ4624.AG	BQ4587	BQ4624	BeiQian	BeiQian	China	China	2.0d	2.0d:BQ4587:BQ4624
+BQ4589.AG	BQ4624.AG	BQ4589	BQ4624	BeiQian	BeiQian	China	China	2.0d	2.0d:BQ4589:BQ4624
+BQ4610.AG	BQ4619.AG	BQ4610	BQ4619	BeiQian	BeiQian	China	China	2.0d	2.0d:BQ4610:BQ4619
+BQ4612.AG	BQ4620.AG	BQ4612	BQ4620	BeiQian	BeiQian	China	China	1.0d siblings	1.0d siblings:BQ4612:BQ4620
+BQ4612.AG	BQ4621.AG	BQ4612	BQ4621	BeiQian	BeiQian	China	China	1.0d siblings	1.0d siblings:BQ4612:BQ4621
+BQ4613.AG	BQ4649.AG	BQ4613	BQ4649	BeiQian	BeiQian	China	China	2.0d	2.0d:BQ4613:BQ4649
+BQ4620.AG	BQ4621.AG	BQ4620	BQ4621	BeiQian	BeiQian	China	China	1.0d	1.0d:BQ4620:BQ4621
+BQ4621.AG	BQ4649.AG	BQ4621	BQ4649	BeiQian	BeiQian	China	China	2.5d	2.5d:BQ4621:BQ4649
+BQ4623.AG	BQ4624.AG	BQ4623	BQ4624	BeiQian	BeiQian	China	China	2.5d	2.5d:BQ4623:BQ4624
+FJ4777.AG	FJ4779.AG	FJ4777	FJ4779	FuJia	FuJia	China	China	2.0d	2.0d:FJ4777:FJ4779
+GS1689.AG	GS1691.AG	GS1689	GS1691	GangShang	GangShang	China	China	2.0d	2.0d:GS1689:GS1691
+GS1689.AG	GS1693.AG	GS1689	GS1693	GangShang	GangShang	China	China	1.0d	1.0d:GS1689:GS1693
+GS1691.AG	GS1693.AG	GS1691	GS1693	GangShang	GangShang	China	China	2.5d	2.5d:GS1691:GS1693
+GS1691.AG	XC1715.AG	GS1691	XC1715	GangShang	XiChen	China	China	2.5d	2.5d:GS1691:XC1715
+GS1691.AG	XJS4345.AG	GS1691	XJS4345	GangShang	Xiaojingshan	China	China	2.5d	2.5d:GS1691:XJS4345
+M10.TW	M31.TW	M10	M31	Dinggong	Dinggong	China	China	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):M10:M31
+MGS-M7L.SG	MGS-M7R.SG	MGS-M7L	MGS-M7R	Mogushan Xianbei site	Mogushan Xianbei site	China	China	1.0d	1.0d:MGS-M7L:MGS-M7R
+PLTM310.SG	PLTM311.SG	PLTM310	PLTM311	Pingliangtai site	Pingliangtai site	China	China	2.5d	2.5d:PLTM310:PLTM311
+PLTM310.SG	PLTM312.SG	PLTM310	PLTM312	Pingliangtai site	Pingliangtai site	China	China	2.5d	2.5d:PLTM310:PLTM312
+PLTM311.SG	PLTM312.SG	PLTM311	PLTM312	Pingliangtai site	Pingliangtai site	China	China	1.5d	1.5d:PLTM311:PLTM312
+S95.EC	S97.EC	S95	S97	Wuzhuangguoliang	Wuzhuangguoliang	China	China	1.0d	1.0d:S95:S97
+XJS1309_M4.AG	XJS1309_M7.AG	XJS1309_M4	XJS1309_M7	Xiaojingshan	Xiaojingshan	China	China	1.0d	1.0d:XJS1309_M4:XJS1309_M7

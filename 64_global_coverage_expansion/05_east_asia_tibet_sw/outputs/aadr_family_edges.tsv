@@ -1,0 +1,36 @@
+a	b	master_a	master_b	site_a	site_b	country_a	country_b	aadr_relation	raw_token
+BalongKD06.AG	BalongKD10.AG	BalongKD06	BalongKD10	Balong Cave	Balong Cave	China	China	1.0d	1.0d:BalongKD06:BalongKD10
+Baojianshan5_M1.AG	Baojianshan5_M2.AG	Baojianshan5_M1	Baojianshan5_M2	Baojianshan Cave A	Baojianshan Cave A	China	China	2.5d	2.5d:Baojianshan5_M1:Baojianshan5_M2
+C050.AG	C208.AG	C050	C208	Zongri	Zongri	China	China	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):C050:C208
+C056.AG	C4783_C202.AG	C056	C4783_C202	Zongri	Zongri	China	China	2.5d	2.5d:C056:C4783_C202
+C3426.AG	C3428.AG	C3426	C3428	Latuotanggu	Latuotanggu	China	China	1.0d father-son	1.0d father-son:C3426:C3428
+C3426.AG	C5171.AG	C3426	C5171	Latuotanggu	Latuotanggu	China	China	1.0d brothers	1.0d brothers:C3426:C5171
+C3428.AG	C5171.AG	C3428	C5171	Latuotanggu	Latuotanggu	China	China	2.0d	2.0d:C3428:C5171
+C4774.AG	C4778.AG	C4774	C4778	Zongri	Zongri	China	China	2.5d	2.5d:C4774:C4778
+C4778.AG	C4780.AG	C4778	C4780	Zongri	Zongri	China	China	2.5d	2.5d:C4778:C4780
+C5163.AG	C5164.AG	C5163	C5164	Longsangquduo	Longsangquduo	China	China	1.0d siblings	1.0d siblings:C5163:C5164
+CSP046.AG	CSP048.AG	CSP046	CSP048	Zongri	Zongri	China	China	2.5d	2.5d:CSP046:CSP048
+GBSL1.AG	GBSL3.AG	GBSL1	GBSL3	Gebusailu	Gebusailu	China	China	2.5d	2.5d:GBSL1:GBSL3
+GBSL18.AG	GBSL6.AG	GBSL18	GBSL6	Gebusailu	Gebusailu	China	China	1.0d	1.0d:GBSL18:GBSL6
+GBSL18.AG	GBSL7.AG	GBSL18	GBSL7	Gebusailu	Gebusailu	China	China	1.0d father-son(orderUnknown)	1.0d father-son(orderUnknown):GBSL18:GBSL7
+GBSL6.AG	GBSL7.AG	GBSL6	GBSL7	Gebusailu	Gebusailu	China	China	1.0d	1.0d:GBSL7:GBSL6
+LJM3.SG	LJM5.SG	LJM3	LJM5	Lajia site	Lajia site	China	China	1.0d	1.0d:LJM3:LJM5
+PLDW11.AG	PLDW12.AG	PLDW11	PLDW12	Pulanduowa	Pulanduowa	China	China	2.0d	2.0d:PLDW11:PLDW12
+PLDW2.AG	PLDW3.AG	PLDW2	PLDW3	Pulanduowa	Pulanduowa	China	China	2.0d	2.0d:PLDW2:PLDW3
+QLSZ1.AG	QLSZ2.AG	QLSZ1	QLSZ2	Qulongsazha	Qulongsazha	China	China	1.0d	1.0d:QLSZ1:QLSZ2
+QLSZ10.AG	QLSZ13.AG	QLSZ10	QLSZ13	Qulongsazha	Qulongsazha	China	China	1.0d	1.0d:QLSZ10:QLSZ13
+QLSZ10.AG	QLSZ3.AG	QLSZ10	QLSZ3	Qulongsazha	Qulongsazha	China	China	1.0d	1.0d:QLSZ10:QLSZ3
+QLSZ10.AG	QLSZ7.AG	QLSZ10	QLSZ7	Qulongsazha	Qulongsazha	China	China	1.0d	1.0d:QLSZ10:QLSZ7
+QLSZ10.AG	QLSZ8.AG	QLSZ10	QLSZ8	Qulongsazha	Qulongsazha	China	China	2.5d	2.5d:QLSZ10:QLSZ8
+QLSZ12.AG	QLSZ2.AG	QLSZ12	QLSZ2	Qulongsazha	Qulongsazha	China	China	1.0d	1.0d:QLSZ12:QLSZ2
+QLSZ13.AG	QLSZ3.AG	QLSZ13	QLSZ3	Qulongsazha	Qulongsazha	China	China	1.0d	1.0d:QLSZ13:QLSZ3
+QLSZ13.AG	QLSZ7.AG	QLSZ13	QLSZ7	Qulongsazha	Qulongsazha	China	China	1.0d siblings	1.0d siblings:QLSZ13:QLSZ7
+QLSZ13.AG	QLSZ8.AG	QLSZ13	QLSZ8	Qulongsazha	Qulongsazha	China	China	2.0d	2.0d:QLSZ13:QLSZ8
+QLSZ3.AG	QLSZ7.AG	QLSZ3	QLSZ7	Qulongsazha	Qulongsazha	China	China	1.0d	1.0d:QLSZ3:QLSZ7
+QLSZ3.AG	QLSZ8.AG	QLSZ3	QLSZ8	Qulongsazha	Qulongsazha	China	China	2.0d	2.0d:QLSZ3:QLSZ8
+QLSZ7.AG	QLSZ8.AG	QLSZ7	QLSZ8	Qulongsazha	Qulongsazha	China	China	2.0d	2.0d:QLSZ7:QLSZ8
+SDLG1.AG	SDLG5.AG	SDLG1	SDLG5	Sangdalongguo	Sangdalongguo	China	China	2.0d	2.0d:SDLG1:SDLG5
+SDLG10.AG	SDLG9.AG	SDLG10	SDLG9	Sangdalongguo	Sangdalongguo	China	China	1.0d	1.0d:SDLG10:SDLG9
+SDLG14.AG	SDLG18.AG	SDLG14	SDLG18	Sangdalongguo	Sangdalongguo	China	China	2.0d	2.0d:SDLG14:SDLG18
+SDLG14.AG	SDLG3.AG	SDLG14	SDLG3	Sangdalongguo	Sangdalongguo	China	China	1.0d	1.0d:SDLG14:SDLG3
+SDLG18.AG	SDLG3.AG	SDLG18	SDLG3	Sangdalongguo	Sangdalongguo	China	China	2.0d	2.0d:SDLG18:SDLG3

@@ -1,0 +1,2 @@
+cluster_id	size	representative	dropped	site	country	sex	skeletal_codes	snps_by_member	mt_by_member	y_by_member	mt_discordant	y_discordant
+DUP01	2	LD2.AG	tai002.SG	Liang Island	Taiwan	F	LD2.AG:Liangdao2;tai002.SG:LSSW-I, Mo2	LD2.AG:754276;tai002.SG:137553	LD2.AG:..;tai002.SG:R9	LD2.AG:n/a (female);tai002.SG:n/a (female)	0	0

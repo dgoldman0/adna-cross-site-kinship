@@ -1,0 +1,11 @@
+cluster_id	size	n_links	cross_site	countries	sites	date_span_ce	members
+CABMAC_C001	3	3	0	Mongolia	Olon-Dov	850..862	OLN002.AG,OLN003.AG,OLN011.AG
+CABMAC_C002	3	2	0	Turkmenistan	Parkhai	-3500..-3048	I4259.AG,I4634.SG,I4635.AG.TW
+CABMAC_C003	3	2	0	Mongolia	Tavan Khailaast	1353..1386	TK4-5.AG,TK5-2.AG,TK5-8.AG
+CABMAC_C004	3	0	0	Kazakhstan	Kumsay	-2971..-2950	I11732.AG,I11734.AG,I26227.AG
+CABMAC_C005	2	1	0	Uzbekistan	Bustan	-1800..-1795	I11519.AG,I5604.AG
+CABMAC_C006	2	1	0	Turkmenistan	Geoksyur	-3100..-3075	I12483.AG,I12487.AG
+CABMAC_C007	2	1	0	Kazakhstan	Kumsay	-2950..-2950	I26230.AG,I26303.AG
+CABMAC_C008	2	1	0	Kazakhstan	Karagash 2	-1793..-1612	I4262.AG,I4778.AG
+CABMAC_C009	2	1	0	Mongolia	Olon-Dov	875..875	OLN009.AG,OLN010.AG
+CABMAC_C010	2	1	0	Mongolia	Ulaanzuukh	-1367..-1289	ULN001.AG,ULN015.AG

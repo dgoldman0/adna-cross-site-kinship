@@ -1,0 +1,161 @@
+genetic_id	master_id	country	site	mean_ce	snps_1240k	assessment	publication	reason	detail
+DA35.SG	DA35	Armenia	Lchashen	-1309	901898	Pass	DamgaardWillerslevNature2018	already_owned_genetic_id	panels=lake_sevan
+I11853.AG	I11853	Armenia	Karmir Blur	-850	92223	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I11855.AG	I11855	Armenia	Karmir Blur	-856	798251	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I13031.AG	I13031	Armenia	Karmir Blur	-815	115585	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I13948.AG	I13948	Armenia	Lori-Berd	-1178	777134	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I14065.AG	I14065	Armenia	Bagheri-Tchala	-925	737707	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I14066.AG	I14066	Armenia	Bagheri-Tchala	-925	754868	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I14588.AG	I14588	Armenia	Bagheri-Tchala	-975	776326	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I14601.AG	I14601	Armenia	Bagheri-Tchala	-975	786732	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I14602.AG	I14602	Armenia	Bagheri-Tchala	-975	775425	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I14606.AG	I14606	Armenia	Bagheri-Tchala	-975	454844	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I14617.AG	I14617	Armenia	Bagheri-Tchala	-965	794001	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I14618.AG	I14618	Armenia	Bagheri-Tchala	-1036	812673	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I14619.AG	I14619	Armenia	Bagheri-Tchala	-925	784544	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I14620.AG	I14620	Armenia	Bagheri-Tchala	-965	806568	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I14621.AG	I14621	Armenia	Bagheri-Tchala	-925	777075	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I15729.AG	I15729	Armenia	Nerkin-Getashen	-1200	819631	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I15731.AG	I15731	Armenia	Nerkin-Getashen	-1350	304280	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I15732.AG	I15732	Armenia	Nerkin-Getashen	-1368	805644	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I15733.AG	I15733	Armenia	Nerkin-Getashen	-1370	809170	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I15734.AG	I15734	Armenia	Nerkin-Getashen	-1375	819832	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I15748.AG	I15748	Armenia	Nerkin-Getashen	-1350	810494	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I15749.AG	I15749	Armenia	Nerkin-Getashen	-1200	834216	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I15750.AG	I15750	Armenia	Nerkin-Getashen	-1350	783951	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I16116.AG	I16116	Armenia	Bover II Cemetery	-1100	615286	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I16120.AG	I16120	Armenia	Dzori-Gekh	-1425	471909	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I16196.AG	I16196	Armenia	Lori-Berd	-1175	589226	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I16217.AG	I16217	Armenia	Karashamb	-1124	599877	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I16220.AG	I16220	Armenia	Karashamb	-1266	653024	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I1639.AG	I1639	Armenia	Aghitu	78	757612	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=jewish
+I16536.AG	I16536	Armenia	Brardzryal	-826	211407	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I16537.AG	I16537	Armenia	Pidjut	-1027	658614	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I16546.AG	I16546	Armenia	Brardzryal	-850	186334	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I16554.AG	I16554	Armenia	Tekhut	-1133	637456	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I1656.AG	I1656	Armenia	Katnaghbiur-1	-1447	843852	Pass	LazaridisReichNature2016	already_owned_genetic_id	panels=lake_sevan
+I16707.AG	I16707	Armenia	Karnut	-873	670084	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I17182.AG	I17182	Armenia	Keti	-991	542161	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I17183.SG	I17183	Armenia	Keti	-1320	910680	Pass	AkbariReichNature2026	already_owned_genetic_id	panels=lake_sevan
+I18162.AG	I18162	Armenia	Black-Fortress	-1175	653549	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18163.AG	I18163	Armenia	Black-Fortress	-1175	652121	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18164.AG	I18164	Armenia	Black-Fortress	-1175	634619	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18165.AG	I18165	Armenia	Black-Fortress	-1175	641546	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18166.AG	I18166	Armenia	Lchashen	-1350	628336	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18167.AG	I18167	Armenia	Lchashen	-1350	647338	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18168.AG	I18168	Armenia	Lchashen	-1350	663789	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18248.AG	I18248	Armenia	Black-Fortress	-1175	795664	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18267.AG	I18267	Armenia	Lchashen	-1350	758764	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18269.AG	I18269	Armenia	Lchashen	-1350	730649	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18270.AG	I18270	Armenia	Lchashen	-1350	767396	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18271.AG	I18271	Armenia	Lchashen	-1350	792260	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18272.AG	I18272	Armenia	Lchashen	-1350	776702	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18273.AG	I18273	Armenia	Lchashen	-1350	748064	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18274.AG	I18274	Armenia	Lchashen	-1200	777995	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18275.AG	I18275	Armenia	Lchashen	-1350	741036	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18276.AG	I18276	Armenia	Lchashen	-1350	790677	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18277.AG	I18277	Armenia	Lchashen	-1350	791165	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18278.AG	I18278	Armenia	Lchashen	-1350	769136	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18279.AG	I18279	Armenia	Lchashen	-1350	795982	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18280.AG	I18280	Armenia	Lchashen	-1350	790632	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18467.AG	I18467	Armenia	Noratus	-1350	503732	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18468.AG	I18468	Armenia	Noratus	-1100	805708	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18469.AG	I18469	Armenia	Noratus	-900	824685	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18470.AG	I18470	Armenia	Noratus	-1425	805127	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18472.AG	I18472	Armenia	Noratus	-1350	709106	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18478.AG	I18478	Armenia	Noratus	-800	968808	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18479.AG	I18479	Armenia	Noratus	-1200	649172	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18481.AG	I18481	Armenia	Noratus	-1100	730003	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18483.AG	I18483	Armenia	Noratus	-1200	755994	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18486.AG	I18486	Armenia	Noratus	-1350	833372	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I18487.AG	I18487	Armenia	Noratus	-1425	814020	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19321.AG	I19321	Armenia	Noratus	-1100	924511	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19323.AG	I19323	Armenia	Noratus	-1425	912730	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19324.AG	I19324	Armenia	Noratus	-900	913862	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19325.AG	I19325	Armenia	Noratus	-1350	854053	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19326.AG	I19326	Armenia	Noratus	-1200	920028	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19327.AG	I19327	Armenia	Noratus	-275	883160	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=jewish
+I19328.AG	I19328	Armenia	Noratus	-859	875262	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19329.AG	I19329	Armenia	Noratus	-1267	915593	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19331.AG	I19331	Armenia	Karashamb	-1150	900494	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19332.AG	I19332	Armenia	Karashamb	-1150	891391	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19333.AG	I19333	Armenia	Karashamb	-1150	883136	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19334.AG	I19334	Armenia	Karashamb	-1150	902174	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19335.AG	I19335	Armenia	Karashamb	-1150	837454	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19336.AG	I19336	Armenia	Karashamb	-1150	900110	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19337.AG	I19337	Armenia	Karashamb	-1150	187437	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19338.AG	I19338	Armenia	Karashamb	-1116	896199	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19339.AG	I19339	Armenia	Karashamb	-1150	907130	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19340.AG	I19340	Armenia	Karashamb	-1150	352288	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19341.AG	I19341	Armenia	Karashamb	-1150	875805	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19342.AG	I19342	Armenia	Karashamb	-1150	902303	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19343.AG	I19343	Armenia	Karashamb	-1150	931523	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19344.AG	I19344	Armenia	Karashamb	-1150	906343	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19345.AG	I19345	Armenia	Karashamb	-1150	872105	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19346.AG	I19346	Armenia	Karashamb	-1150	894925	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19347.AG	I19347	Armenia	Karashamb	-1150	903771	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19348.AG	I19348	Armenia	Karashamb	-1150	891822	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19349.AG	I19349	Armenia	Karashamb	-1150	458740	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19350.AG	I19350	Armenia	Karashamb	-1150	893763	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19351.AG	I19351	Armenia	Karashamb	-1150	895635	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19352.AG	I19352	Armenia	Karashamb	-1150	876572	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19353.AG	I19353	Armenia	Karashamb	-1036	908867	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I19354.SG	I19354	Armenia	Karashamb	-1102	1129982	Pass	AkbariReichNature2026	already_owned_genetic_id	panels=lake_sevan
+I20436.AG	I20436	Armenia	Sarukhan	-1074	434497	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I20439.AG	I20439	Armenia	Sarukhan	-961	868791	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I20440.AG	I20440	Armenia	Sarukhan	-1185	522720	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I20441.AG	I20441	Armenia	Sarukhan	-843	815798	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I20443.AG	I20443	Armenia	Sarukhan	-946	911542	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I3938.AG	I3938	Armenia	Karmir Blur	-1051	249445	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+I3944.AG	I3944	Armenia	Karmir Blur	-984	60150	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=lake_sevan
+LER001.AG	LER001	Armenia	Lernakert-Veri Berd	-1332	719867	Pass	GhalichiHaakNature2024	already_owned_genetic_id	panels=lake_sevan
+LER002.AG	LER002	Armenia	Lernakert-Veri Berd	-1341	999281	Pass	GhalichiHaakNature2024	already_owned_genetic_id	panels=lake_sevan
+LER003.AG	LER003	Armenia	Lernakert-Veri Berd	-1329	496434	Pass	GhalichiHaakNature2024	already_owned_genetic_id	panels=lake_sevan
+LER004.AG	LER004	Armenia	Lernakert-Veri Berd	-1337	93540	Pass	GhalichiHaakNature2024	already_owned_genetic_id	panels=lake_sevan
+LER005.AG	LER005	Armenia	Lernakert-Veri Berd	-1345	486565	Pass	GhalichiHaakNature2024	already_owned_genetic_id	panels=lake_sevan
+R11536.SG	R11536	Armenia	Beniamin	-982	692361	Pass	AntonioPritchardeLife2024	already_owned_genetic_id	panels=lake_sevan
+R11540.SG	R11540	Armenia	Beniamin	-391	663637	Pass	AntonioPritchardeLife2024	already_owned_genetic_id	panels=jewish
+R11545.SG	R11545	Armenia	Beniamin	-1326	731050	Pass	AntonioPritchardeLife2024	already_owned_genetic_id	panels=lake_sevan
+R11653.SG	R11653	Armenia	Beniamin	50	1006394	Pass	AntonioPritchardeLife2024	already_owned_genetic_id	panels=jewish
+R11668.SG	R11668	Armenia	Beniamin	-1143	170981	Pass	AntonioPritchardeLife2024	already_owned_genetic_id	panels=lake_sevan
+R11675.SG	R11675	Armenia	Beniamin	-1422	767018	Pass	AntonioPritchardeLife2024	already_owned_genetic_id	panels=lake_sevan
+RISE396.SG	RISE396	Armenia	Kapan	-1059	60860	Pass	AllentoftWillerslevNature2015	already_owned_genetic_id	panels=lake_sevan
+RISE407.SG	RISE407	Armenia	Norabak	-985	172749	Pass	AllentoftWillerslevNature2015	already_owned_genetic_id	panels=lake_sevan
+RISE408.SG	RISE408	Armenia	Norabak	-1100	109690	Pass	AllentoftWillerslevNature2015	already_owned_genetic_id	panels=lake_sevan
+RISE412.SG	RISE412	Armenia	Noratus	-1068	113216	Pass	AllentoftWillerslevNature2015	already_owned_genetic_id	panels=lake_sevan
+RISE423.SG	RISE423	Armenia	Nerkin-Getashen	-1301	357454	Pass	AllentoftWillerslevNature2015	already_owned_genetic_id	panels=lake_sevan
+I17183.AG	I17183	Armenia	Keti	-1320	652740	Pass	LazaridisReichScience2022	already_owned_master_id	I17183.SG(lake_sevan);I17183.SG(lake_sevan)
+I19354.AG	I19354	Armenia	Karashamb	-1102	923433	Pass	LazaridisReichScience2022	already_owned_master_id	I19354.SG(lake_sevan);I19354.SG(lake_sevan)
+I16547.AG	I16547	Armenia	Brardzryal	-850	6320	Pass	LazaridisReichScience2022	below_min_snps_20000	snps_1240k=6320
+I16706.AG	I16706	Armenia	Karnut	-2773	17003	Pass	LazaridisReichScience2022	below_min_snps_20000	snps_1240k=17003
+I17499.AG	I17499	Armenia	Karnut	-3000	8571	Pass	LazaridisReichScience2022	below_min_snps_20000	snps_1240k=8571
+I3945.AG	I3945	Armenia	Karmir Blur	-650	16163	Pass	LazaridisReichScience2022	below_min_snps_20000	snps_1240k=16163
+RISE416.SG	RISE416	Armenia	Nerkin-Getashen	-1527	18706	Pass	AllentoftWillerslevNature2015	below_min_snps_20000	snps_1240k=18706
+gur016.SG	gur016	Georgia	Nazarlebi	-1250	10551	Pass	KoptekinSomelCurrBiol2023	below_min_snps_20000	snps_1240k=10551
+I14343_d.AG	I14343	Armenia	Dzhoghaz	-2375	17726	Pass	LazaridisReichScience2022	damage_restricted_d	excluded_damage_restricted_suffix
+geo015_ES25	geo015_tv	Georgia	Nazarlebi	-1250	40207	Pass	KoptekinCurrentBiology2023	duplicate_within_cohort	cluster=DUP02;representative=geo015.SG
+geo029.SG	geo029	Georgia	Didnauri	-1133	99966	Pass	KoptekinSomelCurrBiol2023	duplicate_within_cohort	cluster=DUP01;representative=DDN006_ss
+gur017_ES25	gur017_tv	Georgia	Doghlauri	-2951	45194	Pass	KoptekinCurrentBiology2023	duplicate_within_cohort	cluster=DUP03;representative=gur017.SG
+DA31.SG	DA31	Armenia	Lchashen	-1250	343558	Questionable	DamgaardWillerslevNature2018	non_pass_assessment	assessment=Questionable
+I14343.AG	I14343	Armenia	Dzhoghaz	-2375	365751	Questionable	LazaridisReichScience2022	non_pass_assessment	assessment=Questionable
+I14603.AG	I14603	Armenia	Bagheri-Tchala	-927	874559	Questionable	LazaridisReichScience2022	non_pass_assessment	assessment=Questionable
+I15663.AG	I15663	Armenia	Lori-Berd	-1175	3271	Questionable	LazaridisReichScience2022	non_pass_assessment	assessment=Questionable
+I3890.AG	I3890	Armenia	Karmir Blur	-750	38776	Questionable	LazaridisReichScience2022	non_pass_assessment	assessment=Questionable
+R11655.SG	R11655	Armenia	Beniamin	50	897506	Questionable	AntonioPritchardeLife2024	non_pass_assessment	assessment=Questionable
+RISE397.SG	RISE397	Armenia	Kapan	-958	227147	Questionable	AllentoftWillerslevNature2015	non_pass_assessment	assessment=Questionable
+ARO012.AG	ARO012	Georgia	Arukhlo 2	-5700	1733	CRITICAL	GhalichiHaakNature2024	non_pass_assessment	assessment=CRITICAL
+I11857.AG	I11857	Georgia	Dzudzuana Cave	-24400	97208	Questionable	RohlandReichGenomeRes2022	non_pass_assessment	assessment=Questionable
+XXX001.AG	XXX001	Georgia	Balitshi-Dzedzvebi III 1	-2950	1000359	CRITICAL	GhalichiHaakNature2024	non_pass_assessment	assessment=CRITICAL
+geo005.SG	geo005	Georgia	Didnauri	-1156	84855	Questionable	KoptekinSomelCurrBiol2023	non_pass_assessment	assessment=Questionable
+I14812.SG	I14812	Armenia	Karnut	-616	1037652	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I14812.AG(snps=714580,udg=ss.USER)
+I15132.AG	I15132	Armenia	Dzhoghaz	-2529	783439	Pass	LazaridisReichScience2022	same_master_id_replicate	kept=I15132.SG(snps=1042608,udg=ss.USER)
+I1631.AG	I1631	Armenia	Areni-1	-4149	834349	Pass	LazaridisReichNature2016	same_master_id_replicate	kept=I1631.SG(snps=1148410,udg=ds.half)
+I1631.DG	I1631	Armenia	Areni-1	-4149	1143088	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I1631.SG(snps=1148410,udg=ds.half)
+I1632.AG	I1632	Armenia	Areni-1	-4126	811405	Pass	LazaridisReichNature2016	same_master_id_replicate	kept=I1632.SG(snps=1145644,udg=ds.half)
+I1632.DG	I1632	Armenia	Areni-1	-4126	1133823	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I1632.SG(snps=1145644,udg=ds.half)
+I1633.AG	I1633	Armenia	Kalavan	-2515	841666	Pass	LazaridisReichNature2016	same_master_id_replicate	kept=I1633.SG(snps=1147305,udg=ds.half)
+I1633.DG	I1633	Armenia	Kalavan	-2515	1136911	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I1633.SG(snps=1147305,udg=ds.half)
+I3929.AG	I3929	Armenia	Masis-Blur	-5585	248925	MERGE_PASS	LazaridisReichScience2022	same_master_id_replicate	kept=I3929.AG.TW(snps=795916,udg=ds.half,ds.half,ds.half)
+I3929.TW	I3929	Armenia	Masis-Blur	-5585	716326	Pass	LazaridisReichNature2025	same_master_id_replicate	kept=I3929.AG.TW(snps=795916,udg=ds.half,ds.half,ds.half)
+I3931.AG	I3931	Armenia	Aknashen	-5908	264101	Pass	LazaridisReichScience2022	same_master_id_replicate	kept=I3931.AG.TW(snps=802902,udg=ds.half,ds.half,ds.half)
+I3931.TW	I3931	Armenia	Aknashen	-5908	722398	Pass	LazaridisReichNature2025	same_master_id_replicate	kept=I3931.AG.TW(snps=802902,udg=ds.half,ds.half,ds.half)

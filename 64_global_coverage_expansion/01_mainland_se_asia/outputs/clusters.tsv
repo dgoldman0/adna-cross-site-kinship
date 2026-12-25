@@ -1,0 +1,4 @@
+cluster_id	size	n_links	cross_site	countries	sites	date_span_ce	members
+MSEA_C001	4	3	0	Thailand	Yappa Nhae 2	325..325	YPN014.SG,YPN021.SG,YPN027.SG,YPN030.SG
+MSEA_C002	2	1	0	Thailand	Yappa Nhae 2	325..325	YPN003.SG,YPN007.SG
+MSEA_C003	2	1	0	Thailand	Yappa Nhae 2	325..357	YPN010.SG,YPN011.SG

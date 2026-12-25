@@ -1,0 +1,27 @@
+cluster_id	size	n_links	cross_site	countries	sites	date_span_ce	members
+EATIB_C001	5	9	0	China	Gaozhai	-473..-350	GaozhaiM4_14.AG,GaozhaiM4_20.AG,GaozhaiM4_4.AG,GaozhaiM4_5.AG,GaozhaiM4_6.AG
+EATIB_C002	4	6	0	China	Jinlianshan	250..471	JinlianshanM15_4_3.SG,JinlianshanM15_4_4.SG,JinlianshanM15_4_6.AG,JinlianshanM15_5.AG.SG
+EATIB_C003	4	6	0	China	Qulongsazha	-325..-325	QLSZ13.AG,QLSZ3.AG,QLSZ7.AG,QLSZ8.AG
+EATIB_C004	4	4	0	China	Jinlianshan	250..250	JinlianshanM29_2_1.SG,JinlianshanM29_2_4.AG.SG,JinlianshanM29_4_2.SG,JinlianshanM29_4_5.AG
+EATIB_C005	3	3	0	China	Latuotanggu	1125..1309	C3426.AG,C3428.AG,C5171.AG
+EATIB_C006	3	3	0	China	Gebusailu	-600..-600	GBSL18.AG,GBSL6.AG,GBSL7.AG
+EATIB_C007	3	3	0	China	Jinlianshan	250..250	JinlianshanM15_4_9.AG,JinlianshanM15_5_1.AG.SG,JinlianshanM15_5_5.AG
+EATIB_C008	3	2	0	China	Zongri	-2650..-2650	C4774.AG,C4778.AG,C4780.AG
+EATIB_C009	2	1	0	China	Zongri	-2816..-2790	C050.AG,C208.AG
+EATIB_C010	2	1	0	China	Zongri	-3032..-2817	C056.AG,C4783_C202.AG
+EATIB_C011	2	1	0	China	Longsangquduo	1050..1050	C5163.AG,C5164.AG
+EATIB_C012	2	1	0	China	Zongri	-2685..-2442	CSP046.AG,CSP048.AG
+EATIB_C013	2	1	0	China	Jicha	-550..-550	JichaM14.AG,JichaM42.AG
+EATIB_C014	2	1	0	China	Jicha	-630..-550	JichaM22.AG,JichaM35.AG
+EATIB_C015	2	1	0	China	Jinlianshan	-230..250	JinlianshanM30_1_2.SG,JinlianshanM30_3.SG
+EATIB_C016	2	1	0	China	Lajia site	-2529..-2525	LJM3.SG,LJM5.SG
+EATIB_C017	2	1	0	China	Pulanduowa	200..200	PLDW11.AG,PLDW12.AG
+EATIB_C018	2	1	0	China	Pulanduowa	200..200	PLDW2.AG,PLDW3.AG
+EATIB_C019	2	1	0	China	Qulongsazha	-325..-325	QLSZ12.AG,QLSZ2.AG
+EATIB_C020	2	1	0	China	Sangdalongguo	-200..-200	SDLG1.AG,SDLG5.AG
+EATIB_C021	2	1	0	China	Sangdalongguo	-200..-200	SDLG18.AG,SDLG3.AG
+EATIB_C022	2	1	0	China	Xingyi	-2797..-2565	XingyiM12.SG,XingyiM13.SG
+EATIB_C023	2	1	0	China	Xingyi	-1642..-1569	XingyiM17.AG,XingyiW3.SG
+EATIB_C024	2	1	0	China	Xingyi	-1788..-1564	XingyiM18.SG,XingyiM4.SG
+EATIB_C025	2	1	0	China	Xueshan	-1000..-1000	XueshanM17.SG,XueshanM19.AG
+EATIB_C026	2	1	0	China	Xueshan	-1489..-1000	XueshanM21.AG,XueshanM27.AG

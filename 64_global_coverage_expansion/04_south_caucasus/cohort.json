@@ -1,0 +1,19 @@
+{
+  "panel_name": "south_caucasus",
+  "bundle_name": "s64_04_scauc",
+  "panel_title": "South Caucasus Bronze Age to Medieval Horizon (Poseidon SkourtaniotiJia 2025 + AADR v66.p1)",
+  "cluster_prefix": "SCAUC",
+  "min_snps": 20000,
+  "include_rules": [
+    {
+      "countries": ["Georgia", "Azerbaijan", "Armenia"]
+    }
+  ],
+  "anchor_quotas": [
+    {"name": "lake_sevan", "panels": ["lake_sevan"], "limit": 50, "min_called": 150000},
+    {"name": "middle_east", "panels": ["middle_east"], "limit": 50, "min_called": 150000},
+    {"name": "aegean_anatolia_ba", "panels": ["aegean_anatolia_ba"], "limit": 40, "min_called": 150000},
+    {"name": "pontic_volga_steppe_ba", "panels": ["pontic_volga_steppe_ba"], "limit": 40, "min_called": 150000},
+    {"name": "roman_anatolia", "panels": ["roman_anatolia"], "limit": 25, "min_called": 150000}
+  ]
+}

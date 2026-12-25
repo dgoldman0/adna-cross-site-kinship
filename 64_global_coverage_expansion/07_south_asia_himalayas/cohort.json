@@ -1,0 +1,19 @@
+{
+  "panel_name": "south_asia_himalayas",
+  "bundle_name": "s64_07_sasia",
+  "panel_title": "South Asia & Himalayan Horizon: Swat Valley, Upper Mustang & Roopkund (AADR v66.p1)",
+  "cluster_prefix": "SASIA",
+  "min_snps": 20000,
+  "include_rules": [
+    {
+      "countries": ["Pakistan", "India", "Nepal", "Sri Lanka", "Bangladesh", "Bhutan"]
+    }
+  ],
+  "anchor_quotas": [
+    {"name": "middle_east", "panels": ["middle_east"], "limit": 55, "min_called": 150000},
+    {"name": "xinjiang", "panels": ["xinjiang"], "limit": 50, "min_called": 150000},
+    {"name": "steppe_altai", "panels": ["steppe_altai"], "limit": 45, "min_called": 150000},
+    {"name": "iron_age_kazakhstan", "panels": ["iron_age_kazakhstan"], "limit": 35, "min_called": 150000},
+    {"name": "aegean_anatolia_ba", "panels": ["aegean_anatolia_ba"], "limit": 30, "min_called": 150000}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "panel_name": "siberia_far_east",
+  "bundle_name": "s64_08_sibfe",
+  "panel_title": "Siberia, Trans-Urals, Baikal & Russian Far East Horizon (AADR v66.p1, lon >= 60E)",
+  "cluster_prefix": "SIBFE",
+  "min_snps": 20000,
+  "include_rules": [
+    {
+      "countries": ["Russia"],
+      "min_lon": 60.0
+    }
+  ],
+  "anchor_quotas": [
+    {"name": "steppe_altai", "panels": ["steppe_altai"], "limit": 60, "min_called": 150000},
+    {"name": "pontic_volga_steppe_ba", "panels": ["pontic_volga_steppe_ba"], "limit": 55, "min_called": 150000},
+    {"name": "xiongnu_mongolia", "panels": ["xiongnu_mongolia"], "limit": 45, "min_called": 150000},
+    {"name": "iron_age_kazakhstan", "panels": ["iron_age_kazakhstan"], "limit": 40, "min_called": 150000},
+    {"name": "xinjiang", "panels": ["xinjiang"], "limit": 30, "min_called": 150000}
+  ]
+}

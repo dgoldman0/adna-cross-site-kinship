@@ -1,0 +1,5 @@
+a	b	window	start_bp	end_bp	all_sites	all_observed	all_expected	all_ratio	tv_sites	tv_observed	tv_expected	tv_ratio	r00_excess	r11_excess	both_alleles_excess	scope	geography	priority_votes
+MH7.SG	MH8.SG	15:69.53:81.53	66418299	78104996	98	13.0	21.5291	0.6038	98	13.0	21.5291	0.6038	6.82	6.09	1	within_cohort	within_site	15
+TanjungPinang2.AG	TanjungPinang4.AG	12:11.06:23.06	4399087	10332197	177	28.0	47.3877	0.5909	177	28.0	47.3877	0.5909	9.88	10.77	1	within_cohort	within_site	13
+FUT001.AG	FUT002.AG	6:73.93:85.93	51572227	73360638	170	19.0	37.1197	0.5119	170	19.0	37.1197	0.5119	16.02	5.8	1	within_cohort	within_site	20
+FUT002.AG	FUT007.AG	10:106.52:118.52	83714529	95122562	120	17.0	28.5493	0.5955	120	17.0	28.5493	0.5955	8.3	6.27	1	within_cohort	within_site	16

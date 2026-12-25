@@ -1,0 +1,23 @@
+genetic_id	master_id	country	site	mean_ce	snps_1240k	assessment	publication	reason	detail
+Kanam.SG	Kanam	India	Kanam	-357	4149	PROVISIONAL_PASS	BandyopadhyayRaiSciAdv2025	below_min_snps_20000	snps_1240k=4149
+Lippa2.SG	Lippa2	India	Lippa	650	1954	PROVISIONAL_PASS	BandyopadhyayRaiSciAdv2025	below_min_snps_20000	snps_1240k=1954
+M241.AG	M241	Nepal	Mebrak Tomb	-325	9076	Pass	LiuJeongNatComm2022	below_min_snps_20000	snps_1240k=9076
+I11565.AG	I11565	Pakistan	Parwak	500	10861	Pass	NarasimhanReichScience2019	below_min_snps_20000	snps_1240k=10861
+I12140.AG	I12140	Pakistan	Katelai	-900	13128	Pass	NarasimhanReichScience2019	below_min_snps_20000	snps_1240k=13128
+I12453.AG	I12453	Pakistan	Katelai	-900	11801	Pass	NarasimhanReichScience2019	below_min_snps_20000	snps_1240k=11801
+I6113_d.AG	I6113	India	Rakhigarhi	-2350	31760	Pass	ShindeReichCell2019	damage_restricted_d	excluded_damage_restricted_suffix
+M354_d.AG	M354	Nepal	Mebrak Tomb	-325	184432	Pass	LiuJeongNatComm2022	damage_restricted_d	excluded_damage_restricted_suffix
+S153_S183_d.AG	S153_S183	Nepal	Samdzong Tomb	675	456630	Pass	LiuJeongNatComm2022	damage_restricted_d	excluded_damage_restricted_suffix
+U1.AG	U1	Nepal	Suila	-1425	728372	Pass	LiuJeongNatComm2022	duplicate_within_cohort	cluster=DUP01;representative=Suila.SG
+C2.AG	C2	Nepal	Chokhopani Tomb	-775	2004	CRITICAL	LiuJeongNatComm2022	non_pass_assessment	assessment=CRITICAL
+M240.SG	M240	Nepal	Mebrak Tomb	-175	17517	Questionable	JeongWarinnerPNAS2016	non_pass_assessment	assessment=Questionable
+M354.AG	M354	Nepal	Mebrak Tomb	-325	924942	Questionable	LiuJeongNatComm2022	non_pass_assessment	assessment=Questionable
+R5.AG	R5	Nepal	Rhirhi	-700	198811	Questionable	LiuJeongNatComm2022	non_pass_assessment	assessment=Questionable
+S153_S183.AG	S153_S183	Nepal	Samdzong Tomb	675	1018872	Questionable	LiuJeongNatComm2022	non_pass_assessment	assessment=Questionable
+S41.SG	S41	Nepal	Samdzong Tomb	450	967235	Questionable	JeongWarinnerPNAS2016	non_pass_assessment	assessment=Questionable
+I11562.AG	I11562	Pakistan	Parwak	500	1816	CRITICAL	NarasimhanReichScience2019	non_pass_assessment	assessment=CRITICAL
+I12466.AG	I12466	Pakistan	Katelai	-900	3019	Questionable	NarasimhanReichScience2019	non_pass_assessment	assessment=Questionable
+I13223.AG	I13223	Pakistan	Loebanr	-900	575884	Questionable	NarasimhanReichScience2019	non_pass_assessment	assessment=Questionable
+I2954.AG	I2954	Pakistan	Saidu Sharif	-366	5860	CRITICAL	NarasimhanReichScience2019	non_pass_assessment	assessment=CRITICAL
+I2960.AG	I2960	Pakistan	Udegram	1125	474888	Questionable	NarasimhanReichScience2019	non_pass_assessment	assessment=Questionable
+M63_M339_M359.SG	M63_M339_M359	Nepal	Mebrak Tomb	-175	698954	Pass	JeongWarinnerPNAS2016	same_master_id_replicate	kept=M63_M339_M359.AG(snps=1067073,udg=ds.minus,ds.minus,ds.minus,ds.minus)

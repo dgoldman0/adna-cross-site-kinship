@@ -1,0 +1,7 @@
+input_id	public_source_accession	size_bytes	sha256
+v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+v66.p1_2M_compatibility.aadr.patch.PUB.snp	AADR v66.p1 2M compatibility SNP map (doi:10.7910/DVN/FFIDCW)	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+2M.geno.zst	AADR v66.p1 2M compatibility GENO (doi:10.7910/DVN/FFIDCW)	3798700047	298918b354106031b568d552e5655219a7e919c05c7f15060c5c7eb447c1bd92
+v66.p1_2M_compatibility.aadr.patch.PUB.ind	AADR v66.p1 2M compatibility IND (doi:10.7910/DVN/FFIDCW)	1017856	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b
+genetic-networks_base_merged.jsonl	genetic-networks release c78b7e05cd8e84aa61dad7eb6591f0961ae1ea94de771eab0873a9910d9382c1	5635477	a59f56329b690fc759575f476df130e4c4b5aca20e014dcb804895cfd04ca2ca
+base_trees.tsv	Monotonic base trees (trees.tsv)	130422	b2426342227b58fbd570a09a3a070884fe0a8da2923b83392d7265ad4b7f06c0

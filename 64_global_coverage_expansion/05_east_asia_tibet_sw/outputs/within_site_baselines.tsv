@@ -1,0 +1,23 @@
+country	site	n_focal	n_scored_pairs_main	main_median_ratio_all	main_median_ratio_tv	tv_only_scored_pairs	tv_only_median_ratio	main_compressed_lt_099	tv_compressed_lt_099
+China	Jinlianshan	24	273	0.99769	0.99731	252	0.9974	0	0
+China	Xingyi	20	186	0.98902	0.98375	171	0.98913	1	1
+China	Sangdalongguo	17	134	0.99831	0.9981	120	0.99677	0	0
+China	Zongri	17	136	1.00207	1.00203	136	0.99981	0	0
+China	Baiyangcun	14	87	0.99623	0.99369	64	0.99289	0	0
+China	Longsangquduo	14	91	1.00084	1.00163	91	1.00031	0	0
+China	Gaozhai	12	66	0.99071	0.98786	65	0.98699	0	1
+China	Gebusailu	12	66	0.99678	0.99613	66	0.99641	0	0
+China	Jicha	12	66	0.9921	0.99189	66	0.99086	0	0
+China	Qulongsazha	10	45	0.99627	0.99376	45	0.99382	0	0
+China	Xueshan	9	36	0.99326	0.99158	36	0.99332	0	0
+China	Dadunzi	7	21	0.99524	0.9938	15	0.99684	0	0
+China	Duizi	7	20	0.99711	0.99112	18	0.9931	0	0
+China	Huatuyan Cave	7	7	0.96989	0.96141	13	0.95026	1	1
+China	Pulanduowa	7	21	0.99524	0.9926	21	0.9921	0	0
+China	Dasongshan	6	15	0.95671	0.95947	15	0.93113	1	1
+China	Haimenkou	6	13	0.9461	0.95881	3	0.96196	1	1
+China	Jiangxifen	6	15	0.96823	0.96364	15	0.96609	1	1
+China	Gaoshan	5	10	0.98138	0.99008	6	0.98032	1	1
+China	Lajia site	5	10	0.99029	0.98803	10	0.98638	0	1
+China	Latuotanggu	5	10	0.99972	0.99276	10	0.99286	0	0
+China	Xitoucun	5	7	0.97192	0.9514	1	0.98128	1	1

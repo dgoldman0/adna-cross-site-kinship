@@ -1,0 +1,30 @@
+{
+  "panel_name": "central_asia_bmac_steppe",
+  "bundle_name": "s64_09_cabmac",
+  "panel_title": "Central Asia BMAC, Bronze Age & Medieval Steppe Horizon (AADR v66.p1)",
+  "cluster_prefix": "CABMAC",
+  "min_snps": 20000,
+  "include_rules": [
+    {
+      "countries": ["Turkmenistan", "Uzbekistan", "Tajikistan", "Afghanistan", "Mongolia", "Kazakhstan", "Kyrgyzstan"]
+    },
+    {
+      "countries": ["China"],
+      "include_regex": "xinjiang|tarim|turpan|khotan|hetian|shichengzi|nilka|dzungar|gumugou|chemurchek",
+      "max_lon": 97.0
+    },
+    {
+      "countries": ["China"],
+      "max_lon": 90.0,
+      "min_lat": 36.0
+    }
+  ],
+  "anchor_quotas": [
+    {"name": "steppe_altai", "panels": ["steppe_altai"], "limit": 55, "min_called": 150000},
+    {"name": "iron_age_kazakhstan", "panels": ["iron_age_kazakhstan"], "limit": 45, "min_called": 150000},
+    {"name": "xiongnu_mongolia", "panels": ["xiongnu_mongolia"], "limit": 45, "min_called": 150000},
+    {"name": "xinjiang", "panels": ["xinjiang"], "limit": 45, "min_called": 150000},
+    {"name": "middle_east", "panels": ["middle_east"], "limit": 40, "min_called": 150000},
+    {"name": "pontic_volga_steppe_ba", "panels": ["pontic_volga_steppe_ba"], "limit": 40, "min_called": 150000}
+  ]
+}

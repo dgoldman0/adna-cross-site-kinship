@@ -1,0 +1,23 @@
+{
+  "panel_name": "oceania_australia_ext",
+  "bundle_name": "s64_02_ocaus",
+  "panel_title": "Oceania, Island Southeast Asia & Australia Extension (AADR v66.p1)",
+  "cluster_prefix": "OCAUS",
+  "min_snps": 20000,
+  "include_rules": [
+    {
+      "countries": [
+        "Vanuatu", "Guam", "Northern Mariana Islands", "Indonesia", "Australia",
+        "Taiwan", "Tonga", "Palau", "Papua New Guinea", "Philippines", "Fiji",
+        "Samoa", "Solomon Islands", "French Polynesia", "New Zealand",
+        "Federated States of Micronesia"
+      ]
+    }
+  ],
+  "anchor_quotas": [
+    {"name": "oceania_isea", "panels": ["oceania_isea"], "limit": 70, "min_called": 100000},
+    {"name": "pacific", "panels": ["pacific"], "limit": 45, "min_called": 100000},
+    {"name": "americas", "panels": ["americas"], "limit": 30, "min_called": 150000},
+    {"name": "xinjiang", "panels": ["xinjiang"], "limit": 25, "min_called": 150000}
+  ]
+}

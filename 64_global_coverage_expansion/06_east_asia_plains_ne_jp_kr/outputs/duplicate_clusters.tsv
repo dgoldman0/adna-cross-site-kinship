@@ -1,0 +1,2 @@
+cluster_id	size	representative	dropped	site	country	sex	skeletal_codes	snps_by_member	mt_by_member	y_by_member	mt_discordant	y_discordant
+DUP01	2	CZY4657.AG	H393-2.TW	Chengziya	China	U	CZY4657.AG:CZY4657;H393-2.TW:H393-2	CZY4657.AG:655070;H393-2.TW:195881	CZY4657.AG:..;H393-2.TW:..	CZY4657.AG:n/a (sex unknown);H393-2.TW:C-F845	0	0

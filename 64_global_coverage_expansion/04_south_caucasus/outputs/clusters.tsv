@@ -1,0 +1,18 @@
+cluster_id	size	n_links	cross_site	countries	sites	date_span_ce	members
+SCAUC_C001	14	28	0	Armenia	Aghitu-3	-250..-250	AG3001_ss,AG3007_ss,AG3012-AG3013_ss,AG3016_ss,AG3019_ss,AG3020_ss,AG3021_ss,AG3022_ss,AG3029_ss,AG3031_ss,AG3035_ss,AG3037_ss,AG3040_ss,AG3048_ss
+SCAUC_C002	3	3	0	Armenia	Pidjut	-658..-640	I16191.AG,I16219.AG,I17181.AG
+SCAUC_C003	3	2	0	Georgia	Klde	450..524	KLD011_ss,KLD012_ss,KLD015_ss
+SCAUC_C004	3	2	0	Georgia	Kamarakhevi	-450..-400	KMR003_ss,KMR004_ss,KMR011_ss
+SCAUC_C005	3	2	0	Georgia	Samtavro	170..200	SMT004-SMT034_ss,SMT009_ss,SMT010-SMT011_ss
+SCAUC_C006	2	1	0	Armenia	Aghitu	-6..-6	I1636.AG,I1637.AG
+SCAUC_C007	2	1	0	Armenia	Talin	-3212..-3173	I1657.AG,I1658.AG
+SCAUC_C008	2	1	0	Georgia	Khuntsi	750..778	KHT002_ss,KHT003_ss
+SCAUC_C009	2	1	0	Georgia	Khimshiaant	234..275	KIM001_ss,KIM003_ss
+SCAUC_C010	2	1	0	Georgia	Klde	450..450	KLD007_ss,KLD010_ss
+SCAUC_C011	2	1	0	Azerbaijan	Mentesh Tepe	-5000..-5000	MT23.SG,MT26.SG
+SCAUC_C012	2	1	0	Georgia	Nedzikhi	325..325	NDZ001_ss,NDZ005_ss
+SCAUC_C013	2	1	0	Georgia	Nedzikhi	323..480	NDZ002-NDZ010_ss,NDZ004_ss
+SCAUC_C014	2	1	0	Georgia	Tserovani	-1300..-1300	TSV001_ss,TSV015_ss
+SCAUC_C015	2	1	0	Georgia	Tserovani	-1300..-1248	TSV004_ss,TSV009_ss
+SCAUC_C016	2	1	0	Georgia	Varsimaantkari	-580..-400	VRS002_ss,VRS006_ss
+SCAUC_C017	2	1	0	Georgia	Varsimaantkari	-306..-300	VRS003_ss,VRS008_ss

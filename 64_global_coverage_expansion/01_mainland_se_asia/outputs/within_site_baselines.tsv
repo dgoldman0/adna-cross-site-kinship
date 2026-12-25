@@ -1,0 +1,4 @@
+country	site	n_focal	n_scored_pairs_main	main_median_ratio_all	main_median_ratio_tv	tv_only_scored_pairs	tv_only_median_ratio	main_compressed_lt_099	tv_compressed_lt_099
+Thailand	Yappa Nhae 2	26	323	0.99974	1.00007	321	1.00141	0	0
+Vietnam	Man Bac	6	10	0.97441	0.94137	0	NA	1	0
+Vietnam	Nui Nap	6	15	0.98286	0.9531	5	0.98491	1	1

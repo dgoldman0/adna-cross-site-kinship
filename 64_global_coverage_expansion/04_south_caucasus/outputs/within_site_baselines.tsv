@@ -1,0 +1,22 @@
+country	site	n_focal	n_scored_pairs_main	main_median_ratio_all	main_median_ratio_tv	tv_only_scored_pairs	tv_only_median_ratio	main_compressed_lt_099	tv_compressed_lt_099
+Armenia	Aghitu-3	25	297	0.9968	0.99637	279	0.9958	0	0
+Georgia	Samtavro	25	287	0.99908	0.99891	262	0.99852	0	0
+Georgia	Kamarakhevi	18	149	0.99904	0.99865	147	0.99841	0	0
+Georgia	Tserovani	14	89	0.99799	0.99737	74	0.99843	0	0
+Georgia	Klde	12	66	0.9961	0.99465	65	0.99494	0	0
+Georgia	Zhinvali	12	66	0.99783	0.99948	66	0.99956	0	0
+Armenia	Beniamin	11	55	0.99927	1.00187	55	1.0009	0	0
+Georgia	Samshvilde	11	55	0.9987	0.99418	51	0.99358	0	0
+Georgia	Didnauri	9	24	1.00431	1.00862	21	1.00673	0	0
+Armenia	Brardzryal	8	27	0.99932	1.00033	21	0.99929	0	0
+Georgia	Nedzikhi	8	28	0.9852	0.98512	28	0.98572	1	1
+Armenia	Pidjut	7	21	0.99459	0.98722	21	0.98641	0	1
+Armenia	Harjis	6	15	0.99692	0.99681	15	0.99629	0	0
+Georgia	Taribana	6	10	0.98335	0.97478	9	0.97432	1	1
+Georgia	Treli	6	15	0.99963	0.99958	15	0.99815	0	0
+Georgia	Varsimaantkari	6	15	0.99881	0.9958	15	0.99526	0	0
+Armenia	Areni-1	5	10	0.98685	0.98829	10	0.98731	1	1
+Armenia	Dzhoghaz	5	10	0.99549	0.99562	10	0.99558	0	0
+Armenia	Karmir Blur	5	8	0.98931	0.98293	3	0.99038	1	0
+Georgia	Arukhlo 2	5	8	0.99513	0.99917	4	0.99468	0	0
+Georgia	Atskuri	5	10	0.89674	0.88784	10	0.88766	1	1
