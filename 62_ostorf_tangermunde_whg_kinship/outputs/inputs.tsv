@@ -1,0 +1,11 @@
+input_id	public_source_accession	size_bytes	sha256	notes
+v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a	Public AADR v66.p1 annotation table
+v66.p1_2M_compatibility.aadr.patch.PUB.snp	AADR v66.p1 doi:10.7910/DVN/FFIDCW	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0	1,243,531 autosomal GRCh37 SNP map
+v66.p1_2M_compatibility.aadr.patch.PUB.ind	AADR v66.p1 doi:10.7910/DVN/FFIDCW	1017856	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b	AADR v66.p1 2M individual index
+ERR10693237_OST003	ENA:PRJEB51862 / AWS SRA Normalized (Posth et al. Nature 2023)	66567168	3b680863c2caf23249fd27188c72936d301f542aa3184165fb3902fae68eb71f	OST003.A0101 nuclear BAM (691k 1240K SNPs, ds.half; + MT capture ERR10693381)
+ERR3813826_TGM009	ENA:PRJEB36208 / AWS SRA Normalized (Rivollat et al. Sci Adv 2020)	56977436	464de80bda66a707bfa06d63fb9433993ad675d3b8025c809e0f8b26852ae1a8	TGM009 nuclear + MT BAM (687k 1240K SNPs, ds.half)
+ERR10693165_OST002	ENA:PRJEB51862 / AWS SRA Normalized (Posth et al. Nature 2023)	168469449	e4c0ec50e3c0132f23b632fc52d2c73ced1566271cc010220bdddda2fad58a23	OST002.C0201 nuclear BAM (ENA sample_alias=GFW009 swap resolved via 99.18% raw TV conc; + MT ERR10693380)
+ERR10693235_OST001	ENA:PRJEB51862 / AWS SRA Normalized (Posth et al. Nature 2023)	12241597	d4397ff14946dd8a183c74f194afa782bc163fd0dbbac9689a0a34fcaa206ffc	OST001.A0101 nuclear BAM (161k 1240K SNPs, ds.half, F; + MT capture ERR10693379)
+ERR3813825_TGM008	ENA:PRJEB36208 / AWS SRA Normalized (Rivollat et al. Sci Adv 2020)	1316370	78c4344f686caaca0e75fc4bd7457a457bb149e55bd3cd0a62330a706fef28cc	TGM008 low-cov nuclear BAM (14k 1240K SNPs, raw-BAM/MT only)
+ERR2181094_I1565	ENA:PRJEB22629 / AWS SRA Normalized (Lipson et al. Nature 2017)	142484163	b4d07e54c3026b49a38fcf4493f11a943af44a77240ae117438a787bd9cfde69	Blatterhohle MN-oWHG negative control (856k SNPs, ds.half; + MT ERR2181231)
+ERR10693149_DRI001	ENA:PRJEB51862 / AWS SRA Normalized (Posth et al. Nature 2023)	141970122	3e75e5cc055ad7c8c455861ab4207eb7ef0b92dc75fd4ff677785c2d3211537f	Drigge Mesolithic Mecklenburg negative control (797k SNPs, ds.half; + MT ERR10693329)

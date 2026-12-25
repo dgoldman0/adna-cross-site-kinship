@@ -1,0 +1,8 @@
+tag	run_accession	source	url	size_bytes	md5	sha256	download_sec	reconstruct_sec	n_contigs
+OST003	ERR10693237	aws_sra_normalized	https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR10693237/ERR10693237	66567168	02b952d05b1c281b16e6ff46ed028947	3b680863c2caf23249fd27188c72936d301f542aa3184165fb3902fae68eb71f	5.3	64.5	25
+TGM009	ERR3813826	aws_sra_normalized	https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR3813826/ERR3813826	56977436	59284cd5b73cb779ed9c9a048cf2c210	464de80bda66a707bfa06d63fb9433993ad675d3b8025c809e0f8b26852ae1a8	4.8	63.2	25
+OST002	ERR10693165	aws_sra_normalized	https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR10693165/ERR10693165	168469449	671e3b88a48d85fafd071549af031e00	e4c0ec50e3c0132f23b632fc52d2c73ced1566271cc010220bdddda2fad58a23	7.6	87.1	25
+OST001	ERR10693235	aws_sra_normalized	https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR10693235/ERR10693235	12241597	55a52b296580154ac49e47e6019ba050	d4397ff14946dd8a183c74f194afa782bc163fd0dbbac9689a0a34fcaa206ffc	4.0	66.4	25
+TGM008	ERR3813825	aws_sra_normalized	https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR3813825/ERR3813825	1316370	b7d148c7559859ff0232214f7da2d6d9	78c4344f686caaca0e75fc4bd7457a457bb149e55bd3cd0a62330a706fef28cc	1.4	67.9	25
+I1565	ERR2181094	aws_sra_normalized	https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR2181094/ERR2181094	142484163	d241b2813d203a3adf0f46ef87069ee9	b4d07e54c3026b49a38fcf4493f11a943af44a77240ae117438a787bd9cfde69	6.7	61.5	25
+DRI001	ERR10693149	aws_sra_normalized	https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR10693149/ERR10693149	141970122	02e227e1d86880f89b156bb0974c0be6	3e75e5cc055ad7c8c455861ab4207eb7ef0b92dc75fd4ff677785c2d3211537f	9.1	72.9	25

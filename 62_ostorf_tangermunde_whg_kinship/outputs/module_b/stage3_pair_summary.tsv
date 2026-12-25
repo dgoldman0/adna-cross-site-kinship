@@ -1,0 +1,16 @@
+pair	category	ancibd_sum4_cm	ancibd_sum8_cm	ancibd_sum12_cm	ancibd_sum16_cm	ancibd_sum20_cm	ancibd_ibd2_ge8_cm	ancibd_n_ge8	ancibd_n_ge12	ancibd_n_chr_ge8	ancibd_max_cm	ancibd_chrX_ge8_cm	uhmm_ge8_cm	uhmm_ge12_cm	uhmm_n_ge8	uhmm_max_cm	uhmm_llr	best_degree_posterior
+OST003 x TGM009	focal	356.74	142.88	80.06	80.06	29.1	0	10	4	9	29.1	0.0	1003.27	726.27	65	41.48	2162.69	6th(0.487)
+OST002 x OST003	focal	699.34	497.25	427.52	359.74	308.75	0	26	19	15	34.63	0.0	1260.66	1048.52	63	62.68	3134.76	4th(0.738)
+OST001 x OST003	focal	530.28	162.33	70.58	45.03	25.58	0	13	4	8	25.58	0.0	2304.56	2198.8	72	132.65	2212.34	6th(0.471)
+I1565 x OST003	negctrl	126.16	18.57	0	0	0	0	2	0	2	10.48	0.0	0.0	0.0	0	0.0	0.0	negctrl
+DRI001 x OST003	negctrl	134.23	18.13	0	0	0	0	2	0	2	9.38	0.0	0.0	0.0	0	0.0	0.0	negctrl
+OST002 x TGM009	focal	273.63	116.24	74.17	19.31	0	0	9	5	8	19.31	0.0	801.21	562.03	56	37.46	1582.26	6th(0.498)
+OST001 x TGM009	focal	447.18	143.43	42.2	17.39	0	0	14	3	11	17.39	0.0	2218.15	2076.68	72	105.23	1802.32	6th(0.472)
+I1565 x TGM009	negctrl	89.68	34.45	13.89	0	0	0	3	1	2	13.89	0.0	0.0	0.0	0	0.0	0.0	negctrl
+DRI001 x TGM009	negctrl	110.23	0	0	0	0	0	0	0	0	7.93	0.0	0.0	0.0	0	0.0	0.0	negctrl
+OST001 x OST002	focal	452.58	155.35	84.19	0	0	0	14	6	14	15.9	0.0	2262.79	2152.91	87	97.62	1928.42	5th(0.465)
+I1565 x OST002	negctrl	49.09	0	0	0	0	0	0	0	0	6.45	0.0	0.0	0.0	0	0.0	0.0	negctrl
+DRI001 x OST002	negctrl	92.6	17.37	0	0	0	0	2	0	2	9.28	0.0	0.0	0.0	0	0.0	0.0	negctrl
+I1565 x OST001	negctrl	253.79	51.29	43.01	16.03	0	0	4	3	3	16.03	0.0	0.0	0.0	0	0.0	0.0	negctrl
+DRI001 x OST001	negctrl	316.21	23.64	0	0	0	0	2	0	2	11.86	0.0	0.0	0.0	0	0.0	0.0	negctrl
+DRI001 x I1565	negctrl	82.85	8.05	0	0	0	0	1	0	1	8.05	0.0	0.0	0.0	0	0.0	0.0	negctrl

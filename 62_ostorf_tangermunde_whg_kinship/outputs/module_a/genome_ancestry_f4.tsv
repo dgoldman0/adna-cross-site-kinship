@@ -1,0 +1,22 @@
+genetic_id	country	group_id	locality	sex	mean_ce	snps_1240k	udg	y	mt	whg_alpha_all	whg_se_all	n_snps_all	whg_alpha_tv	whg_se_tv	n_snps_tv	f4_ehg_vs_whg_z_all	f4_ehg_vs_whg_z_tv	f4_yam_vs_eef_z_all	f4_yam_vs_eef_z_tv
+OST001.AG	Germany	Germany_Ostorf_LN-oOberkassel1	Ostorf (Mecklenburg-Vorpommern)	F	-3447.0	223464	ds.half	n/a (female)	n/a (<2x)	0.6618	0.026	135195	0.7547	0.0517	30116	3.49	-0.0	-3.61	-3.82
+OST002.AG	Germany	Germany_Ostorf_LN	Ostorf (Mecklenburg-Vorpommern)	M	-3295.0	1171334	ss_minus	I-S6635	H	0.7024	0.017	746810	0.6923	0.0236	217571	0.82	0.68	-9.47	-5.68
+OST003.AG	Germany	Germany_Ostorf_LN-oOberkassel1	Ostorf (Mecklenburg-Vorpommern)	M	-3222.0	1012683	ds.half	I-L121	J1c3j	0.8071	0.0162	632429	0.806	0.0261	146576	-0.09	0.24	-9.92	-5.49
+TGM008.AG	Germany	Germany_Tangermunde_LN	Tangermünde (Sachsen-Anhalt, Sachsen-Anhalt, Stendal)	M	-3157.0	19866	ds.half	BT	..	0.2919	0.0741	12193	0.2393	0.1681	2730	1.24	1.43	-2.06	-0.17
+TGM009.AG	Germany	Germany_Tangermunde_LN-oWHG	Tangermünde (Sachsen-Anhalt, Sachsen-Anhalt, Stendal)	M	-3258.0	1026856	ds.half	I-S6595	JT	0.6565	0.0176	646403	0.6772	0.027	151298	4.02	1.84	-8.64	-4.76
+I1565.AG	Germany	Germany_BlatterhohleCave_MN-oWHG	Blätterhöhle Cave (Nordrhein-Westfalen, Arnsberg, Hagen-Kreisfreie Stadt)	M	-3724.0	1326605	ds.half,ds.half,ds.half,ds.half,ds.half,ds.half	I-Y62626	U5b2b2	0.7186	0.0166	850204	0.7182	0.0238	202659	0.53	0.31	-10.56	-6.64
+I1563.AG	Germany	Germany_BlatterhohleCave_MN	Blätterhöhle Cave (Nordrhein-Westfalen, Arnsberg, Hagen-Kreisfreie Stadt)	F	-3498.0	1476250	ds.half,ds.half,ds.half,ds.half,ds.half,ds.half	n/a (female)	H5	0.3885	0.0166	951777	0.4006	0.0219	227941	8.32	4.95	-5.13	-3.76
+I1590.AG	Germany	Germany_BlatterhohleCave_MN	Blätterhöhle Cave (Nordrhein-Westfalen, Arnsberg, Hagen-Kreisfreie Stadt)	M	-3577.0	852912	ds.half,ds.half,ds.half	R-V88	U5b2a2	0.4221	0.0183	539008	0.4444	0.0285	125901	6.89	3.9	-4.61	-2.93
+I1594.AG	Germany	Germany_BlatterhohleCave_MN	Blätterhöhle Cave (Nordrhein-Westfalen, Arnsberg, Hagen-Kreisfreie Stadt)	M	-3190.0	160780	ds.half	R-V88	J1c1b1	0.4758	0.0295	99623	0.4775	0.0617	22695	3.38	0.98	-2.67	-0.35
+DRI001.AG	Germany	Germany_Drigge_Mesolithic	Drigge (Mecklenburg-Vorpommern)	M	-5194.0	1190009	ds.half	I-M423	U5b2b	0.888	0.0153	757694	0.8636	0.0234	179066	-2.96	-1.87	-10.27	-6.33
+GFW004.AG	Germany	Germany_GrossFredenwalde_Mesolithic	Gross Fredenwalde (Brandenburg, Brandenburg, Uckermark)	F	-6426.0	1016494	ds.half	n/a (female)	U5b1b	0.8977	0.0148	641656	0.9378	0.0249	150676	-0.85	-1.89	-9.43	-6.91
+BDB001.AG	Germany	Germany_BadDurrenberg_Mesolithic	Bad-Dürrenberg (Sachsen-Anhalt, Sachsen-Anhalt, Saalekreis)	F	-6650.0	1249556	ds.half	n/a (female)	U4b1b1	0.9701	0.0149	796490	0.9562	0.0223	188817	-1.26	-0.29	-9.93	-5.97
+BRM001.AG	Germany	Germany_WeyheDreye_LN-oOberkassel2	Weyhe-Dreye (Bremen, Weser River)	M	-3839.0	149678	ss.minus	I	U5b3b	0.4044	0.0295	92368	0.4007	0.0462	33100	3.67	2.53	-3.04	-1.95
+Kvarlov5164.AG	Sweden	Sweden_MN	Skåne (Gävleborgs län, Hudiksvall)	F	-3796.0	534667	half	n/a (female)	T2b	0.2124	0.0173	328697	0.2339	0.0328	76174	9.69	4.71	-3.46	-1.44
+NEO25.SG	Denmark	Denmark_MN	Kainsbakke II (Jutland Region)	F	-3135.0	644525	..	n/a (female)	K1a+195	0.3435	0.0193	425423	0.363	0.0279	109877	7.32	4.87	-4.91	-3.62
+NEO36.SG	Sweden	Sweden_N_MN_TRB	Hindby mosse (Skåne län, Malmö)	F	-3211.0	1717962	..	n/a (female)	K2b1a	0.2492	0.0158	1138691	0.2807	0.0207	285664	10.77	7.23	-5.26	-3.85
+NEO898.SG	Denmark	Denmark_MN-oWHG	Svinninge Vejle (Zealand Region)	M	-3217.0	1664527	..	I-Y14619	K1a3a	0.5445	0.0151	1097318	0.5667	0.0204	274501	-10.03	-8.88	-14.13	-11.86
+NEO925.SG	Denmark	Denmark_EN_N_TRB	Myrebjerg mose (Langeland Region)	F	-3225.0	530822	..	n/a (female)	W1	0.2748	0.0205	352824	0.2835	0.0321	90289	8.43	5.51	-3.02	-2.99
+NEO943.SG	Denmark	Denmark_N_TRB	Stenderup Hage (Funen Region)	M	-2624.0	1529620	..	I-CTS616	H+152	0.2836	0.016	1016813	0.3109	0.0221	263670	11.13	7.77	-3.21	-2.95
+ans014.SG	Sweden	Sweden_Megalithic	Ansarve (Gotland County, Tofta area)	M	-3161.0	1529812	ds.minus	I-Y169013	J1c5	0.2538	0.016	994643	0.2763	0.0229	242197	10.69	6.29	-4.23	-3.38
+ans017.SG	Sweden	Sweden_Megalithic	Ansarve (Gotland County, Tofta area)	M	-3103.0	1735180	ds.minus	I-Y169013	HV0a	0.259	0.0168	1133491	0.2576	0.0217	273626	8.84	6.07	-4.87	-3.78
