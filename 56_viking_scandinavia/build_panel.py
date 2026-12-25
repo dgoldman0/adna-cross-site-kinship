@@ -171,7 +171,17 @@ def main() -> None:
     write_tsv(args.out / "inputs.tsv", in_rows, ["input_id", "public_source_accession", "size_bytes", "sha256"])
 
     # 2. People (579 >=20k: 575 focal + 4 duplicate_within_pkg), excluded.tsv, identity.tsv, duplicate_clusters.tsv
+    # Align `y` strictly with AADR v66.p1 col 34 automatic Y calls (preserving archive lineage fidelity)
+    aadr_y_auto: dict[str, str] = {}
+    with args.aadr_anno.open("r", encoding="utf-8", errors="replace", newline="") as f:
+        rd = csv.DictReader(f, delimiter="\t")
+        fn = rd.fieldnames or []
+        for row in rd:
+            aadr_y_auto[row[fn[0]].strip()] = row[fn[34]].strip()
     people_all = read_tsv(reg / "people_all579.tsv")
+    for p in people_all:
+        if p["genetic_id"] in aadr_y_auto:
+            p["y"] = aadr_y_auto[p["genetic_id"]]
     people_all.sort(key=lambda r: (r["group"] != "focal", r["country"], r["site"], r["genetic_id"]))
     write_tsv(args.out / "people.tsv", people_all)
 
@@ -420,7 +430,7 @@ def main() -> None:
             master_id=p["master_id"],
             date=p["date"],
             mean_ce=str(p["mean_ce"]),
-            site=p["site"],
+            site=p["locality"],
             assay=p["assay"],
             archive_assessment=p["assessment"],
             review=", ".join(rev_parts) if rev_parts else "none",

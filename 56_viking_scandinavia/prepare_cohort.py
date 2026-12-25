@@ -230,7 +230,7 @@ def main() -> None:
         early, late, direct, date_note = parse_date_bounds(a["full_date"], mean_ce, sd_bp)
         if early > late:
             raise RuntimeError(f"Inverted calendar bounds for {gid}: {early} > {late} ({a['full_date']})")
-        y_call = a["y_man"] if a["y_man"] not in ("", "..", "n/a") else a["y_auto"]
+        y_call = a["y_auto"]
         tv_guard = is_udg_minus(a["udg"])
         qc_flags = []
         if "minus" in a["udg"].lower():
