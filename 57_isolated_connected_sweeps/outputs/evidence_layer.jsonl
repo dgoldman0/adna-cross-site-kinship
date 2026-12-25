@@ -1,0 +1,233 @@
+{"build":"GRCh37","kind":"evidence_layer","map_id":"grch37_1240k_std","min_cm":"4","name":"Study 57 topology-partitioned cross-site bridges and cross-panel seams","schema":1}
+{"assay":"1240k","id":"BIY007.AG","kind":"person_check","master_id":"BIY007"}
+{"assay":"1240k","id":"BRE001.AG","kind":"person_check","master_id":"BRE001"}
+{"assay":"1240k","id":"BRE020.AG","kind":"person_check","master_id":"BRE020"}
+{"assay":"Shotgun","id":"CGG_2_011889.SG","kind":"person_check","master_id":"CGG_2_011889"}
+{"assay":"Shotgun","id":"CGG_2_018917.SG","kind":"person_check","master_id":"CGG_2_018917"}
+{"assay":"Shotgun","id":"CGG_2_018920.SG","kind":"person_check","master_id":"CGG_2_018920"}
+{"assay":"Shotgun","id":"CGG_2_018924.SG","kind":"person_check","master_id":"CGG_2_018924"}
+{"assay":"Shotgun","id":"CGG_2_023659.SG","kind":"person_check","master_id":"CGG_2_023659"}
+{"assay":"Shotgun","id":"CGG_2_023660.SG","kind":"person_check","master_id":"CGG_2_023660"}
+{"assay":"Shotgun","id":"CGG_2_023678.SG","kind":"person_check","master_id":"CGG_2_023678"}
+{"assay":"Shotgun","id":"CGG_2_023682.SG","kind":"person_check","master_id":"CGG_2_023682"}
+{"assay":"Shotgun","id":"CGG_2_023687.SG","kind":"person_check","master_id":"CGG_2_023687"}
+{"assay":"Shotgun","id":"CGG_2_023690.SG","kind":"person_check","master_id":"CGG_2_023690"}
+{"assay":"Shotgun","id":"CGG_2_023698.SG","kind":"person_check","master_id":"CGG_2_023698"}
+{"assay":"Shotgun","id":"CGG_2_023702.SG","kind":"person_check","master_id":"CGG_2_023702"}
+{"assay":"Shotgun","id":"CGG_2_023724.SG","kind":"person_check","master_id":"CGG_2_023724"}
+{"assay":"Shotgun","id":"CGG_2_107494.SG","kind":"person_check","master_id":"CGG_2_107494"}
+{"assay":"1240k","id":"CSK025.AG","kind":"person_check","master_id":"CSK025"}
+{"assay":"1240k","id":"CSK032.AG","kind":"person_check","master_id":"CSK032"}
+{"assay":"1240k","id":"CSP002.AG","kind":"person_check","master_id":"CSP002"}
+{"assay":"Twist1.4M","id":"I30387.TW","kind":"person_check","master_id":"I30387"}
+{"assay":"1240k","id":"KUP022.AG","kind":"person_check","master_id":"KUP022"}
+{"assay":"1240k","id":"KUP026.AG","kind":"person_check","master_id":"KUP026"}
+{"assay":"1240k","id":"LEO087.AG","kind":"person_check","master_id":"LEO087"}
+{"assay":"1240k","id":"LEO097.AG","kind":"person_check","master_id":"LEO097"}
+{"assay":"1240k","id":"MGS047.AG","kind":"person_check","master_id":"MGS047"}
+{"assay":"1240k","id":"MGS054.AG","kind":"person_check","master_id":"MGS054"}
+{"assay":"1240k","id":"MGS115.AG","kind":"person_check","master_id":"MGS115"}
+{"assay":"1240k","id":"MGS167.AG","kind":"person_check","master_id":"MGS167"}
+{"assay":"1240k","id":"MGS178.AG","kind":"person_check","master_id":"MGS178"}
+{"assay":"1240k","id":"MGS292.AG","kind":"person_check","master_id":"MGS292"}
+{"assay":"1240k","id":"MGS316.AG","kind":"person_check","master_id":"MGS316"}
+{"assay":"1240k","id":"MGS432.AG","kind":"person_check","master_id":"MGS432"}
+{"assay":"1240k","id":"NUR002.AG","kind":"person_check","master_id":"NUR002"}
+{"assay":"Shotgun","id":"QED-2.SG","kind":"person_check","master_id":"QED-2"}
+{"assay":"Shotgun","id":"QED-4.SG","kind":"person_check","master_id":"QED-4"}
+{"assay":"Shotgun","id":"ST0019.SG","kind":"person_check","master_id":"ST0019"}
+{"assay":"Shotgun","id":"ST2542.SG","kind":"person_check","master_id":"ST2542"}
+{"assay":"Shotgun","id":"WBK105.SG","kind":"person_check","master_id":"WBK105"}
+{"assay":"Shotgun","id":"WBK15.SG","kind":"person_check","master_id":"WBK15"}
+{"assay":"Shotgun","id":"WBK34.SG","kind":"person_check","master_id":"WBK34"}
+{"assay":"Shotgun","id":"WBK40.SG","kind":"person_check","master_id":"WBK40"}
+{"a":"CGG_2_018917.SG","b":"MGS054.AG","kind":"link","ref":"study57/cifer_modling/CGG_2_018917.SG_MGS054.AG_c2_t1","span":[2,53531829,132458828,"77.46","145.16"]}
+{"a":"CGG_2_018917.SG","b":"MGS054.AG","kind":"link","ref":"study57/cifer_modling/CGG_2_018917.SG_MGS054.AG_c16_t2","span":[16,29691152,90100505,"58.33","134.94"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018920.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018920.SG_c2_t1","span":[2,95444917,242937388,"113.81","263.4"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018920.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018920.SG_c3_t2","span":[3,63679780,147299274,"84.85","158.38"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018920.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018920.SG_c4_t3","span":[4,96266023,190394124,"106.45","211.74"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018920.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018920.SG_c5_t4","span":[5,93580,180676180,"0.03","203.97"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018920.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018920.SG_c7_t5","span":[7,112797,151415035,"0.12","166.89"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018920.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018920.SG_c9_t6","span":[9,96683223,141005792,"102.37","168.23"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018920.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018920.SG_c10_t7","span":[10,64802127,102085102,"84.07","125.24"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018920.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018920.SG_c11_t8","span":[11,198469,34314406,"0","51.73"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018920.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018920.SG_c13_t9","span":[13,43929302,114990250,"44.63","127.21"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018920.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018920.SG_c14_t10","span":[14,20402096,51341882,"0.35","43.71"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018920.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018920.SG_c15_t11","span":[15,22834166,102352429,"6.23","131.41"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018920.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018920.SG_c19_t12","span":[19,19077385,59082639,"45.65","107.87"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018920.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018920.SG_c20_t13","span":[20,124302,42529882,"0.08","63.36"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018920.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018920.SG_c22_t14","span":[22,17099107,39306630,"0.91","46.31"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018924.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018924.SG_c1_t1","span":[1,90537444,229049996,"117.76","237.85"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018924.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018924.SG_c2_t2","span":[2,11108598,75652137,"24.79","99.01"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018924.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018924.SG_c3_t3","span":[3,147085,63491141,"0.04","84.11"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018924.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018924.SG_c3_t4","span":[3,117243796,197775792,"129.45","224.53"]}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018924.SG","kind":"link","ref":"study57/cifer_pac/CGG_2_018917.SG_CGG_2_018924.SG_c18_t5","span":[18,14603859,77891939,"40.77","119.54"]}
+{"a":"CSP002.AG","b":"NUR002.AG","kind":"link","ref":"study57/kaspan_akb001/CSP002.AG_NUR002.AG_c10_t1","span":[10,277232,26099822,"0.04","49.36"]}
+{"a":"BIY007.AG","b":"I30387.TW","kind":"link","ref":"study57/omsk_sargat/BIY007.AG_I30387.TW_c4_t1","span":[4,292486,184549247,"0.18","196.81"]}
+{"a":"BRE001.AG","b":"BRE020.AG","kind":"link","ref":"study57/seam_berel/BRE001.AG_BRE020.AG_c9_t1","span":[9,14067051,38698570,"30.29","64.66"]}
+{"a":"CGG_2_023659.SG","b":"CGG_2_023660.SG","kind":"link","ref":"study57/jura_merge/CGG_2_023659.SG_CGG_2_023660.SG_c1_t1","span":[1,30046670,74279635,"51.65","100.98"]}
+{"a":"CGG_2_023659.SG","b":"CGG_2_023660.SG","kind":"link","ref":"study57/jura_merge/CGG_2_023659.SG_CGG_2_023660.SG_c8_t2","span":[8,116101988,138217623,"124.13","155.9"]}
+{"a":"CGG_2_023659.SG","b":"CGG_2_023698.SG","kind":"link","ref":"study57/jura_merge/CGG_2_023659.SG_CGG_2_023698.SG_c1_t1","span":[1,95330372,186967702,"122.21","194.91"]}
+{"a":"CGG_2_023659.SG","b":"CGG_2_023682.SG","kind":"link","ref":"study57/jura_merge/CGG_2_023659.SG_CGG_2_023682.SG_c1_t1","span":[1,23930398,41409918,"45.81","67.75"]}
+{"a":"CGG_2_023659.SG","b":"CGG_2_023724.SG","kind":"link","ref":"study57/jura_merge/CGG_2_023659.SG_CGG_2_023724.SG_c2_t1","span":[2,90012489,149558628,"113.19","160.51"]}
+{"a":"CGG_2_023682.SG","b":"CGG_2_023702.SG","kind":"link","ref":"study57/jura_merge/CGG_2_023682.SG_CGG_2_023702.SG_c9_t1","span":[9,4507275,96672223,"12.57","102.04"]}
+{"a":"CGG_2_023687.SG","b":"CGG_2_023690.SG","kind":"link","ref":"study57/jura_merge/CGG_2_023687.SG_CGG_2_023690.SG_c2_t1","span":[2,90012489,151210898,"113.25","161.93"]}
+{"a":"CGG_2_023678.SG","b":"CGG_2_023687.SG","kind":"link","ref":"study57/jura_merge/CGG_2_023678.SG_CGG_2_023687.SG_c5_t1","span":[5,83978954,132573216,"97.16","134.93"]}
+{"a":"CGG_2_023678.SG","b":"CGG_2_023687.SG","kind":"link","ref":"study57/jura_merge/CGG_2_023678.SG_CGG_2_023687.SG_c6_t2","span":[6,203888,98896667,"0.22","104.08"]}
+{"a":"CGG_2_023690.SG","b":"CGG_2_023698.SG","kind":"link","ref":"study57/jura_merge/CGG_2_023690.SG_CGG_2_023698.SG_c6_t1","span":[6,112694891,170878886,"118.64","193.01"]}
+{"a":"CGG_2_023690.SG","b":"CGG_2_023698.SG","kind":"link","ref":"study57/jura_merge/CGG_2_023690.SG_CGG_2_023698.SG_c17_t2","span":[17,34906158,76256532,"58.65","116.41"]}
+{"a":"CGG_2_023678.SG","b":"CGG_2_023690.SG","kind":"link","ref":"study57/jura_merge/CGG_2_023678.SG_CGG_2_023690.SG_c16_t1","span":[16,287078,16248476,"0.16","34.38"]}
+{"a":"CGG_2_011889.SG","b":"CGG_2_107494.SG","kind":"link","ref":"study57/zealand_ia/CGG_2_011889.SG_CGG_2_107494.SG_c3_t1","span":[3,2966456,135373591,"6.7","147.78"]}
+{"a":"ST0019.SG","b":"ST2542.SG","kind":"link","ref":"study57/sint_truiden/ST0019.SG_ST2542.SG_c2_t1","span":[2,20873449,75652137,"39.45","99.01"]}
+{"a":"WBK105.SG","b":"WBK15.SG","kind":"link","ref":"study57/seam_wbk/WBK105.SG_WBK15.SG_c12_t1","span":[12,12736119,47708487,"27.86","60.92"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c1_t1","span":[1,13863288,147380886,"26.32","150.8"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c1_t2","span":[1,208699043,249164875,"217.4","278.04"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c2_t3","span":[2,70074,53822354,"0.03","77.91"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c3_t4","span":[3,107626,29397644,"0.02","51.26"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c3_t5","span":[3,72714044,197775792,"99.36","224.53"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c4_t6","span":[4,292486,190419235,"0.18","211.75"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c5_t7","span":[5,173192,34609339,"0.13","53.48"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c5_t8","span":[5,133251522,172664173,"136.53","185.69"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c6_t9","span":[6,208822,24985476,"0.25","47.44"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c6_t10","span":[6,69405913,170787561,"82.99","192.99"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c7_t11","span":[7,112797,159026731,"0.12","186.92"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c8_t12","span":[8,220386,146233885,"0.03","170.21"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c9_t13","span":[9,219513,79460804,"0.16","79.61"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c11_t14","span":[11,248046,120355230,"0.03","129.49"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c12_t15","span":[12,207231,102932163,"0.16","118.24"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c13_t16","span":[13,19311241,104018848,"0.33","101.39"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c14_t17","span":[14,20402096,107180574,"0.35","117.05"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c16_t18","span":[16,9060933,90100505,"21.81","134.94"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c17_t19","span":[17,569616,80964148,"1.63","129.34"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c18_t20","span":[18,10196114,77891939,"31.21","119.54"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c19_t21","span":[19,327323,58992001,"0.16","107.85"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c20_t22","span":[20,161477,62904567,"0.11","108.07"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c21_t23","span":[21,14901920,47986875,"0.81","62.25"]}
+{"a":"MGS178.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/MGS178.AG_MGS292.AG_c22_t24","span":[22,17099107,51094957,"0.91","73.45"]}
+{"a":"MGS292.AG","b":"MGS432.AG","kind":"link","ref":"study57/seam_avar_p2/MGS292.AG_MGS432.AG_c1_t1","span":[1,2769512,249077305,"2.89","277.98"]}
+{"a":"MGS292.AG","b":"MGS432.AG","kind":"link","ref":"study57/seam_avar_p2/MGS292.AG_MGS432.AG_c2_t2","span":[2,28903728,242937388,"46.65","263.4"]}
+{"a":"MGS292.AG","b":"MGS432.AG","kind":"link","ref":"study57/seam_avar_p2/MGS292.AG_MGS432.AG_c3_t3","span":[3,19375777,197194482,"37.96","223.83"]}
+{"a":"MGS292.AG","b":"MGS432.AG","kind":"link","ref":"study57/seam_avar_p2/MGS292.AG_MGS432.AG_c4_t4","span":[4,214909,189992609,"0.17","211.08"]}
+{"a":"MGS292.AG","b":"MGS432.AG","kind":"link","ref":"study57/seam_avar_p2/MGS292.AG_MGS432.AG_c5_t5","span":[5,374777,155368108,"0.19","160.98"]}
+{"a":"MGS292.AG","b":"MGS432.AG","kind":"link","ref":"study57/seam_avar_p2/MGS292.AG_MGS432.AG_c7_t6","span":[7,1513227,158773703,"1.67","186.51"]}
+{"a":"MGS292.AG","b":"MGS432.AG","kind":"link","ref":"study57/seam_avar_p2/MGS292.AG_MGS432.AG_c8_t7","span":[8,13107260,146173605,"29.89","170.19"]}
+{"a":"MGS292.AG","b":"MGS432.AG","kind":"link","ref":"study57/seam_avar_p2/MGS292.AG_MGS432.AG_c9_t8","span":[9,333819,140819659,"0.31","168.16"]}
+{"a":"MGS292.AG","b":"MGS432.AG","kind":"link","ref":"study57/seam_avar_p2/MGS292.AG_MGS432.AG_c10_t9","span":[10,531939,135324505,"0.12","179.05"]}
+{"a":"MGS292.AG","b":"MGS432.AG","kind":"link","ref":"study57/seam_avar_p2/MGS292.AG_MGS432.AG_c11_t10","span":[11,1369465,120094578,"2.66","129.21"]}
+{"a":"CSK032.AG","b":"MGS292.AG","kind":"link","ref":"study57/seam_avar_p2/CSK032.AG_MGS292.AG_c7_t1","span":[7,8532828,36546069,"15.17","57.11"]}
+{"a":"CSK025.AG","b":"CSK032.AG","kind":"link","ref":"study57/seam_avar_p2/CSK025.AG_CSK032.AG_c2_t1","span":[2,70074,144135342,"0.03","157.03"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c1_t1","span":[1,846854,249084043,"0.33","278"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c2_t2","span":[2,70074,242937388,"0.03","263.4"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c3_t3","span":[3,147085,197775792,"0.04","224.53"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c4_t4","span":[4,292486,190394124,"0.18","211.74"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c5_t5","span":[5,93580,180661980,"0.03","203.96"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c6_t6","span":[6,203888,170806171,"0.22","193"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c7_t7","span":[7,112797,144226613,"0.12","155.62"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c8_t8","span":[8,13019333,146233885,"29.8","170.21"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c9_t9","span":[9,253594,141005792,"0.18","168.23"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c10_t10","span":[10,277232,135428265,"0.04","179.1"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c11_t11","span":[11,264363,134876158,"0.07","159.52"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c12_t12","span":[12,224328,133704501,"0.21","172.99"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c13_t13","span":[13,19527180,111429702,"0.64","120.19"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c14_t14","span":[14,20480547,107180574,"0.7","117.05"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c15_t15","span":[15,22914428,102352429,"6.42","131.41"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c16_t16","span":[16,113965,90081660,"0.02","134.92"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c17_t17","span":[17,82935,81018159,"0.24","129.41"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c18_t18","span":[18,277265,77891939,"0.57","119.54"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c19_t19","span":[19,6391203,59003632,"19.62","107.86"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c20_t20","span":[20,192069,62826143,"0.14","107.99"]}
+{"a":"KUP022.AG","b":"KUP026.AG","kind":"link","ref":"study57/seam_avar_p3/KUP022.AG_KUP026.AG_c22_t21","span":[22,17099107,51135595,"0.91","73.47"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c1_t1","span":[1,1099307,249164875,"0.51","278.04"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c2_t2","span":[2,70074,242937388,"0.03","263.4"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c3_t3","span":[3,10674981,63386884,"26.2","83.68"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c4_t4","span":[4,114352881,190394124,"122.43","211.74"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c5_t5","span":[5,93580,114717051,"0.03","118.07"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c5_t6","span":[5,146628427,171250237,"149.8","183.01"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c6_t7","span":[6,15066714,136973316,"32.68","140.44"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c7_t8","span":[7,47432669,112655850,"70.91","125.77"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c8_t9","span":[8,227598,146233885,"0.04","170.21"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c9_t10","span":[9,253594,8241971,"0.18","19.55"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c9_t11","span":[9,85824188,130581049,"88.12","142.68"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c10_t12","span":[10,7622442,130605609,"17.79","167.93"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c11_t13","span":[11,12145773,42850378,"23.95","61.32"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c11_t14","span":[11,97087905,134876158,"103.77","159.52"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c12_t15","span":[12,257695,127050497,"0.35","152.33"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c13_t16","span":[13,19488893,112315592,"0.63","121.85"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c14_t17","span":[14,20402096,75625682,"0.55","68.46"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c15_t18","span":[15,65725647,97213506,"69.15","117.05"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c16_t19","span":[16,5786389,66300191,"11.6","87.6"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c17_t20","span":[17,71853,80964148,"0.2","129.34"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c18_t21","span":[18,277265,77891939,"0.57","119.54"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c20_t22","span":[20,192069,62861021,"0.14","108.03"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c21_t23","span":[21,14901920,47892823,"0.81","62.22"]}
+{"a":"LEO087.AG","b":"LEO097.AG","kind":"link","ref":"study57/seam_avar_p3/LEO087.AG_LEO097.AG_c22_t24","span":[22,27841518,51094957,"30.08","73.45"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c1_t1","span":[1,159812017,249077305,"164.22","277.98"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c2_t2","span":[2,70074,212378242,"0.03","214.18"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c2_t3","span":[2,224344833,242937388,"231.19","263.4"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c3_t4","span":[3,66326308,112090292,"89.1","122.4"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c5_t5","span":[5,173192,173735530,"0.13","188.9"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c6_t6","span":[6,208822,170806171,"0.25","193"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c7_t7","span":[7,10204777,36546069,"18.93","57.11"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c7_t8","span":[7,97661143,149583265,"111.25","163.23"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c8_t9","span":[8,300029,146173605,"0.28","170.19"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c9_t10","span":[9,253594,124384647,"0.18","136.06"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c10_t11","span":[10,277232,125801809,"0.04","156.22"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c11_t12","span":[11,248046,134876158,"0.03","159.52"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c12_t13","span":[12,257695,133704501,"0.35","172.99"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c13_t14","span":[13,31193372,114990250,"26.16","127.21"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c15_t15","span":[15,22876910,102352429,"6.24","131.41"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c16_t16","span":[16,235490,90100505,"0.15","134.94"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c17_t17","span":[17,13710955,75402356,"36.2","113.76"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c19_t18","span":[19,364695,51451012,"0.2","84.5"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c21_t19","span":[21,15518103,47986875,"1.75","62.25"]}
+{"a":"MGS047.AG","b":"MGS316.AG","kind":"link","ref":"study57/seam_avar_p3/MGS047.AG_MGS316.AG_c22_t20","span":[22,17099107,51094957,"0.91","73.45"]}
+{"a":"MGS115.AG","b":"MGS167.AG","kind":"link","ref":"study57/seam_avar_p3/MGS115.AG_MGS167.AG_c3_t1","span":[3,147085,138602968,"0.04","149.35"]}
+{"a":"MGS115.AG","b":"MGS167.AG","kind":"link","ref":"study57/seam_avar_p3/MGS115.AG_MGS167.AG_c4_t2","span":[4,69599531,190158704,"82.34","211.6"]}
+{"a":"MGS115.AG","b":"MGS167.AG","kind":"link","ref":"study57/seam_avar_p3/MGS115.AG_MGS167.AG_c5_t3","span":[5,306032,165070301,"0.17","171.01"]}
+{"a":"MGS115.AG","b":"MGS167.AG","kind":"link","ref":"study57/seam_avar_p3/MGS115.AG_MGS167.AG_c6_t4","span":[6,43999697,170806171,"67.82","193"]}
+{"a":"MGS115.AG","b":"MGS167.AG","kind":"link","ref":"study57/seam_avar_p3/MGS115.AG_MGS167.AG_c7_t5","span":[7,2039553,105231732,"2.37","117.02"]}
+{"a":"MGS115.AG","b":"MGS167.AG","kind":"link","ref":"study57/seam_avar_p3/MGS115.AG_MGS167.AG_c9_t6","span":[9,253594,116931452,"0.18","126.25"]}
+{"a":"MGS115.AG","b":"MGS167.AG","kind":"link","ref":"study57/seam_avar_p3/MGS115.AG_MGS167.AG_c11_t7","span":[11,264363,62847562,"0.07","71.61"]}
+{"a":"MGS115.AG","b":"MGS167.AG","kind":"link","ref":"study57/seam_avar_p3/MGS115.AG_MGS167.AG_c18_t8","span":[18,277265,77826321,"0.57","119.52"]}
+{"a":"WBK34.SG","b":"WBK40.SG","kind":"link","ref":"study57/seam_wbk_p3/WBK34.SG_WBK40.SG_c1_t1","span":[1,842013,107856203,"0.31","132.42"]}
+{"a":"WBK34.SG","b":"WBK40.SG","kind":"link","ref":"study57/seam_wbk_p3/WBK34.SG_WBK40.SG_c4_t2","span":[4,214909,190342315,"0.17","211.72"]}
+{"a":"WBK34.SG","b":"WBK40.SG","kind":"link","ref":"study57/seam_wbk_p3/WBK34.SG_WBK40.SG_c6_t3","span":[6,35021517,170787561,"54.04","192.99"]}
+{"a":"WBK34.SG","b":"WBK40.SG","kind":"link","ref":"study57/seam_wbk_p3/WBK34.SG_WBK40.SG_c7_t4","span":[7,112797,51631306,"0.12","75.19"]}
+{"a":"WBK34.SG","b":"WBK40.SG","kind":"link","ref":"study57/seam_wbk_p3/WBK34.SG_WBK40.SG_c8_t5","span":[8,227598,140077570,"0.04","160.02"]}
+{"a":"WBK34.SG","b":"WBK40.SG","kind":"link","ref":"study57/seam_wbk_p3/WBK34.SG_WBK40.SG_c9_t6","span":[9,17720704,140467344,"37.24","167.82"]}
+{"a":"WBK34.SG","b":"WBK40.SG","kind":"link","ref":"study57/seam_wbk_p3/WBK34.SG_WBK40.SG_c10_t7","span":[10,277232,90876922,"0.04","113.92"]}
+{"a":"WBK34.SG","b":"WBK40.SG","kind":"link","ref":"study57/seam_wbk_p3/WBK34.SG_WBK40.SG_c11_t8","span":[11,264363,78919959,"0.07","86.57"]}
+{"a":"WBK34.SG","b":"WBK40.SG","kind":"link","ref":"study57/seam_wbk_p3/WBK34.SG_WBK40.SG_c12_t9","span":[12,4135584,133495602,"10.62","172.93"]}
+{"a":"WBK34.SG","b":"WBK40.SG","kind":"link","ref":"study57/seam_wbk_p3/WBK34.SG_WBK40.SG_c14_t10","span":[14,50530224,107180574,"43.23","117.05"]}
+{"a":"WBK34.SG","b":"WBK40.SG","kind":"link","ref":"study57/seam_wbk_p3/WBK34.SG_WBK40.SG_c15_t11","span":[15,22922449,102143022,"6.49","131.27"]}
+{"a":"WBK34.SG","b":"WBK40.SG","kind":"link","ref":"study57/seam_wbk_p3/WBK34.SG_WBK40.SG_c16_t12","span":[16,287078,89998930,"0.16","134.83"]}
+{"a":"WBK34.SG","b":"WBK40.SG","kind":"link","ref":"study57/seam_wbk_p3/WBK34.SG_WBK40.SG_c17_t13","span":[17,51038,63487456,"0.14","89.75"]}
+{"a":"WBK34.SG","b":"WBK40.SG","kind":"link","ref":"study57/seam_wbk_p3/WBK34.SG_WBK40.SG_c20_t14","span":[20,124302,62884659,"0.08","108.06"]}
+{"a":"BIY007.AG","b":"I30387.TW","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":273276,"parent":"unknown","source":"Study 57 cross-pub Omsk Sargat bridge (Bitiya k.4 x Bogdanovo-2 k.2 45.2 km, 196.6 cM 4-way chr4 on Steppe peers, 6/6 sub, triply corroborated on chr4 by I30386 and BGD001)"}
+{"a":"BRE001.AG","b":"BRE020.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":357444,"parent":"unknown","source":"Study 57 cross-panel Berel Pazyryk seam (iron_age_kazakhstan x steppe_altai, 34.4 cM 4-way chr9 on Steppe peers, 6/6 sub, 22/22 TV LOCO, trio centers BRE001 with I0562)"}
+{"a":"CGG_2_011889.SG","b":"CGG_2_107494.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":451915,"parent":"unknown","source":"Study 42/57 Roman IA Zealand cross-site link (Rosenaeen x Mosede Fort 12.2 km, 141.1 cM 4-way chr3 on NW EU peers, 22/22 TV LOCO)"}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018920.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":994454,"parent":"unknown","source":"Study 57 Cifer-Pac 2nd-degree rescue (1279.9 cM 4-way on Central EU peers, 14/14 zero-null, 6/6 sub, 22/22 TV LOCO; Study 37 contextual date-gap rescue)"}
+{"a":"CGG_2_018917.SG","b":"CGG_2_018924.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":624373,"parent":"unknown","source":"Study 57 Cifer-Pac 3rd-degree rescue (452.2 cM 4-way on Central EU peers, 5/5 zero-null, 6/6 sub, 22/22 TV LOCO; Study 37 contextual date-gap rescue)"}
+{"a":"CGG_2_018917.SG","b":"MGS054.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":687717,"parent":"unknown","source":"Study 57 cross-border Slovakia-Austria link (Cifer-Pac x Modling 94.7 km, 144.3 cM 4-way on Central EU peers, 6/6 sub, 22/22 TV LOCO, trios center CGG_2_018917)"}
+{"a":"CGG_2_023659.SG","b":"CGG_2_023660.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":877610,"parent":"unknown","source":"Study 57 Hallstatt Jura merge (Parancot Tumulus 5 [Camp du Chateau GPS] x Les Moidons, 81.1 cM 4-way on NW EU peers, 22/22 TV LOCO)"}
+{"a":"CGG_2_023659.SG","b":"CGG_2_023682.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1063023,"parent":"unknown","source":"Study 57 Hallstatt Jura bridge (Parancot Tumulus 5 x Parancot Tumulus 9, 21.9 cM local chr1 + 50.6 cM global chr2, 22/22 TV LOCO, trio centers CGG_2_023659)"}
+{"a":"CGG_2_023659.SG","b":"CGG_2_023698.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1225791,"parent":"unknown","source":"Study 57 Hallstatt Jura merge (Parancot Tumulus 5 x Parancot_85, 72.7 cM 4-way chr1 on NW EU peers, 6/6 sub, 22/22 TV LOCO, trio centers CGG_2_023659)"}
+{"a":"CGG_2_023659.SG","b":"CGG_2_023724.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1224819,"parent":"unknown","source":"Study 57 Hallstatt Jura merge (Parancot Tumulus 5 x Les Moidons Tumulus 10, 47.3 cM 4-way chr2 on NW EU peers, 6/6 sub, 21/22 TV LOCO, trio centers CGG_2_023682)"}
+{"a":"CGG_2_023678.SG","b":"CGG_2_023687.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1227618,"parent":"unknown","source":"Study 57 Hallstatt Jura merge (Parancot Tumulus 7 x Les Moidons, 141.6 cM 4-way chr6+chr5 on NW EU peers, 6/6 sub, 22/22 TV LOCO)"}
+{"a":"CGG_2_023678.SG","b":"CGG_2_023690.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":566101,"parent":"unknown","source":"Study 57 Hallstatt Jura merge (Parancot Tumulus 7 x Les Moidons, 34.2 cM 4-way chr16 on NW EU peers, 22/22 TV LOCO)"}
+{"a":"CGG_2_023682.SG","b":"CGG_2_023702.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1065993,"parent":"unknown","source":"Study 57 Hallstatt Jura cross-component bridge (Parancot Tumulus 9 x Tumulus 1, 89.5 cM 4-way chr9 on NW EU peers, 6/6 sub, 22/22 TV LOCO)"}
+{"a":"CGG_2_023687.SG","b":"CGG_2_023690.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":566605,"parent":"unknown","source":"Study 57 Hallstatt Jura Les Moidons pair (48.7 cM 4-way chr2 on NW EU peers, 6/6 sub, 22/22 TV LOCO; distinct chr2 copy from 023659/023682/023724)"}
+{"a":"CGG_2_023690.SG","b":"CGG_2_023698.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":566671,"parent":"unknown","source":"Study 57 Hallstatt Jura merge (Les Moidons x Parancot_85, 132.1 cM 4-way chr6+chr17 on NW EU peers, 6/6 sub)"}
+{"a":"CSK025.AG","b":"CSK032.AG","copy":"unknown","detection":null,"evidence":"recorded","kind":"arm","markers":576246,"parent":"unknown","source":"Study 57 cross-panel Avar seam (jewish x carpathian_migration, Csokorgasse AADR 3.0d, 157.0 cM 4-way, 22/22 TV LOCO)"}
+{"a":"CSK032.AG","b":"MGS292.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":692091,"parent":"unknown","source":"Study 57 cross-panel Vienna Basin Avar seam (Csokorgasse x Modling 16.4 km, 41.9 cM 4-way, 6/6 sub, 22/22 TV LOCO)"}
+{"a":"CSP002.AG","b":"NUR002.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":522946,"parent":"unknown","source":"Study 57 Kazakhstan cross-site bridge (Kaspan-6 x Nurken-2 566.1 km, 49.3 cM 4-way chr10 on Steppe peers, 6/6 sub, 22/22 TV LOCO, overlapping direct C14)"}
+{"a":"KUP022.AG","b":"KUP026.AG","copy":"unknown","detection":null,"evidence":"recorded","kind":"arm","markers":641083,"parent":"unknown","source":"Study 57 cross-panel Avar seam (carpathian_migration x jewish, Kunpeszer AADR 1.0d father-son, 3361.6 cM 4-way across 21 tracts, 6/6 sub, 22/22 TV LOCO)"}
+{"a":"LEO087.AG","b":"LEO097.AG","copy":"unknown","detection":null,"evidence":"recorded","kind":"arm","markers":643300,"parent":"unknown","source":"Study 57 cross-panel Avar seam (jewish x carpathian_migration, Leobersdorf AADR 1.0d brothers, 2414.7 cM 4-way across 24 tracts, 6/6 sub, 22/22 TV LOCO)"}
+{"a":"MGS047.AG","b":"MGS316.AG","copy":"unknown","detection":null,"evidence":"recorded","kind":"arm","markers":457973,"parent":"unknown","source":"Study 57 cross-panel Avar seam (carpathian_migration x jewish, Modling AADR 1.0d siblings, 2315.1 cM 4-way across 20 tracts, 6/6 sub, 20/22 TV LOCO)"}
+{"a":"MGS115.AG","b":"MGS167.AG","copy":"unknown","detection":null,"evidence":"recorded","kind":"arm","markers":315028,"parent":"unknown","source":"Study 57 cross-panel Avar seam (jewish x carpathian_migration, Modling AADR 2.0d, 1005.8 cM 4-way across 8 tracts, 6/6 sub, 22/22 TV LOCO)"}
+{"a":"MGS178.AG","b":"MGS292.AG","copy":"unknown","detection":null,"evidence":"recorded","kind":"arm","markers":643264,"parent":"unknown","source":"Study 57 cross-panel Avar seam (jewish x carpathian_migration, Modling AADR 1.0d siblings, 2491.2 cM 4-way across 24 tracts, 6/6 sub, 22/22 TV LOCO)"}
+{"a":"MGS292.AG","b":"MGS432.AG","copy":"unknown","detection":null,"evidence":"recorded","kind":"arm","markers":200598,"parent":"unknown","source":"Study 57 cross-panel Avar seam (jewish x carpathian_migration, Modling AADR 1.0d father-daughter, 1847.9 cM 4-way across 10 tracts, 6/6 sub, 22/22 TV LOCO)"}
+{"a":"QED-2.SG","b":"QED-4.SG","copy":"unknown","detection":null,"evidence":"lead","kind":"arm","markers":579332,"parent":"unknown","source":"Study 04/57 cross-panel Qornet ed-Deir Mount Lebanon seam (mediterranean x roman_anatolia, 152.8 cM 4-way chr10+chr11, 6/6 sub despite ds.minus, 22/22 TV LOCO; arm-only because QED-2.SG carries grch37_mediterranean_legacy)"}
+{"a":"ST0019.SG","b":"ST2542.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":275870,"parent":"unknown","source":"Study 57 Medieval Sint-Truiden cross-square link (Trudoplein x Groenmarkt 0.3 km, 59.6 cM 4-way chr2 on NW EU peers, 22/22 TV LOCO)"}
+{"a":"WBK105.SG","b":"WBK15.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":819468,"parent":"unknown","source":"Study 57 cross-panel Winterbourne Kingston seam (jewish x iron_age_nw_europe, 33.1 cM 4-way chr12 on NW EU peers, 22/22 TV LOCO; WBK105 active_maps empty)"}
+{"a":"WBK34.SG","b":"WBK40.SG","copy":"unknown","detection":null,"evidence":"recorded","kind":"arm","markers":410338,"parent":"unknown","source":"Study 57 cross-panel Winterbourne Kingston seam (iron_age_nw_europe x jewish, AADR 1.0d, 1741.8 cM 4-way across 14 tracts, 6/6 sub, 22/22 TV LOCO)"}

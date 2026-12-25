@@ -167,6 +167,71 @@ def check_phase3() -> None:
     assert float(loc[("I23672_bespokeKendraMerge.AG.TW", "I23787.AG.TW")]["total_4way_cm"]) == 0.0
 
 
+def check_deep_dive_and_evidence_layer() -> None:
+    dd = OUT_DIR / "deep_dive"
+    s2 = _read_tsv(dd / "deepdive_stage2_summary.tsv")
+    loc = _read_tsv(dd / "deepdive_local_sensitivity.tsv")
+    ltracts = _read_tsv(dd / "deepdive_local_tracts.tsv")
+    trios = _read_tsv(dd / "deepdive_trios.tsv")
+    assert len(s2) == 100, f"Expected 100 deep-dive Stage-2 rows, got {len(s2)}"
+    assert len(loc) == 21, f"Expected 21 regional local-peer rows, got {len(loc)}"
+    assert len(ltracts) == 39, f"Expected 39 regional local-peer tracts, got {len(ltracts)}"
+    assert len(trios) == 22, f"Expected 22 trio rows (11 trios x all/tv), got {len(trios)}"
+
+    loc_map = {tuple(sorted((r["a"], r["b"]))): r for r in loc}
+    # Regional local-peer validations and negative controls
+    assert float(loc_map[("CGG_2_018917.SG", "MGS054.AG")]["total_4way_cm"]) > 140.0
+    assert int(loc_map[("CGG_2_018917.SG", "MGS054.AG")]["common_4way_sub_both6"]) == 6
+    assert float(loc_map[("CSP002.AG", "NUR002.AG")]["total_4way_cm"]) > 45.0
+    assert int(loc_map[("CSP002.AG", "NUR002.AG")]["common_4way_sub_both6"]) == 6
+    assert float(loc_map[("BIY007.AG", "I30387.TW")]["total_4way_cm"]) > 190.0
+    assert float(loc_map[("BRE001.AG", "BRE020.AG")]["total_4way_cm"]) > 30.0
+    assert float(loc_map[("BRE005.AG", "BRE006.AG")]["total_4way_cm"]) == 0.0
+    assert float(loc_map[("NDW022", "SDN030")]["total_4way_cm"]) == 0.0
+    assert float(loc_map[("CGG_2_023660.SG", "CGG_2_023690.SG")]["total_4way_cm"]) == 0.0
+
+    # Portable canonical-registry-v1 evidence_layer.jsonl checks
+    ev_path = OUT_DIR / "evidence_layer.jsonl"
+    assert ev_path.is_file(), f"Missing {ev_path}"
+    recs = [json.loads(ln) for ln in ev_path.read_text(encoding="utf-8").splitlines() if ln.strip()]
+    hdr = recs[0]
+    assert hdr["kind"] == "evidence_layer" and hdr["schema"] == 1
+    assert hdr["build"] == "GRCh37" and hdr["min_cm"] == "4" and hdr["map_id"] == "grch37_1240k_std"
+
+    checks = [r for r in recs[1:] if r["kind"] == "person_check"]
+    links = [r for r in recs[1:] if r["kind"] == "link"]
+    arms = [r for r in recs[1:] if r["kind"] == "arm"]
+    assert len(checks) + len(links) + len(arms) == len(recs) - 1
+    assert len(checks) == 42, f"Expected 42 person_check records, got {len(checks)}"
+    assert len(links) == 162, f"Expected 162 measured link segments, got {len(links)}"
+    assert len(arms) == 28, f"Expected 28 pedigree arms, got {len(arms)}"
+
+    checked_ids = {r["id"] for r in checks}
+    seen_spans = set()
+    link_pairs = set()
+    for lk in links:
+        a, b = lk["a"], lk["b"]
+        assert a != b and a in checked_ids and b in checked_ids
+        assert "QED-2.SG" not in (a, b), "QED-2.SG must remain arm-only (grch37_mediterranean_legacy)"
+        chrom, sbp, ebp, scm, ecm = lk["span"]
+        assert 1 <= int(chrom) <= 22 and 0 < int(sbp) < int(ebp)
+        assert float(ecm) - float(scm) >= 12.0
+        key = (tuple(sorted((a, b))), tuple(lk["span"]))
+        assert key not in seen_spans, f"Duplicate span {key}"
+        seen_spans.add(key)
+        link_pairs.add(tuple(sorted((a, b))))
+    assert len(link_pairs) == 27, f"Expected 27 measured pairs, got {len(link_pairs)}"
+
+    arm_pairs = {}
+    for arm in arms:
+        assert set(arm) == {"kind", "source", "a", "b", "evidence", "copy", "markers", "parent", "detection"}
+        assert arm["evidence"] in {"recorded", "hold", "parent_child", "lead", "screen_segment"}
+        pk = tuple(sorted((arm["a"], arm["b"])))
+        assert pk[0] in checked_ids and pk[1] in checked_ids and pk not in arm_pairs
+        arm_pairs[pk] = arm["evidence"]
+    assert arm_pairs[("QED-2.SG", "QED-4.SG")] == "lead"
+
+
 def check_public_path_hygiene() -> None:
     forbidden = re.compile(r"(/home/kir|/media/projectspace/(dna-analysis|jewish-genetics))")
     for p in STUDY_DIR.rglob("*"):
@@ -183,6 +248,7 @@ def main() -> int:
     check_phase1()
     check_phase2()
     check_phase3()
+    check_deep_dive_and_evidence_layer()
     check_public_path_hygiene()
     print("Study 57 verification passed (all checks OK).")
     return 0
