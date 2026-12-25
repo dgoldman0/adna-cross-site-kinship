@@ -1,0 +1,4 @@
+iso_id	conn_id	comp_id	comp_size	status	observed_chroms	n_le65	min_ratio	median_ratio	max_ratio	prior_hold	cross_panel	panel_iso	panel_conn	site_iso	site_conn	km	gap_years	aadr_family_hit
+I24250.AG	I24240.AG	I24240.AG	5	hold	22	20	0.3927	0.5704	0.6584	0	0	pacific	pacific	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	0.0	0	
+SN-37.SG	SN-58.SG	SN-17.SG	2	hold	22	18	0.394	0.5798	0.786	0	0	americas	americas	San Nicolas Island (California)	San Nicolas Island (California)	0.0	0	
+SN-48.SG	SN-17.SG	SN-17.SG	2	review	22	19	0.5356	0.6274	0.6799	0	0	americas	americas	San Nicolas Island (California)	San Nicolas Island (California)	0.0	0	

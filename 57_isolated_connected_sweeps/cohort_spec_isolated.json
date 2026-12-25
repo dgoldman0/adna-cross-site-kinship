@@ -1,0 +1,23 @@
+{
+  "cohort_schema": 1,
+  "name": "global_29panel_family_isolated",
+  "description": "All non-reserved family-graph singletons (family_degree == 0 over measured links and recorded/parent_child pedigree arms, excluding identity holds) across the 29-panel genetic-networks release.",
+  "roles": [
+    {
+      "role": "isolated",
+      "where": {
+        "family_singletons_only": true
+      }
+    }
+  ],
+  "exclude": {
+    "reserved": true
+  },
+  "graph": {
+    "name": "Global 29-Panel Family-Isolated Cohort",
+    "min_cm": 4,
+    "include_participants": false,
+    "include_proposals": false,
+    "keep_cross_map_tags": true
+  }
+}

@@ -1,0 +1,2 @@
+a	b	peers_selected	ov_all	ov_tv	n_tracts_4way	longest_4way_cm	total_4way_cm	total_4way_12cm	zero_null_tracts_all	zero_null_tracts_tv	genome_sub_median	genome_sub_both6	common_4way_sub_both6	tracts_4way	pm_all_total12	pm_all_max	pm_tv_total12	pm_tv_max	gk_all_sites	gk_best_all	gk_llr_all	gk_tv_sites	gk_best_tv	gk_llr_tv	loco_all	loco_tv
+I24239.AG	I25187.AG	30	123070	27280	0	0.0	0	0	0	0	1.0375	0	0	none	30.5	30.5	0.0	0.0	18727	onlyAB_4	8.066	5601	onlyAB_4	0.75	22/22	22/22

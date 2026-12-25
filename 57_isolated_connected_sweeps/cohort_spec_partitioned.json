@@ -1,0 +1,31 @@
+{
+  "cohort_schema": 1,
+  "name": "global_29panel_isolated_vs_connected",
+  "description": "Complete 29-panel genetic-networks release partitioned into family-graph singletons (isolated) and family-graph connected individuals (connected) for reference-basis Nystrom OOF-SVD projection and bipartite sweeps.",
+  "roles": [
+    {
+      "role": "isolated",
+      "where": {
+        "family_singletons_only": true
+      }
+    },
+    {
+      "role": "connected",
+      "where": {
+        "not": {
+          "family_singletons_only": true
+        }
+      }
+    }
+  ],
+  "exclude": {
+    "reserved": true
+  },
+  "graph": {
+    "name": "Global 29-Panel Partitioned Cohort",
+    "min_cm": 4,
+    "include_participants": false,
+    "include_proposals": false,
+    "keep_cross_map_tags": true
+  }
+}
