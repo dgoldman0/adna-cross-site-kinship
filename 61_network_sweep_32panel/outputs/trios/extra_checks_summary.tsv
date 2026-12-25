@@ -1,0 +1,6 @@
+check	a	b	peers_selected	ov_all	ov_tv	n_tracts_4way	longest_4way_cm	total_4way_cm	total_4way_12cm	zero_null_tracts_all	zero_null_tracts_tv	genome_sub_median	genome_sub_both6	common_4way_sub_both6	tracts_4way	pm_all_total12	pm_all_max	pm_tv_total12	pm_tv_max	gk_all_sites	gk_best_all	gk_llr_all	gk_tv_sites	gk_best_tv	gk_llr_tv	loco_all	loco_tv
+strict_ce_whg	OST003.AG	TGM009.AG	30	457305	104190	2	65.19	119.32	119.32	2	2	0.9387	6	6	chr11:49.59-114.78(65.19cM);chr18:65.41-119.54(54.13cM)	408.5	99.0	0.0	11.5	34773	onlyAB_3	119.367	17544	onlyAB_3	48.181	22/22	22/22
+strict_ce_whg	OST002.AG	TGM009.AG	30	480869	131156	0	0.0	0	0	0	0	0.9437	5	0	none	332.5	99.0	56.0	26.0	34895	onlyAB_3	66.494	19463	onlyAB_4	20.673	22/22	22/22
+brandysek_local_ce	I7249.SG	I7271.AG	30	173484	39162	0	0.0	0	0	0	0	1.0083	0	0	none	215.5	78.5	0.0	0.0	25191	onlyAB_3	55.399	9152	onlyAB_4	13.817	16/22	22/22
+maykop_pv_alludg	MK5001.AG	VS5001.AG	30	531374	136899	1	25.22	25.22	25.22	1	1	1.0294	0	5	chr5:30.44-55.67(25.22cM)	121.0	49.0	12.5	12.5	35909	onlyAB_4	35.458	19923	onlyAB_4	10.33	22/22	21/22
+maykop_pv_alludg	MK5001.AG	VIN001.AG	30	119312	27214	0	0.0	0	0	0	0	1.0039	0	0	none	0.0	0.0	0.0	0.0	20820	onlyAB_4	9.944	6689	onlyAB_4	4.072	22/22	22/22

@@ -1,0 +1,182 @@
+{"build":"GRCh37","kind":"evidence_layer","map_id":"grch37_1240k_std","min_cm":"4","name":"Study 61 32-panel topology-partitioned global sweep cross-site bridges, pedigree merges, and local-peer rescues","schema":1}
+{"assay":"Shotgun","id":"ARK-17.SG","kind":"person_check","master_id":"ARK-17"}
+{"assay":"Shotgun","id":"ARK-29.SG","kind":"person_check","master_id":"ARK-29"}
+{"assay":"Shotgun","id":"ARK-36.SG","kind":"person_check","master_id":"ARK-36"}
+{"assay":"1240k","id":"ATS001.AG","kind":"person_check","master_id":"ATS001"}
+{"assay":"1240k","id":"Aes1.AG","kind":"person_check","master_id":"Aes1"}
+{"assay":"1240k","id":"Aes10.AG","kind":"person_check","master_id":"Aes10"}
+{"assay":"1240k","id":"Aes12.AG","kind":"person_check","master_id":"Aes12"}
+{"assay":"1240k","id":"Aes18.AG","kind":"person_check","master_id":"Aes18"}
+{"assay":"1240k","id":"Aes23.AG","kind":"person_check","master_id":"Aes23"}
+{"assay":"1240k","id":"Aes4.AG","kind":"person_check","master_id":"Aes4"}
+{"assay":"1240K","id":"BRC004_Brucken","kind":"person_check","master_id":"BRC004_Brucken"}
+{"assay":"1240K","id":"BRC025_Brucken","kind":"person_check","master_id":"BRC025_Brucken"}
+{"assay":"1240k","id":"C3314.AG","kind":"person_check","master_id":"C3314"}
+{"assay":"1240k","id":"C3315.AG","kind":"person_check","master_id":"C3315"}
+{"assay":"Shotgun","id":"CGG_2_022421.SG","kind":"person_check","master_id":"CGG_2_022421"}
+{"assay":"Shotgun","id":"CGG_2_022461.SG","kind":"person_check","master_id":"CGG_2_022461"}
+{"assay":"Shotgun","id":"CGG_2_023676.SG","kind":"person_check","master_id":"CGG_2_023676"}
+{"assay":"Shotgun","id":"CGG_2_023678.SG","kind":"person_check","master_id":"CGG_2_023678"}
+{"assay":"Shotgun","id":"CGG_2_023691.SG","kind":"person_check","master_id":"CGG_2_023691"}
+{"assay":"Shotgun","id":"CGG_2_023698.SG","kind":"person_check","master_id":"CGG_2_023698"}
+{"assay":"Shotgun","id":"CGG_2_023700.SG","kind":"person_check","master_id":"CGG_2_023700"}
+{"assay":"Shotgun","id":"CGG_2_023707.SG","kind":"person_check","master_id":"CGG_2_023707"}
+{"assay":"1240k","id":"CSK022.AG","kind":"person_check","master_id":"CSK022"}
+{"assay":"1240k","id":"CSK035.AG","kind":"person_check","master_id":"CSK035"}
+{"assay":"Shotgun","id":"DA39.SG","kind":"person_check","master_id":"DA39"}
+{"assay":"1240k","id":"I10010.AG","kind":"person_check","master_id":"I10010"}
+{"assay":"1240k","id":"I11030.AG","kind":"person_check","master_id":"I11030"}
+{"assay":"1240k","id":"I11933.AG","kind":"person_check","master_id":"I11933"}
+{"assay":"1240k","id":"I12962.AG","kind":"person_check","master_id":"I12962"}
+{"assay":"I14618.AG","id":"I14618.AG","kind":"person_check","master_id":"I14618"}
+{"assay":"I14620.AG","id":"I14620.AG","kind":"person_check","master_id":"I14620"}
+{"assay":"1240k","id":"I19117.AG","kind":"person_check","master_id":"I19117"}
+{"assay":"I19323.AG","id":"I19323.AG","kind":"person_check","master_id":"I19323"}
+{"assay":"1240k","id":"I21843.AG","kind":"person_check","master_id":"I21843"}
+{"assay":"1240k","id":"I21896.AG","kind":"person_check","master_id":"I21896"}
+{"assay":"1240k","id":"I25535.AG","kind":"person_check","master_id":"I25535"}
+{"assay":"Twist1.4M","id":"I32779.TW","kind":"person_check","master_id":"I32779"}
+{"assay":"Twist1.4M","id":"I32851.TW","kind":"person_check","master_id":"I32851"}
+{"assay":"Twist1.4M","id":"I32868.TW","kind":"person_check","master_id":"I32868"}
+{"assay":"Twist1.4M","id":"I32871.TW","kind":"person_check","master_id":"I32871"}
+{"assay":"Shotgun","id":"I5107.SG","kind":"person_check","master_id":"I5107"}
+{"assay":"Shotgun","id":"I7249.SG","kind":"person_check","master_id":"I7249"}
+{"assay":"Shotgun","id":"I7278.SG","kind":"person_check","master_id":"I7278"}
+{"assay":"Shotgun","id":"I7286.SG","kind":"person_check","master_id":"I7286"}
+{"assay":"1240k","id":"I7290.AG","kind":"person_check","master_id":"I7290"}
+{"assay":"1240k,Twist1.4M","id":"I8282.TW","kind":"person_check","master_id":"I8282"}
+{"assay":"1240k,Twist1.4M","id":"I8286.TW","kind":"person_check","master_id":"I8286"}
+{"assay":"1240k","id":"I8437.AG","kind":"person_check","master_id":"I8437"}
+{"assay":"1240k","id":"I8448.AG","kind":"person_check","master_id":"I8448"}
+{"assay":"1240k","id":"I8450.AG","kind":"person_check","master_id":"I8450"}
+{"assay":"1240k","id":"I8455.AG","kind":"person_check","master_id":"I8455"}
+{"assay":"1240k","id":"I8795.AG","kind":"person_check","master_id":"I8795"}
+{"assay":"Shotgun","id":"KH150189_KH150632_KH150636.SG","kind":"person_check","master_id":"KH150189_KH150632_KH150636"}
+{"assay":"Shotgun","id":"KH150627.SG","kind":"person_check","master_id":"KH150627"}
+{"assay":"1240k","id":"MK5001.AG","kind":"person_check","master_id":"MK5001"}
+{"assay":"1240k","id":"OST003.AG","kind":"person_check","master_id":"OST003"}
+{"assay":"Shotgun","id":"PCA0051.SG","kind":"person_check","master_id":"PCA0051"}
+{"assay":"Shotgun","id":"PCA0059.SG","kind":"person_check","master_id":"PCA0059"}
+{"assay":"R11536.SG","id":"R11536.SG","kind":"person_check","master_id":"R11536"}
+{"assay":"1240k","id":"RKC022.AG","kind":"person_check","master_id":"RKC022"}
+{"assay":"1240k","id":"RKF007.AG","kind":"person_check","master_id":"RKF007"}
+{"assay":"1240k","id":"RKF047.AG","kind":"person_check","master_id":"RKF047"}
+{"assay":"1240k","id":"RKF150.AG","kind":"person_check","master_id":"RKF150"}
+{"assay":"1240k","id":"TGM009.AG","kind":"person_check","master_id":"TGM009"}
+{"assay":"1240k","id":"VS5001.AG","kind":"person_check","master_id":"VS5001"}
+{"a":"OST003.AG","b":"TGM009.AG","kind":"link","ref":"study61/ostorf_tangermunde/OST003.AG_TGM009.AG_c11_t1","span":[11,34357036,109816569,"52.09","114.63"]}
+{"a":"ATS001.AG","b":"DA39.SG","kind":"link","ref":"study61/cross_site_udg_minus/ATS001.AG_DA39.SG_c4_t1","span":[4,3647071,32223689,"4.06","50.04"]}
+{"a":"ATS001.AG","b":"DA39.SG","kind":"link","ref":"study61/cross_site_udg_minus/ATS001.AG_DA39.SG_c5_t2","span":[5,173192,18789976,"0.13","35.51"]}
+{"a":"ATS001.AG","b":"DA39.SG","kind":"link","ref":"study61/cross_site_udg_minus/ATS001.AG_DA39.SG_c5_t3","span":[5,133418697,172253184,"136.8","185.1"]}
+{"a":"I19117.AG","b":"I25535.AG","kind":"link","ref":"study61/uralic_xsite/I19117.AG_I25535.AG_c1_t1","span":[1,163344863,203499054,"169.4","209.42"]}
+{"a":"CGG_2_023678.SG","b":"CGG_2_023691.SG","kind":"link","ref":"study61/jura_expand/CGG_2_023678.SG_CGG_2_023691.SG_c1_t1","span":[1,161395506,208772402,"166.86","217.54"]}
+{"a":"CGG_2_023678.SG","b":"CGG_2_023691.SG","kind":"link","ref":"study61/jura_expand/CGG_2_023678.SG_CGG_2_023691.SG_c2_t2","span":[2,70074,7915794,"0.03","15.89"]}
+{"a":"CGG_2_023678.SG","b":"CGG_2_023691.SG","kind":"link","ref":"study61/jura_expand/CGG_2_023678.SG_CGG_2_023691.SG_c2_t3","span":[2,46484493,78058829,"70","102.03"]}
+{"a":"CGG_2_023691.SG","b":"CGG_2_023700.SG","kind":"link","ref":"study61/jura_expand/CGG_2_023691.SG_CGG_2_023700.SG_c4_t1","span":[4,63600174,114839270,"77.86","122.96"]}
+{"a":"CGG_2_023691.SG","b":"CGG_2_023698.SG","kind":"link","ref":"study61/jura_expand/CGG_2_023691.SG_CGG_2_023698.SG_c2_t1","span":[2,70074,16246931,"0.03","32.87"]}
+{"a":"I7249.SG","b":"I7278.SG","kind":"link","ref":"study61/within_site_ce_ba/I7249.SG_I7278.SG_c1_t1","span":[1,95330372,147801736,"122.21","152.14"]}
+{"a":"I7249.SG","b":"I7278.SG","kind":"link","ref":"study61/within_site_ce_ba/I7249.SG_I7278.SG_c4_t2","span":[4,139333475,190765437,"141.34","212.98"]}
+{"a":"I7249.SG","b":"I7278.SG","kind":"link","ref":"study61/within_site_ce_ba/I7249.SG_I7278.SG_c10_t3","span":[10,102118920,135428265,"125.4","179.1"]}
+{"a":"I7249.SG","b":"I7278.SG","kind":"link","ref":"study61/within_site_ce_ba/I7249.SG_I7278.SG_c11_t4","span":[11,24891730,134876158,"43.53","159.52"]}
+{"a":"I7286.SG","b":"I7290.AG","kind":"link","ref":"study61/within_site_ce_ba/I7286.SG_I7290.AG_c2_t1","span":[2,147296169,194840450,"159.41","199.55"]}
+{"a":"I7286.SG","b":"I7290.AG","kind":"link","ref":"study61/within_site_ce_ba/I7286.SG_I7290.AG_c5_t2","span":[5,56606541,121458599,"68.12","125.24"]}
+{"a":"I7286.SG","b":"I7290.AG","kind":"link","ref":"study61/within_site_ce_ba/I7286.SG_I7290.AG_c6_t3","span":[6,35021517,115002021,"54.04","120.21"]}
+{"a":"Aes1.AG","b":"Aes12.AG","kind":"link","ref":"study61/within_site_aesch/Aes1.AG_Aes12.AG_c8_t1","span":[8,70442828,146229532,"86.78","170.2"]}
+{"a":"Aes1.AG","b":"Aes12.AG","kind":"link","ref":"study61/within_site_aesch/Aes1.AG_Aes12.AG_c12_t2","span":[12,257695,133456478,"0.35","172.88"]}
+{"a":"Aes18.AG","b":"Aes4.AG","kind":"link","ref":"study61/within_site_aesch/Aes18.AG_Aes4.AG_c6_t1","span":[6,11959471,148213660,"27.13","152.48"]}
+{"a":"Aes10.AG","b":"Aes23.AG","kind":"link","ref":"study61/within_site_aesch/Aes10.AG_Aes23.AG_c6_t1","span":[6,240214,24972729,"0.4","47.43"]}
+{"a":"Aes10.AG","b":"Aes23.AG","kind":"link","ref":"study61/within_site_aesch/Aes10.AG_Aes23.AG_c6_t2","span":[6,53360112,125181707,"76.32","127.73"]}
+{"a":"I11933.AG","b":"I21843.AG","kind":"link","ref":"study61/within_site_polgar/I11933.AG_I21843.AG_c5_t1","span":[5,17961096,107198461,"34.79","112.02"]}
+{"a":"I11933.AG","b":"I21843.AG","kind":"link","ref":"study61/within_site_polgar/I11933.AG_I21843.AG_c6_t2","span":[6,203888,96398030,"0.22","102.72"]}
+{"a":"I10010.AG","b":"I8795.AG","kind":"link","ref":"study61/within_site_polgar/I10010.AG_I8795.AG_c3_t1","span":[3,75950432,189033565,"103.63","207.18"]}
+{"a":"I10010.AG","b":"I8795.AG","kind":"link","ref":"study61/within_site_polgar/I10010.AG_I8795.AG_c5_t2","span":[5,70922222,146581907,"78.75","149.5"]}
+{"a":"I21896.AG","b":"I5107.SG","kind":"link","ref":"study61/within_site_polgar/I21896.AG_I5107.SG_c6_t1","span":[6,35052635,72386001,"54.05","85.03"]}
+{"a":"I21896.AG","b":"I5107.SG","kind":"link","ref":"study61/within_site_polgar/I21896.AG_I5107.SG_c12_t2","span":[12,64919976,125743989,"77.41","148.93"]}
+{"a":"KH150189_KH150632_KH150636.SG","b":"KH150627.SG","kind":"link","ref":"study61/within_site_ce_neo/KH150189_KH150632_KH150636.SG_KH150627.SG_c11_t1","span":[11,64607670,84357129,"73.13","92.42"]}
+{"a":"I32851.TW","b":"I32868.TW","kind":"link","ref":"study61/within_site_pv/I32851.TW_I32868.TW_c3_t1","span":[3,8752377,150601959,"22.22","163.43"]}
+{"a":"I32851.TW","b":"I32868.TW","kind":"link","ref":"study61/within_site_pv/I32851.TW_I32868.TW_c4_t2","span":[4,84289142,137526988,"96.52","138.96"]}
+{"a":"I32851.TW","b":"I32868.TW","kind":"link","ref":"study61/within_site_pv/I32851.TW_I32868.TW_c8_t3","span":[8,227598,6913850,"0.04","18.26"]}
+{"a":"I32851.TW","b":"I32868.TW","kind":"link","ref":"study61/within_site_pv/I32851.TW_I32868.TW_c8_t4","span":[8,126970033,139247977,"138.64","157.6"]}
+{"a":"I32851.TW","b":"I32868.TW","kind":"link","ref":"study61/within_site_pv/I32851.TW_I32868.TW_c18_t5","span":[18,277265,71639652,"0.57","104.24"]}
+{"a":"I32851.TW","b":"I32871.TW","kind":"link","ref":"study61/within_site_pv/I32851.TW_I32871.TW_c1_t1","span":[1,55032737,106034326,"77.91","130.77"]}
+{"a":"I32851.TW","b":"I32871.TW","kind":"link","ref":"study61/within_site_pv/I32851.TW_I32871.TW_c7_t2","span":[7,112797,82370856,"0.12","98.61"]}
+{"a":"I32851.TW","b":"I32871.TW","kind":"link","ref":"study61/within_site_pv/I32851.TW_I32871.TW_c13_t3","span":[13,19311241,61965600,"0.33","59.83"]}
+{"a":"I8282.TW","b":"I8286.TW","kind":"link","ref":"study61/within_site_pv/I8282.TW_I8286.TW_c1_t1","span":[1,44946187,98598745,"70.68","124.54"]}
+{"a":"I8282.TW","b":"I8286.TW","kind":"link","ref":"study61/within_site_pv/I8282.TW_I8286.TW_c5_t2","span":[5,106861975,162365189,"111.47","167.89"]}
+{"a":"I8282.TW","b":"I8286.TW","kind":"link","ref":"study61/within_site_pv/I8282.TW_I8286.TW_c14_t3","span":[14,52797801,96562047,"46.36","98.24"]}
+{"a":"I8282.TW","b":"I8286.TW","kind":"link","ref":"study61/within_site_pv/I8282.TW_I8286.TW_c16_t4","span":[16,113965,16291871,"0.02","34.45"]}
+{"a":"I8282.TW","b":"I8286.TW","kind":"link","ref":"study61/within_site_pv/I8282.TW_I8286.TW_c18_t5","span":[18,33797852,73996419,"55.33","109.38"]}
+{"a":"I12962.AG","b":"I8437.AG","kind":"link","ref":"study61/within_site_pv/I12962.AG_I8437.AG_c1_t1","span":[1,79471809,200093351,"105.29","203.59"]}
+{"a":"I12962.AG","b":"I8437.AG","kind":"link","ref":"study61/within_site_pv/I12962.AG_I8437.AG_c7_t2","span":[7,38183790,138130565,"60.14","146.6"]}
+{"a":"I11030.AG","b":"I8448.AG","kind":"link","ref":"study61/within_site_pv/I11030.AG_I8448.AG_c22_t1","span":[22,27865878,51094957,"30.1","73.45"]}
+{"a":"I8448.AG","b":"I8450.AG","kind":"link","ref":"study61/within_site_pv/I8448.AG_I8450.AG_c2_t1","span":[2,88388546,153860154,"111.44","164.38"]}
+{"a":"I8450.AG","b":"I8455.AG","kind":"link","ref":"study61/within_site_pv/I8450.AG_I8455.AG_c7_t1","span":[7,106489003,149585379,"120.31","163.54"]}
+{"a":"C3314.AG","b":"C3315.AG","kind":"link","ref":"study61/within_site_xinjiang/C3314.AG_C3315.AG_c1_t1","span":[1,1205155,249100143,"0.76","278.01"]}
+{"a":"C3314.AG","b":"C3315.AG","kind":"link","ref":"study61/within_site_xinjiang/C3314.AG_C3315.AG_c8_t2","span":[8,407777,146173605,"0.38","170.19"]}
+{"a":"C3314.AG","b":"C3315.AG","kind":"link","ref":"study61/within_site_xinjiang/C3314.AG_C3315.AG_c11_t3","span":[11,248046,134856822,"0.03","159.51"]}
+{"a":"C3314.AG","b":"C3315.AG","kind":"link","ref":"study61/within_site_xinjiang/C3314.AG_C3315.AG_c12_t4","span":[12,24569006,130349406,"44.22","165.45"]}
+{"a":"ARK-17.SG","b":"ARK-36.SG","kind":"link","ref":"study61/within_site_carpathian/ARK-17.SG_ARK-36.SG_c3_t1","span":[3,107626,116831501,"0.02","128.36"]}
+{"a":"ARK-17.SG","b":"ARK-36.SG","kind":"link","ref":"study61/within_site_carpathian/ARK-17.SG_ARK-36.SG_c5_t2","span":[5,93580,180692321,"0.03","203.98"]}
+{"a":"ARK-17.SG","b":"ARK-36.SG","kind":"link","ref":"study61/within_site_carpathian/ARK-17.SG_ARK-36.SG_c6_t3","span":[6,100904188,147013417,"106.21","151.02"]}
+{"a":"ARK-17.SG","b":"ARK-36.SG","kind":"link","ref":"study61/within_site_carpathian/ARK-17.SG_ARK-36.SG_c14_t4","span":[14,20402096,74688062,"0.35","67.78"]}
+{"a":"ARK-17.SG","b":"ARK-36.SG","kind":"link","ref":"study61/within_site_carpathian/ARK-17.SG_ARK-36.SG_c15_t5","span":[15,22834166,102352429,"6.23","131.41"]}
+{"a":"ARK-17.SG","b":"ARK-29.SG","kind":"link","ref":"study61/within_site_carpathian/ARK-17.SG_ARK-29.SG_c4_t1","span":[4,158832872,190765437,"161.14","212.98"]}
+{"a":"ARK-17.SG","b":"ARK-29.SG","kind":"link","ref":"study61/within_site_carpathian/ARK-17.SG_ARK-29.SG_c5_t2","span":[5,83488506,163796692,"96.76","169.72"]}
+{"a":"ARK-17.SG","b":"ARK-29.SG","kind":"link","ref":"study61/within_site_carpathian/ARK-17.SG_ARK-29.SG_c6_t3","span":[6,103997504,146991069,"108.38","151.01"]}
+{"a":"RKC022.AG","b":"RKF150.AG","kind":"link","ref":"study61/within_site_carpathian/RKC022.AG_RKF150.AG_c2_t1","span":[2,15772855,56501235,"31.49","79.86"]}
+{"a":"RKC022.AG","b":"RKF150.AG","kind":"link","ref":"study61/within_site_carpathian/RKC022.AG_RKF150.AG_c3_t2","span":[3,13859135,182205346,"31.73","193.23"]}
+{"a":"RKC022.AG","b":"RKF150.AG","kind":"link","ref":"study61/within_site_carpathian/RKC022.AG_RKF150.AG_c5_t3","span":[5,123631882,180661980,"127.58","203.96"]}
+{"a":"RKC022.AG","b":"RKF150.AG","kind":"link","ref":"study61/within_site_carpathian/RKC022.AG_RKF150.AG_c8_t4","span":[8,73277431,146233885,"91.34","170.21"]}
+{"a":"CSK022.AG","b":"CSK035.AG","kind":"link","ref":"study61/within_site_carpathian/CSK022.AG_CSK035.AG_c5_t1","span":[5,173192,82923046,"0.13","95.66"]}
+{"a":"CSK022.AG","b":"CSK035.AG","kind":"link","ref":"study61/within_site_carpathian/CSK022.AG_CSK035.AG_c13_t2","span":[13,31571407,72408903,"27.08","67.44"]}
+{"a":"RKF007.AG","b":"RKF047.AG","kind":"link","ref":"study61/within_site_carpathian/RKF007.AG_RKF047.AG_c1_t1","span":[1,68581840,112511566,"97.3","139.71"]}
+{"a":"PCA0051.SG","b":"PCA0059.SG","kind":"link","ref":"study61/within_site_nw_eu/PCA0051.SG_PCA0059.SG_c1_t1","span":[1,57457355,203300916,"81.79","208.79"]}
+{"a":"PCA0051.SG","b":"PCA0059.SG","kind":"link","ref":"study61/within_site_nw_eu/PCA0051.SG_PCA0059.SG_c2_t2","span":[2,39480215,242410421,"60.71","263.09"]}
+{"a":"PCA0051.SG","b":"PCA0059.SG","kind":"link","ref":"study61/within_site_nw_eu/PCA0051.SG_PCA0059.SG_c13_t3","span":[13,19488893,114990250,"0.63","127.21"]}
+{"a":"CGG_2_022421.SG","b":"CGG_2_022461.SG","kind":"link","ref":"study61/within_site_nw_eu/CGG_2_022421.SG_CGG_2_022461.SG_c1_t1","span":[1,23289267,205412961,"45.3","212.68"]}
+{"a":"CGG_2_022421.SG","b":"CGG_2_022461.SG","kind":"link","ref":"study61/within_site_nw_eu/CGG_2_022421.SG_CGG_2_022461.SG_c2_t2","span":[2,36890869,71862294,"57.18","94.77"]}
+{"a":"CGG_2_022421.SG","b":"CGG_2_022461.SG","kind":"link","ref":"study61/within_site_nw_eu/CGG_2_022421.SG_CGG_2_022461.SG_c4_t3","span":[4,135827890,190765437,"137.84","212.98"]}
+{"a":"CGG_2_022421.SG","b":"CGG_2_022461.SG","kind":"link","ref":"study61/within_site_nw_eu/CGG_2_022421.SG_CGG_2_022461.SG_c11_t4","span":[11,112784408,129372760,"117.63","146.05"]}
+{"a":"CGG_2_023676.SG","b":"CGG_2_023707.SG","kind":"link","ref":"study61/within_site_nw_eu/CGG_2_023676.SG_CGG_2_023707.SG_c2_t1","span":[2,70074,30528297,"0.03","49.02"]}
+{"a":"CGG_2_023676.SG","b":"CGG_2_023707.SG","kind":"link","ref":"study61/within_site_nw_eu/CGG_2_023676.SG_CGG_2_023707.SG_c9_t2","span":[9,14838912,38771831,"32.76","64.89"]}
+{"a":"CGG_2_023676.SG","b":"CGG_2_023707.SG","kind":"link","ref":"study61/within_site_nw_eu/CGG_2_023676.SG_CGG_2_023707.SG_c10_t3","span":[10,18223347,71441864,"39.98","89.9"]}
+{"a":"CGG_2_023676.SG","b":"CGG_2_023707.SG","kind":"link","ref":"study61/within_site_nw_eu/CGG_2_023676.SG_CGG_2_023707.SG_c11_t4","span":[11,93304318,126343452,"98.83","140.55"]}
+{"a":"CGG_2_023676.SG","b":"CGG_2_023707.SG","kind":"link","ref":"study61/within_site_nw_eu/CGG_2_023676.SG_CGG_2_023707.SG_c21_t5","span":[21,14844368,48025794,"0.73","62.26"]}
+{"a":"BRC004_Brucken","b":"BRC025_Brucken","kind":"link","ref":"study61/within_site_udg_minus/BRC004_Brucken_BRC025_Brucken_c2_t1","span":[2,33012,123763312,"0.02","137.16"]}
+{"a":"BRC004_Brucken","b":"BRC025_Brucken","kind":"link","ref":"study61/within_site_udg_minus/BRC004_Brucken_BRC025_Brucken_c8_t2","span":[8,72351283,146229532,"89.51","170.2"]}
+{"a":"ARK-17.SG","b":"ARK-29.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1113026,"parent":"unknown","source":"Study 61 Arkus-Homokbanya rescue (167.4 cM across 3 zero-null tracts on 30 Central EU peers, 6/6 sub, 22/22 TV LOCO, shared Y Q-PRX42, trio centers ARK-36 +149.0 TV)"}
+{"a":"ARK-17.SG","b":"ARK-36.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":993997,"parent":"unknown","source":"Study 61 Arkus-Homokbanya rescue (569.7 cM across 5 zero-null tracts on 30 Central EU peers, 6/6 sub, 22/22 TV LOCO, trios with ARK-29/ARK-50 uniquely center ARK-36 +149.0/+53.3 TV)"}
+{"a":"ATS001.AG","b":"DA39.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":855811,"parent":"unknown","source":"Study 61 Xiongnu imperial elite bridge (Atsyn-Am x Gol Mod 2/Ikh-Tamir 348.4 km, Jeong 2020 x Damgaard 2018, Lee et al. 2023 published elite tie, 129.7 cM 4-way across 3 zero-null tracts on 30 East Steppe/Xiongnu non-minus peers, 6/6 sub, 21/22 TV LOCO, overlapping IntCal20 C14; DA39.SG ds.minus)"}
+{"a":"Aes1.AG","b":"Aes12.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":238696,"parent":"unknown","source":"Study 61 Aesch dolmen component merge (255.9 cM 4-way across 2 zero-null tracts on 30 pre-Steppe Neolithic peers, 6/6 sub, 22/22 TV LOCO, shared Y G-PF3239, trio with Aes24 centers Aes12 +67.7 TV)"}
+{"a":"Aes10.AG","b":"Aes23.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":233506,"parent":"unknown","source":"Study 61 Aesch dolmen rescue (98.4 cM across 2 zero-null chr6 tracts on 30 pre-Steppe Neolithic peers, 22/22 TV LOCO, trio with Aes12 uniquely centers Aes23 +100.3 TV, AADR 2.5d)"}
+{"a":"Aes18.AG","b":"Aes4.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":333460,"parent":"unknown","source":"Study 61 Aesch dolmen rescue (125.4 cM chr6 on 30 pre-Steppe Neolithic peers, 6/6 sub, 22/22 TV LOCO, shared mt H3, trio with Aes13 +46.1 TV, AADR 2.5d)"}
+{"a":"BRC004_Brucken","b":"BRC025_Brucken","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":344538,"parent":"unknown","source":"Study 61 Brucken UDG=minus rescue (217.8 cM across 2 zero-null tracts on 30 non-minus Central EU peers, all 6 sub ratios 0.68-0.87, 20/22 TV LOCO, shared Y R-Z331, overlapping dates 482-569 vs 420-531 CE)"}
+{"a":"C3314.AG","b":"C3315.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":147010,"parent":"unknown","source":"Study 61 Caishichang 1st-degree rescue (Kumar 2022 CSC_M2_1_Kin, 727.8 cM across 4 zero-null tracts on 30 East Steppe/Xinjiang peers, 6/6 sub, 22/22 TV LOCO, shared mt M3)"}
+{"a":"CGG_2_022421.SG","b":"CGG_2_022461.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1045854,"parent":"unknown","source":"Study 61 Bucy-le-Long rescue (308.5 cM across 4 zero-null tracts on 30 NW EU peers, 6/6 sub, 22/22 TV LOCO)"}
+{"a":"CGG_2_023676.SG","b":"CGG_2_023707.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1223417,"parent":"unknown","source":"Study 61 Hallstatt Jura Parancot rescue (234.3 cM across 5 zero-null tracts on 30 NW EU peers, 6/6 sub)"}
+{"a":"CGG_2_023678.SG","b":"CGG_2_023691.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1228034,"parent":"unknown","source":"Study 61 Hallstatt Jura expansion (Parancot Tumulus 7 x Les Moidons 2.1 km, 134.1 cM 4-way across 3 zero-null TV tracts on 30 NW EU peers, 6/6 sub, 20/22 TV LOCO, trio centers CGG_2_023678 +85.0 TV)"}
+{"a":"CGG_2_023691.SG","b":"CGG_2_023698.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1229701,"parent":"unknown","source":"Study 61 Hallstatt Jura expansion (Les Moidons x Parancot_85 2.1 km, 32.8 cM chr2 on 30 NW EU peers, all 6 sub ratios 0.56-0.87, 22/22 TV LOCO, trio centers CGG_2_023698 +25.3 TV)"}
+{"a":"CGG_2_023691.SG","b":"CGG_2_023700.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":264382,"parent":"unknown","source":"Study 61 Hallstatt Jura expansion (Les Moidons x Parancot Tumulus 1 2.1 km, 45.1 cM chr4 on 30 NW EU peers, 6/6 sub, trio +10.1 TV)"}
+{"a":"CSK022.AG","b":"CSK035.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":598858,"parent":"unknown","source":"Study 61 Csokorgasse dynasty attachment (135.9 cM across 2 zero-null tracts on 30 Central EU peers, 6/6 sub, 22/22 TV LOCO, trio with CSK039 uniquely centers CSK035 +31.7 TV)"}
+{"a":"I10010.AG","b":"I8795.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":699554,"parent":"unknown","source":"Study 61 Polgar-Basatanya component merge (174.3 cM across 2 zero-null tracts on 30 CE Neolithic peers, 6/6 sub, 22/22 TV LOCO)"}
+{"a":"I11030.AG","b":"I8448.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":659407,"parent":"unknown","source":"Study 61 cross-pub Murzikha-2 component merge (Lazaridis 2025 x Zeng 2025, 43.4 cM chr22 on 30 Pontic-Volga peers, shared Y Q-Y570 + mt U2e2a, trio with I8450 uniquely centers I8450 +75.8 TV)"}
+{"a":"I11933.AG","b":"I21843.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":765363,"parent":"unknown","source":"Study 61 cross-pub Polgar-Ferenci-hat component merge (Harney 2021 x Gelabert 2024, 179.7 cM across 2 zero-null tracts on 30 CE Neolithic peers, 6/6 sub, 22/22 TV LOCO)"}
+{"a":"I12962.AG","b":"I8437.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":529170,"parent":"unknown","source":"Study 61 Sakhtysh-2/2a rescue (184.8 cM across 2 zero-null tracts on 30 Pontic-Volga peers, all 6 sub ratios 0.62-0.93, 22/22 TV LOCO, trio with NEO193 uniquely centers I8437 +31.3 TV)"}
+{"a":"I14618.AG","b":"I14620.AG","copy":"unknown","detection":null,"evidence":"lead","kind":"arm","markers":680409,"parent":"unknown","source":"Study 61 Bagheri-Tchala within-site lead (74.8 cM chr6 on 30 Caucasus peers, 6/6 sub, shared Y R-Y159888, overlapping direct C14; arm-only due to grch37_armenia_offset map_id)"}
+{"a":"I19117.AG","b":"I25535.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":744834,"parent":"unknown","source":"Study 61 Southern Ural cross-site bridge (Uelgi x Karanayevo 205.1 km, Gyuris 2025, 40.0 cM chr1 on 30 East Steppe/Uralic peers, all 6 sub ratios 0.70-0.93, 22/22 TV LOCO, shared mt N1a1a1a1a, trio centers I19117 +13.7 TV)"}
+{"a":"I19117.AG","b":"I32779.TW","copy":"unknown","detection":null,"evidence":"lead","kind":"arm","markers":804978,"parent":"unknown","source":"Study 61 diachronic Uralic ancestral chr12 lead (Uelgi 800-900 CE x Starolybaevo-4 1-300 CE, 303.0 km, 83.0 cM chr12 on 30 East Steppe peers, 6/6 sub, 22/22 TV LOCO, trio centers I19117 +13.7 TV; arm-only due to 500-800 yr contextual offset)"}
+{"a":"I19323.AG","b":"R11536.SG","copy":"unknown","detection":null,"evidence":"lead","kind":"arm","markers":547724,"parent":"unknown","source":"Study 61 Noratus x Beniamin cross-site lead (117.9 km, 79.4 cM chr11 on 30 Caucasus peers, 22/22 TV LOCO; Study 24 Tomb 18/19 x Burial 17 review, arm-only due to grch37_armenia_offset map_id + 203 yr date gap)"}
+{"a":"I21896.AG","b":"I5107.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":865880,"parent":"unknown","source":"Study 61 cross-pub Polgar-Basatanya component merge (Szecsenyi-Nagy 2025 x Akbari 2026, 102.5 cM across 2 zero-null tracts on 30 CE Neolithic peers, 6/6 sub)"}
+{"a":"I32851.TW","b":"I32868.TW","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1098636,"parent":"unknown","source":"Study 61 Evdyk-1 Yamnaya rescue (324.5 cM across 5 zero-null tracts on 30 Pontic-Volga peers, 6/6 sub, trio uniquely centers I32851 +54.6 TV)"}
+{"a":"I32851.TW","b":"I32871.TW","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1125580,"parent":"unknown","source":"Study 61 Evdyk-1 Yamnaya rescue (210.8 cM across 3 zero-null tracts on 30 Pontic-Volga peers, 6/6 sub, 22/22 TV LOCO, shared Y R-KMS67, trio uniquely centers I32851 +54.6 TV)"}
+{"a":"I7249.SG","b":"I7278.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1173154,"parent":"unknown","source":"Study 61 Brandýsek rescue (271.3 cM 4-way across 4 zero-null tracts on 30 CE BA peers, 6/6 sub, 22/22 TV LOCO, shared Y R-L2, trio with brother I7271 +61.3 TV; 3rd-deg multi-gen descent across 160 yr direct C14 span)"}
+{"a":"I7286.SG","b":"I7290.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":778544,"parent":"unknown","source":"Study 61 cross-pub Radovesice rescue (Akbari 2026 x Olalde 2018, 163.4 cM 4-way across 3 zero-null tracts on 30 CE BA peers, 6/6 sub, 22/22 TV LOCO)"}
+{"a":"I8282.TW","b":"I8286.TW","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1205318,"parent":"unknown","source":"Study 61 Ekaterinovskiy-Mys component merge (250.6 cM across 5 zero-null tracts on 30 Pontic-Volga peers, 6/6 sub, shared Y Q-M930, overlapping direct C14)"}
+{"a":"I8448.AG","b":"I8450.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":694523,"parent":"unknown","source":"Study 61 Murzikha-2 component merge (52.9 cM chr2 on 30 Pontic-Volga peers, all 6 sub ratios 0.61-0.75, 22/22 TV LOCO, shared Y Q-Y570 + mt U2e2a, Kama riverine FRE offset, trios +75.8/+62.3 TV, AADR 2.5d)"}
+{"a":"I8450.AG","b":"I8455.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":731924,"parent":"unknown","source":"Study 61 Murzikha-2 component merge (43.2 cM chr7 on 30 Pontic-Volga peers, all 6 sub ratios 0.69-0.81, 22/22 TV LOCO, shared Y Q-Y570, trio with I8448 uniquely centers I8448 +62.3 TV, AADR 2.5d)"}
+{"a":"KH150189_KH150632_KH150636.SG","b":"KH150627.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1175652,"parent":"unknown","source":"Study 61 Niedertiefenbach rescue (19.3 cM chr11 on 30 CE Neolithic peers, all 6 sub ratios 0.54-0.82, 22/22 TV LOCO, overlapping direct C14)"}
+{"a":"MK5001.AG","b":"VS5001.AG","copy":"unknown","detection":null,"evidence":"lead","kind":"arm","markers":531374,"parent":"unknown","source":"Study 61 cross-pub Maykop lead (Maryinskaya-5 x Vinsady-5 48.0 km, Wang 2019 x Ghalichi 2024, 25.2 cM chr5 across global/PV/Caucasus/PV-allUDG peers, 21/22 TV LOCO, trio with ESY005 centers ESY005 +17.9 TV; arm-only due to ss.minus + 149 yr contextual-vs-C14 gap)"}
+{"a":"OST003.AG","b":"TGM009.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":457305,"parent":"unknown","source":"Study 61 cross-pub Late Neolithic/WHG bridge (Ostorf x Tangermunde 125.2 km, Posth 2023 x Rivollat 2020, 62.5 cM chr11 on 30 pre-4800 BCE HG peers [sub=0.987] and 119.3 cM on 30 CE-WHG peers, overlapping direct C14 3364-3102 vs 3483-3104 calBCE, 22/22 TV LOCO, trios center OST003 +27.5/+41.0 TV)"}
+{"a":"PCA0051.SG","b":"PCA0059.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":117998,"parent":"unknown","source":"Study 61 Kowalewko 3-sibling triad rescue (456.0 cM across 3 zero-null tracts on 30 NW EU peers, all 6 sub ratios 0.63-0.88, 22/22 TV LOCO, shared mt K2a, trio with PCA0031 uniquely fits full siblings +95.8 TV)"}
+{"a":"RKC022.AG","b":"RKF150.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":814939,"parent":"unknown","source":"Study 61 Rakoczifalva dynasty attachment (365.1 cM across 4 zero-null tracts on 30 Central EU peers, 6/6 sub, trio with RKC044 uniquely centers RKF150 +64.2 TV)"}
+{"a":"RKF007.AG","b":"RKF047.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":476116,"parent":"unknown","source":"Study 61 Rakoczifalva within-site pair (42.4 cM chr1 on 30 Central EU peers, 5/6 sub, 22/22 TV LOCO)"}

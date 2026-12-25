@@ -1,0 +1,25 @@
+a	b	panels_a	panels_b	site_a	site_b	min_birth_gap_yr	y_branch	mt_branch	involves_new_since_53	involves_new_since_57	in_grid	r_all	in_prescreen_leads	z_all	z_tv	in_links	existing_arms	prior_s2_sources	prior_s2_cm
+6DT22.SG	I24555.AG	iron_age_nw_europe	jewish,punic_greek_med	Driffield Terrace (England, Yorkshire)	Birgi (Sicily, Trapani, Marsala)	157	R-L2	H	0	0	1	0.99973	0			0			
+6DT22.SG	TAQ002.AG	iron_age_nw_europe	jewish,roman_italy	Driffield Terrace (England, Yorkshire)	Tarquinia (Lazio, Viterbo)	0	R-L2	H	0	0	1	0.99801	0			0			
+Aes12.AG	MX212.AG	central_europe_steppe_ba	central_europe_neolithic_ca	Aesch (Basel-Landschaft, Laufen)	Oberbipp Horgen (Bern, Wangen)	0	G-PF3239	H1	1	1	1	0.99523	0			0			
+Aes19.AG	MX212.AG	central_europe_steppe_ba	central_europe_neolithic_ca	Aesch (Basel-Landschaft, Laufen)	Oberbipp Horgen (Bern, Wangen)	45	G-PF3239	H1	1	1	1	0.99581	0			0			
+Bot17.SG	I10968.AG	americas	oceania_isea	Rio Doce Valley (Central Minas Gerais, Rio Doce)	Retoka (Shefa Province)	0	C-M208	B4a1a1	0	0	1	0.97029	1	9.517	6.114	0		prior_stage2/cross_panel_validated	0
+C1707.AG	I17747.AG.TW	xinjiang	pontic_volga_steppe_ba	Bolati (Xinjiang, Aletai Region, Buerjin (Burqin) County)	Tiraspol (Transnistria)	0	R-M12149	U4d3	1	1	1	0.99822	0			0			
+C1707.AG	I32875.TW	xinjiang	pontic_volga_steppe_ba	Bolati (Xinjiang, Aletai Region, Buerjin (Burqin) County)	Chograyskiy (Kalmykia Republic of, Iki-Burul'sky District)	0	R-M12149	U4d3	1	1	1	0.99698	0			0			
+C2031.AG	M15-1.SG	xinjiang	steppe_altai	Xianshuiquangucheng (Xinjiang, Bayinguoleng Region, Yuli County)	Shirenzigou (Northwest Xinjiang)	0	R-Y81807	I1b	0	0	1	1.02165	0			0		prior_stage2/cross_panel_validated	0
+C3340.AG	I7671.AG	xinjiang	pontic_volga_steppe_ba	G218 (Xinjiang, Yili Region, Nileke County)	Bobrovka (Samara Oblast, Kinel District)	0	R-M12149	U5a1b	1	1	1	0.99810	0			0			
+CL53.AG	PCA0476.SG	roman_italy	iron_age_nw_europe	Collegno (Piedmont, Turin)	Pruszcz Gdański (Pomeranian Province, Gdańsk, Pruszcz Gdański)	150	R-M269	H11a	0	0	1	1.02738	0			0		prior_stage2/cross_panel_validated	0
+CL63.AG	MGS124.AG	roman_italy	carpathian_migration	Collegno (Piedmont, Turin)	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	0	I-L121	H	0	0	1	0.99919	0			0			
+I19207.AG	I24555.AG	iron_age_nw_europe	jewish,punic_greek_med	Yarnton (England, Oxfordshire)	Birgi (Sicily, Trapani, Marsala)	0	R-L2	H	0	0	1	1.00290	0			0			
+I19207.AG	TAQ002.AG	iron_age_nw_europe	jewish,roman_italy	Yarnton (England, Oxfordshire)	Tarquinia (Lazio, Viterbo)	6	R-L2	H	0	0	1	1.00256	0			0			
+I20086.AG	Turlojiske1.AG	pontic_volga_steppe_ba	iron_age_nw_europe	Hlinaia (Transnistria, Slobozia District)	Turlojiškė (Marijampole County, Kalvarija Municipality)	0	R-M417	T2b	1	1	1	1.03638	0			0			
+I3585.AG	R11561.SG	roman_iberia	iron_age_nw_europe	Necrópolis de las Delicias (Andalusia, Granada, Ventas de Zafarraya)	Pons Saravi-Marxberg (Grand Est Region, Moselle Department, Sarrebourg Arrondissement)	125	R-L151	H1	0	0	1	0.99302	0			0			
+KNS-A1.SG	VK218.SG	viking_scandinavia	carpathian_migration	Karlsnes (Southern Region, Rangárþing ytra)	Staraya-Ladoga (Leningrad Oblast, Olhava District)	0	R-L151	H5	1	0	1	1.01080	0			0			
+LEO008.AG	LEO039.AG	carpathian_migration	jewish	Leobersdorf (Lower Austria, Baden District)	Leobersdorf (Lower Austria, Baden District)	0	C-F11330	D4m2a	0	0	1	0.95258	1	10.727	5.718	0			
+LEO039.AG	LEO073.AG	jewish	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	Leobersdorf (Lower Austria, Baden District)	0	C-F11330	D4m2a	0	0	1	0.98476	1	4.826	2.202	0			
+LEO058.AG	LEO098.AG	carpathian_migration	jewish	Leobersdorf (Lower Austria, Baden District)	Leobersdorf (Lower Austria, Baden District)	0	C-F3830	J1c5a	0	0	1	0.75691	1	76.968	33.48	0			
+LEO085.AG	LEO087.AG	carpathian_migration	jewish	Leobersdorf (Lower Austria, Baden District)	Leobersdorf (Lower Austria, Baden District)	0	C-F3830	D4j5a	0	0	1	0.75281	1	81.338	38.637	0			
+MGS311.AG	PDH004	carpathian_migration	slavic_period	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	Pidhirtsi (Podhorce)	100	I-CTS10228	T2b	1	0	1	1.00328	0			0			
+MGS414.AG	VK217.SG	carpathian_migration	viking_scandinavia	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	Ljungbacka (Skåne län, Vellinge)	0	R-L151	J1b1b1	1	0	1	1.00008	0			0			
+VK148.SG	VK491.SG	medieval_nw_europe	viking_scandinavia	St John's College Oxford (England, Oxford)	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	0	I1	H6a1a	1	0	1	0.98084	0			0			
+VK184.SG	VK282.SG	americas	viking_scandinavia	029a (Eastern Settlement)	Stengade I (Langeland Region)	0	R-M417	H4a1a4b	1	0	1	1.00116	0			0			

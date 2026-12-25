@@ -1,0 +1,31 @@
+{
+  "cohort_schema": 1,
+  "name": "global_32panel_isolated_vs_connected",
+  "description": "Complete 32-panel canonical-registry-v1 genetic-networks release (ca634257) partitioned into family-graph singletons (isolated) and family-graph connected individuals (connected) for single-pass reference-basis Nystrom OOF-SVD projection across all three topologies.",
+  "roles": [
+    {
+      "role": "isolated",
+      "where": {
+        "family_singletons_only": true
+      }
+    },
+    {
+      "role": "connected",
+      "where": {
+        "not": {
+          "family_singletons_only": true
+        }
+      }
+    }
+  ],
+  "exclude": {
+    "reserved": true
+  },
+  "graph": {
+    "name": "Global 32-Panel Partitioned Cohort",
+    "min_cm": 4,
+    "include_participants": false,
+    "include_proposals": false,
+    "keep_cross_map_tags": true
+  }
+}
