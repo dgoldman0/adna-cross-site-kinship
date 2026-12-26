@@ -1,0 +1,802 @@
+{"build":"GRCh37","kind":"evidence_layer","map_id":"grch37_1240k_std","min_cm":"4","name":"Study 64 Wave 5 41-panel global coverage expansion cross-panel reunion, cross-site bridges, pedigree merges, rescues, and bleed holds","schema":1}
+{"assay":"1240K","id":"AG3016_ss","kind":"person_check","master_id":"AG3016"}
+{"assay":"1240K","id":"AG3019_ss","kind":"person_check","master_id":"AG3019"}
+{"assay":"1240k","id":"ARS007.AG","kind":"person_check","master_id":"ARS007"}
+{"assay":"1240k","id":"ARS008.AG","kind":"person_check","master_id":"ARS008"}
+{"assay":"1240K","id":"ATK001_ss","kind":"person_check","master_id":"ATK001"}
+{"assay":"1240K","id":"ATK003_ss","kind":"person_check","master_id":"ATK003"}
+{"assay":"1240K","id":"ATK004_ss","kind":"person_check","master_id":"ATK004"}
+{"assay":"1240K","id":"ATK005_ss","kind":"person_check","master_id":"ATK005"}
+{"assay":"1240K","id":"ATK006_ss","kind":"person_check","master_id":"ATK006"}
+{"assay":"1240k","id":"BQ4614.AG","kind":"person_check","master_id":"BQ4614"}
+{"assay":"1240k","id":"BQ4623.AG","kind":"person_check","master_id":"BQ4623"}
+{"assay":"1240k","id":"BQ4624.AG","kind":"person_check","master_id":"BQ4624"}
+{"assay":"1240k","id":"BQ4625.AG","kind":"person_check","master_id":"BQ4625"}
+{"assay":"1240k","id":"BSB004.AG","kind":"person_check","master_id":"BSB004"}
+{"assay":"1240K","id":"BZT001_ss","kind":"person_check","master_id":"BZT001"}
+{"assay":"1240k","id":"C050.AG","kind":"person_check","master_id":"C050"}
+{"assay":"1240k","id":"C4778.AG","kind":"person_check","master_id":"C4778"}
+{"assay":"1240k","id":"C4780.AG","kind":"person_check","master_id":"C4780"}
+{"assay":"1240k","id":"CSP048.AG","kind":"person_check","master_id":"CSP048"}
+{"assay":"Shotgun","id":"DA248.SG","kind":"person_check","master_id":"DA248"}
+{"assay":"Shotgun","id":"DA340.SG","kind":"person_check","master_id":"DA340"}
+{"assay":"Shotgun","id":"DA341.SG","kind":"person_check","master_id":"DA341"}
+{"assay":"Shotgun","id":"DA353.SG","kind":"person_check","master_id":"DA353"}
+{"assay":"Shotgun","id":"DA361.SG","kind":"person_check","master_id":"DA361"}
+{"assay":"1240K","id":"DZN004_ss","kind":"person_check","master_id":"DZN004"}
+{"assay":"Shotgun","id":"DevilsGate.SG","kind":"person_check","master_id":"DevilsGate"}
+{"assay":"1240k","id":"GBSL1.AG","kind":"person_check","master_id":"GBSL1"}
+{"assay":"1240k","id":"GBSL18.AG","kind":"person_check","master_id":"GBSL18"}
+{"assay":"1240k","id":"GBSL3.AG","kind":"person_check","master_id":"GBSL3"}
+{"assay":"Shotgun","id":"I10871.SG","kind":"person_check","master_id":"I10871"}
+{"assay":"1240k","id":"I10872.AG","kind":"person_check","master_id":"I10872"}
+{"assay":"Shotgun","id":"I10873.SG","kind":"person_check","master_id":"I10873"}
+{"assay":"1240k","id":"I10874.AG","kind":"person_check","master_id":"I10874"}
+{"assay":"1240k","id":"I10998.AG","kind":"person_check","master_id":"I10998"}
+{"assay":"1240k","id":"I11696.AG","kind":"person_check","master_id":"I11696"}
+{"assay":"1240k","id":"I11697.AG","kind":"person_check","master_id":"I11697"}
+{"assay":"1240k","id":"I11698.AG","kind":"person_check","master_id":"I11698"}
+{"assay":"1240k","id":"I11732.AG","kind":"person_check","master_id":"I11732"}
+{"assay":"1240k","id":"I11748.AG","kind":"person_check","master_id":"I11748"}
+{"assay":"1240k","id":"I11752.AG","kind":"person_check","master_id":"I11752"}
+{"assay":"1240k","id":"I12628.AG","kind":"person_check","master_id":"I12628"}
+{"assay":"1240k","id":"I13260.AG","kind":"person_check","master_id":"I13260"}
+{"assay":"1240k","id":"I13698.AG","kind":"person_check","master_id":"I13698"}
+{"assay":"1240k","id":"I14000.AG","kind":"person_check","master_id":"I14000"}
+{"assay":"Shotgun","id":"I1965.SG","kind":"person_check","master_id":"I1965"}
+{"assay":"1240k","id":"I20305.AG","kind":"person_check","master_id":"I20305"}
+{"assay":"1240k","id":"I20314.AG","kind":"person_check","master_id":"I20314"}
+{"assay":"1240k","id":"I20549.AG","kind":"person_check","master_id":"I20549"}
+{"assay":"1240k","id":"I2073.AG","kind":"person_check","master_id":"I2073"}
+{"assay":"1240k","id":"I2138.AG","kind":"person_check","master_id":"I2138"}
+{"assay":"Shotgun","id":"I2139.SG","kind":"person_check","master_id":"I2139"}
+{"assay":"1240k","id":"I25161.AG","kind":"person_check","master_id":"I25161"}
+{"assay":"1240k","id":"I26227.AG","kind":"person_check","master_id":"I26227"}
+{"assay":"Twist1.4M","id":"I32499.TW","kind":"person_check","master_id":"I32499"}
+{"assay":"1240k","id":"I3260.AG","kind":"person_check","master_id":"I3260"}
+{"assay":"Twist1.4M","id":"I32819.TW","kind":"person_check","master_id":"I32819"}
+{"assay":"1240k","id":"I6900.AG","kind":"person_check","master_id":"I6900"}
+{"assay":"1240k","id":"I7336.AG","kind":"person_check","master_id":"I7336"}
+{"assay":"Shotgun","id":"JiangxifenM437.SG","kind":"person_check","master_id":"JiangxifenM437"}
+{"assay":"1240k","id":"JiangxifenM489.AG","kind":"person_check","master_id":"JiangxifenM489"}
+{"assay":"Shotgun","id":"JinlianshanM29_2.SG","kind":"person_check","master_id":"JinlianshanM29_2"}
+{"assay":"1240k","id":"JinlianshanM29_4_4.AG","kind":"person_check","master_id":"JinlianshanM29_4_4"}
+{"assay":"1240k","id":"KLK002.AG","kind":"person_check","master_id":"KLK002"}
+{"assay":"1240k,Shotgun(Shotgun is the dominant data type)","id":"KM4.AG.SG","kind":"person_check","master_id":"KM4"}
+{"assay":"1240K","id":"KMR007_ss","kind":"person_check","master_id":"KMR007"}
+{"assay":"1240K","id":"KMR026_ss","kind":"person_check","master_id":"KMR026"}
+{"assay":"50K,1240k,Shotgun(Shotgun is the dominant data type)","id":"KS20_KS25.AG.SG","kind":"person_check","master_id":"KS20_KS25"}
+{"assay":"50K,1240k,Shotgun(Shotgun is the dominant data type)","id":"KS8.AG.SG","kind":"person_check","master_id":"KS8"}
+{"assay":"Twist1.4M","id":"M21.TW","kind":"person_check","master_id":"M21"}
+{"assay":"1240k,Shotgun(Shotgun is the dominant data type)","id":"M2113.AG.SG","kind":"person_check","master_id":"M2113"}
+{"assay":"Twist1.4M","id":"M24_Wd.TW","kind":"person_check","master_id":"M24_Wd"}
+{"assay":"50K,1240k","id":"M63_M339_M359.AG","kind":"person_check","master_id":"M63_M339_M359"}
+{"assay":"1240k,Shotgun","id":"NAG012.AG.SG","kind":"person_check","master_id":"NAG012"}
+{"assay":"1240k,Shotgun","id":"NAG038.AG.SG","kind":"person_check","master_id":"NAG038"}
+{"assay":"1240K","id":"NDZ005_ss","kind":"person_check","master_id":"NDZ005"}
+{"assay":"Shotgun","id":"NEO229.SG","kind":"person_check","master_id":"NEO229"}
+{"assay":"Shotgun","id":"NEO235.SG","kind":"person_check","master_id":"NEO235"}
+{"assay":"Shotgun","id":"NEO236.SG","kind":"person_check","master_id":"NEO236"}
+{"assay":"Shotgun","id":"NEO238.SG","kind":"person_check","master_id":"NEO238"}
+{"assay":"Shotgun","id":"NEO240.SG","kind":"person_check","master_id":"NEO240"}
+{"assay":"Shotgun","id":"NVR001.SG","kind":"person_check","master_id":"NVR001"}
+{"assay":"1240k","id":"QLSZ1.AG","kind":"person_check","master_id":"QLSZ1"}
+{"assay":"1240k","id":"QLSZ10.AG","kind":"person_check","master_id":"QLSZ10"}
+{"assay":"1240k","id":"QLSZ13.AG","kind":"person_check","master_id":"QLSZ13"}
+{"assay":"1240k","id":"QLSZ2.AG","kind":"person_check","master_id":"QLSZ2"}
+{"assay":"1240k","id":"QLSZ3.AG","kind":"person_check","master_id":"QLSZ3"}
+{"assay":"1240k","id":"QLSZ7.AG","kind":"person_check","master_id":"QLSZ7"}
+{"assay":"1240k","id":"QLSZ8.AG","kind":"person_check","master_id":"QLSZ8"}
+{"assay":"Shotgun","id":"R11653.SG","kind":"person_check","master_id":"R11653"}
+{"assay":"Shotgun","id":"R11713.SG","kind":"person_check","master_id":"R11713"}
+{"assay":"Shotgun","id":"RISE515.SG","kind":"person_check","master_id":"RISE515"}
+{"assay":"Shotgun","id":"RISE516.SG","kind":"person_check","master_id":"RISE516"}
+{"assay":"1240k","id":"RISE662.AG","kind":"person_check","master_id":"RISE662"}
+{"assay":"Shotgun","id":"RISE664.SG","kind":"person_check","master_id":"RISE664"}
+{"assay":"Shotgun","id":"RISE670.SG","kind":"person_check","master_id":"RISE670"}
+{"assay":"Shotgun","id":"RISE672.SG","kind":"person_check","master_id":"RISE672"}
+{"assay":"Shotgun","id":"RISE673.SG","kind":"person_check","master_id":"RISE673"}
+{"assay":"Shotgun","id":"RISE674.SG","kind":"person_check","master_id":"RISE674"}
+{"assay":"Shotgun","id":"RISE683.SG","kind":"person_check","master_id":"RISE683"}
+{"assay":"1240k","id":"STB001.AG","kind":"person_check","master_id":"STB001"}
+{"assay":"Shotgun","id":"THL002.SG","kind":"person_check","master_id":"THL002"}
+{"assay":"1240K","id":"VRS008_ss","kind":"person_check","master_id":"VRS008"}
+{"assay":"Shotgun","id":"XingyiM1.SG","kind":"person_check","master_id":"XingyiM1"}
+{"assay":"Shotgun","id":"XingyiM11.SG","kind":"person_check","master_id":"XingyiM11"}
+{"assay":"Shotgun","id":"XingyiM12.SG","kind":"person_check","master_id":"XingyiM12"}
+{"assay":"Shotgun","id":"XingyiM14.SG","kind":"person_check","master_id":"XingyiM14"}
+{"assay":"Shotgun","id":"XingyiM18.SG","kind":"person_check","master_id":"XingyiM18"}
+{"assay":"Shotgun","id":"XingyiM19.SG","kind":"person_check","master_id":"XingyiM19"}
+{"assay":"Shotgun","id":"XingyiM2.SG","kind":"person_check","master_id":"XingyiM2"}
+{"assay":"Shotgun","id":"XingyiM4.SG","kind":"person_check","master_id":"XingyiM4"}
+{"assay":"1240k","id":"XingyiM5.AG","kind":"person_check","master_id":"XingyiM5"}
+{"assay":"Shotgun","id":"XingyiW4.SG","kind":"person_check","master_id":"XingyiW4"}
+{"assay":"Shotgun","id":"YPN001.SG","kind":"person_check","master_id":"YPN001"}
+{"assay":"Shotgun","id":"YPN010.SG","kind":"person_check","master_id":"YPN010"}
+{"assay":"Shotgun","id":"YPN020.SG","kind":"person_check","master_id":"YPN020"}
+{"assay":"Shotgun","id":"YPN021.SG","kind":"person_check","master_id":"YPN021"}
+{"assay":"Shotgun","id":"YPN027.SG","kind":"person_check","master_id":"YPN027"}
+{"assay":"Shotgun","id":"YPN030.SG","kind":"person_check","master_id":"YPN030"}
+{"assay":"1240k,Shotgun","id":"b1-1.AG.SG","kind":"person_check","master_id":"b1-1"}
+{"assay":"1240k,Shotgun","id":"b13-1.AG.SG","kind":"person_check","master_id":"b13-1"}
+{"assay":"Shotgun","id":"b27-1.SG","kind":"person_check","master_id":"b27-1"}
+{"assay":"1240k,Shotgun","id":"b2a-1.AG.SG","kind":"person_check","master_id":"b2a-1"}
+{"assay":"1240k,Shotgun","id":"b2b-1.AG.SG","kind":"person_check","master_id":"b2b-1"}
+{"assay":"1240k,Shotgun","id":"b32-1.AG.SG","kind":"person_check","master_id":"b32-1"}
+{"assay":"1240k,Shotgun","id":"b7-1.AG.SG","kind":"person_check","master_id":"b7-1"}
+{"assay":"Shotgun","id":"j15-2.SG","kind":"person_check","master_id":"j15-2"}
+{"assay":"Shotgun pulled down only on 1240k autosomal targets - need to make a whole genome bam","id":"mak026.SG","kind":"person_check","master_id":"mak026"}
+{"assay":"Shotgun pulled down only on 1240k autosomal targets - need to make a whole genome bam","id":"yak022.SG","kind":"person_check","master_id":"yak022"}
+{"assay":"Shotgun pulled down only on 1240k autosomal targets - need to make a whole genome bam","id":"yak023.SG","kind":"person_check","master_id":"yak023"}
+{"assay":"Shotgun pulled down only on 1240k autosomal targets - need to make a whole genome bam","id":"yak024.SG","kind":"person_check","master_id":"yak024"}
+{"a":"R11653.SG","b":"R11713.SG","kind":"link","ref":"study64/xpanel_reunion/R11653.SG_R11713.SG_c7_t1","span":[7,112797,106415995,"0.12","119.82"]}
+{"a":"R11653.SG","b":"R11713.SG","kind":"link","ref":"study64/xpanel_reunion/R11653.SG_R11713.SG_c13_t2","span":[13,19311241,61262667,"0.33","59.15"]}
+{"a":"R11653.SG","b":"R11713.SG","kind":"link","ref":"study64/xpanel_reunion/R11653.SG_R11713.SG_c14_t3","span":[14,70235872,107180574,"63.09","117.05"]}
+{"a":"THL002.SG","b":"YPN021.SG","kind":"link","ref":"study64/cross_site/THL002.SG_YPN021.SG_c8_t1","span":[8,139175182,146293086,"157.24","170.22"]}
+{"a":"THL002.SG","b":"YPN021.SG","kind":"link","ref":"study64/cross_site/THL002.SG_YPN021.SG_c10_t2","span":[10,13566204,135428265,"30.5","179.1"]}
+{"a":"THL002.SG","b":"YPN021.SG","kind":"link","ref":"study64/cross_site/THL002.SG_YPN021.SG_c19_t3","span":[19,275688,59003632,"0.01","107.86"]}
+{"a":"THL002.SG","b":"YPN001.SG","kind":"link","ref":"study64/cross_site/THL002.SG_YPN001.SG_c3_t1","span":[3,147085,185442119,"0.04","197.82"]}
+{"a":"THL002.SG","b":"YPN001.SG","kind":"link","ref":"study64/cross_site/THL002.SG_YPN001.SG_c20_t2","span":[20,248926,62871658,"0.26","108.04"]}
+{"a":"ARS007.AG","b":"ARS008.AG","kind":"link","ref":"study64/cross_site_udg_minus/ARS007.AG_ARS008.AG_c2_t1","span":[2,133193137,242937388,"146.2","263.4"]}
+{"a":"ARS007.AG","b":"ARS008.AG","kind":"link","ref":"study64/cross_site_udg_minus/ARS007.AG_ARS008.AG_c5_t2","span":[5,173192,115900705,"0.13","119.83"]}
+{"a":"THL002.SG","b":"YPN030.SG","kind":"link","ref":"study64/cross_site/THL002.SG_YPN030.SG_c1_t1","span":[1,47651662,249164875,"72.31","278.04"]}
+{"a":"THL002.SG","b":"YPN030.SG","kind":"link","ref":"study64/cross_site/THL002.SG_YPN030.SG_c13_t2","span":[13,19311241,86266318,"0.33","81.32"]}
+{"a":"DA248.SG","b":"DA341.SG","kind":"link","ref":"study64/cross_site_udg_minus/DA248.SG_DA341.SG_c7_t1","span":[7,87835469,151602717,"102.04","168.22"]}
+{"a":"DA248.SG","b":"DA341.SG","kind":"link","ref":"study64/cross_site_udg_minus/DA248.SG_DA341.SG_c9_t2","span":[9,236779,12922339,"0.17","27.47"]}
+{"a":"RISE662.AG","b":"RISE683.SG","kind":"link","ref":"study64/cross_site_udg_minus/RISE662.AG_RISE683.SG_c7_t1","span":[7,40939791,106447416,"63.12","119.84"]}
+{"a":"RISE662.AG","b":"RISE683.SG","kind":"link","ref":"study64/cross_site_udg_minus/RISE662.AG_RISE683.SG_c16_t2","span":[16,113965,16248476,"0.02","34.38"]}
+{"a":"RISE662.AG","b":"RISE683.SG","kind":"link","ref":"study64/cross_site_udg_minus/RISE662.AG_RISE683.SG_c21_t3","span":[21,15231661,35583910,"1.25","35.74"]}
+{"a":"RISE664.SG","b":"RISE683.SG","kind":"link","ref":"study64/cross_site_udg_minus/RISE664.SG_RISE683.SG_c5_t1","span":[5,72607981,123208354,"80.93","126.9"]}
+{"a":"RISE664.SG","b":"RISE683.SG","kind":"link","ref":"study64/cross_site_udg_minus/RISE664.SG_RISE683.SG_c11_t2","span":[11,7446728,37519542,"15.71","57.7"]}
+{"a":"RISE664.SG","b":"RISE683.SG","kind":"link","ref":"study64/cross_site_udg_minus/RISE664.SG_RISE683.SG_c18_t3","span":[18,55852371,72214888,"77.68","105.88"]}
+{"a":"I1965.SG","b":"I2073.AG","kind":"link","ref":"study64/cross_site/I1965.SG_I2073.AG_c16_t1","span":[16,5900277,65865523,"11.89","86.63"]}
+{"a":"I11748.AG","b":"NVR001.SG","kind":"link","ref":"study64/cross_site_udg_minus/I11748.AG_NVR001.SG_c6_t1","span":[6,73898172,147500823,"86.46","151.59"]}
+{"a":"I11698.AG","b":"I14000.AG","kind":"link","ref":"study64/cross_site/I11698.AG_I14000.AG_c18_t1","span":[18,33063368,77891939,"54.88","119.54"]}
+{"a":"I11752.AG","b":"I32499.TW","kind":"link","ref":"study64/cross_site/I11752.AG_I32499.TW_c16_t1","span":[16,55873963,90100505,"74.26","134.94"]}
+{"a":"I25161.AG","b":"I32819.TW","kind":"link","ref":"study64/cross_site/I25161.AG_I32819.TW_c6_t1","span":[6,203888,24972729,"0.22","47.43"]}
+{"a":"BZT001_ss","b":"VRS008_ss","kind":"link","ref":"study64/cross_site_udg_minus/BZT001_ss_VRS008_ss_c9_t1","span":[9,219513,22966762,"0.16","44.64"]}
+{"a":"RISE516.SG","b":"RISE662.AG","kind":"link","ref":"study64/cross_site_udg_minus/RISE516.SG_RISE662.AG_c20_t1","span":[20,16734527,49990459,"39.77","75.96"]}
+{"a":"DZN004_ss","b":"NDZ005_ss","kind":"link","ref":"study64/cross_site_udg_minus/DZN004_ss_NDZ005_ss_c10_t1","span":[10,95408962,132244753,"119.17","172.37"]}
+{"a":"DZN004_ss","b":"NDZ005_ss","kind":"link","ref":"study64/cross_site_udg_minus/DZN004_ss_NDZ005_ss_c12_t2","span":[12,19943360,67857853,"36.82","81.23"]}
+{"a":"DZN004_ss","b":"NDZ005_ss","kind":"link","ref":"study64/cross_site_udg_minus/DZN004_ss_NDZ005_ss_c18_t3","span":[18,293519,11322741,"0.58","34.87"]}
+{"a":"I13698.AG","b":"I14000.AG","kind":"link","ref":"study64/cross_site/I13698.AG_I14000.AG_c2_t1","span":[2,70074,36961248,"0.03","57.44"]}
+{"a":"I13698.AG","b":"I14000.AG","kind":"link","ref":"study64/cross_site/I13698.AG_I14000.AG_c11_t2","span":[11,248046,18696407,"0.03","31.56"]}
+{"a":"STB001.AG","b":"mak026.SG","kind":"link","ref":"study64/cross_site_udg_minus/STB001.AG_mak026.SG_c9_t1","span":[9,88149573,126951284,"91.68","139.53"]}
+{"a":"RISE515.SG","b":"RISE516.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/RISE515.SG_RISE516.SG_c1_t1","span":[1,57356434,147365465,"81.63","150.74"]}
+{"a":"RISE515.SG","b":"RISE516.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/RISE515.SG_RISE516.SG_c2_t2","span":[2,105004,235369660,"0.05","247.4"]}
+{"a":"RISE515.SG","b":"RISE516.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/RISE515.SG_RISE516.SG_c3_t3","span":[3,13299836,101852224,"30.71","113.46"]}
+{"a":"RISE515.SG","b":"RISE516.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/RISE515.SG_RISE516.SG_c4_t4","span":[4,153860662,190765437,"154.13","212.98"]}
+{"a":"RISE515.SG","b":"RISE516.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/RISE515.SG_RISE516.SG_c7_t5","span":[7,145185,28353610,"0.36","45.45"]}
+{"a":"RISE515.SG","b":"RISE516.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/RISE515.SG_RISE516.SG_c9_t6","span":[9,219513,141011581,"0.16","168.24"]}
+{"a":"RISE515.SG","b":"RISE516.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/RISE515.SG_RISE516.SG_c11_t7","span":[11,20176986,95311422,"35.95","101.1"]}
+{"a":"RISE515.SG","b":"RISE516.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/RISE515.SG_RISE516.SG_c14_t8","span":[14,37307940,107180574,"34.45","117.05"]}
+{"a":"RISE515.SG","b":"RISE516.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/RISE515.SG_RISE516.SG_c16_t9","span":[16,16944296,90110762,"36.12","134.96"]}
+{"a":"RISE515.SG","b":"RISE516.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/RISE515.SG_RISE516.SG_c17_t10","span":[17,82935,81004818,"0.24","129.39"]}
+{"a":"C4780.AG","b":"CSP048.AG","kind":"link","ref":"study64/within_site_merge_udg_minus/C4780.AG_CSP048.AG_c1_t1","span":[1,846854,87528599,"0.33","113.44"]}
+{"a":"C4780.AG","b":"CSP048.AG","kind":"link","ref":"study64/within_site_merge_udg_minus/C4780.AG_CSP048.AG_c3_t2","span":[3,73627014,174944944,"100.96","184.97"]}
+{"a":"C4780.AG","b":"CSP048.AG","kind":"link","ref":"study64/within_site_merge_udg_minus/C4780.AG_CSP048.AG_c4_t3","span":[4,292486,156550645,"0.18","158.49"]}
+{"a":"C4780.AG","b":"CSP048.AG","kind":"link","ref":"study64/within_site_merge_udg_minus/C4780.AG_CSP048.AG_c6_t4","span":[6,237169,24972729,"0.39","47.43"]}
+{"a":"C4780.AG","b":"CSP048.AG","kind":"link","ref":"study64/within_site_merge_udg_minus/C4780.AG_CSP048.AG_c10_t5","span":[10,22790117,91964177,"45.19","115.44"]}
+{"a":"C4780.AG","b":"CSP048.AG","kind":"link","ref":"study64/within_site_merge_udg_minus/C4780.AG_CSP048.AG_c11_t6","span":[11,101181227,134876158,"107.95","159.52"]}
+{"a":"NEO236.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/NEO236.SG_NEO240.SG_c1_t1","span":[1,34811050,70910065,"58.47","99.21"]}
+{"a":"NEO236.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/NEO236.SG_NEO240.SG_c2_t2","span":[2,70074,53492182,"0.03","77.22"]}
+{"a":"NEO236.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/NEO236.SG_NEO240.SG_c4_t3","span":[4,121403974,180535536,"126.93","187.09"]}
+{"a":"NEO236.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/NEO236.SG_NEO240.SG_c7_t4","span":[7,19135314,73904112,"32.99","87.85"]}
+{"a":"NEO236.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/NEO236.SG_NEO240.SG_c8_t5","span":[8,13024945,57437426,"29.82","75.18"]}
+{"a":"NEO236.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/NEO236.SG_NEO240.SG_c14_t6","span":[14,36465641,107003598,"33.22","116.94"]}
+{"a":"GBSL18.AG","b":"GBSL3.AG","kind":"link","ref":"study64/within_site_merge_udg_minus/GBSL18.AG_GBSL3.AG_c8_t1","span":[8,13052751,128713873,"29.84","142.41"]}
+{"a":"GBSL18.AG","b":"GBSL3.AG","kind":"link","ref":"study64/within_site_merge_udg_minus/GBSL18.AG_GBSL3.AG_c19_t2","span":[19,7415064,58992001,"23.64","107.85"]}
+{"a":"b13-1.AG.SG","b":"b2a-1.AG.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/b13-1.AG.SG_b2a-1.AG.SG_c7_t1","span":[7,11884682,54844916,"21.08","77.9"]}
+{"a":"b13-1.AG.SG","b":"b2a-1.AG.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/b13-1.AG.SG_b2a-1.AG.SG_c8_t2","span":[8,227598,6914677,"0.04","18.28"]}
+{"a":"b13-1.AG.SG","b":"b2a-1.AG.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/b13-1.AG.SG_b2a-1.AG.SG_c15_t3","span":[15,22755167,48945678,"0.03","49.76"]}
+{"a":"b13-1.AG.SG","b":"b2a-1.AG.SG","kind":"link","ref":"study64/within_site_merge_udg_minus/b13-1.AG.SG_b2a-1.AG.SG_c15_t4","span":[15,86348365,102352429,"90.69","131.41"]}
+{"a":"I12628.AG","b":"I13260.AG","kind":"link","ref":"study64/within_site_merge/I12628.AG_I13260.AG_c12_t1","span":[12,5903406,126444538,"14.76","151.06"]}
+{"a":"BQ4614.AG","b":"BQ4624.AG","kind":"link","ref":"study64/within_site_merge_udg_minus/BQ4614.AG_BQ4624.AG_c6_t1","span":[6,203888,10976532,"0.22","24.98"]}
+{"a":"C050.AG","b":"C4778.AG","kind":"link","ref":"study64/within_site_merge_udg_minus/C050.AG_C4778.AG_c8_t1","span":[8,13085338,29630942,"29.85","58.46"]}
+{"a":"C050.AG","b":"C4778.AG","kind":"link","ref":"study64/within_site_merge_udg_minus/C050.AG_C4778.AG_c11_t2","span":[11,89917859,109093313,"96.25","114.11"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c1_t1","span":[1,842013,249164875,"0.31","278.04"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c2_t2","span":[2,21783,242937388,"0","263.4"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c3_t3","span":[3,107626,181496925,"0.02","192.24"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c4_t4","span":[4,292486,190394124,"0.18","211.74"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c5_t5","span":[5,93580,180661980,"0.03","203.96"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c6_t6","span":[6,9250997,170806171,"22.18","193"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c7_t7","span":[7,112797,159026731,"0.12","186.92"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c8_t8","span":[8,227598,123887907,"0.04","132.59"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c9_t9","span":[9,219513,141011581,"0.16","168.24"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c10_t10","span":[10,162102,133648716,"0.02","176.1"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c11_t11","span":[11,217140,134876158,"0.02","159.52"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c12_t12","span":[12,224328,133704501,"0.21","172.99"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c13_t13","span":[13,19527180,114990250,"0.64","127.21"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c14_t14","span":[14,20402096,107147269,"0.35","117.03"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c15_t15","span":[15,29227382,102336733,"22.66","131.4"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c16_t16","span":[16,16905304,90100505,"36.06","134.94"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c17_t17","span":[17,7936282,81004818,"19.51","129.39"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c18_t18","span":[18,277265,77891939,"0.57","119.54"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c19_t19","span":[19,348743,58992001,"0.17","107.85"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c20_t20","span":[20,6729212,62884659,"20.8","108.06"]}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2b-1.AG.SG_b7-1.AG.SG_c22_t21","span":[22,17099107,51162101,"0.91","73.55"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c1_t1","span":[1,1064979,249164875,"0.45","278.04"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c2_t2","span":[2,5173840,242937388,"9.7","263.4"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c3_t3","span":[3,147085,197815087,"0.04","224.54"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c4_t4","span":[4,20467455,179537555,"33.9","185.53"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c5_t5","span":[5,173192,180661980,"0.13","203.96"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c6_t6","span":[6,203888,170787561,"0.22","192.99"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c7_t7","span":[7,112797,159026731,"0.12","186.92"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c8_t8","span":[8,227598,146233885,"0.04","170.21"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c9_t9","span":[9,212447,141011581,"0.15","168.24"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c10_t10","span":[10,277232,135428265,"0.04","179.1"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c11_t11","span":[11,248046,134876158,"0.03","159.52"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c12_t12","span":[12,224328,133704501,"0.21","172.99"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c13_t13","span":[13,19311241,106725535,"0.33","108.04"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c14_t14","span":[14,20402096,107180574,"0.55","117.05"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c15_t15","span":[15,22883792,79451869,"6.29","83.48"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c16_t16","span":[16,113965,90106412,"0.02","134.95"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c17_t17","span":[17,82935,81018159,"0.24","129.41"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c18_t18","span":[18,277265,77891939,"0.57","119.54"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c19_t19","span":[19,14486544,59003632,"36.25","107.86"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c20_t20","span":[20,192069,62904567,"0.14","108.07"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c21_t21","span":[21,15231661,47986875,"1.25","62.25"]}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ1.AG_QLSZ2.AG_c22_t22","span":[22,17099107,51135595,"0.91","73.47"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c1_t1","span":[1,1064979,249164875,"0.45","278.04"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c2_t2","span":[2,70074,242937388,"0.03","263.4"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c3_t3","span":[3,147085,197815087,"0.04","224.54"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c4_t4","span":[4,214909,186594169,"0.17","202.76"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c5_t5","span":[5,93580,180661980,"0.03","203.96"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c6_t6","span":[6,256281,170806171,"0.42","193"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c7_t7","span":[7,112797,158946855,"0.12","186.68"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c8_t8","span":[8,227598,146233885,"0.04","170.21"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c9_t9","span":[9,204201,140774762,"0.14","168.15"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c10_t10","span":[10,277232,135428265,"0.04","179.1"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c11_t11","span":[11,248046,134876158,"0.03","159.52"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c12_t12","span":[12,199494,133704501,"0.15","172.99"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c13_t13","span":[13,95825391,112315592,"90.17","121.85"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c14_t14","span":[14,20526862,107180574,"0.89","117.05"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c15_t15","span":[15,22755167,102352429,"0.03","131.41"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c16_t16","span":[16,113965,90106412,"0.02","134.95"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c17_t17","span":[17,71853,77438911,"0.2","121.5"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c18_t18","span":[18,293519,77891939,"0.58","119.54"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c19_t19","span":[19,275688,59082639,"0.01","107.87"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c20_t20","span":[20,248926,62871658,"0.26","108.04"]}
+{"a":"I3260.AG","b":"I6900.AG","kind":"link","ref":"study64/within_site_rescue/I3260.AG_I6900.AG_c22_t21","span":[22,17099107,51114365,"0.91","73.46"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c1_t1","span":[1,842013,201355943,"0.31","205.38"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c2_t2","span":[2,70074,206211430,"0.03","207.74"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c3_t3","span":[3,107626,197775792,"0.02","224.53"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c4_t4","span":[4,292486,190765437,"0.18","212.98"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c5_t5","span":[5,93580,180676180,"0.03","203.97"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c6_t6","span":[6,203888,170878886,"0.22","193.01"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c7_t7","span":[7,112797,153635370,"0.12","173.09"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c8_t8","span":[8,227598,146233885,"0.04","170.21"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c9_t9","span":[9,219513,140819659,"0.16","168.16"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c10_t10","span":[10,277232,135428265,"0.04","179.1"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c11_t11","span":[11,198469,113928107,"0","118.85"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c12_t12","span":[12,199494,133704501,"0.15","172.99"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c13_t13","span":[13,19527180,114990250,"0.64","127.21"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c14_t14","span":[14,20480547,107180574,"0.7","117.05"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c15_t15","span":[15,27231451,102352429,"16.72","131.41"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c16_t16","span":[16,113965,90141477,"0.02","134.98"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c17_t17","span":[17,19679,81084522,"0","129.71"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c18_t18","span":[18,6280521,74449674,"19.02","111.3"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c19_t19","span":[19,348743,59082639,"0.17","107.87"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c20_t20","span":[20,124302,62904567,"0.08","108.07"]}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b1-1.AG.SG_b32-1.AG.SG_c22_t21","span":[22,17099107,51162101,"0.91","73.55"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c1_t1","span":[1,842013,249164875,"0.31","278.04"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c2_t2","span":[2,70074,242937388,"0.03","263.4"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c3_t3","span":[3,206775,171707923,"0.11","179.23"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c4_t4","span":[4,292486,190394124,"0.18","211.74"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c5_t5","span":[5,173192,180661980,"0.13","203.96"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c6_t6","span":[6,203888,170787561,"0.22","192.99"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c7_t7","span":[7,15071982,158946855,"26.74","186.68"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c8_t8","span":[8,227598,133979111,"0.04","149.61"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c9_t9","span":[9,253594,137126551,"0.18","157.38"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c10_t10","span":[10,277232,135428265,"0.04","179.1"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c11_t11","span":[11,248046,134876158,"0.03","159.52"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c13_t12","span":[13,19611008,114990250,"0.7","127.21"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c14_t13","span":[14,20480547,107147269,"0.7","117.03"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c15_t14","span":[15,22755167,102336733,"0.03","131.4"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c17_t15","span":[17,6052694,81018159,"15.31","129.41"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c18_t16","span":[18,277265,77891939,"0.57","119.54"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c19_t17","span":[19,280299,59082639,"0.02","107.87"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c20_t18","span":[20,248926,62871658,"0.26","108.04"]}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ3.AG_c22_t19","span":[22,17099107,51028255,"0.91","73.33"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c1_t1","span":[1,842013,249198193,"0.31","278.08"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c2_t2","span":[2,9952057,242937388,"21.31","263.4"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c3_t3","span":[3,8767642,197775792,"22.39","224.53"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c4_t4","span":[4,292486,190394124,"0.18","211.74"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c5_t5","span":[5,93580,180676180,"0.03","203.97"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c6_t6","span":[6,5557149,170806171,"13.86","193"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c8_t7","span":[8,227598,146233885,"0.04","170.21"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c9_t8","span":[9,219513,141011581,"0.16","168.24"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c10_t9","span":[10,277232,123882966,"0.04","151.42"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c11_t10","span":[11,248046,134876158,"0.03","159.52"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c12_t11","span":[12,199494,133704501,"0.15","172.99"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c13_t12","span":[13,19311241,114990250,"0.33","127.21"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c14_t13","span":[14,20402096,107180574,"0.35","117.05"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c15_t14","span":[15,22834166,102226333,"6.23","131.38"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c16_t15","span":[16,16877798,90141477,"35.96","134.98"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c17_t16","span":[17,19679,81084522,"0","129.71"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c18_t17","span":[18,277265,77891939,"0.57","119.54"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c19_t18","span":[19,348743,59082639,"0.17","107.87"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c20_t19","span":[20,124302,62904567,"0.08","108.07"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c21_t20","span":[21,14844368,47986875,"0.73","62.25"]}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b32-1.AG.SG_j15-2.SG_c22_t21","span":[22,23208519,51162101,"17.4","73.55"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c1_t1","span":[1,842013,249164875,"0.31","278.04"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c2_t2","span":[2,70074,242937388,"0.03","263.4"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c3_t3","span":[3,107626,192752645,"0.02","214.71"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c4_t4","span":[4,292486,190394124,"0.18","211.74"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c5_t5","span":[5,93580,180676180,"0.03","203.97"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c6_t6","span":[6,203888,170806171,"0.22","193"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c7_t7","span":[7,112797,159026731,"0.12","186.92"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c8_t8","span":[8,13085338,134552667,"29.85","151.07"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c9_t9","span":[9,219513,141005792,"0.16","168.23"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c10_t10","span":[10,277232,135428265,"0.04","179.1"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c11_t11","span":[11,3364309,134876158,"7.93","159.52"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c12_t12","span":[12,224328,133704501,"0.21","172.99"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c13_t13","span":[13,19311241,115053155,"0.33","127.22"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c14_t14","span":[14,20402096,107180574,"0.35","117.05"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c15_t15","span":[15,22755167,102226333,"0.03","131.38"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c16_t16","span":[16,5349135,90123448,"10.29","134.97"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c17_t17","span":[17,19679,81084522,"0","129.71"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c20_t18","span":[20,124302,62904567,"0.08","108.07"]}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b27-1.SG_b32-1.AG.SG_c21_t19","span":[21,14844368,48025794,"0.73","62.26"]}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM14.SG_c1_t1","span":[1,1148445,249100143,"0.72","278.01"]}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM14.SG_c2_t2","span":[2,70074,242917356,"0.03","263.38"]}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM14.SG_c3_t3","span":[3,8775441,197815087,"22.6","224.54"]}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM14.SG_c4_t4","span":[4,214909,190302089,"0.17","211.67"]}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM14.SG_c5_t5","span":[5,374777,180676180,"0.19","203.97"]}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM14.SG_c6_t6","span":[6,35001131,170787561,"54.03","192.99"]}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM14.SG_c7_t7","span":[7,145185,158878800,"0.36","186.58"]}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM14.SG_c8_t8","span":[8,13052751,145919126,"29.84","170.05"]}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM14.SG_c9_t9","span":[9,622512,141005792,"0.94","168.23"]}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM14.SG_c11_t10","span":[11,264363,134536000,"0.07","158.67"]}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM14.SG_c12_t11","span":[12,351043,133456478,"0.73","172.88"]}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM14.SG_c13_t12","span":[13,35140485,114990250,"32.86","127.21"]}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM14.SG_c15_t13","span":[15,29245128,102352429,"22.67","131.41"]}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM14.SG_c16_t14","span":[16,375900,90100505,"0.34","134.94"]}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM14.SG_c18_t15","span":[18,195644,77789522,"0.56","119.51"]}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM14.SG_c19_t16","span":[19,390341,48895957,"0.5","78.18"]}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM14.SG_c20_t17","span":[20,264231,62600621,"0.32","107.61"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c1_t1","span":[1,82023403,221147712,"108.18","232.32"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c2_t2","span":[2,21783,16246931,"0","32.87"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c2_t3","span":[2,77387208,158158514,"101.04","167.42"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c3_t4","span":[3,7024127,112090292,"18.34","122.4"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c3_t5","span":[3,174996757,197775792,"185.22","224.53"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c4_t6","span":[4,292486,25410643,"0.18","40.73"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c4_t7","span":[4,117612850,154486552,"124.8","155.56"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c5_t8","span":[5,188725,27289437,"0.14","42.91"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c5_t9","span":[5,109700753,168824991,"114.32","178"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c6_t10","span":[6,203888,170806171,"0.22","193"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c7_t11","span":[7,21729754,159015336,"36.78","186.91"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c8_t12","span":[8,13024945,123892069,"29.82","132.69"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c9_t13","span":[9,219513,110618817,"0.16","116.36"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c10_t14","span":[10,162102,77656021,"0.02","96.7"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c11_t15","span":[11,217140,134876158,"0.02","159.52"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c12_t16","span":[12,199494,133704501,"0.15","172.99"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c13_t17","span":[13,46326574,114990250,"47.49","127.21"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c14_t18","span":[14,20402096,107122969,"0.35","117.02"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c15_t19","span":[15,29277835,102352429,"22.68","131.41"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c16_t20","span":[16,16877798,90141477,"35.96","134.98"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c17_t21","span":[17,19679,32345908,"0","53.91"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c17_t22","span":[17,62484764,81004818,"88.41","129.39"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c18_t23","span":[18,277265,77891939,"0.57","119.54"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c19_t24","span":[19,280299,58992001,"0.02","107.85"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c20_t25","span":[20,5255159,62904567,"16.59","108.07"]}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b2b-1.AG.SG_c21_t26","span":[21,14844368,47986875,"0.73","62.25"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c1_t1","span":[1,846854,192431998,"0.33","198.26"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c2_t2","span":[2,167167,87058580,"0.06","109.78"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c2_t3","span":[2,184461787,242945356,"193.46","263.41"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c3_t4","span":[3,156526,167835966,"0.05","174.59"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c4_t5","span":[4,292486,146870683,"0.18","149.04"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c5_t6","span":[5,173192,166827462,"0.13","173.6"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c6_t7","span":[6,4745969,170806171,"12.16","193"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c7_t8","span":[7,145185,34217401,"0.36","54.65"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c7_t9","span":[7,82348011,159026731,"98.59","186.92"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c8_t10","span":[8,205505,146233885,"0.02","170.21"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c9_t11","span":[9,219513,140774762,"0.16","168.15"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c10_t12","span":[10,16025507,135428265,"36.18","179.1"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c11_t13","span":[11,248046,123438118,"0.03","136.38"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c12_t14","span":[12,199494,67876209,"0.15","81.27"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c13_t15","span":[13,19488893,59717107,"0.63","57.48"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c15_t16","span":[15,30964572,82460472,"26.01","88.65"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c16_t17","span":[16,55889566,90106412,"74.34","134.95"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c17_t18","span":[17,82935,81004818,"0.24","129.39"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c20_t19","span":[20,53746552,62826143,"83.99","107.99"]}
+{"a":"RISE516.SG","b":"RISE672.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE516.SG_RISE672.SG_c22_t20","span":[22,17099107,51135595,"0.91","73.47"]}
+{"a":"JinlianshanM29_2.SG","b":"JinlianshanM29_4_4.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/JinlianshanM29_2.SG_JinlianshanM29_4_4.AG_c1_t1","span":[1,149717647,248082312,"154.21","277.36"]}
+{"a":"JinlianshanM29_2.SG","b":"JinlianshanM29_4_4.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/JinlianshanM29_2.SG_JinlianshanM29_4_4.AG_c2_t2","span":[2,210482,242917356,"0.08","263.38"]}
+{"a":"JinlianshanM29_2.SG","b":"JinlianshanM29_4_4.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/JinlianshanM29_2.SG_JinlianshanM29_4_4.AG_c3_t3","span":[3,147085,197632375,"0.04","224.49"]}
+{"a":"JinlianshanM29_2.SG","b":"JinlianshanM29_4_4.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/JinlianshanM29_2.SG_JinlianshanM29_4_4.AG_c4_t4","span":[4,500244,190394124,"0.38","211.74"]}
+{"a":"JinlianshanM29_2.SG","b":"JinlianshanM29_4_4.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/JinlianshanM29_2.SG_JinlianshanM29_4_4.AG_c5_t5","span":[5,24890744,180661980,"40.89","203.96"]}
+{"a":"JinlianshanM29_2.SG","b":"JinlianshanM29_4_4.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/JinlianshanM29_2.SG_JinlianshanM29_4_4.AG_c6_t6","span":[6,208822,170806171,"0.25","193"]}
+{"a":"JinlianshanM29_2.SG","b":"JinlianshanM29_4_4.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/JinlianshanM29_2.SG_JinlianshanM29_4_4.AG_c7_t7","span":[7,200659,158878800,"0.46","186.58"]}
+{"a":"JinlianshanM29_2.SG","b":"JinlianshanM29_4_4.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/JinlianshanM29_2.SG_JinlianshanM29_4_4.AG_c8_t8","span":[8,13024945,146229532,"29.82","170.2"]}
+{"a":"JinlianshanM29_2.SG","b":"JinlianshanM29_4_4.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/JinlianshanM29_2.SG_JinlianshanM29_4_4.AG_c9_t9","span":[9,253594,140819659,"0.18","168.16"]}
+{"a":"JinlianshanM29_2.SG","b":"JinlianshanM29_4_4.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/JinlianshanM29_2.SG_JinlianshanM29_4_4.AG_c10_t10","span":[10,148325,134223709,"0.01","177.41"]}
+{"a":"JinlianshanM29_2.SG","b":"JinlianshanM29_4_4.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/JinlianshanM29_2.SG_JinlianshanM29_4_4.AG_c11_t11","span":[11,710567,69325111,"1.11","76.11"]}
+{"a":"JinlianshanM29_2.SG","b":"JinlianshanM29_4_4.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/JinlianshanM29_2.SG_JinlianshanM29_4_4.AG_c12_t12","span":[12,257695,133021393,"0.35","172.49"]}
+{"a":"JinlianshanM29_2.SG","b":"JinlianshanM29_4_4.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/JinlianshanM29_2.SG_JinlianshanM29_4_4.AG_c14_t13","span":[14,20402096,107147269,"0.35","117.03"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c1_t1","span":[1,62521305,201301906,"89.31","205.32"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c2_t2","span":[2,21783,229919774,"0","238.11"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c3_t3","span":[3,101744707,197775792,"113.27","224.53"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c4_t4","span":[4,292486,17133232,"0.18","30.89"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c4_t5","span":[4,84284198,183232270,"96.37","193.24"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c5_t6","span":[5,56457580,180661980,"68.1","203.96"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c6_t7","span":[6,203888,53402679,"0.22","76.37"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c6_t8","span":[6,124610320,170787561,"126.85","192.99"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c7_t9","span":[7,112797,95057510,"0.12","108.23"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c7_t10","span":[7,131370039,159026731,"138.79","186.92"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c8_t11","span":[8,300029,82027672,"0.28","98.2"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c9_t12","span":[9,17632994,141011581,"37.19","168.24"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c10_t13","span":[10,277232,72195439,"0.04","91.74"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c11_t14","span":[11,248046,134876158,"0.03","159.52"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c13_t15","span":[13,19611008,114990250,"0.7","127.21"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c14_t16","span":[14,38717988,82331671,"35.8","76.68"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c16_t17","span":[16,113965,90100505,"0.02","134.94"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c17_t18","span":[17,82935,53270820,"0.24","76.93"]}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ13.AG_c19_t19","span":[19,280299,54070162,"0.02","92.83"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c1_t1","span":[1,13793207,175352218,"25.87","183.67"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c2_t2","span":[2,21783,87084918,"0","109.84"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c2_t3","span":[2,217561467,242937388,"220.87","263.4"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c3_t4","span":[3,107626,191874692,"0.02","212.61"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c4_t5","span":[4,292486,190838074,"0.18","213"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c5_t6","span":[5,93580,77933091,"0.03","89.04"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c5_t7","span":[5,126991456,180692321,"132.48","203.98"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c6_t8","span":[6,73864203,132919948,"86.43","135.6"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c8_t9","span":[8,13024945,146233885,"29.82","170.21"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c10_t10","span":[10,277232,99637581,"0.04","123.01"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c11_t11","span":[11,12145773,27783523,"23.95","46.25"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c11_t12","span":[11,115619704,134876158,"121.74","159.52"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c14_t13","span":[14,20402096,107226016,"0.35","117.09"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c16_t14","span":[16,64205743,90100505,"85.23","134.94"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c18_t15","span":[18,11409439,77998351,"35.52","119.56"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c19_t16","span":[19,280299,53236380,"0.02","89.73"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c20_t17","span":[20,22781203,62904567,"48.72","108.07"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c21_t18","span":[21,14901920,38034172,"0.81","40.23"]}
+{"a":"I10873.SG","b":"I10874.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10873.SG_I10874.AG_c22_t19","span":[22,21798717,51156706,"13.84","73.54"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c1_t1","span":[1,842013,70931286,"0.31","99.23"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c1_t2","span":[1,107555108,218742980,"132.12","230.22"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c2_t3","span":[2,70074,50188945,"0.03","74.4"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c2_t4","span":[2,75652097,226669669,"98.98","233.41"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c3_t5","span":[3,107626,26851357,"0.02","47.73"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c4_t6","span":[4,292486,190765437,"0.18","212.98"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c5_t7","span":[5,93580,168824991,"0.03","178"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c6_t8","span":[6,203888,94113536,"0.22","101.26"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c7_t9","span":[7,112797,159015336,"0.12","186.91"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c8_t10","span":[8,227598,6913850,"0.04","18.26"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c8_t11","span":[8,72290286,146233885,"89.43","170.21"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c9_t12","span":[9,112058379,141011581,"118.75","168.24"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c10_t13","span":[10,19614692,135428265,"41.91","179.1"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c11_t14","span":[11,60536854,134876158,"69.02","159.52"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c12_t15","span":[12,199494,22244696,"0.15","40.1"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c12_t16","span":[12,115073796,133704501,"131.72","172.99"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c13_t17","span":[13,47438574,114990250,"49.98","127.21"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c14_t18","span":[14,20402096,107180574,"0.35","117.05"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c15_t19","span":[15,63232401,102352429,"67.21","131.41"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c16_t20","span":[16,79126517,90141477,"103.02","134.98"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c17_t21","span":[17,66163231,81084522,"94","129.71"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c20_t22","span":[20,124302,62904567,"0.08","108.07"]}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/b2a-1.AG.SG_b32-1.AG.SG_c22_t23","span":[22,17099107,51162101,"0.91","73.55"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c1_t1","span":[1,846854,102259707,"0.33","128.13"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c1_t2","span":[1,156848918,226521084,"160.11","236.4"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c2_t3","span":[2,70074,121538511,"0.03","134.28"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c4_t4","span":[4,17280521,95444407,"31.24","105.27"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c5_t5","span":[5,173192,164710462,"0.13","170.18"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c6_t6","span":[6,203888,44457479,"0.22","68.9"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c7_t7","span":[7,37538795,158773703,"59.29","186.51"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c8_t8","span":[8,300029,146233885,"0.28","170.21"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c9_t9","span":[9,14339756,141011581,"31.13","168.24"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c10_t10","span":[10,81854145,135377448,"103.79","179.09"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c11_t11","span":[11,37148371,134876158,"57.48","159.52"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c12_t12","span":[12,257695,92658293,"0.35","103.99"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c14_t13","span":[14,20480547,83920873,"0.7","78.31"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c15_t14","span":[15,22883792,39668856,"6.29","42.37"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c16_t15","span":[16,5225021,90106412,"9.95","134.95"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c17_t16","span":[17,55608069,77438911,"82.11","121.5"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c18_t17","span":[18,54314411,77891939,"74.87","119.54"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c20_t18","span":[20,248926,62826143,"0.26","107.99"]}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ7.AG_c22_t19","span":[22,34359717,51094957,"37.62","73.45"]}
+{"a":"XingyiM18.SG","b":"XingyiM19.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM18.SG_XingyiM19.SG_c1_t1","span":[1,846854,249182887,"0.33","278.07"]}
+{"a":"XingyiM18.SG","b":"XingyiM19.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM18.SG_XingyiM19.SG_c2_t2","span":[2,21783,242917356,"0","263.38"]}
+{"a":"XingyiM18.SG","b":"XingyiM19.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM18.SG_XingyiM19.SG_c3_t3","span":[3,54102047,158687897,"70.21","170.07"]}
+{"a":"XingyiM18.SG","b":"XingyiM19.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM18.SG_XingyiM19.SG_c4_t4","span":[4,504012,174462531,"0.39","177"]}
+{"a":"XingyiM18.SG","b":"XingyiM19.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM18.SG_XingyiM19.SG_c6_t5","span":[6,100655668,170632870,"105.9","192.87"]}
+{"a":"XingyiM18.SG","b":"XingyiM19.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM18.SG_XingyiM19.SG_c7_t6","span":[7,145185,37466970,"0.36","58.76"]}
+{"a":"XingyiM18.SG","b":"XingyiM19.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM18.SG_XingyiM19.SG_c8_t7","span":[8,297118,6899209,"0.27","18.25"]}
+{"a":"XingyiM18.SG","b":"XingyiM19.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM18.SG_XingyiM19.SG_c8_t8","span":[8,26136718,146293086,"53.64","170.22"]}
+{"a":"XingyiM18.SG","b":"XingyiM19.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM18.SG_XingyiM19.SG_c10_t9","span":[10,277232,73023015,"0.04","93.52"]}
+{"a":"XingyiM18.SG","b":"XingyiM19.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM18.SG_XingyiM19.SG_c11_t10","span":[11,248046,84167697,"0.03","92.26"]}
+{"a":"XingyiM18.SG","b":"XingyiM19.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM18.SG_XingyiM19.SG_c12_t11","span":[12,257695,113709927,"0.35","128.91"]}
+{"a":"XingyiM18.SG","b":"XingyiM19.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM18.SG_XingyiM19.SG_c14_t12","span":[14,20526862,65144867,"0.89","58.99"]}
+{"a":"XingyiM18.SG","b":"XingyiM19.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM18.SG_XingyiM19.SG_c15_t13","span":[15,23007274,102104079,"6.76","131.19"]}
+{"a":"XingyiM18.SG","b":"XingyiM19.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM18.SG_XingyiM19.SG_c16_t14","span":[16,19043183,61061694,"39.58","81.94"]}
+{"a":"XingyiM18.SG","b":"XingyiM19.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM18.SG_XingyiM19.SG_c18_t15","span":[18,293519,55566677,"0.58","76.73"]}
+{"a":"XingyiM18.SG","b":"XingyiM19.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM18.SG_XingyiM19.SG_c20_t16","span":[20,30673424,62701627,"51.99","107.7"]}
+{"a":"RISE670.SG","b":"RISE674.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE670.SG_RISE674.SG_c2_t1","span":[2,70074,230530048,"0.03","239.53"]}
+{"a":"RISE670.SG","b":"RISE674.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE670.SG_RISE674.SG_c3_t2","span":[3,24369411,119095949,"44.25","130.78"]}
+{"a":"RISE670.SG","b":"RISE674.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE670.SG_RISE674.SG_c4_t3","span":[4,84284198,190765437,"96.37","212.98"]}
+{"a":"RISE670.SG","b":"RISE674.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE670.SG_RISE674.SG_c5_t4","span":[5,22518387,96462244,"38.21","104.96"]}
+{"a":"RISE670.SG","b":"RISE674.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE670.SG_RISE674.SG_c6_t5","span":[6,90811965,146991069,"97.35","151.01"]}
+{"a":"RISE670.SG","b":"RISE674.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE670.SG_RISE674.SG_c9_t6","span":[9,7239415,136305552,"16.9","153.78"]}
+{"a":"RISE670.SG","b":"RISE674.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE670.SG_RISE674.SG_c10_t7","span":[10,26896432,107815603,"50.76","129"]}
+{"a":"RISE670.SG","b":"RISE674.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE670.SG_RISE674.SG_c11_t8","span":[11,264363,103918740,"0.07","110.3"]}
+{"a":"RISE670.SG","b":"RISE674.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE670.SG_RISE674.SG_c12_t9","span":[12,47744402,133704501,"61.07","172.99"]}
+{"a":"RISE670.SG","b":"RISE674.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE670.SG_RISE674.SG_c14_t10","span":[14,20512610,107147269,"0.88","117.03"]}
+{"a":"RISE670.SG","b":"RISE674.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE670.SG_RISE674.SG_c15_t11","span":[15,46302049,102352429,"47.14","131.41"]}
+{"a":"RISE670.SG","b":"RISE674.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE670.SG_RISE674.SG_c16_t12","span":[16,212649,86797280,"0.12","128.25"]}
+{"a":"RISE670.SG","b":"RISE674.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE670.SG_RISE674.SG_c17_t13","span":[17,12676375,77483425,"32.9","121.78"]}
+{"a":"RISE670.SG","b":"RISE674.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE670.SG_RISE674.SG_c20_t14","span":[20,161477,49594521,"0.11","74.73"]}
+{"a":"XingyiM4.SG","b":"XingyiM5.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM4.SG_XingyiM5.AG_c1_t1","span":[1,842013,53585723,"0.31","75.28"]}
+{"a":"XingyiM4.SG","b":"XingyiM5.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM4.SG_XingyiM5.AG_c1_t2","span":[1,204943033,249164875,"212.07","278.04"]}
+{"a":"XingyiM4.SG","b":"XingyiM5.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM4.SG_XingyiM5.AG_c2_t3","span":[2,95639504,242917356,"113.82","263.38"]}
+{"a":"XingyiM4.SG","b":"XingyiM5.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM4.SG_XingyiM5.AG_c3_t4","span":[3,149009839,197815087,"161.05","224.54"]}
+{"a":"XingyiM4.SG","b":"XingyiM5.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM4.SG_XingyiM5.AG_c7_t5","span":[7,90838866,158878800,"104.39","186.58"]}
+{"a":"XingyiM4.SG","b":"XingyiM5.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM4.SG_XingyiM5.AG_c9_t6","span":[9,270321,141011581,"0.19","168.24"]}
+{"a":"XingyiM4.SG","b":"XingyiM5.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM4.SG_XingyiM5.AG_c10_t7","span":[10,3441894,110203232,"7","131.38"]}
+{"a":"XingyiM4.SG","b":"XingyiM5.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM4.SG_XingyiM5.AG_c11_t8","span":[11,549946,134905781,"0.99","159.53"]}
+{"a":"XingyiM4.SG","b":"XingyiM5.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM4.SG_XingyiM5.AG_c12_t9","span":[12,199494,133704501,"0.15","172.99"]}
+{"a":"XingyiM4.SG","b":"XingyiM5.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM4.SG_XingyiM5.AG_c14_t10","span":[14,20480547,107147269,"0.7","117.03"]}
+{"a":"XingyiM4.SG","b":"XingyiM5.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM4.SG_XingyiM5.AG_c22_t11","span":[22,17099107,51064416,"0.91","73.36"]}
+{"a":"NEO236.SG","b":"NEO238.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO236.SG_NEO238.SG_c2_t1","span":[2,16504085,151210898,"33.44","161.93"]}
+{"a":"NEO236.SG","b":"NEO238.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO236.SG_NEO238.SG_c3_t2","span":[3,206775,44083692,"0.11","65.86"]}
+{"a":"NEO236.SG","b":"NEO238.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO236.SG_NEO238.SG_c4_t3","span":[4,25993550,181774239,"42.8","189.46"]}
+{"a":"NEO236.SG","b":"NEO238.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO236.SG_NEO238.SG_c6_t4","span":[6,203888,167052048,"0.22","185.7"]}
+{"a":"NEO236.SG","b":"NEO238.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO236.SG_NEO238.SG_c8_t5","span":[8,300029,146173605,"0.28","170.19"]}
+{"a":"NEO236.SG","b":"NEO238.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO236.SG_NEO238.SG_c10_t6","span":[10,48402852,135428265,"67.55","179.1"]}
+{"a":"NEO236.SG","b":"NEO238.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO236.SG_NEO238.SG_c11_t7","span":[11,264363,32219851,"0.07","48.65"]}
+{"a":"NEO236.SG","b":"NEO238.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO236.SG_NEO238.SG_c14_t8","span":[14,32392150,105663187,"24","115.14"]}
+{"a":"NEO236.SG","b":"NEO238.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO236.SG_NEO238.SG_c15_t9","span":[15,22755167,102352429,"0.03","131.41"]}
+{"a":"NEO236.SG","b":"NEO238.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO236.SG_NEO238.SG_c18_t10","span":[18,22138949,66063511,"44.18","92.81"]}
+{"a":"NEO236.SG","b":"NEO238.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO236.SG_NEO238.SG_c19_t11","span":[19,367348,58741194,"0.23","107.48"]}
+{"a":"DA340.SG","b":"DA341.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DA340.SG_DA341.SG_c1_t1","span":[1,88056810,147296231,"114.86","150.67"]}
+{"a":"DA340.SG","b":"DA341.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DA340.SG_DA341.SG_c2_t2","span":[2,133130524,197122493,"146.13","201.4"]}
+{"a":"DA340.SG","b":"DA341.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DA340.SG_DA341.SG_c3_t3","span":[3,147085,72160597,"0.04","97.33"]}
+{"a":"DA340.SG","b":"DA341.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DA340.SG_DA341.SG_c4_t4","span":[4,105160744,182713919,"113.4","191.66"]}
+{"a":"DA340.SG","b":"DA341.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DA340.SG_DA341.SG_c7_t5","span":[7,139113,159015336,"0.33","186.91"]}
+{"a":"DA340.SG","b":"DA341.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DA340.SG_DA341.SG_c9_t6","span":[9,21701420,141005792,"43.12","168.23"]}
+{"a":"DA340.SG","b":"DA341.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DA340.SG_DA341.SG_c12_t7","span":[12,199494,93420625,"0.15","104.92"]}
+{"a":"DA340.SG","b":"DA341.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DA340.SG_DA341.SG_c14_t8","span":[14,20526862,106761320,"0.89","116.73"]}
+{"a":"DA340.SG","b":"DA341.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DA340.SG_DA341.SG_c15_t9","span":[15,22755167,68679181,"0.03","72.45"]}
+{"a":"DA340.SG","b":"DA341.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DA340.SG_DA341.SG_c16_t10","span":[16,235490,90074085,"0.15","134.91"]}
+{"a":"DA340.SG","b":"DA341.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DA340.SG_DA341.SG_c18_t11","span":[18,277265,8162613,"0.57","24.72"]}
+{"a":"DA340.SG","b":"DA341.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DA340.SG_DA341.SG_c18_t12","span":[18,46551858,67309928,"68.25","95.2"]}
+{"a":"DA340.SG","b":"DA341.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DA340.SG_DA341.SG_c19_t13","span":[19,275688,59082639,"0.01","107.87"]}
+{"a":"RISE515.SG","b":"RISE673.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE515.SG_RISE673.SG_c1_t1","span":[1,1148445,229036149,"0.72","237.81"]}
+{"a":"RISE515.SG","b":"RISE673.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE515.SG_RISE673.SG_c2_t2","span":[2,43531304,112000058,"65.17","125.26"]}
+{"a":"RISE515.SG","b":"RISE673.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE515.SG_RISE673.SG_c3_t3","span":[3,147085,140089029,"0.04","150.97"]}
+{"a":"RISE515.SG","b":"RISE673.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE515.SG_RISE673.SG_c4_t4","span":[4,69599531,188108983,"82.34","207"]}
+{"a":"RISE515.SG","b":"RISE673.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE515.SG_RISE673.SG_c7_t5","span":[7,200659,158878800,"0.46","186.58"]}
+{"a":"RISE515.SG","b":"RISE673.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE515.SG_RISE673.SG_c9_t6","span":[9,473379,139648721,"0.67","167.2"]}
+{"a":"RISE515.SG","b":"RISE673.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE515.SG_RISE673.SG_c12_t7","span":[12,257695,116196721,"0.35","134.85"]}
+{"a":"RISE515.SG","b":"RISE673.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE515.SG_RISE673.SG_c17_t8","span":[17,5817549,80941538,"14.31","129.32"]}
+{"a":"RISE515.SG","b":"RISE673.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/RISE515.SG_RISE673.SG_c21_t9","span":[21,15638713,47961386,"1.92","62.23"]}
+{"a":"ATK003_ss","b":"ATK004_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK003_ss_ATK004_ss_c1_t1","span":[1,1099307,237194922,"0.51","253.71"]}
+{"a":"ATK003_ss","b":"ATK004_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK003_ss_ATK004_ss_c2_t2","span":[2,20705907,40270817,"38.71","61.22"]}
+{"a":"ATK003_ss","b":"ATK004_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK003_ss_ATK004_ss_c5_t3","span":[5,24549616,91903948,"40.16","101.58"]}
+{"a":"ATK003_ss","b":"ATK004_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK003_ss_ATK004_ss_c8_t4","span":[8,13024945,146233885,"29.82","170.21"]}
+{"a":"ATK003_ss","b":"ATK004_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK003_ss_ATK004_ss_c9_t5","span":[9,8889412,116724405,"21.16","125.38"]}
+{"a":"ATK003_ss","b":"ATK004_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK003_ss_ATK004_ss_c10_t6","span":[10,23381422,135340829,"45.69","179.06"]}
+{"a":"ATK003_ss","b":"ATK004_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK003_ss_ATK004_ss_c11_t7","span":[11,249097,113995628,"0.05","119.2"]}
+{"a":"ATK003_ss","b":"ATK004_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK003_ss_ATK004_ss_c16_t8","span":[16,113965,73508725,"0.02","92.28"]}
+{"a":"ATK003_ss","b":"ATK004_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK003_ss_ATK004_ss_c17_t9","span":[17,54155702,80964148,"78.68","129.34"]}
+{"a":"ATK003_ss","b":"ATK004_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK003_ss_ATK004_ss_c18_t10","span":[18,36111653,77891939,"57.43","119.54"]}
+{"a":"ATK003_ss","b":"ATK004_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK003_ss_ATK004_ss_c20_t11","span":[20,161477,62904567,"0.11","108.07"]}
+{"a":"AG3016_ss","b":"AG3019_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/AG3016_ss_AG3019_ss_c1_t1","span":[1,846854,168105496,"0.33","177.19"]}
+{"a":"AG3016_ss","b":"AG3019_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/AG3016_ss_AG3019_ss_c3_t2","span":[3,19842997,171581573,"38.26","179.01"]}
+{"a":"AG3016_ss","b":"AG3019_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/AG3016_ss_AG3019_ss_c4_t3","span":[4,292486,165721118,"0.18","168.11"]}
+{"a":"AG3016_ss","b":"AG3019_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/AG3016_ss_AG3019_ss_c5_t4","span":[5,93580,31976593,"0.03","49.28"]}
+{"a":"AG3016_ss","b":"AG3019_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/AG3016_ss_AG3019_ss_c6_t5","span":[6,35021517,108246298,"54.04","114.32"]}
+{"a":"AG3016_ss","b":"AG3019_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/AG3016_ss_AG3019_ss_c7_t6","span":[7,14209139,73420940,"24.95","87.26"]}
+{"a":"AG3016_ss","b":"AG3019_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/AG3016_ss_AG3019_ss_c10_t7","span":[10,64202451,135340829,"83.57","179.06"]}
+{"a":"AG3016_ss","b":"AG3019_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/AG3016_ss_AG3019_ss_c13_t8","span":[13,23072446,114973308,"8.57","127.2"]}
+{"a":"AG3016_ss","b":"AG3019_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/AG3016_ss_AG3019_ss_c17_t9","span":[17,12674871,80964148,"32.89","129.34"]}
+{"a":"AG3016_ss","b":"AG3019_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/AG3016_ss_AG3019_ss_c18_t10","span":[18,28803532,77891939,"51.31","119.54"]}
+{"a":"NEO238.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO238.SG_NEO240.SG_c1_t1","span":[1,846854,54587121,"0.33","76.74"]}
+{"a":"NEO238.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO238.SG_NEO240.SG_c3_t2","span":[3,118098911,141338617,"130.11","152.52"]}
+{"a":"NEO238.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO238.SG_NEO240.SG_c5_t3","span":[5,76515808,121429808,"87.49","125.23"]}
+{"a":"NEO238.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO238.SG_NEO240.SG_c7_t4","span":[7,139113,45519401,"0.33","68.54"]}
+{"a":"NEO238.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO238.SG_NEO240.SG_c8_t5","span":[8,41169504,72242022,"68.42","89.05"]}
+{"a":"NEO238.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO238.SG_NEO240.SG_c10_t6","span":[10,277232,31897654,"0.04","57.88"]}
+{"a":"NEO238.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO238.SG_NEO240.SG_c11_t7","span":[11,91151401,134905781,"96.85","159.53"]}
+{"a":"NEO238.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO238.SG_NEO240.SG_c13_t8","span":[13,33002707,114973308,"29.78","127.2"]}
+{"a":"NEO238.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO238.SG_NEO240.SG_c16_t9","span":[16,51120983,90100505,"63.81","134.94"]}
+{"a":"NEO238.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/NEO238.SG_NEO240.SG_c20_t10","span":[20,63231,43335063,"0","64.9"]}
+{"a":"ATK001_ss","b":"ATK004_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK001_ss_ATK004_ss_c1_t1","span":[1,150504947,205343648,"154.7","212.56"]}
+{"a":"ATK001_ss","b":"ATK004_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK001_ss_ATK004_ss_c6_t2","span":[6,203888,170806171,"0.22","193"]}
+{"a":"ATK001_ss","b":"ATK004_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK001_ss_ATK004_ss_c8_t3","span":[8,297118,146173605,"0.27","170.19"]}
+{"a":"ATK001_ss","b":"ATK004_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK001_ss_ATK004_ss_c16_t4","span":[16,235490,90021294,"0.15","134.86"]}
+{"a":"XingyiM11.SG","b":"XingyiM12.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM12.SG_c2_t1","span":[2,37136517,75652137,"57.82","99.01"]}
+{"a":"XingyiM11.SG","b":"XingyiM12.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM12.SG_c7_t2","span":[7,45250584,116028923,"68.36","128.12"]}
+{"a":"XingyiM11.SG","b":"XingyiM12.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM12.SG_c9_t3","span":[9,253594,38678740,"0.18","64.44"]}
+{"a":"XingyiM11.SG","b":"XingyiM12.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM12.SG_c10_t4","span":[10,93299295,135340829,"117.2","179.06"]}
+{"a":"XingyiM11.SG","b":"XingyiM12.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM12.SG_c13_t5","span":[13,27501622,115053155,"18.48","127.22"]}
+{"a":"XingyiM11.SG","b":"XingyiM12.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM12.SG_c15_t6","span":[15,90857411,102105797,"98.62","131.24"]}
+{"a":"XingyiM11.SG","b":"XingyiM12.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM11.SG_XingyiM12.SG_c16_t7","span":[16,29825126,90081660,"58.53","134.92"]}
+{"a":"XingyiM19.SG","b":"XingyiM4.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM19.SG_XingyiM4.SG_c1_t1","span":[1,54838129,249198193,"77.47","278.08"]}
+{"a":"XingyiM19.SG","b":"XingyiM4.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM19.SG_XingyiM4.SG_c3_t2","span":[3,76065932,172549646,"103.7","181.26"]}
+{"a":"XingyiM19.SG","b":"XingyiM4.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM19.SG_XingyiM4.SG_c5_t3","span":[5,133243026,180661980,"136.4","203.96"]}
+{"a":"XingyiM19.SG","b":"XingyiM4.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM19.SG_XingyiM4.SG_c6_t4","span":[6,1649383,151069579,"5.06","157.17"]}
+{"a":"yak022.SG","b":"yak024.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/yak022.SG_yak024.SG_c1_t1","span":[1,842013,34790295,"0.31","58.29"]}
+{"a":"yak022.SG","b":"yak024.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/yak022.SG_yak024.SG_c1_t2","span":[1,163344863,193451609,"169.4","199.21"]}
+{"a":"yak022.SG","b":"yak024.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/yak022.SG_yak024.SG_c4_t3","span":[4,113971374,190394124,"121.48","211.74"]}
+{"a":"yak022.SG","b":"yak024.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/yak022.SG_yak024.SG_c5_t4","span":[5,42873580,93789309,"61.33","102.55"]}
+{"a":"yak022.SG","b":"yak024.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/yak022.SG_yak024.SG_c6_t5","span":[6,10252225,42369541,"23.77","65.11"]}
+{"a":"yak022.SG","b":"yak024.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/yak022.SG_yak024.SG_c9_t6","span":[9,219513,111469933,"0.16","117.93"]}
+{"a":"yak022.SG","b":"yak024.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/yak022.SG_yak024.SG_c15_t7","span":[15,45423889,102352429,"46.05","131.41"]}
+{"a":"yak022.SG","b":"yak024.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/yak022.SG_yak024.SG_c20_t8","span":[20,124302,58757183,"0.08","97.48"]}
+{"a":"XingyiM5.AG","b":"XingyiW4.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM5.AG_XingyiW4.SG_c2_t1","span":[2,105004,121670617,"0.05","134.81"]}
+{"a":"XingyiM5.AG","b":"XingyiW4.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM5.AG_XingyiW4.SG_c3_t2","span":[3,147085,28954804,"0.04","50.14"]}
+{"a":"XingyiM5.AG","b":"XingyiW4.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM5.AG_XingyiW4.SG_c9_t3","span":[9,71040170,141005792,"69.72","168.23"]}
+{"a":"XingyiM5.AG","b":"XingyiW4.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM5.AG_XingyiW4.SG_c10_t4","span":[10,432058,127373137,"0.1","159.37"]}
+{"a":"XingyiM5.AG","b":"XingyiW4.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM5.AG_XingyiW4.SG_c19_t5","span":[19,304475,54022114,"0.15","92.7"]}
+{"a":"QLSZ10.AG","b":"QLSZ8.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ8.AG_c5_t1","span":[5,38725043,180661980,"59.06","203.96"]}
+{"a":"QLSZ10.AG","b":"QLSZ8.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ8.AG_c6_t2","span":[6,35021517,170806171,"54.04","193"]}
+{"a":"QLSZ10.AG","b":"QLSZ8.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ8.AG_c7_t3","span":[7,46248339,113707787,"69.41","126.72"]}
+{"a":"QLSZ10.AG","b":"QLSZ8.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/QLSZ10.AG_QLSZ8.AG_c9_t4","span":[9,212447,92843971,"0.15","98.28"]}
+{"a":"XingyiM1.SG","b":"XingyiM2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM1.SG_XingyiM2.SG_c1_t1","span":[1,158112555,249100143,"162.08","278.01"]}
+{"a":"XingyiM1.SG","b":"XingyiM2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM1.SG_XingyiM2.SG_c7_t2","span":[7,186107,135718980,"0.42","143"]}
+{"a":"XingyiM1.SG","b":"XingyiM2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM1.SG_XingyiM2.SG_c10_t3","span":[10,277232,80855099,"0.04","101.7"]}
+{"a":"XingyiM1.SG","b":"XingyiM2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM1.SG_XingyiM2.SG_c11_t4","span":[11,19044093,69486244,"32.25","76.28"]}
+{"a":"XingyiM1.SG","b":"XingyiM2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM1.SG_XingyiM2.SG_c16_t5","span":[16,71350049,90021294,"90.33","134.86"]}
+{"a":"YPN001.SG","b":"YPN027.SG","kind":"link","ref":"study64/within_site_rescue/YPN001.SG_YPN027.SG_c3_t1","span":[3,22301429,197303808,"41.75","224.02"]}
+{"a":"YPN001.SG","b":"YPN027.SG","kind":"link","ref":"study64/within_site_rescue/YPN001.SG_YPN027.SG_c4_t2","span":[4,321902,190071985,"0.36","211.38"]}
+{"a":"YPN001.SG","b":"YPN027.SG","kind":"link","ref":"study64/within_site_rescue/YPN001.SG_YPN027.SG_c6_t3","span":[6,124708662,170737140,"127.06","192.91"]}
+{"a":"YPN001.SG","b":"YPN027.SG","kind":"link","ref":"study64/within_site_rescue/YPN001.SG_YPN027.SG_c12_t4","span":[12,68974606,133704501,"83.62","172.99"]}
+{"a":"I11732.AG","b":"I26227.AG","kind":"link","ref":"study64/within_site_rescue/I11732.AG_I26227.AG_c1_t1","span":[1,1064979,35162382,"0.45","58.96"]}
+{"a":"I11732.AG","b":"I26227.AG","kind":"link","ref":"study64/within_site_rescue/I11732.AG_I26227.AG_c6_t2","span":[6,471608,46080356,"1.03","70.84"]}
+{"a":"I11732.AG","b":"I26227.AG","kind":"link","ref":"study64/within_site_rescue/I11732.AG_I26227.AG_c7_t3","span":[7,9490281,158946855,"17.77","186.68"]}
+{"a":"I11732.AG","b":"I26227.AG","kind":"link","ref":"study64/within_site_rescue/I11732.AG_I26227.AG_c12_t4","span":[12,224328,92873078,"0.21","104.55"]}
+{"a":"I11732.AG","b":"I26227.AG","kind":"link","ref":"study64/within_site_rescue/I11732.AG_I26227.AG_c14_t5","span":[14,52182406,107180574,"45.16","117.05"]}
+{"a":"ATK004_ss","b":"ATK006_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK004_ss_ATK006_ss_c3_t1","span":[3,29729538,62233769,"51.89","81.53"]}
+{"a":"ATK004_ss","b":"ATK006_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK004_ss_ATK006_ss_c4_t2","span":[4,8252499,95444407,"20.07","105.27"]}
+{"a":"ATK004_ss","b":"ATK006_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK004_ss_ATK006_ss_c8_t3","span":[8,407777,21512427,"0.38","45.53"]}
+{"a":"ATK004_ss","b":"ATK006_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK004_ss_ATK006_ss_c18_t4","span":[18,66541652,77891939,"93.91","119.54"]}
+{"a":"I2138.AG","b":"I2139.SG","kind":"link","ref":"study64/within_site_rescue/I2138.AG_I2139.SG_c1_t1","span":[1,181510739,231273550,"190.16","241.48"]}
+{"a":"I2138.AG","b":"I2139.SG","kind":"link","ref":"study64/within_site_rescue/I2138.AG_I2139.SG_c3_t2","span":[3,118544774,148936749,"130.41","160.77"]}
+{"a":"I2138.AG","b":"I2139.SG","kind":"link","ref":"study64/within_site_rescue/I2138.AG_I2139.SG_c5_t3","span":[5,89046222,148120217,"99.95","151.7"]}
+{"a":"I2138.AG","b":"I2139.SG","kind":"link","ref":"study64/within_site_rescue/I2138.AG_I2139.SG_c7_t4","span":[7,112797,50881822,"0.12","74.57"]}
+{"a":"I2138.AG","b":"I2139.SG","kind":"link","ref":"study64/within_site_rescue/I2138.AG_I2139.SG_c9_t5","span":[9,92689131,137582724,"98.18","159.48"]}
+{"a":"I2138.AG","b":"I2139.SG","kind":"link","ref":"study64/within_site_rescue/I2138.AG_I2139.SG_c13_t6","span":[13,92607374,114990250,"85.64","127.21"]}
+{"a":"I2138.AG","b":"I2139.SG","kind":"link","ref":"study64/within_site_rescue/I2138.AG_I2139.SG_c20_t7","span":[20,5242599,46840999,"16.58","70.86"]}
+{"a":"yak022.SG","b":"yak023.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/yak022.SG_yak023.SG_c1_t1","span":[1,846854,38485555,"0.33","63.32"]}
+{"a":"yak022.SG","b":"yak023.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/yak022.SG_yak023.SG_c4_t2","span":[4,504012,190223523,"0.39","211.63"]}
+{"a":"yak022.SG","b":"yak023.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/yak022.SG_yak023.SG_c8_t3","span":[8,13019333,21617784,"29.8","45.79"]}
+{"a":"yak022.SG","b":"yak023.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/yak022.SG_yak023.SG_c11_t4","span":[11,83582040,134876158,"91.83","159.52"]}
+{"a":"yak022.SG","b":"yak023.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/yak022.SG_yak023.SG_c14_t5","span":[14,20512610,52651263,"0.88","45.95"]}
+{"a":"KS20_KS25.AG.SG","b":"KS8.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/KS20_KS25.AG.SG_KS8.AG.SG_c1_t1","span":[1,164509695,210699389,"171.12","220.19"]}
+{"a":"KS20_KS25.AG.SG","b":"KS8.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/KS20_KS25.AG.SG_KS8.AG.SG_c6_t2","span":[6,138320525,170806171,"142.57","193"]}
+{"a":"KS20_KS25.AG.SG","b":"KS8.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/KS20_KS25.AG.SG_KS8.AG.SG_c7_t3","span":[7,80474503,139936877,"95.85","150.37"]}
+{"a":"KS20_KS25.AG.SG","b":"KS8.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/KS20_KS25.AG.SG_KS8.AG.SG_c19_t4","span":[19,11537006,59082639,"31.78","107.87"]}
+{"a":"KS20_KS25.AG.SG","b":"KS8.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/KS20_KS25.AG.SG_KS8.AG.SG_c20_t5","span":[20,11333124,47120027,"30.75","71.61"]}
+{"a":"KM4.AG.SG","b":"KS20_KS25.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/KM4.AG.SG_KS20_KS25.AG.SG_c4_t1","span":[4,169417232,190394124,"172.05","211.74"]}
+{"a":"KM4.AG.SG","b":"KS20_KS25.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/KM4.AG.SG_KS20_KS25.AG.SG_c5_t2","span":[5,123246504,147831876,"127.04","151.28"]}
+{"a":"KM4.AG.SG","b":"KS20_KS25.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/KM4.AG.SG_KS20_KS25.AG.SG_c7_t3","span":[7,98417624,141109844,"112.22","151.83"]}
+{"a":"KM4.AG.SG","b":"KS20_KS25.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/KM4.AG.SG_KS20_KS25.AG.SG_c8_t4","span":[8,42524584,114776941,"69.57","123.29"]}
+{"a":"KM4.AG.SG","b":"KS20_KS25.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/KM4.AG.SG_KS20_KS25.AG.SG_c19_t5","span":[19,7402183,59082639,"23.59","107.87"]}
+{"a":"KM4.AG.SG","b":"KS20_KS25.AG.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/KM4.AG.SG_KS20_KS25.AG.SG_c20_t6","span":[20,11262504,51675760,"30.73","79.01"]}
+{"a":"I10998.AG","b":"I20549.AG","kind":"link","ref":"study64/within_site_rescue/I10998.AG_I20549.AG_c2_t1","span":[2,28647666,131845901,"45.93","144.87"]}
+{"a":"I10998.AG","b":"I20549.AG","kind":"link","ref":"study64/within_site_rescue/I10998.AG_I20549.AG_c11_t2","span":[11,248046,62195344,"0.03","70.69"]}
+{"a":"I10998.AG","b":"I20549.AG","kind":"link","ref":"study64/within_site_rescue/I10998.AG_I20549.AG_c16_t3","span":[16,113965,77941589,"0.02","98.65"]}
+{"a":"I7336.AG","b":"NEO229.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I7336.AG_NEO229.SG_c5_t1","span":[5,306032,82072989,"0.17","94.34"]}
+{"a":"I7336.AG","b":"NEO229.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I7336.AG_NEO229.SG_c8_t2","span":[8,21740232,117009622,"46.29","124.82"]}
+{"a":"I20305.AG","b":"I20549.AG","kind":"link","ref":"study64/within_site_rescue/I20305.AG_I20549.AG_c7_t1","span":[7,91181705,158946855,"104.86","186.68"]}
+{"a":"I20305.AG","b":"I20549.AG","kind":"link","ref":"study64/within_site_rescue/I20305.AG_I20549.AG_c9_t2","span":[9,212447,31116845,"0.15","56.15"]}
+{"a":"I20305.AG","b":"I20549.AG","kind":"link","ref":"study64/within_site_rescue/I20305.AG_I20549.AG_c9_t3","span":[9,86001015,140774762,"88.5","168.15"]}
+{"a":"I20305.AG","b":"I20549.AG","kind":"link","ref":"study64/within_site_rescue/I20305.AG_I20549.AG_c13_t4","span":[13,19527180,30462712,"0.64","24.23"]}
+{"a":"I11696.AG","b":"I11697.AG","kind":"link","ref":"study64/within_site_rescue/I11696.AG_I11697.AG_c1_t1","span":[1,188840303,216232336,"196.65","226.53"]}
+{"a":"I11696.AG","b":"I11697.AG","kind":"link","ref":"study64/within_site_rescue/I11696.AG_I11697.AG_c20_t2","span":[20,192069,47155435,"0.14","71.67"]}
+{"a":"GBSL1.AG","b":"GBSL3.AG","kind":"link","ref":"study64/within_site_rescue/GBSL1.AG_GBSL3.AG_c4_t1","span":[4,292486,154461884,"0.18","155.45"]}
+{"a":"BQ4623.AG","b":"BQ4624.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/BQ4623.AG_BQ4624.AG_c10_t1","span":[10,18419972,135428265,"40.34","179.1"]}
+{"a":"DevilsGate.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DevilsGate.SG_NEO240.SG_c3_t1","span":[3,133181146,154700093,"144.68","167.14"]}
+{"a":"DevilsGate.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DevilsGate.SG_NEO240.SG_c7_t2","span":[7,173599,73862441,"0.4","87.76"]}
+{"a":"DevilsGate.SG","b":"NEO240.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DevilsGate.SG_NEO240.SG_c14_t3","span":[14,34728127,105541197,"31.38","114.99"]}
+{"a":"XingyiM2.SG","b":"XingyiM4.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM2.SG_XingyiM4.SG_c9_t1","span":[9,7789668,78212599,"18.51","76.21"]}
+{"a":"XingyiM2.SG","b":"XingyiM4.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM2.SG_XingyiM4.SG_c11_t2","span":[11,264363,112696756,"0.07","117.47"]}
+{"a":"ATK001_ss","b":"ATK003_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK001_ss_ATK003_ss_c1_t1","span":[1,150504947,213062699,"154.7","222.33"]}
+{"a":"ATK001_ss","b":"ATK003_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK001_ss_ATK003_ss_c10_t2","span":[10,71417394,135340829,"89.87","179.06"]}
+{"a":"ATK001_ss","b":"ATK003_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK001_ss_ATK003_ss_c16_t3","span":[16,235490,18128504,"0.15","38.59"]}
+{"a":"XingyiM1.SG","b":"XingyiM4.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM1.SG_XingyiM4.SG_c9_t1","span":[9,298679,95347484,"0.27","101.08"]}
+{"a":"XingyiM4.SG","b":"XingyiW4.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM4.SG_XingyiW4.SG_c10_t1","span":[10,26015203,116074057,"49.14","138.47"]}
+{"a":"XingyiM4.SG","b":"XingyiW4.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM4.SG_XingyiW4.SG_c17_t2","span":[17,34815525,81004818,"58.56","129.39"]}
+{"a":"I1965.SG","b":"I20314.AG","kind":"link","ref":"study64/within_site_rescue/I1965.SG_I20314.AG_c2_t1","span":[2,173886677,211529850,"182.71","213.31"]}
+{"a":"I1965.SG","b":"I20314.AG","kind":"link","ref":"study64/within_site_rescue/I1965.SG_I20314.AG_c5_t2","span":[5,173192,16742589,"0.13","32.27"]}
+{"a":"I1965.SG","b":"I20314.AG","kind":"link","ref":"study64/within_site_rescue/I1965.SG_I20314.AG_c5_t3","span":[5,129003044,158489352,"133.66","163.37"]}
+{"a":"I1965.SG","b":"I20314.AG","kind":"link","ref":"study64/within_site_rescue/I1965.SG_I20314.AG_c8_t4","span":[8,73277431,129530710,"91.34","144.06"]}
+{"a":"DA353.SG","b":"DA361.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DA353.SG_DA361.SG_c9_t1","span":[9,8263737,136338598,"19.84","153.81"]}
+{"a":"I10871.SG","b":"I10872.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10871.SG_I10872.AG_c12_t1","span":[12,16309061,94254333,"33.18","106.82"]}
+{"a":"I10871.SG","b":"I10872.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/I10871.SG_I10872.AG_c22_t2","span":[22,22890270,42850294,"16.42","49.03"]}
+{"a":"KMR007_ss","b":"KMR026_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/KMR007_ss_KMR026_ss_c13_t1","span":[13,28926577,104316291,"21.54","101.96"]}
+{"a":"DevilsGate.SG","b":"NEO235.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/DevilsGate.SG_NEO235.SG_c14_t1","span":[14,38505644,105541197,"35.41","114.99"]}
+{"a":"XingyiM18.SG","b":"XingyiM2.SG","kind":"link","ref":"study64/within_site_rescue_udg_minus/XingyiM18.SG_XingyiM2.SG_c9_t1","span":[9,204201,19408191,"0.14","39.9"]}
+{"a":"YPN010.SG","b":"YPN020.SG","kind":"link","ref":"study64/within_site_rescue/YPN010.SG_YPN020.SG_c3_t1","span":[3,19339747,101788426,"37.94","113.3"]}
+{"a":"JiangxifenM437.SG","b":"JiangxifenM489.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/JiangxifenM437.SG_JiangxifenM489.AG_c3_t1","span":[3,64516092,144407903,"86.19","156"]}
+{"a":"ATK003_ss","b":"ATK005_ss","kind":"link","ref":"study64/within_site_rescue_udg_minus/ATK003_ss_ATK005_ss_c1_t1","span":[1,101950066,186803226,"127.73","194.52"]}
+{"a":"M2113.AG.SG","b":"M63_M339_M359.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/M2113.AG.SG_M63_M339_M359.AG_c3_t1","span":[3,147085,9640467,"0.04","24.44"]}
+{"a":"M2113.AG.SG","b":"M63_M339_M359.AG","kind":"link","ref":"study64/within_site_rescue_udg_minus/M2113.AG.SG_M63_M339_M359.AG_c6_t2","span":[6,47317886,98853394,"72.31","103.99"]}
+{"a":"AG3016_ss","b":"AG3019_ss","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":190893,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Aghitu-3) (1036.2 cM 4-way across 10 zero-null tract(s) on local_caucasus_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (910.9 cM on local_caucasus_nm); AADR/Poseidon poseidon:second; trio SCauc_AG3007_016_019 (centers AG3016_ss, +199.3 TV); UDG=minus/tv-guarded)"}
+{"a":"ARS007.AG","b":"ARS008.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":672760,"parent":"unknown","source":"Study 64 Wave 5 cross-site bridge (Arbulag-2007-9 x Arbulag-2007-10, 0.1 km) (236.9 cM 4-way across 2 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (215.6 cM on local_baikal_fareast_alludg); UDG=minus/tv-guarded)"}
+{"a":"ATK001_ss","b":"ATK003_ss","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":78001,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Atskuri) (195.3 cM 4-way across 3 zero-null tract(s) on local_caucasus_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (135.8 cM on local_caucasus_nm); AADR/Poseidon poseidon:second; trio SCauc_ATK001_003_004 (siblings, +100.6 TV); UDG=minus/tv-guarded)"}
+{"a":"ATK001_ss","b":"ATK004_ss","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":74971,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Atskuri) (555.3 cM 4-way across 4 zero-null tract(s) on local_caucasus_alludg peers; 4/6 sub; 22/22 TV LOCO; dual-pool replicated (616.2 cM on local_caucasus_nm); AADR/Poseidon poseidon:second; trio SCauc_ATK001_003_004 (siblings, +100.6 TV); UDG=minus/tv-guarded)"}
+{"a":"ATK003_ss","b":"ATK004_ss","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":315466,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Atskuri) (1147.3 cM 4-way across 11 zero-null tract(s) on local_caucasus_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (1231.3 cM on local_caucasus_nm); AADR/Poseidon poseidon:second; trio SCauc_ATK001_003_004 (siblings, +100.6 TV); SCauc_ATK003_004_005 (centers ATK003_ss, +36.2 TV); UDG=minus/tv-guarded)"}
+{"a":"ATK003_ss","b":"ATK005_ss","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":66083,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Atskuri) (66.8 cM 4-way across 1 zero-null tract(s) on local_caucasus_alludg peers; 5/6 sub; 22/22 TV LOCO; dual-pool replicated (69.1 cM on local_caucasus_nm); AADR/Poseidon poseidon:second; trio SCauc_ATK003_004_005 (centers ATK003_ss, +36.2 TV); UDG=minus/tv-guarded)"}
+{"a":"ATK004_ss","b":"ATK006_ss","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":72258,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Atskuri) (185.6 cM 4-way across 4 zero-null tract(s) on local_caucasus_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (493.9 cM on local_caucasus_nm); AADR/Poseidon poseidon:second; trio SCauc_ATK003_004_006 (centers ATK004_ss, +96.5 TV); UDG=minus/tv-guarded)"}
+{"a":"BQ4614.AG","b":"BQ4624.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":359756,"parent":"unknown","source":"Study 64 Wave 5 within-site component merge (BeiQian) (24.8 cM 4-way across 1 zero-null tract(s) on local_baikal_fareast_alludg peers; 5/6 sub; 22/22 TV LOCO; dual-pool replicated (47.2 cM on local_east_asia_plains_nm); trio BeiQian_4614_4623_4624 (centers BQ4624.AG, +11.3 TV); UDG=minus/tv-guarded)"}
+{"a":"BQ4623.AG","b":"BQ4624.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":320811,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (BeiQian) (138.8 cM 4-way across 1 zero-null tract(s) on local_baikal_fareast_alludg peers; 5/6 sub; 22/22 TV LOCO; dual-pool replicated (211.3 cM on local_east_asia_plains_nm); AADR/Poseidon 2.5d; trio BeiQian_4579_4623_4624 (centers BQ4579.AG, +98.9 TV); BeiQian_4614_4623_4624 (centers BQ4624.AG, +11.3 TV); UDG=minus/tv-guarded)"}
+{"a":"BQ4623.AG","b":"BQ4625.AG","copy":"unknown","detection":null,"evidence":"hold","kind":"arm","markers":34583,"parent":"unknown","source":"Study 64 Wave 5 within-site cross-library bleed hold (BeiQian, LiuFuNatComm2025, 1.13x vs 0.047x PROVISIONAL_PASS 24x coverage ratio; flat 22-chr p0=0.0926 [0.60x baseline], genome sub=0.6875, 0.0 cM 4-way IBD, GK=onlyAB_1 22/22 TV LOCO; upgrades Study 64 surface lead)"}
+{"a":"BSB004.AG","b":"KLK002.AG","copy":"unknown","detection":null,"evidence":"hold","kind":"arm","markers":33580,"parent":"unknown","source":"Study 64 Wave 5 unannotated cross-panel cross-library bleed hold (iron_age_kazakhstan Bisoba 500-200 BCE 0.053x x central_asia_bmac_steppe Kayalyk-Mausoleum 700-1100 CE 1.04x, both Gnecchi-RusconeKrauseSciAdv2021 ENA:PRJEB42930, 1,791 km & ~1,000 yr apart; flat 22-chr p0=0.1020 [0.65x baseline], genome sub=0.6953, 0.0 cM 4-way IBD, GK=onlyAB_1 22/22 TV LOCO)"}
+{"a":"BZT001_ss","b":"VRS008_ss","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":301983,"parent":"unknown","source":"Study 64 Wave 5 cross-site bridge (Bazaleti x Varsimaantkari, 2.1 km) (44.5 cM 4-way across 1 zero-null tract(s) on local_caucasus_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (44.5 cM on local_caucasus_nm); AADR/Poseidon poseidon:thirdToFifth; trio SCauc_BZT001_VRS003_VRS008 (centers VRS008_ss, +20.6 TV); UDG=minus/tv-guarded)"}
+{"a":"C050.AG","b":"C4778.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":817254,"parent":"unknown","source":"Study 64 Wave 5 within-site component merge (Zongri) (46.5 cM 4-way across 2 zero-null tract(s) on local_tibet_sw_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (50.3 cM on local_tibet_himalaya_nm); trio Zongri_C050_C4778_C4780 (centers C4778.AG, +38.8 TV); UDG=minus/tv-guarded)"}
+{"a":"C4780.AG","b":"CSP048.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":419606,"parent":"unknown","source":"Study 64 Wave 5 within-site component merge (Zongri) (524.3 cM 4-way across 6 zero-null tract(s) on local_tibet_sw_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (529.3 cM on local_tibet_himalaya_nm); trio Zongri_C4778_C4780_CSP048 (centers C4780.AG, +132.7 TV); UDG=minus/tv-guarded)"}
+{"a":"DA248.SG","b":"DA341.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":812328,"parent":"unknown","source":"Study 64 Wave 5 cross-site bridge (Shamanka-2 x Glazkovo, 75.4 km) (93.5 cM 4-way across 2 zero-null tract(s) on local_baikal_fareast_alludg peers; 5/6 sub; 22/22 TV LOCO; dual-pool replicated (92.9 cM on local_siberia_steppe_nm); trio Baikal_DA248_DA340_DA341 (centers DA341.SG, +11.3 TV); UDG=minus/tv-guarded)"}
+{"a":"DA340.SG","b":"DA341.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":391411,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Glazkovo) (1183.3 cM 4-way across 14 zero-null tract(s) on local_baikal_fareast_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (1273.0 cM on local_siberia_steppe_nm); trio Baikal_DA248_DA340_DA341 (centers DA341.SG, +11.3 TV); Lake Baikal freshwater reservoir C14 offset; UDG=minus/tv-guarded)"}
+{"a":"DA353.SG","b":"DA361.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":92694,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Ust'-Ida) (134.0 cM 4-way across 1 zero-null tract(s) on local_baikal_fareast_alludg peers; 5/6 sub; 12/22 TV LOCO; dual-pool replicated (138.3 cM on local_siberia_steppe_nm); UDG=minus/tv-guarded)"}
+{"a":"DZN004_ss","b":"NDZ005_ss","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":408763,"parent":"unknown","source":"Study 64 Wave 5 cross-site bridge (Zhinvali x Nedzikhi, 8.9 km) (131.9 cM 4-way across 3 zero-null tract(s) on local_caucasus_alludg peers; 5/6 sub; 22/22 TV LOCO; dual-pool replicated (88.2 cM on local_caucasus_nm); AADR/Poseidon poseidon:thirdToFifth; trio SCauc_DZN004_NDZ001_NDZ005 (centers NDZ005_ss, +40.4 TV); UDG=minus/tv-guarded)"}
+{"a":"DevilsGate.SG","b":"NEO235.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":164152,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Devil's-Gate-Cave) (79.6 cM 4-way across 1 zero-null tract(s) on local_baikal_fareast_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (79.6 cM on local_siberia_steppe_nm); trio DevilsGate_DG_235_240 (siblings, +96.7 TV); UDG=minus/tv-guarded)"}
+{"a":"DevilsGate.SG","b":"NEO240.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":234248,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Devil's-Gate-Cave) (193.4 cM 4-way across 3 zero-null tract(s) on local_baikal_fareast_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (165.0 cM on local_siberia_steppe_nm); trio DevilsGate_DG_235_240 (siblings, +96.7 TV); UDG=minus/tv-guarded)"}
+{"a":"GBSL1.AG","b":"GBSL3.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":706325,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Gebusailu) (155.3 cM 4-way across 1 zero-null tract(s) on local_tibet_sw_alludg peers; 6/6 sub; 12/22 TV LOCO; dual-pool replicated (220.1 cM on local_tibet_himalaya_nm); AADR/Poseidon 2.5d; trio Gebusailu_GBSL1_18_3 (centers GBSL3.AG, +23.9 TV))"}
+{"a":"GBSL18.AG","b":"GBSL3.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":535176,"parent":"unknown","source":"Study 64 Wave 5 within-site component merge (Gebusailu) (196.8 cM 4-way across 2 zero-null tract(s) on local_tibet_sw_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (196.8 cM on local_tibet_himalaya_nm); trio Gebusailu_GBSL1_18_3 (centers GBSL3.AG, +23.9 TV); UDG=minus/tv-guarded)"}
+{"a":"I10871.SG","b":"I10872.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":516673,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Shum Laka) (106.2 cM 4-way across 2 zero-null tract(s) on local_africa_alludg peers; 5/6 sub; 22/22 TV LOCO; dual-pool replicated (82.0 cM on local_africa_nm); AADR/Poseidon 2.5d; UDG=minus/tv-guarded)"}
+{"a":"I10873.SG","b":"I10874.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1096032,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Shum Laka) (1818.0 cM 4-way across 20 zero-null tract(s) on local_africa_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (2101.4 cM on local_africa_nm); AADR/Poseidon 2.5d; UDG=minus/tv-guarded)"}
+{"a":"I10998.AG","b":"I20549.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":610217,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Tatarka-Hill) (268.2 cM 4-way across 3 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 22/22 TV LOCO; trio Tatarka_10998_20305_20549 (centers I10998.AG, +115.8 TV))"}
+{"a":"I11696.AG","b":"I11697.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":703988,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Marzyn-Khutul) (101.4 cM 4-way across 2 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (123.0 cM on local_baikal_fareast_alludg); AADR/Poseidon 2.5d; trio Bulgan_11696_11697_11698 (centers I11697.AG, +16.3 TV))"}
+{"a":"I11698.AG","b":"I14000.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":728551,"parent":"unknown","source":"Study 64 Wave 5 cross-site bridge (Marzyn-Khutul x Kharuulyn-Gozgor, 50.2 km) (64.7 cM 4-way across 1 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 13/22 TV LOCO; dual-pool replicated (149.2 cM on local_baikal_fareast_alludg); trio Bulgan_11698_13698_14000_nm (centers I11698.AG,I13698.AG, +42.0 TV); Bulgan_11698_13698_14000_all (centers I13698.AG, +57.7 TV))"}
+{"a":"I11732.AG","b":"I26227.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":179117,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Kumsay) (473.5 cM 4-way across 5 zero-null tract(s) on local_siberia_steppe_nm peers; 5/6 sub; 22/22 TV LOCO; AADR/Poseidon 2.0d)"}
+{"a":"I11748.AG","b":"NVR001.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":272213,"parent":"unknown","source":"Study 64 Wave 5 cross-site bridge (Tuzovskie-Bugry-1 x Cemetery Novoaltaysk - Razvilka, 25.3 km) (65.1 cM 4-way across 1 zero-null tract(s) on local_siberia_steppe_nm peers; 4/6 sub; 22/22 TV LOCO; UDG=minus/tv-guarded)"}
+{"a":"I11752.AG","b":"I32499.TW","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":434813,"parent":"unknown","source":"Study 64 Wave 5 cross-site bridge (Inskoy-Dol x Kamyshta-1, 565.7 km) (60.7 cM 4-way across 1 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 21/22 TV LOCO; trio Afanasievo_11752_25160_32499 (centers I11752.AG,I25160.AG, +11.7 TV); Afanasievo_11752_32499_32501 (centers I32499.TW, +5.0 TV))"}
+{"a":"I12628.AG","b":"I13260.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":446422,"parent":"unknown","source":"Study 64 Wave 5 within-site component merge (Tuzovskie-Bugry-1) (136.3 cM 4-way across 1 zero-null tract(s) on local_siberia_steppe_nm peers; 4/6 sub; 22/22 TV LOCO; trio TuzBugry_10965_12628_13260 (centers I12628.AG, +19.0 TV))"}
+{"a":"I13698.AG","b":"I14000.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":713436,"parent":"unknown","source":"Study 64 Wave 5 cross-site bridge (Marzyn-Khutul x Kharuulyn-Gozgor, 50.2 km) (88.9 cM 4-way across 2 zero-null tract(s) on local_siberia_steppe_nm peers; 5/6 sub; 19/22 TV LOCO; dual-pool replicated (31.5 cM on local_baikal_fareast_alludg); trio Bulgan_11698_13698_14000_nm (centers I11698.AG,I13698.AG, +42.0 TV); Bulgan_11698_13698_14000_all (centers I13698.AG, +57.7 TV))"}
+{"a":"I1965.SG","b":"I20314.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":815542,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Ust'-Isha) (145.2 cM 4-way across 4 zero-null tract(s) on local_siberia_steppe_nm peers; 5/6 sub; 19/22 TV LOCO; trio Altai_UstIsha_Solontcy (centers I1965.SG, +37.9 TV))"}
+{"a":"I1965.SG","b":"I2073.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":599559,"parent":"unknown","source":"Study 64 Wave 5 cross-site bridge (Ust'-Isha x Solontcy-5, 41.9 km) (74.7 cM 4-way across 1 zero-null tract(s) on local_siberia_steppe_nm peers; 5/6 sub; 17/22 TV LOCO; trio Altai_UstIsha_Solontcy (centers I1965.SG, +37.9 TV))"}
+{"a":"I20305.AG","b":"I20549.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":567691,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Tatarka-Hill) (241.1 cM 4-way across 4 zero-null tract(s) on local_siberia_steppe_nm peers; 5/6 sub; 22/22 TV LOCO; trio Tatarka_10998_20305_20549 (centers I10998.AG, +115.8 TV); Tatarka_20305_20547_20549 (centers I20549.AG, +23.4 TV))"}
+{"a":"I2138.AG","b":"I2139.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":888468,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Zarechnoye-1) (365.0 cM 4-way across 7 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 18/22 TV LOCO; AADR/Poseidon 2.5d)"}
+{"a":"I25161.AG","b":"I32819.TW","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":464025,"parent":"unknown","source":"Study 64 Wave 5 cross-site bridge (Inskoy-Dol x Elo-1, 185.1 km) (47.2 cM 4-way across 1 zero-null tract(s) on local_siberia_steppe_nm peers; 5/6 sub; 22/22 TV LOCO)"}
+{"a":"I3260.AG","b":"I6900.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":462333,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Udegram) (3343.3 cM 4-way across 21 zero-null tract(s) on local_tibet_himalaya_nm peers; 6/6 sub; 22/22 TV LOCO; AADR/Poseidon 1.0d; trio Udegram_1985_3260_6900 (centers I6900.AG, +200.1 TV); AADR 1.0d parent-offspring across 116 yr C14 tail)"}
+{"a":"I7336.AG","b":"NEO229.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":253798,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Ust'-Belaya) (172.7 cM 4-way across 2 zero-null tract(s) on local_baikal_fareast_alludg peers; 6/6 sub; 14/22 TV LOCO; dual-pool replicated (243.8 cM on local_siberia_steppe_nm); AADR/Poseidon 2.5d; same site Ust'-Belaya Irkutsk Oblast (AADR NEO229 Chukotka coordinate mixup); UDG=minus/tv-guarded)"}
+{"a":"JiangxifenM437.SG","b":"JiangxifenM489.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":153103,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Jiangxifen) (69.8 cM 4-way across 1 zero-null tract(s) on local_tibet_sw_alludg peers; 4/6 sub; 15/22 TV LOCO; dual-pool replicated (70.2 cM on local_se_asia_sw_nm); UDG=minus/tv-guarded)"}
+{"a":"JinlianshanM29_2.SG","b":"JinlianshanM29_4_4.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":157252,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Jinlianshan) (2213.8 cM 4-way across 13 zero-null tract(s) on local_tibet_sw_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (2368.7 cM on local_se_asia_sw_nm); UDG=minus/tv-guarded)"}
+{"a":"KM4.AG.SG","b":"KS20_KS25.AG.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1214598,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Kyang) (289.8 cM 4-way across 6 zero-null tract(s) on local_tibet_sw_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (345.2 cM on local_tibet_himalaya_nm); trio Kyang_KM4_KS20_KS8 (siblings, +249.8 TV); UDG=minus/tv-guarded)"}
+{"a":"KMR007_ss","b":"KMR026_ss","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":285161,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Kamarakhevi) (80.4 cM 4-way across 1 zero-null tract(s) on local_caucasus_alludg peers; 5/6 sub; 22/22 TV LOCO; dual-pool replicated (104.1 cM on local_caucasus_nm); AADR/Poseidon poseidon:thirdToFifth; UDG=minus/tv-guarded)"}
+{"a":"KS20_KS25.AG.SG","b":"KS8.AG.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1082716,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Kyang) (326.4 cM 4-way across 6 zero-null tract(s) on local_tibet_sw_alludg peers; 6/6 sub; 14/22 TV LOCO; dual-pool replicated (376.0 cM on local_tibet_himalaya_nm); trio Kyang_KM4_KS20_KS8 (siblings, +249.8 TV); UDG=minus/tv-guarded)"}
+{"a":"M21.TW","b":"M24_Wd.TW","copy":"unknown","detection":null,"evidence":"hold","kind":"arm","markers":4296,"parent":"unknown","source":"Study 64 Wave 5 within-site cross-library bleed hold (Wadian, FangWangCellRep2025, 0.044x vs 0.088x; flat 22-chr p0=0.0909 [0.59x baseline], genome sub=0.6659, 0.0 cM 4-way IBD, GK=onlyAB_1 22/22 TV LOCO)"}
+{"a":"M2113.AG.SG","b":"M63_M339_M359.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1100942,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Mebrak Tomb) (56.1 cM 4-way across 2 zero-null tract(s) on local_tibet_sw_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (81.9 cM on local_tibet_himalaya_nm); trio Mebrak_2113_4681_63 (centers M63_M339_M359.AG, +98.3 TV); UDG=minus/tv-guarded)"}
+{"a":"NAG012.AG.SG","b":"NAG038.AG.SG","copy":"unknown","detection":null,"evidence":"hold","kind":"arm","markers":17200,"parent":"unknown","source":"Study 64 Wave 5 within-site opposite-sex bleed/wrong-BAM hold (Nagabaka, RobbeetsNingNature2021, M x F, both AADR-flagged 'possible wrong bam'; flat genome sub=0.6605, 0.0 cM 4-way IBD, GK=onlyAB_1 22/22 TV LOCO; upgrades Study 64 surface lead)"}
+{"a":"NEO236.SG","b":"NEO238.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":382433,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Devil's-Gate-Cave) (1298.1 cM 4-way across 12 zero-null tract(s) on local_baikal_fareast_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (1277.9 cM on local_siberia_steppe_nm); AADR/Poseidon 2.5d; trio DevilsGate_DG_236_238 (siblings, +370.4 TV); DevilsGate_236_238_240 (centers NEO238.SG, +230.5 TV); UDG=minus/tv-guarded)"}
+{"a":"NEO236.SG","b":"NEO240.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":969660,"parent":"unknown","source":"Study 64 Wave 5 within-site component merge (Devil's-Gate-Cave) (362.1 cM 4-way across 6 zero-null tract(s) on local_baikal_fareast_alludg peers; 6/6 sub; 20/22 TV LOCO; dual-pool replicated (388.0 cM on local_siberia_steppe_nm); trio DevilsGate_236_238_240 (centers NEO238.SG, +230.5 TV); UDG=minus/tv-guarded)"}
+{"a":"NEO238.SG","b":"NEO240.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":423675,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Devil's-Gate-Cave) (579.4 cM 4-way across 10 zero-null tract(s) on local_baikal_fareast_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (676.5 cM on local_siberia_steppe_nm); trio DevilsGate_236_238_240 (centers NEO238.SG, +230.5 TV); UDG=minus/tv-guarded)"}
+{"a":"QLSZ1.AG","b":"QLSZ2.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":869122,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Qulongsazha) (3338.0 cM 4-way across 22 zero-null tract(s) on local_tibet_himalaya_nm peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (3351.5 cM on local_tibet_sw_alludg); AADR/Poseidon 1.0d; trio Qulongsazha_1_12_2 (centers QLSZ2.AG, +207.9 TV); AADR contextual phase split 450-200 BCE vs 250-450 CE across 1st/2nd-deg kin; UDG=minus/tv-guarded)"}
+{"a":"QLSZ10.AG","b":"QLSZ13.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":595981,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Qulongsazha) (1979.3 cM 4-way across 19 zero-null tract(s) on local_tibet_sw_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (2199.3 cM on local_tibet_himalaya_nm); AADR/Poseidon 1.0d; trio Qulongsazha_10_13_3 (centers QLSZ3.AG, +672.3 TV); AADR contextual phase split 450-200 BCE vs 250-450 CE across 1st/2nd-deg kin; UDG=minus/tv-guarded)"}
+{"a":"QLSZ10.AG","b":"QLSZ3.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":563409,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Qulongsazha) (3029.0 cM 4-way across 19 zero-null tract(s) on local_tibet_sw_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (3086.9 cM on local_tibet_himalaya_nm); AADR/Poseidon 1.0d; trio Qulongsazha_10_13_3 (centers QLSZ3.AG, +672.3 TV); AADR contextual phase split 450-200 BCE vs 250-450 CE across 1st/2nd-deg kin; UDG=minus/tv-guarded)"}
+{"a":"QLSZ10.AG","b":"QLSZ7.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":563671,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Qulongsazha) (1832.7 cM 4-way across 19 zero-null tract(s) on local_tibet_sw_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (1878.7 cM on local_tibet_himalaya_nm); AADR/Poseidon 1.0d; trio Qulongsazha_10_7_8 (siblings, +312.5 TV); AADR contextual phase split 450-200 BCE vs 250-450 CE across 1st/2nd-deg kin; UDG=minus/tv-guarded)"}
+{"a":"QLSZ10.AG","b":"QLSZ8.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":839522,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Qulongsazha) (439.3 cM 4-way across 4 zero-null tract(s) on local_tibet_sw_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (546.0 cM on local_tibet_himalaya_nm); AADR/Poseidon 2.5d; trio Qulongsazha_10_7_8 (siblings, +312.5 TV); AADR contextual phase split 450-200 BCE vs 250-450 CE across 1st/2nd-deg kin; UDG=minus/tv-guarded)"}
+{"a":"R11653.SG","b":"R11713.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":917565,"parent":"unknown","source":"Study 64 Wave 5 cross-panel same-site reunion (jewish x south_caucasus, Beniamin (Shirak Province, Akhuryan Municipality)) (232.5 cM 4-way across 3 zero-null tract(s) on local_caucasus_nm peers; 6/6 sub; 18/22 TV LOCO; dual-pool replicated (232.5 cM on local_caucasus_alludg))"}
+{"a":"RISE515.SG","b":"RISE516.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":376591,"parent":"unknown","source":"Study 64 Wave 5 within-site component merge (Verkhny-Askiz) (1047.0 cM 4-way across 10 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 22/22 TV LOCO; trio Okunevo_515_516_662 (centers RISE516.SG, +39.9 TV); Okunevo_515_516_672 (siblings, +243.4 TV); UDG=minus/tv-guarded)"}
+{"a":"RISE515.SG","b":"RISE673.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":75745,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Verkhny-Askiz) (1235.2 cM 4-way across 9 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 22/22 TV LOCO; AADR/Poseidon 1.0d; trio Okunevo_515_516_673 (siblings, +147.6 TV); UDG=minus/tv-guarded)"}
+{"a":"RISE516.SG","b":"RISE662.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":493322,"parent":"unknown","source":"Study 64 Wave 5 cross-site bridge (Verkhny-Askiz x Okunev-Ulus, 69.6 km) (36.2 cM 4-way across 1 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 22/22 TV LOCO; trio Okunevo_516_662_683 (centers RISE662.AG, +28.1 TV); Okunevo_515_516_662 (centers RISE516.SG, +39.9 TV); shared mtDNA H6a1b; UDG=minus/tv-guarded)"}
+{"a":"RISE516.SG","b":"RISE672.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":549673,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Verkhny-Askiz) (2302.3 cM 4-way across 20 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 22/22 TV LOCO; AADR/Poseidon 1.0d siblings; trio Okunevo_515_516_672 (siblings, +243.4 TV); UDG=minus/tv-guarded)"}
+{"a":"RISE662.AG","b":"RISE683.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":621251,"parent":"unknown","source":"Study 64 Wave 5 cross-site bridge (Okunev-Ulus x Uybat-5, 47.4 km) (125.6 cM 4-way across 3 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 22/22 TV LOCO; trio Okunevo_662_664_683 (centers RISE664.SG, +75.6 TV); Okunevo_662_680_683 (centers RISE683.SG, +28.0 TV); UDG=minus/tv-guarded)"}
+{"a":"RISE664.SG","b":"RISE683.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1030556,"parent":"unknown","source":"Study 64 Wave 5 cross-site bridge (Okunev-Ulus x Uybat-5, 47.4 km) (116.2 cM 4-way across 3 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 21/22 TV LOCO; trio Okunevo_662_664_683 (centers RISE664.SG, +75.6 TV); UDG=minus/tv-guarded)"}
+{"a":"RISE670.SG","b":"RISE674.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":612259,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Verkhny-Askiz) (1492.4 cM 4-way across 14 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 22/22 TV LOCO; UDG=minus/tv-guarded)"}
+{"a":"STB001.AG","b":"mak026.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":272180,"parent":"unknown","source":"Study 64 Wave 5 cross-site bridge (Zhigalovo x Makrushyno, 126.3 km) (47.9 cM 4-way across 1 zero-null tract(s) on local_baikal_fareast_alludg peers; 5/6 sub; 22/22 TV LOCO; dual-pool replicated (48.4 cM on local_siberia_steppe_nm); shared mtDNA C4; UDG=minus/tv-guarded)"}
+{"a":"THL002.SG","b":"YPN001.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":256894,"parent":"unknown","source":"Study 64 Wave 5 cross-site bridge (Tham Lod cave x Yappa Nhae 2, 4.9 km) (305.6 cM 4-way across 2 zero-null tract(s) on local_se_asia_sw_nm peers; 5/6 sub; 19/22 TV LOCO; dual-pool replicated (305.3 cM on local_tibet_sw_alludg); trio MHS_THL002_YPN001_YPN021 (centers THL002.SG, +41.3 TV); MHS_THL002_YPN001_YPN030 (centers THL002.SG, +35.5 TV); CarlhoffKrauseNatComm2023 Mae Hong Son Log Coffin inter-valley network)"}
+{"a":"THL002.SG","b":"YPN021.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":331811,"parent":"unknown","source":"Study 64 Wave 5 cross-site bridge (Tham Lod cave x Yappa Nhae 2, 4.9 km) (269.4 cM 4-way across 3 zero-null tract(s) on local_se_asia_sw_nm peers; 5/6 sub; 22/22 TV LOCO; dual-pool replicated (199.1 cM on local_tibet_sw_alludg); trio MHS_THL002_YPN001_YPN021 (centers THL002.SG, +41.3 TV); MHS_THL002_YPN021_YPN030 (centers YPN021.SG,YPN030.SG, +63.8 TV); CarlhoffKrauseNatComm2023 Mae Hong Son Log Coffin inter-valley network)"}
+{"a":"THL002.SG","b":"YPN030.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":541149,"parent":"unknown","source":"Study 64 Wave 5 cross-site bridge (Tham Lod cave x Yappa Nhae 2, 4.9 km) (286.7 cM 4-way across 2 zero-null tract(s) on local_se_asia_sw_nm peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (220.2 cM on local_tibet_sw_alludg); trio MHS_THL002_YPN001_YPN030 (centers THL002.SG, +35.5 TV); MHS_THL002_YPN021_YPN030 (centers YPN021.SG,YPN030.SG, +63.8 TV); CarlhoffKrauseNatComm2023 Mae Hong Son Log Coffin inter-valley network)"}
+{"a":"XingyiM1.SG","b":"XingyiM2.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":172982,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Xingyi) (448.7 cM 4-way across 5 zero-null tract(s) on local_tibet_sw_alludg peers; 5/6 sub; 22/22 TV LOCO; dual-pool replicated (577.4 cM on local_se_asia_sw_nm); trio Xingyi_M1_M2_M4 (centers XingyiM2.SG, +63.8 TV); contemporary 1900-1450 calBCE (AADR v66.p1 BCE/BP conversion typo); UDG=minus/tv-guarded)"}
+{"a":"XingyiM1.SG","b":"XingyiM4.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":221671,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Xingyi) (100.8 cM 4-way across 1 zero-null tract(s) on local_se_asia_sw_nm peers; 5/6 sub; 22/22 TV LOCO; dual-pool replicated (238.4 cM on local_tibet_sw_alludg); trio Xingyi_M1_M2_M4 (centers XingyiM2.SG, +63.8 TV); WangFuScience2025 published Xingyi M11/M12/M14 pedigree (Yuxi lakeside FRE offset); UDG=minus/tv-guarded)"}
+{"a":"XingyiM11.SG","b":"XingyiM12.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":200147,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Xingyi) (444.8 cM 4-way across 7 zero-null tract(s) on local_tibet_sw_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (664.3 cM on local_se_asia_sw_nm); trio Xingyi_M11_M12_M14 (centers XingyiM11.SG, +96.4 TV); WangFuScience2025 published Xingyi M11/M12/M14 pedigree (Yuxi lakeside FRE offset); UDG=minus/tv-guarded)"}
+{"a":"XingyiM11.SG","b":"XingyiM14.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":181743,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Xingyi) (2762.9 cM 4-way across 17 zero-null tract(s) on local_se_asia_sw_nm peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (2879.8 cM on local_tibet_sw_alludg); trio Xingyi_M11_M12_M14 (centers XingyiM11.SG, +96.4 TV); WangFuScience2025 published Xingyi M11/M12/M14 pedigree (Yuxi lakeside FRE offset); UDG=minus/tv-guarded)"}
+{"a":"XingyiM18.SG","b":"XingyiM19.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":208690,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Xingyi) (1768.6 cM 4-way across 16 zero-null tract(s) on local_se_asia_sw_nm peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (1788.0 cM on local_tibet_sw_alludg); trio Xingyi_M18_M19_M4 (siblings, +208.4 TV); contemporary 1900-1450 calBCE (AADR v66.p1 BCE/BP conversion typo); UDG=minus/tv-guarded)"}
+{"a":"XingyiM18.SG","b":"XingyiM2.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":192269,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Xingyi) (39.8 cM 4-way across 1 zero-null tract(s) on local_tibet_sw_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (82.9 cM on local_se_asia_sw_nm); contemporary 1900-1450 calBCE (AADR v66.p1 BCE/BP conversion typo); UDG=minus/tv-guarded)"}
+{"a":"XingyiM19.SG","b":"XingyiM4.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":219861,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Xingyi) (497.9 cM 4-way across 4 zero-null tract(s) on local_tibet_sw_alludg peers; 5/6 sub; 22/22 TV LOCO; dual-pool replicated (805.6 cM on local_se_asia_sw_nm); trio Xingyi_M18_M19_M4 (siblings, +208.4 TV); contemporary 1900-1450 calBCE (AADR v66.p1 BCE/BP conversion typo); UDG=minus/tv-guarded)"}
+{"a":"XingyiM2.SG","b":"XingyiM4.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":201273,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Xingyi) (175.1 cM 4-way across 2 zero-null tract(s) on local_se_asia_sw_nm peers; 4/6 sub; 21/22 TV LOCO; dual-pool replicated (193.8 cM on local_tibet_sw_alludg); trio Xingyi_M1_M2_M4 (centers XingyiM2.SG, +63.8 TV); contemporary 1900-1450 calBCE (AADR v66.p1 BCE/BP conversion typo); UDG=minus/tv-guarded)"}
+{"a":"XingyiM4.SG","b":"XingyiM5.AG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":307883,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Xingyi) (1268.2 cM 4-way across 12 zero-null tract(s) on local_tibet_sw_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (1410.6 cM on local_se_asia_sw_nm); trio Xingyi_M4_M5_W4 (centers XingyiM5.AG, +113.7 TV); contemporary 1900-1450 calBCE (AADR v66.p1 BCE/BP conversion typo); UDG=minus/tv-guarded)"}
+{"a":"XingyiM4.SG","b":"XingyiW4.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":238194,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Xingyi) (160.2 cM 4-way across 2 zero-null tract(s) on local_tibet_sw_alludg peers; 5/6 sub; 22/22 TV LOCO; dual-pool replicated (216.0 cM on local_se_asia_sw_nm); trio Xingyi_M4_M5_W4 (centers XingyiM5.AG, +113.7 TV); WangFuScience2025 published Xingyi M11/M12/M14 pedigree (Yuxi lakeside FRE offset); UDG=minus/tv-guarded)"}
+{"a":"XingyiM5.AG","b":"XingyiW4.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":276961,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Xingyi) (535.2 cM 4-way across 5 zero-null tract(s) on local_se_asia_sw_nm peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (566.2 cM on local_tibet_sw_alludg); trio Xingyi_M4_M5_W4 (centers XingyiM5.AG, +113.7 TV); contemporary 1900-1450 calBCE (AADR v66.p1 BCE/BP conversion typo); UDG=minus/tv-guarded)"}
+{"a":"YPN001.SG","b":"YPN027.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":207785,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Yappa Nhae 2) (548.5 cM 4-way across 4 zero-null tract(s) on local_se_asia_sw_nm peers; 5/6 sub; 19/22 TV LOCO; dual-pool replicated (565.0 cM on local_tibet_sw_alludg); trio MHS_THL002_YPN001_YPN027 (centers YPN001.SG,YPN027.SG, +54.7 TV); MHS_YPN001_YPN021_YPN027 (centers YPN027.SG, +65.2 TV))"}
+{"a":"YPN010.SG","b":"YPN020.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":443720,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Yappa Nhae 2) (75.3 cM 4-way across 1 zero-null tract(s) on local_se_asia_sw_nm peers; 4/6 sub; 17/22 TV LOCO; dual-pool replicated (75.5 cM on local_tibet_sw_alludg); trio MHS_YPN010_YPN011_YPN020 (centers YPN010.SG, +24.6 TV))"}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":976626,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Nepluyevsky Barrow Necropolis) (3231.6 cM 4-way across 21 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 22/22 TV LOCO; AADR/Poseidon 1.0d son-father; trio Nepluyevsky_b1_b27_b32 (centers b32-1.AG.SG, +1094.9 TV); UDG=minus/tv-guarded)"}
+{"a":"b13-1.AG.SG","b":"b2a-1.AG.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":982392,"parent":"unknown","source":"Study 64 Wave 5 within-site component merge (Nepluyevsky Barrow Necropolis) (165.5 cM 4-way across 4 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 22/22 TV LOCO; trio Nepluyevsky_b13_b2a_b32 (siblingsBC, +133.9 TV); UDG=minus/tv-guarded)"}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":971048,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Nepluyevsky Barrow Necropolis) (3142.5 cM 4-way across 19 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 22/22 TV LOCO; AADR/Poseidon 1.0d daughter-father; trio Nepluyevsky_b1_b27_b32 (centers b32-1.AG.SG, +1094.9 TV); UDG=minus/tv-guarded)"}
+{"a":"b2a-1.AG.SG","b":"b2b-1.AG.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":899266,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Nepluyevsky Barrow Necropolis) (2414.4 cM 4-way across 26 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 22/22 TV LOCO; AADR/Poseidon 1.0d brothers; trio Nepluyevsky_b2a_b2b_b32 (siblings, +1463.6 TV); Nepluyevsky_b2a_b2b_b7 (siblings, +611.2 TV); UDG=minus/tv-guarded)"}
+{"a":"b2a-1.AG.SG","b":"b32-1.AG.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":962637,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Nepluyevsky Barrow Necropolis) (2095.9 cM 4-way across 23 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 22/22 TV LOCO; AADR/Poseidon 1.0d brothers; trio Nepluyevsky_b2a_b2b_b32 (siblings, +1463.6 TV); Nepluyevsky_b13_b2a_b32 (siblingsBC, +133.9 TV); UDG=minus/tv-guarded)"}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":846680,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Nepluyevsky Barrow Necropolis) (3262.7 cM 4-way across 21 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 22/22 TV LOCO; AADR/Poseidon 1.0d father-son; trio Nepluyevsky_b2a_b2b_b7 (siblings, +611.2 TV); UDG=minus/tv-guarded)"}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":936035,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Nepluyevsky Barrow Necropolis) (3188.4 cM 4-way across 21 zero-null tract(s) on local_siberia_steppe_nm peers; 6/6 sub; 22/22 TV LOCO; AADR/Poseidon 1.0d father-daughter; UDG=minus/tv-guarded)"}
+{"a":"yak022.SG","b":"yak023.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":380387,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Kamenka-2) (403.0 cM 4-way across 5 zero-null tract(s) on local_baikal_fareast_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (406.2 cM on local_siberia_steppe_nm); trio Kamenka2_yak022_023_024 (siblings, +368.3 TV); UDG=minus/tv-guarded)"}
+{"a":"yak022.SG","b":"yak024.SG","copy":"unknown","detection":null,"evidence":"screen_segment","kind":"arm","markers":1115239,"parent":"unknown","source":"Study 64 Wave 5 within-site rescue (Kamenka-2) (577.2 cM 4-way across 9 zero-null tract(s) on local_baikal_fareast_alludg peers; 6/6 sub; 22/22 TV LOCO; dual-pool replicated (697.6 cM on local_siberia_steppe_nm); trio Kamenka2_yak022_023_024 (siblings, +368.3 TV); UDG=minus/tv-guarded)"}

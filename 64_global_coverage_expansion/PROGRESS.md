@@ -22,7 +22,7 @@ Updated after every completed substudy and wave so full state survives session c
 | 07 | 3 | `07_south_asia_himalayas` (`south_asia_himalayas`) | **PASS** | 203 | 26 | 49 (26/7/16) | 23 | 243 | 0 / 1 | 6716→6805 | `98e690961610...` |
 | 08 | 4A | `08_siberia_far_east` (`siberia_far_east`) | **PASS** | 443 | 57 | 275 (57/90/128) | 194 | 592 | 0 / 22 | 6805→6829 | `0a3017ed49a2...` |
 | 09 | 4B | `09_central_asia_bmac_steppe` (`central_asia_bmac_steppe`) | **PASS** | 355 | 13 | 46 (13/12/21) | 31 | 740 | 0 / 0 | 6829→6914 | `e2d9e28a96c3...` |
-| 10 | 5 | `10_unified_deep_sweep` (`global_expansion_evidence`) | **Step 1 + Step A DONE** | 13,706 (`10,250` iso / `3,456` conn) | — | — | 415 reconciled | 28 dual-exact | **1 cross-panel bleed (`BSB004×KLK002`)** | — | Step B Stage-2 local-peer validation pending approval |
+| 10 | 5 | `10_unified_deep_sweep` (`global_expansion_evidence`) | **PASS (exported)** | 13,706 (`10,250` iso / `3,456` conn) | 85 (`582` segs) | 89 (`85` seg / `4` hold) | 356 Stage-2 audited | 1 xpanel reunion + 17 xsite | **4 bleed holds (`BSB004×KLK002` + 3 ws)** | — | `evidence_layer.jsonl` ready for integration |
 
 ## Milestone Log
 
@@ -37,4 +37,8 @@ Updated after every completed substudy and wave so full state survives session c
   - `41`-panel uniparental sweep: `7,105` exact Y + `11,506` exact mt cross-panel (`<= 180 yr`), `28` dual-exact (`4` touching Study 64, all `4/4` autosomally unrelated at `r_all = 0.995–1.012`).
   - Unified `93.92M`-pair rank-`25` OOF-SVD prescreen completed in `916.7 s` (`med_z = -0.0138` all / `-0.0096` TV); built-in link recovery **`97.3%` primary / `97.7%` relaxed** overall (`3,705` links) and **`99.6%` (`255/256`)** across the `9` Study 64 panels (`med_z = 38.67`).
   - **Key duplicate/bleed catch:** Unannotated cross-panel flag **`BSB004.AG` (`iron_age_kazakhstan`, `0.053×`) × `KLK002.AG` (`central_asia_bmac_steppe`, `1.04×`)**, both from `Gnecchi-RusconeKrauseSciAdv2021` (`ENA:PRJEB42930`), `1,791 km` & `~1,000 yr` apart, nested `C-L1373`/`C-Y4464`, flat `p0 = 0.102` (`0.65×` baseline, `std = 0.0087` across all `22` chroms) — clear cross-library bleed/swap requiring a `hold` arm; also flagged within-panel low-coverage suspects `M21.TW × M24_Wd.TW` (`Wadian`, `0.59×`, `19/22 <= 0.65`) and `BQ4623.AG × BQ4625.AG` (`BeiQian`, `0.60×`, `24×` cov ratio, flat `std = 0.0116`).
-  - **Next:** Await user approval on the budgeted Heavy Step B Stage-2 local-peer target list (`~220–260` pairs across `9` regional non-minus peer pools).
+  - **Wave 5 Heavy Step B COMPLETE (`10_unified_deep_sweep/`):**
+    - 4-shard global Stage-2 validation (`356` targets, `6m 34s`) returned `123` global `4`-way positives and confirmed `4/4` `T0_identity_audit` flat genome-wide bleeds (`0.0 cM` 4-way, `sub = 0.66–0.70`, `GK = onlyAB_1 22/22`).
+    - `15` regional local-peer sensitivity pools (`135` unique pairs, `236` evaluations) + `54` unordered `152`-history joint `Genetic Kinship` trios (`108` rows) separated `85` dual-pool locally replicated pairs (`582` zero-null `>= 12 cM` tracts) from `17` founder-drift pocket pairs, `15` local-peer collapses, and `7` caveated arm-only leads.
+    - Exported `outputs/evidence_layer.jsonl` (`130` `person_check`, `582` links across `85` pairs, `89` arms: `85` `screen_segment` + `4` `hold`; `82` upgrade existing Study 64 surface `lead`/`recorded` arms) and passed `10_unified_deep_sweep/verify.py`.
+    - **Next:** Integrate `global_expansion_evidence` (`role: evidence`, `grch37_1240k_std`) into `/media/projectspace/genetic-networks` and publish updated release.

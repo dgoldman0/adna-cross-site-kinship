@@ -1,0 +1,357 @@
+tier	a	b	panels_a	panels_b	site_a	site_b	km	gap_yr	any_tv_guard	global_4way_cm	disposition	canonical_local_pool	local_4way_12cm	local_zero_null_tracts	existing_arm	reason
+T0_identity_audit	BSB004.AG	KLK002.AG	iron_age_kazakhstan	central_asia_bmac_steppe	Bisoba (Aqtöbe Region, Martök District, Rodinkovka vilage)	Kayalyk-Mausoleum	1791.0	800	1	0	hold_emitted		0	0		confirmed_flat_bleed_or_duplicate
+T0_identity_audit	BQ4623.AG	BQ4625.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	hold_emitted		0	0	lead	confirmed_flat_bleed_or_duplicate
+T0_identity_audit	NAG012.AG.SG	NAG038.AG.SG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	Nagabaka	Nagabaka	0.0	0	0	0	hold_emitted		0	0	lead	confirmed_flat_bleed_or_duplicate
+T0_identity_audit	M21.TW	M24_Wd.TW	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	Wadian	Wadian	0.0		1	0	hold_emitted		0	0		confirmed_flat_bleed_or_duplicate
+T1_xpanel_seams	R11653.SG	R11713.SG	jewish	south_caucasus	Beniamin (Shirak Province, Akhuryan Municipality)	Beniamin	0.0		0	275.1	promoted_measured_link	local_caucasus_nm	232.48	3		dual_pool_0null_12cm_local_caucasus_nm
+T1_xpanel_seams	FUT002.AG	I4096.AG	oceania_australia_ext	oceania_isea	Futuna	Burumbe (Epi Island)	382.7	0	1	34.78	excluded_local_peer_collapse	local_oceania_alludg	0	0		collapsed_under_regional_or_local_alludg_peers
+T1_xpanel_seams	I13982.AG	I8808.AG	sub_saharan_africa	swahili_coast	Gishimangeda Cave	Jawuoyo Rockshelter (Kisumu County)	386.5	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I3921.AG	I4096.AG	oceania_australia_ext	oceania_isea	Burumbe	Burumbe (Epi Island)	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	Inuk.SG	M9984.SG	americas	siberia_far_east	Qeqertasussuk (Qeqertalik, Qeqertarsuaq)	Ol'skaia	5554.7	285	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I16118.AG	I18269.AG	south_caucasus	lake_sevan	Karmir Blur	Lchashen (Gegharkunik Province, Sevan Municipality)	57.3	450	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I1637.AG	I1639.AG	south_caucasus	jewish	Aghitu	Aghitu (Syunik Province, Sisian Municipality)	0.0		0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I12973.AG	I12975.AG	central_asia_bmac_steppe	steppe_altai	Marzyn-Khutul	Khavtsal-2 (Khövsgöl Province, Khankh District)	282.3	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	C5417.AG	KS8.AG.SG	east_asia_tibet_sw	south_asia_himalayas	Sding Chung	Kyang	187.3	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	BOO006.AG	I11048.AG.TW	pontic_volga_steppe_ba	siberia_far_east	Bolshoy-Oleniy-Ostrov	Rostovka	2538.0	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	C403.AG	KM4.AG.SG	east_asia_tibet_sw	south_asia_himalayas	Sila	Kyang	102.1	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	C403.AG	KS21_KS23_KS4.AG.SG	east_asia_tibet_sw	south_asia_himalayas	Sila	Kyang	102.1	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I1063.AG	RISE386.SG	siberia_far_east	pontic_volga_steppe_ba	Kamenny-Ambar-5	Bulanovo	360.3	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	Inuk.SG	M0831.SG	americas	siberia_far_east	Qeqertasussuk (Qeqertalik, Qeqertarsuaq)	Ol'skaia	5554.7	250	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	RISE497.SG	irk008.SG	steppe_altai	siberia_far_east	Arban-1 (Khakassia Republic of, Askizsky District, Poltakov Village)	Silinskiy	1031.7	249	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	KPT004.AG	RISE497.SG	siberia_far_east	steppe_altai	Khaptsagai	Arban-1 (Khakassia Republic of, Askizsky District, Poltakov Village)	1023.5	257	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	NE20.AG	salkhit1.AG.BY.AA	east_asia_plains_ne_jp_kr	central_asia_bmac_steppe	Southern bank of Songhua River	Salkhit	1158.6	130	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	RISE497.SG	ZPL001.AG	steppe_altai	siberia_far_east	Arban-1 (Khakassia Republic of, Askizsky District, Poltakov Village)	Zapleskino	998.0	275	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	C403.AG	M368.AG.SG	east_asia_tibet_sw	south_asia_himalayas	Sila	Mebrak Tomb	134.4	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	DA341.SG	I14000.AG	siberia_far_east	central_asia_bmac_steppe	Glazkovo	Kharuulyn-Gozgor	313.4	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	AMA001.AG	AMA004.AG	oceania_australia_ext	oceania_isea	Aru Manara	Aru Manara (North Moluccas, Morotai)	0.0	55	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	DA247.SG	I14000.AG	siberia_far_east	central_asia_bmac_steppe	Shamanka-2	Kharuulyn-Gozgor	242.4	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	BB2009.SG	S10_S13.AG	dulan	south_asia_himalayas	Dulan Wayan Reservoir Site (Qinghai, Dulan County, Reshui Town)	Samdzong Tomb	1528.5	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	LD1.AG	Qihe2.AG	oceania_australia_ext	east_asia_tibet_sw	Liang Island	Qihedong	282.5	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I7021.AG	WQM4.SG	central_asia_bmac_steppe	east_asia_plains_ne_jp_kr	Norovlin-Uul	Wuqi farm site	448.5	20	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	BB2009.SG	PLDW3.AG	dulan	east_asia_tibet_sw	Dulan Wayan Reservoir Site (Qinghai, Dulan County, Reshui Town)	Pulanduowa	1709.5	208	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I7021.AG	ZLNR-2.SG	central_asia_bmac_steppe	east_asia_plains_ne_jp_kr	Norovlin-Uul	Zhalainuoer Mining Site	448.5	65	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	La364.SG	XingyiW3.SG	mainland_se_asia	east_asia_tibet_sw	Tam Pa Ping	Xingyi	446.7	293	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I14308.AG	NE2_AmurRiver.AG	siberia_far_east	east_asia_plains_ne_jp_kr	Boismana-2	Zhaodong on the northern bank of the Songhua River	561.1	161	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I32816.TW	NEO900.SG	siberia_far_east	central_asia_bmac_steppe	Rostovka	Sjauke-1	359.9	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	NE35.AG	NEO236.SG	east_asia_plains_ne_jp_kr	siberia_far_east	Zhaodong on the northern bank of the Songhua River	Devil's-Gate-Cave	782.7	901	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I14933.AG	I3732.AG	oceania_isea	oceania_australia_ext	Blihun site (Eastern Taiwan, Hanben)	Blihun site	0.0	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	ARS013.AG	I12975.AG	central_asia_bmac_steppe	steppe_altai	Arbulag-2007-18	Khavtsal-2 (Khövsgöl Province, Khankh District)	212.5	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	BB2009.SG	C5173.AG	dulan	east_asia_tibet_sw	Dulan Wayan Reservoir Site (Qinghai, Dulan County, Reshui Town)	Ounie	925.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	ZLNR-2.SG	cta016.SG	east_asia_plains_ne_jp_kr	siberia_far_east	Zhalainuoer Mining Site	Duroi	353.8	610	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	C5085.AG	M63_M339_M359.AG	east_asia_tibet_sw	south_asia_himalayas	Gangre	Mebrak Tomb	830.0	13	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I2133.AG	RISE497.SG	siberia_far_east	steppe_altai	Ulyarba-2	Arban-1 (Khakassia Republic of, Askizsky District, Poltakov Village)	1107.8	958	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	FUT007.AG	I4096.AG	oceania_australia_ext	oceania_isea	Futuna	Burumbe (Epi Island)	382.7	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	Vt833.SG	XingyiM14.SG	mainland_se_asia	east_asia_tibet_sw	Mai Da Dieu	Xingyi	491.8	18	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	BB2005.SG	S35.SG	dulan	south_asia_himalayas	Dulan Wayan Reservoir Site (Qinghai, Dulan County, Reshui Town)	Samdzong Tomb	1528.5	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	C2047.AG	I3447.AG	xinjiang	central_asia_bmac_steppe	Chaganguole (Chagangole) (Xinjiang, Aletai Region, Qinghe County)	Dali-1	894.3	60	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	ARS002.AG	I6348.AG	steppe_altai	central_asia_bmac_steppe	Arbulag-2006-2 (Khövsgöl Province, Arbulag District)	Kharuulyn-Gozgor	256.5	256	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	La727.WGC	XingyiM19.SG	mainland_se_asia	east_asia_tibet_sw	Tam Hang	Xingyi	443.2	208	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	FUT001.AG	I4096.AG	oceania_australia_ext	oceania_isea	Futuna	Burumbe (Epi Island)	382.7	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I11698.AG	NEO117.SG	central_asia_bmac_steppe	siberia_far_east	Marzyn-Khutul	Zhindo	387.1	72	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	91KLM2.SG	EME002.AG	east_asia_plains_ne_jp_kr	xiongnu_mongolia	Longtou Mountain	Emeel-Tolgoi (Arkhangai Province, Battsengel District)	1919.8	50	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	ARS005.AG	ARS015.AG	steppe_altai	central_asia_bmac_steppe	Arbulag-2006-7 (Khövsgöl Province, Arbulag District)	Arbulag-2007-23	4.9	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	ARS005.AG	I12973.AG	steppe_altai	central_asia_bmac_steppe	Arbulag-2006-7 (Khövsgöl Province, Arbulag District)	Marzyn-Khutul	218.1	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	BB2009.SG	C5189.AG	dulan	east_asia_tibet_sw	Dulan Wayan Reservoir Site (Qinghai, Dulan County, Reshui Town)	Dama	1045.9	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	BB2009.SG	PLDW2.AG	dulan	east_asia_tibet_sw	Dulan Wayan Reservoir Site (Qinghai, Dulan County, Reshui Town)	Pulanduowa	1709.5	208	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	BB2009.SG	S18_S20_S21_S22.AG	dulan	south_asia_himalayas	Dulan Wayan Reservoir Site (Qinghai, Dulan County, Reshui Town)	Samdzong Tomb	1528.5	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	BB2009.SG	S35.SG	dulan	south_asia_himalayas	Dulan Wayan Reservoir Site (Qinghai, Dulan County, Reshui Town)	Samdzong Tomb	1528.5	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	BOT14.SG	I2144.AG	central_asia_bmac_steppe	siberia_far_east	Botai	Ostrov-2	416.1	100	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	BOT2016.AG	I6827.AG	central_asia_bmac_steppe	siberia_far_east	Botai	Borovyanka-17	509.1	38	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	C2049.AG	L5213.AG.SG	xinjiang	central_asia_bmac_steppe	Chaganguole (Chagangole) (Xinjiang, Aletai Region, Qinghe County)	Xiaohe	703.4	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	C5085.AG	S10_S13.AG	east_asia_tibet_sw	south_asia_himalayas	Gangre	Samdzong Tomb	803.1	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	C5156.AG	S40.SG	east_asia_tibet_sw	south_asia_himalayas	Longsangquduo	Samdzong Tomb	492.9	100	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	C5417.AG	M63_M339_M359.AG	east_asia_tibet_sw	south_asia_himalayas	Sding Chung	Mebrak Tomb	154.9	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	C5417.AG	S10_S13.AG	east_asia_tibet_sw	south_asia_himalayas	Sding Chung	Samdzong Tomb	127.7	44	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	C5417.AG	S143_S173.AG.SG	east_asia_tibet_sw	south_asia_himalayas	Sding Chung	Samdzong Tomb	127.7	44	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	FNO001.AG	I11696.AG	siberia_far_east	central_asia_bmac_steppe	Fofonovo	Marzyn-Khutul	420.2	112	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I11048.AG.TW	NEO60.SG	siberia_far_east	pontic_volga_steppe_ba	Rostovka	Bolshoy-Oleniy-Ostrov	2538.0	159	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I11048.AG.TW	NEO62.SG	siberia_far_east	pontic_volga_steppe_ba	Rostovka	Bolshoy-Oleniy-Ostrov	2538.0	97	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I1193.AG	NE2_AmurRiver.AG	siberia_far_east	east_asia_plains_ne_jp_kr	Boismana-2	Zhaodong on the northern bank of the Songhua River	561.1	249	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I1206.AG	NE2_AmurRiver.AG	siberia_far_east	east_asia_plains_ne_jp_kr	Boismana-2	Zhaodong on the northern bank of the Songhua River	561.1	258	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I12384.AG	I12398.AG	swahili_coast	sub_saharan_africa	Ol Kalou (Nyandarua County)	Rigo Cave	50.2	668	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I12696.AG	I20893.AG	siberia_far_east	pontic_volga_steppe_ba	Sosnovy-Island	Kulmetovskiy-Grot	541.4	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I13698.AG	NEO115.SG	central_asia_bmac_steppe	siberia_far_east	Marzyn-Khutul	Zhindo	387.1	5	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I13977.AG	I13979.AG	swahili_coast	sub_saharan_africa	Gishimangeda Cave (Karatu District, Eyasi Basin)	Gishimangeda Cave	0.0	239	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I13977.AG	I8919.AG	swahili_coast	sub_saharan_africa	Gishimangeda Cave (Karatu District, Eyasi Basin)	Naivasha Burial Ground	334.3	39	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I19095.AG	I19119.AG	siberia_far_east	carpathian_migration	Barsov-Gorodok	Uelgi (Chelyabinsk Oblast, Kunashaksky District, Kanzafarovo Village)	901.4	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I20893.AG	I6999.SG	pontic_volga_steppe_ba	siberia_far_east	Kulmetovskiy-Grot	Borovyanka-17	1047.9	241	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I26302.AG	KLZ001.AG	central_asia_bmac_steppe	pontic_volga_steppe_ba	Kumsay	Kaluzhny 1	1331.8	503	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	I8096.AG	KIN002.AG	americas	sub_saharan_africa	Cemetery for Enslaved at Catoctin Furnace (Maryland)	Kindoki	10586.9	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	JinlianshanM15_5.AG.SG	Ma912.SG	east_asia_tibet_sw	mainland_se_asia	Jinlianshan	Gua Cha Cave	2192.6	248	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	KAG002.AG	RISE497.SG	siberia_far_east	steppe_altai	Kachug	Arban-1 (Khakassia Republic of, Askizsky District, Poltakov Village)	1043.5	197	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	KPT001.AG	RISE497.SG	siberia_far_east	steppe_altai	Khaptsagai	Arban-1 (Khakassia Republic of, Askizsky District, Poltakov Village)	1023.5	243	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	MH6.SG	SB676.SG	oceania_australia_ext	jewish	Mapoon	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	14305.3	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	SB676.SG	WPAH4.SG	jewish	oceania_australia_ext	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	Weipa	15341.5	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	SOU001_merge.AG	ZLNR-2.SG	central_asia_bmac_steppe	east_asia_plains_ne_jp_kr	Kherlen-River	Zhalainuoer Mining Site	398.3	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	ULN001.AG	ULN006.AG	central_asia_bmac_steppe	xiongnu_mongolia	Ulaanzuukh	Ulaanzuukh (Sükhbaatar Province, Tüvshinshiree District)	0.0	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	ULN006.AG	ULN009.AG	xiongnu_mongolia	central_asia_bmac_steppe	Ulaanzuukh (Sükhbaatar Province, Tüvshinshiree District)	Ulaanzuukh	0.0	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T1_xpanel_seams	ULN007.AG	ULN009.AG	xiongnu_mongolia	central_asia_bmac_steppe	Ulaanzuukh (Sükhbaatar Province, Tüvshinshiree District)	Ulaanzuukh	0.0	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T2_s64_parked_xsite	I13886.AG	JpKo13.SG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	Rokutsu Shell Mound	Kosaku Shell Midden	25.8	0	0	3264.66	excluded_founder_drift	local_jomon_jp_kr	372.57	4	lead	jomon_founder_drift_98pct_llr_drop
+T2_s64_parked_xsite	I13883.AG	NAG019.AG.SG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	Rokutsu Shell Mound	Nagabaka	1852.9	0	0	2281.42	excluded_founder_drift	local_jomon_jp_kr	133.6	1	lead	jomon_founder_drift_98pct_llr_drop
+T2_s64_parked_xsite	MH6.SG	WPAH4.SG	oceania_australia_ext	oceania_australia_ext	Mapoon	Weipa	1036.8	0	1	532.81	excluded_founder_drift	local_oceania_alludg	0	0	lead	cape_york_australia_drift_local_collapse_0cm
+T2_s64_parked_xsite	MH8.SG	WPAH4.SG	oceania_australia_ext	oceania_australia_ext	Mapoon	Weipa	1036.8	0	1	515.64	excluded_founder_drift	local_oceania_alludg	0	0	lead	cape_york_australia_drift_local_collapse_0cm
+T2_s64_parked_xsite	THL002.SG	YPN021.SG	mainland_se_asia	mainland_se_asia	Tham Lod cave	Yappa Nhae 2	4.9	0	0	412.21	promoted_measured_link	local_se_asia_sw_nm	269.43	3	lead	dual_pool_0null_12cm_local_se_asia_sw_nm
+T2_s64_parked_xsite	THL002.SG	YPN001.SG	mainland_se_asia	mainland_se_asia	Tham Lod cave	Yappa Nhae 2	4.9	0	0	305.35	promoted_measured_link	local_se_asia_sw_nm	305.56	2	lead	dual_pool_0null_12cm_local_se_asia_sw_nm
+T2_s64_parked_xsite	ARS007.AG	ARS008.AG	central_asia_bmac_steppe	central_asia_bmac_steppe	Arbulag-2007-9	Arbulag-2007-10	0.1	0	1	236.92	promoted_measured_link	local_siberia_steppe_nm	236.92	2	lead	dual_pool_0null_12cm_local_siberia_steppe_nm
+T2_s64_parked_xsite	THL002.SG	YPN030.SG	mainland_se_asia	mainland_se_asia	Tham Lod cave	Yappa Nhae 2	4.9	0	0	197.56	promoted_measured_link	local_se_asia_sw_nm	286.71	2	lead	dual_pool_0null_12cm_local_se_asia_sw_nm
+T2_s64_parked_xsite	DA248.SG	DA341.SG	siberia_far_east	siberia_far_east	Shamanka-2	Glazkovo	75.4	0	1	139.1	promoted_measured_link	local_baikal_fareast_alludg	93.48	2	lead	dual_pool_0null_12cm_local_baikal_fareast_alludg
+T2_s64_parked_xsite	I15933.SG	yak022.SG	siberia_far_east	siberia_far_east	Pomazkino	Kamenka-2	171.3	260	1	134.92	excluded_local_peer_collapse	local_baikal_fareast_alludg	0	0	lead	collapsed_under_regional_or_local_alludg_peers
+T2_s64_parked_xsite	EBA1.SG	NEO900.SG	central_asia_bmac_steppe	central_asia_bmac_steppe	Grigor'yevka-2	Sjauke-1	173.2	0	1	126.67	withheld_arm_only_lead	local_siberia_steppe_nm	126.67	1	lead	Study 64 Wave 5 withheld cross-site lead (Grigor'yevka-2 x Sjauke-1 173.2 km, 126.7 cM chr3 on Siberia/Steppe peers; withheld due to asymmetric 2/6-3/6 substitution balance and low-coverage UDG=minus reference bias)
+T2_s64_parked_xsite	RISE662.AG	RISE683.SG	siberia_far_east	siberia_far_east	Okunev-Ulus	Uybat-5	47.4	0	1	125.57	promoted_measured_link	local_siberia_steppe_nm	125.57	3	lead	dual_pool_0null_12cm_local_siberia_steppe_nm
+T2_s64_parked_xsite	I6829.AG	NEO77.SG	siberia_far_east	siberia_far_east	Borovyanka-17	Okunevo burials	85.4	271	1	124.64	withheld_arm_only_lead	local_siberia_steppe_nm	124.64	1	lead	Study 64 Wave 5 withheld cross-site lead (Borovyanka-17 x Okunevo burials 85.4 km, 124.6 cM chr15 on Siberia/Steppe peers; withheld due to 271 yr contextual-vs-C14 gap, 61k SNP overlap, 4/6 substitution balance, and WSHG/Botai background)
+T2_s64_parked_xsite	RISE664.SG	RISE683.SG	siberia_far_east	siberia_far_east	Okunev-Ulus	Uybat-5	47.4	0	1	116.16	promoted_measured_link	local_siberia_steppe_nm	116.16	3	lead	dual_pool_0null_12cm_local_siberia_steppe_nm
+T2_s64_parked_xsite	KMT002.SG	M0831.SG	siberia_far_east	siberia_far_east	Kamchatka Peninsula	Ol'skaia	692.07	1304	1	92.79	excluded_founder_drift	local_baikal_fareast_alludg	0	0	lead	kamchatka_paleosiberian_drift_local_collapse_0cm
+T2_s64_parked_xsite	I1965.SG	I2073.AG	siberia_far_east	siberia_far_east	Ust'-Isha	Solontcy-5	41.9	0	0	74.74	promoted_measured_link	local_siberia_steppe_nm	74.74	1	lead	dual_pool_0null_12cm_local_siberia_steppe_nm
+T2_s64_parked_xsite	HuaqiaoNL26.AG	HuatuyanNL02.AG.SG	east_asia_tibet_sw	east_asia_tibet_sw	Huaqiao Caves	Huatuyan Cave	0.0	0	1	65.88	excluded_local_peer_collapse	local_tibet_sw_alludg	0	0	lead	collapsed_under_regional_or_local_alludg_peers
+T2_s64_parked_xsite	I11748.AG	NVR001.SG	siberia_far_east	siberia_far_east	Tuzovskie-Bugry-1	Cemetery Novoaltaysk - Razvilka	25.3	0	1	65.13	promoted_measured_link	local_siberia_steppe_nm	65.13	1	lead	dual_pool_0null_12cm_local_siberia_steppe_nm
+T2_s64_parked_xsite	I11698.AG	I14000.AG	central_asia_bmac_steppe	central_asia_bmac_steppe	Marzyn-Khutul	Kharuulyn-Gozgor	50.2	0	0	64.66	promoted_measured_link	local_siberia_steppe_nm	64.66	1	lead	dual_pool_0null_12cm_local_siberia_steppe_nm
+T2_s64_parked_xsite	I11752.AG	I32499.TW	siberia_far_east	siberia_far_east	Inskoy-Dol	Kamyshta-1	565.7	0	0	60.68	promoted_measured_link	local_siberia_steppe_nm	60.68	1	lead	dual_pool_0null_12cm_local_siberia_steppe_nm
+T2_s64_parked_xsite	I25161.AG	I32819.TW	siberia_far_east	siberia_far_east	Inskoy-Dol	Elo-1	185.1	0	0	47.21	promoted_measured_link	local_siberia_steppe_nm	47.21	1	lead	dual_pool_0null_12cm_local_siberia_steppe_nm
+T2_s64_parked_xsite	BZT001_ss	VRS008_ss	south_caucasus	south_caucasus	Bazaleti	Varsimaantkari	2.09	0	1	44.49	promoted_measured_link	local_caucasus_alludg	44.48	1	recorded	dual_pool_0null_12cm_local_caucasus_alludg
+T2_s64_parked_xsite	RISE516.SG	RISE662.AG	siberia_far_east	siberia_far_east	Verkhny-Askiz	Okunev-Ulus	69.6	0	1	36.19	promoted_measured_link	local_siberia_steppe_nm	36.19	1	lead	dual_pool_0null_12cm_local_siberia_steppe_nm
+T2_s64_parked_xsite	DZN004_ss	NDZ005_ss	south_caucasus	south_caucasus	Zhinvali	Nedzikhi	8.9	0	1	34.29	promoted_measured_link	local_caucasus_alludg	131.9	3	recorded	dual_pool_0null_12cm_local_caucasus_alludg
+T2_s64_parked_xsite	DZN004_ss	NDZ009_ss	south_caucasus	south_caucasus	Zhinvali	Nedzikhi	8.9	0	1	28.93	excluded_local_peer_collapse	local_caucasus_alludg	0	0	recorded	collapsed_under_regional_or_local_alludg_peers
+T2_s64_parked_xsite	I11048.AG.TW	I20305.AG	siberia_far_east	siberia_far_east	Rostovka	Tatarka-Hill	1210.5	0	0	24.39	withheld_arm_only_lead	local_siberia_steppe_nm	24.39	1	lead	Study 64 Wave 5 Seima-Turbino cross-site lead (Rostovka x Tatarka-Hill 1,210.5 km, 24.4 cM non-minus / 40.9 cM Siberia-allUDG chr3, trios +62.0/+31.7 TV; withheld from measured links due to uniform r_all=0.928-0.931 across all four Tatarka-Hill relatives and 4/6 substitution balance; prime Stage-3 diploid BAM candidate)
+T2_s64_parked_xsite	SMT005_ss	TCH005_ss	south_caucasus	south_caucasus	Samtavro	Tchiatura	128.7	0	1	9.85	excluded_local_peer_collapse	local_caucasus_alludg	0	0	lead	collapsed_under_regional_or_local_alludg_peers
+T2_s64_parked_xsite	MH7.SG	WPAH4.SG	oceania_australia_ext	oceania_australia_ext	Mapoon	Weipa	1036.8	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I11048.AG.TW	I20549.AG	siberia_far_east	siberia_far_east	Rostovka	Tatarka-Hill	1210.5	80	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	YPN002.SG	YPN032.SG	mainland_se_asia	mainland_se_asia	Yappa Nhae 2	Yappa Nhae 1	0.0	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I15933.SG	yak024.SG	siberia_far_east	siberia_far_east	Pomazkino	Kamenka-2	171.3	159	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I10998.AG	I11048.AG.TW	siberia_far_east	siberia_far_east	Tatarka-Hill	Rostovka	1210.5	0	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	DZN004_ss	NDZ004_ss	south_caucasus	south_caucasus	Zhinvali	Nedzikhi	8.9	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	HuaqiaoNL26.AG	HuatuyanNL21.AG.SG	east_asia_tibet_sw	east_asia_tibet_sw	Huaqiao Caves	Huatuyan Cave	0.0	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	Th521.SG	YPN006.SG	mainland_se_asia	mainland_se_asia	Long Long Rak	Yappa Nhae 2	5.1	0	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I11048.AG.TW	yak023.SG	siberia_far_east	siberia_far_east	Rostovka	Kamenka-2	4141.7	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I32819.TW	I32822.TW	siberia_far_east	siberia_far_east	Elo-1	Elo-2	3.0	0	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I15933.SG	yak023.SG	siberia_far_east	siberia_far_east	Pomazkino	Kamenka-2	171.3	198	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I20305.AG	yak022.SG	siberia_far_east	siberia_far_east	Tatarka-Hill	Kamenka-2	3248.4	13	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I1965.SG	I2072.AG	siberia_far_east	siberia_far_east	Ust'-Isha	Solontcy-5	41.9	0	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I11048.AG.TW	yak024.SG	siberia_far_east	siberia_far_east	Rostovka	Kamenka-2	4141.7	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I19090.AG	I19093.AG	siberia_far_east	siberia_far_east	Ivanov-Mys-1	Panovo-1	106.9	0	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	HuaqiaoNL26.AG	HuatuyanNL18.AG.SG	east_asia_tibet_sw	east_asia_tibet_sw	Huaqiao Caves	Huatuyan Cave	0.0	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	EBA1.SG	NEO904.SG	central_asia_bmac_steppe	central_asia_bmac_steppe	Grigor'yevka-2	Sjiderti-10	2.3	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	HuaqiaoNL26.AG	HuatuyanNL06.AG.SG	east_asia_tibet_sw	east_asia_tibet_sw	Huaqiao Caves	Huatuyan Cave	0.0	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	EBA1.SG	EBA2.SG	central_asia_bmac_steppe	central_asia_bmac_steppe	Grigor'yevka-2	Sjolpan-4	179.3	79	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I11048.AG.TW	I20547.AG	siberia_far_east	siberia_far_east	Rostovka	Tatarka-Hill	1210.5	0	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	GLZ002.AG	I8296.AG	siberia_far_east	siberia_far_east	Glazkovo	Ust'-Belaya	80.7	0	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I10998.AG	yak022.SG	siberia_far_east	siberia_far_east	Tatarka-Hill	Kamenka-2	3248.4	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I20305.AG	I20528.AG	siberia_far_east	siberia_far_east	Tatarka-Hill	Chuiya	2215.7	76	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I10998.AG	I20528.AG	siberia_far_east	siberia_far_east	Tatarka-Hill	Chuiya	2215.7	0	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I11048.AG.TW	I20528.AG	siberia_far_east	siberia_far_east	Rostovka	Chuiya	3280.4	0	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	GLZ002.AG	I8295.AG	siberia_far_east	siberia_far_east	Glazkovo	Ust'-Belaya	80.7	0	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I11857.SG	NEO283.SG	south_caucasus	south_caucasus	Dzudzuana Cave	Kotias Klde	4.7	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	EBA2.SG	NEO900.SG	central_asia_bmac_steppe	central_asia_bmac_steppe	Sjolpan-4	Sjauke-1	23.3	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	EBA1.SG	NEO899.SG	central_asia_bmac_steppe	central_asia_bmac_steppe	Grigor'yevka-2	Grigor'yevka-1	179.2	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	EBA2.SG	NEO904.SG	central_asia_bmac_steppe	central_asia_bmac_steppe	Sjolpan-4	Sjiderti-10	178.5	80	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I11048.AG.TW	yak022.SG	siberia_far_east	siberia_far_east	Rostovka	Kamenka-2	4141.7	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T2_s64_parked_xsite	I11101.AG	I13674.AG	siberia_far_east	siberia_far_east	Krasnoyarsk	Afontova-Gora	17.8	0	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T3_s64_new_global_xsite	OAK013.AG	flo011.SG	sub_saharan_africa	sub_saharan_africa	Oakhurst Rockshelter	Matjes River	81.7	0	1	3356.33	excluded_founder_drift	local_africa_alludg	2572.77	19		cape_lsa_hg_pocket_drift_baseline
+T3_s64_new_global_xsite	I13884.AG	JpKo13.SG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	Rokutsu Shell Mound	Kosaku Shell Midden	25.8	172	0	2944.85	excluded_founder_drift	local_jomon_jp_kr	53.95	1		jomon_founder_drift_98pct_llr_drop
+T3_s64_new_global_xsite	I13884.AG	JpKo2.SG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	Rokutsu Shell Mound	Kosaku Shell Midden	25.8	0	0	2894.61	excluded_founder_drift	local_jomon_jp_kr	245.22	2		jomon_founder_drift_98pct_llr_drop
+T3_s64_new_global_xsite	GMGM1.SG	L5209.AG.SG	central_asia_bmac_steppe	central_asia_bmac_steppe	Beifang	Xiaohe	637.2	0	1	1181.24	excluded_founder_drift	local_tarim_alludg	2363.49	16		tarim_emba_pocket_drift_baseline
+T3_s64_new_global_xsite	OAK010.AG	flo011.SG	sub_saharan_africa	sub_saharan_africa	Oakhurst Rockshelter	Matjes River	81.7	0	1	1104.65	excluded_founder_drift	local_africa_alludg	434.98	3		cape_lsa_hg_pocket_drift_baseline
+T3_s64_new_global_xsite	JpHi01.SG	TYJ001.AG.SG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	Hijaro Shell Midden	Yokchido	439.8	0	0	796.5	excluded_founder_drift	local_jomon_jp_kr	0	0		jomon_founder_drift_local_collapse_0cm
+T3_s64_new_global_xsite	I13698.AG	I14000.AG	central_asia_bmac_steppe	central_asia_bmac_steppe	Marzyn-Khutul	Kharuulyn-Gozgor	50.2	0	0	88.94	promoted_measured_link	local_siberia_steppe_nm	88.94	2		dual_pool_0null_12cm_local_siberia_steppe_nm
+T3_s64_new_global_xsite	DA337.SG	DA356.SG	siberia_far_east	siberia_far_east	Shamanka-2	Ust'-Ida	167.3	0	1	58.35	excluded_local_peer_collapse	local_baikal_fareast_alludg	0	0		collapsed_under_regional_or_local_alludg_peers
+T3_s64_new_global_xsite	STB001.AG	mak026.SG	siberia_far_east	siberia_far_east	Zhigalovo	Makrushyno	126.3	0	1	48.38	promoted_measured_link	local_baikal_fareast_alludg	47.85	1		dual_pool_0null_12cm_local_baikal_fareast_alludg
+T3_s64_new_global_xsite	GMGM1.SG	XHM75.SG	central_asia_bmac_steppe	central_asia_bmac_steppe	Beifang	Xiaohe	637.2	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	I11696.AG	I14000.AG	central_asia_bmac_steppe	central_asia_bmac_steppe	Marzyn-Khutul	Kharuulyn-Gozgor	50.2	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	THL002.SG	YPN027.SG	mainland_se_asia	mainland_se_asia	Tham Lod cave	Yappa Nhae 2	4.9	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	KPT004.AG	ZPL001.AG	siberia_far_east	siberia_far_east	Khaptsagai	Zapleskino	150.8	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	DA356.SG	I7335.AG	siberia_far_east	siberia_far_east	Ust'-Ida	Ust'-Belaya	35.9	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	M63_M339_M359.AG	S143_S173.AG.SG	south_asia_himalayas	south_asia_himalayas	Mebrak Tomb	Samdzong Tomb	47.9	150	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	L2.AG	R2_R7.AG.SG	south_asia_himalayas	south_asia_himalayas	Lubrak	Rhirhi	20.4	150	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	KP2.SG	WLH4.SG	oceania_australia_ext	oceania_australia_ext	Barham Forest/Koondrook-Perricoota	Willandra Lakes Region	272.2	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	RISE664.SG	RISE672.SG	siberia_far_east	siberia_far_east	Okunev-Ulus	Verkhny-Askiz	69.6	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	I5951.AG	TON002.AG	oceania_australia_ext	oceania_australia_ext	Teouma	Talasiu site	1770.8	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	KM4.AG.SG	M63_M339_M359.AG	south_asia_himalayas	south_asia_himalayas	Kyang	Mebrak Tomb	37.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	DA334.SG	KPT004.AG	siberia_far_east	siberia_far_east	Shamanka-2	Khaptsagai	193.5	64	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	KM4.AG.SG	M3490.AG	south_asia_himalayas	south_asia_himalayas	Kyang	Mebrak Tomb	37.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	L2.AG	M4681.AG	south_asia_himalayas	south_asia_himalayas	Lubrak	Mebrak Tomb	17.9	200	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	KM4.AG.SG	R2_R7.AG.SG	south_asia_himalayas	south_asia_himalayas	Kyang	Rhirhi	50.5	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	M4580.AG	R2_R7.AG.SG	south_asia_himalayas	south_asia_himalayas	Mebrak Tomb	Rhirhi	15.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	DZN004_ss	NDZ002-NDZ010_ss	south_caucasus	south_caucasus	Zhinvali	Nedzikhi	8.9	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	DA337.SG	I7335.AG	siberia_far_east	siberia_far_east	Shamanka-2	Ust'-Belaya	135.5	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	I10998.AG	yak024.SG	siberia_far_east	siberia_far_east	Tatarka-Hill	Kamenka-2	3248.4	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	I1526.AG	I2133.AG	siberia_far_east	siberia_far_east	Ust'-Belaya	Ulyarba-2	210.3	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	M4681.AG	S18_S20_S21_S22.AG	south_asia_himalayas	south_asia_himalayas	Mebrak Tomb	Samdzong Tomb	47.9	100	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	M4681.AG	R2_R7.AG.SG	south_asia_himalayas	south_asia_himalayas	Mebrak Tomb	Rhirhi	15.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	STMM09.AG	Yumin.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	Sitaimengguying	Yumin	78.5	250	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	SMT005_ss	SVL012_ss	south_caucasus	south_caucasus	Samtavro	Samshvilde	41.7	73	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	KM4.AG.SG	L2.AG	south_asia_himalayas	south_asia_himalayas	Kyang	Lubrak	51.3	200	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	SMT005_ss	TCH008_ss	south_caucasus	south_caucasus	Samtavro	Tchiatura	128.7	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	NE16.AG	NE49.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	Zhaodong on the northern bank of the Songhua River	Southern bank of Songhua River	115.4	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	DA353.SG	KPT004.AG	siberia_far_east	siberia_far_east	Ust'-Ida	Khaptsagai	143.9	149	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	KM4.AG.SG	M4580.AG	south_asia_himalayas	south_asia_himalayas	Kyang	Mebrak Tomb	37.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	C3456.AG	C5146.AG	east_asia_tibet_sw	east_asia_tibet_sw	Jiesang	Nudagang	194.1	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	I12874.AG	I13100.AG	siberia_far_east	siberia_far_east	Itkul	Tuzovskie-Bugry-1	73.1	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	LadaKH01.AG	ShenxianKP09.AG	east_asia_tibet_sw	east_asia_tibet_sw	Lada Cave	Shenxian Cave	76.7	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	M3490.AG	R2_R7.AG.SG	south_asia_himalayas	south_asia_himalayas	Mebrak Tomb	Rhirhi	15.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	THL004.SG	YPN013.SG	mainland_se_asia	mainland_se_asia	Tham Lod cave	Yappa Nhae 2	4.9	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	C5146.AG	C5417.AG	east_asia_tibet_sw	east_asia_tibet_sw	Nudagang	Sding Chung	663.3	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	THL004.SG	YPN030.SG	mainland_se_asia	mainland_se_asia	Tham Lod cave	Yappa Nhae 2	4.9	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	THL002.SG	YPN011.SG	mainland_se_asia	mainland_se_asia	Tham Lod cave	Yappa Nhae 2	4.9	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	SVL012_ss	TCH005_ss	south_caucasus	south_caucasus	Samshvilde	Tchiatura	133.7	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	MAL004.AG	TAN002.AG	oceania_australia_ext	oceania_australia_ext	Malakula	Tanna	429.9	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	Th521.SG	YPN017.SG	mainland_se_asia	mainland_se_asia	Long Long Rak	Yappa Nhae 2	5.1	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	DA335.SG	I2133.AG	siberia_far_east	siberia_far_east	Shamanka-2	Ulyarba-2	260.4	8	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	DA336.SG	KPT006.AG	siberia_far_east	siberia_far_east	Shamanka-2	Khaptsagai	193.5	165	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	C403.AG	QLSZ3.AG	east_asia_tibet_sw	east_asia_tibet_sw	Sila	Qulongsazha	629.9	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	ARS016.AG	I13174.AG	central_asia_bmac_steppe	central_asia_bmac_steppe	Arbulag-2007-24	Khukh-tolgoi	650.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	GBSL9.AG	Laga.AG	east_asia_tibet_sw	east_asia_tibet_sw	Gebusailu	Laga	97.6	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	I11003.AG	I13100.AG	siberia_far_east	siberia_far_east	Itkul	Tuzovskie-Bugry-1	73.1	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	I11748.AG	I1963.AG	siberia_far_east	siberia_far_east	Tuzovskie-Bugry-1	Ust'-Isha	181.2	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	I11748.AG	I2072.AG	siberia_far_east	siberia_far_east	Tuzovskie-Bugry-1	Solontcy-5	179.1	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	I12873.AG	I13100.AG	siberia_far_east	siberia_far_east	Itkul	Tuzovskie-Bugry-1	73.1	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	I12973.AG	I6348.AG	central_asia_bmac_steppe	central_asia_bmac_steppe	Marzyn-Khutul	Kharuulyn-Gozgor	50.2	129	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	I13100.AG	I1965.SG	siberia_far_east	siberia_far_east	Tuzovskie-Bugry-1	Ust'-Isha	181.2	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	I13100.AG	I2073.AG	siberia_far_east	siberia_far_east	Tuzovskie-Bugry-1	Solontcy-5	179.1	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	I13811.AG	I20312.AG	siberia_far_east	siberia_far_east	Tuzovskie-Bugry-1	Kostenkova-Izbushka	77.1	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	I13811.AG	I20314.AG	siberia_far_east	siberia_far_east	Tuzovskie-Bugry-1	Ust'-Isha	181.2	166	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	Laga.AG	SDLG17.AG	east_asia_tibet_sw	east_asia_tibet_sw	Laga	Sangdalongguo	158.9	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	M63_M339_M359.AG	S10_S13.AG	south_asia_himalayas	south_asia_himalayas	Mebrak Tomb	Samdzong Tomb	47.9	150	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	THL002.SG	YPN006.SG	mainland_se_asia	mainland_se_asia	Tham Lod cave	Yappa Nhae 2	4.9	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T3_s64_new_global_xsite	ela001.SG	new001.SG	sub_saharan_africa	sub_saharan_africa	Eland Cave	Newcastle	186.3	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	RISE515.SG	RISE516.SG	siberia_far_east	siberia_far_east	Verkhny-Askiz	Verkhny-Askiz	0.0	0	1	1023.28	promoted_measured_link	local_siberia_steppe_nm	1046.96	10	lead	dual_pool_0null_12cm_local_siberia_steppe_nm
+T4_s64_wsite_merges	C4780.AG	CSP048.AG	east_asia_tibet_sw	east_asia_tibet_sw	Zongri	Zongri	0.0	0	1	599.4	promoted_measured_link	local_tibet_sw_alludg	524.29	6	lead	dual_pool_0null_12cm_local_tibet_sw_alludg
+T4_s64_wsite_merges	NEO236.SG	NEO240.SG	siberia_far_east	siberia_far_east	Devil's-Gate-Cave	Devil's-Gate-Cave	0.0	0	1	379.05	promoted_measured_link	local_baikal_fareast_alludg	362.05	6	lead	dual_pool_0null_12cm_local_baikal_fareast_alludg
+T4_s64_wsite_merges	I1190.AG	I3356.AG	siberia_far_east	siberia_far_east	Boismana-2	Boismana-2	0.0	657	0	211.65	excluded_founder_drift	local_baikal_fareast_alludg	257.11	4	lead	boismana2_diachronic_657yr_pocket_drift
+T4_s64_wsite_merges	GBSL18.AG	GBSL3.AG	east_asia_tibet_sw	east_asia_tibet_sw	Gebusailu	Gebusailu	0.0	0	1	196.79	promoted_measured_link	local_tibet_sw_alludg	196.79	2	lead	dual_pool_0null_12cm_local_tibet_sw_alludg
+T4_s64_wsite_merges	b13-1.AG.SG	b2a-1.AG.SG	siberia_far_east	siberia_far_east	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	0.0	0	1	166.88	promoted_measured_link	local_siberia_steppe_nm	165.52	4	lead	dual_pool_0null_12cm_local_siberia_steppe_nm
+T4_s64_wsite_merges	I12628.AG	I13260.AG	siberia_far_east	siberia_far_east	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	0.0	0	0	136.3	promoted_measured_link	local_siberia_steppe_nm	136.3	1	lead	dual_pool_0null_12cm_local_siberia_steppe_nm
+T4_s64_wsite_merges	BQ4619.AG	BQ4649.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	134.84	excluded_local_peer_collapse	local_baikal_fareast_alludg	0	0		collapsed_under_regional_or_local_alludg_peers
+T4_s64_wsite_merges	BQ4614.AG	BQ4624.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	47.2	promoted_measured_link	local_baikal_fareast_alludg	24.76	1		dual_pool_0null_12cm_local_baikal_fareast_alludg
+T4_s64_wsite_merges	BQ4587.AG	BQ4626.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	41.03	excluded_local_peer_collapse	local_baikal_fareast_alludg	0	0		collapsed_under_regional_or_local_alludg_peers
+T4_s64_wsite_merges	C050.AG	C4778.AG	east_asia_tibet_sw	east_asia_tibet_sw	Zongri	Zongri	0.0	0	1	16.87	promoted_measured_link	local_tibet_sw_alludg	46.47	2		dual_pool_0null_12cm_local_tibet_sw_alludg
+T4_s64_wsite_merges	BQ4611.AG	BQ4620.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T4_s64_wsite_merges	JinlianshanM15_4_4.SG	JinlianshanM15_4_9.AG	east_asia_tibet_sw	east_asia_tibet_sw	Jinlianshan	Jinlianshan	0.0	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4580.AG	BQ4586.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4584.AG	BQ4618.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	C050.AG	CSP046.AG	east_asia_tibet_sw	east_asia_tibet_sw	Zongri	Zongri	0.0	33	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4588.AG	BQ4623.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4582.AG	BQ4615.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4584.AG	BQ4589.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4614.AG	BQ4649.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4589.AG	BQ4615.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4623.AG	BQ4648.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4589.AG	BQ4619.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4618.AG	BQ4624.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	STMM02.AG	STMM06.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	Sitaimengguying	Sitaimengguying	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4586.AG	BQ4589.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4609.AG	BQ4624.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4609.AG	BQ4620.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	STMM01.AG	STMM10.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	Sitaimengguying	Sitaimengguying	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4582.AG	BQ4588.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	XingyiM17.AG	XingyiM18.SG	east_asia_tibet_sw	east_asia_tibet_sw	Xingyi	Xingyi	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	I11732.AG	I26302.AG	central_asia_bmac_steppe	central_asia_bmac_steppe	Kumsay	Kumsay	0.0	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4587.AG	BQ4627.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	JichaM22.AG	JichaM42.AG	east_asia_tibet_sw	east_asia_tibet_sw	Jicha	Jicha	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4626.AG	BQ4649.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4648.AG	BQ4649.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	I11732.AG	I26231.AG	central_asia_bmac_steppe	central_asia_bmac_steppe	Kumsay	Kumsay	0.0	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	C4780.AG	C4783_C202.AG	east_asia_tibet_sw	east_asia_tibet_sw	Zongri	Zongri	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	BQ4580.AG	BQ4627.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	I10965.AG	I13811.AG	siberia_far_east	siberia_far_east	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	0.0	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	I11732.AG	I26230.AG	central_asia_bmac_steppe	central_asia_bmac_steppe	Kumsay	Kumsay	0.0	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	I13100.AG	I13260.AG	siberia_far_east	siberia_far_east	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	0.0	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	I0995.AG	I12627.AG	siberia_far_east	siberia_far_east	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	0.0	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	I13099.AG	I13100.AG	siberia_far_east	siberia_far_east	Tuzovskie-Bugry-1	Tuzovskie-Bugry-1	0.0	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T4_s64_wsite_merges	QLSZ8.AG	QLSZ9.AG	east_asia_tibet_sw	east_asia_tibet_sw	Qulongsazha	Qulongsazha	0.0	0	0	0	null_global_0cm		0	0		0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	b2b-1.AG.SG	b7-1.AG.SG	siberia_far_east	siberia_far_east	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	0.0	0	1	3414.53	promoted_measured_link	local_siberia_steppe_nm	3262.73	21	recorded	dual_pool_0null_12cm_local_siberia_steppe_nm
+T5_s64_parked_wsite_rescues	QLSZ1.AG	QLSZ2.AG	east_asia_tibet_sw	east_asia_tibet_sw	Qulongsazha	Qulongsazha	0.0	450	1	3410.89	promoted_measured_link	local_tibet_himalaya_nm	3337.99	22	recorded	dual_pool_0null_12cm_local_tibet_himalaya_nm
+T5_s64_parked_wsite_rescues	I3260.AG	I6900.AG	south_asia_himalayas	south_asia_himalayas	Udegram	Udegram	0.0	116	0	3343.32	promoted_measured_link	local_tibet_himalaya_nm	3343.32	21	recorded	dual_pool_0null_12cm_local_tibet_himalaya_nm
+T5_s64_parked_wsite_rescues	b1-1.AG.SG	b32-1.AG.SG	siberia_far_east	siberia_far_east	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	0.0	0	1	3245.4	promoted_measured_link	local_siberia_steppe_nm	3231.59	21	recorded	dual_pool_0null_12cm_local_siberia_steppe_nm
+T5_s64_parked_wsite_rescues	QLSZ10.AG	QLSZ3.AG	east_asia_tibet_sw	east_asia_tibet_sw	Qulongsazha	Qulongsazha	0.0	450	1	3235.26	promoted_measured_link	local_tibet_sw_alludg	3028.97	19	recorded	dual_pool_0null_12cm_local_tibet_sw_alludg
+T5_s64_parked_wsite_rescues	b32-1.AG.SG	j15-2.SG	siberia_far_east	siberia_far_east	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	0.0	0	1	3203.19	promoted_measured_link	local_siberia_steppe_nm	3188.39	21	recorded	dual_pool_0null_12cm_local_siberia_steppe_nm
+T5_s64_parked_wsite_rescues	b27-1.SG	b32-1.AG.SG	siberia_far_east	siberia_far_east	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	0.0	0	1	3097.86	promoted_measured_link	local_siberia_steppe_nm	3142.47	19	recorded	dual_pool_0null_12cm_local_siberia_steppe_nm
+T5_s64_parked_wsite_rescues	XingyiM11.SG	XingyiM14.SG	east_asia_tibet_sw	east_asia_tibet_sw	Xingyi	Xingyi	0.0	451	1	2839.57	promoted_measured_link	local_se_asia_sw_nm	2762.87	17	lead	dual_pool_0null_12cm_local_se_asia_sw_nm
+T5_s64_parked_wsite_rescues	b2a-1.AG.SG	b2b-1.AG.SG	siberia_far_east	siberia_far_east	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	0.0	0	1	2418.62	promoted_measured_link	local_siberia_steppe_nm	2414.38	26	recorded	dual_pool_0null_12cm_local_siberia_steppe_nm
+T5_s64_parked_wsite_rescues	RISE516.SG	RISE672.SG	siberia_far_east	siberia_far_east	Verkhny-Askiz	Verkhny-Askiz	0.0	0	1	2386.41	promoted_measured_link	local_siberia_steppe_nm	2302.32	20	recorded	dual_pool_0null_12cm_local_siberia_steppe_nm
+T5_s64_parked_wsite_rescues	JinlianshanM29_2.SG	JinlianshanM29_4_4.AG	east_asia_tibet_sw	east_asia_tibet_sw	Jinlianshan	Jinlianshan	0.0	21	1	2313.5	promoted_measured_link	local_tibet_sw_alludg	2213.79	13	lead	dual_pool_0null_12cm_local_tibet_sw_alludg
+T5_s64_parked_wsite_rescues	QLSZ10.AG	QLSZ13.AG	east_asia_tibet_sw	east_asia_tibet_sw	Qulongsazha	Qulongsazha	0.0	450	1	2197.1	promoted_measured_link	local_tibet_sw_alludg	1979.33	19	recorded	dual_pool_0null_12cm_local_tibet_sw_alludg
+T5_s64_parked_wsite_rescues	I10873.SG	I10874.AG	sub_saharan_africa	sub_saharan_africa	Shum Laka	Shum Laka	0.0	0	1	2151.04	promoted_measured_link	local_africa_alludg	1818.04	19	recorded	dual_pool_0null_12cm_local_africa_alludg
+T5_s64_parked_wsite_rescues	b2a-1.AG.SG	b32-1.AG.SG	siberia_far_east	siberia_far_east	Nepluyevsky Barrow Necropolis	Nepluyevsky Barrow Necropolis	0.0	0	1	2101.08	promoted_measured_link	local_siberia_steppe_nm	2095.93	23	recorded	dual_pool_0null_12cm_local_siberia_steppe_nm
+T5_s64_parked_wsite_rescues	QLSZ10.AG	QLSZ7.AG	east_asia_tibet_sw	east_asia_tibet_sw	Qulongsazha	Qulongsazha	0.0	450	1	1983.01	promoted_measured_link	local_tibet_sw_alludg	1832.65	19	recorded	dual_pool_0null_12cm_local_tibet_sw_alludg
+T5_s64_parked_wsite_rescues	XingyiM18.SG	XingyiM19.SG	east_asia_tibet_sw	east_asia_tibet_sw	Xingyi	Xingyi	0.0	1773	1	1961.28	promoted_measured_link	local_se_asia_sw_nm	1768.56	16	lead	dual_pool_0null_12cm_local_se_asia_sw_nm
+T5_s64_parked_wsite_rescues	RISE670.SG	RISE674.SG	siberia_far_east	siberia_far_east	Verkhny-Askiz	Verkhny-Askiz	0.0	0	1	1479.84	promoted_measured_link	local_siberia_steppe_nm	1492.36	14	lead	dual_pool_0null_12cm_local_siberia_steppe_nm
+T5_s64_parked_wsite_rescues	XingyiM4.SG	XingyiM5.AG	east_asia_tibet_sw	east_asia_tibet_sw	Xingyi	Xingyi	0.0	1601	1	1451.12	promoted_measured_link	local_tibet_sw_alludg	1268.16	11	lead	dual_pool_0null_12cm_local_tibet_sw_alludg
+T5_s64_parked_wsite_rescues	NEO236.SG	NEO238.SG	siberia_far_east	siberia_far_east	Devil's-Gate-Cave	Devil's-Gate-Cave	0.0	0	1	1349.76	promoted_measured_link	local_baikal_fareast_alludg	1298.12	11	recorded	dual_pool_0null_12cm_local_baikal_fareast_alludg
+T5_s64_parked_wsite_rescues	MH6.SG	MH8.SG	oceania_australia_ext	oceania_australia_ext	Mapoon	Mapoon	0.0	0	1	1335.28	excluded_founder_drift	local_oceania_alludg	397.6	4	lead	cape_york_australia_pocket_drift_baseline
+T5_s64_parked_wsite_rescues	DA340.SG	DA341.SG	siberia_far_east	siberia_far_east	Glazkovo	Glazkovo	0.0	244	1	1264.09	promoted_measured_link	local_baikal_fareast_alludg	1183.3	13	lead	dual_pool_0null_12cm_local_baikal_fareast_alludg
+T5_s64_parked_wsite_rescues	RISE515.SG	RISE673.SG	siberia_far_east	siberia_far_east	Verkhny-Askiz	Verkhny-Askiz	0.0	0	1	1223.87	promoted_measured_link	local_siberia_steppe_nm	1235.22	9	recorded	dual_pool_0null_12cm_local_siberia_steppe_nm
+T5_s64_parked_wsite_rescues	ATK003_ss	ATK004_ss	south_caucasus	south_caucasus	Atskuri	Atskuri	0.0	0	1	1221.64	promoted_measured_link	local_caucasus_alludg	1147.26	11	recorded	dual_pool_0null_12cm_local_caucasus_alludg
+T5_s64_parked_wsite_rescues	AG3016_ss	AG3019_ss	south_caucasus	south_caucasus	Aghitu-3	Aghitu-3	0.0	0	1	969.71	promoted_measured_link	local_caucasus_alludg	1036.17	10	recorded	dual_pool_0null_12cm_local_caucasus_alludg
+T5_s64_parked_wsite_rescues	NEO238.SG	NEO240.SG	siberia_far_east	siberia_far_east	Devil's-Gate-Cave	Devil's-Gate-Cave	0.0	0	1	693.84	promoted_measured_link	local_baikal_fareast_alludg	579.36	10	lead	dual_pool_0null_12cm_local_baikal_fareast_alludg
+T5_s64_parked_wsite_rescues	ATK001_ss	ATK004_ss	south_caucasus	south_caucasus	Atskuri	Atskuri	0.0	0	1	674.08	promoted_measured_link	local_caucasus_alludg	555.28	4	recorded	dual_pool_0null_12cm_local_caucasus_alludg
+T5_s64_parked_wsite_rescues	NE30.AG	NE4.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	Zhaodong on the northern bank of the Songhua River	Zhaodong on the northern bank of the Songhua River	0.0	200	1	652.42	withheld_arm_only_lead	local_baikal_fareast_alludg	618.67	5	lead	Study 64 Wave 5 Early Holocene Amur within-site lead (Zhaodong, Heilongjiang, 618.7 cM on Far East/NE China peers; withheld due to 520 BP / 300 yr non-overlapping Songhua River C14 gap and Early Holocene Amur drift)
+T5_s64_parked_wsite_rescues	XingyiM11.SG	XingyiM12.SG	east_asia_tibet_sw	east_asia_tibet_sw	Xingyi	Xingyi	0.0	359	1	651.66	promoted_measured_link	local_tibet_sw_alludg	444.81	7	lead	dual_pool_0null_12cm_local_tibet_sw_alludg
+T5_s64_parked_wsite_rescues	XingyiM19.SG	XingyiM4.SG	east_asia_tibet_sw	east_asia_tibet_sw	Xingyi	Xingyi	0.0	1590	1	647.45	promoted_measured_link	local_tibet_sw_alludg	497.87	4	lead	dual_pool_0null_12cm_local_tibet_sw_alludg
+T5_s64_parked_wsite_rescues	yak022.SG	yak024.SG	siberia_far_east	siberia_far_east	Kamenka-2	Kamenka-2	0.0	0	1	636.61	promoted_measured_link	local_baikal_fareast_alludg	577.24	8	lead	dual_pool_0null_12cm_local_baikal_fareast_alludg
+T5_s64_parked_wsite_rescues	XingyiM5.AG	XingyiW4.SG	east_asia_tibet_sw	east_asia_tibet_sw	Xingyi	Xingyi	0.0	1861	1	619.39	promoted_measured_link	local_se_asia_sw_nm	535.17	5	lead	dual_pool_0null_12cm_local_se_asia_sw_nm
+T5_s64_parked_wsite_rescues	QLSZ10.AG	QLSZ8.AG	east_asia_tibet_sw	east_asia_tibet_sw	Qulongsazha	Qulongsazha	0.0	450	1	604.27	promoted_measured_link	local_tibet_sw_alludg	439.28	4	recorded	dual_pool_0null_12cm_local_tibet_sw_alludg
+T5_s64_parked_wsite_rescues	XingyiM1.SG	XingyiM2.SG	east_asia_tibet_sw	east_asia_tibet_sw	Xingyi	Xingyi	0.0	1362	1	592.86	promoted_measured_link	local_tibet_sw_alludg	448.73	5	lead	dual_pool_0null_12cm_local_tibet_sw_alludg
+T5_s64_parked_wsite_rescues	YPN001.SG	YPN027.SG	mainland_se_asia	mainland_se_asia	Yappa Nhae 2	Yappa Nhae 2	0.0	0	0	575.84	promoted_measured_link	local_se_asia_sw_nm	548.5	4	lead	dual_pool_0null_12cm_local_se_asia_sw_nm
+T5_s64_parked_wsite_rescues	I11732.AG	I26227.AG	central_asia_bmac_steppe	central_asia_bmac_steppe	Kumsay	Kumsay	0.0	0	0	471.88	promoted_measured_link	local_siberia_steppe_nm	473.47	5	recorded	dual_pool_0null_12cm_local_siberia_steppe_nm
+T5_s64_parked_wsite_rescues	M0831.SG	M9984.SG	siberia_far_east	siberia_far_east	Ol'skaia	Ol'skaia	0.0	0	1	433.47	excluded_founder_drift	local_baikal_fareast_alludg	128.6	2	lead	okhotsk_paleosiberian_pocket_drift_baseline
+T5_s64_parked_wsite_rescues	ATK004_ss	ATK006_ss	south_caucasus	south_caucasus	Atskuri	Atskuri	0.0	0	1	428.93	promoted_measured_link	local_caucasus_alludg	185.61	4	recorded	dual_pool_0null_12cm_local_caucasus_alludg
+T5_s64_parked_wsite_rescues	I2138.AG	I2139.SG	siberia_far_east	siberia_far_east	Zarechnoye-1	Zarechnoye-1	0.0	0	0	407.5	promoted_measured_link	local_siberia_steppe_nm	365.0	7	recorded	dual_pool_0null_12cm_local_siberia_steppe_nm
+T5_s64_parked_wsite_rescues	yak022.SG	yak023.SG	siberia_far_east	siberia_far_east	Kamenka-2	Kamenka-2	0.0	0	1	391.95	promoted_measured_link	local_baikal_fareast_alludg	402.98	5	lead	dual_pool_0null_12cm_local_baikal_fareast_alludg
+T5_s64_parked_wsite_rescues	KS20_KS25.AG.SG	KS8.AG.SG	south_asia_himalayas	south_asia_himalayas	Kyang	Kyang	0.0	0	1	369.25	promoted_measured_link	local_tibet_sw_alludg	326.43	5	lead	dual_pool_0null_12cm_local_tibet_sw_alludg
+T5_s64_parked_wsite_rescues	KM4.AG.SG	KS20_KS25.AG.SG	south_asia_himalayas	south_asia_himalayas	Kyang	Kyang	0.0	0	1	311.02	promoted_measured_link	local_tibet_sw_alludg	289.8	6	lead	dual_pool_0null_12cm_local_tibet_sw_alludg
+T5_s64_parked_wsite_rescues	I10998.AG	I20549.AG	siberia_far_east	siberia_far_east	Tatarka-Hill	Tatarka-Hill	0.0	80	0	294.35	promoted_measured_link	local_siberia_steppe_nm	268.23	3	lead	dual_pool_0null_12cm_local_siberia_steppe_nm
+T5_s64_parked_wsite_rescues	KK1.SG	NEO281.SG	south_caucasus	south_caucasus	Kotias Klde	Kotias Klde	0.0	0	1	256.6	withheld_arm_only_lead	local_caucasus_alludg	97.0	3	lead	Study 64 Wave 5 Mesolithic CHG within-site lead (Kotias Klde, Georgia, 259.0 cM on pre-4500 BCE Caucasus/ME peers, identical 8723+-35 vs 8728+-27 BP C14 and mtDNA H13c; withheld due to n=1 external CHG peer identifiability limit)
+T5_s64_parked_wsite_rescues	I7336.AG	NEO229.SG	siberia_far_east	siberia_far_east	Ust'-Belaya	Ust'-Belaya	3960.32	112	1	244.61	promoted_measured_link	local_baikal_fareast_alludg	172.7	2	recorded	dual_pool_0null_12cm_local_baikal_fareast_alludg
+T5_s64_parked_wsite_rescues	I20305.AG	I20549.AG	siberia_far_east	siberia_far_east	Tatarka-Hill	Tatarka-Hill	0.0	0	0	241.05	promoted_measured_link	local_siberia_steppe_nm	241.05	4	lead	dual_pool_0null_12cm_local_siberia_steppe_nm
+T5_s64_parked_wsite_rescues	I11696.AG	I11697.AG	central_asia_bmac_steppe	central_asia_bmac_steppe	Marzyn-Khutul	Marzyn-Khutul	0.0	0	0	222.7	promoted_measured_link	local_siberia_steppe_nm	101.43	2	recorded	dual_pool_0null_12cm_local_siberia_steppe_nm
+T5_s64_parked_wsite_rescues	GBSL1.AG	GBSL3.AG	east_asia_tibet_sw	east_asia_tibet_sw	Gebusailu	Gebusailu	0.0	0	0	218.46	promoted_measured_link	local_tibet_sw_alludg	155.27	1	recorded	dual_pool_0null_12cm_local_tibet_sw_alludg
+T5_s64_parked_wsite_rescues	BQ4623.AG	BQ4624.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	211.31	promoted_measured_link	local_baikal_fareast_alludg	138.76	1	recorded	dual_pool_0null_12cm_local_baikal_fareast_alludg
+T5_s64_parked_wsite_rescues	DevilsGate.SG	NEO240.SG	siberia_far_east	siberia_far_east	Devil's-Gate-Cave	Devil's-Gate-Cave	0.0	0	1	206.49	promoted_measured_link	local_baikal_fareast_alludg	193.41	3	lead	dual_pool_0null_12cm_local_baikal_fareast_alludg
+T5_s64_parked_wsite_rescues	XingyiM2.SG	XingyiM4.SG	east_asia_tibet_sw	east_asia_tibet_sw	Xingyi	Xingyi	0.0	1441	1	188.66	promoted_measured_link	local_se_asia_sw_nm	175.1	2	lead	dual_pool_0null_12cm_local_se_asia_sw_nm
+T5_s64_parked_wsite_rescues	KMT002.SG	KMT003.SG	siberia_far_east	siberia_far_east	Kamchatka Peninsula	Kamchatka Peninsula	0.0	74	1	177.46	excluded_founder_drift	local_baikal_fareast_alludg	177.46	1	lead	kamchatka_paleosiberian_pocket_drift_nonoverlap_c14
+T5_s64_parked_wsite_rescues	ATK001_ss	ATK003_ss	south_caucasus	south_caucasus	Atskuri	Atskuri	0.0	0	1	156.83	promoted_measured_link	local_caucasus_alludg	195.26	3	recorded	dual_pool_0null_12cm_local_caucasus_alludg
+T5_s64_parked_wsite_rescues	XingyiM1.SG	XingyiM4.SG	east_asia_tibet_sw	east_asia_tibet_sw	Xingyi	Xingyi	0.0	0	1	156.1	promoted_measured_link	local_se_asia_sw_nm	100.82	1	lead	dual_pool_0null_12cm_local_se_asia_sw_nm
+T5_s64_parked_wsite_rescues	XingyiM4.SG	XingyiW4.SG	east_asia_tibet_sw	east_asia_tibet_sw	Xingyi	Xingyi	0.0	58	1	154.44	promoted_measured_link	local_tibet_sw_alludg	160.16	2	lead	dual_pool_0null_12cm_local_tibet_sw_alludg
+T5_s64_parked_wsite_rescues	I1206.AG	I14819.AG	siberia_far_east	siberia_far_east	Boismana-2	Boismana-2	0.0	953	0	138.97	excluded_founder_drift	local_baikal_fareast_alludg	126.03	1	lead	boismana2_diachronic_953yr_pocket_drift
+T5_s64_parked_wsite_rescues	I1965.SG	I20314.AG	siberia_far_east	siberia_far_east	Ust'-Isha	Ust'-Isha	0.0	129	0	137.35	promoted_measured_link	local_siberia_steppe_nm	145.16	4	lead	dual_pool_0null_12cm_local_siberia_steppe_nm
+T5_s64_parked_wsite_rescues	DA353.SG	DA361.SG	siberia_far_east	siberia_far_east	Ust'-Ida	Ust'-Ida	0.0	0	1	131.99	promoted_measured_link	local_baikal_fareast_alludg	133.97	1	lead	dual_pool_0null_12cm_local_baikal_fareast_alludg
+T5_s64_parked_wsite_rescues	I10871.SG	I10872.AG	sub_saharan_africa	sub_saharan_africa	Shum Laka	Shum Laka	0.0	0	1	130.34	promoted_measured_link	local_africa_alludg	106.25	2	recorded	dual_pool_0null_12cm_local_africa_alludg
+T5_s64_parked_wsite_rescues	KMR007_ss	KMR026_ss	south_caucasus	south_caucasus	Kamarakhevi	Kamarakhevi	0.0	0	1	102.58	promoted_measured_link	local_caucasus_alludg	80.42	1	recorded	dual_pool_0null_12cm_local_caucasus_alludg
+T5_s64_parked_wsite_rescues	L1.AG	L2.AG	south_asia_himalayas	south_asia_himalayas	Lubrak	Lubrak	0.0	0	0	99.72	excluded_local_peer_collapse	local_tibet_sw_alludg	0	0	recorded	collapsed_under_regional_or_local_alludg_peers
+T5_s64_parked_wsite_rescues	DevilsGate.SG	NEO235.SG	siberia_far_east	siberia_far_east	Devil's-Gate-Cave	Devil's-Gate-Cave	0.0	0	1	93.05	promoted_measured_link	local_baikal_fareast_alludg	79.57	1	lead	dual_pool_0null_12cm_local_baikal_fareast_alludg
+T5_s64_parked_wsite_rescues	XingyiM11.SG	XingyiM13.SG	east_asia_tibet_sw	east_asia_tibet_sw	Xingyi	Xingyi	0.0	127	1	90.82	excluded_local_peer_collapse	local_tibet_sw_alludg	0	0	lead	collapsed_under_regional_or_local_alludg_peers
+T5_s64_parked_wsite_rescues	KMT001.SG	KMT003.SG	siberia_far_east	siberia_far_east	Kamchatka Peninsula	Kamchatka Peninsula	0.0	109	1	89.42	excluded_founder_drift	local_baikal_fareast_alludg	0	0	lead	kamchatka_paleosiberian_drift_local_collapse_0cm
+T5_s64_parked_wsite_rescues	KHT001_ss	KHT002_ss	south_caucasus	south_caucasus	Khuntsi	Khuntsi	0.0	0	1	88.44	excluded_local_peer_collapse	local_caucasus_alludg	0	0	recorded	collapsed_under_regional_or_local_alludg_peers
+T5_s64_parked_wsite_rescues	XingyiM18.SG	XingyiM2.SG	east_asia_tibet_sw	east_asia_tibet_sw	Xingyi	Xingyi	0.0	1624	1	82.89	promoted_measured_link	local_tibet_sw_alludg	39.76	1	lead	dual_pool_0null_12cm_local_tibet_sw_alludg
+T5_s64_parked_wsite_rescues	YPN010.SG	YPN020.SG	mainland_se_asia	mainland_se_asia	Yappa Nhae 2	Yappa Nhae 2	0.0	0	0	75.04	promoted_measured_link	local_se_asia_sw_nm	75.35	1	lead	dual_pool_0null_12cm_local_se_asia_sw_nm
+T5_s64_parked_wsite_rescues	JiangxifenM437.SG	JiangxifenM489.AG	east_asia_tibet_sw	east_asia_tibet_sw	Jiangxifen	Jiangxifen	0.0	0	1	70.38	promoted_measured_link	local_tibet_sw_alludg	69.81	1	lead	dual_pool_0null_12cm_local_tibet_sw_alludg
+T5_s64_parked_wsite_rescues	ATK003_ss	ATK005_ss	south_caucasus	south_caucasus	Atskuri	Atskuri	0.0	0	1	66.94	promoted_measured_link	local_caucasus_alludg	66.79	1	recorded	dual_pool_0null_12cm_local_caucasus_alludg
+T5_s64_parked_wsite_rescues	I11531.AG	I11734.AG	central_asia_bmac_steppe	central_asia_bmac_steppe	Kumsay	Kumsay	0.0	0	0	59.75	excluded_local_peer_collapse	local_siberia_steppe_nm	0	0	recorded	collapsed_under_regional_or_local_alludg_peers
+T5_s64_parked_wsite_rescues	M2113.AG.SG	M63_M339_M359.AG	south_asia_himalayas	south_asia_himalayas	Mebrak Tomb	Mebrak Tomb	0.0	0	1	58.63	promoted_measured_link	local_tibet_sw_alludg	56.06	2	lead	dual_pool_0null_12cm_local_tibet_sw_alludg
+T5_s64_parked_wsite_rescues	FUT002.AG	FUT007.AG	oceania_australia_ext	oceania_australia_ext	Futuna	Futuna	0.0	0	0	40.85	excluded_local_peer_collapse	local_oceania_alludg	0	0	lead	collapsed_under_regional_or_local_alludg_peers
+T5_s64_parked_wsite_rescues	ATK003_ss	ATK006_ss	south_caucasus	south_caucasus	Atskuri	Atskuri	0.0	0	1	40.12	excluded_local_peer_collapse	local_caucasus_alludg	0	0	recorded	collapsed_under_regional_or_local_alludg_peers
+T5_s64_parked_wsite_rescues	XingyiM17.AG	XingyiM3.AG	east_asia_tibet_sw	east_asia_tibet_sw	Xingyi	Xingyi	0.0	1629	1	25.65	excluded_local_peer_collapse	local_tibet_sw_alludg	0	0	lead	collapsed_under_regional_or_local_alludg_peers
+T5_s64_parked_wsite_rescues	I10998.AG	I20305.AG	siberia_far_east	siberia_far_east	Tatarka-Hill	Tatarka-Hill	0.0	37	0	14.42	withheld_arm_only_recorded	local_siberia_steppe_nm	40.15	1	recorded	Study 64 Wave 5 Tatarka-Hill pair (AADR 2.5d, 40.1 cM non-minus -> 0.0 cM on local_baikal_fareast_alludg; already linked in pedigree via I20549.AG, retained as arm-only recorded)
+T5_s64_parked_wsite_rescues	STMM10.AG	STMM11.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	Sitaimengguying	Sitaimengguying	0.0	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	RISE671.SG	RISE673.SG	siberia_far_east	siberia_far_east	Verkhny-Askiz	Verkhny-Askiz	0.0	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	95JJLM26.AG	95JJLM34.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	Jiangjialiang	Jiangjialiang	0.0	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	MH7.SG	MH8.SG	oceania_australia_ext	oceania_australia_ext	Mapoon	Mapoon	0.0	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	BQ4611.AG	BQ4621.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	S10_S13.AG	S16.AG	south_asia_himalayas	south_asia_himalayas	Samdzong Tomb	Samdzong Tomb	0.0	0	1	0	null_global_0cm		0	0	recorded	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	I1194.AG	I14819.AG	siberia_far_east	siberia_far_east	Boismana-2	Boismana-2	0.0	706	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	YPN014.SG	YPN027.SG	mainland_se_asia	mainland_se_asia	Yappa Nhae 2	Yappa Nhae 2	0.0	0	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	I1992.AG	I3262.AG	south_asia_himalayas	south_asia_himalayas	Udegram	Udegram	0.0	0	0	0	null_global_0cm		0	0	recorded	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	BQ4611.AG	BQ4612.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	BeiQian	BeiQian	0.0	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	I10998.AG	I20547.AG	siberia_far_east	siberia_far_east	Tatarka-Hill	Tatarka-Hill	0.0	0	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	MH6.SG	MH7.SG	oceania_australia_ext	oceania_australia_ext	Mapoon	Mapoon	0.0	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	YPN001.SG	YPN014.SG	mainland_se_asia	mainland_se_asia	Yappa Nhae 2	Yappa Nhae 2	0.0	0	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	I6828.AG	I6951.AG	siberia_far_east	siberia_far_east	Borovyanka-17	Borovyanka-17	0.0	858	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	I11531.AG	I26227.AG	central_asia_bmac_steppe	central_asia_bmac_steppe	Kumsay	Kumsay	0.0	0	0	0	null_global_0cm		0	0	recorded	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	I11501.AG	I26227.AG	central_asia_bmac_steppe	central_asia_bmac_steppe	Kumsay	Kumsay	0.0	96	0	0	null_global_0cm		0	0	recorded	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	I20547.AG	I20549.AG	siberia_far_east	siberia_far_east	Tatarka-Hill	Tatarka-Hill	0.0	0	0	0	withheld_arm_only_lead	local_siberia_steppe_nm	70.64	1	lead	Study 64 Wave 5 Tatarka-Hill lead (70.6 cM non-minus -> 0.0 cM on local_baikal_fareast_alludg, trio +23.4 TV; retained as arm-only lead)
+T5_s64_parked_wsite_rescues	Th519.WGC.SG	Th521.SG	mainland_se_asia	mainland_se_asia	Long Long Rak	Long Long Rak	0.0	0	0	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	ATK001_ss	ATK006_ss	south_caucasus	south_caucasus	Atskuri	Atskuri	0.0	0	1	0	null_global_0cm		0	0	recorded	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	95JJLM03.AG	95JJLM51.AG	east_asia_plains_ne_jp_kr	east_asia_plains_ne_jp_kr	Jiangjialiang	Jiangjialiang	0.0	0	1	0	null_global_0cm		0	0	lead	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	I12479.AG	I12487.AG	central_asia_bmac_steppe	central_asia_bmac_steppe	Geoksyur	Geoksyur	0.0	0	0	0	null_global_0cm		0	0	recorded	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	SDLG14.AG	SDLG18.AG	east_asia_tibet_sw	east_asia_tibet_sw	Sangdalongguo	Sangdalongguo	0.0	0	0	0	null_global_0cm		0	0	recorded	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	I1799.AG	I1992.AG	south_asia_himalayas	south_asia_himalayas	Udegram	Udegram	0.0	0	0	0	null_global_0cm		0	0	recorded	0cm_global_stage2_4way
+T5_s64_parked_wsite_rescues	I12479.AG	I12483.AG	central_asia_bmac_steppe	central_asia_bmac_steppe	Geoksyur	Geoksyur	0.0	0	0	0	null_global_0cm		0	0	recorded	0cm_global_stage2_4way

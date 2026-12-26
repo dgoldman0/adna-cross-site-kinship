@@ -34,6 +34,16 @@ Run the standalone regression suite across all `9` panels:
 python3 64_global_coverage_expansion/verify.py
 ```
 
-## Next Phase: Wave 5 (`10_unified_deep_sweep/`)
+## Wave 5: Unified 41-Panel Deep Verification Sweep ([`10_unified_deep_sweep/`](10_unified_deep_sweep/README.md))
 
-With all `9` `main` panels integrated into `genetic-networks` release `a165601a485027b7ff3e443fe09cb8cd09b209a40a74c68fa9187f77eada8f4e` (`41` main panels, `13,713` profiles), Wave 5 runs one unified topology-partitioned global OOF-SVD sweep + local-peer Stage-2 `4`-way pHMM and unordered `152`-history trios over all parked `lead` arms and cross-panel seams, publishing validated upgrades as a same-map `role: evidence` layer (`grch37_1240k_std`).
+Running one topology-partitioned rank-`25` OOF-SVD prescreen across all `13,706` genotyped profiles (`10,250` isolated basis singletons, `97.3%` overall / `99.6%` Study-64 link recall), `4`-shard global Stage-2 validation (`356` targets), `15` regional local-peer sensitivity pools (`236` evaluations), and `54` unordered `152`-history joint `Genetic Kinship` trios yields [`10_unified_deep_sweep/outputs/evidence_layer.jsonl`](10_unified_deep_sweep/outputs/evidence_layer.jsonl) (`global_expansion_evidence`, `grch37_1240k_std`):
+
+- **`582` zero-null `>= 12 cM` segments across `85` locally replicated pairs:** `1` cross-panel same-site reunion (`R11653.SG` `jewish` × `R11713.SG` `south_caucasus`, Beniamin), `17` cross-site bridges (Mae Hong Son Log Coffin caves, Okunevo Minusinsk Basin tri-site network, Afanasievo `Inskoy-Dol ↔ Kamyshta-1/Elo-1`, Arbulag, Bulgan Mongolia, Lake Baikal, Upper Ob/Altai, South Caucasus Georgia), `8` within-site component merges, and `59` within-site pedigree rescues (including *Shum Laka*, *Nepluyevsky Barrow*, *Qulongsazha*, *Xingyi*, *Udegram*, *Devil's-Gate-Cave*, *Atskuri*, and *Ust'-Belaya*).
+- **`4` confirmed flat cross-library bleed / duplicate `hold` arms:** `BSB004.AG × KLK002.AG` (cross-panel `iron_age_kazakhstan × central_asia_bmac_steppe`), `BQ4623.AG × BQ4625.AG`, `M21.TW × M24_Wd.TW`, and `NAG012.AG.SG × NAG038.AG.SG`.
+- **`32` global positives excluded cleanly (`17` founder-drift pockets + `15` local-peer collapses)** and `7` caveated pairs retained as arm-only `lead`/`recorded` records (including Seima-Turbino `I11048.AG.TW × I20305.AG` and Mesolithic CHG `KK1.SG × NEO281.SG`).
+
+Verify Wave 5 independently via:
+
+```sh
+python3 64_global_coverage_expansion/10_unified_deep_sweep/verify.py
+```
