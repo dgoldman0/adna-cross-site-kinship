@@ -1,0 +1,4 @@
+input_id	public_source_accession	sha256	notes
+v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 doi:10.7910/DVN/FFIDCW	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a	Public AADR v66.p1 annotation table (read-only)
+genetic-networks/releases/d161a081/checksums.tsv	genetic-networks canonical-registry-v1 release d161a081	d161a081d1996c69996ca11a00ab9d09109cf79f7b9546dd69ac3633483f0ad3	Base 41-panel + 8-evidence-layer release audited by Study 66 Module A1
+ERR10036376.bam	ENA:PRJEB54899 doi:10.1038/s41586-022-05247-2 (LAK009.A0101 uBAM, ENA MD5 33167e169c5621e1ce7a9c5a5947d0db)	9104329634ea7092e1ff661c7deb4846925df066fddab7289cf1a9c5747ff5aa	22,165,863 unaligned 1240K reads; aligned to hs37d5 (bwa mem prefilter + bwa aln -l 1024 -n 0.01, MQ>=30, rmdup=100,639 chrY reads)

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from collections import Counter, defaultdict
 import csv
+import json
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -40,7 +41,13 @@ def mt_compat(m1: str, m2: str) -> str:
 
 def main() -> int:
     # 1. Zero hardcoded private paths in committed files
-    for p in list(HERE.glob("*.py")) + list(HERE.glob("*.md")) + list(OUT.glob("*.tsv")):
+    for p in (
+        list(HERE.glob("*.py"))
+        + list(HERE.glob("*.md"))
+        + list(OUT.glob("*.tsv"))
+        + list(OUT.glob("*.jsonl"))
+        + list(OUT.glob("*.json"))
+    ):
         if p.name == "verify.py":
             continue
         txt = p.read_text(encoding="utf-8", errors="replace")
@@ -241,9 +248,65 @@ def main() -> int:
         if color.get(node, 0) == 0:
             dfs(node)
 
+    # 7. Phase 3 exports: evidence_layer.jsonl, birth_date_overrides.tsv, supplemental_lineages.tsv, LAK009 YFull audit, inputs.tsv
+    ev_lines = [json.loads(ln) for ln in (OUT / "evidence_layer.jsonl").read_text(encoding="utf-8").splitlines() if ln.strip()]
+    ev_hdr, ev_body = ev_lines[0], ev_lines[1:]
+    assert ev_hdr["kind"] == "evidence_layer" and ev_hdr["schema"] == 1 and ev_hdr["build"] == "GRCh37"
+    assert ev_hdr["min_cm"] == "4" and ev_hdr["map_id"] == "grch37_1240k_std"
+    ev_checks = [r for r in ev_body if r["kind"] == "person_check"]
+    ev_arms = [r for r in ev_body if r["kind"] == "arm"]
+    ev_links = [r for r in ev_body if r["kind"] == "link"]
+    assert len(ev_links) == 0, "Study 66 Phase 3 evidence layer must carry 0 coordinate links"
+    assert len(ev_arms) == 384, f"Expected 384 strict Tier-1 arms, got {len(ev_arms)}"
+    strict_disp = {
+        (r["pair_a"], r["pair_b"]): r for r in disp if r["phase3_action"] == "PROMOTE_DIRECTED_PC"
+    }
+    assert len(strict_disp) == 384
+    expected_people = sorted({p for ab in strict_disp for p in ab})
+    assert [r["id"] for r in ev_checks] == expected_people
+    assert all(r["master_id"] == prof_map[r["id"]]["master_id"] for r in ev_checks)
+    arm_map = {(r["a"], r["b"]): r for r in ev_arms}
+    assert arm_map.keys() == strict_disp.keys()
+    for ab, arm in arm_map.items():
+        assert arm["evidence"] == "parent_child" and arm["parent"] == strict_disp[ab]["final_parent"]
+        assert arm["copy"] == "unknown" and arm["detection"] is None and isinstance(arm["markers"], int) and arm["markers"] >= 0
+
+    ov_rows = read_tsv("birth_date_overrides.tsv")
+    assert len(ov_rows) == 15
+    assert {r["person"] for r in ov_rows} == {r["genetic_id"] for r in btypos}
+    assert all(r["kind"] == "burial" and int(r["early"]) <= int(r["late"]) and r["age_min"] == "0" and r["age_max"] == "100" for r in ov_rows)
+
+    supp_rows = read_tsv("supplemental_lineages.tsv")
+    assert len(supp_rows) == 1
+    expected_supp_cols = [
+        "genetic_id", "master_id", "system", "assay", "method", "branch",
+        "tree", "version", "resolution", "support", "flags",
+        "source_accession", "source_run", "source_sha256",
+        "build", "orientation", "supporting_ref", "conflicting_ref",
+        "missing_ref", "callable_ref", "qc_tier",
+    ]
+    assert list(supp_rows[0].keys()) == expected_supp_cols
+    sr = supp_rows[0]
+    assert (sr["genetic_id"], sr["master_id"], sr["system"], sr["assay"], sr["method"],
+            sr["branch"], sr["tree"], sr["version"], sr["support"], sr["flags"], sr["qc_tier"]) == (
+        "LAK009.AG", "LAK009", "Y", "1240k", "markers", "I-Z58", "YFull", "12.03", "supported", "[]", "HIGH"
+    )
+    assert sr["source_run"] == "ERR10036376"
+    assert sr["source_sha256"] == "9104329634ea7092e1ff661c7deb4846925df066fddab7289cf1a9c5747ff5aa"
+
+    lak_path = read_tsv("lak009_yfull_path.tsv")
+    assert any(r["role"] == "path" and r["branch"] == "I-Z58" and int(r["n_der_snps"]) == 1 and int(r["der_reads"]) == 2 for r in lak_path)
+    lak_sum = json.loads((OUT / "lak009_yfull_summary.json").read_text(encoding="utf-8"))
+    assert lak_sum["sample_id"] == "LAK009.AG" and lak_sum["mq30_reads_scanned"] == 100639
+
+    inp_rows = read_tsv("inputs.tsv")
+    assert len(inp_rows) == 3 and any(r["input_id"] == "ERR10036376.bam" for r in inp_rows)
+
     print(
-        "Study 66 Module A1 closure verification PASSED "
-        f"(22 TSVs + FLAGSHIP_DOSSIERS.md: {len(profs)} profiles, {len(disp)} audited PC pairs -> "
+        "Study 66 Module A1 closure + Phase 3 exports verification PASSED "
+        f"(26 TSVs + evidence_layer.jsonl [384 directed PC, 509 person_check] + "
+        f"birth_date_overrides.tsv [15] + supplemental_lineages.tsv [LAK009.AG I-Z58] + "
+        f"FLAGSHIP_DOSSIERS.md: {len(profs)} profiles, {len(disp)} audited PC pairs -> "
         f"{acts['PROMOTE_DIRECTED_PC']} strict + {acts['PROMOTE_DIRECTED_PC_LOW_TV_CAVEAT']} low-TV-caveat directed PC "
         f"[0 cycles, 0 multi-father/mother, 0 non-Wang maternal mt conflicts], "
         f"{ori_tiers['TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR'] + 1} opposite-sex AADR role swaps fixed, "

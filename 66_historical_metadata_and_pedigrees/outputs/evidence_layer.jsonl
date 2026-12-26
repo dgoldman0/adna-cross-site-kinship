@@ -1,0 +1,894 @@
+{"build":"GRCh37","kind":"evidence_layer","map_id":"grch37_1240k_std","min_cm":"4","name":"Study 66 Module A1 strict Tier-1 directed parent-child pedigrees (n=384)","schema":1}
+{"id":"ADN001.AG","kind":"person_check","master_id":"ADN001"}
+{"id":"ADN003.AG","kind":"person_check","master_id":"ADN003"}
+{"id":"ADN005.AG","kind":"person_check","master_id":"ADN005"}
+{"id":"ADN009.AG","kind":"person_check","master_id":"ADN009"}
+{"id":"Aes12.AG","kind":"person_check","master_id":"Aes12"}
+{"id":"Aes24.AG","kind":"person_check","master_id":"Aes24"}
+{"id":"C3426.AG","kind":"person_check","master_id":"C3426"}
+{"id":"C3428.AG","kind":"person_check","master_id":"C3428"}
+{"id":"CL145.AG","kind":"person_check","master_id":"CL145"}
+{"id":"CL146.AG","kind":"person_check","master_id":"CL146"}
+{"id":"CL151.AG","kind":"person_check","master_id":"CL151"}
+{"id":"CL83.AG","kind":"person_check","master_id":"CL83"}
+{"id":"CL84.AG","kind":"person_check","master_id":"CL84"}
+{"id":"CL87.AG","kind":"person_check","master_id":"CL87"}
+{"id":"CSK003.AG","kind":"person_check","master_id":"CSK003"}
+{"id":"CSK005.AG","kind":"person_check","master_id":"CSK005"}
+{"id":"CSK016.AG","kind":"person_check","master_id":"CSK016"}
+{"id":"CSK028.AG","kind":"person_check","master_id":"CSK028"}
+{"id":"CSK065.AG","kind":"person_check","master_id":"CSK065"}
+{"id":"CSK075.AG","kind":"person_check","master_id":"CSK075"}
+{"id":"DA104.SG","kind":"person_check","master_id":"DA104"}
+{"id":"DA105.SG","kind":"person_check","master_id":"DA105"}
+{"id":"DA385.SG","kind":"person_check","master_id":"DA385"}
+{"id":"DA71.SG","kind":"person_check","master_id":"DA71"}
+{"id":"DER011.AG","kind":"person_check","master_id":"DER011"}
+{"id":"DER022.AG","kind":"person_check","master_id":"DER022"}
+{"id":"HNJ003.AG","kind":"person_check","master_id":"HNJ003"}
+{"id":"HNJ010.AG","kind":"person_check","master_id":"HNJ010"}
+{"id":"HNJ011.AG","kind":"person_check","master_id":"HNJ011"}
+{"id":"HNJ012.AG","kind":"person_check","master_id":"HNJ012"}
+{"id":"HNJ015.AG","kind":"person_check","master_id":"HNJ015"}
+{"id":"HNJ016.AG","kind":"person_check","master_id":"HNJ016"}
+{"id":"HNJ025.AG","kind":"person_check","master_id":"HNJ025"}
+{"id":"HNJ026.AG","kind":"person_check","master_id":"HNJ026"}
+{"id":"I10000.AG","kind":"person_check","master_id":"I10000"}
+{"id":"I10001.AG","kind":"person_check","master_id":"I10001"}
+{"id":"I10007.AG","kind":"person_check","master_id":"I10007"}
+{"id":"I10009.AG","kind":"person_check","master_id":"I10009"}
+{"id":"I10012.AG","kind":"person_check","master_id":"I10012"}
+{"id":"I10016.AG","kind":"person_check","master_id":"I10016"}
+{"id":"I10131.AG","kind":"person_check","master_id":"I10131"}
+{"id":"I10356.AG","kind":"person_check","master_id":"I10356"}
+{"id":"I10565.AG","kind":"person_check","master_id":"I10565"}
+{"id":"I11158.AG","kind":"person_check","master_id":"I11158"}
+{"id":"I12759.AG","kind":"person_check","master_id":"I12759"}
+{"id":"I12763.AG","kind":"person_check","master_id":"I12763"}
+{"id":"I12792.AG","kind":"person_check","master_id":"I12792"}
+{"id":"I12793.AG","kind":"person_check","master_id":"I12793"}
+{"id":"I12985.AG","kind":"person_check","master_id":"I12985"}
+{"id":"I13470.AG","kind":"person_check","master_id":"I13470"}
+{"id":"I13835.AG","kind":"person_check","master_id":"I13835"}
+{"id":"I13837.AG","kind":"person_check","master_id":"I13837"}
+{"id":"I13869.AG","kind":"person_check","master_id":"I13869"}
+{"id":"I13872.AG","kind":"person_check","master_id":"I13872"}
+{"id":"I13873.AG","kind":"person_check","master_id":"I13873"}
+{"id":"I14193.AG","kind":"person_check","master_id":"I14193"}
+{"id":"I14535.AG","kind":"person_check","master_id":"I14535"}
+{"id":"I14536.AG","kind":"person_check","master_id":"I14536"}
+{"id":"I14617.AG","kind":"person_check","master_id":"I14617"}
+{"id":"I14618.AG","kind":"person_check","master_id":"I14618"}
+{"id":"I14619.AG","kind":"person_check","master_id":"I14619"}
+{"id":"I14621.AG","kind":"person_check","master_id":"I14621"}
+{"id":"I14774.AG","kind":"person_check","master_id":"I14774"}
+{"id":"I14782.AG","kind":"person_check","master_id":"I14782"}
+{"id":"I14784.SG","kind":"person_check","master_id":"I14784"}
+{"id":"I14789.AG","kind":"person_check","master_id":"I14789"}
+{"id":"I14850.AG","kind":"person_check","master_id":"I14850"}
+{"id":"I14853.AG","kind":"person_check","master_id":"I14853"}
+{"id":"I14898.AG","kind":"person_check","master_id":"I14898"}
+{"id":"I14904.AG","kind":"person_check","master_id":"I14904"}
+{"id":"I15646.AG","kind":"person_check","master_id":"I15646"}
+{"id":"I15731.AG","kind":"person_check","master_id":"I15731"}
+{"id":"I16219.AG","kind":"person_check","master_id":"I16219"}
+{"id":"I16241.AG","kind":"person_check","master_id":"I16241"}
+{"id":"I16551.AG","kind":"person_check","master_id":"I16551"}
+{"id":"I16560.AG","kind":"person_check","master_id":"I16560"}
+{"id":"I17181.AG","kind":"person_check","master_id":"I17181"}
+{"id":"I17545.AG","kind":"person_check","master_id":"I17545"}
+{"id":"I18166.AG","kind":"person_check","master_id":"I18166"}
+{"id":"I18276.AG","kind":"person_check","master_id":"I18276"}
+{"id":"I18483.AG","kind":"person_check","master_id":"I18483"}
+{"id":"I18658.AG","kind":"person_check","master_id":"I18658"}
+{"id":"I18660.AG","kind":"person_check","master_id":"I18660"}
+{"id":"I18662.AG","kind":"person_check","master_id":"I18662"}
+{"id":"I18695.AG","kind":"person_check","master_id":"I18695"}
+{"id":"I19087.AG","kind":"person_check","master_id":"I19087"}
+{"id":"I19090.AG","kind":"person_check","master_id":"I19090"}
+{"id":"I19358.AG","kind":"person_check","master_id":"I19358"}
+{"id":"I19360.AG","kind":"person_check","master_id":"I19360"}
+{"id":"I19362.AG","kind":"person_check","master_id":"I19362"}
+{"id":"I19363.AG","kind":"person_check","master_id":"I19363"}
+{"id":"I20224.AG","kind":"person_check","master_id":"I20224"}
+{"id":"I20225.AG","kind":"person_check","master_id":"I20225"}
+{"id":"I20694.AG","kind":"person_check","master_id":"I20694"}
+{"id":"I20695.AG","kind":"person_check","master_id":"I20695"}
+{"id":"I20702.AG","kind":"person_check","master_id":"I20702"}
+{"id":"I21108.AG","kind":"person_check","master_id":"I21108"}
+{"id":"I21825.AG","kind":"person_check","master_id":"I21825"}
+{"id":"I21826.AG","kind":"person_check","master_id":"I21826"}
+{"id":"I21827.AG","kind":"person_check","master_id":"I21827"}
+{"id":"I21840.AG","kind":"person_check","master_id":"I21840"}
+{"id":"I21898.AG","kind":"person_check","master_id":"I21898"}
+{"id":"I21902.AG","kind":"person_check","master_id":"I21902"}
+{"id":"I24297.AG","kind":"person_check","master_id":"I24297"}
+{"id":"I24499.AG","kind":"person_check","master_id":"I24499"}
+{"id":"I24503.AG","kind":"person_check","master_id":"I24503"}
+{"id":"I24517.AG","kind":"person_check","master_id":"I24517"}
+{"id":"I24569.AG","kind":"person_check","master_id":"I24569"}
+{"id":"I24576.AG","kind":"person_check","master_id":"I24576"}
+{"id":"I24593.AG","kind":"person_check","master_id":"I24593"}
+{"id":"I24596.AG","kind":"person_check","master_id":"I24596"}
+{"id":"I26742.AG","kind":"person_check","master_id":"I26742"}
+{"id":"I28390.AG","kind":"person_check","master_id":"I28390"}
+{"id":"I29888.TW","kind":"person_check","master_id":"I29888"}
+{"id":"I32375.TW","kind":"person_check","master_id":"I32375"}
+{"id":"I32663.TW","kind":"person_check","master_id":"I32663"}
+{"id":"I3313.SG","kind":"person_check","master_id":"I3313"}
+{"id":"I3356.AG","kind":"person_check","master_id":"I3356"}
+{"id":"I3388.SG","kind":"person_check","master_id":"I3388"}
+{"id":"I34800.TW","kind":"person_check","master_id":"I34800"}
+{"id":"I3718.AG","kind":"person_check","master_id":"I3718"}
+{"id":"I3950.SG","kind":"person_check","master_id":"I3950"}
+{"id":"I5099.SG","kind":"person_check","master_id":"I5099"}
+{"id":"I5879.AG","kind":"person_check","master_id":"I5879"}
+{"id":"I6058.AG","kind":"person_check","master_id":"I6058"}
+{"id":"I6061.AG","kind":"person_check","master_id":"I6061"}
+{"id":"I6063.AG","kind":"person_check","master_id":"I6063"}
+{"id":"I6066.SG","kind":"person_check","master_id":"I6066"}
+{"id":"I6067.SG","kind":"person_check","master_id":"I6067"}
+{"id":"I6068.SG","kind":"person_check","master_id":"I6068"}
+{"id":"I6292.AG","kind":"person_check","master_id":"I6292"}
+{"id":"I6549.AG","kind":"person_check","master_id":"I6549"}
+{"id":"I6552.AG","kind":"person_check","master_id":"I6552"}
+{"id":"I6554.AG","kind":"person_check","master_id":"I6554"}
+{"id":"I6581.AG","kind":"person_check","master_id":"I6581"}
+{"id":"I6582.AG","kind":"person_check","master_id":"I6582"}
+{"id":"I6711.AG","kind":"person_check","master_id":"I6711"}
+{"id":"I6712.AG","kind":"person_check","master_id":"I6712"}
+{"id":"I6714.SG","kind":"person_check","master_id":"I6714"}
+{"id":"I7198.SG","kind":"person_check","master_id":"I7198"}
+{"id":"I7282.AG","kind":"person_check","master_id":"I7282"}
+{"id":"I7283.AG","kind":"person_check","master_id":"I7283"}
+{"id":"I8096.AG","kind":"person_check","master_id":"I8096"}
+{"id":"I8097.AG","kind":"person_check","master_id":"I8097"}
+{"id":"I8288.AG","kind":"person_check","master_id":"I8288"}
+{"id":"I8289.AG","kind":"person_check","master_id":"I8289"}
+{"id":"I8454.AG","kind":"person_check","master_id":"I8454"}
+{"id":"I8744.AG.TW","kind":"person_check","master_id":"I8744"}
+{"id":"I8793.AG","kind":"person_check","master_id":"I8793"}
+{"id":"I8794.AG","kind":"person_check","master_id":"I8794"}
+{"id":"IMA002.AG","kind":"person_check","master_id":"IMA002"}
+{"id":"IMA005.AG","kind":"person_check","master_id":"IMA005"}
+{"id":"KFJ005.AG","kind":"person_check","master_id":"KFJ005"}
+{"id":"KFJ006.AG","kind":"person_check","master_id":"KFJ006"}
+{"id":"KFJ007.AG","kind":"person_check","master_id":"KFJ007"}
+{"id":"KFJ009.AG","kind":"person_check","master_id":"KFJ009"}
+{"id":"KFJ010.AG","kind":"person_check","master_id":"KFJ010"}
+{"id":"KFJ011.AG","kind":"person_check","master_id":"KFJ011"}
+{"id":"KFJ012.AG","kind":"person_check","master_id":"KFJ012"}
+{"id":"KFJ013.AG","kind":"person_check","master_id":"KFJ013"}
+{"id":"KFJ016.AG","kind":"person_check","master_id":"KFJ016"}
+{"id":"KFJ017.AG","kind":"person_check","master_id":"KFJ017"}
+{"id":"KFJ018.AG","kind":"person_check","master_id":"KFJ018"}
+{"id":"KFJ020.AG","kind":"person_check","master_id":"KFJ020"}
+{"id":"KFJ021.AG","kind":"person_check","master_id":"KFJ021"}
+{"id":"KFJ022.AG","kind":"person_check","master_id":"KFJ022"}
+{"id":"KFJ024.AG","kind":"person_check","master_id":"KFJ024"}
+{"id":"KFJ028.AG","kind":"person_check","master_id":"KFJ028"}
+{"id":"KFJ029.AG","kind":"person_check","master_id":"KFJ029"}
+{"id":"KFJ037.AG","kind":"person_check","master_id":"KFJ037"}
+{"id":"KFJ039.AG","kind":"person_check","master_id":"KFJ039"}
+{"id":"KFJ040.AG","kind":"person_check","master_id":"KFJ040"}
+{"id":"KFJ041.AG","kind":"person_check","master_id":"KFJ041"}
+{"id":"KFJ042.AG","kind":"person_check","master_id":"KFJ042"}
+{"id":"KFJ043.AG","kind":"person_check","master_id":"KFJ043"}
+{"id":"KFJ045.AG","kind":"person_check","master_id":"KFJ045"}
+{"id":"KNE001.AG","kind":"person_check","master_id":"KNE001"}
+{"id":"KNE004.AG","kind":"person_check","master_id":"KNE004"}
+{"id":"KNE005.AG","kind":"person_check","master_id":"KNE005"}
+{"id":"KUP007.AG","kind":"person_check","master_id":"KUP007"}
+{"id":"KUP009.AG","kind":"person_check","master_id":"KUP009"}
+{"id":"KUP010.AG","kind":"person_check","master_id":"KUP010"}
+{"id":"KUP011.AG","kind":"person_check","master_id":"KUP011"}
+{"id":"KUP012.AG","kind":"person_check","master_id":"KUP012"}
+{"id":"KUP018.AG","kind":"person_check","master_id":"KUP018"}
+{"id":"KUP022.AG","kind":"person_check","master_id":"KUP022"}
+{"id":"KUP023.AG","kind":"person_check","master_id":"KUP023"}
+{"id":"KUP024.AG","kind":"person_check","master_id":"KUP024"}
+{"id":"KUP026.AG","kind":"person_check","master_id":"KUP026"}
+{"id":"LAK002.AG","kind":"person_check","master_id":"LAK002"}
+{"id":"LAK009.AG","kind":"person_check","master_id":"LAK009"}
+{"id":"LAK014.AG","kind":"person_check","master_id":"LAK014"}
+{"id":"LEO022.AG","kind":"person_check","master_id":"LEO022"}
+{"id":"LEO026.AG","kind":"person_check","master_id":"LEO026"}
+{"id":"LEO046.AG","kind":"person_check","master_id":"LEO046"}
+{"id":"LEO047.AG","kind":"person_check","master_id":"LEO047"}
+{"id":"LEO048.AG","kind":"person_check","master_id":"LEO048"}
+{"id":"LEO055.AG","kind":"person_check","master_id":"LEO055"}
+{"id":"LEO059.AG","kind":"person_check","master_id":"LEO059"}
+{"id":"LEO062.AG","kind":"person_check","master_id":"LEO062"}
+{"id":"LEO066.AG","kind":"person_check","master_id":"LEO066"}
+{"id":"LEO071.AG","kind":"person_check","master_id":"LEO071"}
+{"id":"LEO073.AG","kind":"person_check","master_id":"LEO073"}
+{"id":"LEO090.AG","kind":"person_check","master_id":"LEO090"}
+{"id":"LEO095.AG","kind":"person_check","master_id":"LEO095"}
+{"id":"LEO096.AG","kind":"person_check","master_id":"LEO096"}
+{"id":"LEO100.AG","kind":"person_check","master_id":"LEO100"}
+{"id":"LEO113.AG","kind":"person_check","master_id":"LEO113"}
+{"id":"LEO128.AG","kind":"person_check","master_id":"LEO128"}
+{"id":"LEU008.AG","kind":"person_check","master_id":"LEU008"}
+{"id":"LEU009.AG","kind":"person_check","master_id":"LEU009"}
+{"id":"LEU010.AG","kind":"person_check","master_id":"LEU010"}
+{"id":"LEU013.AG","kind":"person_check","master_id":"LEU013"}
+{"id":"LEU014.AG","kind":"person_check","master_id":"LEU014"}
+{"id":"LEU017.AG","kind":"person_check","master_id":"LEU017"}
+{"id":"LEU018.AG","kind":"person_check","master_id":"LEU018"}
+{"id":"LEU024.AG","kind":"person_check","master_id":"LEU024"}
+{"id":"LEU025.AG","kind":"person_check","master_id":"LEU025"}
+{"id":"LEU02651.AG","kind":"person_check","master_id":"LEU02651"}
+{"id":"LEU029.AG","kind":"person_check","master_id":"LEU029"}
+{"id":"LEU030.AG","kind":"person_check","master_id":"LEU030"}
+{"id":"LEU031.AG","kind":"person_check","master_id":"LEU031"}
+{"id":"LEU032.AG","kind":"person_check","master_id":"LEU032"}
+{"id":"LEU040.AG","kind":"person_check","master_id":"LEU040"}
+{"id":"LEU046.AG","kind":"person_check","master_id":"LEU046"}
+{"id":"LEU050.AG","kind":"person_check","master_id":"LEU050"}
+{"id":"LEU052.AG","kind":"person_check","master_id":"LEU052"}
+{"id":"LEU053.AG","kind":"person_check","master_id":"LEU053"}
+{"id":"LEU055.AG","kind":"person_check","master_id":"LEU055"}
+{"id":"LEU056.AG","kind":"person_check","master_id":"LEU056"}
+{"id":"LEU064.AG","kind":"person_check","master_id":"LEU064"}
+{"id":"LEU065.AG","kind":"person_check","master_id":"LEU065"}
+{"id":"MGS001.AG","kind":"person_check","master_id":"MGS001"}
+{"id":"MGS014.AG","kind":"person_check","master_id":"MGS014"}
+{"id":"MGS016.AG","kind":"person_check","master_id":"MGS016"}
+{"id":"MGS017.AG","kind":"person_check","master_id":"MGS017"}
+{"id":"MGS022.AG","kind":"person_check","master_id":"MGS022"}
+{"id":"MGS028.AG","kind":"person_check","master_id":"MGS028"}
+{"id":"MGS029.AG","kind":"person_check","master_id":"MGS029"}
+{"id":"MGS030.AG","kind":"person_check","master_id":"MGS030"}
+{"id":"MGS033.AG","kind":"person_check","master_id":"MGS033"}
+{"id":"MGS035.AG","kind":"person_check","master_id":"MGS035"}
+{"id":"MGS036.AG","kind":"person_check","master_id":"MGS036"}
+{"id":"MGS037.AG","kind":"person_check","master_id":"MGS037"}
+{"id":"MGS039.AG","kind":"person_check","master_id":"MGS039"}
+{"id":"MGS040.AG","kind":"person_check","master_id":"MGS040"}
+{"id":"MGS044.AG","kind":"person_check","master_id":"MGS044"}
+{"id":"MGS053.AG","kind":"person_check","master_id":"MGS053"}
+{"id":"MGS055.AG","kind":"person_check","master_id":"MGS055"}
+{"id":"MGS060.AG","kind":"person_check","master_id":"MGS060"}
+{"id":"MGS067.AG","kind":"person_check","master_id":"MGS067"}
+{"id":"MGS075.AG","kind":"person_check","master_id":"MGS075"}
+{"id":"MGS079.AG","kind":"person_check","master_id":"MGS079"}
+{"id":"MGS080.AG","kind":"person_check","master_id":"MGS080"}
+{"id":"MGS082.AG","kind":"person_check","master_id":"MGS082"}
+{"id":"MGS086.AG","kind":"person_check","master_id":"MGS086"}
+{"id":"MGS107.AG","kind":"person_check","master_id":"MGS107"}
+{"id":"MGS110.AG","kind":"person_check","master_id":"MGS110"}
+{"id":"MGS115.AG","kind":"person_check","master_id":"MGS115"}
+{"id":"MGS122.AG","kind":"person_check","master_id":"MGS122"}
+{"id":"MGS123.AG","kind":"person_check","master_id":"MGS123"}
+{"id":"MGS156.AG","kind":"person_check","master_id":"MGS156"}
+{"id":"MGS165.AG","kind":"person_check","master_id":"MGS165"}
+{"id":"MGS171.AG","kind":"person_check","master_id":"MGS171"}
+{"id":"MGS175.AG","kind":"person_check","master_id":"MGS175"}
+{"id":"MGS178.AG","kind":"person_check","master_id":"MGS178"}
+{"id":"MGS182.AG","kind":"person_check","master_id":"MGS182"}
+{"id":"MGS185.AG","kind":"person_check","master_id":"MGS185"}
+{"id":"MGS188.AG","kind":"person_check","master_id":"MGS188"}
+{"id":"MGS194.AG","kind":"person_check","master_id":"MGS194"}
+{"id":"MGS198.AG","kind":"person_check","master_id":"MGS198"}
+{"id":"MGS202.AG","kind":"person_check","master_id":"MGS202"}
+{"id":"MGS203.AG","kind":"person_check","master_id":"MGS203"}
+{"id":"MGS207.AG","kind":"person_check","master_id":"MGS207"}
+{"id":"MGS213.AG","kind":"person_check","master_id":"MGS213"}
+{"id":"MGS224.AG","kind":"person_check","master_id":"MGS224"}
+{"id":"MGS230.AG","kind":"person_check","master_id":"MGS230"}
+{"id":"MGS233.AG","kind":"person_check","master_id":"MGS233"}
+{"id":"MGS234.AG","kind":"person_check","master_id":"MGS234"}
+{"id":"MGS235.AG","kind":"person_check","master_id":"MGS235"}
+{"id":"MGS237.AG","kind":"person_check","master_id":"MGS237"}
+{"id":"MGS238.AG","kind":"person_check","master_id":"MGS238"}
+{"id":"MGS245.AG","kind":"person_check","master_id":"MGS245"}
+{"id":"MGS247.AG","kind":"person_check","master_id":"MGS247"}
+{"id":"MGS248.AG","kind":"person_check","master_id":"MGS248"}
+{"id":"MGS249.AG","kind":"person_check","master_id":"MGS249"}
+{"id":"MGS253.AG","kind":"person_check","master_id":"MGS253"}
+{"id":"MGS260.AG","kind":"person_check","master_id":"MGS260"}
+{"id":"MGS262.AG","kind":"person_check","master_id":"MGS262"}
+{"id":"MGS273.AG","kind":"person_check","master_id":"MGS273"}
+{"id":"MGS288.AG","kind":"person_check","master_id":"MGS288"}
+{"id":"MGS289.AG","kind":"person_check","master_id":"MGS289"}
+{"id":"MGS292.AG","kind":"person_check","master_id":"MGS292"}
+{"id":"MGS303.AG","kind":"person_check","master_id":"MGS303"}
+{"id":"MGS306.AG","kind":"person_check","master_id":"MGS306"}
+{"id":"MGS307.AG","kind":"person_check","master_id":"MGS307"}
+{"id":"MGS308.AG","kind":"person_check","master_id":"MGS308"}
+{"id":"MGS310.AG","kind":"person_check","master_id":"MGS310"}
+{"id":"MGS311.AG","kind":"person_check","master_id":"MGS311"}
+{"id":"MGS312.AG","kind":"person_check","master_id":"MGS312"}
+{"id":"MGS314.AG","kind":"person_check","master_id":"MGS314"}
+{"id":"MGS315.AG","kind":"person_check","master_id":"MGS315"}
+{"id":"MGS316.AG","kind":"person_check","master_id":"MGS316"}
+{"id":"MGS317.AG","kind":"person_check","master_id":"MGS317"}
+{"id":"MGS318.AG","kind":"person_check","master_id":"MGS318"}
+{"id":"MGS319.AG","kind":"person_check","master_id":"MGS319"}
+{"id":"MGS323.AG","kind":"person_check","master_id":"MGS323"}
+{"id":"MGS324.AG","kind":"person_check","master_id":"MGS324"}
+{"id":"MGS328.AG","kind":"person_check","master_id":"MGS328"}
+{"id":"MGS357.AG","kind":"person_check","master_id":"MGS357"}
+{"id":"MGS413.AG","kind":"person_check","master_id":"MGS413"}
+{"id":"MGS423.AG","kind":"person_check","master_id":"MGS423"}
+{"id":"MGS426.AG","kind":"person_check","master_id":"MGS426"}
+{"id":"MGS432.AG","kind":"person_check","master_id":"MGS432"}
+{"id":"MGS439.AG","kind":"person_check","master_id":"MGS439"}
+{"id":"MGS446.AG","kind":"person_check","master_id":"MGS446"}
+{"id":"MGS447.AG","kind":"person_check","master_id":"MGS447"}
+{"id":"MGS449.AG","kind":"person_check","master_id":"MGS449"}
+{"id":"MGS478.AG","kind":"person_check","master_id":"MGS478"}
+{"id":"MGS489.AG","kind":"person_check","master_id":"MGS489"}
+{"id":"MGS490.AG","kind":"person_check","master_id":"MGS490"}
+{"id":"NEO560.SG","kind":"person_check","master_id":"NEO560"}
+{"id":"NEO561.SG","kind":"person_check","master_id":"NEO561"}
+{"id":"NIEcap1.AG","kind":"person_check","master_id":"NIEcap1"}
+{"id":"NIEcap3a.AG","kind":"person_check","master_id":"NIEcap3a"}
+{"id":"NIEcap6.AG","kind":"person_check","master_id":"NIEcap6"}
+{"id":"NIEcap9.AG","kind":"person_check","master_id":"NIEcap9"}
+{"id":"PDA001.AG","kind":"person_check","master_id":"PDA001"}
+{"id":"PDA002.AG","kind":"person_check","master_id":"PDA002"}
+{"id":"PDA003.AG","kind":"person_check","master_id":"PDA003"}
+{"id":"PDA004.AG","kind":"person_check","master_id":"PDA004"}
+{"id":"PDA005.AG","kind":"person_check","master_id":"PDA005"}
+{"id":"RISE1159.SG","kind":"person_check","master_id":"RISE1159"}
+{"id":"RISE1160.SG","kind":"person_check","master_id":"RISE1160"}
+{"id":"RISE1162.SG","kind":"person_check","master_id":"RISE1162"}
+{"id":"RISE1163.SG","kind":"person_check","master_id":"RISE1163"}
+{"id":"RISE1164.SG","kind":"person_check","master_id":"RISE1164"}
+{"id":"RISE1166.SG","kind":"person_check","master_id":"RISE1166"}
+{"id":"RISE1167.SG","kind":"person_check","master_id":"RISE1167"}
+{"id":"RISE1168.SG","kind":"person_check","master_id":"RISE1168"}
+{"id":"RISE1170.SG","kind":"person_check","master_id":"RISE1170"}
+{"id":"RISE1171.SG","kind":"person_check","master_id":"RISE1171"}
+{"id":"RISE1172.SG","kind":"person_check","master_id":"RISE1172"}
+{"id":"RISE1173.SG","kind":"person_check","master_id":"RISE1173"}
+{"id":"RISE511.SG","kind":"person_check","master_id":"RISE511"}
+{"id":"RKC002.AG","kind":"person_check","master_id":"RKC002"}
+{"id":"RKC007.AG","kind":"person_check","master_id":"RKC007"}
+{"id":"RKC008.AG","kind":"person_check","master_id":"RKC008"}
+{"id":"RKC009.AG","kind":"person_check","master_id":"RKC009"}
+{"id":"RKC010.AG","kind":"person_check","master_id":"RKC010"}
+{"id":"RKC011.AG","kind":"person_check","master_id":"RKC011"}
+{"id":"RKC012.AG","kind":"person_check","master_id":"RKC012"}
+{"id":"RKC013.AG","kind":"person_check","master_id":"RKC013"}
+{"id":"RKC018.AG","kind":"person_check","master_id":"RKC018"}
+{"id":"RKC019.AG","kind":"person_check","master_id":"RKC019"}
+{"id":"RKC020.AG","kind":"person_check","master_id":"RKC020"}
+{"id":"RKC021.AG","kind":"person_check","master_id":"RKC021"}
+{"id":"RKC023.AG","kind":"person_check","master_id":"RKC023"}
+{"id":"RKC024.AG","kind":"person_check","master_id":"RKC024"}
+{"id":"RKC027.AG","kind":"person_check","master_id":"RKC027"}
+{"id":"RKC028.AG","kind":"person_check","master_id":"RKC028"}
+{"id":"RKC029.AG","kind":"person_check","master_id":"RKC029"}
+{"id":"RKC030.AG","kind":"person_check","master_id":"RKC030"}
+{"id":"RKC031.AG","kind":"person_check","master_id":"RKC031"}
+{"id":"RKC032.AG","kind":"person_check","master_id":"RKC032"}
+{"id":"RKC033.AG","kind":"person_check","master_id":"RKC033"}
+{"id":"RKC034.AG","kind":"person_check","master_id":"RKC034"}
+{"id":"RKC035.AG","kind":"person_check","master_id":"RKC035"}
+{"id":"RKC036.AG","kind":"person_check","master_id":"RKC036"}
+{"id":"RKC038.AG","kind":"person_check","master_id":"RKC038"}
+{"id":"RKC039.AG","kind":"person_check","master_id":"RKC039"}
+{"id":"RKC044.AG","kind":"person_check","master_id":"RKC044"}
+{"id":"RKC045.AG","kind":"person_check","master_id":"RKC045"}
+{"id":"RKC047.AG","kind":"person_check","master_id":"RKC047"}
+{"id":"RKF002.AG","kind":"person_check","master_id":"RKF002"}
+{"id":"RKF004.AG","kind":"person_check","master_id":"RKF004"}
+{"id":"RKF005.AG","kind":"person_check","master_id":"RKF005"}
+{"id":"RKF010.AG","kind":"person_check","master_id":"RKF010"}
+{"id":"RKF011.AG","kind":"person_check","master_id":"RKF011"}
+{"id":"RKF012.AG","kind":"person_check","master_id":"RKF012"}
+{"id":"RKF013.AG","kind":"person_check","master_id":"RKF013"}
+{"id":"RKF014.AG","kind":"person_check","master_id":"RKF014"}
+{"id":"RKF015.AG","kind":"person_check","master_id":"RKF015"}
+{"id":"RKF016.AG","kind":"person_check","master_id":"RKF016"}
+{"id":"RKF017.AG","kind":"person_check","master_id":"RKF017"}
+{"id":"RKF018.AG","kind":"person_check","master_id":"RKF018"}
+{"id":"RKF019.AG","kind":"person_check","master_id":"RKF019"}
+{"id":"RKF020.AG","kind":"person_check","master_id":"RKF020"}
+{"id":"RKF028.AG","kind":"person_check","master_id":"RKF028"}
+{"id":"RKF031.AG","kind":"person_check","master_id":"RKF031"}
+{"id":"RKF032.AG","kind":"person_check","master_id":"RKF032"}
+{"id":"RKF033.AG","kind":"person_check","master_id":"RKF033"}
+{"id":"RKF034.AG","kind":"person_check","master_id":"RKF034"}
+{"id":"RKF036.AG","kind":"person_check","master_id":"RKF036"}
+{"id":"RKF037.AG","kind":"person_check","master_id":"RKF037"}
+{"id":"RKF038.AG","kind":"person_check","master_id":"RKF038"}
+{"id":"RKF040.AG","kind":"person_check","master_id":"RKF040"}
+{"id":"RKF041.AG","kind":"person_check","master_id":"RKF041"}
+{"id":"RKF042.AG","kind":"person_check","master_id":"RKF042"}
+{"id":"RKF043.AG","kind":"person_check","master_id":"RKF043"}
+{"id":"RKF046.AG","kind":"person_check","master_id":"RKF046"}
+{"id":"RKF047.AG","kind":"person_check","master_id":"RKF047"}
+{"id":"RKF050.AG","kind":"person_check","master_id":"RKF050"}
+{"id":"RKF052.AG","kind":"person_check","master_id":"RKF052"}
+{"id":"RKF060.AG","kind":"person_check","master_id":"RKF060"}
+{"id":"RKF061.AG","kind":"person_check","master_id":"RKF061"}
+{"id":"RKF062.AG","kind":"person_check","master_id":"RKF062"}
+{"id":"RKF064.AG","kind":"person_check","master_id":"RKF064"}
+{"id":"RKF067.AG","kind":"person_check","master_id":"RKF067"}
+{"id":"RKF076.AG","kind":"person_check","master_id":"RKF076"}
+{"id":"RKF078.AG","kind":"person_check","master_id":"RKF078"}
+{"id":"RKF079.AG","kind":"person_check","master_id":"RKF079"}
+{"id":"RKF081.AG","kind":"person_check","master_id":"RKF081"}
+{"id":"RKF083.AG","kind":"person_check","master_id":"RKF083"}
+{"id":"RKF084.AG","kind":"person_check","master_id":"RKF084"}
+{"id":"RKF088.AG","kind":"person_check","master_id":"RKF088"}
+{"id":"RKF100.AG","kind":"person_check","master_id":"RKF100"}
+{"id":"RKF105.AG","kind":"person_check","master_id":"RKF105"}
+{"id":"RKF109.AG","kind":"person_check","master_id":"RKF109"}
+{"id":"RKF110.AG","kind":"person_check","master_id":"RKF110"}
+{"id":"RKF114.AG","kind":"person_check","master_id":"RKF114"}
+{"id":"RKF117.AG","kind":"person_check","master_id":"RKF117"}
+{"id":"RKF118.AG","kind":"person_check","master_id":"RKF118"}
+{"id":"RKF120.AG","kind":"person_check","master_id":"RKF120"}
+{"id":"RKF121.AG","kind":"person_check","master_id":"RKF121"}
+{"id":"RKF126.AG","kind":"person_check","master_id":"RKF126"}
+{"id":"RKF127.AG","kind":"person_check","master_id":"RKF127"}
+{"id":"RKF129.AG","kind":"person_check","master_id":"RKF129"}
+{"id":"RKF136.AG","kind":"person_check","master_id":"RKF136"}
+{"id":"RKF139.AG","kind":"person_check","master_id":"RKF139"}
+{"id":"RKF140.AG","kind":"person_check","master_id":"RKF140"}
+{"id":"RKF142.AG","kind":"person_check","master_id":"RKF142"}
+{"id":"RKF143.AG","kind":"person_check","master_id":"RKF143"}
+{"id":"RKF144.AG","kind":"person_check","master_id":"RKF144"}
+{"id":"RKF145.AG","kind":"person_check","master_id":"RKF145"}
+{"id":"RKF147.AG","kind":"person_check","master_id":"RKF147"}
+{"id":"RKF148.AG","kind":"person_check","master_id":"RKF148"}
+{"id":"RKF151.AG","kind":"person_check","master_id":"RKF151"}
+{"id":"RKF153.AG","kind":"person_check","master_id":"RKF153"}
+{"id":"RKF155.AG","kind":"person_check","master_id":"RKF155"}
+{"id":"RKF157.AG","kind":"person_check","master_id":"RKF157"}
+{"id":"RKF158.AG","kind":"person_check","master_id":"RKF158"}
+{"id":"RKF160.AG","kind":"person_check","master_id":"RKF160"}
+{"id":"RKF162.AG","kind":"person_check","master_id":"RKF162"}
+{"id":"RKF163.AG","kind":"person_check","master_id":"RKF163"}
+{"id":"RKF164.AG","kind":"person_check","master_id":"RKF164"}
+{"id":"RKF170.AG","kind":"person_check","master_id":"RKF170"}
+{"id":"RKF172.AG","kind":"person_check","master_id":"RKF172"}
+{"id":"RKF173.AG","kind":"person_check","master_id":"RKF173"}
+{"id":"RKF174.AG","kind":"person_check","master_id":"RKF174"}
+{"id":"RKF175.AG","kind":"person_check","master_id":"RKF175"}
+{"id":"RKF181.AG","kind":"person_check","master_id":"RKF181"}
+{"id":"RKF182.AG","kind":"person_check","master_id":"RKF182"}
+{"id":"RKF184.AG","kind":"person_check","master_id":"RKF184"}
+{"id":"RKF185.AG","kind":"person_check","master_id":"RKF185"}
+{"id":"RKF186.AG","kind":"person_check","master_id":"RKF186"}
+{"id":"RKF190.AG","kind":"person_check","master_id":"RKF190"}
+{"id":"RKF191.AG","kind":"person_check","master_id":"RKF191"}
+{"id":"RKF193.AG","kind":"person_check","master_id":"RKF193"}
+{"id":"RKF194.AG","kind":"person_check","master_id":"RKF194"}
+{"id":"RKF195.AG","kind":"person_check","master_id":"RKF195"}
+{"id":"RKF196.AG","kind":"person_check","master_id":"RKF196"}
+{"id":"RKF198.AG","kind":"person_check","master_id":"RKF198"}
+{"id":"RKF199.AG","kind":"person_check","master_id":"RKF199"}
+{"id":"RKF201.AG","kind":"person_check","master_id":"RKF201"}
+{"id":"RKF207.AG","kind":"person_check","master_id":"RKF207"}
+{"id":"RKF209.AG","kind":"person_check","master_id":"RKF209"}
+{"id":"RKF210.AG","kind":"person_check","master_id":"RKF210"}
+{"id":"RKF211.AG","kind":"person_check","master_id":"RKF211"}
+{"id":"RKF212.AG","kind":"person_check","master_id":"RKF212"}
+{"id":"RKF213.AG","kind":"person_check","master_id":"RKF213"}
+{"id":"RKF218.AG","kind":"person_check","master_id":"RKF218"}
+{"id":"RKF219.AG","kind":"person_check","master_id":"RKF219"}
+{"id":"RKF221.AG","kind":"person_check","master_id":"RKF221"}
+{"id":"RKF226.AG","kind":"person_check","master_id":"RKF226"}
+{"id":"RKF228.AG","kind":"person_check","master_id":"RKF228"}
+{"id":"RKF231.AG","kind":"person_check","master_id":"RKF231"}
+{"id":"RKF235.AG","kind":"person_check","master_id":"RKF235"}
+{"id":"RKF237.AG","kind":"person_check","master_id":"RKF237"}
+{"id":"RKF238.AG","kind":"person_check","master_id":"RKF238"}
+{"id":"RKF240.AG","kind":"person_check","master_id":"RKF240"}
+{"id":"RKF249.AG","kind":"person_check","master_id":"RKF249"}
+{"id":"RKF250.AG","kind":"person_check","master_id":"RKF250"}
+{"id":"RKF251.AG","kind":"person_check","master_id":"RKF251"}
+{"id":"RKF254.AG","kind":"person_check","master_id":"RKF254"}
+{"id":"RKF256.AG","kind":"person_check","master_id":"RKF256"}
+{"id":"RKF259.AG","kind":"person_check","master_id":"RKF259"}
+{"id":"RKF268.AG","kind":"person_check","master_id":"RKF268"}
+{"id":"RKF270.AG","kind":"person_check","master_id":"RKF270"}
+{"id":"RKF273.AG","kind":"person_check","master_id":"RKF273"}
+{"id":"SED018.AG","kind":"person_check","master_id":"SED018"}
+{"id":"SED020.AG","kind":"person_check","master_id":"SED020"}
+{"id":"SZ13.AG","kind":"person_check","master_id":"SZ13"}
+{"id":"SZ7.AG","kind":"person_check","master_id":"SZ7"}
+{"id":"TAQ005.AG","kind":"person_check","master_id":"TAQ005"}
+{"id":"TAQ015.AG","kind":"person_check","master_id":"TAQ015"}
+{"id":"b1-1.AG.SG","kind":"person_check","master_id":"b1-1"}
+{"id":"b1-2.AG.SG","kind":"person_check","master_id":"b1-2"}
+{"id":"b10-2.AG.SG","kind":"person_check","master_id":"b10-2"}
+{"id":"b25-1.AG.SG","kind":"person_check","master_id":"b25-1"}
+{"id":"b27-1.SG","kind":"person_check","master_id":"b27-1"}
+{"id":"b28-1.AG.SG","kind":"person_check","master_id":"b28-1"}
+{"id":"b28-2.SG","kind":"person_check","master_id":"b28-2"}
+{"id":"b2b-1.AG.SG","kind":"person_check","master_id":"b2b-1"}
+{"id":"b32-1.AG.SG","kind":"person_check","master_id":"b32-1"}
+{"id":"b32-2.AG.SG","kind":"person_check","master_id":"b32-2"}
+{"id":"b4-1.AG","kind":"person_check","master_id":"b4-1"}
+{"id":"b7-1.AG.SG","kind":"person_check","master_id":"b7-1"}
+{"id":"j15-2.SG","kind":"person_check","master_id":"j15-2"}
+{"a":"ADN001.AG","b":"ADN003.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":353106,"parent":"ADN001.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"ADN001.AG","b":"ADN005.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":378185,"parent":"ADN001.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"ADN001.AG","b":"ADN009.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":413244,"parent":"ADN001.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"Aes12.AG","b":"Aes24.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":173285,"parent":"Aes12.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TRIO_LOCO)"}
+{"a":"C3426.AG","b":"C3428.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":301702,"parent":"C3426.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TRIO_LOCO)"}
+{"a":"CL145.AG","b":"CL151.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":357168,"parent":"CL151.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"CL146.AG","b":"CL151.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":360311,"parent":"CL151.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"CL83.AG","b":"CL87.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":350836,"parent":"CL87.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"CL84.AG","b":"CL87.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":409936,"parent":"CL87.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"CSK003.AG","b":"CSK028.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":339800,"parent":"CSK003.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"CSK005.AG","b":"CSK016.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":130199,"parent":"CSK005.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"CSK065.AG","b":"CSK075.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":37210,"parent":"CSK075.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"DA104.SG","b":"DA105.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":258449,"parent":"DA104.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"DA385.SG","b":"DA71.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":418890,"parent":"DA385.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"DER011.AG","b":"DER022.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":151233,"parent":"DER022.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"HNJ003.AG","b":"HNJ025.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":500095,"parent":"HNJ025.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"HNJ010.AG","b":"HNJ012.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":432686,"parent":"HNJ010.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"HNJ011.AG","b":"HNJ012.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":341200,"parent":"HNJ011.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"HNJ011.AG","b":"HNJ016.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":230887,"parent":"HNJ016.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"HNJ015.AG","b":"HNJ016.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":289764,"parent":"HNJ016.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"HNJ016.AG","b":"HNJ026.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":297658,"parent":"HNJ016.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I10000.AG","b":"I6554.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":354016,"parent":"I10000.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TIER2_UPGRADED_LOCO)"}
+{"a":"I10001.AG","b":"I12985.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":401821,"parent":"I12985.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I10007.AG","b":"I10009.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":442699,"parent":"I10007.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"I10007.AG","b":"I10356.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":422194,"parent":"I10007.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I10009.AG","b":"I10012.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":432936,"parent":"I10012.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I10012.AG","b":"I10356.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":414516,"parent":"I10012.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"I10016.AG","b":"I10131.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":438505,"parent":"I10131.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I10565.AG","b":"I6712.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":327602,"parent":"I10565.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"I11158.AG","b":"I14193.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":350261,"parent":"I14193.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TIER2_UPGRADED_LOCO)"}
+{"a":"I11158.AG","b":"I7198.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":417841,"parent":"I7198.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"I12759.AG","b":"I12763.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":96295,"parent":"I12763.AG","source":"Study 66 Module A1 (VERIFIED_PC_ROH_MASKED_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"I12792.AG","b":"I12793.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":313238,"parent":"I12792.AG","source":"Study 66 Module A1 (VERIFIED_PC_ROH_MASKED_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I13470.AG","b":"I15646.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":362210,"parent":"I13470.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I13835.AG","b":"I13837.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":591650,"parent":"I13837.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_DIRECT_C14_5SIGMA)"}
+{"a":"I13869.AG","b":"I14904.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":258758,"parent":"I14904.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I13872.AG","b":"I13873.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":91470,"parent":"I13873.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TRIO_LOCO)"}
+{"a":"I14535.AG","b":"I14536.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":280138,"parent":"I14535.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I14617.AG","b":"I14619.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":405893,"parent":"I14619.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TRIO_LOCO)"}
+{"a":"I14618.AG","b":"I14621.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":409072,"parent":"I14621.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I14774.AG","b":"I3356.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":72640,"parent":"I3356.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I14782.AG","b":"I14784.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":336847,"parent":"I14782.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"I14782.AG","b":"I14789.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":328159,"parent":"I14782.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I14850.AG","b":"I14853.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":171629,"parent":"I14850.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I14850.AG","b":"I14898.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":38630,"parent":"I14850.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"I15731.AG","b":"I18166.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":116420,"parent":"I18166.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I16219.AG","b":"I17181.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":195882,"parent":"I17181.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I16241.AG","b":"I17545.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":196136,"parent":"I17545.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I16551.AG","b":"I29888.TW","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":274027,"parent":"I16551.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TIER2_UPGRADED_LOCO)"}
+{"a":"I16560.AG","b":"I29888.TW","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":266823,"parent":"I16560.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I18276.AG","b":"I18483.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":379131,"parent":"I18483.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I18658.AG","b":"I21825.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":288878,"parent":"I18658.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TIER2_UPGRADED_LOCO)"}
+{"a":"I18660.AG","b":"I21898.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":345668,"parent":"I21898.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I18662.AG","b":"I21840.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":300824,"parent":"I21840.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I18695.AG","b":"I21827.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":319566,"parent":"I21827.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"I19087.AG","b":"I19090.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":337587,"parent":"I19090.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I19358.AG","b":"I19360.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":115602,"parent":"I19358.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"I19360.AG","b":"I19362.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":162725,"parent":"I19362.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I19362.AG","b":"I19363.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":85986,"parent":"I19362.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I20224.AG","b":"I20225.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":386659,"parent":"I20225.AG","source":"Study 66 Module A1 (VERIFIED_PC_ROH_MASKED_STRONG; TIER1_SAMESEX_TRIO_LOCO)"}
+{"a":"I20694.AG","b":"I20695.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":49777,"parent":"I20694.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"I20702.AG","b":"I21108.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":123085,"parent":"I21108.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I21825.AG","b":"I21826.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":354648,"parent":"I21826.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I21898.AG","b":"I21902.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":470305,"parent":"I21898.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"I24297.AG","b":"I24499.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":390431,"parent":"I24297.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I24297.AG","b":"I24503.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":386959,"parent":"I24297.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I24517.AG","b":"I24576.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":392308,"parent":"I24576.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I24517.AG","b":"I24596.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":384977,"parent":"I24517.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"I24569.AG","b":"I24593.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":456308,"parent":"I24569.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I26742.AG","b":"I3313.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":570246,"parent":"I3313.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I28390.AG","b":"I34800.TW","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":491706,"parent":"I28390.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I32375.TW","b":"I32663.TW","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":675091,"parent":"I32663.TW","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I3388.SG","b":"I6714.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":756996,"parent":"I3388.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"I3718.AG","b":"I5879.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":51210,"parent":"I5879.AG","source":"Study 66 Module A1 (VERIFIED_PC_TRIO_LOCO_PLUS_ALL_STRONG; TIER1_SAMESEX_TRIO_LOCO)"}
+{"a":"I3950.SG","b":"I6714.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":786613,"parent":"I3950.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TIER2_UPGRADED_LOCO)"}
+{"a":"I5099.SG","b":"I8793.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":522204,"parent":"I5099.SG","source":"Study 66 Module A1 (VERIFIED_PC_ROH_MASKED_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I5099.SG","b":"I8794.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":500779,"parent":"I5099.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I6058.AG","b":"I6061.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":410490,"parent":"I6061.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I6061.AG","b":"I6067.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":494223,"parent":"I6061.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I6063.AG","b":"I6066.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":498411,"parent":"I6066.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I6068.SG","b":"I8289.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":619009,"parent":"I8289.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I6292.AG","b":"I6554.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":389418,"parent":"I6292.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"I6549.AG","b":"I6552.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":187790,"parent":"I6552.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"I6581.AG","b":"I6582.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":313321,"parent":"I6581.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"I6711.AG","b":"RISE511.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":122647,"parent":"RISE511.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"I7282.AG","b":"I7283.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":370388,"parent":"I7283.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"I8096.AG","b":"I8097.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":367249,"parent":"I8097.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I8288.AG","b":"I8289.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":542634,"parent":"I8289.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"I8454.AG","b":"I8744.AG.TW","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":249786,"parent":"I8744.AG.TW","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"IMA002.AG","b":"IMA005.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":372718,"parent":"IMA002.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"KFJ005.AG","b":"KFJ006.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":466150,"parent":"KFJ005.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"KFJ006.AG","b":"KFJ007.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":521985,"parent":"KFJ007.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"KFJ007.AG","b":"KFJ011.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":543814,"parent":"KFJ011.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"KFJ007.AG","b":"KFJ020.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":325818,"parent":"KFJ020.AG","source":"Study 66 Module A1 (VERIFIED_PC_KFJ_TRIO_LOCO; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"KFJ009.AG","b":"KFJ010.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":367716,"parent":"KFJ009.AG","source":"Study 66 Module A1 (VERIFIED_PC_KFJ_TRIO_LOCO; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"KFJ009.AG","b":"KFJ012.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":399702,"parent":"KFJ009.AG","source":"Study 66 Module A1 (VERIFIED_PC_KFJ_TRIO_LOCO; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"KFJ009.AG","b":"KFJ017.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":412845,"parent":"KFJ009.AG","source":"Study 66 Module A1 (VERIFIED_PC_KFJ_TRIO_LOCO; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"KFJ009.AG","b":"KFJ022.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":413041,"parent":"KFJ009.AG","source":"Study 66 Module A1 (VERIFIED_PC_KFJ_TRIO_LOCO; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"KFJ009.AG","b":"KFJ040.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":399539,"parent":"KFJ009.AG","source":"Study 66 Module A1 (VERIFIED_PC_KFJ_TRIO_LOCO; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"KFJ010.AG","b":"KFJ021.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":489463,"parent":"KFJ010.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"KFJ012.AG","b":"KFJ020.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":334458,"parent":"KFJ020.AG","source":"Study 66 Module A1 (VERIFIED_PC_KFJ_TRIO_LOCO; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"KFJ013.AG","b":"KFJ016.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":74830,"parent":"KFJ016.AG","source":"Study 66 Module A1 (VERIFIED_PC_KFJ_TRIO_LOCO; TIER1_ANOMALY_RESOLVED)"}
+{"a":"KFJ017.AG","b":"KFJ018.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":571814,"parent":"KFJ017.AG","source":"Study 66 Module A1 (VERIFIED_PC_KFJ_TRIO_LOCO; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"KFJ017.AG","b":"KFJ020.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":345174,"parent":"KFJ020.AG","source":"Study 66 Module A1 (VERIFIED_PC_KFJ_TRIO_LOCO; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"KFJ020.AG","b":"KFJ022.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":344853,"parent":"KFJ020.AG","source":"Study 66 Module A1 (VERIFIED_PC_KFJ_TRIO_LOCO; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"KFJ020.AG","b":"KFJ037.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":171642,"parent":"KFJ020.AG","source":"Study 66 Module A1 (VERIFIED_PC_KFJ_TRIO_LOCO; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"KFJ020.AG","b":"KFJ040.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":334134,"parent":"KFJ020.AG","source":"Study 66 Module A1 (VERIFIED_PC_KFJ_TRIO_LOCO; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"KFJ020.AG","b":"KFJ043.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":336856,"parent":"KFJ043.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"KFJ020.AG","b":"KFJ045.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":337827,"parent":"KFJ020.AG","source":"Study 66 Module A1 (VERIFIED_PC_KFJ_TRIO_LOCO; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"KFJ024.AG","b":"KFJ028.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":307004,"parent":"KFJ028.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"KFJ029.AG","b":"KFJ039.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":390978,"parent":"KFJ039.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"KFJ037.AG","b":"KFJ041.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":244411,"parent":"KFJ041.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"KFJ041.AG","b":"KFJ045.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":502257,"parent":"KFJ041.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"KFJ042.AG","b":"KFJ043.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":205869,"parent":"KFJ043.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"KNE001.AG","b":"KNE004.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":127058,"parent":"KNE004.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"KNE004.AG","b":"KNE005.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":45593,"parent":"KNE004.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"KUP007.AG","b":"KUP023.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":501573,"parent":"KUP007.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"KUP009.AG","b":"KUP018.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":384787,"parent":"KUP018.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"KUP010.AG","b":"KUP012.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":394437,"parent":"KUP012.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"KUP010.AG","b":"KUP023.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":408024,"parent":"KUP010.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"KUP011.AG","b":"KUP012.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":478874,"parent":"KUP012.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"KUP022.AG","b":"KUP024.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":271294,"parent":"KUP022.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"KUP022.AG","b":"KUP026.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":401171,"parent":"KUP022.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"LAK002.AG","b":"LAK009.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":419869,"parent":"LAK002.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"LAK002.AG","b":"LAK014.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":349839,"parent":"LAK002.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEO022.AG","b":"LEO062.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":71934,"parent":"LEO022.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEO022.AG","b":"LEO128.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":83915,"parent":"LEO022.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEO026.AG","b":"LEO046.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":264135,"parent":"LEO046.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEO046.AG","b":"LEO047.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":47287,"parent":"LEO046.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEO048.AG","b":"LEO073.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":344748,"parent":"LEO073.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEO055.AG","b":"LEO096.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":341524,"parent":"LEO055.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEO055.AG","b":"LEO100.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":126651,"parent":"LEO055.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEO059.AG","b":"LEO066.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":256062,"parent":"LEO059.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEO071.AG","b":"LEO113.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":199320,"parent":"LEO113.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEO090.AG","b":"LEO095.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":204501,"parent":"LEO095.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEU008.AG","b":"LEU009.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":153997,"parent":"LEU009.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"LEU008.AG","b":"LEU018.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":143510,"parent":"LEU018.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEU009.AG","b":"LEU010.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":259091,"parent":"LEU009.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"LEU009.AG","b":"LEU013.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":238655,"parent":"LEU009.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEU010.AG","b":"LEU018.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":242780,"parent":"LEU018.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEU013.AG","b":"LEU018.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":224411,"parent":"LEU018.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"LEU014.AG","b":"LEU024.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":289988,"parent":"LEU014.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEU014.AG","b":"LEU02651.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":293395,"parent":"LEU014.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"LEU014.AG","b":"LEU052.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":289534,"parent":"LEU014.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"LEU014.AG","b":"LEU055.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":279292,"parent":"LEU014.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEU017.AG","b":"LEU046.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":258230,"parent":"LEU017.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"LEU024.AG","b":"LEU053.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":167758,"parent":"LEU053.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"LEU025.AG","b":"LEU029.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":100227,"parent":"LEU029.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"LEU02651.AG","b":"LEU053.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":169765,"parent":"LEU053.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"LEU030.AG","b":"LEU053.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":19653,"parent":"LEU053.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEU031.AG","b":"LEU050.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":135040,"parent":"LEU050.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"LEU032.AG","b":"LEU056.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":107602,"parent":"LEU056.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEU040.AG","b":"LEU056.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":171664,"parent":"LEU056.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"LEU052.AG","b":"LEU053.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":167829,"parent":"LEU053.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"LEU053.AG","b":"LEU055.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":162604,"parent":"LEU053.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"LEU056.AG","b":"LEU064.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":104503,"parent":"LEU064.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"LEU064.AG","b":"LEU065.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":141089,"parent":"LEU064.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"MGS001.AG","b":"MGS426.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":174238,"parent":"MGS001.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS014.AG","b":"MGS426.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":75524,"parent":"MGS426.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS016.AG","b":"MGS040.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":54148,"parent":"MGS016.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS016.AG","b":"MGS314.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":231006,"parent":"MGS016.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"MGS017.AG","b":"MGS082.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":52288,"parent":"MGS017.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS022.AG","b":"MGS171.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":122397,"parent":"MGS171.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS028.AG","b":"MGS035.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":230802,"parent":"MGS035.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS029.AG","b":"MGS035.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":170505,"parent":"MGS035.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS030.AG","b":"MGS165.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":116526,"parent":"MGS165.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS033.AG","b":"MGS203.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":211625,"parent":"MGS203.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"MGS035.AG","b":"MGS175.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":168307,"parent":"MGS035.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS035.AG","b":"MGS202.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":167122,"parent":"MGS035.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS036.AG","b":"MGS037.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":240251,"parent":"MGS037.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS039.AG","b":"MGS053.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":159503,"parent":"MGS053.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS044.AG","b":"MGS122.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":73041,"parent":"MGS122.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS055.AG","b":"MGS060.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":167525,"parent":"MGS055.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS055.AG","b":"MGS230.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":202729,"parent":"MGS055.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS060.AG","b":"MGS080.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":125020,"parent":"MGS060.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS067.AG","b":"MGS253.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":50886,"parent":"MGS067.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS075.AG","b":"MGS312.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":71857,"parent":"MGS312.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS079.AG","b":"MGS107.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":270540,"parent":"MGS107.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS082.AG","b":"MGS245.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":41378,"parent":"MGS082.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS082.AG","b":"MGS247.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":52118,"parent":"MGS082.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS082.AG","b":"MGS315.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":70277,"parent":"MGS082.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS082.AG","b":"MGS316.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":71614,"parent":"MGS082.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS086.AG","b":"MGS357.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":76868,"parent":"MGS357.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS110.AG","b":"MGS115.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":434131,"parent":"MGS110.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS123.AG","b":"MGS489.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":141852,"parent":"MGS489.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS156.AG","b":"MGS439.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":85015,"parent":"MGS439.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS171.AG","b":"MGS306.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":137800,"parent":"MGS171.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS171.AG","b":"MGS328.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":128475,"parent":"MGS171.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS178.AG","b":"MGS194.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":110812,"parent":"MGS178.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS178.AG","b":"MGS303.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":373786,"parent":"MGS178.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS182.AG","b":"MGS310.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":360837,"parent":"MGS182.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS182.AG","b":"MGS311.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":342232,"parent":"MGS182.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS185.AG","b":"MGS188.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":306861,"parent":"MGS185.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS198.AG","b":"MGS213.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":146863,"parent":"MGS213.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"MGS207.AG","b":"MGS288.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":70495,"parent":"MGS288.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS224.AG","b":"MGS319.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":363889,"parent":"MGS319.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS233.AG","b":"MGS235.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":107265,"parent":"MGS235.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS234.AG","b":"MGS319.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":274019,"parent":"MGS319.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS237.AG","b":"MGS238.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":221697,"parent":"MGS237.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS237.AG","b":"MGS307.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":342859,"parent":"MGS237.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS237.AG","b":"MGS357.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":71113,"parent":"MGS237.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS237.AG","b":"MGS490.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":110934,"parent":"MGS237.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS247.AG","b":"MGS248.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":316426,"parent":"MGS247.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS249.AG","b":"MGS316.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":408132,"parent":"MGS316.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS260.AG","b":"MGS318.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":233170,"parent":"MGS318.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS262.AG","b":"MGS273.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":85179,"parent":"MGS262.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"MGS289.AG","b":"MGS323.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":293316,"parent":"MGS323.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS292.AG","b":"MGS432.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":127538,"parent":"MGS292.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS308.AG","b":"MGS447.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":53702,"parent":"MGS308.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"MGS312.AG","b":"MGS449.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":52483,"parent":"MGS449.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"MGS317.AG","b":"MGS318.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":291352,"parent":"MGS318.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS323.AG","b":"MGS324.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":82871,"parent":"MGS324.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS413.AG","b":"MGS478.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":45331,"parent":"MGS413.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"MGS423.AG","b":"MGS446.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":55580,"parent":"MGS423.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"NEO560.SG","b":"NEO561.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":446359,"parent":"NEO561.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"NIEcap1.AG","b":"NIEcap6.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":107761,"parent":"NIEcap1.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"NIEcap1.AG","b":"NIEcap9.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":64573,"parent":"NIEcap9.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"NIEcap3a.AG","b":"NIEcap9.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":56330,"parent":"NIEcap9.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"PDA001.AG","b":"PDA005.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":250338,"parent":"PDA005.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"PDA002.AG","b":"PDA005.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":296064,"parent":"PDA005.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"PDA003.AG","b":"PDA005.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":262244,"parent":"PDA005.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"PDA004.AG","b":"PDA005.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":274420,"parent":"PDA005.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RISE1159.SG","b":"RISE1160.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":656768,"parent":"RISE1159.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RISE1160.SG","b":"RISE1168.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":643475,"parent":"RISE1168.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TIER2_UPGRADED_LOCO)"}
+{"a":"RISE1162.SG","b":"RISE1170.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":739740,"parent":"RISE1170.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"RISE1163.SG","b":"RISE1172.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":742275,"parent":"RISE1172.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RISE1164.SG","b":"RISE1170.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":527405,"parent":"RISE1170.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"RISE1166.SG","b":"RISE1167.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":700418,"parent":"RISE1166.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RISE1166.SG","b":"RISE1171.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":708965,"parent":"RISE1166.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RISE1172.SG","b":"RISE1173.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":719704,"parent":"RISE1172.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKC002.AG","b":"RKC033.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":337159,"parent":"RKC033.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"RKC007.AG","b":"RKC008.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":295991,"parent":"RKC007.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TIER2_UPGRADED_LOCO)"}
+{"a":"RKC007.AG","b":"RKC009.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":507764,"parent":"RKC007.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKC008.AG","b":"RKC021.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":300436,"parent":"RKC021.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKC009.AG","b":"RKC018.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":525507,"parent":"RKC018.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TIER2_UPGRADED_LOCO)"}
+{"a":"RKC010.AG","b":"RKC027.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":335288,"parent":"RKC010.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKC011.AG","b":"RKC027.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":328129,"parent":"RKC011.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKC011.AG","b":"RKC028.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":535502,"parent":"RKC028.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKC011.AG","b":"RKC029.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":459160,"parent":"RKC011.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"RKC011.AG","b":"RKC044.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":146051,"parent":"RKC044.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKC012.AG","b":"RKC024.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":465172,"parent":"RKC012.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"RKC013.AG","b":"RKC029.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":440811,"parent":"RKC013.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TIER2_UPGRADED_LOCO)"}
+{"a":"RKC018.AG","b":"RKC021.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":548584,"parent":"RKC021.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_ANCHORED_DESCENT)"}
+{"a":"RKC019.AG","b":"RKC020.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":430718,"parent":"RKC019.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"RKC019.AG","b":"RKC023.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":434117,"parent":"RKC019.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TIER2_UPGRADED_LOCO)"}
+{"a":"RKC020.AG","b":"RKF142.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":520025,"parent":"RKF142.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"RKC021.AG","b":"RKF088.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":435505,"parent":"RKF088.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_ANCHORED_DESCENT)"}
+{"a":"RKC023.AG","b":"RKF142.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":525508,"parent":"RKF142.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKC024.AG","b":"RKC028.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":471149,"parent":"RKC024.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKC028.AG","b":"RKC038.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":573362,"parent":"RKC038.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKC028.AG","b":"RKF014.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":503597,"parent":"RKC028.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKC030.AG","b":"RKC033.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":271172,"parent":"RKC033.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"RKC031.AG","b":"RKC033.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":339619,"parent":"RKC033.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"RKC031.AG","b":"RKC035.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":558697,"parent":"RKC031.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKC031.AG","b":"RKF238.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":532698,"parent":"RKC031.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKC032.AG","b":"RKC035.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":543711,"parent":"RKC032.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKC033.AG","b":"RKC036.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":288010,"parent":"RKC033.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKC033.AG","b":"RKC038.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":339363,"parent":"RKC033.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKC034.AG","b":"RKC045.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":172867,"parent":"RKC034.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKC039.AG","b":"RKC047.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":526829,"parent":"RKC047.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"RKF002.AG","b":"RKF142.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":423843,"parent":"RKF142.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF004.AG","b":"RKF139.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":400220,"parent":"RKF004.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF005.AG","b":"RKF162.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":180396,"parent":"RKF005.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF010.AG","b":"RKF042.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":410425,"parent":"RKF042.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF011.AG","b":"RKF191.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":338105,"parent":"RKF011.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKF012.AG","b":"RKF013.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":45833,"parent":"RKF012.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TIER2_UPGRADED_LOCO)"}
+{"a":"RKF012.AG","b":"RKF042.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":52813,"parent":"RKF042.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TRIO_LOCO)"}
+{"a":"RKF012.AG","b":"RKF100.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":24719,"parent":"RKF012.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TRIO_LOCO)"}
+{"a":"RKF012.AG","b":"RKF144.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":35880,"parent":"RKF144.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"RKF013.AG","b":"RKF017.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":297101,"parent":"RKF017.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF014.AG","b":"RKF140.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":371123,"parent":"RKF140.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TIER2_UPGRADED_LOCO)"}
+{"a":"RKF015.AG","b":"RKF019.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":210118,"parent":"RKF019.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"RKF016.AG","b":"RKF042.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":420098,"parent":"RKF042.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF016.AG","b":"RKF140.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":356378,"parent":"RKF140.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF017.AG","b":"RKF019.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":170584,"parent":"RKF017.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKF017.AG","b":"RKF127.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":371269,"parent":"RKF017.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKF018.AG","b":"RKF020.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":423655,"parent":"RKF018.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKF019.AG","b":"RKF231.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":166332,"parent":"RKF019.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF020.AG","b":"RKF218.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":396267,"parent":"RKF218.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"RKF028.AG","b":"RKF218.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":386055,"parent":"RKF028.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKF031.AG","b":"RKF036.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":416710,"parent":"RKF031.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF031.AG","b":"RKF155.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":467141,"parent":"RKF031.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF031.AG","b":"RKF219.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":213116,"parent":"RKF031.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF032.AG","b":"RKF040.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":296977,"parent":"RKF040.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF032.AG","b":"RKF212.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":98601,"parent":"RKF212.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF033.AG","b":"RKF143.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":185407,"parent":"RKF143.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF033.AG","b":"RKF213.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":184263,"parent":"RKF213.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF034.AG","b":"RKF143.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":470278,"parent":"RKF143.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF034.AG","b":"RKF213.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":462962,"parent":"RKF213.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF036.AG","b":"RKF153.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":404615,"parent":"RKF153.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF037.AG","b":"RKF047.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":485241,"parent":"RKF047.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF037.AG","b":"RKF211.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":308459,"parent":"RKF211.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"RKF038.AG","b":"RKF235.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":87581,"parent":"RKF235.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"RKF040.AG","b":"RKF041.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":124943,"parent":"RKF040.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF040.AG","b":"RKF046.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":310146,"parent":"RKF040.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"RKF041.AG","b":"RKF212.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":47539,"parent":"RKF212.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF042.AG","b":"RKF142.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":449230,"parent":"RKF042.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF042.AG","b":"RKF209.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":419421,"parent":"RKF042.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKF042.AG","b":"RKF218.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":396455,"parent":"RKF042.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF043.AG","b":"RKF046.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":494591,"parent":"RKF043.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF047.AG","b":"RKF160.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":473725,"parent":"RKF047.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF050.AG","b":"RKF175.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":269685,"parent":"RKF175.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_UNIQUE_PARENT_PROP)"}
+{"a":"RKF052.AG","b":"RKF172.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":348140,"parent":"RKF172.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"RKF060.AG","b":"RKF076.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":71475,"parent":"RKF076.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TRIO_LOCO)"}
+{"a":"RKF060.AG","b":"RKF193.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":67635,"parent":"RKF060.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TIER2_UPGRADED_LOCO)"}
+{"a":"RKF061.AG","b":"RKF081.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":266528,"parent":"RKF061.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF061.AG","b":"RKF145.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":339476,"parent":"RKF061.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKF062.AG","b":"RKF174.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":99451,"parent":"RKF174.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"RKF064.AG","b":"RKF079.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":74192,"parent":"RKF064.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF064.AG","b":"RKF147.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":295024,"parent":"RKF147.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF067.AG","b":"RKF129.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":393978,"parent":"RKF067.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"RKF076.AG","b":"RKF186.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":161519,"parent":"RKF076.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TRIO_LOCO)"}
+{"a":"RKF078.AG","b":"RKF193.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":231661,"parent":"RKF078.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF083.AG","b":"RKF114.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":59799,"parent":"RKF083.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKF084.AG","b":"RKF228.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":411769,"parent":"RKF084.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF105.AG","b":"RKF109.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":362678,"parent":"RKF105.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKF105.AG","b":"RKF117.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":397036,"parent":"RKF105.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKF110.AG","b":"RKF126.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":121639,"parent":"RKF126.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TRIO_LOCO)"}
+{"a":"RKF114.AG","b":"RKF193.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":74057,"parent":"RKF193.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF118.AG","b":"RKF162.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":435080,"parent":"RKF118.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKF118.AG","b":"RKF235.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":98960,"parent":"RKF235.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR)"}
+{"a":"RKF120.AG","b":"RKF231.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":316368,"parent":"RKF120.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKF121.AG","b":"RKF196.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":459458,"parent":"RKF196.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF127.AG","b":"RKF218.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":420707,"parent":"RKF218.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"RKF129.AG","b":"RKF201.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":351378,"parent":"RKF129.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF136.AG","b":"RKF237.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":459612,"parent":"RKF237.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF139.AG","b":"RKF157.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":503721,"parent":"RKF157.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_ANOMALY_RESOLVED)"}
+{"a":"RKF140.AG","b":"RKF142.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":383214,"parent":"RKF140.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF140.AG","b":"RKF209.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":356757,"parent":"RKF140.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF140.AG","b":"RKF238.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":383571,"parent":"RKF140.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF142.AG","b":"RKF199.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":444904,"parent":"RKF142.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF143.AG","b":"RKF170.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":511513,"parent":"RKF143.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF147.AG","b":"RKF148.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":435142,"parent":"RKF148.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF147.AG","b":"RKF207.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":384809,"parent":"RKF207.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKF148.AG","b":"RKF182.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":441407,"parent":"RKF182.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TIER2_UPGRADED_LOCO)"}
+{"a":"RKF148.AG","b":"RKF185.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":385695,"parent":"RKF185.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF148.AG","b":"RKF226.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":426654,"parent":"RKF148.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF148.AG","b":"RKF237.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":454207,"parent":"RKF148.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF151.AG","b":"RKF158.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":331311,"parent":"RKF151.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF151.AG","b":"RKF221.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":107235,"parent":"RKF151.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF153.AG","b":"RKF155.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":452476,"parent":"RKF153.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF153.AG","b":"RKF219.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":208776,"parent":"RKF153.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF158.AG","b":"RKF219.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":166186,"parent":"RKF219.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF163.AG","b":"RKF164.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":304164,"parent":"RKF164.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF164.AG","b":"RKF181.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":365852,"parent":"RKF164.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF164.AG","b":"RKF185.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":359865,"parent":"RKF185.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF170.AG","b":"RKF213.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":502821,"parent":"RKF213.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF172.AG","b":"RKF173.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":362761,"parent":"RKF172.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF172.AG","b":"RKF175.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":348542,"parent":"RKF172.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TRIO_LOCO)"}
+{"a":"RKF184.AG","b":"RKF218.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":192092,"parent":"RKF218.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF190.AG","b":"RKF198.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":335339,"parent":"RKF190.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKF194.AG","b":"RKF196.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":480723,"parent":"RKF196.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF195.AG","b":"RKF196.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":470753,"parent":"RKF196.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF198.AG","b":"RKF218.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":429104,"parent":"RKF218.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF207.AG","b":"RKF226.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":380266,"parent":"RKF207.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKF207.AG","b":"RKF237.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":402521,"parent":"RKF207.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"RKF210.AG","b":"RKF213.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":461861,"parent":"RKF213.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TRIO_LOCO)"}
+{"a":"RKF240.AG","b":"RKF249.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":92307,"parent":"RKF240.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF240.AG","b":"RKF251.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":103456,"parent":"RKF240.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF250.AG","b":"RKF270.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":526976,"parent":"RKF270.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF250.AG","b":"RKF273.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":499557,"parent":"RKF273.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF254.AG","b":"RKF256.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":538182,"parent":"RKF256.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF256.AG","b":"RKF259.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":549066,"parent":"RKF256.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"RKF268.AG","b":"RKF270.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":364241,"parent":"RKF270.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_REVERSED_AADR)"}
+{"a":"RKF268.AG","b":"RKF273.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":349374,"parent":"RKF273.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"SED018.AG","b":"SED020.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":262956,"parent":"SED020.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TRIO_LOCO)"}
+{"a":"SZ13.AG","b":"SZ7.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":367205,"parent":"SZ13.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TRIO_LOCO)"}
+{"a":"TAQ005.AG","b":"TAQ015.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":389579,"parent":"TAQ005.AG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX)"}
+{"a":"b1-1.AG.SG","b":"b32-1.AG.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":622999,"parent":"b32-1.AG.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"b1-1.AG.SG","b":"b32-2.AG.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":564621,"parent":"b32-2.AG.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"b1-2.AG.SG","b":"b32-1.AG.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":660012,"parent":"b32-1.AG.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"b1-2.AG.SG","b":"b32-2.AG.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":596555,"parent":"b32-2.AG.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"b10-2.AG.SG","b":"b28-2.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":516632,"parent":"b28-2.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"b10-2.AG.SG","b":"b32-1.AG.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":666766,"parent":"b32-1.AG.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"b25-1.AG.SG","b":"b7-1.AG.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":553301,"parent":"b25-1.AG.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"b27-1.SG","b":"b32-1.AG.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":620239,"parent":"b32-1.AG.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"b27-1.SG","b":"b32-2.AG.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":560581,"parent":"b32-2.AG.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"b28-1.AG.SG","b":"b32-1.AG.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":579920,"parent":"b32-1.AG.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"b28-1.AG.SG","b":"b32-2.AG.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":525709,"parent":"b32-2.AG.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"b2b-1.AG.SG","b":"b7-1.AG.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":541436,"parent":"b2b-1.AG.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_TIER2_UPGRADED_LOCO)"}
+{"a":"b32-1.AG.SG","b":"b4-1.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":356535,"parent":"b32-1.AG.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
+{"a":"b32-1.AG.SG","b":"j15-2.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":597383,"parent":"b32-1.AG.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"b32-2.AG.SG","b":"b4-1.AG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":328848,"parent":"b32-2.AG.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPOSITE_SEX_LOCO_VERIFIED)"}
+{"a":"b32-2.AG.SG","b":"j15-2.SG","copy":"unknown","detection":null,"evidence":"parent_child","kind":"arm","markers":540379,"parent":"b32-2.AG.SG","source":"Study 66 Module A1 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SAMESEX_MENDELIAN_P1B)"}
