@@ -127,7 +127,36 @@ def main() -> int:
     dyn_accs = {r["accession"] for r in dyn}
     for req_acc in ("PRJEB78346", "PRJEB96153", "PRJNA490697", "PRJEB92396", "PRJEB47418", "PRJEB43107", "PRJEB71912"):
         assert req_acc in dyn_accs, f"Missing verified ENA accession {req_acc}"
+    for r in dyn:
+        if int(r["in_network_now"]) > 0:
+            assert "0 currently in network" not in r["phase2_focal_scope"], (
+                f"Stale '0 currently in network' text on {r['cohort_name']}"
+            )
     assert "e13276" not in (HERE / "DESIGN.md").read_text(encoding="utf-8")
+
+    # 3b. Track B1 zero-compute AADR cohort audit
+    b1_aud = read_tsv("track_b1_aadr_cohort_audit.tsv")
+    assert len(b1_aud) == 685
+    assert len({r["genetic_id"] for r in b1_aud}) == 685
+    b1_st = Counter(r["audit_status"] for r in b1_aud)
+    assert b1_st["GENUINELY_UNSCREENED_CANDIDATE"] == 347
+    assert b1_st["PRIOR_EXCLUDED_COVERAGE"] == 275
+    assert b1_st["PRIOR_EXCLUDED_DAMAGE_RESTRICTED"] == 43
+    assert b1_st["UNOWNED_ANCHOR_OR_JEWISH_GAP"] == 16
+    assert b1_st["PRIOR_DUPLICATE_DROPPED"] == 3
+    assert b1_st["UNAUDITED_DAMAGE_RESTRICTED"] == 1
+    b1_coh = read_tsv("track_b1_candidate_cohorts.tsv")
+    assert len(b1_coh) == 8
+    assert sum(int(r["n_total"]) for r in b1_coh) == 363
+    assert sum(int(r["n_ge100k"]) for r in b1_coh) == 301
+    b1_by_grp = {r["candidate_cohort_group"]: r for r in b1_coh}
+    assert int(b1_by_grp["B1A_NORDIC_POST1200_LATE_MED_EARLY_MOD"]["n_total"]) == 95
+    assert int(b1_by_grp["B1B_EAST_EUR_VOLGA_POST1200"]["n_total"]) == 54
+    assert (
+        int(b1_by_grp["B1A_NORDIC_POST1200_LATE_MED_EARLY_MOD"]["n_ge100k"])
+        + int(b1_by_grp["B1B_EAST_EUR_VOLGA_POST1200"]["n_ge100k"])
+        == 126
+    )
 
     flag = read_tsv("flagship_cemetery_dossiers.tsv")
     assert len(flag) == 12
@@ -303,14 +332,15 @@ def main() -> int:
     assert len(inp_rows) == 3 and any(r["input_id"] == "ERR10036376.bam" for r in inp_rows)
 
     print(
-        "Study 66 Module A1 closure + Phase 3 exports verification PASSED "
-        f"(26 TSVs + evidence_layer.jsonl [384 directed PC, 509 person_check] + "
+        "Study 66 Module A1 closure + Phase 3 exports + Track B1 audit verification PASSED "
+        f"(28 TSVs + evidence_layer.jsonl [384 directed PC, 509 person_check] + "
         f"birth_date_overrides.tsv [15] + supplemental_lineages.tsv [LAK009.AG I-Z58] + "
         f"FLAGSHIP_DOSSIERS.md: {len(profs)} profiles, {len(disp)} audited PC pairs -> "
         f"{acts['PROMOTE_DIRECTED_PC']} strict + {acts['PROMOTE_DIRECTED_PC_LOW_TV_CAVEAT']} low-TV-caveat directed PC "
         f"[0 cycles, 0 multi-father/mother, 0 non-Wang maternal mt conflicts], "
         f"{ori_tiers['TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR'] + 1} opposite-sex AADR role swaps fixed, "
-        f"{acts['REJECT_NON_PC_AADR_ERROR']} non-PC rejected, {acts['BLOCKED_HOLD']} held)."
+        f"{acts['REJECT_NON_PC_AADR_ERROR']} non-PC rejected, {acts['BLOCKED_HOLD']} held; "
+        f"Track B1: {len(b1_aud)} audited -> 322 prior-excl/dup/_d + 363 unowned non-_d [149 post-1200 CE N/E Eur])."
     )
     return 0
 

@@ -764,7 +764,7 @@ def build_external_dynastic_availability(
             "Begg et al. Curr Biol 2023",
             "10.1016/j.cub.2023.02.041",
             "Tier 2",
-            "Already in AADR v66.p1 (zero download): beethoven.SG (1.10M SNPs, Questionable ANGSD=[0.024,0.035], Y=I-FT396000, mt=H1b1+16362) and beethoven_d.SG (33k SNPs, Pass, sex=U). Confirm ethical/consent suitability before screening.",
+            "Already in AADR v66.p1 (zero download; {in_net}/{n_p20} Pass>=20k currently in network): beethoven.SG (1.10M SNPs, Questionable ANGSD=[0.024,0.035], Y=I-FT396000, mt=H1b1+16362) and beethoven_d.SG (33k SNPs, Pass, _d damage-restricted, sex=U). Confirm ethical/consent suitability before screening.",
         ),
         (
             "pompeii",
@@ -772,7 +772,7 @@ def build_external_dynastic_availability(
             "Pilli et al. Curr Biol 2024; Scorrano et al. Sci Rep 2022",
             "10.1016/j.cub.2024.10.007",
             "Tier 3",
-            "Already in AADR v66.p1 (zero download): 5 Pass>=20k genomes (0 currently in network). Directly tests published cast kinship (e.g., 'mother and child' shown to be unrelated adult male + child).",
+            "Already in genetic-networks ({in_net}/{n_p20} Pass>=20k in roman_italy; 0 unscreened remaining in AADR v66.p1).",
         ),
         (
             "catoctin",
@@ -780,7 +780,7 @@ def build_external_dynastic_availability(
             "Harney et al. Science 2023",
             "10.1126/science.ade4995",
             "Tier 3",
-            "Already in AADR v66.p1 (zero download): 25 Pass>=20k genomes (0 currently in network), 5 documented biological families; high-impact historical diaspora kinship.",
+            "Already in genetic-networks ({in_net}/{n_p20} Pass>=20k in americas; remaining 2 AADR rows are duplicate Master IDs, 0 unscreened remaining).",
         ),
         (
             "saint_helena",
@@ -788,7 +788,7 @@ def build_external_dynastic_availability(
             "Sandoval-Velasco et al. AJHG 2023",
             "10.1016/j.ajhg.2023.08.001",
             "Tier 3",
-            "Already in AADR v66.p1 (zero download): 20 rows, mostly flagged CRITICAL in AADR automated QC (only 2-3 Pass>=20k); inspect QC reasons before considering.",
+            "All Pass>=20k already in genetic-networks ({in_net}/{n_p20} in sub_saharan_africa); remaining 17 AADR rows fail automated QC (CRITICAL).",
         ),
         (
             "early_arpadian",
@@ -796,13 +796,14 @@ def build_external_dynastic_availability(
             "Maroti et al. Curr Biol 2022",
             "10.1016/j.cub.2022.04.093",
             "Tier 3",
-            "Already in AADR v66.p1 (zero download): 213 Pass>=20k shotgun genomes (0 currently in network!). Essential Carpathian background to screen alongside PRJEB96153 Arpad & PRJEB92396 Duke of Macso.",
+            "Already in genetic-networks ({in_net}/{n_p20} Pass>=20k, primarily 185 in carpathian_migration); all 20 remaining non-duplicate rows are _d.SG damage-restricted libraries already excluded in Study 37 (0 standard libraries unscreened).",
         ),
     ]
-    for key, name, pub, doi, tier, scope in aadr_specs:
+    for key, name, pub, doi, tier, scope_tmpl in aadr_specs:
         items = buckets[key]
         p20 = [r for r in items if r[47].startswith("Pass") and r[26].isdigit() and int(r[26]) >= 20000]
         in_net = sum(1 for r in items if r[0] in profs)
+        scope = scope_tmpl.format(in_net=in_net, n_p20=len(p20))
         rows.append({
             "cohort_name": name,
             "source_type": "in_AADR_v66p1_on_disk",
