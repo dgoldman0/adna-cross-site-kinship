@@ -1,0 +1,18 @@
+{
+  "cohort_schema": 1,
+  "name": "global_41panel_partitioned",
+  "roles": [
+    {
+      "role": "isolated",
+      "where": {
+        "family_singletons_only": true
+      }
+    },
+    {
+      "role": "connected",
+      "where": {
+        "family_singletons_only": false
+      }
+    }
+  ]
+}

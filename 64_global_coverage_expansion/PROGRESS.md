@@ -22,7 +22,7 @@ Updated after every completed substudy and wave so full state survives session c
 | 07 | 3 | `07_south_asia_himalayas` (`south_asia_himalayas`) | **PASS** | 203 | 26 | 49 (26/7/16) | 23 | 243 | 0 / 1 | 6716→6805 | `98e690961610...` |
 | 08 | 4A | `08_siberia_far_east` (`siberia_far_east`) | **PASS** | 443 | 57 | 275 (57/90/128) | 194 | 592 | 0 / 22 | 6805→6829 | `0a3017ed49a2...` |
 | 09 | 4B | `09_central_asia_bmac_steppe` (`central_asia_bmac_steppe`) | **PASS** | 355 | 13 | 46 (13/12/21) | 31 | 740 | 0 / 0 | 6829→6914 | `e2d9e28a96c3...` |
-| 10 | 5 | `10_unified_deep_sweep` (`global_expansion_evidence`) | pending | — | — | — | — | — | — | — | Unified topology-partitioned global sweep + Stage-2/trio/Stage-3 deep pass |
+| 10 | 5 | `10_unified_deep_sweep` (`global_expansion_evidence`) | **Step 1 + Step A DONE** | 13,706 (`10,250` iso / `3,456` conn) | — | — | 415 reconciled | 28 dual-exact | **1 cross-panel bleed (`BSB004×KLK002`)** | — | Step B Stage-2 local-peer validation pending approval |
 
 ## Milestone Log
 
@@ -32,4 +32,9 @@ Updated after every completed substudy and wave so full state survives session c
   3. Dual-compressed site median guard (`ratio > site_med - 0.05` parked; cleanly pruned 5 near-median `Devil's-Gate-Cave` pairs while keeping 3 genuine 1st-degree pairs).
   4. Strict Tier-2 `tv_only` rescue requiring `trigger == 1 & joint == 1` plus `main` quarantine/absence.
 - `2026-12-25`: **Waves 1–4 COMPLETE & VERIFIED (`verify.py` PASS across all 9 panels: `+2,203` unique focal people, `+256` strict within-site `12 cM` links, `0` cross-site links in `panel.jsonl`, `36` within-cohort duplicate clusters collapsed, `0` cross-panel ID or `master_id` collisions across `13,713` profiles, `trees.tsv` `6,260 -> 6,914`, `415` focal leads + `5,951` seam leads queued for Wave 5).**
-- `2026-12-25`: **Integration into `genetic-networks` COMPLETE & VERIFIED:** Published release `a165601a485027b7ff3e443fe09cb8cd09b209a40a74c68fa9187f77eada8f4e` (`41` main panels, `13,713` historical profiles, `3,720` linked pairs, `6,856` segments, `7,284` merged arms, `20,875` lineage observations, `13,832` tree placements across `6,914` nodes). Passed `catalog.py --check`, `catalog.py --verify current`, `verify.py --annotation` (`12,211` AADR records reproduced, `50` source panels, `2,106` routes), and `65/65` `unittest` cases. Next — checkpoint for Wave 5 (`10_unified_deep_sweep/`).
+- `2026-12-25`: **Wave 5 Step 1 + Heavy Step A COMPLETE (`10_unified_deep_sweep/`):**
+  - Unified `13,706`-profile bundle (`13` `source_bundle` layers, `691,044` uniform duplicate-guard markers, `0` het) partitioned into `10,250` singletons (`isolated`) + `3,456` connected across `881` components.
+  - `41`-panel uniparental sweep: `7,105` exact Y + `11,506` exact mt cross-panel (`<= 180 yr`), `28` dual-exact (`4` touching Study 64, all `4/4` autosomally unrelated at `r_all = 0.995–1.012`).
+  - Unified `93.92M`-pair rank-`25` OOF-SVD prescreen completed in `916.7 s` (`med_z = -0.0138` all / `-0.0096` TV); built-in link recovery **`97.3%` primary / `97.7%` relaxed** overall (`3,705` links) and **`99.6%` (`255/256`)** across the `9` Study 64 panels (`med_z = 38.67`).
+  - **Key duplicate/bleed catch:** Unannotated cross-panel flag **`BSB004.AG` (`iron_age_kazakhstan`, `0.053×`) × `KLK002.AG` (`central_asia_bmac_steppe`, `1.04×`)**, both from `Gnecchi-RusconeKrauseSciAdv2021` (`ENA:PRJEB42930`), `1,791 km` & `~1,000 yr` apart, nested `C-L1373`/`C-Y4464`, flat `p0 = 0.102` (`0.65×` baseline, `std = 0.0087` across all `22` chroms) — clear cross-library bleed/swap requiring a `hold` arm; also flagged within-panel low-coverage suspects `M21.TW × M24_Wd.TW` (`Wadian`, `0.59×`, `19/22 <= 0.65`) and `BQ4623.AG × BQ4625.AG` (`BeiQian`, `0.60×`, `24×` cov ratio, flat `std = 0.0116`).
+  - **Next:** Await user approval on the budgeted Heavy Step B Stage-2 local-peer target list (`~220–260` pairs across `9` regional non-minus peer pools).
