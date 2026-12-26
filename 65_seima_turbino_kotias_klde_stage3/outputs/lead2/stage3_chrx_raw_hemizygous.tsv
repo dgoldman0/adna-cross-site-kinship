@@ -1,0 +1,4 @@
+pair	n_chrX_all	n_chrX_tv	chrX_p0_all	chrX_R_all	chrX_R_tv	min_12cm_R	min_12cm_loc	max_lowR_run_cm	max_lowR_run_loc
+KK1 x NEO281	27640	9264	0.205	0.6623	0.6505	0.2234	X:104.0-116.0cM(n=2901)	10.0	X:100.0-110.0cM
+KK1 x SATP	14182	4844	0.2235	0.727	0.719	0.427	X:24.2-36.2cM(n=655)	0.0	none
+NEO281 x SATP	11147	3842	0.2092	0.6787	0.6524	0.3168	X:60.3-72.3cM(n=492)	0.0	none

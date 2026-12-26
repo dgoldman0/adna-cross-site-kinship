@@ -1,0 +1,5 @@
+sample_id	n_1240k_raw_called	n_roh_ge4	sum_roh_ge4_cm	n_roh_ge8	sum_roh_ge8_cm	n_roh_ge12	sum_roh_ge12_cm	n_roh_ge20	sum_roh_ge20_cm	max_roh_cm
+KK1	1098317	10	64.25	1	11.5	0	0.0	0	0.0	11.5
+NEO281	1041443	16	108.38	3	40.73	2	31.12	0	0.0	16.54
+SATP	685129	21	135.88	2	27.61	1	19.55	0	0.0	19.55
+NEO283	530389	16	112.92	3	52.44	2	43.55	1	25.61	25.61

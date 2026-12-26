@@ -1,0 +1,5 @@
+sample_id	n_sites_dp6	het_rate_dp6_all	n_sites_dp6_tv	het_rate_dp6_tv	n_sites_dp8	het_rate_dp8_all	direct_roh_n_ge4	direct_roh_sum_ge4_cm	direct_roh_n_ge8	direct_roh_sum_ge8_cm	direct_roh_n_ge12	direct_roh_sum_ge12_cm	direct_roh_max_cm
+KK1	910046	0.24007	181810	0.23946	733469	0.23158	7	45.5	1	8.5	0	0.0	8.5
+NEO281	135175	0.24155	24598	0.21652	30660	0.22264	0	0.0	0	0.0	0	0.0	0.0
+SATP	1092	0.20238	245	0.23265	30	0.26667	0	0.0	0	0.0	0	0.0	0.0
+NEO283	116	0.25862	20	0.2	1	0.0	0	0.0	0	0.0	0	0.0	0.0

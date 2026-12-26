@@ -1,0 +1,4 @@
+pair	y_snps_a	y_snps_b	y_shared_derived	y_unique_a	y_unique_b	jaccard
+KK1 x NEO281	1652	1620	657	991	959	0.2516
+KK1 x SATP	1652	557	331	1319	224	0.1764
+NEO281 x SATP	1620	557	291	1325	262	0.1546

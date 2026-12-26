@@ -1,0 +1,7 @@
+pair	category	ancibd_sum4_cm	ancibd_sum8_cm	ancibd_sum12_cm	ancibd_sum12_nonroh_cm	ancibd_sum16_cm	ancibd_sum20_cm	ancibd_ibd2_ge8_cm	ancibd_n_ge8	ancibd_n_ge12	ancibd_n_chr_ge8	ancibd_max_cm	ancibd_chrX_ge8_cm	uhmm_ge8_cm	uhmm_ge12_cm	uhmm_n_ge8	uhmm_max_cm	uhmm_llr	best_degree_posterior
+KK1 x NEO281	focal	262.67	112.79	39.38	39.38	0	0	0	11	3	9	15.1	0.0	492.6	206.76	43	18.32	1591.81	6th(0.412)
+KK1 x SATP	negctrl	61.88	0	0	0	0	0	0	0	0	0	6.07	0.0	0.0	0.0	0	0.0	0.0	negctrl
+KK1 x NEO283	negctrl	0	0	0	0	0	0	0	0	0	0	0.0	0.0	0.0	0.0	0	0.0	0.0	negctrl
+NEO281 x SATP	negctrl	57.92	8.42	0	0	0	0	0	1	0	1	8.42	0.0	0.0	0.0	0	0.0	0.0	negctrl
+NEO281 x NEO283	negctrl	0	0	0	0	0	0	0	0	0	0	0.0	0.0	0.0	0.0	0	0.0	0.0	negctrl
+NEO283 x SATP	negctrl	5.05	0	0	0	0	0	0	0	0	0	5.05	0.0	0.0	0.0	0	0.0	0.0	negctrl
