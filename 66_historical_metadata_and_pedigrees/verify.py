@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Standalone Phase 1 verification suite for Study 66 (`66_historical_metadata_and_pedigrees`)."""
+"""Standalone Phase 1A + 1B verification suite for Study 66 (`66_historical_metadata_and_pedigrees`)."""
 from __future__ import annotations
 
 from collections import Counter
@@ -29,7 +29,7 @@ def main() -> int:
         for bad in FORBIDDEN_PATHS:
             assert bad not in txt, f"Forbidden private path {bad!r} in {p}"
 
-    # 2. Unified profiles & coverage
+    # 2. Phase 1A outputs: unified profiles, coverage, parent-child audit, queue, components, out-of-network AADR
     profs = read_tsv("unified_historical_profiles.tsv")
     assert len(profs) == 13713, f"Expected 13713 canonical profiles, got {len(profs)}"
     assert len({r["genetic_id"] for r in profs}) == 13713
@@ -37,7 +37,6 @@ def main() -> int:
     assert len(cov) == 41
     assert sum(int(r["n_people"]) for r in cov) == 13713
 
-    # 3. Parent-child metadata audit & compute queue invariants
     aud = read_tsv("parent_child_metadata_audit.tsv")
     assert len(aud) == 452
     buckets = Counter(r["audit_bucket"] for r in aud)
@@ -45,7 +44,6 @@ def main() -> int:
     assert buckets["UNIPARENTAL_CONFLICT_REVIEW"] == 3
     assert buckets["SELF_CONTRADICTORY_REVIEW"] == 2
     assert buckets["REVERSED_AADR_ORDER_CANDIDATE"] == 47
-    # Every reversed-order testable mother-son pair must be mt-compatible (0 conflicts)
     rev = [r for r in aud if r["audit_bucket"] == "REVERSED_AADR_ORDER_CANDIDATE"]
     assert all(not r["mt_compat"].startswith("conflict") for r in rev)
     assert all(not r["y_compat"].startswith("conflict") for r in rev)
@@ -54,7 +52,6 @@ def main() -> int:
     assert len(queue) == 433
     assert all(r["audit_bucket"] not in ("BLOCKED_HELD", "ALREADY_DIRECTED_CLEAN") for r in queue)
 
-    # 4. Flagship components & out-of-network historical AADR
     comps = read_tsv("top_components_dossier_queue.tsv")
     assert len(comps) == 104
     assert int(comps[0]["n_people"]) == 275
@@ -65,11 +62,60 @@ def main() -> int:
     assert o_stat["unscreened_historical_candidate"] == 685
     assert o_stat["duplicate_master_id_already_in_network"] == 186
 
+    # 3. Phase 1B outputs: birth-date typos, anomaly resolution, same-sex orientation, missing sex, dynastic ENA, flagship dossiers
+    btypos = read_tsv("birth_date_typo_audit.tsv")
+    assert len(btypos) == 15
+    assert Counter(r["error_class"] for r in btypos)["AADR_FULL_DATE_BCE_FOR_CE_TYPO"] == 11
+
+    anom = read_tsv("anomaly_resolution.tsv")
+    assert len(anom) == 29
+    assert all(r["root_cause"] != "UNCLASSIFIED_REVIEW" for r in anom)
+    assert any(r["pair_a"] == "LAK002.AG" and r["root_cause"] == "AADR_AUTO_Y_CALLER_ERROR_ON_LAK009" for r in anom)
+    assert any(r["pair_a"] == "I18695.AG" and r["resolved_parent"] == "I21827.AG" for r in anom)
+    assert any(r["pair_a"] == "I14782.AG" and r["resolved_parent"] == "I14782.AG" for r in anom)
+    assert any(r["pair_a"] == "MGS016.AG" and r["resolved_parent"] == "MGS016.AG" for r in anom)
+    assert any(r["pair_a"] == "ldo048.SG" and r["resolved_parent"] == "BLOCKED_HELD" for r in anom)
+
+    ss = read_tsv("samesex_graph_orientation.tsv")
+    assert len(ss) == 194
+    ss_tiers = Counter(r["orientation_tier"] for r in ss)
+    assert ss_tiers["TIER1_CONFLICT_REVIEW"] == 0
+    assert ss_tiers["TIER2_BOTH_HAVE_OPPOSITE_PARENTS"] == 0
+    assert ss_tiers["TIER1_AIRTIGHT_ORIENTED"] == 121
+    assert ss_tiers["TIER2_COPARENT_HYPOTHESIS"] == 16
+    assert ss_tiers["UNORIENTED_NEEDS_PAPER_OR_COPY"] == 57
+    assert sum(1 for r in ss if r["orientation_tier"] == "TIER1_AIRTIGHT_ORIENTED" and r["vs_aadr_order"] == "INVERTS_AADR") == 45
+
+    msex = read_tsv("missing_pedigree_sex_audit.tsv")
+    assert len(msex) == 927
+    m_cat = Counter(r["audit_category"] for r in msex)
+    assert m_cat["missing_birth_record_recoverable_M_F"] == 49
+    assert m_cat["missing_birth_record_aadr_U"] == 7
+    assert m_cat["genuinely_unknown_U"] == 866
+    assert m_cat["audited_sex_chromosome_aneuploidy"] == 5
+    # Verify all 56 missing birth records are owned by jewish
+    assert all(r["primary_panel"] == "jewish" for r in msex if r["has_pedigrees_birth_record"] == "no")
+
+    dyn = read_tsv("external_dynastic_availability.tsv")
+    assert len(dyn) == 13
+    dyn_accs = {r["accession"] for r in dyn}
+    for req_acc in ("PRJEB78346", "PRJEB96153", "PRJNA490697", "PRJEB92396", "PRJEB47418", "PRJEB43107", "PRJEB71912"):
+        assert req_acc in dyn_accs, f"Missing verified ENA accession {req_acc}"
+    assert "e13276" not in (HERE / "DESIGN.md").read_text(encoding="utf-8")
+
+    flag = read_tsv("flagship_cemetery_dossiers.tsv")
+    assert len(flag) == 12
+    assert int(flag[0]["n_people"]) == 275
+    dossiers_md = HERE / "FLAGSHIP_DOSSIERS.md"
+    assert dossiers_md.is_file() and dossiers_md.stat().st_size > 4000
+
     print(
-        "Study 66 Phase 1 verification PASSED "
-        f"({len(profs)} unified profiles, {len(aud)} parent-child pairs audited, "
-        f"{len(queue)} queued for Phase 2 compute, {len(comps)} flagship components, "
-        f"{o_stat['unscreened_historical_candidate']} unscreened historical AADR candidates)."
+        "Study 66 Phase 1A+1B verification PASSED "
+        f"(12 TSVs + FLAGSHIP_DOSSIERS.md: {len(profs)} profiles, {len(aud)} PC pairs, "
+        f"{len(anom)}/29 anomalies resolved, {len(btypos)} birth-date typos, "
+        f"{ss_tiers['TIER1_AIRTIGHT_ORIENTED']}/194 Tier-1 same-sex oriented, "
+        f"{m_cat['missing_birth_record_recoverable_M_F']}/927 recoverable sex rows, "
+        f"{len(dyn)} dynastic/historical targets, {len(flag)} flagship dossiers)."
     )
     return 0
 
