@@ -1,0 +1,105 @@
+rank	n_people	n_linked_pairs	n_sites	n_cross_site_pairs	min_ce	max_ce	top_country	top_site	top_culture_group	top_panel	top_publication	n_aadr_parent_child_pairs	n_with_age_at_death	anchor_ids
+1	275	673	2	16	700	725	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	Austria_Avar	carpathian_migration	WangHofmanováNature2025	53	0	CSK001.AG,CSK002.AG,CSK003.AG,CSK004.AG,CSK005.AG
+2	131	368	1	0	585	832	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	Hungary_LateAvar-oLowEastAsia	carpathian_migration	Gnecchi-RusconeHofmanováNature2024	77	130	RKC002.AG,RKC005.AG,RKC007.AG,RKC008.AG,RKC009.AG
+3	81	185	1	0	725	725	Austria	Leobersdorf (Lower Austria, Baden District)	Austria_Avar	carpathian_migration	WangHofmanováNature2025	12	0	LEO004.AG,LEO007.AG,LEO008.AG,LEO013.AG,LEO015.AG
+4	71	205	1	0	1100	1100	Germany	Niederwünsch		slavic_period	GretzingerNature2025	0	0	NDW004,NDW005,NDW007,NDW008,NDW010
+5	30	58	1	0	1348	1567	Guam	?	Guam_Latte	pacific	LiuReichScience2022	2	0	I24236.AG,I24237.AG,I24238.AG,I24243.AG,I24247.AG
+6	29	93	5	32	1200	1348	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	Germany_Medieval_Jewish-highEastEU	jewish	WaldmanReichCell2022	2	21	I13862.AG,I13863.AG.TW,I13864.AG,I13865.AG,I13866.AG
+7	25	43	1	0	1100	1100	Germany	Niederwünsch		slavic_period	GretzingerNature2025	0	0	NDW003,NDW009,NDW012,NDW013,NDW015
+8	25	44	1	0	600	775	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	Hungary_LateAvar-oLowEastAsia	carpathian_migration	Gnecchi-RusconeHofmanováNature2024	24	25	RKF004.AG,RKF029.AG,RKF031.AG,RKF032.AG,RKF033.AG
+9	22	35	3	22	-722	-604	France	Les_Moidons (Bourgogne_Franche_Compt)	France_Les_Moidons_IA_Hallstatt	iron_age_nw_europe	McCollWillerslevBioRxiv2025	0	0	CGG_2_023659.SG,CGG_2_023660.SG,CGG_2_023663.SG,CGG_2_023664.SG,CGG_2_023676.SG
+10	20	60	3	2	-2954	-2513	Poland	Koszyce-3 (Lesser Poland Province, Proszowice County, Koszyce)	Poland_GlobularAmphora	central_europe_steppe_ba	SchroederAllentoftPNAS2019	8	0	RISE1159.SG,RISE1160.SG,RISE1162.SG,RISE1163.SG,RISE1164.SG
+11	15	31	1	0	-4175	-4142	Hungary	Polgár-Basatanya (Hajdú-Bihar County, Hajdúnánás)	Hungary_C_Bodrogkeresztur	central_europe_neolithic_ca	Szécsényi-NagySiklósiNatComm2025	6	0	I10007.AG,I10008.AG,I10009.AG,I10010.AG,I10012.AG
+12	14	29	1	0	-250	-250	Armenia	Aghitu-3 (Syunik)	ARM_Hellenistic_rel	south_caucasus	SkourtaniotiJiaCell2025	0	0	AG3001_ss,AG3007_ss,AG3012-AG3013_ss,AG3016_ss,AG3019_ss
+13	14	30	1	0	345	650	Fiji	Sigatoka		oceania_isea	FeldmanCell2026	0	0	SIG002.A_merged,SIG003.A0101,SIG007.A0101,SIG008.A0101.TF1.1,SIG009.A0101.TF1.1
+14	13	32	1	0	600	775	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	Hungary_Avar-oLowEastAsia	carpathian_migration	Gnecchi-RusconeHofmanováNature2024	7	13	RKF060.AG,RKF076.AG,RKF078.AG,RKF080.AG,RKF083.AG
+15	13	36	1	0	600	600	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	Hungary_Avar	carpathian_migration	Gnecchi-RusconeHofmanováNature2024	6	0	RKF240.AG,RKF242.AG,RKF243.AG,RKF244.AG,RKF246.AG
+16	12	18	8	15	-789	300	Kazakhstan	Berel (East Kazakhstan Region, Katonkaragay District)	Kazakhstan_EIA_Tasmola	iron_age_kazakhstan	Gnecchi-RusconeKrauseSciAdv2021	0	1	AKB001.AG,BRE016,BRE024.AG,BRE026.AG,BRE027
+17	12	20	1	0	-2989	-2772	Switzerland	Aesch (Basel-Landschaft, Laufen)	Switzerland_LN	central_europe_steppe_ba	FurtwänglerHerbigBioTechniques2020	1	0	Aes1.AG,Aes10.AG,Aes12.AG,Aes19.AG,Aes20.AG
+18	12	21	1	0	-574	-286	Brazil	Jabuticabeira II (South Santa Catarina, Jaguaruna Municipality)	Brazil_SouthSantaCatarina_LateHolocene_2400BP_HG	americas	FerrazPosthNatEcolEvol2023	0	0	I9058.AG,JBT009.AG,JBT010.AG,JBT011.AG,JBT012.AG
+19	11	10	1	0	-2179	-2021	Greece	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)	Greece_Crete_HgCharalambos_EMBA	aegean_anatolia_ba	SkourtaniotiStockhammerNatEcolEvol2023	0	0	HGC001.AG,HGC003.AG,HGC006-035.AG,HGC011.AG,HGC017-023-029.AG
+20	11	15	1	0	-4576	-3808	Russia	Murzikha-2 (Tatarstan, Alexeyevsky District, Mokrye Kurnali Village)	Russia_Tatarstan_Eneolithic	pontic_volga_steppe_ba	ZengReichNature2025	2	10	I11030.AG,I11841.AG,I8448.AG,I8450.AG,I8451.AG.TW
+21	10	16	1	0	-5227	-5097	Hungary	Polgár-Ferenci-hát (Hajdú-Bihar County, Hajdúnánás)	Hungary_MN_AVK	central_europe_neolithic_ca	GelabertReichNatHumBehav2024	0	9	I11933.AG,I17909.AG,I17910.AG,I21765.AG,I21767.AG
+22	10	22	1	0	1425	1430	Guam	?	Guam_Latte	pacific	LiuReichScience2022	2	0	I24246.AG,I24258.AG,I24264.AG,I24518.AG,I24519.AG
+23	10	26	1	0	-2155	-2051	Germany	Leubingen-1 (Thüringen, Kyffhäuserkreis)	Germany_Leubingen1_EBA_Unetice	central_europe_steppe_ba	PenskeHaakSciRep2024	8	10	LEU008.AG,LEU009.AG,LEU010.AG,LEU011.AG,LEU013.AG
+24	9	17	1	0	-1951	-1712	Germany	Kleinaitingen-Gewerbegebiet-Nord (Bayern, Schwaben, Augsburg-Landkreis)	Germany_KleinaitingenGewerbegebietNord_EBA	central_europe_steppe_ba	MittnikKrauseScience2019	0	0	AITI_119.AG,AITI_120.AG.SG,AITI_2.AG,AITI_40.AG.SG,AITI_43.AG
+25	9	17	1	0	-3475	-3350	China	BeiQian (Qingdao, Jimo)	China_Qingdao_BeiQian_Dawenkou	east_asia_plains_ne_jp_kr	LiuFuNatComm2025	0	0	BQ4580.AG,BQ4582.AG,BQ4583.AG,BQ4584.AG,BQ4612.AG
+26	9	19	1	0	667	700	Hungary	Hajdúnánás (Hajdú-Bihar County, Hajdúnánás)	Hungary_MiddleAvar-oHighEastAsia	carpathian_migration	Gnecchi-RusconeHofmanováNature2024	6	9	HNJ008.AG,HNJ010.AG,HNJ011.AG,HNJ012.AG,HNJ013.AG
+27	9	16	1	0	1188	1275	Colombia	Marín (Boyacá, Valle de Samacá)		americas	SirakCell2026	0	0	I22491.AG,I22492.AG,I22493.AG,I22494.AG,I22495.AG
+28	9	13	1	0	450	450	Spain	Cordoba, Lucena, Cortijo Coracho Basilica	Spain_Roman_Visigoth_Carrion2026	roman_iberia	CarrionCell2026	0	0	I35803.TW,I35804.TW,I35942.TW,I35948.TW,I36196.TW
+29	9	8	1	0	-1815	-1685	Russia	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	Russia_Chelyabinsk_BA	siberia_far_east	BlöcherBurgerPNAS2023	5	9	b1-1.AG.SG,b13-1.AG.SG,b25-1.AG.SG,b27-1.SG,b2a-1.AG.SG
+30	8	14	1	0	650	750	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	Hungary_MiddleLateAvar-oHighEastAsia	carpathian_migration	Gnecchi-RusconeHofmanováNature2024	2	8	A1811.AG,A1812.AG,KFJ024.AG,KFJ028.AG,KFJ029.AG
+31	8	9	1	0	724	800	Hungary	Árkus-Homokbánya (Hajdú-Bihar County, Balmazújváros)	Hungary_LateAvar-oHighEastAsia	carpathian_migration	MarótiTörökCurrBiol2022	0	8	ARK-16.SG,ARK-17.SG,ARK-20.SG,ARK-24.SG,ARK-29.SG
+32	8	9	2	1	-5120	-4766	Russia	Khvalynsk-2 (Saratov Oblast, Khvalynsky District, Khvalynsk Town)	Russia_Saratov_Eneolithic_Khvalynsk	pontic_volga_steppe_ba	LazaridisReichNature2025	1	7	I0122.AG,I6107.SG,I6109.AG,I6301.AG.TW,I6403.AG
+33	8	9	1	0	-1266	-861	Pakistan	Udegram (Khyber Pakhtunkwa, Swat Valley, Babozai tahsil)	Pakistan_IA	south_asia_himalayas	NarasimhanReichScience2019	1	2	I1799.AG,I1985.AG,I1994.AG,I3260.AG,I3262.AG
+34	8	12	1	0	-5343	-5260	Russia	Ekaterinovskiy-Mys (Samara Oblast, Bezenchuksky District, Ekaterinovka Village)	Russia_Samara_Eneolithic_Ekaterinovka	pontic_volga_steppe_ba	LazaridisReichNature2025	3	8	I6062.SG,I6063.AG,I6065.AG,I6066.SG,I6068.SG
+35	8	18	1	0	-2078	-1950	Germany	Leubingen-1 (Thüringen, Kyffhäuserkreis)	Germany_Leubingen1_EBA_Unetice	central_europe_steppe_ba	PenskeHaakSciRep2024	5	8	LEU012.AG,LEU025.AG,LEU029.AG,LEU032.AG,LEU040.AG
+36	8	8	3	3	-2350	-2023	Russia	Verkhny-Askiz (Khakassia Republic of, Askizsky District, Verkhny-Askiz Village)	Russia_BA_Okunevo	siberia_far_east	DamgaardWillerslevScience2018	0	0	RISE515.SG,RISE516.SG,RISE662.AG,RISE664.SG,RISE672.SG
+37	7	6	1	0	-2816	-2442	China	Zongri (Qinghai)	China_Qinghai_Zongri	east_asia_tibet_sw	WangFuSciAdv2023	0	0	C050.AG,C208.AG,C4774.AG,C4778.AG,C4780.AG
+38	7	6	1	0	722	984	Yemen	Zaflah (Soqotra, Momi)	Yemen_Medieval_Soqotri	middle_east	SirakReichNatEcolEvol2024	3	0	I20691.AG,I20692.AG,I20693.AG,I20694.AG,I20695.AG
+39	7	7	1	0	-5356	-5257	Russia	Ekaterinovskiy-Mys (Samara Oblast, Bezenchuksky District, Ekaterinovka Village)	Russia_Samara_Eneolithic_Ekaterinovka	pontic_volga_steppe_ba	LazaridisReichNature2025	0	7	I23651.AG,I6060.AG,I6069.AG,I8282.TW,I8286.TW
+40	7	11	1	0	-2250	-2236	Germany	Irlbach-LKR (Bayern, Niederbayern, Straubing-Bogen)	Germany_IrlbachLKR_BellBeaker	central_europe_steppe_ba	OlaldeReichNature2018	0	1	I4249.AG,I5660.AG,I5833.AG,I5835.AG,I6590.AG
+41	7	10	1	0	-3280	-3189	Germany	Niedertiefenbach (Rheinland-Pfalz, Koblenz, Rhein-Lahn-Kreis)	Germany_Niedertiefenbach_LN_Wartberg	central_europe_neolithic_ca	ImmelKrause-KyoraCommunBiol2021	0	3	KH150189_KH150632_KH150636.SG,KH150197.SG,KH150198.SG,KH150627.SG,KH150630.SG
+42	7	8	1	0	-3225	-3175	Germany	Niedertiefenbach (Rheinland-Pfalz, Koblenz, Rhein-Lahn-Kreis)	Germany_Niedertiefenbach_LN_Wartberg	central_europe_neolithic_ca	ImmelKrause-KyoraCommunBiol2021	0	5	KH150193_KH150286.SG,KH150208_KH150210.SG,KH150418.SG,KH150613_KH180043.SG,KH150626.SG
+43	7	19	1	0	-2121	-2011	Germany	Leubingen-1 (Thüringen, Kyffhäuserkreis)	Germany_Leubingen1_EBA_Unetice	central_europe_steppe_ba	PenskeHaakSciRep2024	10	7	LEU014.AG,LEU024.AG,LEU02651.AG,LEU030.AG,LEU052.AG
+44	7	10	1	0	-3215	-3042	Switzerland	Oberbipp Horgen (Bern, Wangen)	Switzerland_LN	central_europe_neolithic_ca	FurtwänglerHerbigBioTechniques2020	0	0	MX150.AG,MX182.AG,MX183.AG,MX187.AG,MX209.AG
+45	7	16	1	0	-1576	-1466	Greece	Mygdalia (Achaea, Patras Region)	Greece_Achaea_LBA	aegean_anatolia_ba	SkourtaniotiStockhammerNatEcolEvol2023	0	0	MYG001.AG,MYG002.AG,MYG003.AG,MYG004.AG,MYG005.AG
+46	7	7	1	0	1100	1100	Germany	Niederwünsch		slavic_period	GretzingerNature2025	0	0	NDW045,NDW053,NDW062,NDW072,NDW157
+47	7	11	1	0	500	500	Germany	Obermöllern		slavic_period	GretzingerNature2025	0	0	OBM004,OBM006,OBM007,OBM020,OBM024
+48	7	9	1	0	1050	1050	Germany	Steuden		slavic_period	GretzingerNature2025	0	0	SDN016,SDN017,SDN018,SDN019,SDN023
+49	7	13	1	0	775	793	Croatia	Velim		slavic_period	GretzingerNature2025	0	0	VEM003,VEM044,VEM055,VEM056,VEM057
+50	7	10	1	0	-79	34	United Kingdom	Winterbourne Kingston (England, Dorset)	England_IA	iron_age_nw_europe	CassidyBradleyNature2025	0	7	WBK105.SG,WBK12.SG,WBK15.SG,WBK19.SG,WBK22.SG
+51	7	10	1	0	-1858	252	China	Xingyi (Yunnan, Central_YN)	China_MBA	east_asia_tibet_sw	WangFuScience2025	0	7	XingyiM1.SG,XingyiM18.SG,XingyiM19.SG,XingyiM2.SG,XingyiM4.SG
+52	6	5	1	0	775	775	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	Hungary_LateAvar-oHighEastAsia	carpathian_migration	Gnecchi-RusconeHofmanováNature2024	0	6	A1809.AG,A1814.AG,KFJ025.AG,KFJ030.AG,KFJ048.AG
+53	6	7	2	3	625	650	Hungary	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	Hungary_EarlyAvar	carpathian_migration	Gnecchi-RusconeKrauseCell2022	0	6	A1817.AG,A1820.AG,A1821.AG,A1822.AG,KFP-6.SG
+54	6	7	1	0	-2134	-2045	Czechia	Brandýs-nad-Labem (Central Bohemian Region, Prague-East District)	Czechia_EBA_Unetice	central_europe_steppe_ba	PapacHaakSciAdv2021	0	0	BNL001.AG,BNL002.AG,BNL003.AG,BNL005.AG,BNL006.AG
+55	6	8	1	0	-3350	-3350	China	BeiQian (Qingdao, Jimo)	China_Qingdao_BeiQian_Dawenkou	east_asia_plains_ne_jp_kr	LiuFuNatComm2025	0	0	BQ4579.AG,BQ4587.AG,BQ4589.AG,BQ4614.AG,BQ4623.AG
+56	6	12	2	6	-287	-275	Czechia	Radovesice_II (UstiRegion)	Czechia_Radovesice_II_IA_LaTene	iron_age_nw_europe	McCollWillerslevBioRxiv2025	0	0	CGG_2_021737.SG,CGG_2_021738.SG,CGG_2_021846.SG,I14985.AG,I17139.AG
+57	6	5	2	2	-5021	-4575	Russia	Khvalynsk-2 (Saratov Oblast, Khvalynsky District, Khvalynsk Town)	Russia_Saratov_Eneolithic_Khvalynsk	pontic_volga_steppe_ba	LazaridisReichNature2025	0	4	I0433.AG,I0434.AG,I20188.AG,I6407.AG,I6734.AG
+58	6	6	1	0	1125	1190	USA	San Clemente Island (California, Los Angeles County)	USA_California_800BP	americas	NakatsukaReichNature2023	0	6	I0750.AG,I0751.AG,I0752.AG,I0756.AG,I0758.AG
+59	6	8	1	0	500	500	United Kingdom	West Heslerton (England, North Yorkshire, Vale of Pickering)	England_EarlyMedieval_Saxon	medieval_nw_europe	GretzingerSchiffelsNature2022	2	0	I11588.AG,I20638.AG,I20649.AG,I20677.AG,I20679.AG
+60	6	9	1	0	-395	-276	Venezuela	Las Locas (Lara State, Jiménez Municipality, Quíbor Valley)	Venezuela_Ceramic	americas	FernandesReichNature2021	0	0	I17889.AG,I17890.AG,I17891.AG,I17892.AG,I17893.AG
+61	6	12	1	0	-5106	-5100	Hungary	Rákóczifalva-Bivaly-Tó (Jász-Nagykun-Szolnok County, Szolnok)	Hungary_MN_Szakalhat	central_europe_neolithic_ca	AkbariReichNature2026	0	1	I17934.AG,I18640.AG,I18641.AG,I29883.TW,I29884.TW
+62	6	7	1	0	-5403	-5128	Russia	Ekaterinovskiy-Mys (Samara Oblast, Bezenchuksky District, Ekaterinovka Village)	Russia_Samara_Eneolithic_Ekaterinovka	pontic_volga_steppe_ba	LazaridisReichNature2025	2	6	I23648.AG,I6058.AG,I6061.AG,I6064.AG,I6067.SG
+63	6	9	2	2	1050	1100	Germany	Steuden		slavic_period	GretzingerNature2025	0	0	NDW159,SDN007,SDN008,SDN009,SDN010
+64	6	14	1	0	488	525	Hungary	Szólád (Somogy County, Kaposvár)	Hungary_Lombards	carpathian_migration	AmorimVeeramahNatComm2018	1	0	SZ12.AG,SZ13.AG,SZ14.AG,SZ22.AG,SZ7.AG
+65	6	7	2	3	303	325	Thailand	Yappa Nhae 2 (Mae Hong Son Province)	Thailand_IA_LogCoffin	mainland_se_asia	CarlhoffKrauseNatComm2023	0	0	THL002.SG,YPN001.SG,YPN014.SG,YPN021.SG,YPN027.SG
+66	6	6	1	0	-56	112	United Kingdom	Winterbourne Kingston (England, Dorset)	England_IA	iron_age_nw_europe	CassidyBradleyNature2025	0	6	WBK05.SG,WBK06.SG,WBK16.SG,WBK18.SG,WBK20.SG
+67	5	6	2	2	698	998	Argentina	Punta de la Peña 9 (Catamarca Province, Antofagasta de la Sierra Dpto.)	Argentina_Catamarca_1200BP_Agropastoral	americas	Maravall-LópezNoresNature2025	1	2	ARG_22640.AG,ARG_22647.AG,I12758.AG,I12759.AG,I12763.AG
+68	5	5	1	0	-1860	-1840	Georgia	Atskuri (Akhaltsikhe Municipality)	GEO_MiddleBronzeAge_rel	south_caucasus	SkourtaniotiJiaCell2025	0	0	ATK001_ss,ATK003_ss,ATK004_ss,ATK005_ss,ATK006_ss
+69	5	5	1	0	500	500	Germany	Brücken		slavic_period	GretzingerNature2025	0	0	BRC003_Brucken,BRC005_Brucken,BRC021_Brucken,BRC043_Brucken,BRC063_Brucken
+70	5	8	1	0	600	600	Italy	Collegno (Piedmont, Turin)	Italy_Piedmont_North_EarlyMedieval_Lombards-1	roman_italy	AmorimVeeramahNatComm2018	3	0	CL102.AG,CL83.AG,CL84.AG,CL87.AG,CL97.AG
+71	5	7	1	0	600	600	Italy	Collegno (Piedmont, Turin)	Italy_Piedmont_North_EarlyMedieval_Lombards-1	roman_italy	AmorimVeeramahNatComm2018	3	0	CL145.AG,CL146.AG,CL151.AG,CL92.AG,CL93.AG
+72	5	8	1	0	-5709	-5558	Russia	Devil's-Gate-Cave (Primorsky Krai, Dalnegorsk Municipality, Dalnegorsk Village)	Russia_PrimorskyKrai_AmurRiver_N	siberia_far_east	SikoraWillerslevNature2019	0	0	DevilsGate.SG,NEO235.SG,NEO236.SG,NEO238.SG,NEO240.SG
+73	5	5	1	0	-600	-600	China	Gebusailu (Tibet, Ngari Prefecture)	China_Tibet_Gebusailu_IA	east_asia_tibet_sw	BaiFuCurrBiol2024	0	4	GBSL1.AG,GBSL18.AG,GBSL3.AG,GBSL6.AG,GBSL7.AG
+74	5	9	1	0	-473	-350	China	Gaozhai (Yunnan, West_YN)	China_IA_Hellenistic	east_asia_tibet_sw	WangFuScience2025	0	5	GaozhaiM4_14.AG,GaozhaiM4_20.AG,GaozhaiM4_4.AG,GaozhaiM4_5.AG,GaozhaiM4_6.AG
+75	5	7	1	0	-3978	-3850	Russia	Tuzovskie-Bugry-1 (Vasino-5) (Altai Krai, Pervomaysky District)	Russia_AltaiKrai_Eneolithic	siberia_far_east	ZengReichNature2025	0	0	I0995.AG,I11747.AG,I11750.AG,I13100.AG,I13811.AG
+76	5	6	1	0	-2807	-2675	Russia	Afanasieva Gora (Khakassia Republic of, Bogradsky District, Pervomayskoye Village)	Russia_Khakassia_Afanasievo	siberia_far_east	NarasimhanReichScience2019	2	0	I10565.AG,I3387.SG,I6711.AG,I6712.AG,RISE511.SG
+77	5	7	1	0	-5150	-5150	Slovakia	Nitra-Horné-Krškany (Nitra Region, Nitra District, Nitra)	Slovakia_N_LBK	central_europe_neolithic_ca	GelabertReichNatHumBehav2024	0	5	I14183.AG,I14600.AG,I16011.AG,I18091.AG,I18144.AG
+78	5	7	1	0	1015	1099	Dominican Republic	La Caleta (Santo Domingo, Boca Chica)	DominicanRepublic_Ceramic	americas	FernandesReichNature2021	0	0	I15590.AG,I15598.AG,I16520.AG,I16539.AG,I16687.AG
+79	5	5	2	1	700	825	Dominican Republic	La Caleta (Santo Domingo, Boca Chica)	DominicanRepublic_Ceramic	americas	FernandesReichNature2021	0	0	I15597.AG,I15601.AG,I15602.AG,I17903.AG,I17906.AG
+80	5	4	1	0	948	1000	Dominican Republic	La Caleta (Santo Domingo, Boca Chica)	DominicanRepublic_Ceramic	americas	FernandesReichNature2021	0	0	I15599.AG,I15682.AG,I15964.AG,I15977.AG,I16556.AG
+81	5	4	1	0	950	950	Mexico	Tayopa (Sonora, Sahuaripa)	Mexico_Tayopa_1000BP	americas	NakatsukaReichNature2023	1	2	I17109.AG,I17125.AG,I8236.AG,I8237.AG,I8239.AG
+82	5	8	1	0	-5125	-5125	Hungary	Polgár-Ferenci-hát (Hajdú-Bihar County, Hajdúnánás)	Hungary_MN_AVK	central_europe_neolithic_ca	GelabertReichNatHumBehav2024	1	5	I18659.AG,I18662.AG,I21768.AG,I21840.AG,I21844.AG
+83	5	4	1	0	725	1025	Yemen	Zaflah (Soqotra, Momi)	Yemen_Medieval_Soqotri	middle_east	SirakReichNatEcolEvol2024	0	0	I20697.AG,I20698.AG,I20704.AG,I20705.AG,I20710.AG
+84	5	6	1	0	1325	1388	Mexico	La Playa (Sonora, Cerro Trincheras)	Mexico_600BP_TradicionTrincheras	americas	NakatsukaReichNature2023	0	3	I23707.AG,I23708.AG,I23709.AG,I23710.TW,I23712.AG
+85	5	5	1	0	1294	1350	Guam	?	Guam_Latte	pacific	LiuReichScience2022	1	0	I24240.AG,I24252.AG,I24253.AG,I24526.AG,I24530.AG
+86	5	6	1	0	1450	1550	USA	?	USA_NorthernMariana_Latte_Chamoru	pacific	LiuReichScience2022	2	0	I24297.AG,I24348.AG,I24499.AG,I24503.AG,I24511.AG
+87	5	6	1	0	1400	1527	USA	?	USA_NorthernMariana_Latte_Chamoru	pacific	LiuReichScience2022	0	0	I24500.AG,I24504.AG,I24507.AG,I24508.AG,I24607.AG
+88	5	4	1	0	350	400	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	Croatia_Roman_LateAntiquity	roman_balkans	ZagorcPinhasiArchaeolAnthropolSci2024	0	0	I33808.TW,I33810.TW,I33885.TW,I33886.TW,I33888.TW
+89	5	8	1	0	-2761	-2529	Russia	Karasuk-3 (Khakassia Republic of, Bogradsky District, Pervomayskoye Village)	Russia_Khakassia_Afanasievo	siberia_far_east	WohnsMcVeanScience2022	2	5	I3388.SG,I3949.SG,I3950.SG,I3951.SG,I6714.SG
+90	5	4	1	0	-2236	-2225	Germany	Stkr -Straubing (Bayern, Niederbayern, Straubing-Kreisfreie Stadt)	Germany_StkrStraubing_BellBeaker	central_europe_steppe_ba	OlaldeReichNature2018	0	0	I3588.AG,I3590.AG,I3594.AG,I3597.AG,I3599.AG
+91	5	6	1	0	-2350	-2250	Czechia	Radovesice (Ústecký Region, Litoměřice District)	Czechia_BellBeaker	central_europe_steppe_ba	OlaldeReichNature2018	0	0	I7214.AG,I7286.SG,I7288.AG,I7289.SG,I7290.AG
+92	5	4	1	0	-6506	-6167	Russia	Karavaikha (Vologda Oblast, Kirillovsky District, Karavaikha Village)	Russia_Vologda_Mesolithic	pontic_volga_steppe_ba	AllentoftWillerslevNature2024	1	3	KAR001.SG,KVH002.AG,NEO555.SG,NEO560.SG,NEO561.SG
+93	5	4	1	0	775	775	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	Hungary_LateAvar-oHighEastAsia	carpathian_migration	Gnecchi-RusconeHofmanováNature2024	0	5	KFJ047.AG,KFJ049.AG,KFJ050.AG,KFJ051.AG,KFJ054.AG
+94	5	7	1	0	775	775	Hungary	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	Hungary_LateAvar	carpathian_migration	Gnecchi-RusconeHofmanováNature2024	4	5	KUP007.AG,KUP010.AG,KUP011.AG,KUP012.AG,KUP023.AG
+95	5	4	1	0	725	725	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	Austria_Avar	carpathian_migration	WangHofmanováNature2025	0	0	MGS098.AG,MGS211.AG,MGS272.AG,MGS275.AG,MGS280.AG
+96	5	6	1	0	600	600	Germany	Niederstotzingen (Baden-Württemberg, Stuttgart, Heidenheim)	Germany_Niederstotzingen_EarlyMedieval	carpathian_migration	O’SullivanMaixnerSciAdv2018	3	0	NIEcap1.AG,NIEcap12b.AG,NIEcap3a.AG,NIEcap6.AG,NIEcap9.AG
+97	5	4	2	1	-2050	-1885	Germany	Königsbrunn-Obere-Kreuzstraße (Baugebiet-110) (Bayern, Schwaben, Augsburg-Landkreis)	Germany_KonigsbrunnObereKreuzstrasseBaugebiet110_EBA	central_europe_steppe_ba	MittnikKrauseScience2019	0	0	OBKR_67.AG.SG,OBKR_80.AG,OBKR_86.AG.SG,WEHR_1474.AG.SG,WEHR_1586_alt.AG
+98	5	4	1	0	-76	200	Poland	Kowalewko (Greater Poland Province, Oborniki County)	Poland_IA_Wielbark	iron_age_nw_europe	StolarekFiglerowiczGenomeBiol	0	5	PCA0030.SG,PCA0031.SG,PCA0034.SG,PCA0051.SG,PCA0059.SG
+99	5	10	1	0	-2214	-2067	Czechia	Praha-Ďáblice (Prague Region, Prague District)	Czechia_EBA_Unetice	central_europe_steppe_ba	PapacHaakSciAdv2021	4	0	PDA001.AG,PDA002.AG,PDA003.AG,PDA004.AG,PDA005.AG
+100	5	10	1	0	-325	350	China	Qulongsazha (Tibet, Ngari Prefecture)	China_Tibet_Qulongsazha_IA	east_asia_tibet_sw	BaiFuCurrBiol2024	0	5	QLSZ10.AG,QLSZ13.AG,QLSZ3.AG,QLSZ7.AG,QLSZ8.AG
+101	5	7	1	0	625	625	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	Hungary_EarlyAvar-oLowEastAsia	carpathian_migration	Gnecchi-RusconeHofmanováNature2024	1	5	RKF050.AG,RKF052.AG,RKF087.AG,RKF173.AG,RKF175.AG
+102	5	8	1	0	706	759	Estonia	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	Estonia_EarlyMedieval_EarlyViking	viking_scandinavia	MargaryanWillerslevNature2020	0	0	VK483.SG,VK485.SG,VK490.SG,VK497.SG,VK555.SG
+103	5	5	1	0	-97	0	United Kingdom	Winterbourne Kingston (England, Dorset)	England_IA	iron_age_nw_europe	CassidyBradleyNature2025	0	5	WBK14.SG,WBK17.SG,WBK34.SG,WBK40.SG,WBK42.SG
+104	5	4	1	0	-1514	-1445	Poland	Żerniki Górne-1 (Świętokrzyskie Province, Busko County, Busko-Zdrój)	Poland_BA_Trzciniec	central_europe_steppe_ba	ChyleńskiMalmströmNatComm2023	0	0	poz659.SG,poz660.SG,poz662.SG,poz663.SG,poz665.SG
