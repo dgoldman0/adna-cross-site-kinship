@@ -109,12 +109,30 @@ def main() -> int:
     dossiers_md = HERE / "FLAGSHIP_DOSSIERS.md"
     assert dossiers_md.is_file() and dossiers_md.stat().st_size > 4000
 
+    # 4. Phase 2A global 0.4.0 first-degree audit
+    p2a = read_tsv("phase2a_first_degree_global.tsv")
+    assert len(p2a) == 476, f"Expected 476 Phase 2A rows, got {len(p2a)}"
+    assert all(r["panel_scope"] == "global_41panel" and int(r["panel_n"]) == 13706 for r in p2a)
+    sibs = [r for r in p2a if r["pair_kind"] == "sibling_control"]
+    pcs = [r for r in p2a if r["pair_kind"] == "audited_pc"]
+    assert len(sibs) == 24 and all(r["autosomal_verdict"] == "SIBLINGS_SUPPORTED_WITH_IBD2" for r in sibs)
+    assert len(pcs) == 452
+    pc_v = Counter(r["autosomal_verdict"] for r in pcs)
+    assert pc_v["PC_SUPPORTED_STRONG_BOTH"] == 408
+    assert pc_v["NON_CONDITIONAL(unstable_prediction/unstable_prediction)"] == 14
+    assert pc_v["NON_PC_HIGH_IBD0_NO_IBD2_DEG2_CANDIDATE"] == 2
+    assert all(
+        r["pair_a"].startswith("KFJ") or r["pair_b"].startswith("KFJ")
+        for r in pcs if "unstable_prediction" in r["autosomal_verdict"]
+    )
+
     print(
-        "Study 66 Phase 1A+1B verification PASSED "
-        f"(12 TSVs + FLAGSHIP_DOSSIERS.md: {len(profs)} profiles, {len(aud)} PC pairs, "
+        "Study 66 Phase 1A+1B+2A verification PASSED "
+        f"(13 TSVs + FLAGSHIP_DOSSIERS.md: {len(profs)} profiles, {len(aud)} PC pairs, "
         f"{len(anom)}/29 anomalies resolved, {len(btypos)} birth-date typos, "
         f"{ss_tiers['TIER1_AIRTIGHT_ORIENTED']}/194 Tier-1 same-sex oriented, "
         f"{m_cat['missing_birth_record_recoverable_M_F']}/927 recoverable sex rows, "
+        f"{pc_v['PC_SUPPORTED_STRONG_BOTH']}/452 global 0.4.0 strong PC + {len(sibs)}/24 sib controls, "
         f"{len(dyn)} dynastic/historical targets, {len(flag)} flagship dossiers)."
     )
     return 0
