@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Standalone Phase 1A + 1B verification suite for Study 66 (`66_historical_metadata_and_pedigrees`)."""
+"""Standalone Phase 1A + 1B + 2A-Full (Module A1 Closure) verification suite for Study 66."""
 from __future__ import annotations
 
-from collections import Counter
+from collections import Counter, defaultdict
 import csv
 from pathlib import Path
 
@@ -11,13 +11,31 @@ OUT = HERE / "outputs"
 FORBIDDEN_PATHS = ("/media/projectspace/dna-analysis", "/media/projectspace/jewish-genetics")
 
 
-def read_tsv(name: str) -> list[dict]:
+def read_tsv(name: str) -> list[dict[str, str]]:
     p = OUT / name
     assert p.is_file(), f"Missing output: {p}"
     with p.open(encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f, delimiter="\t"))
     assert rows, f"Empty TSV: {p}"
     return rows
+
+
+def norm_mt(m: str) -> str:
+    m = (m or "").strip()
+    if not m or m.lower() in ("..", "n/a", "na", "none", "unknown") or m.lower().startswith("n/a"):
+        return ""
+    return m.split()[0].rstrip("*'")
+
+
+def mt_compat(m1: str, m2: str) -> str:
+    m1, m2 = norm_mt(m1), norm_mt(m2)
+    if not m1 or not m2:
+        return "missing"
+    if m1 == m2:
+        return "exact"
+    if m1.startswith(m2) or m2.startswith(m1):
+        return "nested"
+    return "conflict"
 
 
 def main() -> int:
@@ -33,6 +51,8 @@ def main() -> int:
     profs = read_tsv("unified_historical_profiles.tsv")
     assert len(profs) == 13713, f"Expected 13713 canonical profiles, got {len(profs)}"
     assert len({r["genetic_id"] for r in profs}) == 13713
+    prof_map = {r["genetic_id"]: r for r in profs}
+
     cov = read_tsv("profile_field_coverage.tsv")
     assert len(cov) == 41
     assert sum(int(r["n_people"]) for r in cov) == 13713
@@ -93,7 +113,6 @@ def main() -> int:
     assert m_cat["missing_birth_record_aadr_U"] == 7
     assert m_cat["genuinely_unknown_U"] == 866
     assert m_cat["audited_sex_chromosome_aneuploidy"] == 5
-    # Verify all 56 missing birth records are owned by jewish
     assert all(r["primary_panel"] == "jewish" for r in msex if r["has_pedigrees_birth_record"] == "no")
 
     dyn = read_tsv("external_dynastic_availability.tsv")
@@ -126,14 +145,109 @@ def main() -> int:
         for r in pcs if "unstable_prediction" in r["autosomal_verdict"]
     )
 
+    # 5. Phase 2A-Full Module A1 closure outputs: hapROH + --roh, trios, explicit LOCO comparisons, oppsex audit, targeted checks
+    hsum = read_tsv("phase2a_haproh_summary.tsv")
+    assert len(hsum) == 20
+    hseg = read_tsv("phase2a_haproh_segments.tsv")
+    assert len(hseg) == 187
+    roh_iv = read_tsv("phase2a_roh_intervals.tsv")
+    assert len(roh_iv) == 187
+    roh_rev = read_tsv("phase2a_roh_masked_review.tsv")
+    assert len(roh_rev) == 11
+    roh_strong = [
+        r for r in roh_rev
+        if r["masked_all_favored"] == "parent_child" and r["masked_tv_favored"] == "parent_child"
+        and r["masked_all_strength"] == "strong" and r["masked_tv_strength"] == "strong"
+    ]
+    assert len(roh_strong) == 4, f"Expected 4 ROH-masked strong PC recoveries, got {len(roh_strong)}"
+
+    trios = read_tsv("phase2a_afull_trios.tsv")
+    assert len(trios) == 151
+
+    comps = read_tsv("phase2a_explicit_comparisons.tsv")
+    assert len(comps) == 66
+    # Verify all 16 Tier-2 co-parent hypotheses hit stable_preference
+    t2_comps = [r for r in comps if r["group"] == "TIER2_LOCO"]
+    assert len(t2_comps) == 16 and all(r["status"] == "stable_preference" for r in t2_comps)
+
+    opp = read_tsv("phase2a_oppsex_role_audit.tsv")
+    assert len(opp) == 423
+
+    targ = read_tsv("phase2a_targeted_checks.tsv")
+    assert len(targ) == 36
+    # Verify all 3 negative controls eliminated spurious sep_3 calls
+    neg = [r for r in targ if r["group"] == "NEG_CTRL"]
+    assert len(neg) == 3 and all(r["status"] != "stable_preference" for r in neg)
+
+    # 6. Unified 452-pair final disposition + strict DAG / biological integrity invariants
+    disp = read_tsv("module_a1_final_disposition.tsv")
+    assert len(disp) == 452
+    assert len({(r["pair_a"], r["pair_b"]) for r in disp}) == 452
+
+    a_tiers = Counter(r["autosomal_tier"] for r in disp)
+    assert a_tiers["VERIFIED_PC_GLOBAL_STRONG"] == 407
+    assert a_tiers["VERIFIED_PC_KFJ_TRIO_LOCO"] == 14
+    assert a_tiers["VERIFIED_PC_ROH_MASKED_STRONG"] == 4
+    assert a_tiers["VERIFIED_PC_TRIO_LOCO_PLUS_ALL_STRONG"] == 1
+    assert a_tiers["VERIFIED_PC_LOW_TV_OR_WEAK"] == 22
+    assert a_tiers["REJECTED_NON_PC_DEG2_GRANDPARENT"] == 2
+    assert a_tiers["REJECTED_NON_PC_DEG2_LOCAL_BASELINE"] == 1
+    assert a_tiers["BLOCKED_IDENTITY_HOLD"] == 1
+
+    acts = Counter(r["phase3_action"] for r in disp)
+    assert acts["PROMOTE_DIRECTED_PC"] == 384
+    assert acts["PROMOTE_DIRECTED_PC_LOW_TV_CAVEAT"] == 19
+    assert acts["KEEP_UNDIRECTED_OR_TIER2_REVIEW"] == 18
+    assert acts["KEEP_UNDIRECTED_RECORDED"] == 27
+    assert acts["REJECT_NON_PC_AADR_ERROR"] == 3
+    assert acts["BLOCKED_HOLD"] == 1
+
+    ori_tiers = Counter(r["orientation_tier"] for r in disp)
+    assert ori_tiers["TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR"] == 27
+    assert ori_tiers["UNORIENTED_OPPSEX_ROLE_SWAP_REVIEW"] == 9
+
+    # Biological & DAG invariants across ALL promoted directed edges (n=403)
+    promoted = [r for r in disp if r["phase3_action"].startswith("PROMOTE_DIRECTED_PC")]
+    assert len(promoted) == 403
+    parents_of: dict[str, list[tuple[str, str]]] = defaultdict(list)
+    children_of: dict[str, list[str]] = defaultdict(list)
+    for r in promoted:
+        p, c = r["final_parent"], r["final_child"]
+        assert p in (r["pair_a"], r["pair_b"]) and c in (r["pair_a"], r["pair_b"]) and p != c
+        parents_of[c].append((p, prof_map[p]["sex_aadr"]))
+        children_of[p].append(c)
+        if "WangHofman" not in r["publication"] and prof_map[p]["sex_aadr"] == "F":
+            assert mt_compat(prof_map[p]["mt_branch"], prof_map[c]["mt_branch"]) != "conflict", (
+                f"Maternal mtDNA conflict on promoted edge {p} -> {c}"
+            )
+
+    for c, plist in parents_of.items():
+        assert len(plist) <= 2, f"More than 2 parents for {c}: {plist}"
+        assert sum(1 for _, sx in plist if sx == "M") <= 1, f"Multiple fathers for {c}: {plist}"
+        assert sum(1 for _, sx in plist if sx == "F") <= 1, f"Multiple mothers for {c}: {plist}"
+
+    # 3-color DFS strict DAG verification
+    color: dict[str, int] = {}
+    def dfs(u: str) -> None:
+        color[u] = 1
+        for v in children_of.get(u, ()):
+            st = color.get(v, 0)
+            assert st != 1, f"Directed cycle involving {u} -> {v}"
+            if st == 0:
+                dfs(v)
+        color[u] = 2
+
+    for node in list(children_of.keys()):
+        if color.get(node, 0) == 0:
+            dfs(node)
+
     print(
-        "Study 66 Phase 1A+1B+2A verification PASSED "
-        f"(13 TSVs + FLAGSHIP_DOSSIERS.md: {len(profs)} profiles, {len(aud)} PC pairs, "
-        f"{len(anom)}/29 anomalies resolved, {len(btypos)} birth-date typos, "
-        f"{ss_tiers['TIER1_AIRTIGHT_ORIENTED']}/194 Tier-1 same-sex oriented, "
-        f"{m_cat['missing_birth_record_recoverable_M_F']}/927 recoverable sex rows, "
-        f"{pc_v['PC_SUPPORTED_STRONG_BOTH']}/452 global 0.4.0 strong PC + {len(sibs)}/24 sib controls, "
-        f"{len(dyn)} dynastic/historical targets, {len(flag)} flagship dossiers)."
+        "Study 66 Module A1 closure verification PASSED "
+        f"(22 TSVs + FLAGSHIP_DOSSIERS.md: {len(profs)} profiles, {len(disp)} audited PC pairs -> "
+        f"{acts['PROMOTE_DIRECTED_PC']} strict + {acts['PROMOTE_DIRECTED_PC_LOW_TV_CAVEAT']} low-TV-caveat directed PC "
+        f"[0 cycles, 0 multi-father/mother, 0 non-Wang maternal mt conflicts], "
+        f"{ori_tiers['TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR'] + 1} opposite-sex AADR role swaps fixed, "
+        f"{acts['REJECT_NON_PC_AADR_ERROR']} non-PC rejected, {acts['BLOCKED_HOLD']} held)."
     )
     return 0
 

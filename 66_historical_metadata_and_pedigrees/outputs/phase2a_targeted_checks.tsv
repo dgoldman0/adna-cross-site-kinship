@@ -1,0 +1,37 @@
+group	label	people	refs	status	preference	all_status	all_leaders	all_gap	all_loco_changes	tv_status	tv_leaders	tv_gap	tv_loco_changes
+LEVIRATE_4P	MGS323_413_289_478	MGS323.AG,MGS413.AG,MGS289.AG,MGS478.AG	30	chromosome_sensitive		single_preference	levirate_323dad289_uncle478_mom413	3.46	0	single_preference	levirate_323dad289_uncle478_mom413	3.36	1
+LEVIRATE_CHECK	MGS413_MGS478_MGS410.AG	MGS413.AG,MGS478.AG,MGS410.AG	30	ambiguous		close_alternatives	sep_3_MGS478.AG_child	1.84	7	close_alternatives	sep_2_MGS478.AG_child	1.35	1
+LEVIRATE_CHECK	MGS413_MGS478_MGS325.AG	MGS413.AG,MGS478.AG,MGS325.AG	30	ambiguous		single_preference	sep_3_MGS478.AG_child	4.02	0	close_alternatives	sep_3_MGS478.AG_child	1.51	4
+LEVIRATE_CHECK	MGS413_MGS478_MGS414.AG	MGS413.AG,MGS478.AG,MGS414.AG	30	stable_preference	sep_2_MGS478.AG_child	single_preference	sep_2_MGS478.AG_child	8.71	0	single_preference	sep_2_MGS478.AG_child	5.82	0
+LEVIRATE_CHECK	MGS413_MGS478_MGS324.AG	MGS413.AG,MGS478.AG,MGS324.AG	30	ambiguous		single_preference	sep_2_MGS478.AG_child	3.52	0	tied	grand_1_2_MGS478.AG_mid,grand_2_1_MGS478.AG_mid	0.0	13
+NEG_CTRL	KUP022.AG_KUP024.AG_A1822.AG	KUP022.AG,KUP024.AG,A1822.AG	30	chromosome_sensitive		single_preference	parent_3rd_KUP022.AG_parent	10.81	0	single_preference	parent_3rd_KUP022.AG_parent	7.47	1
+NEG_CTRL	LEO071.AG_LEO113.AG_LEO022.AG	LEO071.AG,LEO113.AG,LEO022.AG	30	ambiguous		close_alternatives	c_unrelated	0.24	10	close_alternatives	sep_3_LEO113.AG_child	0.92	2
+NEG_CTRL	I17109.AG_I8239.AG_I8236.AG	I17109.AG,I8239.AG,I8236.AG	30	ambiguous		single_preference	sep_3_I8239.AG_child	2.92	5	close_alternatives	sep_3_I8239.AG_child	0.81	4
+SS_RECHECK	KUP017.AG_KUP019.AG_KUP018.AG	KUP017.AG,KUP019.AG,KUP018.AG	30	ambiguous		close_alternatives	sep_3_KUP017.AG_child	1.85	17	single_preference	sep_3_KUP017.AG_child	2.94	3
+SS_RECHECK	KUP017.AG_KUP019.AG_KUP009.AG	KUP017.AG,KUP019.AG,KUP009.AG	30	ambiguous		close_alternatives	sep_3_KUP017.AG_child	0.97	2	single_preference	parent_3rd_KUP017.AG_parent	2.01	15
+SS_RECHECK	RKC021.AG_RKF088.AG_RKC012.AG	RKC021.AG,RKF088.AG,RKC012.AG	30	chromosome_sensitive		single_preference	sep_3_RKC021.AG_child	4.84	1	single_preference	sep_3_RKC021.AG_child	6.42	0
+SS_RECHECK	RKC021.AG_RKF088.AG_RKC008.AG	RKC021.AG,RKF088.AG,RKC008.AG	30	ambiguous		close_alternatives	grand_mid_RKC021.AG	1.88	8	close_alternatives	grand_mid_RKC021.AG	1.24	1
+SS_RECHECK	RKC021.AG_RKF088.AG_RKC018.AG	RKC021.AG,RKF088.AG,RKC018.AG	30	stable_preference	grand_mid_RKC021.AG	single_preference	grand_mid_RKC021.AG	7.08	0	single_preference	grand_mid_RKC021.AG	3.39	0
+SS_RECHECK	RKC018.AG_RKC021.AG_RKC009.AG	RKC018.AG,RKC021.AG,RKC009.AG	30	stable_preference	grand_mid_RKC018.AG	single_preference	grand_mid_RKC018.AG	8.26	0	single_preference	grand_mid_RKC018.AG	5.23	0
+SS_RECHECK	I8455.AG_I8744.AG.TW_I8454.AG	I8455.AG,I8744.AG.TW,I8454.AG	30	chromosome_sensitive		single_preference	grand_mid_I8744.AG.TW	3.63	1	single_preference	grand_mid_I8744.AG.TW	5.76	0
+SS_RECHECK	TAQ005.AG_TAQ018.AG_TAQ015.AG	TAQ005.AG,TAQ018.AG,TAQ015.AG	30	chromosome_sensitive		single_preference	grand_mid_TAQ005.AG	4.66	0	single_preference	grand_mid_TAQ005.AG	2.38	3
+SS_RECHECK	I20224.AG_I20225.AG_I20258.AG	I20224.AG,I20225.AG,I20258.AG	30	stable_preference	branch_1_2_I20225.AG_parent	single_preference	branch_1_2_I20225.AG_parent	3.13	0	single_preference	branch_1_2_I20225.AG_parent	3.18	0
+OPP_RECHECK	LEO086.AG_LEO106.AG_LEO096.AG	LEO086.AG,LEO106.AG,LEO096.AG	30	chromosome_sensitive		single_preference	sep_3_LEO106.AG_child	2.12	6	single_preference	sep_3_LEO106.AG_child	3.48	2
+OPP_RECHECK	LEO086.AG_LEO106.AG_LEO139.AG	LEO086.AG,LEO106.AG,LEO139.AG	30	chromosome_sensitive		single_preference	sep_2_LEO106.AG_child	5.17	0	single_preference	sep_2_LEO106.AG_child	2.16	10
+OPP_RECHECK	LEO086.AG_LEO106.AG_LEO036.AG	LEO086.AG,LEO106.AG,LEO036.AG	30	stable_preference	sep_2_LEO106.AG_child	single_preference	sep_2_LEO106.AG_child	6.32	0	single_preference	sep_2_LEO106.AG_child	7.88	0
+OPP_RECHECK	MGS156.AG_MGS439.AG_MGS124.AG	MGS156.AG,MGS439.AG,MGS124.AG	30	stable_preference	half_sibs_of_MGS439.AG	single_preference	half_sibs_of_MGS439.AG	5.5	0	single_preference	half_sibs_of_MGS439.AG	2.9	0
+OPP_RECHECK	MGS156.AG_MGS439.AG_MGS123.AG	MGS156.AG,MGS439.AG,MGS123.AG	30	ambiguous		single_preference	grand_mid_MGS156.AG	2.74	3	close_alternatives	grand_mid_MGS156.AG	0.9	1
+OPP_RECHECK	MGS156.AG_MGS439.AG_MGS134.AG	MGS156.AG,MGS439.AG,MGS134.AG	30	ambiguous		close_alternatives	grand_mid_MGS156.AG	0.18	7	close_alternatives	grand_mid_MGS156.AG	0.82	1
+OPP_RECHECK	MGS110.AG_MGS115.AG_MGS167.AG	MGS110.AG,MGS115.AG,MGS167.AG	30	stable_preference	sep_2_MGS115.AG_child	single_preference	sep_2_MGS115.AG_child	15.17	0	single_preference	sep_2_MGS115.AG_child	12.97	0
+OPP_RECHECK	RKC034.AG_RKC045.AG_RKC038.AG	RKC034.AG,RKC045.AG,RKC038.AG	30	stable_preference	sep_2_RKC045.AG_child	single_preference	sep_2_RKC045.AG_child	7.22	0	single_preference	sep_2_RKC045.AG_child	5.73	0
+OPP_RECHECK	RKC034.AG_RKC045.AG_RKC040.AG	RKC034.AG,RKC045.AG,RKC040.AG	30	stable_preference	sep_2_RKC045.AG_child	single_preference	sep_2_RKC045.AG_child	10.1	0	single_preference	sep_2_RKC045.AG_child	8.69	0
+OPP_RECHECK	MGS067.AG_MGS253.AG_MGS036.AG	MGS067.AG,MGS253.AG,MGS036.AG	30	stable_preference	avuncular_MGS067.AG_parent	single_preference	avuncular_MGS067.AG_parent	62.48	0	single_preference	avuncular_MGS067.AG_parent	26.58	0
+OPP_RECHECK	MGS067.AG_MGS253.AG_MGS353.AG	MGS067.AG,MGS253.AG,MGS353.AG	30	ambiguous		single_preference	avuncular_MGS067.AG_parent	18.41	0	close_alternatives	avuncular_MGS067.AG_parent	1.98	20
+OPP_RECHECK	MGS067.AG_MGS253.AG_MGS245.AG	MGS067.AG,MGS253.AG,MGS245.AG	30	ambiguous		single_preference	grand_mid_MGS253.AG	3.3	0	close_alternatives	grand_mid_MGS253.AG	1.27	6
+OPP_RECHECK	MGS067.AG_MGS253.AG_MGS307.AG	MGS067.AG,MGS253.AG,MGS307.AG	30	ambiguous		close_alternatives	grand_mid_MGS253.AG	1.76	5	close_alternatives	half_sibs_of_MGS253.AG	0.14	9
+OPP_RECHECK	MGS017.AG_MGS365.AG_MGS385.AG	MGS017.AG,MGS365.AG,MGS385.AG	30	ambiguous		close_alternatives	half_sibs_of_MGS017.AG	0.68	0	close_alternatives	grand_mid_MGS017.AG	0.15	0
+OPP_RECHECK	MGS010.AG_MGS165.AG_MGS012.AG	MGS010.AG,MGS165.AG,MGS012.AG	30	ambiguous		single_preference	grand_mid_MGS010.AG	6.11	0	close_alternatives	grand_mid_MGS010.AG	1.58	1
+OPP_RECHECK	MGS010.AG_MGS165.AG_MGS030.AG	MGS010.AG,MGS165.AG,MGS030.AG	30	ambiguous		close_alternatives	grand_mid_MGS165.AG	1.14	1	close_alternatives	half_sibs_of_MGS165.AG	0.67	0
+OPP_RECHECK	MGS010.AG_MGS165.AG_MGS029.AG	MGS010.AG,MGS165.AG,MGS029.AG	30	stable_preference	c_unrelated	single_preference	c_unrelated	9.72	0	single_preference	c_unrelated	6.67	0
+OPP_RECHECK	MGS289.AG_MGS413.AG_MGS323.AG	MGS289.AG,MGS413.AG,MGS323.AG	30	stable_preference	coparents_of_MGS289.AG	single_preference	coparents_of_MGS289.AG	22.1	0	single_preference	coparents_of_MGS289.AG	19.79	0
+OPP_RECHECK	MGS289.AG_MGS413.AG_MGS478.AG	MGS289.AG,MGS413.AG,MGS478.AG	30	chromosome_sensitive		single_preference	parent_sibs_MGS413.AG	7.93	2	single_preference	parent_sibs_MGS413.AG	12.28	0
