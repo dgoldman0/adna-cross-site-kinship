@@ -1,0 +1,9 @@
+block	n_ancients	n_moderns	pairs_tested	pass_zero_oh_tracts	pass_zero_oh_pairs	pass_non_high_founder_tracts	flagged_modern_roh_tracts	elapsed_s
+CALIB_POS_TellElHesi_x_BedouinB	1	19	19	0	0	0	0	0.0
+CALIB_NEG_TellElHesi_x_CEU	1	20	20	0	0	0	0	0.0
+A_Africa_Post1500CE	39	812	31668	0	0	0	0	2.5
+B_SouthCentralAsia_Post1500CE	19	800	15200	0	0	0	0	1.8
+C_EastSEAsia_Post1450CE	19	735	13965	4	4	4	0	1.7
+D1_Americas_Post1500CE	132	946	124872	55	55	39	0	6.1
+D2_Oceania_Post1400CE	175	38	6650	0	0	0	0	0.7
+CALIB_NEG_AllRecentNonEur_x_CEU	384	20	7680	0	0	0	0	1.5

@@ -1,0 +1,5 @@
+corridor	modern_y_projected	ancient_y_projected_depth_gt4	ancient_with_any_exact_y	ancient_with_same_corr_exact_y	ancient_with_same_corr_descendant_y
+A_Africa_IndianOcean	99	75	7	7	26
+B_South_Central_Asia	110	241	40	31	68
+C_East_SE_Asia	126	144	35	29	82
+D_Americas_Oceania	180	666	42	35	456

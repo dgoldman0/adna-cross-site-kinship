@@ -1,0 +1,19 @@
+label	genetic_id	panel	site	mean_ce	n_roh_ge4	sum_roh_ge4_cm	n_roh_ge8	sum_roh_ge8_cm	n_roh_ge12	sum_roh_ge12_cm	n_roh_ge20	sum_roh_ge20_cm	max_roh_cm
+CALIB_Levant_Umayyad	syr013.SG	roman_anatolia	TellQarassa (Al-Hasakah Governorate, Al Qamisil, Hasawiyah Fawgani)	715.0	27	484.00	20	442.63	15	396.50	11	331.63	58.80
+CALIB_Levant_TellElHesi	I11095.AG	medieval_mediterranean	Tell el-Hesi (Southern District, Ashkelon)	1550.0	9	64.63	2	28.97	1	18.45	0	0.00	18.45
+A_Kenya_Manda_Swahili_1543CE	I7942.AG	swahili_coast	Manda (Lamu)	1543.0	14	115.15	4	59.86	1	33.25	1	33.25	33.25
+A_Kenya_Manda_Swahili_1522CE	I7934.AG	swahili_coast	Manda (Lamu)	1522.0	9	63.91	2	29.15	1	19.10	0	0.00	19.10
+B_Himalaya_RoopkundC_1751CE	I6940.AG	south_asia_himalayas	Roopkund (Indian Himalayan Region, Uttarakhand State)	1751	28	234.98	6	116.43	3	89.73	2	74.79	52.93
+B_Himalaya_RoopkundB_1822CE	I3403.AG	south_asia_himalayas	Roopkund (Indian Himalayan Region, Uttarakhand State)	1822	8	58.79	1	14.59	1	14.59	0	0.00	14.59
+B_Andaman_1860CE	Andaman.SG	south_asia_himalayas	Great Andaman Island (Andaman and Nicobar Islands)	1860	35	354.80	17	254.94	8	171.37	3	98.99	43.25
+C_Guangxi_Huaqiao_1505CE	HuaqiaoNL26.AG	east_asia_tibet_sw	Huaqiao Caves (Guangxi, Hechi City, Nandan County, Lihu Yaozu Town, Huaqiao Village)	1505	25	200.87	8	103.74	3	60.58	2	43.41	22.37
+C_Guangxi_Huatuyan_1550CE	HuatuyanNL18.AG.SG	east_asia_tibet_sw	Huatuyan Cave (Guangxi, Hechi City, Nandan County, Lihu Yaozu Town, Huatu Village)	1550	17	201.08	6	135.85	5	127.77	3	97.39	46.07
+C_Guizhou_Dasongshan_1500CE	M49.SG	east_asia_tibet_sw	Dasongshan (Guizhou, Guiyang City)	1500	21	200.89	8	127.16	6	106.85	1	28.18	28.18
+C_Okinawa_Nagabaka_1807CE	NAG039.AG.SG	east_asia_plains_ne_jp_kr	Nagabaka (Ryukyu Islands, Okinawa Prefecture, Miyako Island)	1807	22	260.36	13	215.92	8	167.39	1	48.34	48.34
+C_Okinawa_Nagabaka_1808CE	NAG036.AG.SG	east_asia_plains_ne_jp_kr	Nagabaka (Ryukyu Islands, Okinawa Prefecture, Miyako Island)	1808	16	122.88	5	64.03	3	43.88	0	0.00	17.07
+D_Indonesia_Sulawesi_1751CE	TOP002.AG	oceania_isea	Topogaro (Central Sulawesi, Morowali Regency)	1751.0	17	164.09	9	121.01	5	81.15	1	24.35	24.35
+D_Malaysia_Borneo_1572CE	Ma555.SG	oceania_isea	Kinabatagan (Northeast Borneo, Sabah)	1572.0	5	67.44	3	57.43	1	36.16	1	36.16	36.16
+D_PNG_Eriama_1810CE	ERI005.AG	oceania_isea	Eriama (Central Province, Kanobaba'a 1)	1810.0	17	131.65	6	74.58	2	40.01	1	26.15	26.15
+D_PNG_Nebira_1505CE	NBR013.AG	oceania_isea	Nebira (South Coast, Lea Lea)	1505.0	14	115.71	4	58.96	2	38.98	1	25.30	25.30
+D_Guam_Latte_1430CE	I24518.AG	pacific		1430.0	31	224.51	5	88.81	4	80.06	2	49.66	27.19
+D_Brazil_Tupiguarani_1491CE	EPS001.AG	americas	Sambaqui do Limão (East Espírito Santo, Serra Municipality)	1491.0	30	565.89	17	500.91	14	467.35	9	383.69	93.71

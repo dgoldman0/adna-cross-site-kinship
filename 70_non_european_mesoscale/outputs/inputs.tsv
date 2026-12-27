@@ -1,0 +1,5 @@
+input_id	source	sha256	notes
+v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 doi:10.7910/DVN/FFIDCW	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a	Modern .DG + ancient metadata
+v66.p1_2M_compatibility.aadr.patch.PUB.ind	AADR v66.p1 doi:10.7910/DVN/FFIDCW	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b	2M sample index
+v66.p1_2M_compatibility.aadr.patch.PUB.snp	AADR v66.p1 doi:10.7910/DVN/FFIDCW	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0	1,243,531 autosomal 2M SNP grid
+genetic-networks/releases/fefae2d7/checksums.tsv	genetic-networks canonical-registry-v1 release fefae2d7	fefae2d7bd6f2e565c8e517b74bc5ad549d04cba6f22e1f48071a6184967c15d	43-panel + 11-evidence-layer release (+281 Study 67 directed arms)
