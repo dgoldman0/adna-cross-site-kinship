@@ -1,0 +1,7 @@
+country	site	n_focal	n_scored_pairs_main	main_median_ratio_all	main_median_ratio_tv	tv_only_scored_pairs	tv_only_median_ratio	main_compressed_lt_099	tv_compressed_lt_099
+Croatia	Bezdanjača Cave	19	168	0.99651	0.99541	136	0.99647	0	0
+Bulgaria	Kapitan-Andreevo	10	39	0.99586	0.99424	33	0.99532	0	0
+Slovenia	Dolge njive	9	36	0.92895	0.93013	34	0.92463	1	1
+Moldova	Hlinaia	5	10	0.99016	0.99464	6	0.99584	0	0
+North Macedonia	Marvinci Lisičin Dol	5	10	0.99871	0.99792	10	0.99764	0	0
+North Macedonia	Plaosnik-Ohrid	5	10	0.99565	0.99549	10	0.99584	0	0

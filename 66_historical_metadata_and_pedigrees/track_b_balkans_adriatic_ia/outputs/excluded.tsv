@@ -1,0 +1,8 @@
+genetic_id	master_id	country	site	mean_ce	snps_1240k	assessment	publication	reason	detail
+I5769.AG	I5769	Bulgaria	Dzhulyunitsa	-642	716212	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I5769.SG(snps=1097439,udg=ds.half)
+I5729.AG	I5729	Croatia	Sveti-Petar-Ludbreški	-970	654552	Pass	LazaridisReichScience2022	same_master_id_replicate	kept=I5729.SG(snps=1124218,udg=ds.half)
+I7233.AG	I7233	North Macedonia	Vodovrati	-850	870920	Pass	LazaridisReichScience2022	same_master_id_replicate	kept=I7233.SG(snps=1116811,udg=ds.half)
+I5687.AG	I5687	Slovenia	Dolge njive	-661	1048683	Pass	ArmitReichAntiquity2023	same_master_id_replicate	kept=I5687.SG(snps=1120510,udg=ds.half)
+I5692.AG	I5692	Slovenia	Kongresni trg	-743	892485	Pass	PattersonReichNature2021	same_master_id_replicate	kept=I5692.SG(snps=1126691,udg=ds.half)
+I5693.AG	I5693	Slovenia	Kongresni trg	-724	893466	Pass	PattersonReichNature2021	same_master_id_replicate	kept=I5693.SG(snps=1123753,udg=ds.half)
+I5698.AG	I5698	Slovenia	Zagorje ob Savi	-643	943500	Pass	PattersonReichNature2021	same_master_id_replicate	kept=I5698.SG(snps=1113496,udg=ds.half)

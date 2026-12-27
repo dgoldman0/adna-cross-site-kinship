@@ -89,5 +89,5 @@ All external named/dynastic datasets are pre-registered with strict **epistemic 
 ## 3. Repository Hygiene & Verification
 
 - Zero private local paths appear in any script, design doc, or committed TSV; all external paths pass strictly via CLI flags.
-- Phase 1 ships `run_metadata_audit.py` (pure metadata/JSONL/TSV inspection, `< 10 s`, zero heavy compute), tracked `outputs/*.tsv`, `PROGRESS.md`, and standalone `verify.py`.
-- Heavy compute (Phase 2) remains explicitly paused until the user signals that toolkit speedups are complete and approves download/compute budgets per global rules.
+- Standalone verification runs via `python3 66_historical_metadata_and_pedigrees/verify.py` (validating all Track A + Track B TSVs, both `evidence_layer.jsonl` exports, `13,955` unified profiles across `43` panels, Track B2 BAM QC & YFull paths, and zero forbidden paths) alongside `64_global_coverage_expansion/common/verify_surface_panel.py` on both Track B surface panels.
+- Heavy multi-GB Track B2 dynastic cohorts (`PRJEB96153`, `PRJEB47418`, `PRJEB78346`) remain gated on explicit future download/compute approval.

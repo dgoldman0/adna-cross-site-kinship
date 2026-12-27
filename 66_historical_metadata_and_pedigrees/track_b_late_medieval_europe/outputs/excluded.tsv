@@ -1,0 +1,12 @@
+genetic_id	master_id	country	site	mean_ce	snps_1240k	assessment	publication	reason	detail
+SB606.SG	SB606	United Kingdom	Norwich	1200	130524	Pass	BraceBarnesCurrBiol2022	documented_archived_duplicate	duplicate_of_SB605_norwich_study05;TV_p0=0.51;uHMM_3538cM_IBD2
+SB671.SG	SB671	United Kingdom	Norwich	1166	153858	Pass	BraceBarnesCurrBiol2022	documented_archived_duplicate	duplicate_of_SB605_norwich_study05;TV_p0=0.50;uHMM_3524cM_IBD2
+HU109.YCAP	HU109	Hungary	Szekesfehervar-Basilica	1150	0	Pass	NagyBalaEJHG2020	excluded_y_mt_capture_0_aut_snps	project=PRJNA490697;run=SRR11727880;y=A00;mt=H46
+HU3B.YCAP	HU3B	Hungary	Szekesfehervar-Basilica	1172	0	Pass	NagyBalaEJHG2020	excluded_y_mt_capture_0_aut_snps	project=PRJNA490697;run=SRR11727888;y=A-FGC60376;mt=H1b
+HU3G.YCAP	HU3G	Hungary	Szekesfehervar-Basilica	1200	0	Pass	NagyBalaEJHG2020	excluded_y_mt_capture_0_aut_snps	project=PRJNA490697;run=SRR11727885;y=A-FGC60376;mt=U5b2c
+HU4H.YCAP	HU4H	Hungary	Szekesfehervar-Basilica	1150	0	Pass	NagyBalaEJHG2020	excluded_y_mt_capture_0_aut_snps	project=PRJNA490697;run=SRR11727884;y=A-M32;mt=U4a2
+HU52.YCAP	HU52	Hungary	Szekesfehervar-Basilica	1150	0	Pass	NagyBalaEJHG2020	excluded_y_mt_capture_0_aut_snps	project=PRJNA490697;run=SRR11727886;y=A-FGC60376;mt=T2b2b1
+HU53.YCAP	HU53	Hungary	Szekesfehervar-Basilica	1150	0	Pass	NagyBalaEJHG2020	excluded_y_mt_capture_0_aut_snps	project=PRJNA490697;run=SRR11727883;y=A-Y20629;mt=H1c1
+HU54.YCAP	HU54	Hungary	Szekesfehervar-Basilica	1150	0	Pass	NagyBalaEJHG2020	excluded_y_mt_capture_0_aut_snps	project=PRJNA490697;run=SRR11727882;y=A-FGC60342;mt=U4a2b
+HU55.YCAP	HU55	Hungary	Szekesfehervar-Basilica	1150	0	Pass	NagyBalaEJHG2020	excluded_y_mt_capture_0_aut_snps	project=PRJNA490697;run=SRR11727881;y=A-YP4735;mt=J1c3a
+HUAA.YCAP	HUAA	Hungary	Szekesfehervar-Basilica	1150	0	Pass	NagyBalaEJHG2020	excluded_y_mt_capture_0_aut_snps	project=PRJNA490697;run=SRR11727887;y=J-ZS11081;mt=H7b1

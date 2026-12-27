@@ -1,0 +1,19 @@
+{
+  "panel_name": "balkans_adriatic_ia",
+  "bundle_name": "s66_balkans_ia",
+  "panel_title": "Balkans and Adriatic Late Bronze Age to Iron Age Horizon (1150-275 BCE; AADR v66.p1)",
+  "cluster_prefix": "BKIA",
+  "min_snps": 20000,
+  "cohort_groups": [
+    "B1C_BALKANS_ADRIATIC_IRON_AGE_LBA"
+  ],
+  "explicit_exclude_gids": {},
+  "anchor_quotas": [
+    {"name": "roman_balkans", "panels": ["roman_balkans"], "limit": 50, "min_called": 150000},
+    {"name": "aegean_anatolia_ba", "panels": ["aegean_anatolia_ba"], "limit": 40, "min_called": 150000},
+    {"name": "iron_age_nw_europe", "panels": ["iron_age_nw_europe"], "limit": 50, "min_called": 150000},
+    {"name": "punic_greek_med", "panels": ["punic_greek_med"], "limit": 40, "min_called": 150000},
+    {"name": "central_europe_steppe_ba", "panels": ["central_europe_steppe_ba"], "limit": 40, "min_called": 150000},
+    {"name": "roman_italy", "panels": ["roman_italy"], "limit": 30, "min_called": 150000}
+  ]
+}

@@ -1,0 +1,10 @@
+input_id	public_source_accession	size_bytes	sha256
+v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 doi:10.7910/DVN/FFIDCW	13443726	4a8e15d0b8d5a8bd6c929ccab7ff83a17091dc91b5e0d8015d9896dd9a5f7f7a
+v66.p1_2M_compatibility.aadr.patch.PUB.snp	AADR v66.p1 2M compatibility SNP map (doi:10.7910/DVN/FFIDCW)	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+2M.geno.zst	AADR v66.p1 2M compatibility GENO (doi:10.7910/DVN/FFIDCW)	3798700047	298918b354106031b568d552e5655219a7e919c05c7f15060c5c7eb447c1bd92
+v66.p1_2M_compatibility.aadr.patch.PUB.ind	AADR v66.p1 2M compatibility IND (doi:10.7910/DVN/FFIDCW)	1017856	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b
+genetic-networks_base_merged.jsonl	genetic-networks release d9043693e885b8b5ba7e1e83dd7553fea5aebc01b7968af734913884f55abb09	6607186	8b5af02f717fc0fbc01d69288759539a68945aa4dfe59f527a02259d97cf566b
+base_trees.tsv	Monotonic base trees (trees.tsv)	142243	cc9215076cbfe1a2563ad21fe1e73b86517f295ca9387be24bb125eaab92073b
+ERR15338521.bam	ENA PRJEB92396 ERR15338521 (Bela, Duke of Macso; doi:10.1016/j.fsigen.2025.103381)	319494019	4a3e4a246ab530da2c1c31999aed609ac78e66dbc95af4d2e46273410590f947
+ERR5296632.sra	ENA PRJEB43107 ERR5296632 SRA Normalized (Bishop Peder Winstrup; doi:10.1016/j.jasrep.2021.102939)	437462392	1267b8787ec58f95eac62fc1875b2c325c5a23c72aaa2b1aff72b42aea157881
+ERR5296633.sra	ENA PRJEB43107 ERR5296633 SRA Normalized (Winstrup maternal grandson; doi:10.1016/j.jasrep.2021.102939)	369887323	52d60f48106af17c4a9ef6e2edf649c2fb6418f7d475e4b759cf2d15d8156d90

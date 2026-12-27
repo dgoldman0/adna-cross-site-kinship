@@ -1,0 +1,10 @@
+country	site	n_focal	n_scored_pairs_main	main_median_ratio_all	main_median_ratio_tv	tv_only_scored_pairs	tv_only_median_ratio	main_compressed_lt_099	tv_compressed_lt_099
+Denmark	Vor Frue Kirkegård	28	357	0.99918	0.99974	282	0.99954	0	0
+Denmark	Ahlgade 15-17	23	251	0.99893	0.99955	227	0.99824	0	0
+Faroe Islands	Church 2	16	118	0.99231	0.99129	108	0.99099	0	0
+Denmark	Tjærby	15	92	0.99879	1.00086	60	1.00015	0	0
+Sweden	Kronan	12	66	0.99697	1.00097	58	0.99754	0	0
+Russia	Zuevy-Klyuchi-2	10	45	0.99974	1.00054	45	0.99606	0	0
+Ukraine	Mamay-Gora	8	28	1.0028	1.00324	28	1.00633	0	0
+Russia	Nizhne-Khozyatovo	7	21	0.99947	0.99998	21	0.99936	0	0
+Germany	Erfurt	6	14	0.98555	0.97994	6	0.98217	1	1

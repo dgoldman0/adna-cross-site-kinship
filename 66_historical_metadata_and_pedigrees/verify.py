@@ -44,9 +44,12 @@ def main() -> int:
     for p in (
         list(HERE.glob("*.py"))
         + list(HERE.glob("*.md"))
-        + list(OUT.glob("*.tsv"))
-        + list(OUT.glob("*.jsonl"))
-        + list(OUT.glob("*.json"))
+        + list(OUT.rglob("*.tsv"))
+        + list(OUT.rglob("*.jsonl"))
+        + list(OUT.rglob("*.json"))
+        + list(HERE.glob("track_b_*/*.json"))
+        + list(HERE.glob("track_b_*/outputs/*.tsv"))
+        + list(HERE.glob("track_b_*/outputs/*.jsonl"))
     ):
         if p.name == "verify.py":
             continue
@@ -54,15 +57,18 @@ def main() -> int:
         for bad in FORBIDDEN_PATHS:
             assert bad not in txt, f"Forbidden private path {bad!r} in {p}"
 
-    # 2. Phase 1A outputs: unified profiles, coverage, parent-child audit, queue, components, out-of-network AADR
+    # 2. Phase 1A + Track B outputs: unified profiles, coverage, parent-child audit, queue, components, out-of-network AADR
     profs = read_tsv("unified_historical_profiles.tsv")
-    assert len(profs) == 13713, f"Expected 13713 canonical profiles, got {len(profs)}"
-    assert len({r["genetic_id"] for r in profs}) == 13713
+    assert len(profs) == 13955, f"Expected 13955 canonical profiles (43 panels), got {len(profs)}"
+    assert len({r["genetic_id"] for r in profs}) == 13955
     prof_map = {r["genetic_id"]: r for r in profs}
+    assert prof_map["BPDOM01.AG"]["attribution_tier"] == "tier1_named_historical_figure"
+    assert prof_map["win001.SG"]["attribution_tier"] == "tier1_named_historical_figure"
+    assert prof_map["win002.SG"]["attribution_tier"] == "tier2_documented_relative_of_named_figure"
 
     cov = read_tsv("profile_field_coverage.tsv")
-    assert len(cov) == 41
-    assert sum(int(r["n_people"]) for r in cov) == 13713
+    assert len(cov) == 43
+    assert sum(int(r["n_people"]) for r in cov) == 13955
 
     aud = read_tsv("parent_child_metadata_audit.tsv")
     assert len(aud) == 452
@@ -331,16 +337,63 @@ def main() -> int:
     inp_rows = read_tsv("inputs.tsv")
     assert len(inp_rows) == 3 and any(r["input_id"] == "ERR10036376.bam" for r in inp_rows)
 
+    # 8. Track B1/B2 BAM QC, YFull paths, exported panels, and Stage-2 evidence layer
+    b2_qc = read_tsv("track_b2_bam_qc.tsv")
+    assert len(b2_qc) == 12
+    b2_by_id = {r["genetic_id"]: r for r in b2_qc}
+    assert b2_by_id["BPDOM01.AG"]["disposition"] == "ADMITTED_AUTOSOMAL" and b2_by_id["BPDOM01.AG"]["yfull_branch"] == "N-Y4341"
+    assert b2_by_id["win001.SG"]["disposition"] == "ADMITTED_AUTOSOMAL" and b2_by_id["win001.SG"]["yfull_branch"] == "R-P312"
+    assert b2_by_id["win002.SG"]["disposition"] == "ADMITTED_AUTOSOMAL" and b2_by_id["win002.SG"]["yfull_branch"] == "R-CTS13028"
+    assert b2_by_id["HU3B.YCAP"]["yfull_branch"] == "R-ARP5" and b2_by_id["HU52.YCAP"]["yfull_branch"] == "R-ARP5"
+    assert sum(1 for r in b2_qc if r["disposition"] == "EXCLUDED_Y_MT_CAPTURE_0_AUT_SNPS") == 9
+    for ystem in ("bpdom01", "win001", "win002", "hu3b", "hu52"):
+        assert read_tsv(f"{ystem}_yfull_path.tsv")
+
+    lmeu_ppl = list(csv.DictReader((HERE / "track_b_late_medieval_europe/outputs/people.tsv").open(encoding="utf-8"), delimiter="\t"))
+    bkia_ppl = list(csv.DictReader((HERE / "track_b_balkans_adriatic_ia/outputs/people.tsv").open(encoding="utf-8"), delimiter="\t"))
+    assert len([r for r in lmeu_ppl if r["group"] == "focal"]) == 158
+    assert len([r for r in bkia_ppl if r["group"] == "focal"]) == 84
+
+    s2_glob = read_tsv("track_b_stage2/stage2_global_summary.tsv")
+    assert len(s2_glob) == 59
+    s2_loc = read_tsv("track_b_stage2/local_sensitivity_summary.tsv")
+    assert len(s2_loc) == 31
+    s2_tracts = read_tsv("track_b_stage2/local_sensitivity_tracts.tsv")
+    assert len(s2_tracts) == 90
+    s2_trios = read_tsv("track_b_stage2/local_sensitivity_trios.tsv")
+    assert len(s2_trios) == 30
+    s2_disp = read_tsv("track_b_stage2/final_disposition.tsv")
+    assert len(s2_disp) == 59
+    s2_dc = Counter(r["disposition"] for r in s2_disp)
+    assert s2_dc["promoted_measured_link"] == 13
+    assert s2_dc["control_already_surface_linked"] == 1
+    assert s2_dc["null_global_0cm"] == 45
+
+    tb_ev_lines = [
+        json.loads(ln)
+        for ln in (OUT / "track_b_stage2/evidence_layer.jsonl").read_text(encoding="utf-8").splitlines()
+        if ln.strip()
+    ]
+    tb_hdr, tb_body = tb_ev_lines[0], tb_ev_lines[1:]
+    assert tb_hdr["kind"] == "evidence_layer" and tb_hdr["schema"] == 1 and tb_hdr["build"] == "GRCh37"
+    assert tb_hdr["min_cm"] == "4" and tb_hdr["map_id"] == "grch37_1240k_std"
+    tb_checks = [r for r in tb_body if r["kind"] == "person_check"]
+    tb_links = [r for r in tb_body if r["kind"] == "link"]
+    tb_arms = [r for r in tb_body if r["kind"] == "arm"]
+    assert len(tb_checks) == 13 and len(tb_links) == 64 and len(tb_arms) == 13
+    assert len({(r["a"], r["b"]) for r in tb_links}) == 13
+
     print(
-        "Study 66 Module A1 closure + Phase 3 exports + Track B1 audit verification PASSED "
-        f"(28 TSVs + evidence_layer.jsonl [384 directed PC, 509 person_check] + "
+        "Study 66 Track A + Track B verification PASSED "
+        f"(34+ TSVs + Track A evidence_layer.jsonl [384 directed PC, 509 person_check] + "
+        f"Track B panels [late_medieval_early_modern_europe 158, balkans_adriatic_ia 84] + "
+        f"Track B Stage-2 evidence_layer.jsonl [64 zero-null tracts across 13 pairs, 13 person_check] + "
         f"birth_date_overrides.tsv [15] + supplemental_lineages.tsv [LAK009.AG I-Z58] + "
-        f"FLAGSHIP_DOSSIERS.md: {len(profs)} profiles, {len(disp)} audited PC pairs -> "
+        f"FLAGSHIP_DOSSIERS.md: {len(profs)} profiles across {len(cov)} panels, {len(disp)} audited PC pairs -> "
         f"{acts['PROMOTE_DIRECTED_PC']} strict + {acts['PROMOTE_DIRECTED_PC_LOW_TV_CAVEAT']} low-TV-caveat directed PC "
         f"[0 cycles, 0 multi-father/mother, 0 non-Wang maternal mt conflicts], "
         f"{ori_tiers['TIER1_OPPOSITE_SEX_LOCO_INVERTS_AADR'] + 1} opposite-sex AADR role swaps fixed, "
-        f"{acts['REJECT_NON_PC_AADR_ERROR']} non-PC rejected, {acts['BLOCKED_HOLD']} held; "
-        f"Track B1: {len(b1_aud)} audited -> 322 prior-excl/dup/_d + 363 unowned non-_d [149 post-1200 CE N/E Eur])."
+        f"{acts['REJECT_NON_PC_AADR_ERROR']} non-PC rejected, {acts['BLOCKED_HOLD']} held)."
     )
     return 0
 

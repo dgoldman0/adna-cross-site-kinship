@@ -1,0 +1,24 @@
+a	b	master_a	master_b	site_a	site_b	country_a	country_b	aadr_relation	raw_token
+CGG101843.SG	CGG101857.SG	CGG101843	CGG101857	Ahlgade 15-17	Ahlgade 15-17	Denmark	Denmark	1.0d father-daughter	1.0d father-daughter:CGG101843:CGG101857
+I25542.AG	I25545.AG	I25542	I25545	Nizhne-Khozyatovo	Nizhne-Khozyatovo	Russia	Russia	2.0d	2.0d:I25542:I25545
+VK234.SG	VK236.SG	VK234	VK236	Church 2	Church 2	Faroe Islands	Faroe Islands	1.0d	1.0d:VK234:VK236
+VK234.SG	VK238.SG	VK234	VK238	Church 2	Church 2	Faroe Islands	Faroe Islands	2.0d	2.0d:VK234:VK238
+VK234.SG	VK242.SG	VK234	VK242	Church 2	Church 2	Faroe Islands	Faroe Islands	2.0d	2.0d:VK234:VK242
+VK234.SG	VK25.SG	VK234	VK25	Church 2	Church 2	Faroe Islands	Faroe Islands	1.0d	1.0d:VK234:VK25
+VK234.SG	VK44.SG	VK234	VK44	Church 2	Church 2	Faroe Islands	Faroe Islands	2.0d	2.0d:VK234:VK44
+VK236.SG	VK238.SG	VK236	VK238	Church 2	Church 2	Faroe Islands	Faroe Islands	2.0d	2.0d:VK236:VK238
+VK236.SG	VK242.SG	VK236	VK242	Church 2	Church 2	Faroe Islands	Faroe Islands	2.0d	2.0d:VK236:VK242
+VK236.SG	VK25.SG	VK236	VK25	Church 2	Church 2	Faroe Islands	Faroe Islands	1.0d	1.0d:VK236:VK25
+VK236.SG	VK44.SG	VK236	VK44	Church 2	Church 2	Faroe Islands	Faroe Islands	2.0d	2.0d:VK236:VK44
+VK237.SG	VK239.SG	VK237	VK239	Church 2	Church 2	Faroe Islands	Faroe Islands	2.0d	2.0d:VK237:VK239
+VK238.SG	VK242.SG	VK238	VK242	Church 2	Church 2	Faroe Islands	Faroe Islands	2.0d	2.0d:VK238:VK242
+VK238.SG	VK25.SG	VK238	VK25	Church 2	Church 2	Faroe Islands	Faroe Islands	2.0d	2.0d:VK238:VK25
+VK238.SG	VK44.SG	VK238	VK44	Church 2	Church 2	Faroe Islands	Faroe Islands	2.0d	2.0d:VK238:VK44
+VK240.SG	VK245.SG	VK240	VK245	Church 2	Church 2	Faroe Islands	Faroe Islands	2.0d	2.0d:VK240:VK245
+VK240.SG	VK45.SG	VK240	VK45	Church 2	Church 2	Faroe Islands	Faroe Islands	2.0d	2.0d:VK240:VK45
+VK241.SG	VK244.SG	VK241	VK244	Church 2	Church 2	Faroe Islands	Faroe Islands	3.0d	3.0d:VK241:VK244
+VK242.SG	VK25.SG	VK242	VK25	Church 2	Church 2	Faroe Islands	Faroe Islands	2.0d	2.0d:VK242:VK25
+VK242.SG	VK44.SG	VK242	VK44	Church 2	Church 2	Faroe Islands	Faroe Islands	2.0d	2.0d:VK242:VK44
+VK245.SG	VK45.SG	VK245	VK45	Church 2	Church 2	Faroe Islands	Faroe Islands	1.0d brother	1.0d brother:VK245:VK45
+VK245.SG	VK46.SG	VK245	VK46	Church 2	Church 2	Faroe Islands	Faroe Islands	2.0d	2.0d:VK245:VK46
+win001.SG	win002.SG	win001	win002	Lund-Cathedral	Lund-Cathedral	Sweden	Sweden	2.0d_grandfather_grandson	Krzewinska2021_2024:win001:win002

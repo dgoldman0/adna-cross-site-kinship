@@ -1,0 +1,25 @@
+a	b	master_a	master_b	site_a	site_b	country_a	country_b	aadr_relation	raw_token
+I13167.AG	I14497.AG	I13167	I14497	Velika Gruda	Velika Gruda	Montenegro	Montenegro	2.5d	2.5d:I13167:I14497
+I13167.AG	I14498.AG	I13167	I14498	Velika Gruda	Velika Gruda	Montenegro	Montenegro	2.5d	2.5d:I13167:I14498
+I14497.AG	I14500.AG	I14497	I14500	Velika Gruda	Velika Gruda	Montenegro	Montenegro	1.0d	1.0d:I14497:I14500
+I18728.AG	I18739.AG	I18728	I18739	Bezdanjača Cave	Bezdanjača Cave	Croatia	Croatia	1.0d	1.0d:I18728:I18739
+I22934.AG	I22935.AG	I22934	I22935	Dolge njive	Dolge njive	Slovenia	Slovenia	1.0d father-son	1.0d father-son:I22934:I22935
+I22934.AG	I23971.AG	I22934	I23971	Dolge njive	Dolge njive	Slovenia	Slovenia	2.0d	2.0d:I22934:I23971
+I22934.AG	I5684.AG	I22934	I5684	Dolge njive	Dolge njive	Slovenia	Slovenia	1.0d father-daughter	1.0d father-daughter:I22934:I5684
+I22934.AG	I5685.AG	I22934	I5685	Dolge njive	Dolge njive	Slovenia	Slovenia	1.0d father-son	1.0d father-son:I22934:I5685
+I22934.AG	I5686.AG	I22934	I5686	Dolge njive	Dolge njive	Slovenia	Slovenia	1.0d father-son	1.0d father-son:I22934:I5686
+I22935.AG	I23971.AG	I22935	I23971	Dolge njive	Dolge njive	Slovenia	Slovenia	2.0d	2.0d:I22935:I23971
+I22935.AG	I5684.AG	I22935	I5684	Dolge njive	Dolge njive	Slovenia	Slovenia	1.0d siblings	1.0d siblings:I22935:I5684
+I22935.AG	I5685.AG	I22935	I5685	Dolge njive	Dolge njive	Slovenia	Slovenia	1.0d siblings	1.0d siblings:I22935:I5685
+I22935.AG	I5686.AG	I22935	I5686	Dolge njive	Dolge njive	Slovenia	Slovenia	1.0d siblings	1.0d siblings:I22935:I5686
+I22935.AG	I5687.SG	I22935	I5687	Dolge njive	Dolge njive	Slovenia	Slovenia	3.0d	3.0d:I22935:I5687
+I23971.AG	I5684.AG	I23971	I5684	Dolge njive	Dolge njive	Slovenia	Slovenia	2.0d	2.0d:I23971:I5684
+I23971.AG	I5685.AG	I23971	I5685	Dolge njive	Dolge njive	Slovenia	Slovenia	2.0d	2.0d:I23971:I5685
+I23971.AG	I5686.AG	I23971	I5686	Dolge njive	Dolge njive	Slovenia	Slovenia	2.0d	2.0d:I23971:I5686
+I23971.AG	I5687.SG	I23971	I5687	Dolge njive	Dolge njive	Slovenia	Slovenia	2.5d	2.5d:I23971:I5687
+I5684.AG	I5685.AG	I5684	I5685	Dolge njive	Dolge njive	Slovenia	Slovenia	1.0d siblings	1.0d siblings:I5684:I5685
+I5684.AG	I5686.AG	I5684	I5686	Dolge njive	Dolge njive	Slovenia	Slovenia	1.0d siblings	1.0d siblings:I5684:I5686
+I5684.AG	I5687.SG	I5684	I5687	Dolge njive	Dolge njive	Slovenia	Slovenia	2.5d	2.5d:I5684:I5687
+I5685.AG	I5686.AG	I5685	I5686	Dolge njive	Dolge njive	Slovenia	Slovenia	1.0d siblings	1.0d siblings:I5685:I5686
+I5685.AG	I5687.SG	I5685	I5687	Dolge njive	Dolge njive	Slovenia	Slovenia	2.5d	2.5d:I5685:I5687
+I5686.AG	I5687.SG	I5686	I5687	Dolge njive	Dolge njive	Slovenia	Slovenia	2.5d	2.5d:I5686:I5687

@@ -1,0 +1,26 @@
+{
+  "panel_name": "late_medieval_early_modern_europe",
+  "bundle_name": "s66_late_med_eur",
+  "panel_title": "Late Medieval & Early Modern Northern, Central and Eastern Europe + Named Dynastic Pilots (1229-1800 CE; AADR v66.p1 + ENA PRJEB92396/PRJEB43107)",
+  "cluster_prefix": "LMEU",
+  "min_snps": 20000,
+  "cohort_groups": [
+    "B1A_NORDIC_POST1200_LATE_MED_EARLY_MOD",
+    "B1B_EAST_EUR_VOLGA_POST1200",
+    "B1G_JEWISH_PANEL_UNOWNED_GAP"
+  ],
+  "explicit_exclude_gids": {
+    "SB606.SG": "duplicate_of_SB605_norwich_study05;TV_p0=0.51;uHMM_3538cM_IBD2",
+    "SB671.SG": "duplicate_of_SB605_norwich_study05;TV_p0=0.50;uHMM_3524cM_IBD2"
+  },
+  "anchor_quotas": [
+    {"name": "viking_scandinavia", "panels": ["viking_scandinavia"], "limit": 50, "min_called": 150000},
+    {"name": "medieval_nw_europe", "panels": ["medieval_nw_europe"], "limit": 50, "min_called": 150000},
+    {"name": "carpathian_migration", "panels": ["carpathian_migration"], "limit": 50, "min_called": 150000},
+    {"name": "slavic_period", "panels": ["slavic_period"], "limit": 40, "min_called": 150000},
+    {"name": "jewish", "panels": ["jewish"], "limit": 25, "min_called": 150000},
+    {"name": "steppe_altai", "panels": ["steppe_altai"], "limit": 30, "min_called": 150000},
+    {"name": "central_asia_bmac_steppe", "panels": ["central_asia_bmac_steppe"], "limit": 25, "min_called": 150000},
+    {"name": "medieval_mediterranean", "panels": ["medieval_mediterranean"], "limit": 25, "min_called": 150000}
+  ]
+}

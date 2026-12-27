@@ -1,0 +1,3 @@
+a	b	focal_id	partner_id	partner_panel	focal_country	focal_site	partner_country	partner_site	km	date_a	date_b	date_gap_yr	ov_all	ov_tv	r_all	r_tv	z_all	z_tv	identity_hold	source
+I18737.AG	ST2146.SG	I18737.AG	ST2146.SG	medieval_nw_europe	Croatia	Bezdanjača Cave	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)	NA	1500-800 BCE	..	0	275928	65816	0.98099	0.97675	4.112	2.212	0	prescreen_global_oof_svd
+I18727.AG	I9005.AG	I18727.AG	I9005.AG	aegean_anatolia_ba	Croatia	Bezdanjača Cave	Greece	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)	NA	1500-800 BCE	..	0	90732	16828	0.97098	0.96384	4.026	2.112	0	prescreen_global_oof_svd

@@ -1,0 +1,4 @@
+cluster_id	size	n_links	cross_site	countries	sites	date_span_ce	members
+BKIA_C001	6	9	0	Slovenia	Dolge njive	-738..-647	I22934.AG,I22935.AG,I23971.AG,I5684.AG,I5685.AG,I5686.AG
+BKIA_C002	3	2	0	Montenegro	Velika Gruda	-1150..-1140	I13167.AG,I14497.AG,I14498.AG
+BKIA_C003	2	1	0	Croatia	Bezdanjača Cave	-1150..-1150	I18417.AG,I18717.AG

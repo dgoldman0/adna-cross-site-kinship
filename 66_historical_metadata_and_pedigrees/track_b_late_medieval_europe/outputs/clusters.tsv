@@ -1,0 +1,8 @@
+cluster_id	size	n_links	cross_site	countries	sites	date_span_ce	members
+LMEU_C001	6	15	0	Faroe Islands	Church 2	1600..1600	VK234.SG,VK236.SG,VK238.SG,VK242.SG,VK25.SG,VK44.SG
+LMEU_C002	4	5	0	Faroe Islands	Church 2	1600..1600	VK240.SG,VK245.SG,VK45.SG,VK46.SG
+LMEU_C003	2	1	0	Denmark	Ahlgade 15-17	1325..1375	CGG101843.SG,CGG101857.SG
+LMEU_C004	2	1	0	Russia	Chalmny-Varre	1800..1800	CHV001.AG,CHV002.AG
+LMEU_C005	2	1	0	Russia	Nizhne-Khozyatovo	1300..1339	I25542.AG,I25545.AG
+LMEU_C006	2	1	0	Faroe Islands	Church 2	1600..1600	VK241.SG,VK244.SG
+LMEU_C007	2	1	0	Sweden	Lund-Cathedral	1642..1679	win001.SG,win002.SG
