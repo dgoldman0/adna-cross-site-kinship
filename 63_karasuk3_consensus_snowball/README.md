@@ -14,6 +14,13 @@ Two burials missed the peer criterion there and the third lacked
 enough transversions. Both family controls fell below threshold,
 leaving the three original matches as leads.
 
+On chromosome 1 the [Asparn-Schletz comparison](asparn_schletz/README.md)
+passed the family checks. The father resolved 128 maternal alleles
+that the original search had left open. At the 111 positions observed
+in the Austrian woman, she matched the predictions more often than
+25 of 45 peers. The test required 36. The stronger second half also
+had parallels among the peers, leaving the full match unconfirmed.
+
 ### True-diploid Mendelian phasing and the Karasuk-3 positive control
 
 Unlike prior ancient consensus trials that relied on low-coverage imputed genomes across a few dozen loci, `AADR v66.p1` preserves native `0/1/2` diploid calls for a complete four-person nuclear family at Karasuk-3: father `I3950.DG` (`27.5×`), mother `I3388.DG` (`11.5×`), and two full sons `I3949.DG` (`27.1×`) and `I6714.DG` (`22.7×`). Autosomal call rates reach `92.4%–99.4%` with `14.1%–15.2%` native heterozygosity, `99.72%–99.77%` homozygote polarity concordance against their pseudo-haploid `.SG` replicates, and expected Mendelian opposite-homozygote rates (`0.11%–0.18%` father–son, `0.45%–0.47%` mother–son, `1.12%` full brothers, and `4.02%` between parents; [`outputs/karasuk3_diploid_qc.tsv`](outputs/karasuk3_diploid_qc.tsv)). Tiling `8 cM` windows (`4 cM` step) across all `22` autosomes partitions sibling transmission into `269` shared paternal (`PAT_BOTH`), `581` split paternal (`PAT_S1`/`S2`), `369` shared maternal (`MAT_BOTH`), and `481` split maternal (`MAT_S1`/`S2`) windows—`2,762` phased templates in total, of which `2,744` pass template QC ([`outputs/loci_and_run_summary.tsv`](outputs/loci_and_run_summary.tsv)).

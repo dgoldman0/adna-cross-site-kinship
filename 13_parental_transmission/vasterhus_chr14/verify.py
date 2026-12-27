@@ -21,6 +21,12 @@ def verify(out):
         assert nums(data[r["comparison"]],"calls matches tv_calls tv_matches")== (d+s,d,x+y,x)
         if r["comparison"]=="different":
             assert (d,s,x,y)==(94,57,18,11) and d>s and x>y
+        elif r["comparison"]=="different_gp999":
+            assert (d,s,x,y)==(86,52,16,10)
+        elif r["comparison"]=="different_right":
+            assert (d,s,x,y)==(40,28,4,6)
+    assert {(r["comparison"],r["peer"]) for r in read(out/"recovery.tsv")
+            if r["criterion"]=="met"}=={("shared","VK18.SG"),("different","VK223.SG")}
     assert nums(data["shared"],"calls matches tv_calls tv_matches")== (169,120,38,27)
     for name in ("shared","different"):
         add_halves(data,name,name+"_left",name+"_right")

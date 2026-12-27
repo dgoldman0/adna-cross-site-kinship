@@ -17,6 +17,15 @@ asked whether this information made a known genetic match easier to find.
 At equal review budgets the family ranking recovered the same number of
 intervals as the direct comparison or one fewer.
 
+The [chromosome 14 test](vasterhus_chr14/README.md) asked whether
+the father could resolve positions that both rankings had left out.
+The man from Staraya Ladoga matched the predicted maternal allele at
+120 of 169 observed positions where the siblings received the same
+allele. Where they received different alleles in the adjoining stretch,
+he matched the daughter 94 times and the son 57 times. He exceeded
+all seven regional peers in both comparisons. The intervals were
+already known, so this tests how well the family explains a match.
+
 ## What the hidden parent can confirm
 
 If a daughter carries A and C while her mother carries A on both copies,
@@ -161,6 +170,13 @@ This single historical family cannot establish how often that would work
 against modern genomes or in populations with extensive shared ancestry.
 
 ## Reviewing a family found during network expansion
+
+The [registry inventory](network_inventory/README.md) found 37 families
+with both parents identified and at least two children. Only Karasuk-3
+had passing direct diploid records for all four people in the checked
+archive. Five people outside the immediate family networks had
+overlapping links to two family members. No modern pair met the same
+four-centimorgan overlap rule in this set of families.
 
 The Västerhus comparison asked whether the known relative ranked higher
 inside previously identified intervals. A different question arises when

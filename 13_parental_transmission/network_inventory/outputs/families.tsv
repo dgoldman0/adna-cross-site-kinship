@@ -1,0 +1,96 @@
+parent1	parent2	children	children_count	panels	sites	direct_by_member	any_hold
+BQ4582.AG	BQ4583.AG	BQ4612.AG,BQ4620.AG,BQ4621.AG	3	east_asia_plains_ne_jp_kr	BeiQian (Qingdao, Jimo)	none;none;none;none;none	0
+CL87.AG	CL97.AG	CL83.AG,CL84.AG	2	roman_italy	Collegno (Piedmont, Turin)	none;none;none;none	0
+GaozhaiM4_20.AG	GaozhaiM4_6.AG	GaozhaiM4_4.AG	1	east_asia_tibet_sw	Gaozhai (Yunnan, West_YN)	none;none;none	0
+HNJ008.AG	HNJ016.AG	HNJ011.AG,HNJ015.AG,HNJ026.AG	3	carpathian_migration	Hajdúnánás (Hajdú-Bihar County, Hajdúnánás)	none;none;none;none;none	0
+HNJ010.AG	HNJ011.AG	HNJ012.AG	1	carpathian_migration	Hajdúnánás (Hajdú-Bihar County, Hajdúnánás)	none;none;none	0
+I10000.AG	I6292.AG	I6554.AG	1	south_asia_himalayas	Loebanr (Khyber Pakhtunkwa, Swat Valley)	none;none;none	0
+I10007.AG	I10012.AG	I10009.AG,I10356.AG	2	central_europe_neolithic_ca	Polgár-Basatanya (Hajdú-Bihar County, Hajdúnánás)	none;none;none;none	0
+I10131.AG	I16541.AG	I10016.AG	1	central_europe_neolithic_ca	Polgár-Csőszhalom (Hajdú-Bihar County, Hajdúnánás)	none;none;none	0
+I14193.AG	I7198.SG	I11158.AG	1	central_europe_steppe_ba	Praha-Jinonice (Prague Region, Prague District, Prague-5) | Praha-Zahradnictví (Prague Region, Prague Distric, Prague-5)	none;none;none	0
+I16551.AG	I16560.AG	I29888.TW	1	central_europe_neolithic_ca	Polgár-Csöszhalom (Hajdú-Bihar County, Hajdúnánás) | Polgár-Nagy-Kasziba, M3-12 (Hajdú-Bihar County)	none;none;none	0
+I18658.AG	I21826.AG	I21825.AG	1	central_europe_neolithic_ca	Polgár-Ferenci-hát (Hajdú-Bihar County, Hajdúnánás)	none;none;none	0
+I19358.AG	I19362.AG	I19360.AG	1	iron_age_nw_europe	Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)	none;none;none	0
+I2433.AG	I2440.AG	I2435.AG	1	central_europe_steppe_ba	Kierzkowo (Kuyavian-Pomeranian Province, Żnin County, Żnin)	none;none;none	0
+I29524.TW	I29525.TW	I29526.TW	1	roman_iberia	Tarragona, Cambrils, Els Masos	unknown;unknown;unknown	0
+I3388.SG	I3950.SG	I3949.SG,I6714.SG	2	siberia_far_east	Karasuk-3 (Khakassia Republic of, Bogradsky District, Pervomayskoye Village)	I3388.DG;I3950.DG;I3949.DG;I6714.DG	0
+I35804.TW	I35942.TW	I37209.TW	1	roman_iberia	Cordoba, Lucena, Cortijo Coracho Basilica	unknown;unknown;unknown	0
+KFJ005.AG	KFJ007.AG	KFJ006.AG	1	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	none;none;none	0
+KFJ009.AG	KFJ020.AG	KFJ012.AG,KFJ017.AG,KFJ022.AG,KFJ040.AG	4	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	none;none;none;none;none;none	0
+KFJ011.AG	KFJ020.AG	KFJ007.AG	1	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	none;none;none	0
+KFJ020.AG	KFJ041.AG	KFJ037.AG,KFJ045.AG	2	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	none;none;none;none	0
+KOB002.AG	KOB007.AG	KOB001.AG	1	central_europe_neolithic_ca	Kolín-Šťáralka (Central Bohemian Region, Kolín District)	none;none;none	0
+KUP007.AG	KUP010.AG	KUP023.AG	1	carpathian_migration	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	none;none;none	0
+LEO022.AG	LEO023.AG	LEO062.AG,LEO128.AG	2	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	none;none;none;none	0
+LEO046.AG	LEO073.AG	LEO026.AG,LEO047.AG,LEO048.AG	3	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	none;none;none;none;none	0
+LEO055.AG	LEO056.AG	LEO096.AG	1	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	none;none;none	0
+LEU009.AG	LEU018.AG	LEU008.AG,LEU010.AG,LEU013.AG	3	central_europe_steppe_ba	Leubingen-1 (Thüringen, Kyffhäuserkreis)	none;none;none;none;none	0
+LEU014.AG	LEU053.AG	LEU024.AG,LEU02651.AG,LEU052.AG,LEU055.AG	4	central_europe_steppe_ba	Leubingen-1 (Thüringen, Kyffhäuserkreis)	none;none;none;none;none;none	0
+MGS016.AG	MGS036.AG	MGS040.AG,MGS314.AG	2	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	none;none;none;none	0
+MGS029.AG	MGS165.AG	MGS030.AG	1	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	none;none;none	0
+MGS035.AG	MGS139.AG	MGS028.AG,MGS029.AG,MGS175.AG,MGS202.AG	4	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	none;none;none;none;none;none	0
+MGS051.AG	MGS055.AG	MGS060.AG,MGS230.AG	2	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	none;none;none;none	0
+MGS067.AG	MGS122.AG	MGS044.AG	1	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	none;none;none	0
+MGS082.AG	MGS253.AG	MGS047.AG,MGS245.AG,MGS315.AG,MGS316.AG	4	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	none;none;none;none;none;none	0
+MGS107.AG	MGS253.AG	MGS079.AG	1	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	none;none;none	0
+MGS171.AG	MGS417.AG	MGS022.AG,MGS306.AG,MGS328.AG	3	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	none;none;none;none;none	0
+MGS201.AG	MGS288.AG	MGS207.AG	1	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	none;none;none	0
+MGS323.AG	MGS413.AG	MGS289.AG	1	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	none;none;none	0
+MGS324.AG	MGS414.AG	MGS323.AG	1	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	none;none;none	0
+NDW022	NDW032	NDW144	1	slavic_period	Niederwünsch	unknown;unknown;unknown	0
+NDW025	NDW128	NDW040	1	slavic_period	Niederwünsch	unknown;unknown;unknown	0
+NDW026	NDW179	NDW004,NDW091	2	slavic_period	Niederwünsch	unknown;unknown;unknown;unknown	0
+NDW036	NDW099	NDW056,NDW098,NDW179	3	slavic_period	Niederwünsch	unknown;unknown;unknown;unknown;unknown	0
+NDW039	NDW170	NDW114	1	slavic_period	Niederwünsch	unknown;unknown;unknown	0
+NDW042	NDW140	NDW101,NDW182,NDW184	3	slavic_period	Niederwünsch	unknown;unknown;unknown;unknown;unknown	0
+NDW053	NDW160	NDW062	1	slavic_period	Niederwünsch	unknown;unknown;unknown	0
+NDW055	NDW082	NDW044	1	slavic_period	Niederwünsch	unknown;unknown;unknown	0
+NDW183	NDW184	NDW057,NDW152	2	slavic_period	Niederwünsch	unknown;unknown;unknown;unknown	0
+NDW192	NDW197	NDW096	1	slavic_period	Niederwünsch	unknown;unknown;unknown	0
+QLSZ1.AG	QLSZ12.AG	QLSZ2.AG	1	east_asia_tibet_sw	Qulongsazha (Tibet, Ngari Prefecture)	none;none;none	0
+RISE1159.SG	RISE1168.SG	RISE1160.SG	1	central_europe_steppe_ba	Koszyce-3 (Lesser Poland Province, Proszowice County, Koszyce)	none;none;none	0
+RKC007.AG	RKC018.AG	RKC009.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKC007.AG	RKC021.AG	RKC008.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKC010.AG	RKC011.AG	RKC027.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKC011.AG	RKC013.AG	RKC029.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKC019.AG	RKF142.AG	RKC020.AG,RKC023.AG	2	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none;none	0
+RKC024.AG	RKC038.AG	RKC028.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKC028.AG	RKC044.AG	RKC011.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKC028.AG	RKF140.AG	RKF014.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKC031.AG	RKC032.AG	RKC035.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKC031.AG	RKF140.AG	RKF238.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKF004.AG	RKF157.AG	RKF139.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKF005.AG	RKF118.AG	RKF162.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKF011.AG	RKF152.AG	RKF099.AG,RKF191.AG	2	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none;none	0
+RKF012.AG	RKF017.AG	RKF013.AG,RKF019.AG	2	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none;none	0
+RKF012.AG	RKF140.AG	RKF100.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKF017.AG	RKF218.AG	RKF127.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKF018.AG	RKF218.AG	RKF020.AG,RKF184.AG	2	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none;none	0
+RKF019.AG	RKF120.AG	RKF015.AG,RKF231.AG	2	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none;none	0
+RKF028.AG	RKF042.AG	RKF010.AG,RKF218.AG	2	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none;none	0
+RKF031.AG	RKF153.AG	RKF036.AG,RKF155.AG,RKF219.AG	3	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none;none;none	0
+RKF040.AG	RKF043.AG	RKF046.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKF040.AG	RKF212.AG	RKF032.AG,RKF041.AG	2	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none;none	0
+RKF042.AG	RKF140.AG	RKF016.AG,RKF142.AG,RKF209.AG	3	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none;none;none	0
+RKF042.AG	RKF144.AG	RKF012.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKF047.AG	RKF211.AG	RKF037.AG,RKF160.AG	2	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none;none	0
+RKF060.AG	RKF078.AG	RKF193.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKF061.AG	RKF180.AG	RKF081.AG,RKF145.AG	2	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none;none	0
+RKF083.AG	RKF193.AG	RKF114.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKF129.AG	RKF179.AG	RKF201.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKF143.AG	RKF213.AG	RKF033.AG,RKF034.AG,RKF170.AG	3	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none;none;none	0
+RKF148.AG	RKF207.AG	RKF147.AG,RKF226.AG,RKF237.AG	3	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none;none;none	0
+RKF151.AG	RKF219.AG	RKF158.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKF152.AG	RKF235.AG	RKF038.AG,RKF118.AG,RKF156.AG	3	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none;none;none	0
+RKF182.AG	RKF185.AG	RKF148.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKF190.AG	RKF218.AG	RKF198.AG	1	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none	0
+RKF270.AG	RKF273.AG	RKF250.AG,RKF268.AG	2	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	none;none;none;none	0
+SDN008	SDN009	SDN010	1	slavic_period	Steuden	unknown;unknown;unknown	0
+SDN016	SDN017	SDN019	1	slavic_period	Steuden	unknown;unknown;unknown	0
+UKR035AB.SG	UKR044.SG	MJ-14.AG	1	iron_age_nw_europe	Medvyn (Forest-steppe, Right bank of Dnipro, Kyiv) | Medvyn-1 (Kyiv Oblast, Bila Tserkva District, Medvyn Municipality)	none;none;none	0
+WBK06.SG	WBK16.SG	WBK05.SG	1	iron_age_nw_europe	Winterbourne Kingston (England, Dorset)	none;none;none	0
+WBK22.SG	WBK30.SG	WBK15.SG,WBK19.SG	2	iron_age_nw_europe	Winterbourne Kingston (England, Dorset)	none;none;none;none	0
+b25-1.AG.SG	b2b-1.AG.SG	b7-1.AG.SG	1	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	none;none;none	0
+b28-2.SG	b32-1.AG.SG	b10-2.AG.SG	1	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	none;none;none	0
+b32-1.AG.SG	b32-2.AG.SG	b1-1.AG.SG,b1-2.AG.SG,b27-1.SG,b28-1.AG.SG,b4-1.AG,j15-2.SG	6	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	none;none;none;none;none;none;none;none	0
+poz663.SG	poz665.SG	poz662.SG	1	central_europe_steppe_ba	Żerniki Górne-1 (Świętokrzyskie Province, Busko County, Busko-Zdrój)	none;none;none	0
