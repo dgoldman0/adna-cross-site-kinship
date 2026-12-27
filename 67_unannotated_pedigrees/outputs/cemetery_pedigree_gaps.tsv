@@ -1,0 +1,459 @@
+primary_panel	country	site	n_candidate_pairs	n_linked_people	n_unannot_links	n_aadr_explicit_pc	n_aadr_generic_1d	n_aadr_sib	n_sex_known	n_age_known
+carpathian_migration	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	600	257	442	57	32	69	256	0
+carpathian_migration	Hungary	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	416	204	298	0	41	77	204	182
+slavic_period	Germany	Niederwünsch	261	112	261	0	0	0	112	0
+carpathian_migration	Austria	Leobersdorf (Lower Austria, Baden District)	186	84	116	24	4	42	84	0
+carpathian_migration	Austria	Csokorgasse (Vienna)	69	50	63	4	0	2	50	0
+jewish	Germany	Erfurt (Thuringia, Erfurt, Ackerhof)	57	21	56	0	0	1	21	19
+carpathian_migration	Hungary	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	52	38	19	0	11	22	38	38
+central_europe_steppe_ba	Poland	Koszyce-3 (Lesser Poland Province, Proszowice County, Koszyce)	45	11	37	0	0	8	11	0
+central_europe_steppe_ba	Germany	Leubingen-1 (Thüringen, Kyffhäuserkreis)	41	20	25	0	0	16	19	20
+oceania_isea	Fiji	Sigatoka	32	18	32	0	0	0	18	0
+south_caucasus	Armenia	Aghitu-3 (Syunik)	29	14	29	0	0	0	14	0
+central_europe_neolithic_ca	Hungary	Polgár-Ferenci-hát (Hajdú-Bihar County, Hajdúnánás)	27	22	23	0	1	3	22	21
+central_europe_steppe_ba	Switzerland	Aesch (Basel-Landschaft, Laufen)	27	22	22	0	5	0	22	0
+central_europe_neolithic_ca	Hungary	Polgár-Basatanya (Hajdú-Bihar County, Hajdúnánás)	26	17	24	0	0	2	17	0
+central_europe_neolithic_ca	Germany	Niedertiefenbach (Rheinland-Pfalz, Koblenz, Rhein-Lahn-Kreis)	24	23	16	0	5	3	23	13
+east_asia_plains_ne_jp_kr	China	BeiQian (Qingdao, Jimo)	24	17	15	8	1	0	0	0
+iron_age_nw_europe	United Kingdom	Winterbourne Kingston (England, Dorset)	24	25	13	2	9	0	25	24
+slavic_period	Croatia	Velim	24	24	24	0	0	0	24	0
+americas	Brazil	Jabuticabeira II (South Santa Catarina, Jaguaruna Municipality)	23	14	22	0	1	0	14	0
+americas	Dominican Republic	La Caleta (Santo Domingo, Boca Chica)	23	29	22	0	0	1	29	0
+slavic_period	Germany	Steuden	23	22	23	0	0	0	22	0
+late_medieval_early_modern_europe	Faroe Islands	Church 2 (Sandoy, Sandur)	22	13	18	0	3	1	13	13
+pontic_volga_steppe_ba	Russia	Ekaterinovskiy-Mys (Samara Oblast, Bezenchuksky District, Ekaterinovka Village)	22	21	18	0	0	4	21	21
+siberia_far_east	Russia	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	20	12	1	0	0	19	12	12
+slavic_period	Germany	Obermöllern	20	20	20	0	0	0	20	0
+balkans_adriatic_ia	Slovenia	Dolge njive (Šmarješke Toplice)	18	7	8	4	0	6	7	7
+central_europe_steppe_ba	Germany	Kleinaitingen-Gewerbegebiet-Nord (Bayern, Schwaben, Augsburg-Landkreis)	18	11	18	0	0	0	11	0
+aegean_anatolia_ba	Greece	Mygdalia (Achaea, Patras Region)	16	7	15	0	0	1	7	0
+americas	Colombia	Marín (Boyacá, Valle de Samacá)	16	9	16	0	0	0	9	0
+carpathian_migration	Hungary	Szólád (Somogy County, Kaposvár)	16	11	14	0	0	2	11	0
+roman_iberia	Spain	Cordoba, Lucena, Cortijo Coracho Basilica	16	15	16	0	0	0	15	0
+east_asia_tibet_sw	China	Jinlianshan (Yunnan, Central_YN)	15	15	15	0	0	0	15	15
+pontic_volga_steppe_ba	Russia	Khvalynsk-2 (Saratov Oblast, Khvalynsky District, Khvalynsk Town)	15	19	10	2	0	3	19	16
+central_europe_neolithic_ca	Hungary	Rákóczifalva-Bivaly-Tó (Jász-Nagykun-Szolnok County, Szolnok)	14	10	10	0	0	4	10	4
+east_asia_tibet_sw	China	Xingyi (Yunnan, Central_YN)	14	13	14	0	0	0	13	13
+aegean_anatolia_ba	Greece	Lasithi (Crete, Ierapetra, Schinokapsala, Vornospilia)	13	16	12	0	1	0	16	0
+pontic_volga_steppe_ba	Russia	Murzikha-2 (Tatarstan, Alexeyevsky District, Mokrye Kurnali Village)	13	11	11	0	1	1	11	10
+roman_iberia	Spain	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	13	15	9	0	0	4	15	15
+carpathian_migration	Hungary	Hajdúnánás (Hajdú-Bihar County, Hajdúnánás)	12	11	7	0	4	1	11	11
+central_europe_neolithic_ca	Slovakia	Nitra-Horné-Krškany (Nitra Region, Nitra District, Nitra)	12	14	8	1	2	1	14	14
+central_europe_steppe_ba	Germany	Irlbach-LKR (Bayern, Niederbayern, Straubing-Bogen)	12	9	9	1	2	0	9	1
+east_asia_tibet_sw	China	Qulongsazha (Tibet, Ngari Prefecture)	12	8	4	0	7	1	8	7
+slavic_period	Germany	Brücken	12	15	12	0	0	0	15	0
+central_europe_neolithic_ca	Switzerland	Oberbipp Horgen (Bern, Wangen)	11	8	7	2	1	1	8	0
+iron_age_nw_europe	France	Parançot (Bourgogne_Franche_Compt)	11	12	11	0	0	0	11	0
+americas	Venezuela	Las Locas (Lara State, Jiménez Municipality, Quíbor Valley)	10	8	10	0	0	0	8	0
+iron_age_nw_europe	France	Bucy_le_Long (Aisne_Haut_de_France)	10	13	10	0	0	0	13	0
+medieval_nw_europe	United Kingdom	Cambridgeshire (England)	10	15	6	0	4	0	15	0
+medieval_nw_europe	United Kingdom	West Heslerton (England, North Yorkshire, Vale of Pickering)	10	12	10	0	0	0	12	0
+middle_east	Yemen	Zaflah (Soqotra, Momi)	10	13	8	0	1	1	13	0
+siberia_far_east	Russia	Tuzovskie-Bugry-1 (Vasino-5) (Altai Krai, Pervomaysky District)	10	9	6	1	0	3	9	1
+south_asia_himalayas	Pakistan	Udegram (Khyber Pakhtunkwa, Swat Valley, Babozai tahsil)	10	10	7	0	3	0	10	2
+viking_scandinavia	Estonia	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	10	9	4	0	0	6	9	0
+carpathian_migration	Hungary	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	9	13	6	0	1	2	13	13
+carpathian_migration	Hungary	Árkus-Homokbánya (Hajdú-Bihar County, Balmazújváros)	9	8	8	0	1	0	3	8
+east_asia_plains_ne_jp_kr	China	Sitaimengguying (Hebei Province, Zhangjiakou City, Shangyi County, south of Sitaimengguying Village)	9	7	9	0	0	0	7	0
+east_asia_tibet_sw	China	Gaozhai (Yunnan, West_YN)	9	5	9	0	0	0	5	5
+roman_italy	Italy	Collegno (Piedmont, Turin)	9	11	9	0	0	0	11	0
+oceania_isea	Papua New Guinea	Nebira (South Coast, Lea Lea)	8	8	8	0	0	0	8	8
+pontic_volga_steppe_ba	Russia	Krivyansky-9 (Rostov Oblast, Oktyabrsky District, Krivyanskaya Village)	8	9	7	0	0	1	9	0
+siberia_far_east	Russia	Devil's-Gate-Cave (Primorsky Krai, Dalnegorsk Municipality, Dalnegorsk Village)	8	5	7	1	0	0	5	0
+americas	Colombia	Checua (Cundinamarca, Nemocón)	7	7	7	0	0	0	7	3
+central_europe_neolithic_ca	Germany	Derenburg-Meerenstieg-2 (Sachsen-Anhalt, Sachsen-Anhalt, Harz)	7	11	6	0	1	0	11	11
+central_europe_steppe_ba	Czechia	Brandýs-nad-Labem (Central Bohemian Region, Prague-East District)	7	7	6	1	0	0	7	0
+central_europe_steppe_ba	Germany	Esperstedt (Saxony-Anhalt, Saalekreis)	7	8	4	0	3	0	8	0
+central_europe_steppe_ba	Czechia	Radovesice (Ústecký Region, Litoměřice District)	7	7	5	1	0	1	7	0
+east_asia_plains_ne_jp_kr	China	Baligang (Nanyang, Dengzhou)	7	11	7	0	0	0	11	11
+east_asia_tibet_sw	China	Zongri (Qinghai)	7	9	6	1	0	0	9	0
+iron_age_nw_europe	United Kingdom	Pocklington (England, East Yorkshire)	7	10	7	0	0	0	10	10
+mainland_se_asia	Thailand	Yappa Nhae 2 (Mae Hong Son Province)	7	10	7	0	0	0	9	0
+siberia_far_east	Russia	Boismana-2 (Primorsky Krai, Khasansky District)	7	6	0	0	1	6	6	0
+siberia_far_east	Russia	Karasuk-3 (Khakassia Republic of, Bogradsky District, Pervomayskoye Village)	7	7	3	0	3	1	7	6
+swahili_coast	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	7	10	5	0	2	0	10	1
+americas	USA	Cemetery for Enslaved at Catoctin Furnace (Maryland)	6	9	0	1	2	3	9	4
+americas	Mexico	La Playa (Sonora, Cerro Trincheras)	6	5	6	0	0	0	5	3
+americas	Colombia	Nueva Esperanza (Cundinamarca, Bogotá)	6	6	6	0	0	0	6	0
+americas	USA	San Clemente Island (California, Los Angeles County)	6	6	6	0	0	0	6	6
+central_europe_neolithic_ca	Hungary	Polgár-Csőszhalom (Hajdú-Bihar County, Hajdúnánás)	6	9	3	1	0	2	9	0
+central_europe_steppe_ba	Germany	Leubingen-2 (Thüringen, Kyffhäuserkreis)	6	4	5	0	0	1	4	4
+central_europe_steppe_ba	Czechia	Praha-Ďáblice (Prague Region, Prague District)	6	4	0	0	0	6	4	0
+central_europe_steppe_ba	Switzerland	Spreitenbach CWC (Aargau, Kulm)	6	6	2	0	3	1	6	0
+jewish	Austria	Leobersdorf (Lower Austria, Baden District)	6	9	0	3	1	2	9	0
+jewish	Austria	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	6	8	1	0	0	5	8	0
+medieval_nw_europe	Belgium	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)	6	12	4	1	0	1	0	0
+oceania_isea	Fiji	Bourewa	6	10	6	0	0	0	10	0
+pontic_volga_steppe_ba	Ukraine	Deriivka (Kirovohrad Oblast, Oleksandriia District, Onufriivka Municipality)	6	11	1	2	3	0	11	0
+pontic_volga_steppe_ba	Russia	Unakozovskaya (Adygea Republic of, Maykopsky District)	6	4	3	0	0	3	4	4
+punic_greek_med	Turkey	Değirmendere (Muğla, Yatağan)	6	7	5	0	0	1	7	7
+americas	Colombia	Portalegre (Cundinamarca, Bogotá)	5	7	5	0	0	0	7	0
+central_europe_neolithic_ca	Austria	Asparn Schletz (Niederösterreich, Mistelbach)	5	10	2	1	1	1	10	9
+central_europe_steppe_ba	Poland	Ksiaznice-2 (Subcarpathian Province, Mielec County, Przecław)	5	5	3	2	0	0	5	0
+central_europe_steppe_ba	Germany	Singen (Baden-Württemberg, Freiburg, Konstanz)	5	6	4	0	0	1	6	0
+central_europe_steppe_ba	Germany	Stkr -Straubing (Bayern, Niederbayern, Straubing-Kreisfreie Stadt)	5	6	2	0	3	0	6	0
+central_europe_steppe_ba	Poland	Żerniki Górne-1 (Świętokrzyskie Province, Busko County, Busko-Zdrój)	5	5	2	0	3	0	5	0
+iron_age_nw_europe	Poland	Kowalewko (Greater Poland Province, Oborniki County)	5	7	5	0	0	0	7	7
+iron_age_nw_europe	Czechia	Radovesice-2 (Ústecký Region, Litoměřice District)	5	6	3	1	1	0	6	0
+medieval_nw_europe	Belgium	Trudoplein (Sint-Truiden)	5	9	4	1	0	0	0	0
+mediterranean	Jordan	Baq'ah (Balqa, Ardhah)	5	9	4	0	0	1	9	0
+nubia_kulubnarti	Sudan	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)	5	10	2	0	1	2	10	0
+oceania_isea	Taiwan	Blihun site (Eastern Taiwan, Hanben)	5	9	3	0	2	0	9	0
+pontic_volga_steppe_ba	Russia	Bolshoy-Oleniy-Ostrov (Murmansk Oblast, Alexandrovsk Municipality)	5	4	5	0	0	0	4	4
+punic_greek_med	Tunisia	Kerkouene (Nabeul, Dar Allosh, Ezzahra)	5	6	4	0	1	0	6	0
+roman_balkans	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	5	7	3	0	1	1	7	0
+siberia_far_east	Russia	Kamenny-Ambar-5 (Chelyabinsk Oblast, Kartalinsky District, Yuzhno-Stepnoe Village)	5	7	1	0	4	0	7	3
+south_asia_himalayas	Pakistan	Loebanr (Khyber Pakhtunkwa, Swat Valley)	5	9	3	0	1	1	9	0
+south_caucasus	Georgia	Atskuri (Akhaltsikhe Municipality)	5	5	5	0	0	0	5	0
+steppe_altai	Kyrgyzstan	Boz-Barmak (Issyk-Kul Lake, 4 km southeast of Balykchi town)	5	4	5	0	0	0	4	4
+americas	Argentina	Punta de la Peña 9 (Catamarca Province, Antofagasta de la Sierra Dpto.)	4	6	3	0	0	1	6	1
+carpathian_migration	Hungary	Kecskemét-Mindszenti-dűlő-2 (Bács-Kiskun County, Kecskemét)	4	5	3	0	1	0	5	5
+carpathian_migration	Germany	Niederstotzingen (Baden-Württemberg, Stuttgart, Heidenheim)	4	5	2	0	0	2	5	0
+central_asia_bmac_steppe	Mongolia	Olon-Dov (Arkhangai Province, Khotont District)	4	5	3	0	1	0	5	0
+central_europe_steppe_ba	Czechia	Kněževes (Central Bohemian Region, Prague-West District)	4	4	3	0	0	1	4	0
+central_europe_steppe_ba	Poland	Pikutkowo (Kuyavian-Pomeranian Province, Wrocław County, Brześć Kujawski)	4	4	4	0	0	0	4	0
+central_europe_steppe_ba	Czechia	Praha-Jinonice (Prague Region, Prague District, Prague-5)	4	7	2	0	0	2	7	0
+east_asia_tibet_sw	China	Gebusailu (Tibet, Ngari Prefecture)	4	5	2	1	1	0	5	4
+east_asia_tibet_sw	China	Sangdalongguo (Tibet, Ngari Prefecture)	4	7	2	0	2	0	7	6
+iron_age_nw_europe	United Kingdom	Gravelly Guy (England, Oxfordshire, Stanton Harcourt)	4	5	4	0	0	0	5	0
+iron_age_nw_europe	Czechia	Radovesice_II (UstiRegion)	4	5	4	0	0	0	5	0
+iron_age_nw_europe	Denmark	Simonsborg (Zealand/ Alsted)	4	7	4	0	0	0	7	4
+medieval_nw_europe	Belgium	Koksijde (Abbey of Saint Idesbald)	4	7	2	0	2	0	6	7
+punic_greek_med	Spain	Villaricos (Andalusia, Almería, Cuevas del Almazora)	4	4	4	0	0	0	4	0
+roman_balkans	Croatia	Trogir (Split-Dalmatia County, Grad Trogir, Matije Gupca 15)	4	4	3	0	0	1	4	4
+siberia_far_east	Russia	Afanasieva Gora (Khakassia Republic of, Bogradsky District, Pervomayskoye Village)	4	4	3	0	1	0	4	0
+siberia_far_east	Russia	Verkhny-Askiz (Khakassia Republic of, Askizsky District, Verkhny-Askiz Village)	4	6	2	0	1	1	6	0
+south_asia_himalayas	Nepal	Samdzong Tomb (Mustang District)	4	5	2	0	2	0	5	0
+steppe_altai	Kazakhstan	Berel (East Kazakhstan Region, Katonkaragay District)	4	7	4	0	0	0	3	2
+viking_scandinavia	Iceland	Hofstadir (Northeastern Region, Skútustaðahreppur)	4	5	1	0	3	0	5	0
+xiongnu_mongolia	Mongolia	Salkhityn-Am (Khövsgöl Province, Rashaant District)	4	5	3	0	1	0	5	0
+americas	Greenland	64 (Eastern Settlement)	3	3	0	0	3	0	3	0
+americas	Peru	Chinchawas (Ancash Region, Huaraz Province, Yupash)	3	4	3	0	0	0	4	0
+americas	Brazil	Lapa do Santo (Central Minas Gerais, Matozinhos)	3	5	2	0	1	0	5	0
+americas	Mexico	Tayopa (Sonora, Sahuaripa)	3	4	3	0	0	0	4	1
+americas	USA	Tochak McGrath (Alaska, western interior, Upper Kuskokwim River)	3	3	2	1	0	0	3	3
+balkans_adriatic_ia	Montenegro	Velika Gruda (Kotor Municipality)	3	4	2	0	1	0	4	4
+carpathian_migration	Hungary	Hajdúnánás-Fürj-halom-dűlő-2-M3 / 40A (Hajdú-Bihar County, Hajdúnánás)	3	3	3	0	0	0	0	3
+carpathian_migration	Hungary	Kiskundorozsma-Kettőshatár-1 (Csongrád-Csanád County, Szeged)	3	3	3	0	0	0	0	3
+carpathian_migration	Hungary	Pusztataskony-Ledence-I (Jász-Nagykun-Szolnok County, Kunhegyes)	3	3	2	1	0	0	0	3
+carpathian_migration	Hungary	Sárbogárd-Tringer-tanya (Fejér County, Sárbogárd)	3	6	2	0	1	0	0	0
+central_europe_neolithic_ca	Germany	Gross Fredenwalde (Brandenburg, Brandenburg, Uckermark)	3	3	2	0	1	0	3	0
+central_europe_neolithic_ca	Germany	Halberstadt-Sonntagsfeld (Saxony-Anhalt, Harz)	3	6	1	0	2	0	6	0
+central_europe_neolithic_ca	Czechia	Kolín-Šťáralka (Central Bohemian Region, Kolín District)	3	3	0	0	3	0	3	0
+central_europe_steppe_ba	Czechia	Chleby (Central Bohemian Region, Nymburk District)	3	4	3	0	0	0	4	0
+central_europe_steppe_ba	Czechia	Praha-Kobylisy-Ke-Stírce (Prague Region, Prague District, Prague-8)	3	4	2	0	0	1	4	0
+central_europe_steppe_ba	Czechia	Praha-Stodůlky-Malá-Ohrada (Prague Region, Prague District, Prague-5)	3	6	2	0	0	1	6	0
+east_asia_plains_ne_jp_kr	China	Pingliangtai site (Henan, Huaiyang)	3	3	2	0	1	0	3	0
+iron_age_kazakhstan	Kazakhstan	Berel (East Kazakhstan Region, Katonkaragay District)	3	5	3	0	0	0	4	0
+iron_age_nw_europe	France	Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)	3	5	1	1	0	1	5	0
+iron_age_nw_europe	France	Les_Moidons (Bourgogne_Franche_Compt)	3	5	3	0	0	0	5	0
+iron_age_nw_europe	Hungary	Markotabödöge-Mohos-tóra-dűlő (Győr-Moson-Sopron County, Csorna)	3	3	2	0	0	1	3	0
+iron_age_nw_europe	Czechia	Radovesice-1 (Ústecký Region, Litoměřice District)	3	3	3	0	0	0	3	0
+jewish	United Kingdom	Norwich (England, Norwich, Chapelfield Shopping Center, well shaft)	3	3	3	0	0	0	3	3
+medieval_nw_europe	United Kingdom	Eastry (England, Kent)	3	4	3	0	0	0	4	0
+medieval_nw_europe	United Kingdom	Ely (England, Cambridgeshire)	3	4	3	0	0	0	4	0
+mediterranean	Israel	Tel Megiddo (Jezreel Valley)	3	6	0	0	2	1	6	6
+middle_east	Iran	Hajji Firuz (West Azerbaijan Province, Naqadeh County)	3	3	3	0	0	0	3	1
+oceania_isea	Federated States of Micronesia	Man Nadol - Peinioar (Caroline Islands, Pohnpei, Temwen Island)	3	3	2	0	0	1	3	0
+pontic_volga_steppe_ba	Russia	Karavaikha (Vologda Oblast, Kirillovsky District, Karavaikha Village)	3	5	3	0	0	0	5	3
+pontic_volga_steppe_ba	Ukraine	Mayaky (Odesa Oblast, Bilyaivs'kyi District, Mayaky Municipality)	3	6	3	0	0	0	6	0
+pontic_volga_steppe_ba	Russia	Sinyukha (Adygea Republic of, Krasnogvardeysky District)	3	3	0	0	3	0	3	0
+pontic_volga_steppe_ba	Russia	Vasilyevskiy kordon-17 (Lipetsk Oblast, Dobrovsky District)	3	6	2	0	1	0	6	0
+pontic_volga_steppe_ba	Russia	Vesely (Rostov Oblast, Vesyolovsky District)	3	3	2	0	0	1	3	0
+pontic_volga_steppe_ba	Ukraine	Vovnihy-2 (Dnieperpetrovsk Oblast, Dnieper District, Solone Municipality)	3	5	2	0	1	0	5	0
+pontic_volga_steppe_ba	Ukraine	Yasynuvatka (Zaporizhia Oblast, Zaporizhia District, Petro-Mykhailivka Municipality)	3	3	1	1	0	1	3	1
+punic_greek_med	Italy	Tarquinia (Lazio, Viterbo)	3	3	0	0	0	3	3	0
+siberia_far_east	Russia	Kamenka-2 (Sakha Republic, Srednekolymsky Ulus)	3	3	2	0	1	0	3	0
+siberia_far_east	Russia	Orak (Krasnoyarsk Krai, Sharypovsky District, Orak Ulus)	3	3	2	1	0	0	3	0
+siberia_far_east	Russia	Tatarka-Hill (Krasnoyarsk Krai, Sharypovsky District, Bolshoye Ozero Village)	3	3	3	0	0	0	3	0
+slavic_period	Germany	Rathewitz	3	4	3	0	0	0	4	0
+south_asia_himalayas	Nepal	Kyang (Manang District)	3	3	2	0	0	1	3	0
+south_caucasus	Georgia	Kamarakhevi (Mtskheta District)	3	5	3	0	0	0	5	0
+south_caucasus	Georgia	Klde (Akhaltsikhe Municipality)	3	5	3	0	0	0	5	0
+swahili_coast	Kenya	Manda (Lamu)	3	3	0	0	3	0	3	0
+xinjiang	China	Zhagunluke (Zaghunluq) (Xinjiang, Bayinguoleng Region, Qiemo Count)	3	5	3	0	0	0	5	0
+aegean_anatolia_ba	Turkey	Oylum Höyük (Southeast Turkey, Kilis)	2	4	0	0	0	2	4	4
+aegean_anatolia_ba	Greece	Palace of Nestor (Peloponnese, Messenia, Pylos)	2	3	2	0	0	0	3	2
+americas	Colombia	Cable Bogotá (Cundinamarca, Bogotá)	2	4	2	0	0	0	4	0
+americas	Colombia	La Muela (Boyacá, Tunja)	2	3	2	0	0	0	3	0
+americas	Colombia	Laguna de La Herrera (Madrid)	2	3	1	0	1	0	3	3
+americas	Saint Lucia	Lavoutte (Cas-en-Bas)	2	3	2	0	0	0	3	0
+americas	Belize	Mayahak Cab Pek (Toledo District, Maya Mountains, Bladen Nature Reserve)	2	4	1	0	1	0	4	4
+americas	USA	San Nicolas Island (California)	2	4	0	0	2	0	4	0
+balkans_adriatic_ia	Croatia	Bezdanjača Cave (Lika-Senj County, Općina Vrhovine)	2	4	1	0	1	0	4	4
+carpathian_migration	Russia	Andreyevskaya-Shhel (Krasnodar Krai, Anapa Municipality, Gostagayevskaya Village)	2	3	1	0	1	0	1	3
+carpathian_migration	Hungary	Bodajk-Homoki-dűlő (Fejér County, Mór)	2	4	0	0	2	0	1	0
+carpathian_migration	Hungary	Bodajk-Proletárföldek (Fejér County, Mór)	2	4	1	0	1	0	0	0
+carpathian_migration	Poland	Bodzia (Kuyavian-Pomeranian Province, Wrocław County, Brześć Kujawski)	2	4	1	0	1	0	4	0
+carpathian_migration	Russia	Bolshie-Tigany (Tatarstan, Alexeyevsky District, Bolshie Tigany Village)	2	4	2	0	0	0	4	0
+carpathian_migration	Slovakia	Cifer-Pac (Trnava)	2	3	2	0	0	0	3	0
+carpathian_migration	Hungary	Szarvas-Grexatéglagyár (Jász-Nagykun-Szolnok County, Mezőtúr)	2	3	1	0	1	0	2	3
+central_asia_bmac_steppe	Kazakhstan	Kumsay (Kyryk-Oba) (Aqtöbe Region, Muğaljar District)	2	4	1	0	0	1	4	0
+central_asia_bmac_steppe	Turkmenistan	Parkhai (Balkan Region, Magtymguly)	2	3	2	0	0	0	3	1
+central_asia_bmac_steppe	Mongolia	Tavan Khailaast (Khentii Province, Delgerkhaan District)	2	3	1	0	1	0	3	3
+central_europe_neolithic_ca	Hungary	Aszód-Papiföldek (Pest County, Aszód)	2	4	1	0	0	1	4	0
+central_europe_steppe_ba	Germany	Augsburg-Hugo-Eckener-Straße (Bayern, Schwaben, Augsburg-Kreisfreie Stadt)	2	3	1	1	0	0	3	0
+central_europe_steppe_ba	Czechia	Brandýsek (Central Bohemian Region, Kladno District)	2	3	1	0	0	1	3	0
+central_europe_steppe_ba	Poland	Kierzkowo (Kuyavian-Pomeranian Province, Żnin County, Żnin)	2	3	0	0	2	0	3	3
+central_europe_steppe_ba	Czechia	Kolín-1 (Central Bohemian Region, Kolín District)	2	4	2	0	0	0	4	0
+central_europe_steppe_ba	Germany	Königsbrunn-Obere-Kreuzstraße (Baugebiet-110) (Bayern, Schwaben, Augsburg-Landkreis)	2	3	2	0	0	0	3	0
+central_europe_steppe_ba	Czechia	Mikulovice (Pardubice Region, Pardubice District)	2	4	2	0	0	0	4	0
+central_europe_steppe_ba	Czechia	Praha-Ruzyně (Prague Region, Prague District, Prague-6)	2	3	2	0	0	0	3	0
+central_europe_steppe_ba	Czechia	Vliněves (Central Bohemian Region, Mělník District)	2	4	0	2	0	0	4	0
+east_asia_plains_ne_jp_kr	China	Banla mountain (Liaoning, Chaoyang City, BanLaShan)	2	3	2	0	0	0	3	0
+east_asia_plains_ne_jp_kr	China	Jiangjialiang (Hebei Province, Zhangjiakou City, Yangyuan County, Dongcheng Town, east of Xishuidi Village)	2	4	2	0	0	0	4	0
+east_asia_tibet_sw	China	Jicha (Yunnan, West_YN)	2	4	2	0	0	0	4	4
+east_asia_tibet_sw	China	Pulanduowa (Tibet, Ngari Prefecture)	2	4	2	0	0	0	4	0
+east_asia_tibet_sw	China	Xueshan (Yunnan, Central_YN)	2	4	2	0	0	0	4	4
+iron_age_kazakhstan	Kazakhstan	Taldy-2 (Karaganda Region, Qarqaralı District)	2	3	0	2	0	0	3	0
+iron_age_nw_europe	Sweden	Albäcksbacken Maglarp (Southern Sweden/ Skåne)	2	4	2	0	0	0	4	0
+iron_age_nw_europe	Ukraine	Bilsk hillfort (Forest-steppe, Left bank of Dnipro, Poltava)	2	3	2	0	0	0	1	2
+iron_age_nw_europe	United Kingdom	Fin Cop Hillfort (England, Derbyshire)	2	4	2	0	0	0	4	0
+iron_age_nw_europe	Germany	Magdalenenberg (Baden-Württemberg, Villingen-Schwenningen)	2	4	2	0	0	0	3	4
+iron_age_nw_europe	Czechia	Praha-Jinonice (Prague Region, Prague District, Prague-5)	2	4	1	0	1	0	4	0
+lake_sevan	Armenia	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	2	3	1	0	0	1	3	0
+lake_sevan	Armenia	Noratus (Gegharkunik Province, Gavar Municipality)	2	4	2	0	0	0	4	0
+medieval_mediterranean	Portugal	São Miguel de Odrinhas (Odrinhas)	2	3	2	0	0	0	3	0
+medieval_mediterranean	Turkey	Çapalıbağ (Aegean, Muğla, Yatağan )	2	3	2	0	0	0	3	3
+medieval_nw_europe	United Kingdom	Hatherdene (England, Cambridgeshire)	2	4	2	0	0	0	4	0
+medieval_nw_europe	Ireland	Kilteasheen (Roscommon County)	2	3	2	0	0	0	3	0
+medieval_nw_europe	United Kingdom	Sedgeford (England, Norfolk)	2	3	1	0	0	1	3	0
+medieval_nw_europe	United Kingdom	Worth Matravers (England, Dorset)	2	4	0	0	2	0	4	0
+pontic_volga_steppe_ba	Russia	Evdyk-1 (Kalmykia Republic of, Ketchenerovsky District, Evdyk Village)	2	3	2	0	0	0	3	3
+pontic_volga_steppe_ba	Russia	Maksimovka-1 (Samara Oblast, Neftegorsky District, Maksimovka Village)	2	4	0	0	2	0	4	3
+pontic_volga_steppe_ba	Ukraine	Vilnianka (Zaporizhia Oblast, Zaporizhia District, Vilniansk Municipality)	2	4	1	0	1	0	4	0
+pontic_volga_steppe_ba	Ukraine	Vovnihy-1 (Zaporizhia Oblast, Zaporizhia District, Petro-Mykhailivka Municipality)	2	3	0	0	2	0	3	0
+punic_greek_med	Italy	Tharros (Sardinia, Oristano, Cabras)	2	3	1	1	0	0	3	0
+roman_anatolia	Turkey	İznik-Basilica (Marmara, Bursa, İznik)	2	3	1	0	0	1	3	3
+roman_iberia	Portugal	Miroiço (Lisbon, Cascais)	2	3	2	0	0	0	3	0
+roman_iberia	Spain	Tarragona, Cambrils, Els Masos	2	3	2	0	0	0	3	0
+roman_italy	Italy	Sant' Imbenia (Sardinia, Sassari, Porto Conte)	2	3	2	0	0	0	3	0
+sarmatian_wielbark	Hungary	Halmok	2	3	2	0	0	0	3	0
+sarmatian_wielbark	Hungary	Zsidótemető	2	4	2	0	0	0	4	0
+siberia_far_east	Russia	Nizhny-Tyumechin-1 (Altai Republic, Ongudaysky District, Elo Village)	2	3	2	0	0	0	3	1
+slavic_period	Germany	Deersheim	2	4	2	0	0	0	4	0
+slavic_period	Poland	Gródek	2	4	2	0	0	0	4	0
+slavic_period	Ukraine	Korolivka (Korolówka)	2	4	2	0	0	0	4	0
+south_asia_himalayas	Nepal	Mebrak Tomb (Mustang District)	2	3	2	0	0	0	3	0
+south_caucasus	Georgia	Nedzikhi (Dusheti Municipality)	2	4	2	0	0	0	4	0
+south_caucasus	Armenia	Pidjut (Lori Province, Tumanyan Muncipality)	2	3	2	0	0	0	3	1
+south_caucasus	Georgia	Samtavro (Mtskheta District)	2	3	2	0	0	0	3	0
+south_caucasus	Georgia	Tserovani (Mtskheta District)	2	4	2	0	0	0	4	0
+south_caucasus	Georgia	Varsimaantkari (Dusheti Municipality)	2	4	2	0	0	0	4	0
+steppe_altai	Russia	Temyaysovo-1 (Bashkortostan, Baymaksky District)	2	3	2	0	0	0	3	0
+sub_saharan_africa	Cameroon	Shum Laka (Northwest, Mezam, Santa)	2	4	2	0	0	0	4	4
+viking_scandinavia	United Kingdom	Cambridgeshire (England)	2	3	0	0	1	1	3	0
+xinjiang	China	Jierzankale (Jirzankal) (Xinjiang, Kashi (Kashgar) Region, Tashikuergan (Taxkorgan) County)	2	4	2	0	0	0	4	0
+xiongnu_mongolia	Mongolia	Burkhan-Tolgoi (Arkhangai Province, Ögiinuur District, Tamiryn Ulaan Khoshuu)	2	4	1	0	1	0	4	0
+xiongnu_mongolia	Mongolia	Ulaangom (Uvs Province, Ulaangom District, Chandman Uul)	2	3	1	0	1	0	3	0
+aegean_anatolia_ba	Turkey	Harmanören-Göndürle-Höyük (Isparta, Atabey)	1	2	1	0	0	0	2	0
+aegean_anatolia_ba	Greece	Koukounaries (Cyclades, Paros)	1	2	1	0	0	0	2	0
+aegean_anatolia_ba	Turkey	Tatika (Southeast, Şırnak, Güçlükonak, Koçtepe köyü)	1	2	0	0	0	1	2	2
+americas	Colombia	Aguazuque (Cundinamarca, Soacha)	1	2	1	0	0	0	2	0
+americas	Dominican Republic	Atajadizo (Southeast Coast, Altagracia, Yuma River Mouth of the)	1	2	0	1	0	0	2	0
+americas	USA	CA-SBA-7 (California, Carpinteria, Mishopshnow)	1	2	1	0	0	0	2	0
+americas	USA	CA-SRI-3 (California, Santa Rosa Island, Tecolote Point)	1	2	1	0	0	0	2	0
+americas	Uruguay	CH2D01-A (San Miguel Region, Rocha)	1	2	0	0	1	0	2	0
+americas	Argentina	Caleta Falsa (Tierra del Fuego, Mitre Peninusula)	1	2	0	0	1	0	2	0
+americas	USA	Cave of Skulls (California, Calaveras County)	1	2	1	0	0	0	2	0
+americas	Mexico	Cueva De Los Muertos Chiquitos (Rio Zape)	1	2	1	0	0	0	2	0
+americas	Haiti	Diale 1 (Nord-Est Department, Fort-Liberté, Phaeton)	1	2	1	0	0	0	2	0
+americas	Dominican Republic	El Soco (Southeast Coast, San Pedro de Macorís, Ramón Santana, Playa Nueva Romana)	1	2	0	0	0	1	2	0
+americas	Colombia	El Venado (Boyacá, Valle de Samacá)	1	2	1	0	0	0	2	0
+americas	Argentina	La Lechuza (Santa Fe Province, San Javier)	1	2	1	0	0	0	2	0
+americas	Argentina	Loteo 5 Santa Rosa de Calamuchita (Córdoba Province, Calamuchita Dpto.)	1	2	0	0	0	1	2	0
+americas	Dominican Republic	Macao (Eastern, Altagracia, Higüey)	1	2	0	0	1	0	2	0
+americas	Argentina	Media Flor-Vilmer (Santiago del Estero Province, Robles/Banda Dpto.)	1	2	0	0	1	0	2	2
+americas	USA	Pueblo Bonito (New Mexico)	1	2	0	0	1	0	2	0
+americas	Peru	Rio Uncallane (Rio Ilave Basin)	1	2	1	0	0	0	2	0
+americas	Belize	Saki Tzul (Toledo District, Maya Mountains, Bladen Nature Reserve)	1	2	1	0	0	0	2	2
+americas	Brazil	Sambaqui do Limão (East Espírito Santo, Serra Municipality)	1	2	1	0	0	0	2	0
+americas	Bahamas	Sanctuary Blue Hole (Andros, South Andros)	1	2	1	0	0	0	2	0
+americas	Argentina	Santa Rosa de Tastil (Salta Province, Rosario de Lerma Dpto.)	1	2	0	0	1	0	2	0
+americas	Mexico	Toluquilla (Querétaro, Sierra Gorda)	1	2	1	0	0	0	2	2
+americas	USA	Upward Sun River (Alaska, Southeast Fairbanks, Big Delta)	1	2	1	0	0	0	2	0
+americas	Colombia	Zanja Eléctrica (Boyacá, Tunja)	1	2	1	0	0	0	2	0
+carpathian_migration	Hungary	Albertirsa-Szentmártoni-ut (Pest County, Cegléd)	1	2	1	0	0	0	2	2
+carpathian_migration	Germany	Alt-Inden (Nordrhein-Westfalen, Köln, Düren)	1	2	0	1	0	0	2	0
+carpathian_migration	Germany	Drantum (Niedersachsen, Weser-Ems, Cloppenburg)	1	2	1	0	0	0	2	0
+carpathian_migration	Hungary	Kiskundorozsma-Kettőshatár-2 (Csongrád-Csanád County, Szeged)	1	2	1	0	0	0	1	2
+carpathian_migration	Russia	Kurevanikha (Vologda Oblast, Ustyuzhensky District)	1	2	0	0	1	0	2	0
+carpathian_migration	Hungary	Madaras-Téglavető (Bács-Kiskun County, Bácsalmás)	1	2	1	0	0	0	0	2
+carpathian_migration	Hungary	Mélykút-Sáncdűlő (Bács-Kiskun County, Kiskunhalas)	1	2	0	0	1	0	1	2
+carpathian_migration	Russia	Novinki (Samara Region, Volzhsky District, Novinki Village)	1	2	1	0	0	0	2	0
+carpathian_migration	Hungary	Orosháza-BónumTéglagyár (Békés County, Békéscsaba)	1	2	1	0	0	0	0	2
+carpathian_migration	Poland	Rumin (Greater Poland Province, Konin, Stare Miasto)	1	2	1	0	0	0	2	0
+carpathian_migration	Ukraine	Shestovytsia (Chernihiv Oblast, Chernihiv District, Kyjinka Municipality)	1	2	0	0	1	0	2	0
+carpathian_migration	Russia	Staraya-Ladoga (Leningrad Oblast, Olhava District)	1	2	1	0	0	0	2	0
+carpathian_migration	Croatia	Sveta-Ana (Lika-Senj County, Općina Perušić, Gornji Kosinj)	1	2	0	0	1	0	2	2
+carpathian_migration	Hungary	Sándorfalva-Eperjes-Unknown-Site-3 (Csongrád-Csanád County, Kistelek)	1	2	0	0	1	0	0	2
+central_asia_bmac_steppe	Uzbekistan	Bustan (Surxondaryo Region, Sherabod District, Sherabod)	1	2	1	0	0	0	2	0
+central_asia_bmac_steppe	Turkmenistan	Geoksyur (Ahai Region, Tejen)	1	2	1	0	0	0	2	0
+central_asia_bmac_steppe	Kazakhstan	Karagash 2 (Karaganda Region, Qarqaralı District)	1	2	0	1	0	0	2	0
+central_asia_bmac_steppe	Mongolia	Marzyn-Khutul (Bulgan Province, Khutag-Öndor District, Egiin-gol River)	1	2	1	0	0	0	2	0
+central_asia_bmac_steppe	Mongolia	Ulaanzuukh (Sükhbaatar Province, Tüvshinshiree District)	1	2	0	0	1	0	2	0
+central_europe_neolithic_ca	Germany	Ostorf (Mecklenburg-Vorpommern)	1	2	1	0	0	0	2	0
+central_europe_steppe_ba	Hungary	Balatonkeresztúr-Réti-dűlő (Southern Transdanubian Region, Somogy County County, Balatonkeresztúr Village, Balatonkeresztúr Village, Balatonkeresztúr Village)	1	2	1	0	0	0	2	2
+central_europe_steppe_ba	Poland	Brodzica-19 (Lublin Province, Hrubieszów County, Hrubieszów)	1	2	0	0	1	0	2	0
+central_europe_steppe_ba	Poland	Chłopice (Subcarpathian Province, Jarosław County, Chłopice)	1	2	1	0	0	0	2	0
+central_europe_steppe_ba	Switzerland	Muttenz (Bern, Moutier)	1	2	1	0	0	0	2	0
+central_europe_steppe_ba	Poland	Oblaczkowo (Greater Poland Province, Września County, Września)	1	2	1	0	0	0	2	0
+central_europe_steppe_ba	Czechia	Obříství (Central Bohemian Region, Mělník District)	1	2	0	0	1	0	2	0
+central_europe_steppe_ba	Switzerland	Rapperswil Zürichstrasse (St  Gallen, See-Gaster)	1	2	1	0	0	0	2	0
+central_europe_steppe_ba	Germany	Rothenschirmbach (Saxony-Anhalt, Mansfeld-Südharz, Eisleben)	1	2	0	0	1	0	2	0
+central_europe_steppe_ba	Hungary	Szigetszentmiklós-Üdülősor (Pest County, XXI kerület)	1	2	0	0	0	1	2	0
+central_europe_steppe_ba	Hungary	Sárrétudvari-Őrhalom (Hajdú-Bihar County, Püspökladány)	1	2	0	0	1	0	2	0
+central_europe_steppe_ba	Czechia	Trmice (Ústecký Region, Ústí nad Labem District)	1	2	1	0	0	0	2	0
+central_europe_steppe_ba	Czechia	Tuchoměřice (Central Bohemian Region, Prague-West District)	1	2	0	0	0	1	2	0
+central_europe_steppe_ba	Germany	Wehringen-Hochfeld (Bayern, Schwaben, Augsburg-Landkreis)	1	2	1	0	0	0	2	0
+central_europe_steppe_ba	Switzerland	Zuzach (Aargau, Zurzach)	1	2	0	1	0	0	2	0
+central_europe_steppe_ba	Poland	Święte (Subcarpathian Province, Jarosław County, Radymno)	1	2	0	1	0	0	2	0
+dulan	China	Dulan Wayan Reservoir Site (Qinghai, Dulan County, Reshui Town)	1	2	1	0	0	0	2	0
+east_asia_plains_ne_jp_kr	China	Dinggong (Shandong, Zouping County, Changshan Town, Dinggong Village)	1	2	0	1	0	0	2	2
+east_asia_plains_ne_jp_kr	China	GangShang (Shandong, Zaozhuang, Tengzhou)	1	2	0	0	1	0	0	0
+east_asia_plains_ne_jp_kr	China	Mogushan Xianbei site (Inner Mongolia, Hulunbuir)	1	2	0	0	1	0	2	0
+east_asia_plains_ne_jp_kr	Japan	Nagabaka (Ryukyu Islands, Okinawa Prefecture, Miyako Island)	1	2	1	0	0	0	2	0
+east_asia_plains_ne_jp_kr	China	Wuzhuangguoliang (Shaanxi)	1	2	0	0	1	0	2	0
+east_asia_plains_ne_jp_kr	China	Xiaojingshan (Jinan, Zhangqiu)	1	2	0	0	1	0	2	0
+east_asia_tibet_sw	China	Balong Cave (Guangxi, Hechi City, Dahua Yao Autonomous County, Beijing Town)	1	2	0	0	1	0	2	0
+east_asia_tibet_sw	China	Jiangxifen (Yunnan, West_YN)	1	2	1	0	0	0	2	2
+east_asia_tibet_sw	China	Lajia site (Qinghai, Minhe County, Lajia Village)	1	2	0	0	1	0	2	0
+east_asia_tibet_sw	China	Latuotanggu (Tibet, Shigatse)	1	2	1	0	0	0	2	0
+iron_age_kazakhstan	Kazakhstan	Karashoky-1 (Karaganda Region, Qarqaralı District)	1	2	0	0	0	1	1	0
+iron_age_kazakhstan	Kazakhstan	Kaspan-6 (Jetisu Region, Kerbulaq District)	1	2	1	0	0	0	2	0
+iron_age_kazakhstan	Kazakhstan	Kyzyl (Karaganda Region, Aqtoğay District)	1	2	0	0	1	0	2	0
+iron_age_nw_europe	Denmark	Asnæs (Zealand)	1	2	1	0	0	0	2	0
+iron_age_nw_europe	United Kingdom	Broxmouth (Scotland, East Lothian)	1	2	0	1	0	0	2	0
+iron_age_nw_europe	United Kingdom	Casterley Camp (England, Wiltshire)	1	2	1	0	0	0	2	0
+iron_age_nw_europe	Hungary	Győr-Kert-utca (Győr-Moson-Sopron County, Győr)	1	2	1	0	0	0	2	0
+iron_age_nw_europe	United Kingdom	Harlyn Bay (England, Cornwall, Padstow, Harlyn)	1	2	1	0	0	0	2	0
+iron_age_nw_europe	Latvia	Kivutkalns (Vidzeme Region, Salaspils District)	1	2	1	0	0	0	2	0
+iron_age_nw_europe	Hungary	Kópháza-Széles-földek (Győr-Moson-Sopron County, Sopron)	1	2	0	1	0	0	2	0
+iron_age_nw_europe	France	Le Buissonnet (Hauts-de-France Region, Oise Department, Compiègne Arrondissement, Attichy-Bitry)	1	2	1	0	0	0	2	2
+iron_age_nw_europe	United Kingdom	Melton Quarry (England, East Riding of Yorkshire, North Ferriby)	1	2	1	0	0	0	2	0
+iron_age_nw_europe	Czechia	Poláky (Ústecký Region, Chomutov District)	1	2	1	0	0	0	2	0
+iron_age_nw_europe	Denmark	Sanddal (Zealand)	1	2	1	0	0	0	2	2
+iron_age_nw_europe	Belgium	Tongeren-Beukenbergweg (Vlaams Gewest, Limburg)	1	2	0	0	0	1	2	0
+iron_age_nw_europe	United Kingdom	Trethellan Farm (England, Cornwall, Redruth, Trethellan Water)	1	2	1	0	0	0	2	0
+iron_age_nw_europe	United Kingdom	Wattle Syke (England, West Yorkshire)	1	2	0	0	0	1	2	2
+iron_age_nw_europe	Poland	Weklice (Warmian-Masurian Province, Elbląg County, Elbląg)	1	2	1	0	0	0	2	0
+jewish	Armenia	Beniamin (Shirak Province, Akhuryan Municipality)	1	2	1	0	0	0	2	0
+jewish	Austria	Csokorgasse (Vienna)	1	2	1	0	0	0	2	0
+jewish	Croatia	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	1	2	1	0	0	0	2	0
+jewish	Hungary	Orosháza-BónumTéglagyár (Békés County, Békéscsaba)	1	2	0	0	1	0	0	2
+jewish	United Kingdom	Winterbourne Kingston (England, Dorset)	1	2	1	0	0	0	2	2
+kazakh_elite_nomads	Kazakhstan	Eleke Sazy	1	2	1	0	0	0	2	0
+lake_sevan	Armenia	Brardzryal (Lori Province, Vanadzor)	1	2	0	0	0	1	2	0
+lake_sevan	Armenia	Nerkin-Getashen (Gegharkunik Province, Martuni Municipality)	1	2	1	0	0	0	2	0
+late_medieval_early_modern_europe	Denmark	Ahlgade 15-17 (Holbæk)	1	2	0	1	0	0	2	2
+late_medieval_early_modern_europe	Russia	Chalmny-Varre (Murmansk Oblast, Lovozersky District)	1	2	1	0	0	0	2	2
+late_medieval_early_modern_europe	Russia	Chograyskiy (Kalmykia Republic of, Iki-Burul'sky District)	1	2	1	0	0	0	2	2
+late_medieval_early_modern_europe	Sweden	Lund (Skane, Lund Cathedral crypt)	1	2	1	0	0	0	2	2
+late_medieval_early_modern_europe	Russia	Nizhne-Khozyatovo (Bashkortostan, Chishminsky District, Nizhne-Khozyatovo Village)	1	2	1	0	0	0	2	2
+mainland_se_asia	Thailand	Long Long Rak (Northern Mae Hong Son)	1	2	0	0	1	0	2	0
+medieval_mediterranean	Spain	Palau Castell de Betxí (Valencian Community, Castellón, Betxí)	1	2	1	0	0	0	2	0
+medieval_mediterranean	Turkey	Stratonikeia-West-Church (Muğla, Yatağan)	1	2	1	0	0	0	2	2
+medieval_mediterranean	Turkey	Stratonikeia-and-Lagina (Muğla, Yatağan)	1	2	0	0	0	1	2	2
+medieval_mediterranean	Israel	Tell el-Hesi (Southern District, Ashkelon)	1	2	0	0	0	1	2	2
+medieval_mediterranean	Portugal	Torre Velha (Alentejo region)	1	2	1	0	0	0	2	0
+medieval_nw_europe	United Kingdom	Lakenheath (England, Suffolk)	1	2	0	0	0	1	2	0
+medieval_nw_europe	United Kingdom	Rookery Hill (England, Sussex, Bishopstone)	1	2	1	0	0	0	2	0
+medieval_nw_europe	United Kingdom	St John's College Oxford (England, Oxford)	1	2	1	0	0	0	2	0
+mediterranean	Lebanon	Qornet ed-Deir (Keserwan-Jbeil, Kesrouan)	1	2	1	0	0	0	2	0
+middle_east	Yemen	Sayiher Di Hadiboh (Soqotra, Qalansiyah)	1	2	1	0	0	0	2	0
+middle_east	Iran	Tepe Guran (Luristan)	1	2	0	0	1	0	2	2
+nubia_kulubnarti	Sudan	Kulubnarti 21-R-2 (Nubia, Batn El Hajar, R Cemetery)	1	2	0	0	0	1	2	0
+oceania_australia_ext	Guam	Naton Beach Site (Guam, Tamuning-Tumon-Harmon Municipality, Tamuning)	1	2	0	0	1	0	2	0
+oceania_isea	Papua New Guinea	Eriama (Central Province, Kanobaba'a 1)	1	2	1	0	0	0	2	2
+oceania_isea	Tonga	Mound J28 (Ha‘ateiho)	1	2	1	0	0	0	2	0
+pontic_volga_steppe_ba	Russia	Boykoponura (Krasnodar Krai, Kalininsky District)	1	2	1	0	0	0	2	2
+pontic_volga_steppe_ba	Russia	Ergeninskiy-1 (Kalmykia Republic of, Ketchenerovsky District, Ergeninskiy Village)	1	2	0	0	1	0	2	1
+pontic_volga_steppe_ba	Russia	Essentukskiy-1 (Stavropol Krai, Yessentuki Municipality)	1	2	1	0	0	0	2	2
+pontic_volga_steppe_ba	Russia	Golubaya-Krinitsa (Voronezh Oblast, Rossoshansky District, Golubaya Krinitsa Village)	1	2	1	0	0	0	2	0
+pontic_volga_steppe_ba	Russia	Kabardinka (Stavropol Krai, Predgorny District)	1	2	1	0	0	0	2	0
+pontic_volga_steppe_ba	Russia	Kazburun-1 (Bashkortostan, Aurgazinsky District, Usmanovo Village)	1	2	0	0	0	1	2	0
+pontic_volga_steppe_ba	Russia	Khlopkov-Bugor (Saratov Oblast, Voskryesyensky District)	1	2	0	0	1	0	2	2
+pontic_volga_steppe_ba	Russia	Kiziliskiy (Chelyabinsk Oblast, Kizilsky District)	1	2	1	0	0	0	2	2
+pontic_volga_steppe_ba	Russia	Komsomolec 1-Marfa (Stavropol Krai, Kirovsky Municipality)	1	2	0	0	1	0	2	2
+pontic_volga_steppe_ba	Russia	Krasnogvardeyskoe (Stavropol Krai, Krasnogvardeysky District)	1	2	0	0	1	0	2	0
+pontic_volga_steppe_ba	Russia	Kurganny-1 (Stavropol Krai, Kirovsky Municipality)	1	2	1	0	0	0	2	2
+pontic_volga_steppe_ba	Russia	Lopatino (Samara Oblast, Krasnoyarsky District, Lopatino Village)	1	2	0	1	0	0	2	1
+pontic_volga_steppe_ba	Russia	Maryinskaya-5 (Stavropol Krai, Kirovsky Municipality)	1	2	1	0	0	0	2	0
+pontic_volga_steppe_ba	Russia	S'yezzheye (Samara Oblast, Bogatovsky District, S'yezzheye Village)	1	2	1	0	0	0	2	2
+pontic_volga_steppe_ba	Russia	Sakhtysh-2a (Ivanovo Oblast, Teykovsky District, Sakhtysh Village)	1	2	1	0	0	0	2	1
+pontic_volga_steppe_ba	Russia	Shushuk-50 (Adygea Republic of, Maykopsky District)	1	2	1	0	0	0	2	0
+pontic_volga_steppe_ba	Russia	Spiridonovka-2 (Samara Oblast, Volzhsky District, Spiridonovka Village)	1	2	0	0	1	0	2	0
+pontic_volga_steppe_ba	Russia	Spiridonovka-4 (Samara Oblast, Volzhsky District, Spiridonovka Village)	1	2	0	0	1	0	2	0
+pontic_volga_steppe_ba	Russia	Tsatsa (Volgograd Oblast, Svetloyarsky District, Tsatsa Village)	1	2	1	0	0	0	2	2
+pontic_volga_steppe_ba	Russia	Utyovka-6 (Samara Oblast, Neftegorsky District, Utyovka Village)	1	2	1	0	0	0	2	0
+pontic_volga_steppe_ba	Russia	Velikent (Dagestan, Derbentsky District)	1	2	1	0	0	0	2	0
+punic_greek_med	Israel	Akhziv (Upper Galilee, Akko)	1	2	1	0	0	0	2	0
+punic_greek_med	Italy	Casenovole (Tuscany, Grosseto)	1	2	1	0	0	0	2	0
+punic_greek_med	Italy	Polizzello (Sicily, Caltanissetta)	1	2	1	0	0	0	2	0
+punic_greek_med	Croatia	Smiljan (Lika-Senj County, Grad Gospić)	1	2	1	0	0	0	2	0
+punic_greek_med	Croatia	Velim-Kosa (Zadar County, Grad Benkovac)	1	2	0	0	0	1	2	2
+punic_greek_med	Albania	Çinamak (Northern Albania, Kukës County, Kukës Municipality, Surroj)	1	2	0	0	1	0	2	0
+roman_anatolia	Lebanon	Ej-Jaouze Tombs (Mount Lebanon)	1	2	1	0	0	0	2	0
+roman_anatolia	Turkey	Samantaş (Aegean, Muğla, Yatağan)	1	2	0	0	1	0	2	2
+roman_balkans	Serbia	Sviloš-Kruševlje (West Bačka District, Sombor Municipality, Kruševlje)	1	2	1	0	0	0	2	0
+roman_balkans	Croatia	Trogir-Dragulin (Split-Dalmatia County, Grad Trogir)	1	2	0	0	0	1	2	2
+roman_iberia	Spain	Granada, Colomera, Cortijo del Chopo	1	2	1	0	0	0	2	0
+roman_iberia	Spain	Málaga, Estepona, Necrópolis Arroyo Vaquero	1	2	1	0	0	0	2	0
+roman_iberia	Spain	Tarragona, Cambrils, La Mineta	1	2	1	0	0	0	2	0
+roman_italy	Italy	Corona Moltana/ Zarau (Sardinia, Sassari, Bonnanaro)	1	2	0	0	1	0	2	0
+roman_italy	Italy	Lilybaeum-Necropoli Monumentale (Sicily, Trapani, Marsala)	1	2	1	0	0	0	2	0
+roman_italy	Italy	Tarquinia (Lazio, Viterbo)	1	2	1	0	0	0	2	0
+sarmatian_wielbark	Hungary	Görepart	1	2	1	0	0	0	2	0
+sarmatian_wielbark	Hungary	Nagyút dűlő M43, 43. lh	1	2	1	0	0	0	2	0
+siberia_far_east	Russia	Firsovo-11 (Altai Krai, Pervomaysky District, Firsovo Village)	1	2	0	1	0	0	2	0
+siberia_far_east	Russia	Fofonovo (Buryatia, Kabansky District, Fofonovo Village)	1	2	1	0	0	0	2	0
+siberia_far_east	Russia	Glazkovo (Irkutsk Oblast, Irkutsk Municipality, Lokomotiv (Cyclodrome))	1	2	1	0	0	0	1	0
+siberia_far_east	Russia	Inskoy-Dol (Altai Krai, Krasnoshchyokovsky District)	1	2	1	0	0	0	2	0
+siberia_far_east	Russia	Kamchatka Peninsula (Kamchatka Krai, Milkovsky District)	1	2	1	0	0	0	1	2
+siberia_far_east	Russia	Kamyshta-1 (Khakassia Republic of, Askizsky District, Katanov Village)	1	2	1	0	0	0	2	1
+siberia_far_east	Russia	Okunev-Ulus (Khakassia Republic of, Ust-Abakansky District, Okunev Ulus)	1	2	1	0	0	0	2	0
+siberia_far_east	Russia	Rostovka (Omsk Oblast, Omsk District, Rostovka Village)	1	2	1	0	0	0	2	2
+siberia_far_east	Russia	Shamanka-2 (Irkutsk Oblast, Slyudyansky District, Shamanka cape)	1	2	1	0	0	0	2	0
+siberia_far_east	Russia	Ulyarba-2 (Irkutsk Oblast, Olkhonskiy District, Sarma Village)	1	2	1	0	0	0	2	0
+siberia_far_east	Russia	Ust'-Belaya (Irkutsk Oblast, Usolskiy District, Belaya River Mouth of the)	1	2	1	0	0	0	2	2
+siberia_far_east	Russia	Ust'-Ida (Irkutsk Oblast, Bokhanskiy District, Kamenka Village)	1	2	1	0	0	0	0	0
+siberia_far_east	Russia	Ust'-Isha (Altai Krai, Krasnogorsky District, Ust'-Isha Village)	1	2	1	0	0	0	2	0
+siberia_far_east	Russia	Uybat-5 (Khakassia Republic of, Ust-Abakansky District)	1	2	1	0	0	0	2	0
+siberia_far_east	Russia	Vas'kovo-4 (Kemerovo Oblast–Kuzbass, Promyshlennovsky District)	1	2	1	0	0	0	2	0
+siberia_far_east	Russia	Zarechnoye-1 (Novosibirsk Oblast, Toguchinsky District, Zarechnoe Village)	1	2	1	0	0	0	2	0
+slavic_period	Croatia	Bubi's cave	1	2	1	0	0	0	2	0
+slavic_period	Germany	Steuden Melmesdorf	1	2	1	0	0	0	2	0
+south_asia_himalayas	Pakistan	Butkara IV (Khyber Pakhtunkwa, Swat Valley)	1	2	1	0	0	0	2	0
+south_asia_himalayas	Pakistan	Katelai (Khyber Pakhtunkwa, Swat Valley)	1	2	1	0	0	0	2	0
+south_asia_himalayas	Nepal	Rhirhi (Mustang District)	1	2	1	0	0	0	2	0
+south_asia_himalayas	Nepal	Suila (Mustang District)	1	2	1	0	0	0	2	1
+south_caucasus	Armenia	Aghitu (Syunik Province, Sisian Municipality)	1	2	0	0	1	0	2	2
+south_caucasus	Georgia	Khimshiaant (Dusheti Municipality)	1	2	1	0	0	0	2	0
+south_caucasus	Georgia	Khuntsi (Martvili Municipality)	1	2	1	0	0	0	2	0
+south_caucasus	Azerbaijan	Mentesh Tepe (western Azerbaijan, Tovuz District)	1	2	0	0	1	0	2	2
+south_caucasus	Armenia	Talin (Aragatsotn Province, Talin Municipality)	1	2	0	0	1	0	2	0
+steppe_altai	Russia	Aymyrlyg (Tuva)	1	2	1	0	0	0	2	0
+steppe_altai	Russia	Bogdanovo-2 (Omsk Oblast, Gorkovsky District, Bogdanovo Village)	1	2	1	0	0	0	2	2
+steppe_altai	Russia	Il'movaya-Pad' (Buryatia, Kyakhtinsky District, Ust'-Kyakhta Village)	1	2	1	0	0	0	2	0
+steppe_altai	Tajikistan	Ksirov (Khatlon Region, Qabodiyon District)	1	2	0	0	1	0	2	0
+steppe_altai	China	Shirenzigou (Northwest Xinjiang)	1	2	1	0	0	0	2	0
+swahili_coast	Kenya	Makwasinyi (Taita-Taveta)	1	2	0	0	0	1	2	0
+viking_scandinavia	Poland	Bodzia (Kuyavian-Pomeranian Province, Wrocław County, Brześć Kujawski)	1	2	0	1	0	0	2	0
+viking_scandinavia	Iceland	Brimnes (Dalvik)	1	2	1	0	0	0	2	0
+viking_scandinavia	Denmark	Gerdrup (Zealand Region)	1	2	0	0	1	0	2	0
+viking_scandinavia	Denmark	Kaagården (Langelands Sønder)	1	2	1	0	0	0	1	0
+viking_scandinavia	Norway	Nord-Rollnes (Central Norway/ Trøndelag)	1	2	1	0	0	0	2	0
+viking_scandinavia	Sweden	Oland	1	2	1	0	0	0	2	0
+viking_scandinavia	Sweden	Skomsta (Uppsala län, Uppsala)	1	2	0	0	1	0	2	0
+viking_scandinavia	Sweden	Varnhem (Västra Götalands län, Skara)	1	2	0	0	1	0	2	0
+xinjiang	China	Abusanteer (Xinjiang, Yili Region, Chabuchaer (Qapqal) County)	1	2	1	0	0	0	2	0
+xinjiang	China	Caishichang (Xinjiang, Yili Region, Nileke County)	1	2	1	0	0	0	2	0
+xinjiang	China	Hetian (Xinjiang, Hetian Region, Luopu County)	1	2	0	0	1	0	2	0
+xinjiang	China	Jirentaigoukou (Xinjiang, Yili Region, Nileke County)	1	2	1	0	0	0	2	0
+xinjiang	China	Kalatasi (Xinjiang, Aletai Region, Buerjin County)	1	2	1	0	0	0	2	0
+xinjiang	China	Kuokesuxi (Xinjiang, Yili Region, Tekesi County)	1	2	1	0	0	0	2	0
+xinjiang	China	Tangbalesayi (Xinjiang, Yili Region, Nileke County)	1	2	1	0	0	0	2	0
+xinjiang	China	Tuoganbai (Xinjiang, Aletai Region, Habahe County)	1	2	1	0	0	0	2	0
+xinjiang	China	Wulanbuluke (Xinjiang, Yili Region, Nileke County)	1	2	1	0	0	0	2	0
+xinjiang	China	Wutulan (Xinjiang, Yili Region, Nileke County)	1	2	1	0	0	0	2	0
+xiongnu_mongolia	Mongolia	Jargalantyn-Khondii (Khentii Province, Tsenkhermandal District)	1	2	0	0	1	0	2	0

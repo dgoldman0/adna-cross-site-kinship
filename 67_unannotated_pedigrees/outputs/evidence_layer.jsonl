@@ -1,0 +1,700 @@
+{"build": "GRCh37", "kind": "evidence_layer", "map_id": "grch37_1240k_std", "min_cm": "4", "name": "Study 67 atlas-wide unannotated & global directed parent-child pedigrees (n=281)", "schema": 1}
+{"id": "A1809.AG", "kind": "person_check", "master_id": "A1809"}
+{"id": "A1814.AG", "kind": "person_check", "master_id": "A1814"}
+{"id": "AG3001_ss", "kind": "person_check", "master_id": "AG3001"}
+{"id": "AG3007_ss", "kind": "person_check", "master_id": "AG3007"}
+{"id": "AG3012-AG3013_ss", "kind": "person_check", "master_id": "AG3012-AG3013"}
+{"id": "AG3016_ss", "kind": "person_check", "master_id": "AG3016"}
+{"id": "AG3035_ss", "kind": "person_check", "master_id": "AG3035"}
+{"id": "AG3040_ss", "kind": "person_check", "master_id": "AG3040"}
+{"id": "ARK-16.SG", "kind": "person_check", "master_id": "ARK-16"}
+{"id": "ARK-24.SG", "kind": "person_check", "master_id": "ARK-24"}
+{"id": "AST001.AG", "kind": "person_check", "master_id": "AST001"}
+{"id": "Aes11.AG", "kind": "person_check", "master_id": "Aes11"}
+{"id": "Aes12.AG", "kind": "person_check", "master_id": "Aes12"}
+{"id": "Aes14.AG", "kind": "person_check", "master_id": "Aes14"}
+{"id": "Aes15.AG", "kind": "person_check", "master_id": "Aes15"}
+{"id": "Aes17.AG", "kind": "person_check", "master_id": "Aes17"}
+{"id": "Aes19.AG", "kind": "person_check", "master_id": "Aes19"}
+{"id": "Aes3.AG", "kind": "person_check", "master_id": "Aes3"}
+{"id": "BOU014.A0101", "kind": "person_check", "master_id": "BOU014"}
+{"id": "BOU016.A0101.TF1.1", "kind": "person_check", "master_id": "BOU016"}
+{"id": "BQ4582.AG", "kind": "person_check", "master_id": "BQ4582"}
+{"id": "BQ4583.AG", "kind": "person_check", "master_id": "BQ4583"}
+{"id": "BQ4612.AG", "kind": "person_check", "master_id": "BQ4612"}
+{"id": "BQ4620.AG", "kind": "person_check", "master_id": "BQ4620"}
+{"id": "BQ4621.AG", "kind": "person_check", "master_id": "BQ4621"}
+{"id": "BRC007_Brucken", "kind": "person_check", "master_id": "BRC007_Brucken"}
+{"id": "BRC025_Brucken", "kind": "person_check", "master_id": "BRC025_Brucken"}
+{"id": "BRC030_Brucken", "kind": "person_check", "master_id": "BRC030_Brucken"}
+{"id": "BRC053_Brucken", "kind": "person_check", "master_id": "BRC053_Brucken"}
+{"id": "BRC054_Brucken", "kind": "person_check", "master_id": "BRC054_Brucken"}
+{"id": "CGG101843.SG", "kind": "person_check", "master_id": "CGG101843"}
+{"id": "CGG101857.SG", "kind": "person_check", "master_id": "CGG101857"}
+{"id": "CGG_2_023682.SG", "kind": "person_check", "master_id": "CGG_2_023682"}
+{"id": "CGG_2_023707.SG", "kind": "person_check", "master_id": "CGG_2_023707"}
+{"id": "CGG_2_023713.SG", "kind": "person_check", "master_id": "CGG_2_023713"}
+{"id": "CGG_2_023724.SG", "kind": "person_check", "master_id": "CGG_2_023724"}
+{"id": "CL83.AG", "kind": "person_check", "master_id": "CL83"}
+{"id": "CL84.AG", "kind": "person_check", "master_id": "CL84"}
+{"id": "CL97.AG", "kind": "person_check", "master_id": "CL97"}
+{"id": "DA13.SG", "kind": "person_check", "master_id": "DA13"}
+{"id": "GBSL18.AG", "kind": "person_check", "master_id": "GBSL18"}
+{"id": "GBSL6.AG", "kind": "person_check", "master_id": "GBSL6"}
+{"id": "GBSL7.AG", "kind": "person_check", "master_id": "GBSL7"}
+{"id": "GaozhaiM4_20.AG", "kind": "person_check", "master_id": "GaozhaiM4_20"}
+{"id": "GaozhaiM4_4.AG", "kind": "person_check", "master_id": "GaozhaiM4_4"}
+{"id": "GaozhaiM4_6.AG", "kind": "person_check", "master_id": "GaozhaiM4_6"}
+{"id": "HNJ008.AG", "kind": "person_check", "master_id": "HNJ008"}
+{"id": "HNJ011.AG", "kind": "person_check", "master_id": "HNJ011"}
+{"id": "HNJ015.AG", "kind": "person_check", "master_id": "HNJ015"}
+{"id": "HNJ026.AG", "kind": "person_check", "master_id": "HNJ026"}
+{"id": "I10016.AG", "kind": "person_check", "master_id": "I10016"}
+{"id": "I11747.AG", "kind": "person_check", "master_id": "I11747"}
+{"id": "I11750.AG", "kind": "person_check", "master_id": "I11750"}
+{"id": "I12704.AG.TW", "kind": "person_check", "master_id": "I12704"}
+{"id": "I14180.AG", "kind": "person_check", "master_id": "I14180"}
+{"id": "I15039.AG", "kind": "person_check", "master_id": "I15039"}
+{"id": "I15953.AG", "kind": "person_check", "master_id": "I15953"}
+{"id": "I16541.AG", "kind": "person_check", "master_id": "I16541"}
+{"id": "I17538.AG", "kind": "person_check", "master_id": "I17538"}
+{"id": "I18091.AG", "kind": "person_check", "master_id": "I18091"}
+{"id": "I18144.AG", "kind": "person_check", "master_id": "I18144"}
+{"id": "I21765.AG", "kind": "person_check", "master_id": "I21765"}
+{"id": "I21843.AG", "kind": "person_check", "master_id": "I21843"}
+{"id": "I22118.AG", "kind": "person_check", "master_id": "I22118"}
+{"id": "I22122.AG", "kind": "person_check", "master_id": "I22122"}
+{"id": "I22934.AG", "kind": "person_check", "master_id": "I22934"}
+{"id": "I22935.AG", "kind": "person_check", "master_id": "I22935"}
+{"id": "I24255.AG", "kind": "person_check", "master_id": "I24255"}
+{"id": "I2433.AG", "kind": "person_check", "master_id": "I2433"}
+{"id": "I2435.AG", "kind": "person_check", "master_id": "I2435"}
+{"id": "I2440.AG", "kind": "person_check", "master_id": "I2440"}
+{"id": "I24568.AG", "kind": "person_check", "master_id": "I24568"}
+{"id": "I29524.TW", "kind": "person_check", "master_id": "I29524"}
+{"id": "I29525.TW", "kind": "person_check", "master_id": "I29525"}
+{"id": "I29526.TW", "kind": "person_check", "master_id": "I29526"}
+{"id": "I3388.SG", "kind": "person_check", "master_id": "I3388"}
+{"id": "I35804.TW", "kind": "person_check", "master_id": "I35804"}
+{"id": "I35942.TW", "kind": "person_check", "master_id": "I35942"}
+{"id": "I37209.TW", "kind": "person_check", "master_id": "I37209"}
+{"id": "I3949.SG", "kind": "person_check", "master_id": "I3949"}
+{"id": "I3950.SG", "kind": "person_check", "master_id": "I3950"}
+{"id": "I5684.AG", "kind": "person_check", "master_id": "I5684"}
+{"id": "I5685.AG", "kind": "person_check", "master_id": "I5685"}
+{"id": "I5686.AG", "kind": "person_check", "master_id": "I5686"}
+{"id": "I6064.AG", "kind": "person_check", "master_id": "I6064"}
+{"id": "I8740.AG.TW", "kind": "person_check", "master_id": "I8740"}
+{"id": "JAA001.AG", "kind": "person_check", "master_id": "JAA001"}
+{"id": "JAG001.AG", "kind": "person_check", "master_id": "JAG001"}
+{"id": "JinlianshanM15_4_3.SG", "kind": "person_check", "master_id": "JinlianshanM15_4_3"}
+{"id": "JinlianshanM15_4_4.SG", "kind": "person_check", "master_id": "JinlianshanM15_4_4"}
+{"id": "JinlianshanM15_4_6.AG", "kind": "person_check", "master_id": "JinlianshanM15_4_6"}
+{"id": "JinlianshanM15_5.AG.SG", "kind": "person_check", "master_id": "JinlianshanM15_5"}
+{"id": "JinlianshanM29_2.SG", "kind": "person_check", "master_id": "JinlianshanM29_2"}
+{"id": "JinlianshanM29_4_4.AG", "kind": "person_check", "master_id": "JinlianshanM29_4_4"}
+{"id": "KFJ016.AG", "kind": "person_check", "master_id": "KFJ016"}
+{"id": "KFJ023.AG", "kind": "person_check", "master_id": "KFJ023"}
+{"id": "KFJ025.AG", "kind": "person_check", "master_id": "KFJ025"}
+{"id": "KFJ030.AG", "kind": "person_check", "master_id": "KFJ030"}
+{"id": "KFJ039.AG", "kind": "person_check", "master_id": "KFJ039"}
+{"id": "KFJ043.AG", "kind": "person_check", "master_id": "KFJ043"}
+{"id": "KFJ044.AG", "kind": "person_check", "master_id": "KFJ044"}
+{"id": "KFJ047.AG", "kind": "person_check", "master_id": "KFJ047"}
+{"id": "KFJ048.AG", "kind": "person_check", "master_id": "KFJ048"}
+{"id": "KFJ049.AG", "kind": "person_check", "master_id": "KFJ049"}
+{"id": "KFJ050.AG", "kind": "person_check", "master_id": "KFJ050"}
+{"id": "KFJ051.AG", "kind": "person_check", "master_id": "KFJ051"}
+{"id": "KFJ053.AG", "kind": "person_check", "master_id": "KFJ053"}
+{"id": "KFJ054.AG", "kind": "person_check", "master_id": "KFJ054"}
+{"id": "KH150197.SG", "kind": "person_check", "master_id": "KH150197"}
+{"id": "KH150198.SG", "kind": "person_check", "master_id": "KH150198"}
+{"id": "KH150618.SG", "kind": "person_check", "master_id": "KH150618"}
+{"id": "KH150621.SG", "kind": "person_check", "master_id": "KH150621"}
+{"id": "KH150639.SG", "kind": "person_check", "master_id": "KH150639"}
+{"id": "KOB001.AG", "kind": "person_check", "master_id": "KOB001"}
+{"id": "KOB002.AG", "kind": "person_check", "master_id": "KOB002"}
+{"id": "KOB007.AG", "kind": "person_check", "master_id": "KOB007"}
+{"id": "LEO007.AG", "kind": "person_check", "master_id": "LEO007"}
+{"id": "LEO008.AG", "kind": "person_check", "master_id": "LEO008"}
+{"id": "LEO013.AG", "kind": "person_check", "master_id": "LEO013"}
+{"id": "LEO020.AG", "kind": "person_check", "master_id": "LEO020"}
+{"id": "LEO023.AG", "kind": "person_check", "master_id": "LEO023"}
+{"id": "LEO026.AG", "kind": "person_check", "master_id": "LEO026"}
+{"id": "LEO036.AG", "kind": "person_check", "master_id": "LEO036"}
+{"id": "LEO046.AG", "kind": "person_check", "master_id": "LEO046"}
+{"id": "LEO047.AG", "kind": "person_check", "master_id": "LEO047"}
+{"id": "LEO048.AG", "kind": "person_check", "master_id": "LEO048"}
+{"id": "LEO050.AG", "kind": "person_check", "master_id": "LEO050"}
+{"id": "LEO052.AG", "kind": "person_check", "master_id": "LEO052"}
+{"id": "LEO053.AG", "kind": "person_check", "master_id": "LEO053"}
+{"id": "LEO056.AG", "kind": "person_check", "master_id": "LEO056"}
+{"id": "LEO058.AG", "kind": "person_check", "master_id": "LEO058"}
+{"id": "LEO059.AG", "kind": "person_check", "master_id": "LEO059"}
+{"id": "LEO060.AG", "kind": "person_check", "master_id": "LEO060"}
+{"id": "LEO062.AG", "kind": "person_check", "master_id": "LEO062"}
+{"id": "LEO067.AG", "kind": "person_check", "master_id": "LEO067"}
+{"id": "LEO072.AG", "kind": "person_check", "master_id": "LEO072"}
+{"id": "LEO073.AG", "kind": "person_check", "master_id": "LEO073"}
+{"id": "LEO082.AG", "kind": "person_check", "master_id": "LEO082"}
+{"id": "LEO087.AG", "kind": "person_check", "master_id": "LEO087"}
+{"id": "LEO088.AG", "kind": "person_check", "master_id": "LEO088"}
+{"id": "LEO089.AG", "kind": "person_check", "master_id": "LEO089"}
+{"id": "LEO093.AG", "kind": "person_check", "master_id": "LEO093"}
+{"id": "LEO095.AG", "kind": "person_check", "master_id": "LEO095"}
+{"id": "LEO096.AG", "kind": "person_check", "master_id": "LEO096"}
+{"id": "LEO097.AG", "kind": "person_check", "master_id": "LEO097"}
+{"id": "LEO098.AG", "kind": "person_check", "master_id": "LEO098"}
+{"id": "LEO112.AG", "kind": "person_check", "master_id": "LEO112"}
+{"id": "LEO113.AG", "kind": "person_check", "master_id": "LEO113"}
+{"id": "LEO118.AG", "kind": "person_check", "master_id": "LEO118"}
+{"id": "LEO121.AG", "kind": "person_check", "master_id": "LEO121"}
+{"id": "LEO128.AG", "kind": "person_check", "master_id": "LEO128"}
+{"id": "LEO133.AG", "kind": "person_check", "master_id": "LEO133"}
+{"id": "LEO139.AG", "kind": "person_check", "master_id": "LEO139"}
+{"id": "LEU044.AG", "kind": "person_check", "master_id": "LEU044"}
+{"id": "LEU061.AG", "kind": "person_check", "master_id": "LEU061"}
+{"id": "LP114_3.TW", "kind": "person_check", "master_id": "LP114_3"}
+{"id": "LP114_4.TW", "kind": "person_check", "master_id": "LP114_4"}
+{"id": "Lapa01.AG", "kind": "person_check", "master_id": "Lapa01"}
+{"id": "Lapa25.SG", "kind": "person_check", "master_id": "Lapa25"}
+{"id": "MAJ002.AG", "kind": "person_check", "master_id": "MAJ002"}
+{"id": "MDH-656_MNT", "kind": "person_check", "master_id": "MDH-656"}
+{"id": "MDH-661_MNT", "kind": "person_check", "master_id": "MDH-661"}
+{"id": "MGS003.AG", "kind": "person_check", "master_id": "MGS003"}
+{"id": "MGS009.AG", "kind": "person_check", "master_id": "MGS009"}
+{"id": "MGS013.AG", "kind": "person_check", "master_id": "MGS013"}
+{"id": "MGS017.AG", "kind": "person_check", "master_id": "MGS017"}
+{"id": "MGS022.AG", "kind": "person_check", "master_id": "MGS022"}
+{"id": "MGS028.AG", "kind": "person_check", "master_id": "MGS028"}
+{"id": "MGS029.AG", "kind": "person_check", "master_id": "MGS029"}
+{"id": "MGS030.AG", "kind": "person_check", "master_id": "MGS030"}
+{"id": "MGS036.AG", "kind": "person_check", "master_id": "MGS036"}
+{"id": "MGS037.AG", "kind": "person_check", "master_id": "MGS037"}
+{"id": "MGS038.AG", "kind": "person_check", "master_id": "MGS038"}
+{"id": "MGS040.AG", "kind": "person_check", "master_id": "MGS040"}
+{"id": "MGS044.AG", "kind": "person_check", "master_id": "MGS044"}
+{"id": "MGS047.AG", "kind": "person_check", "master_id": "MGS047"}
+{"id": "MGS051.AG", "kind": "person_check", "master_id": "MGS051"}
+{"id": "MGS053.AG", "kind": "person_check", "master_id": "MGS053"}
+{"id": "MGS060.AG", "kind": "person_check", "master_id": "MGS060"}
+{"id": "MGS062.AG", "kind": "person_check", "master_id": "MGS062"}
+{"id": "MGS067.AG", "kind": "person_check", "master_id": "MGS067"}
+{"id": "MGS077.AG", "kind": "person_check", "master_id": "MGS077"}
+{"id": "MGS079.AG", "kind": "person_check", "master_id": "MGS079"}
+{"id": "MGS082.AG", "kind": "person_check", "master_id": "MGS082"}
+{"id": "MGS101.AG", "kind": "person_check", "master_id": "MGS101"}
+{"id": "MGS116.AG", "kind": "person_check", "master_id": "MGS116"}
+{"id": "MGS124.AG", "kind": "person_check", "master_id": "MGS124"}
+{"id": "MGS127.AG", "kind": "person_check", "master_id": "MGS127"}
+{"id": "MGS139.AG", "kind": "person_check", "master_id": "MGS139"}
+{"id": "MGS158.AG", "kind": "person_check", "master_id": "MGS158"}
+{"id": "MGS167.AG", "kind": "person_check", "master_id": "MGS167"}
+{"id": "MGS169.AG", "kind": "person_check", "master_id": "MGS169"}
+{"id": "MGS175.AG", "kind": "person_check", "master_id": "MGS175"}
+{"id": "MGS180.AG", "kind": "person_check", "master_id": "MGS180"}
+{"id": "MGS185.AG", "kind": "person_check", "master_id": "MGS185"}
+{"id": "MGS188.AG", "kind": "person_check", "master_id": "MGS188"}
+{"id": "MGS201.AG", "kind": "person_check", "master_id": "MGS201"}
+{"id": "MGS202.AG", "kind": "person_check", "master_id": "MGS202"}
+{"id": "MGS207.AG", "kind": "person_check", "master_id": "MGS207"}
+{"id": "MGS230.AG", "kind": "person_check", "master_id": "MGS230"}
+{"id": "MGS237.AG", "kind": "person_check", "master_id": "MGS237"}
+{"id": "MGS238.AG", "kind": "person_check", "master_id": "MGS238"}
+{"id": "MGS239.AG", "kind": "person_check", "master_id": "MGS239"}
+{"id": "MGS240.AG", "kind": "person_check", "master_id": "MGS240"}
+{"id": "MGS241.AG", "kind": "person_check", "master_id": "MGS241"}
+{"id": "MGS244.AG", "kind": "person_check", "master_id": "MGS244"}
+{"id": "MGS245.AG", "kind": "person_check", "master_id": "MGS245"}
+{"id": "MGS253.AG", "kind": "person_check", "master_id": "MGS253"}
+{"id": "MGS288.AG", "kind": "person_check", "master_id": "MGS288"}
+{"id": "MGS289.AG", "kind": "person_check", "master_id": "MGS289"}
+{"id": "MGS306.AG", "kind": "person_check", "master_id": "MGS306"}
+{"id": "MGS312.AG", "kind": "person_check", "master_id": "MGS312"}
+{"id": "MGS314.AG", "kind": "person_check", "master_id": "MGS314"}
+{"id": "MGS315.AG", "kind": "person_check", "master_id": "MGS315"}
+{"id": "MGS316.AG", "kind": "person_check", "master_id": "MGS316"}
+{"id": "MGS323.AG", "kind": "person_check", "master_id": "MGS323"}
+{"id": "MGS328.AG", "kind": "person_check", "master_id": "MGS328"}
+{"id": "MGS353.AG", "kind": "person_check", "master_id": "MGS353"}
+{"id": "MGS385.AG", "kind": "person_check", "master_id": "MGS385"}
+{"id": "MGS392.AG", "kind": "person_check", "master_id": "MGS392"}
+{"id": "MGS413.AG", "kind": "person_check", "master_id": "MGS413"}
+{"id": "MGS414.AG", "kind": "person_check", "master_id": "MGS414"}
+{"id": "MGS417.AG", "kind": "person_check", "master_id": "MGS417"}
+{"id": "MGS423.AG", "kind": "person_check", "master_id": "MGS423"}
+{"id": "MGS426.AG", "kind": "person_check", "master_id": "MGS426"}
+{"id": "MGS439.AG", "kind": "person_check", "master_id": "MGS439"}
+{"id": "MGS463.AG", "kind": "person_check", "master_id": "MGS463"}
+{"id": "MGS483.AG", "kind": "person_check", "master_id": "MGS483"}
+{"id": "MJ-14.AG", "kind": "person_check", "master_id": "MJ-14"}
+{"id": "MJ-51.SG", "kind": "person_check", "master_id": "MJ-51"}
+{"id": "MX192.AG", "kind": "person_check", "master_id": "MX192"}
+{"id": "MX195.AG", "kind": "person_check", "master_id": "MX195"}
+{"id": "MX197.AG", "kind": "person_check", "master_id": "MX197"}
+{"id": "NBR002.AG", "kind": "person_check", "master_id": "NBR002"}
+{"id": "NBR011.AG", "kind": "person_check", "master_id": "NBR011"}
+{"id": "NDW004", "kind": "person_check", "master_id": "NDW004"}
+{"id": "NDW008", "kind": "person_check", "master_id": "NDW008"}
+{"id": "NDW009", "kind": "person_check", "master_id": "NDW009"}
+{"id": "NDW011", "kind": "person_check", "master_id": "NDW011"}
+{"id": "NDW012", "kind": "person_check", "master_id": "NDW012"}
+{"id": "NDW015", "kind": "person_check", "master_id": "NDW015"}
+{"id": "NDW017", "kind": "person_check", "master_id": "NDW017"}
+{"id": "NDW019", "kind": "person_check", "master_id": "NDW019"}
+{"id": "NDW022", "kind": "person_check", "master_id": "NDW022"}
+{"id": "NDW025", "kind": "person_check", "master_id": "NDW025"}
+{"id": "NDW026", "kind": "person_check", "master_id": "NDW026"}
+{"id": "NDW028", "kind": "person_check", "master_id": "NDW028"}
+{"id": "NDW032", "kind": "person_check", "master_id": "NDW032"}
+{"id": "NDW036", "kind": "person_check", "master_id": "NDW036"}
+{"id": "NDW038", "kind": "person_check", "master_id": "NDW038"}
+{"id": "NDW039", "kind": "person_check", "master_id": "NDW039"}
+{"id": "NDW040", "kind": "person_check", "master_id": "NDW040"}
+{"id": "NDW042", "kind": "person_check", "master_id": "NDW042"}
+{"id": "NDW043", "kind": "person_check", "master_id": "NDW043"}
+{"id": "NDW044", "kind": "person_check", "master_id": "NDW044"}
+{"id": "NDW051", "kind": "person_check", "master_id": "NDW051"}
+{"id": "NDW052", "kind": "person_check", "master_id": "NDW052"}
+{"id": "NDW053", "kind": "person_check", "master_id": "NDW053"}
+{"id": "NDW055", "kind": "person_check", "master_id": "NDW055"}
+{"id": "NDW056", "kind": "person_check", "master_id": "NDW056"}
+{"id": "NDW057", "kind": "person_check", "master_id": "NDW057"}
+{"id": "NDW062", "kind": "person_check", "master_id": "NDW062"}
+{"id": "NDW063", "kind": "person_check", "master_id": "NDW063"}
+{"id": "NDW066", "kind": "person_check", "master_id": "NDW066"}
+{"id": "NDW068", "kind": "person_check", "master_id": "NDW068"}
+{"id": "NDW069", "kind": "person_check", "master_id": "NDW069"}
+{"id": "NDW071", "kind": "person_check", "master_id": "NDW071"}
+{"id": "NDW081", "kind": "person_check", "master_id": "NDW081"}
+{"id": "NDW082", "kind": "person_check", "master_id": "NDW082"}
+{"id": "NDW084", "kind": "person_check", "master_id": "NDW084"}
+{"id": "NDW086", "kind": "person_check", "master_id": "NDW086"}
+{"id": "NDW088", "kind": "person_check", "master_id": "NDW088"}
+{"id": "NDW089", "kind": "person_check", "master_id": "NDW089"}
+{"id": "NDW091", "kind": "person_check", "master_id": "NDW091"}
+{"id": "NDW096", "kind": "person_check", "master_id": "NDW096"}
+{"id": "NDW098", "kind": "person_check", "master_id": "NDW098"}
+{"id": "NDW099", "kind": "person_check", "master_id": "NDW099"}
+{"id": "NDW101", "kind": "person_check", "master_id": "NDW101"}
+{"id": "NDW104", "kind": "person_check", "master_id": "NDW104"}
+{"id": "NDW107", "kind": "person_check", "master_id": "NDW107"}
+{"id": "NDW114", "kind": "person_check", "master_id": "NDW114"}
+{"id": "NDW121", "kind": "person_check", "master_id": "NDW121"}
+{"id": "NDW122", "kind": "person_check", "master_id": "NDW122"}
+{"id": "NDW124", "kind": "person_check", "master_id": "NDW124"}
+{"id": "NDW128", "kind": "person_check", "master_id": "NDW128"}
+{"id": "NDW133", "kind": "person_check", "master_id": "NDW133"}
+{"id": "NDW140", "kind": "person_check", "master_id": "NDW140"}
+{"id": "NDW141", "kind": "person_check", "master_id": "NDW141"}
+{"id": "NDW143", "kind": "person_check", "master_id": "NDW143"}
+{"id": "NDW144", "kind": "person_check", "master_id": "NDW144"}
+{"id": "NDW149", "kind": "person_check", "master_id": "NDW149"}
+{"id": "NDW150", "kind": "person_check", "master_id": "NDW150"}
+{"id": "NDW152", "kind": "person_check", "master_id": "NDW152"}
+{"id": "NDW160", "kind": "person_check", "master_id": "NDW160"}
+{"id": "NDW162", "kind": "person_check", "master_id": "NDW162"}
+{"id": "NDW170", "kind": "person_check", "master_id": "NDW170"}
+{"id": "NDW175", "kind": "person_check", "master_id": "NDW175"}
+{"id": "NDW179", "kind": "person_check", "master_id": "NDW179"}
+{"id": "NDW182", "kind": "person_check", "master_id": "NDW182"}
+{"id": "NDW183", "kind": "person_check", "master_id": "NDW183"}
+{"id": "NDW184", "kind": "person_check", "master_id": "NDW184"}
+{"id": "NDW188", "kind": "person_check", "master_id": "NDW188"}
+{"id": "NDW189", "kind": "person_check", "master_id": "NDW189"}
+{"id": "NDW192", "kind": "person_check", "master_id": "NDW192"}
+{"id": "NDW197", "kind": "person_check", "master_id": "NDW197"}
+{"id": "NDW198", "kind": "person_check", "master_id": "NDW198"}
+{"id": "OBM006", "kind": "person_check", "master_id": "OBM006"}
+{"id": "OBM027", "kind": "person_check", "master_id": "OBM027"}
+{"id": "OBM031", "kind": "person_check", "master_id": "OBM031"}
+{"id": "OBM052", "kind": "person_check", "master_id": "OBM052"}
+{"id": "PTL002.AG", "kind": "person_check", "master_id": "PTL002"}
+{"id": "PTL003.AG", "kind": "person_check", "master_id": "PTL003"}
+{"id": "QLSZ1.AG", "kind": "person_check", "master_id": "QLSZ1"}
+{"id": "QLSZ10.AG", "kind": "person_check", "master_id": "QLSZ10"}
+{"id": "QLSZ12.AG", "kind": "person_check", "master_id": "QLSZ12"}
+{"id": "QLSZ13.AG", "kind": "person_check", "master_id": "QLSZ13"}
+{"id": "QLSZ2.AG", "kind": "person_check", "master_id": "QLSZ2"}
+{"id": "QLSZ3.AG", "kind": "person_check", "master_id": "QLSZ3"}
+{"id": "QLSZ7.AG", "kind": "person_check", "master_id": "QLSZ7"}
+{"id": "RKC043.AG", "kind": "person_check", "master_id": "RKC043"}
+{"id": "RKC044.AG", "kind": "person_check", "master_id": "RKC044"}
+{"id": "RKF010.AG", "kind": "person_check", "master_id": "RKF010"}
+{"id": "RKF011.AG", "kind": "person_check", "master_id": "RKF011"}
+{"id": "RKF012.AG", "kind": "person_check", "master_id": "RKF012"}
+{"id": "RKF015.AG", "kind": "person_check", "master_id": "RKF015"}
+{"id": "RKF018.AG", "kind": "person_check", "master_id": "RKF018"}
+{"id": "RKF019.AG", "kind": "person_check", "master_id": "RKF019"}
+{"id": "RKF023.AG", "kind": "person_check", "master_id": "RKF023"}
+{"id": "RKF028.AG", "kind": "person_check", "master_id": "RKF028"}
+{"id": "RKF038.AG", "kind": "person_check", "master_id": "RKF038"}
+{"id": "RKF053.AG", "kind": "person_check", "master_id": "RKF053"}
+{"id": "RKF076.AG", "kind": "person_check", "master_id": "RKF076"}
+{"id": "RKF077.AG", "kind": "person_check", "master_id": "RKF077"}
+{"id": "RKF081.AG", "kind": "person_check", "master_id": "RKF081"}
+{"id": "RKF099.AG", "kind": "person_check", "master_id": "RKF099"}
+{"id": "RKF100.AG", "kind": "person_check", "master_id": "RKF100"}
+{"id": "RKF104.AG", "kind": "person_check", "master_id": "RKF104"}
+{"id": "RKF108.AG", "kind": "person_check", "master_id": "RKF108"}
+{"id": "RKF118.AG", "kind": "person_check", "master_id": "RKF118"}
+{"id": "RKF120.AG", "kind": "person_check", "master_id": "RKF120"}
+{"id": "RKF124.AG", "kind": "person_check", "master_id": "RKF124"}
+{"id": "RKF126.AG", "kind": "person_check", "master_id": "RKF126"}
+{"id": "RKF140.AG", "kind": "person_check", "master_id": "RKF140"}
+{"id": "RKF145.AG", "kind": "person_check", "master_id": "RKF145"}
+{"id": "RKF152.AG", "kind": "person_check", "master_id": "RKF152"}
+{"id": "RKF156.AG", "kind": "person_check", "master_id": "RKF156"}
+{"id": "RKF160.AG", "kind": "person_check", "master_id": "RKF160"}
+{"id": "RKF174.AG", "kind": "person_check", "master_id": "RKF174"}
+{"id": "RKF176.AG", "kind": "person_check", "master_id": "RKF176"}
+{"id": "RKF178.AG", "kind": "person_check", "master_id": "RKF178"}
+{"id": "RKF179.AG", "kind": "person_check", "master_id": "RKF179"}
+{"id": "RKF180.AG", "kind": "person_check", "master_id": "RKF180"}
+{"id": "RKF184.AG", "kind": "person_check", "master_id": "RKF184"}
+{"id": "RKF191.AG", "kind": "person_check", "master_id": "RKF191"}
+{"id": "RKF192.AG", "kind": "person_check", "master_id": "RKF192"}
+{"id": "RKF196.AG", "kind": "person_check", "master_id": "RKF196"}
+{"id": "RKF201.AG", "kind": "person_check", "master_id": "RKF201"}
+{"id": "RKF211.AG", "kind": "person_check", "master_id": "RKF211"}
+{"id": "RKF235.AG", "kind": "person_check", "master_id": "RKF235"}
+{"id": "RKF240.AG", "kind": "person_check", "master_id": "RKF240"}
+{"id": "RKF242.AG", "kind": "person_check", "master_id": "RKF242"}
+{"id": "RKF267.AG", "kind": "person_check", "master_id": "RKF267"}
+{"id": "RKF273.AG", "kind": "person_check", "master_id": "RKF273"}
+{"id": "S10_S13.AG", "kind": "person_check", "master_id": "S10_S13"}
+{"id": "S16.AG", "kind": "person_check", "master_id": "S16"}
+{"id": "S18_S20_S21_S22.AG", "kind": "person_check", "master_id": "S18_S20_S21_S22"}
+{"id": "SA6002.AG", "kind": "person_check", "master_id": "SA6002"}
+{"id": "SDN008", "kind": "person_check", "master_id": "SDN008"}
+{"id": "SDN009", "kind": "person_check", "master_id": "SDN009"}
+{"id": "SDN010", "kind": "person_check", "master_id": "SDN010"}
+{"id": "SDN013", "kind": "person_check", "master_id": "SDN013"}
+{"id": "SDN014", "kind": "person_check", "master_id": "SDN014"}
+{"id": "SDN016", "kind": "person_check", "master_id": "SDN016"}
+{"id": "SDN017", "kind": "person_check", "master_id": "SDN017"}
+{"id": "SDN018", "kind": "person_check", "master_id": "SDN018"}
+{"id": "SDN019", "kind": "person_check", "master_id": "SDN019"}
+{"id": "SDN025", "kind": "person_check", "master_id": "SDN025"}
+{"id": "SIG003.A0101", "kind": "person_check", "master_id": "SIG003"}
+{"id": "SIG022.A0101.TF1.1", "kind": "person_check", "master_id": "SIG022"}
+{"id": "SIJ002.AG", "kind": "person_check", "master_id": "SIJ002"}
+{"id": "SIJ003.AG", "kind": "person_check", "master_id": "SIJ003"}
+{"id": "SKT003.AG", "kind": "person_check", "master_id": "SKT003"}
+{"id": "SKT009.AG", "kind": "person_check", "master_id": "SKT009"}
+{"id": "SKT010.AG", "kind": "person_check", "master_id": "SKT010"}
+{"id": "STMM01.AG", "kind": "person_check", "master_id": "STMM01"}
+{"id": "STMM02.AG", "kind": "person_check", "master_id": "STMM02"}
+{"id": "STMM03.AG", "kind": "person_check", "master_id": "STMM03"}
+{"id": "STMM07.AG", "kind": "person_check", "master_id": "STMM07"}
+{"id": "SZRV-212.SG", "kind": "person_check", "master_id": "SZRV-212"}
+{"id": "SZRV-67.SG", "kind": "person_check", "master_id": "SZRV-67"}
+{"id": "TAL003.AG", "kind": "person_check", "master_id": "TAL003"}
+{"id": "TSV004_ss", "kind": "person_check", "master_id": "TSV004"}
+{"id": "TSV009_ss", "kind": "person_check", "master_id": "TSV009"}
+{"id": "UKR035AB.SG", "kind": "person_check", "master_id": "UKR035AB"}
+{"id": "UKR044.SG", "kind": "person_check", "master_id": "UKR044"}
+{"id": "UKR090-I.SG", "kind": "person_check", "master_id": "UKR090-I"}
+{"id": "UKR091.SG", "kind": "person_check", "master_id": "UKR091"}
+{"id": "VEM006", "kind": "person_check", "master_id": "VEM006"}
+{"id": "VEM013", "kind": "person_check", "master_id": "VEM013"}
+{"id": "VK110.SG", "kind": "person_check", "master_id": "VK110"}
+{"id": "VK111.SG", "kind": "person_check", "master_id": "VK111"}
+{"id": "VK230.SG", "kind": "person_check", "master_id": "VK230"}
+{"id": "WBK05.SG", "kind": "person_check", "master_id": "WBK05"}
+{"id": "WBK06.SG", "kind": "person_check", "master_id": "WBK06"}
+{"id": "WBK15.SG", "kind": "person_check", "master_id": "WBK15"}
+{"id": "WBK16.SG", "kind": "person_check", "master_id": "WBK16"}
+{"id": "WBK19.SG", "kind": "person_check", "master_id": "WBK19"}
+{"id": "WBK22.SG", "kind": "person_check", "master_id": "WBK22"}
+{"id": "WBK30.SG", "kind": "person_check", "master_id": "WBK30"}
+{"id": "XingyiM11.SG", "kind": "person_check", "master_id": "XingyiM11"}
+{"id": "XingyiM14.SG", "kind": "person_check", "master_id": "XingyiM14"}
+{"id": "poz659.SG", "kind": "person_check", "master_id": "poz659"}
+{"id": "poz660.SG", "kind": "person_check", "master_id": "poz660"}
+{"id": "poz662.SG", "kind": "person_check", "master_id": "poz662"}
+{"id": "poz663.SG", "kind": "person_check", "master_id": "poz663"}
+{"id": "poz665.SG", "kind": "person_check", "master_id": "poz665"}
+{"id": "ukr159.SG", "kind": "person_check", "master_id": "ukr159"}
+{"id": "ukr161.TW", "kind": "person_check", "master_id": "ukr161"}
+{"a": "A1809.AG", "b": "A1814.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 523214, "parent": "A1809.AG", "source": "Study 67 (VERIFIED_PC_LOCO_RESOLVED; TIER1_LOCO_VERIFIED)"}
+{"a": "A1809.AG", "b": "KFJ025.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 496248, "parent": "A1809.AG", "source": "Study 67 (VERIFIED_PC_LOCO_RESOLVED; TIER1_LOCO_VERIFIED)"}
+{"a": "A1809.AG", "b": "KFJ030.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 405326, "parent": "A1809.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "A1809.AG", "b": "KFJ048.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 471280, "parent": "A1809.AG", "source": "Study 67 (VERIFIED_PC_LOCO_RESOLVED; TIER1_LOCO_VERIFIED)"}
+{"a": "A1809.AG", "b": "KFJ053.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 481087, "parent": "A1809.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "AG3001_ss", "b": "AG3040_ss", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 76132, "parent": "AG3040_ss", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_MENDELIAN_PROPAGATION)"}
+{"a": "AG3007_ss", "b": "AG3016_ss", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 175103, "parent": "AG3016_ss", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "AG3012-AG3013_ss", "b": "AG3040_ss", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 19479, "parent": "AG3012-AG3013_ss", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "AG3035_ss", "b": "AG3040_ss", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 57677, "parent": "AG3040_ss", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_MENDELIAN_PROPAGATION)"}
+{"a": "ARK-16.SG", "b": "ARK-24.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 761324, "parent": "ARK-16.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "AST001.AG", "b": "SKT003.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 115439, "parent": "AST001.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "AST001.AG", "b": "SKT010.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 51067, "parent": "AST001.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "Aes11.AG", "b": "Aes17.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 198641, "parent": "Aes17.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPSEX_MTDNA_EXCLUSION)"}
+{"a": "Aes12.AG", "b": "Aes3.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 176683, "parent": "Aes3.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "Aes14.AG", "b": "Aes15.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 118219, "parent": "Aes15.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "Aes19.AG", "b": "Aes3.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 207953, "parent": "Aes3.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "BOU014.A0101", "b": "BOU016.A0101.TF1.1", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 188796, "parent": "BOU014.A0101", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPSEX_MTDNA_EXCLUSION)"}
+{"a": "BQ4582.AG", "b": "BQ4612.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 169938, "parent": "BQ4582.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "BQ4582.AG", "b": "BQ4620.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 182142, "parent": "BQ4582.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "BQ4582.AG", "b": "BQ4621.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 156057, "parent": "BQ4582.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "BQ4583.AG", "b": "BQ4612.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 136674, "parent": "BQ4583.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "BQ4583.AG", "b": "BQ4620.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 145653, "parent": "BQ4583.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "BQ4583.AG", "b": "BQ4621.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 126312, "parent": "BQ4583.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "BRC007_Brucken", "b": "BRC054_Brucken", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 40595, "parent": "BRC054_Brucken", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "BRC025_Brucken", "b": "BRC030_Brucken", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 365641, "parent": "BRC025_Brucken", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "BRC053_Brucken", "b": "BRC054_Brucken", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 411538, "parent": "BRC054_Brucken", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "CGG101843.SG", "b": "CGG101857.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 32454, "parent": "CGG101843.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPSEX_MTDNA_EXCLUSION)"}
+{"a": "CGG_2_023682.SG", "b": "CGG_2_023724.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 679686, "parent": "CGG_2_023682.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "CGG_2_023707.SG", "b": "CGG_2_023713.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 611038, "parent": "CGG_2_023707.SG", "source": "Study 67 (VERIFIED_PC_ROH_MASKED; TIER1_LOCO_VERIFIED)"}
+{"a": "CL83.AG", "b": "CL97.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 37524, "parent": "CL97.AG", "source": "Study 67 (VERIFIED_PC_ROH_MASKED; TIER1_LOCO_VERIFIED)"}
+{"a": "CL84.AG", "b": "CL97.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 43181, "parent": "CL97.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "DA13.SG", "b": "MJ-51.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 57649, "parent": "DA13.SG", "source": "Study 67 (VERIFIED_PC_LOCO_RESOLVED; TIER1_LOCO_VERIFIED)"}
+{"a": "DA13.SG", "b": "TAL003.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 501378, "parent": "DA13.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "GBSL18.AG", "b": "GBSL6.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 338444, "parent": "GBSL18.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "GBSL18.AG", "b": "GBSL7.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 299880, "parent": "GBSL18.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "GaozhaiM4_20.AG", "b": "GaozhaiM4_4.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 313065, "parent": "GaozhaiM4_20.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "GaozhaiM4_4.AG", "b": "GaozhaiM4_6.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 301926, "parent": "GaozhaiM4_6.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "HNJ008.AG", "b": "HNJ011.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 75597, "parent": "HNJ008.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "HNJ008.AG", "b": "HNJ015.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 90679, "parent": "HNJ008.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "HNJ008.AG", "b": "HNJ026.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 91789, "parent": "HNJ008.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "I10016.AG", "b": "I16541.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 267915, "parent": "I16541.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "I11747.AG", "b": "I11750.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 185875, "parent": "I11747.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "I12704.AG.TW", "b": "MAJ002.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 39685, "parent": "I12704.AG.TW", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPSEX_MTDNA_EXCLUSION)"}
+{"a": "I14180.AG", "b": "I17538.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 315294, "parent": "I14180.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "I15039.AG", "b": "I15953.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 371220, "parent": "I15039.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "I18091.AG", "b": "I18144.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 31421, "parent": "I18091.AG", "source": "Study 67 (VERIFIED_PC_LOCO_RESOLVED; TIER1_LOCO_VERIFIED)"}
+{"a": "I21765.AG", "b": "I21843.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 174563, "parent": "I21843.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "I22118.AG", "b": "I22122.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 378705, "parent": "I22118.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "I22934.AG", "b": "I22935.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 53842, "parent": "I22934.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "I22934.AG", "b": "I5684.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 76499, "parent": "I22934.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "I22934.AG", "b": "I5685.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 76489, "parent": "I22934.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "I22934.AG", "b": "I5686.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 68872, "parent": "I22934.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "I24255.AG", "b": "I24568.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 362182, "parent": "I24255.AG", "source": "Study 67 (VERIFIED_PC_ROH_MASKED; TIER1_LOCO_VERIFIED)"}
+{"a": "I2433.AG", "b": "I2435.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 10343, "parent": "I2433.AG", "source": "Study 67 (VERIFIED_PC_LOCO_RESOLVED; TIER1_LOCO_VERIFIED)"}
+{"a": "I2435.AG", "b": "I2440.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 4400, "parent": "I2440.AG", "source": "Study 67 (VERIFIED_PC_LOCO_RESOLVED; TIER1_LOCO_VERIFIED)"}
+{"a": "I29524.TW", "b": "I29526.TW", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 85305, "parent": "I29524.TW", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "I29525.TW", "b": "I29526.TW", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 94120, "parent": "I29525.TW", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "I3388.SG", "b": "I3949.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 756292, "parent": "I3388.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "I35804.TW", "b": "I37209.TW", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 434031, "parent": "I35804.TW", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "I35942.TW", "b": "I37209.TW", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 417574, "parent": "I35942.TW", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "I3949.SG", "b": "I3950.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 783565, "parent": "I3950.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "I6064.AG", "b": "I8740.AG.TW", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 206942, "parent": "I8740.AG.TW", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "JAA001.AG", "b": "JAG001.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 355143, "parent": "JAG001.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPSEX_MTDNA_EXCLUSION)"}
+{"a": "JinlianshanM15_4_3.SG", "b": "JinlianshanM15_4_4.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 117254, "parent": "JinlianshanM15_4_4.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "JinlianshanM15_4_6.AG", "b": "JinlianshanM15_5.AG.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 107301, "parent": "JinlianshanM15_4_6.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "JinlianshanM29_2.SG", "b": "JinlianshanM29_4_4.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 95447, "parent": "JinlianshanM29_2.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OSTEOLOGY_OR_C14)"}
+{"a": "KFJ016.AG", "b": "KFJ023.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 70525, "parent": "KFJ016.AG", "source": "Study 67 (VERIFIED_PC_LOCO_RESOLVED; TIER1_LOCO_VERIFIED)"}
+{"a": "KFJ016.AG", "b": "KFJ043.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 73280, "parent": "KFJ043.AG", "source": "Study 67 (VERIFIED_PC_LOCO_RESOLVED; TIER1_LOCO_VERIFIED)"}
+{"a": "KFJ039.AG", "b": "KFJ044.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 125505, "parent": "KFJ039.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "KFJ047.AG", "b": "KFJ054.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 124117, "parent": "KFJ054.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "KFJ049.AG", "b": "KFJ054.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 109038, "parent": "KFJ054.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "KFJ050.AG", "b": "KFJ054.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 108343, "parent": "KFJ054.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "KFJ051.AG", "b": "KFJ054.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 121664, "parent": "KFJ054.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "KH150197.SG", "b": "KH150198.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 57769, "parent": "KH150197.SG", "source": "Study 67 (VERIFIED_PC_LOCO_RESOLVED; TIER1_LOCO_VERIFIED)"}
+{"a": "KH150197.SG", "b": "KH150639.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 132029, "parent": "KH150197.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "KH150618.SG", "b": "KH150621.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 60117, "parent": "KH150621.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "KOB001.AG", "b": "KOB002.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 45542, "parent": "KOB002.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "KOB001.AG", "b": "KOB007.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 14116, "parent": "KOB007.AG", "source": "Study 67 (VERIFIED_PC_LOCO_RESOLVED; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO007.AG", "b": "LEO133.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 19281, "parent": "LEO133.AG", "source": "Study 67 (VERIFIED_PC_LOCO_RESOLVED; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO008.AG", "b": "LEO133.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 24824, "parent": "LEO133.AG", "source": "Study 67 (VERIFIED_PC_LOCO_RESOLVED; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO013.AG", "b": "LEO118.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 49749, "parent": "LEO118.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO020.AG", "b": "LEO036.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 164334, "parent": "LEO036.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO023.AG", "b": "LEO062.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 128396, "parent": "LEO023.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO023.AG", "b": "LEO128.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 148634, "parent": "LEO023.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO026.AG", "b": "LEO073.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 275346, "parent": "LEO073.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO036.AG", "b": "LEO139.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 165475, "parent": "LEO036.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO046.AG", "b": "LEO048.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 327153, "parent": "LEO046.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO047.AG", "b": "LEO073.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 48993, "parent": "LEO073.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO050.AG", "b": "LEO121.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 184930, "parent": "LEO050.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO052.AG", "b": "LEO113.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 148323, "parent": "LEO113.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO053.AG", "b": "LEO072.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 123808, "parent": "LEO072.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO056.AG", "b": "LEO095.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 227454, "parent": "LEO056.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO056.AG", "b": "LEO096.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 316128, "parent": "LEO056.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO058.AG", "b": "LEO097.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 410304, "parent": "LEO097.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO059.AG", "b": "LEO060.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 366378, "parent": "LEO059.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO067.AG", "b": "LEO093.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 155524, "parent": "LEO067.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO082.AG", "b": "LEO112.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 262279, "parent": "LEO082.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO087.AG", "b": "LEO088.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 373091, "parent": "LEO087.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO089.AG", "b": "LEO095.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 280694, "parent": "LEO095.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEO097.AG", "b": "LEO098.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 399830, "parent": "LEO097.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LEU044.AG", "b": "LEU061.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 174829, "parent": "LEU044.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "LP114_3.TW", "b": "LP114_4.TW", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 242272, "parent": "LP114_4.TW", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "Lapa01.AG", "b": "Lapa25.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 215843, "parent": "Lapa01.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MDH-656_MNT", "b": "MDH-661_MNT", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 303891, "parent": "MDH-661_MNT", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPSEX_MTDNA_EXCLUSION)"}
+{"a": "MGS003.AG", "b": "MGS483.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 60671, "parent": "MGS483.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS009.AG", "b": "MGS288.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 40869, "parent": "MGS009.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS013.AG", "b": "MGS426.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 176278, "parent": "MGS426.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS017.AG", "b": "MGS385.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 64196, "parent": "MGS017.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS022.AG", "b": "MGS417.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 86979, "parent": "MGS417.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS028.AG", "b": "MGS139.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 264417, "parent": "MGS139.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS029.AG", "b": "MGS030.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 150812, "parent": "MGS029.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS029.AG", "b": "MGS139.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 193935, "parent": "MGS139.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS036.AG", "b": "MGS040.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 72815, "parent": "MGS036.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS036.AG", "b": "MGS314.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 329228, "parent": "MGS036.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS037.AG", "b": "MGS067.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 293150, "parent": "MGS037.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS037.AG", "b": "MGS353.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 44789, "parent": "MGS037.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS038.AG", "b": "MGS185.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 272468, "parent": "MGS185.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS044.AG", "b": "MGS067.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 349326, "parent": "MGS067.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS047.AG", "b": "MGS082.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 48029, "parent": "MGS082.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS047.AG", "b": "MGS253.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 39618, "parent": "MGS253.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS051.AG", "b": "MGS060.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 130205, "parent": "MGS051.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS051.AG", "b": "MGS230.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 158070, "parent": "MGS051.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS053.AG", "b": "MGS062.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 27757, "parent": "MGS053.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS053.AG", "b": "MGS077.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 151327, "parent": "MGS053.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS079.AG", "b": "MGS253.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 45807, "parent": "MGS253.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_MENDELIAN_PROPAGATION)"}
+{"a": "MGS079.AG", "b": "MGS463.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 107166, "parent": "MGS079.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_MENDELIAN_PROPAGATION)"}
+{"a": "MGS101.AG", "b": "MGS237.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 102708, "parent": "MGS237.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS116.AG", "b": "MGS353.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 44893, "parent": "MGS353.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS124.AG", "b": "MGS439.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 135368, "parent": "MGS439.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS127.AG", "b": "MGS158.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 116621, "parent": "MGS127.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS139.AG", "b": "MGS175.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 190458, "parent": "MGS139.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS139.AG", "b": "MGS202.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 190244, "parent": "MGS139.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS167.AG", "b": "MGS312.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 54172, "parent": "MGS312.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS169.AG", "b": "MGS180.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 94742, "parent": "MGS180.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS188.AG", "b": "MGS392.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 190131, "parent": "MGS188.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS201.AG", "b": "MGS207.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 245384, "parent": "MGS201.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS238.AG", "b": "MGS239.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 223326, "parent": "MGS238.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS238.AG", "b": "MGS241.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 197975, "parent": "MGS238.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS240.AG", "b": "MGS315.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 267216, "parent": "MGS315.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS244.AG", "b": "MGS316.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 328210, "parent": "MGS316.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS245.AG", "b": "MGS253.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 33984, "parent": "MGS253.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS253.AG", "b": "MGS315.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 56483, "parent": "MGS253.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS253.AG", "b": "MGS316.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 57766, "parent": "MGS253.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS289.AG", "b": "MGS413.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 132669, "parent": "MGS413.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS306.AG", "b": "MGS417.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 94716, "parent": "MGS417.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS323.AG", "b": "MGS414.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 117384, "parent": "MGS414.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS328.AG", "b": "MGS417.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 88079, "parent": "MGS417.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MGS417.AG", "b": "MGS423.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 63330, "parent": "MGS423.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MJ-14.AG", "b": "UKR035AB.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 317583, "parent": "UKR035AB.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MJ-14.AG", "b": "UKR044.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 141095, "parent": "UKR044.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MX192.AG", "b": "MX197.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 183959, "parent": "MX197.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "MX195.AG", "b": "MX197.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 191250, "parent": "MX197.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NBR002.AG", "b": "NBR011.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 93549, "parent": "NBR002.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW004", "b": "NDW026", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 109005, "parent": "NDW026", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW004", "b": "NDW104", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 19478, "parent": "NDW004", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW004", "b": "NDW179", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 22445, "parent": "NDW179", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW008", "b": "NDW124", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 98117, "parent": "NDW008", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW008", "b": "NDW143", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 41721, "parent": "NDW008", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW009", "b": "NDW128", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 38559, "parent": "NDW128", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW011", "b": "NDW051", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 237274, "parent": "NDW011", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW011", "b": "NDW107", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 227204, "parent": "NDW011", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW012", "b": "NDW081", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 40651, "parent": "NDW012", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW012", "b": "NDW175", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 64144, "parent": "NDW012", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW015", "b": "NDW128", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 64391, "parent": "NDW128", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW017", "b": "NDW052", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 86248, "parent": "NDW052", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW019", "b": "NDW068", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 43543, "parent": "NDW019", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW019", "b": "NDW197", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 38168, "parent": "NDW019", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW022", "b": "NDW144", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 236141, "parent": "NDW022", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW025", "b": "NDW040", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 124689, "parent": "NDW025", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW026", "b": "NDW091", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 265801, "parent": "NDW026", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW028", "b": "NDW063", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 294448, "parent": "NDW028", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW032", "b": "NDW133", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 53399, "parent": "NDW032", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW032", "b": "NDW144", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 83305, "parent": "NDW032", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW036", "b": "NDW056", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 27136, "parent": "NDW036", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW036", "b": "NDW098", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 100006, "parent": "NDW036", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW036", "b": "NDW179", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 44878, "parent": "NDW036", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW038", "b": "NDW069", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 17374, "parent": "NDW038", "source": "Study 67 (VERIFIED_PC_LOCO_RESOLVED; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW038", "b": "NDW170", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 207257, "parent": "NDW170", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW039", "b": "NDW114", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 35328, "parent": "NDW039", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW040", "b": "NDW128", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 50366, "parent": "NDW128", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW042", "b": "NDW101", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 219066, "parent": "NDW042", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW042", "b": "NDW182", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 162207, "parent": "NDW042", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW042", "b": "NDW184", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 248353, "parent": "NDW042", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW043", "b": "NDW071", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 81137, "parent": "NDW071", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW044", "b": "NDW055", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 190157, "parent": "NDW055", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW044", "b": "NDW082", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 196517, "parent": "NDW082", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW053", "b": "NDW062", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 173249, "parent": "NDW053", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW053", "b": "NDW162", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 15809, "parent": "NDW053", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW056", "b": "NDW099", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 31049, "parent": "NDW099", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW057", "b": "NDW183", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 207400, "parent": "NDW183", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW057", "b": "NDW184", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 214494, "parent": "NDW184", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW062", "b": "NDW160", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 223585, "parent": "NDW160", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW066", "b": "NDW086", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 276184, "parent": "NDW086", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW068", "b": "NDW071", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 138174, "parent": "NDW068", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW068", "b": "NDW198", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 153716, "parent": "NDW068", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW084", "b": "NDW121", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 30934, "parent": "NDW084", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW084", "b": "NDW122", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 106988, "parent": "NDW084", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW088", "b": "NDW188", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 29192, "parent": "NDW188", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW089", "b": "NDW133", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 16957, "parent": "NDW133", "source": "Study 67 (VERIFIED_PC_LOCO_RESOLVED; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW091", "b": "NDW179", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 51735, "parent": "NDW179", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW096", "b": "NDW192", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 65693, "parent": "NDW192", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW096", "b": "NDW197", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 35454, "parent": "NDW197", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW098", "b": "NDW099", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 115292, "parent": "NDW099", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW099", "b": "NDW179", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 51775, "parent": "NDW099", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW101", "b": "NDW140", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 203293, "parent": "NDW140", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW114", "b": "NDW170", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 217387, "parent": "NDW170", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW140", "b": "NDW182", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 154718, "parent": "NDW140", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW140", "b": "NDW184", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 232974, "parent": "NDW140", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW141", "b": "NDW149", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 156091, "parent": "NDW141", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW141", "b": "NDW150", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 221279, "parent": "NDW141", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW152", "b": "NDW183", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 22498, "parent": "NDW183", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW152", "b": "NDW184", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 23126, "parent": "NDW184", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "NDW188", "b": "NDW189", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 31947, "parent": "NDW188", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "OBM006", "b": "OBM052", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 22638, "parent": "OBM006", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "OBM027", "b": "OBM031", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 340406, "parent": "OBM027", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "PTL002.AG", "b": "PTL003.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 87616, "parent": "PTL003.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OSTEOLOGY_OR_C14)"}
+{"a": "QLSZ1.AG", "b": "QLSZ2.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 536074, "parent": "QLSZ1.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "QLSZ10.AG", "b": "QLSZ3.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 345693, "parent": "QLSZ3.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "QLSZ12.AG", "b": "QLSZ2.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 137290, "parent": "QLSZ12.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "QLSZ13.AG", "b": "QLSZ3.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 263988, "parent": "QLSZ3.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "QLSZ3.AG", "b": "QLSZ7.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 249362, "parent": "QLSZ3.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKC043.AG", "b": "RKC044.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 150997, "parent": "RKC044.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF010.AG", "b": "RKF028.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 399678, "parent": "RKF028.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF011.AG", "b": "RKF099.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 273026, "parent": "RKF011.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF012.AG", "b": "RKF019.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 27029, "parent": "RKF012.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF015.AG", "b": "RKF120.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 409708, "parent": "RKF120.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF018.AG", "b": "RKF184.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 200622, "parent": "RKF018.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF023.AG", "b": "RKF120.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 383178, "parent": "RKF120.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF038.AG", "b": "RKF152.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 49812, "parent": "RKF152.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF053.AG", "b": "RKF077.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 258525, "parent": "RKF077.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF076.AG", "b": "RKF178.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 46502, "parent": "RKF076.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF077.AG", "b": "RKF124.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 266139, "parent": "RKF077.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF077.AG", "b": "RKF126.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 79326, "parent": "RKF077.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF077.AG", "b": "RKF196.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 265530, "parent": "RKF077.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF081.AG", "b": "RKF180.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 62346, "parent": "RKF180.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF099.AG", "b": "RKF152.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 50874, "parent": "RKF152.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF100.AG", "b": "RKF140.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 154776, "parent": "RKF140.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF104.AG", "b": "RKF108.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 166054, "parent": "RKF108.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF108.AG", "b": "RKF192.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 173817, "parent": "RKF108.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF118.AG", "b": "RKF152.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 55583, "parent": "RKF152.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF145.AG", "b": "RKF180.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 77295, "parent": "RKF180.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF152.AG", "b": "RKF156.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 47737, "parent": "RKF152.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF152.AG", "b": "RKF191.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 60250, "parent": "RKF152.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF156.AG", "b": "RKF235.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 83430, "parent": "RKF235.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF160.AG", "b": "RKF211.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 305252, "parent": "RKF211.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF174.AG", "b": "RKF176.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 122933, "parent": "RKF174.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF179.AG", "b": "RKF201.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 323876, "parent": "RKF179.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF240.AG", "b": "RKF273.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 132591, "parent": "RKF240.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "RKF242.AG", "b": "RKF267.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 60648, "parent": "RKF267.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "S10_S13.AG", "b": "S16.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 44678, "parent": "S10_S13.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "S10_S13.AG", "b": "S18_S20_S21_S22.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 662948, "parent": "S10_S13.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_SIBSHIP_TRIANGLE)"}
+{"a": "SA6002.AG", "b": "SIJ003.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 478178, "parent": "SIJ003.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "SDN008", "b": "SDN010", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 46290, "parent": "SDN008", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "SDN009", "b": "SDN010", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 242478, "parent": "SDN009", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "SDN013", "b": "SDN014", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 271349, "parent": "SDN013", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "SDN016", "b": "SDN019", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 290216, "parent": "SDN016", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "SDN017", "b": "SDN019", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 207268, "parent": "SDN017", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "SDN018", "b": "SDN025", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 102115, "parent": "SDN025", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "SIG003.A0101", "b": "SIG022.A0101.TF1.1", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 88656, "parent": "SIG022.A0101.TF1.1", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "SIJ002.AG", "b": "SIJ003.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 387983, "parent": "SIJ003.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "SKT009.AG", "b": "SKT010.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 93784, "parent": "SKT010.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "STMM01.AG", "b": "STMM02.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 192698, "parent": "STMM02.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "STMM02.AG", "b": "STMM03.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 37599, "parent": "STMM02.AG", "source": "Study 67 (VERIFIED_PC_LOCO_RESOLVED; TIER1_LOCO_VERIFIED)"}
+{"a": "STMM02.AG", "b": "STMM07.AG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 180105, "parent": "STMM02.AG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "SZRV-212.SG", "b": "SZRV-67.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 634750, "parent": "SZRV-67.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "TSV004_ss", "b": "TSV009_ss", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 29028, "parent": "TSV009_ss", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OPPSEX_MTDNA_EXCLUSION)"}
+{"a": "UKR090-I.SG", "b": "UKR091.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 68409, "parent": "UKR090-I.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "VEM006", "b": "VEM013", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 235166, "parent": "VEM013", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "VK110.SG", "b": "VK111.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 374532, "parent": "VK111.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "VK111.SG", "b": "VK230.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 405660, "parent": "VK111.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "WBK05.SG", "b": "WBK06.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 514303, "parent": "WBK06.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "WBK05.SG", "b": "WBK16.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 533149, "parent": "WBK16.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "WBK15.SG", "b": "WBK22.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 481138, "parent": "WBK22.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "WBK15.SG", "b": "WBK30.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 338958, "parent": "WBK30.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "WBK19.SG", "b": "WBK22.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 406396, "parent": "WBK22.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "WBK19.SG", "b": "WBK30.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 286053, "parent": "WBK30.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "XingyiM11.SG", "b": "XingyiM14.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 113561, "parent": "XingyiM11.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_OSTEOLOGY_OR_C14)"}
+{"a": "poz659.SG", "b": "poz660.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 229139, "parent": "poz659.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "poz662.SG", "b": "poz663.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 8351, "parent": "poz663.SG", "source": "Study 67 (VERIFIED_PC_LOCO_RESOLVED; TIER1_LOCO_VERIFIED)"}
+{"a": "poz662.SG", "b": "poz665.SG", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 33431, "parent": "poz665.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}
+{"a": "ukr159.SG", "b": "ukr161.TW", "copy": "unknown", "detection": null, "evidence": "parent_child", "kind": "arm", "markers": 24458, "parent": "ukr159.SG", "source": "Study 67 (VERIFIED_PC_GLOBAL_STRONG; TIER1_LOCO_VERIFIED)"}

@@ -1,0 +1,511 @@
+pair_a	pair_b	source	panel_a	site_a	all_delta	tv_delta	all_mean_p2	tv_mean_p2	queue_category	aadr_1d_labels
+95JJLM09.AG	95JJLM10.AG	VERIFIED_FULL_SIB	east_asia_plains_ne_jp_kr	Jiangjialiang (Hebei Province, Zhangjiakou City, Yangyuan County, Dongcheng Town, east of Xishuidi Village)	53.326	12.447	0.2377	0.2493	UNANNOTATED_LINK	
+A181014.AG	A181019.AG	VERIFIED_FULL_SIB	carpathian_migration	Kecskemét-Mindszenti-dűlő-2 (Bács-Kiskun County, Kecskemét)	212.802	90.783	0.2937	0.2976	AADR_GENERIC_1D	1.0d
+A1820.AG	A1822.AG	VERIFIED_FULL_SIB	carpathian_migration	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	65.723	14.764	0.2366	0.2239	UNANNOTATED_LINK	
+AHPS143.SG	AHPS144.SG	VERIFIED_FULL_SIB	carpathian_migration	Sárbogárd-Tringer-tanya (Fejér County, Sárbogárd)	78.916	27.8	0.2583	0.2638	AADR_GENERIC_1D	1.0d
+AHPS204W.SG	AHPS206W.SG	VERIFIED_FULL_SIB	carpathian_migration	Bodajk-Homoki-dűlő (Fejér County, Mór)	93.26	36.422	0.2186	0.2147	AADR_GENERIC_1D	1.0d
+AITI_119.AG	AITI_120.AG.SG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Kleinaitingen-Gewerbegebiet-Nord (Bayern, Schwaben, Augsburg-Landkreis)	118.607	53.812	0.1974	0.2388	UNANNOTATED_LINK	
+AITI_70.AG.SG	AITI_72.AG.SG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Kleinaitingen-Gewerbegebiet-Nord (Bayern, Schwaben, Augsburg-Landkreis)	182.152	66.28	0.2831	0.3007	UNANNOTATED_LINK	
+AKB001.AG	NUR002.AG	VERIFIED_FULL_SIB	iron_age_kazakhstan	Akbeit-1 (Karaganda Region, Qarqaralı District)	200.736	100.559	0.1729	0.163	AADR_GENERIC_1D	1.0d
+AND-128_MNT	AND-138_MNT	VERIFIED_FULL_SIB	sarmatian_wielbark	Nagyút dűlő M43, 43. lh	170.273	101.938	0.1997	0.2144	UNANNOTATED_LINK	
+Aes12.AG	Aes19.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Aesch (Basel-Landschaft, Laufen)	94.338	30.945	0.2112	0.2295	AADR_GENERIC_1D	1.0d
+Anapa-10.SG	Anapa-11.SG	VERIFIED_FULL_SIB	carpathian_migration	Andreyevskaya-Shhel (Krasnodar Krai, Anapa Municipality, Gostagayevskaya Village)	153.096	115.548	0.2067	0.2291	AADR_GENERIC_1D	1.0d
+BBC004	BBC034	VERIFIED_FULL_SIB	slavic_period	Bubi's cave	217.675	104.134	0.2177	0.2203	UNANNOTATED_LINK	
+BLG-M13-69.SG	BLG-M13-88.SG	VERIFIED_FULL_SIB	east_asia_plains_ne_jp_kr	Baligang (Nanyang, Dengzhou)	150.709	30.598	0.2981	0.2968	UNANNOTATED_LINK	
+BLH447.SG	CGG_2_022424.SG	VERIFIED_FULL_SIB	iron_age_nw_europe	"Bucy-le-Long ""la Heronnière"" (Hauts-de-France Region, Aisne Department, Soissons Arrondissement)"	99.151	17.498	0.2404	0.2831	UNANNOTATED_LINK	
+BQ4620.AG	BQ4621.AG	VERIFIED_FULL_SIB	east_asia_plains_ne_jp_kr	BeiQian (Qingdao, Jimo)	140.165	47.206	0.3328	0.3154	AADR_GENERIC_1D	1.0d
+BRC007_Brucken	BRC053_Brucken	VERIFIED_FULL_SIB	slavic_period	Brücken	59.096	20.455	0.2374	0.2776	UNANNOTATED_LINK	
+BUR003.AG	TMI001.AG	VERIFIED_FULL_SIB	xiongnu_mongolia	Burkhan-Tolgoi (Arkhangai Province, Ögiinuur District, Tamiryn Ulaan Khoshuu)	89.706	36.97	0.2318	0.2698	AADR_GENERIC_1D	1.0d
+C1220.AG	C1227.AG	VERIFIED_FULL_SIB	xinjiang	Jierzankale (Jirzankal) (Xinjiang, Kashi (Kashgar) Region, Tashikuergan (Taxkorgan) County)	133.808	49.14	0.2603	0.2493	UNANNOTATED_LINK	
+CGG_2_021738.SG	CGG_2_021846.SG	VERIFIED_FULL_SIB	iron_age_nw_europe	Radovesice_II (UstiRegion)	73.206	20.942	0.1974	0.2009	UNANNOTATED_LINK	
+CGG_2_021839.SG	I17145.AG	VERIFIED_FULL_SIB	iron_age_nw_europe	Radovesice_II (UstiRegion)	321.407	145.052	0.3379	0.366	UNANNOTATED_LINK	
+CGG_2_021846.SG	I17143.AG	VERIFIED_FULL_SIB	iron_age_nw_europe	Radovesice_II (UstiRegion)	114.945	47.274	0.2146	0.2505	UNANNOTATED_LINK	
+CGG_2_022429.SG	CGG_2_022430.SG	VERIFIED_FULL_SIB	iron_age_nw_europe	Bucy_le_Long (Aisne_Haut_de_France)	228.342	154.682	0.1881	0.2081	UNANNOTATED_LINK	
+CGG_2_022436.SG	CGG_2_022465.SG	VERIFIED_FULL_SIB	iron_age_nw_europe	Bucy_le_Long (Aisne_Haut_de_France)	130.546	54.472	0.227	0.2271	UNANNOTATED_LINK	
+CGG_2_023660.SG	CGG_2_023698.SG	VERIFIED_FULL_SIB	iron_age_nw_europe	Les_Moidons (Bourgogne_Franche_Compt)	261.651	148.219	0.294	0.2912	UNANNOTATED_LINK	
+CGG_2_023664.SG	CGG_2_023723.SG	VERIFIED_FULL_SIB	iron_age_nw_europe	Les_Moidons (Bourgogne_Franche_Compt)	240.767	151.557	0.2045	0.2371	UNANNOTATED_LINK	
+CGG_2_106507.SG	CGG_2_106508.SG	VERIFIED_FULL_SIB	iron_age_nw_europe	Sdr.Tranders (Jutland/ Aalborg)	59.596	14.406	0.577	0.4581	UNANNOTATED_LINK	
+COR001.AG	COR002.AG	VERIFIED_FULL_SIB	roman_italy	Corona Moltana/ Zarau (Sardinia, Sassari, Bonnanaro)	233.893	110.989	0.2751	0.2855	AADR_GENERIC_1D	1.0d
+CSK052.AG	CSK067.AG	VERIFIED_FULL_SIB	carpathian_migration	Csokorgasse (Vienna)	126.676	28.62	0.185	0.1944	AADR_LABELED_SIBLING	1.0d brothers
+CSK064.AG	CSK077.AG	VERIFIED_FULL_SIB	carpathian_migration	Csokorgasse (Vienna)	102.571	36.834	0.2044	0.2137	AADR_LABELED_SIBLING	1.0d siblings
+DA55.SG	DA56.SG	VERIFIED_FULL_SIB	steppe_altai	Uchkun (Tian Shan, Central Steppe, Naryn Region, Naryn)	214.477	100.093	0.1503	0.1717	UNANNOTATED_LINK	
+DevilsGate.SG	NEO236.SG	VERIFIED_FULL_SIB	siberia_far_east	Devil's-Gate-Cave (Primorsky Krai, Dalnegorsk Municipality, Dalnegorsk Village)	101.467	42.119	0.3091	0.319	UNANNOTATED_LINK	
+GFW002.003.AG	GFW007.AG	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Gross Fredenwalde (Brandenburg, Brandenburg, Uckermark)	17.988	13.813	0.1668	0.2252	UNANNOTATED_LINK	
+GaozhaiM4_14.AG	GaozhaiM4_5.AG	VERIFIED_FULL_SIB	east_asia_tibet_sw	Gaozhai (Yunnan, West_YN)	203.586	111.633	0.2565	0.2715	UNANNOTATED_LINK	
+HNJ015.AG	HNJ026.AG	VERIFIED_FULL_SIB	carpathian_migration	Hajdúnánás (Hajdú-Bihar County, Hajdúnánás)	214.306	112.109	0.2028	0.2005	AADR_LABELED_SIBLING	1.0d sisters
+I0114.AG	I0117.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Esperstedt (Saxony-Anhalt, Saalekreis)	187.502	110.727	0.1942	0.2569	AADR_GENERIC_1D	1.0d
+I10009.AG	I10356.AG	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Polgár-Basatanya (Hajdú-Bihar County, Hajdúnánás)	205.474	97.99	0.2482	0.2491	AADR_LABELED_SIBLING	1.0d siblings
+I10014.AG	I10129.AG	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Polgár-Csőszhalom (Hajdú-Bihar County, Hajdúnánás)	202.773	97.373	0.2246	0.2438	AADR_LABELED_SIBLING	1.0d sisters
+I10017.AG	I16529.AG	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Polgár-Csőszhalom (Hajdú-Bihar County, Hajdúnánás)	175.889	61.155	0.203	0.2227	AADR_LABELED_SIBLING	1.0d sisters
+I1053.SG	I1054.AG	VERIFIED_FULL_SIB	siberia_far_east	Kamenny-Ambar-5 (Chelyabinsk Oblast, Kartalinsky District, Yuzhno-Stepnoe Village)	258.232	84.932	0.2545	0.228	AADR_GENERIC_1D	1.0d
+I1056.AG	I1057.AG	VERIFIED_FULL_SIB	siberia_far_east	Kamenny-Ambar-5 (Chelyabinsk Oblast, Kartalinsky District, Yuzhno-Stepnoe Village)	187.836	87.1	0.2348	0.257	AADR_GENERIC_1D	1.0d
+I1056.AG	I1058.AG	VERIFIED_FULL_SIB	siberia_far_east	Kamenny-Ambar-5 (Chelyabinsk Oblast, Kartalinsky District, Yuzhno-Stepnoe Village)	136.27	30.372	0.2883	0.2634	AADR_GENERIC_1D	1.0d
+I1057.AG	I1058.AG	VERIFIED_FULL_SIB	siberia_far_east	Kamenny-Ambar-5 (Chelyabinsk Oblast, Kartalinsky District, Yuzhno-Stepnoe Village)	170.294	82.084	0.1823	0.2083	AADR_GENERIC_1D	1.0d
+I10769.AG	I10770.AG	VERIFIED_FULL_SIB	mediterranean	Tel Megiddo (Jezreel Valley)	201.389	121.965	0.232	0.228	AADR_LABELED_SIBLING	1.0d brothers
+I10928.AG	I10929.AG	VERIFIED_FULL_SIB	americas	Cable Bogotá (Cundinamarca, Bogotá)	149.164	64.017	0.3219	0.3434	UNANNOTATED_LINK	
+I11030.AG	I8450.AG	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Murzikha-2 (Tatarstan, Alexeyevsky District, Mokrye Kurnali Village)	196.75	63.883	0.2621	0.2025	AADR_LABELED_SIBLING	1.0d brothers
+I11094.AG	I11095.AG	VERIFIED_FULL_SIB	medieval_mediterranean	Tell el-Hesi (Southern District, Ashkelon)	195.115	64.643	0.2726	0.2718	AADR_LABELED_SIBLING	1.0d sisters
+I11160.AG	I14185.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Praha-Jinonice (Prague Region, Prague District, Prague-5)	161.517	57.128	0.1586	0.1944	AADR_LABELED_SIBLING	1.0d brothers
+I11747.AG	I13100.AG	VERIFIED_FULL_SIB	siberia_far_east	Tuzovskie-Bugry-1 (Vasino-5) (Altai Krai, Pervomaysky District)	142.168	48.233	0.2698	0.2591	AADR_LABELED_SIBLING	1.0d brothers
+I11747.AG	I13811.AG	VERIFIED_FULL_SIB	siberia_far_east	Tuzovskie-Bugry-1 (Vasino-5) (Altai Krai, Pervomaysky District)	106.324	56.354	0.181	0.1992	AADR_LABELED_SIBLING	1.0d brothers
+I11933.AG	I21824.AG	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Polgár-Ferenci-hát (Hajdú-Bihar County, Hajdúnánás)	181.101	59.405	0.2225	0.2023	AADR_GENERIC_1D	1.0d
+I12260.AG	I12292.AG	VERIFIED_FULL_SIB	steppe_altai	Ksirov (Khatlon Region, Qabodiyon District)	52.865	11.066	0.1753	0.1875	AADR_GENERIC_1D	1.0d
+I12687.AG	I24088.AG.TW	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Krivyansky-9 (Rostov Oblast, Oktyabrsky District, Krivyanskaya Village)	185.166	108.675	0.216	0.2551	AADR_LABELED_SIBLING	1.0d brothers
+I12724.AG	I12725.AG	VERIFIED_FULL_SIB	americas	Loteo 5 Santa Rosa de Calamuchita (Córdoba Province, Calamuchita Dpto.)	164.608	86.462	0.3013	0.2916	AADR_LABELED_SIBLING	1.0d sisters
+I12757.AG	I12760.AG	VERIFIED_FULL_SIB	americas	Punta de la Peña 9 (Catamarca Province, Antofagasta de la Sierra Dpto.)	69.849	18.925	0.3099	0.3005	AADR_LABELED_SIBLING	1.0d siblings
+I13100.AG	I13811.AG	VERIFIED_FULL_SIB	siberia_far_east	Tuzovskie-Bugry-1 (Vasino-5) (Altai Krai, Pervomaysky District)	164.293	96.456	0.2412	0.2519	AADR_LABELED_SIBLING	1.0d brothers
+I13189.AG	I13203.AG	VERIFIED_FULL_SIB	americas	El Soco (Southeast Coast, San Pedro de Macorís, Ramón Santana, Playa Nueva Romana)	135.933	63.276	0.1695	0.2347	AADR_LABELED_SIBLING	1.0d siblings
+I13873.AG	I13875.AG	VERIFIED_FULL_SIB	swahili_coast	Makwasinyi (Taita-Taveta)	131.929	42.219	0.3119	0.3519	AADR_LABELED_SIBLING	1.0d brothers
+I14065.AG	I14619.AG	VERIFIED_FULL_SIB	lake_sevan	Bagheri-Tchala (Lori Province, Tumanyan Municipality)	188.244	104.659	0.2511	0.2838	AADR_LABELED_SIBLING	1.0d brothers
+I14147.AG	I16522.AG	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Aszód-Papiföldek (Pest County, Aszód)	64.172	21.712	0.2221	0.2433	AADR_LABELED_SIBLING	1.0d siblings
+I14178.AG	I16007.AG	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Nitra-Horné-Krškany (Nitra Region, Nitra District, Nitra)	200.247	132.769	0.2863	0.3284	AADR_LABELED_SIBLING	1.0d siblings
+I14188.AG	I14585.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Praha-Jinonice (Prague Region, Prague District, Prague-5)	170.076	70.724	0.2175	0.2236	AADR_LABELED_SIBLING	1.0d siblings
+I14351.AG	I14352.AG	VERIFIED_FULL_SIB	iron_age_nw_europe	Wattle Syke (England, West Yorkshire)	189.773	72.072	0.2505	0.2536	AADR_LABELED_SIBLING	1.0d sisters
+I14784.SG	I14789.AG	VERIFIED_FULL_SIB	aegean_anatolia_ba	Oylum Höyük (Southeast Turkey, Kilis)	158.048	85.396	0.233	0.2702	AADR_LABELED_SIBLING	1.0d siblings
+I14785.AG	I14786.AG	VERIFIED_FULL_SIB	aegean_anatolia_ba	Oylum Höyük (Southeast Turkey, Kilis)	94.957	44.535	0.246	0.2887	AADR_LABELED_SIBLING	1.0d siblings
+I15339.AG	I8092.AG	VERIFIED_FULL_SIB_LOCO	americas	Cemetery for Enslaved at Catoctin Furnace (Maryland)					AADR_GENERIC_1D	1.0d
+I15339.AG	I8093.AG.TW	VERIFIED_FULL_SIB_LOCO	americas	Cemetery for Enslaved at Catoctin Furnace (Maryland)					AADR_GENERIC_1D	1.0d
+I15463.AG	I15744.AG	VERIFIED_FULL_SIB	roman_balkans	Trogir (Split-Dalmatia County, Grad Trogir, Matije Gupca 15)	202.394	103.585	0.2305	0.2482	AADR_LABELED_SIBLING	1.0d sisters
+I15590.AG	I16687.AG	VERIFIED_FULL_SIB	americas	La Caleta (Santo Domingo, Boca Chica)	148.124	60.015	0.2508	0.298	AADR_LABELED_SIBLING	1.0d siblings
+I16110.AG	I7958.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Praha-Stodůlky-Malá-Ohrada (Prague Region, Prague District, Prague-5)	113.049	32.411	0.2059	0.2375	AADR_LABELED_SIBLING	1.0d siblings
+I16256.AG	I17633.AG	VERIFIED_FULL_SIB	punic_greek_med	Çinamak (Northern Albania, Kukës County, Kukës Municipality, Surroj)	90.748	17.246	0.2683	0.2737	AADR_GENERIC_1D	1.0d
+I1722.AG	I2056.AG	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Unakozovskaya (Adygea Republic of, Maykopsky District)	71.438	21.34	0.2105	0.2623	AADR_LABELED_SIBLING	1.0d siblings
+I17475.AG	I6256.AG	VERIFIED_FULL_SIB	nubia_kulubnarti	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)	103.387	17.68	0.2847	0.297	AADR_LABELED_SIBLING	1.0d siblings
+I17910.AG	I21897.AG	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Polgár-Ferenci-hát (Hajdú-Bihar County, Hajdúnánás)	239.461	149.714	0.2644	0.2812	AADR_LABELED_SIBLING	1.0d siblings
+I17940.AG	I18637.AG	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Rákóczifalva-Bivaly-Tó (Jász-Nagykun-Szolnok County, Szolnok)	152.872	42.242	0.2128	0.2353	AADR_LABELED_SIBLING	1.0d brothers
+I18490.AG	I18492.AG	VERIFIED_FULL_SIB	iron_age_nw_europe	Markotabödöge-Mohos-tóra-dűlő (Győr-Moson-Sopron County, Csorna)	190.195	104.105	0.257	0.2719	AADR_LABELED_SIBLING	1.0d brothers
+I18509.AG	I6324.AG	VERIFIED_FULL_SIB	nubia_kulubnarti	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)	123.494	24.012	0.2179	0.2169	AADR_LABELED_SIBLING	1.0d sisters
+I18660.AG	I21902.AG	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Polgár-Ferenci-hát (Hajdú-Bihar County, Hajdúnánás)	171.73	65.807	0.2823	0.2911	AADR_LABELED_SIBLING	1.0d siblings
+I18830.AG	I18831.AG	VERIFIED_FULL_SIB	punic_greek_med	Velim-Kosa (Zadar County, Grad Benkovac)	176.426	69.088	0.2804	0.2728	AADR_LABELED_SIBLING	1.0d brothers
+I19260.AG	I19261.TW	VERIFIED_FULL_SIB	americas	Santa Rosa de Tastil (Salta Province, Rosario de Lerma Dpto.)	185.456	70.701	0.3326	0.3086	AADR_GENERIC_1D	1.0d
+I19360.AG	I19363.AG	VERIFIED_FULL_SIB	iron_age_nw_europe	Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)	116.361	38.691	0.2457	0.2544	AADR_LABELED_SIBLING	1.0d brothers
+I20140.AG	I20141.AG	VERIFIED_FULL_SIB	medieval_mediterranean	Stratonikeia-and-Lagina (Muğla, Yatağan)	189.711	78.518	0.2114	0.2016	AADR_LABELED_SIBLING	1.0d sisters
+I20226.AG	I20229.AG	VERIFIED_FULL_SIB	punic_greek_med	Değirmendere (Muğla, Yatağan)	133.47	77.055	0.1824	0.204	AADR_LABELED_SIBLING	1.0d sisters
+I2055.AG	I2056.AG	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Unakozovskaya (Adygea Republic of, Maykopsky District)	96.468	19.779	0.2204	0.2562	AADR_LABELED_SIBLING	1.0d siblings
+I21058.AG	I21059.AG	VERIFIED_FULL_SIB	iron_age_nw_europe	Tongeren-Beukenbergweg (Vlaams Gewest, Limburg)	185.026	97.737	0.2276	0.2751	AADR_LABELED_SIBLING	1.0d siblings
+I21841.AG	I21843.AG	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Polgár-Ferenci-hát (Hajdú-Bihar County, Hajdúnánás)	206.268	116.538	0.2636	0.2793	AADR_LABELED_SIBLING	1.0d brothers
+I2189.AG	I2200.AG	VERIFIED_FULL_SIB	mediterranean	Tel Megiddo (Jezreel Valley)	52.518	10.483	0.2479	0.2913	AADR_GENERIC_1D	1.0d
+I22103.AGTW	I23273.AG	VERIFIED_FULL_SIB	roman_iberia	Castelló, La Vilanova d'Alcolea, L'Hostalot-Ildum	103.248	20.354	0.2584	0.2549	UNANNOTATED_LINK	
+I22935.AG	I5684.AG	VERIFIED_FULL_SIB	balkans_adriatic_ia	Dolge njive (Šmarješke Toplice)	230.669	107.302	0.2511	0.2795	AADR_LABELED_SIBLING	1.0d siblings
+I22935.AG	I5685.AG	VERIFIED_FULL_SIB	balkans_adriatic_ia	Dolge njive (Šmarješke Toplice)	180.836	82.273	0.2929	0.2804	AADR_LABELED_SIBLING	1.0d siblings
+I22935.AG	I5686.AG	VERIFIED_FULL_SIB	balkans_adriatic_ia	Dolge njive (Šmarješke Toplice)	216.747	85.066	0.2995	0.2862	AADR_LABELED_SIBLING	1.0d siblings
+I23568.AG	I23655.AG.TW	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Vesely (Rostov Oblast, Vesyolovsky District)	237.114	142.751	0.3114	0.2937	AADR_LABELED_SIBLING	1.0d brothers
+I23722.AG	I23726.AG	VERIFIED_FULL_SIB	americas	Nueva Esperanza (Cundinamarca, Bogotá)	127.888	45.794	0.2618	0.279	UNANNOTATED_LINK	
+I24016.AG	I30411.TW	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Asparn Schletz (Niederösterreich, Mistelbach)	138.586	57.34	0.2101	0.1922	AADR_LABELED_SIBLING	1.0d siblings
+I24247.AG	I24574.AG	VERIFIED_FULL_SIB	pacific		149.366	68.683	0.2951	0.2985	AADR_LABELED_SIBLING	1.0d sisters
+I24261.AG	I24529.AG	VERIFIED_FULL_SIB	pacific		132.202	71.681	0.2179	0.2365	AADR_LABELED_SIBLING	1.0d brothers
+I24339.AG	I24502.AG	VERIFIED_FULL_SIB	pacific		181.832	62.159	0.3004	0.3161	AADR_LABELED_SIBLING	1.0d siblings
+I24499.AG	I24503.AG	VERIFIED_FULL_SIB	pacific		152.45	97.044	0.2047	0.2368	AADR_LABELED_SIBLING	1.0d brothers
+I24525.AG	I24585.AG	VERIFIED_FULL_SIB	pacific		105.152	66.354	0.2318	0.2337	AADR_LABELED_SIBLING	1.0d sisters
+I24605.AG	I24606.AG	VERIFIED_FULL_SIB	pacific		145.429	96.884	0.2529	0.2966	AADR_LABELED_SIBLING	1.0d brothers
+I24906.AG	I25332.AG	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Asparn Schletz (Niederösterreich, Mistelbach)	232.241	124.837	0.1724	0.1783	AADR_GENERIC_1D	1.0d;1.0d siblings
+I26230.AG	I26303.AG	VERIFIED_FULL_SIB	central_asia_bmac_steppe	Kumsay (Kyryk-Oba) (Aqtöbe Region, Muğaljar District)	113.415	41.14	0.2453	0.3166	AADR_LABELED_SIBLING	1.0d brothers
+I26702.AG	I26708.AG	VERIFIED_FULL_SIB	roman_balkans	Trogir-Dragulin (Split-Dalmatia County, Grad Trogir)	174.314	123.787	0.2307	0.2675	AADR_LABELED_SIBLING	1.0d siblings
+I29883.TW	I29884.TW	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Rákóczifalva-Bivaly-Tó (Jász-Nagykun-Szolnok County, Szolnok)	240.652	136.284	0.2792	0.2819	AADR_LABELED_SIBLING	1.0d brothers
+I29883.TW	I29885.TW	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Rákóczifalva-Bivaly-Tó (Jász-Nagykun-Szolnok County, Szolnok)	163.442	116.152	0.2567	0.2577	AADR_LABELED_SIBLING	1.0d brothers
+I29884.TW	I29885.TW	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Rákóczifalva-Bivaly-Tó (Jász-Nagykun-Szolnok County, Szolnok)	255.845	107.752	0.2377	0.2245	AADR_LABELED_SIBLING	1.0d brothers
+I30480.TW	I30481.TW	VERIFIED_FULL_SIB	oceania_isea	Man Nadol - Peinioar (Caroline Islands, Pohnpei, Temwen Island)	265.502	161.28	0.3191	0.3642	AADR_LABELED_SIBLING	1.0d brothers
+I33808.TW	I33885.TW	VERIFIED_FULL_SIB	roman_balkans	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	239.963	136.076	0.1781	0.2034	AADR_LABELED_SIBLING	1.0d siblings
+I3387.SG	RISE511.SG	VERIFIED_FULL_SIB	siberia_far_east	Afanasieva Gora (Khakassia Republic of, Bogradsky District, Pervomayskoye Village)	164.941	92.627	0.2082	0.2277	AADR_GENERIC_1D	1.0d;1.0d siblings
+I34292.TW	I34297.TW	VERIFIED_FULL_SIB	roman_balkans	Hvar-Radošević (Split-Dalmatia County, Grad Hvar)	227.677	145.044	0.2394	0.2528	AADR_GENERIC_1D	1.0d
+I35806.TW	I37256.TW	VERIFIED_FULL_SIB	roman_iberia	Cordoba, Lucena, Cortijo Coracho Basilica	190.046	66.949	0.2015	0.2033	UNANNOTATED_LINK	
+I3588.AG	I3599.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Stkr -Straubing (Bayern, Niederbayern, Straubing-Kreisfreie Stadt)	50.636	11.866	0.2518	0.2601	AADR_GENERIC_1D	1.0d
+I3707.AG	I6461.AG	VERIFIED_FULL_SIB	mediterranean	Baq'ah (Balqa, Ardhah)	168.741	74.684	0.2199	0.2202	AADR_LABELED_SIBLING	1.0d siblings
+I3735.AG	I8078.AG	VERIFIED_FULL_SIB	oceania_isea	Blihun site (Eastern Taiwan, Hanben)	75.109	21.987	0.3017	0.3471	AADR_GENERIC_1D	1.0d
+I3949.SG	I6714.SG	VERIFIED_FULL_SIB	siberia_far_east	Karasuk-3 (Khakassia Republic of, Bogradsky District, Pervomayskoye Village)	240.537	173.886	0.1968	0.2316	AADR_LABELED_SIBLING	1.0d brothers
+I4478.AG	I4481.AG	VERIFIED_FULL_SIB	aegean_anatolia_ba	Tatika (Southeast, Şırnak, Güçlükonak, Koçtepe köyü)	180.108	88.388	0.2534	0.2633	AADR_LABELED_SIBLING	1.0d siblings
+I4887.AG	I4888.SG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Praha-Kobylisy-Ke-Stírce (Prague Region, Prague District, Prague-8)	222.317	116.23	0.242	0.2622	AADR_LABELED_SIBLING	1.0d brothers
+I5319.SG	I5320.AG	VERIFIED_FULL_SIB_LOCO	americas	Tochak McGrath (Alaska, western interior, Upper Kuskokwim River)					AADR_UNSEEN_EXPLICIT_PC	1.0d father-son(orderUnknown)
+I5319.SG	I5321.AG	VERIFIED_FULL_SIB	americas	Tochak McGrath (Alaska, western interior, Upper Kuskokwim River)	110.232	73.177	0.1896	0.2364	UNANNOTATED_LINK	
+I5320.AG	I5321.AG	VERIFIED_FULL_SIB	americas	Tochak McGrath (Alaska, western interior, Upper Kuskokwim River)	117.447	72.501	0.2314	0.2799	UNANNOTATED_LINK	
+I5660.AG	I6624.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Irlbach-LKR (Bayern, Niederbayern, Straubing-Bogen)	77.975	13.126	0.2956	0.2824	AADR_GENERIC_1D	1.0d
+I5684.AG	I5685.AG	VERIFIED_FULL_SIB	balkans_adriatic_ia	Dolge njive (Šmarješke Toplice)	205.069	155.546	0.2699	0.2608	AADR_LABELED_SIBLING	1.0d siblings
+I5684.AG	I5686.AG	VERIFIED_FULL_SIB	balkans_adriatic_ia	Dolge njive (Šmarješke Toplice)	256.084	162.17	0.2827	0.2868	AADR_LABELED_SIBLING	1.0d siblings
+I5685.AG	I5686.AG	VERIFIED_FULL_SIB	balkans_adriatic_ia	Dolge njive (Šmarješke Toplice)	105.027	71.471	0.1819	0.2265	AADR_LABELED_SIBLING	1.0d siblings
+I5869.AG	I5870.AG.TW	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Vilnianka (Zaporizhia Oblast, Zaporizhia District, Vilniansk Municipality)	119.72	24.525	0.2667	0.2829	AADR_GENERIC_1D	1.0d
+I6058.AG	I6067.SG	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Ekaterinovskiy-Mys (Samara Oblast, Bezenchuksky District, Ekaterinovka Village)	206.735	87.31	0.277	0.238	AADR_LABELED_SIBLING	1.0d brothers
+I6060.AG	I8286.TW	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Ekaterinovskiy-Mys (Samara Oblast, Bezenchuksky District, Ekaterinovka Village)	157.59	80.182	0.2834	0.3265	AADR_LABELED_SIBLING	1.0d siblings
+I6065.AG	I6066.SG	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Ekaterinovskiy-Mys (Samara Oblast, Bezenchuksky District, Ekaterinovka Village)	155.688	100.342	0.2492	0.2777	AADR_LABELED_SIBLING	1.0d brothers
+I6068.SG	I8288.AG	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Ekaterinovskiy-Mys (Samara Oblast, Bezenchuksky District, Ekaterinovka Village)	243.548	124.959	0.2186	0.2273	AADR_LABELED_SIBLING	1.0d brothers
+I6299.AG	I6739.AG	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Khvalynsk-2 (Saratov Oblast, Khvalynsky District, Khvalynsk Town)	124.818	62.871	0.2194	0.2089	AADR_LABELED_SIBLING	1.0d brothers
+I6407.AG	I6734.AG	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Khvalynsk-2 (Saratov Oblast, Khvalynsky District, Khvalynsk Town)	166.62	86.209	0.2158	0.2385	AADR_LABELED_SIBLING	1.0d siblings
+I6904.AG.TW	I8742.AG.TW	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Maksimovka-1 (Samara Oblast, Neftegorsky District, Maksimovka Village)	216.703	81.246	0.2843	0.3085	AADR_GENERIC_1D	1.0d
+I7041.AG	I7043.SG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Szigetszentmiklós-Üdülősor (Pest County, XXI kerület)	149.948	40.121	0.2884	0.2742	AADR_LABELED_SIBLING	1.0d brothers
+I7214.AG	I7289.SG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Radovesice (Ústecký Region, Litoměřice District)	229.55	123.029	0.1857	0.2286	AADR_LABELED_SIBLING	1.0d siblings
+I7271.AG	I7278.SG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Brandýsek (Central Bohemian Region, Kladno District)	85.129	30.944	0.2265	0.2621	AADR_LABELED_SIBLING	1.0d brothers
+I8085.AG	I8097.AG	VERIFIED_FULL_SIB_LOCO	americas	Cemetery for Enslaved at Catoctin Furnace (Maryland)					AADR_LABELED_SIBLING	1.0d siblings
+I8092.AG	I8093.AG.TW	VERIFIED_FULL_SIB_LOCO	americas	Cemetery for Enslaved at Catoctin Furnace (Maryland)					AADR_LABELED_SIBLING	1.0d siblings
+I8366.AG.TW	I8367.AG	VERIFIED_FULL_SIB	roman_anatolia	İznik-Basilica (Marmara, Bursa, İznik)	168.469	74.478	0.2728	0.2519	AADR_LABELED_SIBLING	1.0d brothers
+I8446.AG	I8447.AG	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Maksimovka-1 (Samara Oblast, Neftegorsky District, Maksimovka Village)	134.79	62.134	0.1909	0.2069	AADR_GENERIC_1D	1.0d
+I8448.AG	MUR021.AG	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Murzikha-2 (Tatarstan, Alexeyevsky District, Mokrye Kurnali Village)	141.277	34.81	0.2494	0.2863	UNANNOTATED_LINK	
+I8501.AG	NEO200.SG	VERIFIED_FULL_SIB	siberia_far_east	Fofonovo (Buryatia, Kabansky District, Fofonovo Village)	138.193	50.09	0.2799	0.2773	UNANNOTATED_LINK	
+I8793.AG	I8794.AG	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Polgár-Basatanya (Hajdú-Bihar County, Hajdúnánás)	174.205	81.025	0.2445	0.2659	AADR_LABELED_SIBLING	1.0d brothers
+I8997.AG	I8998.AG	VERIFIED_FULL_SIB	south_asia_himalayas	Loebanr (Khyber Pakhtunkwa, Swat Valley)	140.485	87.922	0.2295	0.2621	AADR_LABELED_SIBLING	1.0d brothers
+JBT010.AG	JBT023.AG	VERIFIED_FULL_SIB	americas	Jabuticabeira II (South Santa Catarina, Jaguaruna Municipality)	48.149	14.193	0.1622	0.2018	UNANNOTATED_LINK	
+JBT011.AG	JBT022.AG	VERIFIED_FULL_SIB	americas	Jabuticabeira II (South Santa Catarina, Jaguaruna Municipality)	72.637	20.868	0.2786	0.3025	AADR_GENERIC_1D	1.0d
+JichaM14.AG	JichaM42.AG	VERIFIED_FULL_SIB	east_asia_tibet_sw	Jicha (Yunnan, West_YN)	163.972	102.341	0.2577	0.2716	UNANNOTATED_LINK	
+JinlianshanM15_4_4.SG	JinlianshanM15_4_6.AG	VERIFIED_FULL_SIB	east_asia_tibet_sw	Jinlianshan (Yunnan, Central_YN)	45.818	24.481	0.253	0.2837	UNANNOTATED_LINK	
+KFJ010.AG	KFJ012.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d brothers
+KFJ010.AG	KFJ022.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_GENERIC_1D	1.0d
+KFJ010.AG	KFJ040.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_GENERIC_1D	1.0d
+KFJ012.AG	KFJ017.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d brothers
+KFJ012.AG	KFJ022.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d siblings
+KFJ012.AG	KFJ040.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d brothers
+KFJ013.AG	KFJ023.AG	VERIFIED_FULL_SIB	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	292.33	168.175	0.2676	0.2634	AADR_LABELED_SIBLING	1.0d siblings
+KFJ016.AG	KFJ020.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_GENERIC_1D	1.0d
+KFJ017.AG	KFJ022.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d siblings
+KFJ017.AG	KFJ040.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d brothers
+KFJ020.AG	KFJ042.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d siblings
+KFJ022.AG	KFJ040.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d siblings
+KFJ025.AG	KFJ030.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d brothers
+KFJ025.AG	KFJ048.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d brothers
+KFJ025.AG	KFJ053.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d siblings
+KFJ029.AG	KFJ044.AG	VERIFIED_FULL_SIB	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)	173.918	54.011	0.2899	0.2746	AADR_GENERIC_1D	1.0d
+KFJ030.AG	KFJ048.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d brothers
+KFJ030.AG	KFJ053.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d siblings
+KFJ037.AG	KFJ045.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d sisters
+KFJ047.AG	KFJ049.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d sisters
+KFJ047.AG	KFJ050.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d siblings
+KFJ047.AG	KFJ051.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d sisters
+KFJ048.AG	KFJ053.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d siblings
+KFJ049.AG	KFJ050.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d siblings
+KFJ049.AG	KFJ051.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d sisters
+KFJ050.AG	KFJ051.AG	VERIFIED_FULL_SIB_LOCO	carpathian_migration	Kunszállás-Fülöpjakab (Bács-Kiskun County, Kecskemét)					AADR_LABELED_SIBLING	1.0d siblings
+KH150198.SG	KH150639.SG	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Niedertiefenbach (Rheinland-Pfalz, Koblenz, Rhein-Lahn-Kreis)	100.998	23.914	0.2285	0.2608	AADR_GENERIC_1D	1.0d
+KH150620.SG	KH150622.SG	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Niedertiefenbach (Rheinland-Pfalz, Koblenz, Rhein-Lahn-Kreis)	249.66	146.63	0.2535	0.2507	AADR_LABELED_SIBLING	1.0d siblings
+KH150622.SG	KH150623.SG	VERIFIED_FULL_SIB	central_europe_neolithic_ca	Niedertiefenbach (Rheinland-Pfalz, Koblenz, Rhein-Lahn-Kreis)	239.132	143.307	0.1918	0.2317	AADR_LABELED_SIBLING	1.0d siblings
+KM-3679_MNT	KM-747_MNT	VERIFIED_FULL_SIB	sarmatian_wielbark	Mindszenti-dűlő I, Mercedes RL 11	185.021	79.401	0.1996	0.2281	UNANNOTATED_LINK	
+KM4.AG.SG	KS8.AG.SG	VERIFIED_FULL_SIB	south_asia_himalayas	Kyang (Manang District)	221.73	157.606	0.2699	0.3036	AADR_LABELED_SIBLING	1.0d brothers
+KMM008.AG	KMM023.AG	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Komsomolec 1-Marfa (Stavropol Krai, Kirovsky Municipality)	132.427	53.195	0.2738	0.2801	AADR_GENERIC_1D	1.0d
+KNE001.AG	KNE005.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Kněževes (Central Bohemian Region, Prague-West District)	60.804	19.964	0.22	0.2342	AADR_LABELED_SIBLING	1.0d sisters
+KNK005.AG	KNK007.AG	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Krasnogvardeyskoe (Stavropol Krai, Krasnogvardeysky District)	121.303	45.411	0.2843	0.2885	AADR_GENERIC_1D	1.0d
+KSH001.AG	KSH003.AG	VERIFIED_FULL_SIB	iron_age_kazakhstan	Karashoky-1 (Karaganda Region, Qarqaralı District)	281.171	156.464	0.3055	0.3452	AADR_LABELED_SIBLING	1.0d siblings
+KUP010.AG	KUP011.AG	VERIFIED_FULL_SIB	carpathian_migration	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	263.151	109.817	0.2695	0.2481	AADR_LABELED_SIBLING	1.0d brothers
+KUP024.AG	KUP026.AG	VERIFIED_FULL_SIB	carpathian_migration	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	137.135	95.419	0.2765	0.2972	AADR_LABELED_SIBLING	1.0d siblings
+LAK009.AG	LAK014.AG	VERIFIED_FULL_SIB	medieval_nw_europe	Lakenheath (England, Suffolk)	240.113	115.328	0.2646	0.2386	AADR_LABELED_SIBLING	1.0d siblings
+LEO004.AG	LEO019.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	141.739	69.454	0.2069	0.2179	AADR_LABELED_SIBLING	1.0d sisters
+LEO004.AG	LEO067.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	142.188	20.325	0.2145	0.2508	AADR_LABELED_SIBLING	1.0d siblings
+LEO007.AG	LEO008.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	112.521	44.627	0.2673	0.2991	AADR_LABELED_SIBLING	1.0d siblings
+LEO007.AG	LEO099.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	170.044	43.34	0.3022	0.2669	AADR_LABELED_SIBLING	1.0d siblings
+LEO008.AG	LEO099.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	169.533	60.509	0.3079	0.3015	AADR_LABELED_SIBLING	1.0d brothers
+LEO015.AG	LEO085.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	83.603	51.253	0.2018	0.2309	AADR_LABELED_SIBLING	1.0d brothers
+LEO015.AG	LEO087.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	137.922	56.518	0.2339	0.2104	AADR_LABELED_SIBLING	1.0d brothers
+LEO015.AG	LEO097.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	152.341	72.347	0.2716	0.2685	AADR_LABELED_SIBLING	1.0d brothers
+LEO019.AG	LEO067.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	117.361	32.219	0.1819	0.2213	AADR_LABELED_SIBLING	1.0d siblings
+LEO020.AG	LEO139.AG	VERIFIED_FULL_SIB	jewish	Leobersdorf (Lower Austria, Baden District)	87.142	21.964	0.2706	0.2557	AADR_LABELED_SIBLING	1.0d brothers
+LEO023.AG	LEO094.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	119.712	54.109	0.1729	0.2107	AADR_LABELED_SIBLING	1.0d brothers
+LEO026.AG	LEO048.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	204.4	78.961	0.2805	0.2737	AADR_LABELED_SIBLING	1.0d siblings
+LEO029.AG	LEO050.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	166.901	46.243	0.196	0.205	AADR_LABELED_SIBLING	1.0d siblings
+LEO036.AG	LEO056.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	161.42	72.75	0.2177	0.2389	AADR_LABELED_SIBLING	1.0d brothers;1.0d siblings
+LEO036.AG	LEO138.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	106.676	28.966	0.1805	0.2247	AADR_LABELED_SIBLING	1.0d brothers
+LEO038.AG	LEO092.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	73.036	10.533	0.2077	0.2221	AADR_LABELED_SIBLING	1.0d brothers
+LEO044.AG	LEO073.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	122.002	39.524	0.28	0.285	AADR_LABELED_SIBLING	1.0d brothers
+LEO047.AG	LEO048.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	47.543	13.474	0.2307	0.2393	AADR_LABELED_SIBLING	1.0d siblings
+LEO052.AG	LEO071.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	142.628	64.81	0.2198	0.2206	AADR_LABELED_SIBLING	1.0d siblings
+LEO056.AG	LEO138.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	174.504	57.087	0.2067	0.2138	AADR_LABELED_SIBLING	1.0d brothers;1.0d siblings
+LEO058.AG	LEO098.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	135.473	86.109	0.2325	0.2096	AADR_LABELED_SIBLING	1.0d brothers
+LEO060.AG	LEO066.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	165.311	96.887	0.2815	0.3092	AADR_LABELED_SIBLING	1.0d siblings
+LEO062.AG	LEO128.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	145.245	47.06	0.2428	0.2685	AADR_LABELED_SIBLING	1.0d brothers
+LEO070.AG	LEO118.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	115.369	32.374	0.1748	0.1777	AADR_GENERIC_1D	1.0d;1.0d sisters
+LEO072.AG	LEO094.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	220.044	106.482	0.1608	0.1948	AADR_LABELED_SIBLING	1.0d brothers
+LEO074.AG	LEO075.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	182.08	59.083	0.3792	0.3342	AADR_LABELED_SIBLING	1.0d brothers
+LEO074.AG	LEO080.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	144.878	73.2	0.2389	0.2583	AADR_LABELED_SIBLING	1.0d siblings
+LEO074.AG	LEO114.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	141.323	58.14	0.26	0.2626	AADR_LABELED_SIBLING	1.0d brothers
+LEO075.AG	LEO080.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	147.689	69.756	0.2893	0.29	AADR_LABELED_SIBLING	1.0d siblings
+LEO075.AG	LEO114.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	186.443	85.11	0.2431	0.2491	AADR_LABELED_SIBLING	1.0d brothers
+LEO080.AG	LEO114.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	153.376	64.929	0.2313	0.1962	AADR_LABELED_SIBLING	1.0d siblings
+LEO085.AG	LEO087.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	218.35	128.359	0.2552	0.2732	AADR_LABELED_SIBLING	1.0d brothers
+LEO085.AG	LEO097.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	169.891	82.255	0.2517	0.2689	AADR_LABELED_SIBLING	1.0d brothers
+LEO087.AG	LEO097.AG	VERIFIED_FULL_SIB	jewish	Leobersdorf (Lower Austria, Baden District)	272.179	124.788	0.3018	0.3185	AADR_LABELED_SIBLING	1.0d brothers
+LEO089.AG	LEO090.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	164.782	91.342	0.2151	0.2167	AADR_LABELED_SIBLING	1.0d siblings
+LEO096.AG	LEO100.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	206.43	73.366	0.2632	0.2709	AADR_LABELED_SIBLING	1.0d brothers
+LEO109.AG	LEO137.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	53.736	17.951	0.1953	0.2567	AADR_LABELED_SIBLING	1.0d brothers
+LEO141.AG	LEO144.AG	VERIFIED_FULL_SIB	carpathian_migration	Leobersdorf (Lower Austria, Baden District)	109.46	28.938	0.2186	0.2444	AADR_LABELED_SIBLING	1.0d brothers
+LEU008.AG	LEU010.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Leubingen-1 (Thüringen, Kyffhäuserkreis)	124.175	51.931	0.1815	0.2059	AADR_LABELED_SIBLING	1.0d brothers
+LEU008.AG	LEU013.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Leubingen-1 (Thüringen, Kyffhäuserkreis)	131.749	41.262	0.1683	0.1991	AADR_LABELED_SIBLING	1.0d siblings
+LEU010.AG	LEU013.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Leubingen-1 (Thüringen, Kyffhäuserkreis)	259.367	89.611	0.2293	0.2522	AADR_LABELED_SIBLING	1.0d siblings
+LEU024.AG	LEU02651.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Leubingen-1 (Thüringen, Kyffhäuserkreis)	200.206	74.166	0.21	0.2201	AADR_LABELED_SIBLING	1.0d brothers
+LEU024.AG	LEU052.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Leubingen-1 (Thüringen, Kyffhäuserkreis)	163.606	52.557	0.1511	0.1555	AADR_LABELED_SIBLING	1.0d siblings
+LEU024.AG	LEU055.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Leubingen-1 (Thüringen, Kyffhäuserkreis)	232.777	101.891	0.2863	0.321	AADR_LABELED_SIBLING	1.0d brothers
+LEU02651.AG	LEU052.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Leubingen-1 (Thüringen, Kyffhäuserkreis)	147.996	103.148	0.2141	0.265	AADR_LABELED_SIBLING	1.0d siblings
+LEU02651.AG	LEU055.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Leubingen-1 (Thüringen, Kyffhäuserkreis)	147.436	61.199	0.2006	0.2353	AADR_LABELED_SIBLING	1.0d brothers
+LEU032.AG	LEU040.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Leubingen-1 (Thüringen, Kyffhäuserkreis)	77.706	40.483	0.1789	0.2228	AADR_LABELED_SIBLING	1.0d siblings
+LEU044.AG	LEU060.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Leubingen-2 (Thüringen, Kyffhäuserkreis)	174.4	64.023	0.2729	0.2865	AADR_LABELED_SIBLING	1.0d siblings
+LEU052.AG	LEU055.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Leubingen-1 (Thüringen, Kyffhäuserkreis)	136.027	83.068	0.2069	0.259	AADR_LABELED_SIBLING	1.0d siblings
+LEU056.AG	LEU065.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Leubingen-1 (Thüringen, Kyffhäuserkreis)	104.254	31.3	0.1657	0.2062	AADR_LABELED_SIBLING	1.0d brothers
+MGS006.AG	MGS094.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	191.185	102.311	0.1881	0.2339	AADR_LABELED_SIBLING	1.0d brothers
+MGS008.AG	MGS009.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	100.379	55.371	0.2223	0.259	AADR_LABELED_SIBLING	1.0d siblings
+MGS008.AG	MGS055.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	123.644	75.333	0.1909	0.2121	AADR_LABELED_SIBLING	1.0d sisters
+MGS009.AG	MGS055.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	153.588	57.242	0.2506	0.268	AADR_LABELED_SIBLING	1.0d siblings
+MGS013.AG	MGS014.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	93.349	24.284	0.284	0.2991	AADR_LABELED_SIBLING	1.0d siblings
+MGS022.AG	MGS306.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	180.219	85.691	0.2355	0.2497	AADR_LABELED_SIBLING	1.0d brothers
+MGS022.AG	MGS328.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	170.935	89.822	0.1925	0.2253	AADR_LABELED_SIBLING	1.0d brothers
+MGS028.AG	MGS029.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	170.081	94.534	0.1585	0.1658	AADR_LABELED_SIBLING	1.0d brothers
+MGS028.AG	MGS175.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	221.898	88.808	0.3018	0.2752	AADR_LABELED_SIBLING	1.0d brothers
+MGS028.AG	MGS202.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	163.883	99.546	0.2008	0.2381	AADR_LABELED_SIBLING	1.0d brothers
+MGS029.AG	MGS175.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	164.948	48.016	0.1967	0.1977	AADR_LABELED_SIBLING	1.0d brothers
+MGS029.AG	MGS202.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	132.624	65.792	0.1576	0.2012	AADR_LABELED_SIBLING	1.0d brothers
+MGS036.AG	MGS067.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	179.267	65.465	0.1808	0.1832	AADR_LABELED_SIBLING	1.0d siblings
+MGS038.AG	MGS188.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	182.716	73.199	0.2114	0.2074	AADR_LABELED_SIBLING	1.0d siblings
+MGS039.AG	MGS062.AG	VERIFIED_FULL_SIB	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	57.776	12.782	0.2155	0.2662	AADR_LABELED_SIBLING	1.0d siblings
+MGS039.AG	MGS077.AG	VERIFIED_FULL_SIB	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	148.348	73.753	0.2411	0.2622	AADR_LABELED_SIBLING	1.0d siblings
+MGS047.AG	MGS059.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	46.83	17.905	0.1826	0.21	AADR_GENERIC_1D	1.0d
+MGS047.AG	MGS245.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	127.592	43.914	0.2223	0.2467	AADR_LABELED_SIBLING	1.0d siblings
+MGS047.AG	MGS315.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	191.218	95.132	0.252	0.2651	AADR_LABELED_SIBLING	1.0d siblings
+MGS047.AG	MGS316.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	142.394	77.366	0.2281	0.2656	AADR_LABELED_SIBLING	1.0d siblings
+MGS047.AG	MGS355.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	99.238	26.678	0.2785	0.2716	AADR_GENERIC_1D	1.0d;1.0d siblings
+MGS059.AG	MGS245.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	81.336	22.371	0.2607	0.2838	AADR_LABELED_SIBLING	1.0d brothers
+MGS059.AG	MGS247.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	92.529	18.556	0.1886	0.2294	AADR_LABELED_SIBLING	1.0d brothers
+MGS059.AG	MGS315.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	74.741	17.981	0.212	0.2076	AADR_LABELED_SIBLING	1.0d brothers
+MGS059.AG	MGS316.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	102.553	36.579	0.2043	0.2118	AADR_LABELED_SIBLING	1.0d brothers
+MGS060.AG	MGS230.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	90.335	15.092	0.2145	0.1598	AADR_LABELED_SIBLING	1.0d brothers
+MGS090.AG	MGS102.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	276.729	144.547	0.3384	0.3526	AADR_LABELED_SIBLING	1.0d brothers
+MGS096.AG	MGS420.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	64.183	12.512	0.186	0.2212	AADR_LABELED_SIBLING	1.0d brothers
+MGS101.AG	MGS238.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	90.403	26.997	0.2248	0.2801	AADR_LABELED_SIBLING	1.0d siblings
+MGS119.AG	MGS183.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	186.752	86.001	0.2752	0.2588	AADR_LABELED_SIBLING	1.0d siblings
+MGS120.AG	MGS157.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	124.858	46.679	0.2117	0.2307	AADR_LABELED_SIBLING	1.0d siblings
+MGS128.AG	MGS129.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	221.503	95.275	0.338	0.2928	AADR_LABELED_SIBLING	1.0d sisters
+MGS140.AG	MGS143.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	214.046	110.129	0.2573	0.2513	AADR_LABELED_SIBLING	1.0d brothers
+MGS142.AG	MGS149.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	122.625	61.308	0.2756	0.2791	AADR_LABELED_SIBLING	1.0d brothers
+MGS146.AG	MGS147.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	96.836	36.368	0.2262	0.2658	AADR_LABELED_SIBLING	1.0d brothers
+MGS146.AG	MGS389.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	129.186	43.484	0.3142	0.3106	AADR_LABELED_SIBLING	1.0d siblings
+MGS176.AG	MGS386.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	103.291	21.211	0.2517	0.2666	AADR_LABELED_SIBLING	1.0d brothers
+MGS178.AG	MGS292.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	199.717	115.909	0.2529	0.2524	AADR_LABELED_SIBLING	1.0d siblings
+MGS187.AG	MGS190.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	178.437	73.954	0.2761	0.2567	AADR_LABELED_SIBLING	1.0d sisters
+MGS194.AG	MGS303.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	127.174	25.429	0.2656	0.2671	AADR_LABELED_SIBLING	1.0d brothers
+MGS199.AG	MGS235.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	101.263	39.218	0.2175	0.2159	AADR_LABELED_SIBLING	1.0d siblings
+MGS215.AG	MGS222.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	138.519	58.879	0.2655	0.2175	AADR_LABELED_SIBLING	1.0d siblings
+MGS223.AG	MGS423.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	160.16	63.119	0.1989	0.1945	AADR_LABELED_SIBLING	1.0d siblings
+MGS224.AG	MGS234.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	125.437	40.561	0.2294	0.2142	AADR_GENERIC_1D	1.0d
+MGS238.AG	MGS357.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	69.781	19.077	0.2611	0.2818	AADR_LABELED_SIBLING	1.0d brothers
+MGS238.AG	MGS490.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	85.145	30.223	0.1505	0.1607	AADR_LABELED_SIBLING	1.0d brothers
+MGS239.AG	MGS241.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	108.002	59.772	0.1929	0.2133	AADR_LABELED_SIBLING	1.0d brothers
+MGS242.AG	MGS243.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	189.031	62.321	0.2595	0.2158	AADR_LABELED_SIBLING	1.0d brothers
+MGS244.AG	MGS249.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	168.334	88.794	0.2245	0.2481	AADR_LABELED_SIBLING	1.0d siblings
+MGS245.AG	MGS315.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	120.283	44.203	0.2096	0.1944	AADR_GENERIC_1D	1.0d
+MGS245.AG	MGS316.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	218.485	91.934	0.2541	0.2825	AADR_LABELED_SIBLING	1.0d brothers
+MGS245.AG	MGS355.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	72.561	14.64	0.2265	0.2624	AADR_LABELED_SIBLING	1.0d brothers
+MGS260.AG	MGS317.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	221.906	107.756	0.2611	0.2777	AADR_LABELED_SIBLING	1.0d brothers
+MGS264.AG	MGS265.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	139.283	73.571	0.1907	0.2152	AADR_LABELED_SIBLING	1.0d siblings
+MGS267.AG	MGS269.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	170.463	55.363	0.2442	0.2292	AADR_LABELED_SIBLING	1.0d siblings
+MGS267.AG	MGS324.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	102.687	27.523	0.215	0.2208	AADR_LABELED_SIBLING	1.0d sisters
+MGS269.AG	MGS324.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	106.301	30.425	0.2072	0.2444	AADR_LABELED_SIBLING	1.0d siblings
+MGS306.AG	MGS328.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	244.474	97.773	0.2595	0.245	AADR_LABELED_SIBLING	1.0d brothers
+MGS310.AG	MGS311.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	248.014	124.809	0.3307	0.3133	AADR_LABELED_SIBLING	1.0d brothers
+MGS315.AG	MGS316.AG	VERIFIED_FULL_SIB	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	170.427	91.973	0.172	0.1953	AADR_LABELED_SIBLING	1.0d brothers
+MGS315.AG	MGS355.AG	VERIFIED_FULL_SIB	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	88.893	42.201	0.2172	0.2088	AADR_LABELED_SIBLING	1.0d brothers
+MGS316.AG	MGS355.AG	VERIFIED_FULL_SIB	jewish	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	86.597	18.404	0.1985	0.2263	AADR_LABELED_SIBLING	1.0d brothers
+MGS325.AG	MGS414.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	33.64	14.101	0.2179	0.2092	AADR_LABELED_SIBLING	1.0d brothers
+MGS357.AG	MGS490.AG	VERIFIED_FULL_SIB	carpathian_migration	Mödling-An der Goldenen Stiege (Lower Austria, Mödling District)	24.59	12.766	0.21	0.2153	AADR_LABELED_SIBLING	1.0d brothers
+MX188.AG	MX190.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Spreitenbach CWC (Aargau, Kulm)	172.241	71.971	0.2284	0.2379	AADR_LABELED_SIBLING	1.0d brother
+MX192.AG	MX195.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Spreitenbach CWC (Aargau, Kulm)	120.879	42.759	0.2202	0.223	AADR_GENERIC_1D	1.0d
+MX270.AG	MX275.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Singen (Baden-Württemberg, Freiburg, Konstanz)	94.785	12.156	0.2577	0.2698	AADR_LABELED_SIBLING	1.0d brothers
+MYG001.AG	MYG008.AG	VERIFIED_FULL_SIB	aegean_anatolia_ba	Mygdalia (Achaea, Patras Region)	184.778	69.736	0.2122	0.2175	AADR_LABELED_SIBLING	1.0d brothers
+NBR002.AG	NBR012.AG	VERIFIED_FULL_SIB	oceania_isea	Nebira (South Coast, Lea Lea)	68.023	15.589	0.298	0.2719	UNANNOTATED_LINK	
+NBR002.AG	NBR023.AG	VERIFIED_FULL_SIB	oceania_isea	Nebira (South Coast, Lea Lea)	96.05	20.339	0.2786	0.2658	UNANNOTATED_LINK	
+NBR012.AG	NBR023.AG	VERIFIED_FULL_SIB	oceania_isea	Nebira (South Coast, Lea Lea)	101.481	42.723	0.2891	0.3212	UNANNOTATED_LINK	
+NDW004	NDW091	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	130.3	71.918	0.2925	0.2865	UNANNOTATED_LINK	
+NDW005	NDW043	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	33.109	10.327	0.2847	0.2761	UNANNOTATED_LINK	
+NDW009	NDW015	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	99.976	56.907	0.1963	0.2252	UNANNOTATED_LINK	
+NDW009	NDW040	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	102.955	38.016	0.2301	0.2089	UNANNOTATED_LINK	
+NDW009	NDW084	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	150.994	56.083	0.2477	0.2573	UNANNOTATED_LINK	
+NDW009	NDW158	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	170.695	89.567	0.3144	0.3252	UNANNOTATED_LINK	
+NDW010	NDW088	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	163.307	78.753	0.3437	0.3358	UNANNOTATED_LINK	
+NDW010	NDW189	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	159.846	74.701	0.2294	0.2338	UNANNOTATED_LINK	
+NDW015	NDW040	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	133.206	64.839	0.2081	0.2261	UNANNOTATED_LINK	
+NDW015	NDW084	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	197.14	111.483	0.2728	0.2529	UNANNOTATED_LINK	
+NDW015	NDW158	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	162.349	109.641	0.2495	0.2967	UNANNOTATED_LINK	
+NDW036	NDW039	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	68.504	22.948	0.1952	0.2218	UNANNOTATED_LINK	
+NDW038	NDW114	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	161.928	82.028	0.1952	0.2042	UNANNOTATED_LINK	
+NDW045	NDW157	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	210.728	99.284	0.2625	0.262	UNANNOTATED_LINK	
+NDW051	NDW107	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	169.731	104.298	0.2498	0.2759	UNANNOTATED_LINK	
+NDW055	NDW086	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	213.718	96.93	0.2228	0.1898	UNANNOTATED_LINK	
+NDW056	NDW098	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	49.986	19.317	0.2898	0.3053	UNANNOTATED_LINK	
+NDW068	NDW197	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	156.593	83.769	0.2685	0.2565	UNANNOTATED_LINK	
+NDW071	NDW198	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	218.213	102.141	0.1979	0.2163	UNANNOTATED_LINK	
+NDW084	NDW158	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	252.227	114.648	0.2744	0.2843	UNANNOTATED_LINK	
+NDW088	NDW109	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	118.569	49.212	0.2782	0.2656	UNANNOTATED_LINK	
+NDW088	NDW189	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	253.026	151.247	0.2919	0.2846	UNANNOTATED_LINK	
+NDW101	NDW182	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	169.024	85.355	0.2127	0.2381	UNANNOTATED_LINK	
+NDW101	NDW184	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	209.003	78.686	0.2582	0.2677	UNANNOTATED_LINK	
+NDW109	NDW189	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	146.095	61.919	0.3062	0.3293	UNANNOTATED_LINK	
+NDW124	NDW143	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	132.869	36.755	0.268	0.2483	UNANNOTATED_LINK	
+NDW126	NDW153	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	54.189	16.428	0.2074	0.224	UNANNOTATED_LINK	
+NDW133	NDW144	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	204.213	92.811	0.2671	0.2801	UNANNOTATED_LINK	
+NDW149	NDW150	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	114.348	59.091	0.2653	0.2395	UNANNOTATED_LINK	
+NDW151	NDW176	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	58.116	15.337	0.2237	0.2343	UNANNOTATED_LINK	
+NDW182	NDW184	VERIFIED_FULL_SIB	slavic_period	Niederwünsch	158.742	96.075	0.2357	0.2648	UNANNOTATED_LINK	
+NEO235.SG	NEO240.SG	VERIFIED_FULL_SIB	siberia_far_east	Devil's-Gate-Cave (Primorsky Krai, Dalnegorsk Municipality, Dalnegorsk Village)	48.531	63.573	0.3111	0.3968	AADR_UNSEEN_EXPLICIT_PC	1.0d mother-daughter(orderUnknown)
+NEO302.SG	NEO305.SG	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Vilnianka (Zaporizhia Oblast, Zaporizhia District, Vilniansk Municipality)	198.995	109.621	0.2875	0.3209	AADR_GENERIC_1D	1.0d
+NIEcap1.AG	NIEcap3a.AG	VERIFIED_FULL_SIB	carpathian_migration	Niederstotzingen (Baden-Württemberg, Stuttgart, Heidenheim)	116.479	59.843	0.2453	0.2878	AADR_LABELED_SIBLING	1.0d brothers
+OBKR_80.AG	OBKR_86.AG.SG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Königsbrunn-Obere-Kreuzstraße (Baugebiet-110) (Bayern, Schwaben, Augsburg-Landkreis)	159.835	78.489	0.2259	0.2251	UNANNOTATED_LINK	
+OBM006	OBM024	VERIFIED_FULL_SIB	slavic_period	Obermöllern	164.019	74.149	0.2749	0.2651	UNANNOTATED_LINK	
+OBM023	OBM025	VERIFIED_FULL_SIB	slavic_period	Obermöllern	235.043	129.811	0.2686	0.2828	UNANNOTATED_LINK	
+OBT-3.SG	OBT-56.SG	VERIFIED_FULL_SIB	jewish	Orosháza-BónumTéglagyár (Békés County, Békéscsaba)	247.19	161.736	0.2587	0.2688	AADR_GENERIC_1D	1.0d
+PDA001.AG	PDA003.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Praha-Ďáblice (Prague Region, Prague District)	152.914	43.408	0.2513	0.2437	AADR_LABELED_SIBLING	1.0d sisters
+PDA001.AG	PDA004.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Praha-Ďáblice (Prague Region, Prague District)	172.694	94.272	0.2361	0.2651	AADR_LABELED_SIBLING	1.0d sisters
+PDA002.AG	PDA003.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Praha-Ďáblice (Prague Region, Prague District)	191.075	57.309	0.2195	0.2004	AADR_LABELED_SIBLING	1.0d siblings
+PDA002.AG	PDA004.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Praha-Ďáblice (Prague Region, Prague District)	165.173	67.095	0.2523	0.2397	AADR_LABELED_SIBLING	1.0d siblings
+PDA003.AG	PDA004.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Praha-Ďáblice (Prague Region, Prague District)	167.884	64.393	0.1869	0.2078	AADR_LABELED_SIBLING	1.0d sisters
+QLSZ10.AG	QLSZ13.AG	VERIFIED_FULL_SIB	east_asia_tibet_sw	Qulongsazha (Tibet, Ngari Prefecture)	187.966	96.458	0.2242	0.2423	AADR_GENERIC_1D	1.0d;1.0d sisters
+QLSZ10.AG	QLSZ7.AG	VERIFIED_FULL_SIB	east_asia_tibet_sw	Qulongsazha (Tibet, Ngari Prefecture)	214.329	112.815	0.2123	0.2367	AADR_GENERIC_1D	1.0d;1.0d siblings
+QLSZ13.AG	QLSZ7.AG	VERIFIED_FULL_SIB	east_asia_tibet_sw	Qulongsazha (Tibet, Ngari Prefecture)	192.105	81.474	0.2193	0.2291	AADR_LABELED_SIBLING	1.0d siblings
+RISE1162.SG	RISE1164.SG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Koszyce-3 (Lesser Poland Province, Proszowice County, Koszyce)	178.672	96.098	0.1774	0.1896	AADR_LABELED_SIBLING	1.0d siblings
+RISE1163.SG	RISE1168.SG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Koszyce-3 (Lesser Poland Province, Proszowice County, Koszyce)	220.586	117.804	0.1519	0.1593	AADR_LABELED_SIBLING	1.0d brothers
+RISE1163.SG	RISE1173.SG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Koszyce-3 (Lesser Poland Province, Proszowice County, Koszyce)	231.037	116.759	0.2427	0.2501	AADR_LABELED_SIBLING	1.0d brothers
+RISE1167.SG	RISE1171.SG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Koszyce-3 (Lesser Poland Province, Proszowice County, Koszyce)	239.749	149.19	0.2334	0.2349	AADR_LABELED_SIBLING	1.0d siblings
+RISE1168.SG	RISE1169.SG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Koszyce-3 (Lesser Poland Province, Proszowice County, Koszyce)	142.597	90.645	0.1818	0.2066	AADR_LABELED_SIBLING	1.0d brothers
+RISE1168.SG	RISE1173.SG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Koszyce-3 (Lesser Poland Province, Proszowice County, Koszyce)	199.608	115.947	0.1566	0.1651	AADR_LABELED_SIBLING	1.0d brothers
+RISE1169.SG	RISE1173.SG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Koszyce-3 (Lesser Poland Province, Proszowice County, Koszyce)	172.976	79.007	0.1534	0.1893	AADR_LABELED_SIBLING	1.0d brothers
+RISE515.SG	RISE673.SG	VERIFIED_FULL_SIB	siberia_far_east	Verkhny-Askiz (Khakassia Republic of, Askizsky District, Verkhny-Askiz Village)	83.118	17.795	0.2879	0.3382	AADR_GENERIC_1D	1.0d
+RISE516.SG	RISE672.SG	VERIFIED_FULL_SIB	siberia_far_east	Verkhny-Askiz (Khakassia Republic of, Askizsky District, Verkhny-Askiz Village)	164.864	105.027	0.222	0.2399	AADR_LABELED_SIBLING	1.0d siblings
+RKC002.AG	RKC030.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	216.206	101.934	0.2437	0.2532	AADR_LABELED_SIBLING	1.0d brothers
+RKC002.AG	RKC031.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	203.739	70.502	0.1754	0.1676	AADR_LABELED_SIBLING	1.0d brothers
+RKC007.AG	RKC017.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	210.234	156.735	0.2132	0.2366	AADR_LABELED_SIBLING	1.0d sisters
+RKC020.AG	RKC023.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	253.275	121.701	0.2193	0.2201	AADR_LABELED_SIBLING	1.0d siblings
+RKC030.AG	RKC031.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	222.281	126.118	0.1925	0.1932	AADR_LABELED_SIBLING	1.0d brothers
+RKC033.AG	RKC047.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	206.874	78.676	0.2088	0.2317	AADR_LABELED_SIBLING	1.0d brothers
+RKC036.AG	RKC038.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	221.832	101.257	0.2223	0.2231	AADR_LABELED_SIBLING	1.0d brothers
+RKC046.AG	RKC050.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	247.59	96.644	0.2353	0.256	AADR_LABELED_SIBLING	1.0d brothers
+RKC051.AG	RKC052.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	187.402	144.519	0.1762	0.2188	AADR_LABELED_SIBLING	1.0d brothers
+RKF002.AG	RKF199.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	205.99	105.475	0.2406	0.2564	AADR_LABELED_SIBLING	1.0d siblings
+RKF010.AG	RKF218.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	195.261	106.442	0.1877	0.2262	AADR_LABELED_SIBLING	1.0d brothers
+RKF013.AG	RKF019.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	149.095	65.827	0.2616	0.2718	AADR_LABELED_SIBLING	1.0d brothers
+RKF015.AG	RKF231.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	203.324	105.343	0.1777	0.2111	AADR_LABELED_SIBLING	1.0d brothers
+RKF016.AG	RKF142.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	311.68	148.107	0.3211	0.3427	AADR_LABELED_SIBLING	1.0d brothers
+RKF016.AG	RKF209.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	283.257	163.588	0.2041	0.2189	AADR_LABELED_SIBLING	1.0d siblings
+RKF020.AG	RKF184.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	207.165	85.246	0.2508	0.2587	AADR_LABELED_SIBLING	1.0d brothers
+RKF025.AG	RKF090.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	106.317	30.435	0.2634	0.3197	AADR_GENERIC_1D	1.0d
+RKF025.AG	RKF092.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	174.673	55.8	0.2458	0.242	AADR_LABELED_SIBLING	1.0d siblings
+RKF025.AG	RKF095.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	193.264	76.713	0.2317	0.2219	AADR_LABELED_SIBLING	1.0d siblings
+RKF029.AG	RKF031.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	179.475	133.36	0.2168	0.2505	AADR_LABELED_SIBLING	1.0d brothers
+RKF029.AG	RKF040.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	203.827	107.919	0.1849	0.2415	AADR_LABELED_SIBLING	1.0d brothers
+RKF029.AG	RKF141.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	254.009	135.064	0.1811	0.1957	AADR_LABELED_SIBLING	1.0d brothers
+RKF029.AG	RKF157.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	266.988	152.585	0.2752	0.2713	AADR_LABELED_SIBLING	1.0d brothers
+RKF029.AG	RKF213.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	247.188	144.2	0.2888	0.2705	AADR_LABELED_SIBLING	1.0d brothers
+RKF031.AG	RKF040.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	228.486	113.362	0.2034	0.2168	UNANNOTATED_LINK	
+RKF031.AG	RKF141.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	228.045	137.597	0.2568	0.2914	AADR_LABELED_SIBLING	1.0d brothers
+RKF031.AG	RKF157.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	265.353	107.027	0.2544	0.2576	AADR_LABELED_SIBLING	1.0d brothers
+RKF031.AG	RKF213.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	225.54	128.056	0.2032	0.2473	AADR_LABELED_SIBLING	1.0d brothers
+RKF032.AG	RKF041.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	165.23	60.462	0.209	0.2161	AADR_LABELED_SIBLING	1.0d brothers
+RKF033.AG	RKF034.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	142.942	55.071	0.2374	0.2447	AADR_LABELED_SIBLING	1.0d brothers
+RKF033.AG	RKF170.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	142.744	67.868	0.1918	0.2021	AADR_LABELED_SIBLING	1.0d brothers
+RKF034.AG	RKF170.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	175.474	91.954	0.2441	0.2549	AADR_LABELED_SIBLING	1.0d brothers
+RKF036.AG	RKF155.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	323.69	153.976	0.2512	0.2675	AADR_LABELED_SIBLING	1.0d brothers
+RKF036.AG	RKF219.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	169.201	68.56	0.2218	0.2401	AADR_LABELED_SIBLING	1.0d brothers
+RKF037.AG	RKF160.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	249.466	159.412	0.1821	0.2125	AADR_LABELED_SIBLING	1.0d siblings
+RKF038.AG	RKF118.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	150.848	67.575	0.1967	0.2215	AADR_LABELED_SIBLING	1.0d brothers
+RKF038.AG	RKF156.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	177.359	66.943	0.205	0.2227	AADR_LABELED_SIBLING	1.0d brothers
+RKF040.AG	RKF141.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	194.886	97.772	0.2151	0.2313	AADR_LABELED_SIBLING	1.0d brothers
+RKF040.AG	RKF157.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	225.604	107.454	0.1571	0.2058	UNANNOTATED_LINK	
+RKF040.AG	RKF213.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	171.884	100.857	0.1964	0.241	AADR_LABELED_SIBLING	1.0d brothers
+RKF042.AG	RKF047.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	225.905	110.983	0.2427	0.2391	AADR_LABELED_SIBLING	1.0d brothers
+RKF052.AG	RKF173.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	181.246	89.315	0.1864	0.1865	AADR_LABELED_SIBLING	1.0d brothers
+RKF053.AG	RKF124.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	213.34	131.338	0.3029	0.2841	AADR_LABELED_SIBLING	1.0d brothers
+RKF053.AG	RKF126.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	92.451	41.516	0.2221	0.2415	AADR_LABELED_SIBLING	1.0d brothers
+RKF053.AG	RKF196.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	225.177	106.297	0.2571	0.2583	AADR_LABELED_SIBLING	1.0d brothers
+RKF062.AG	RKF176.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	181.719	95.404	0.2081	0.2251	AADR_LABELED_SIBLING	1.0d brothers
+RKF064.AG	RKF136.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	182.618	71.851	0.1517	0.1853	UNANNOTATED_LINK	
+RKF081.AG	RKF145.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	208.704	92.682	0.235	0.2267	AADR_LABELED_SIBLING	1.0d siblings
+RKF087.AG	RKF172.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	90.529	11.973	0.237	0.2637	AADR_LABELED_SIBLING	1.0d brothers
+RKF090.AG	RKF092.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	85.484	21.427	0.185	0.2267	AADR_GENERIC_1D	1.0d
+RKF090.AG	RKF095.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	129.146	63.245	0.2574	0.2652	AADR_GENERIC_1D	1.0d
+RKF092.AG	RKF095.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	248.107	107.062	0.2766	0.2587	AADR_LABELED_SIBLING	1.0d brothers
+RKF098.AG	RKF131.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	170.276	28.938	0.2589	0.231	AADR_LABELED_SIBLING	1.0d brothers
+RKF099.AG	RKF191.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	187.19	76.865	0.2099	0.2394	AADR_LABELED_SIBLING	1.0d brothers
+RKF104.AG	RKF192.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	184.83	77.992	0.1881	0.1902	AADR_LABELED_SIBLING	1.0d brothers
+RKF109.AG	RKF117.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	204.16	130.704	0.2201	0.2451	AADR_LABELED_SIBLING	1.0d brothers
+RKF118.AG	RKF156.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	190.024	88.349	0.2553	0.2874	AADR_LABELED_SIBLING	1.0d brothers
+RKF121.AG	RKF194.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	264.223	124.888	0.2238	0.2198	AADR_LABELED_SIBLING	1.0d brothers
+RKF121.AG	RKF195.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	211.201	107.411	0.2043	0.202	AADR_LABELED_SIBLING	1.0d siblings
+RKF124.AG	RKF126.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	151.174	46.531	0.2879	0.3098	AADR_LABELED_SIBLING	1.0d brothers
+RKF124.AG	RKF196.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	244.78	147.816	0.2295	0.2625	AADR_LABELED_SIBLING	1.0d brothers
+RKF126.AG	RKF196.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	74.912	26.464	0.2074	0.2455	AADR_LABELED_SIBLING	1.0d brothers
+RKF141.AG	RKF157.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	293.955	151.863	0.2417	0.2545	AADR_LABELED_SIBLING	1.0d brothers
+RKF141.AG	RKF213.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	226.882	126.074	0.1703	0.1976	AADR_LABELED_SIBLING	1.0d brothers
+RKF142.AG	RKF209.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	261.359	123.606	0.196	0.236	AADR_LABELED_SIBLING	1.0d siblings
+RKF147.AG	RKF226.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	218.318	99.288	0.2634	0.3136	AADR_LABELED_SIBLING	1.0d brothers
+RKF147.AG	RKF237.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	170.959	149.819	0.2806	0.3156	AADR_LABELED_SIBLING	1.0d brothers
+RKF155.AG	RKF219.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	170.738	86.848	0.2446	0.2411	AADR_LABELED_SIBLING	1.0d brothers
+RKF157.AG	RKF213.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	273.026	158.75	0.2569	0.2713	AADR_LABELED_SIBLING	1.0d brothers
+RKF163.AG	RKF181.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	201.384	79.976	0.2138	0.1978	AADR_LABELED_SIBLING	1.0d brothers
+RKF165.AG	RKF271.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	275.81	148.721	0.3003	0.3286	AADR_LABELED_SIBLING	1.0d siblings
+RKF194.AG	RKF195.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	246.64	130.329	0.2363	0.2321	AADR_LABELED_SIBLING	1.0d siblings
+RKF226.AG	RKF237.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	181.359	98.907	0.2293	0.2181	AADR_LABELED_SIBLING	1.0d brothers
+RKF243.AG	RKF267.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	57.644	22.524	0.1676	0.1806	AADR_GENERIC_1D	1.0d
+RKF244.AG	RKF249.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	66.315	10.182	0.1947	0.2145	AADR_LABELED_SIBLING	1.0d siblings
+RKF244.AG	RKF251.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	53.918	16.168	0.2512	0.2714	AADR_LABELED_SIBLING	1.0d siblings
+RKF244.AG	RKF273.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	92.127	18.243	0.2355	0.2333	AADR_LABELED_SIBLING	1.0d brothers
+RKF249.AG	RKF251.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	144.302	64.133	0.1598	0.2099	AADR_LABELED_SIBLING	1.0d sisters
+RKF249.AG	RKF273.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	241.57	106.638	0.2718	0.2671	AADR_LABELED_SIBLING	1.0d siblings
+RKF250.AG	RKF268.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	238.425	124.506	0.2761	0.2811	AADR_LABELED_SIBLING	1.0d siblings
+RKF251.AG	RKF273.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	194.109	96.614	0.2351	0.2573	AADR_LABELED_SIBLING	1.0d siblings
+RKF254.AG	RKF259.AG	VERIFIED_FULL_SIB	carpathian_migration	Rákóczifalva-Bagi-földek (Jász-Nagykun-Szolnok Coiunty, Szolnok)	237.263	117.903	0.2769	0.2902	AADR_LABELED_SIBLING	1.0d sisters
+S16.AG	S18_S20_S21_S22.AG	VERIFIED_FULL_SIB	south_asia_himalayas	Samdzong Tomb (Mustang District)	41.674	18.813	0.4477	0.435	UNANNOTATED_LINK	
+SA6002.AG	SIJ002.AG	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Sinyukha (Adygea Republic of, Krasnogvardeysky District)	164.233	91.878	0.2002	0.2071	AADR_GENERIC_1D	1.0d
+SDN012	SDN014	VERIFIED_FULL_SIB	slavic_period	Steuden	76.753	22.383	0.2511	0.2447	UNANNOTATED_LINK	
+SDN017	SDN023	VERIFIED_FULL_SIB	slavic_period	Steuden	110.494	56.733	0.2369	0.233	UNANNOTATED_LINK	
+SED020.AG	SED021.AG	VERIFIED_FULL_SIB	medieval_nw_europe	Sedgeford (England, Norfolk)	133.351	32.115	0.2149	0.2028	AADR_LABELED_SIBLING	1.0d brothers
+SEI-1.SG	SEI-5.SG	VERIFIED_FULL_SIB	carpathian_migration	Sándorfalva-Eperjes-Unknown-Site-3 (Csongrád-Csanád County, Kistelek)	207.836	122.184	0.2913	0.3027	AADR_GENERIC_1D	1.0d
+SKT002.AG	SKT006.AG	VERIFIED_FULL_SIB	xiongnu_mongolia	Salkhityn-Am (Khövsgöl Province, Rashaant District)	119.943	65.042	0.2526	0.317	AADR_GENERIC_1D	1.0d
+ST1279.SG	ST1334.SG	VERIFIED_FULL_SIB	medieval_nw_europe	Sint-Truiden Groenmarkt (Flemish Region, Limburg, of Hasselt Arrondissement)	201.617	121.436	0.2343	0.2535	AADR_LABELED_SIBLING	1.0d siblings
+STMM01.AG	STMM03.AG	VERIFIED_FULL_SIB	east_asia_plains_ne_jp_kr	Sitaimengguying (Hebei Province, Zhangjiakou City, Shangyi County, south of Sitaimengguying Village)	61.154	20.234	0.3568	0.3412	UNANNOTATED_LINK	
+STMM01.AG	STMM07.AG	VERIFIED_FULL_SIB	east_asia_plains_ne_jp_kr	Sitaimengguying (Hebei Province, Zhangjiakou City, Shangyi County, south of Sitaimengguying Village)	139.11	78.537	0.3292	0.3303	UNANNOTATED_LINK	
+STMM03.AG	STMM07.AG	VERIFIED_FULL_SIB	east_asia_plains_ne_jp_kr	Sitaimengguying (Hebei Province, Zhangjiakou City, Shangyi County, south of Sitaimengguying Village)	40.411	21.24	0.2865	0.3385	UNANNOTATED_LINK	
+STMM09.AG	STMM13.AG	VERIFIED_FULL_SIB	east_asia_plains_ne_jp_kr	Sitaimengguying (Hebei Province, Zhangjiakou City, Shangyi County, south of Sitaimengguying Village)	162.74	53.458	0.373	0.3795	UNANNOTATED_LINK	
+SZ13.AG	SZ22.AG	VERIFIED_FULL_SIB	carpathian_migration	Szólád (Somogy County, Kaposvár)	198.449	95.122	0.2365	0.2266	AADR_LABELED_SIBLING	1.0d brothers
+TAQ001.AG	TAQ017.AG	VERIFIED_FULL_SIB	punic_greek_med	Tarquinia (Lazio, Viterbo)	199.914	129.348	0.3322	0.3556	AADR_LABELED_SIBLING	1.0d siblings
+TAQ001.AG	TAQ024.AG	VERIFIED_FULL_SIB	punic_greek_med	Tarquinia (Lazio, Viterbo)	235.8	123.07	0.2545	0.2602	AADR_LABELED_SIBLING	1.0d siblings
+TAQ017.AG	TAQ024.AG	VERIFIED_FULL_SIB	punic_greek_med	Tarquinia (Lazio, Viterbo)	224.082	114.42	0.1927	0.2329	AADR_LABELED_SIBLING	1.0d siblings
+TGB023.AG	TGH015.AG	VERIFIED_FULL_SIB	jewish	Tiszagyenda-Búszerző (Northern Great Plain)	124.271	40.963	0.2493	0.2582	AADR_LABELED_SIBLING	1.0d siblings
+TUC001.AG	TUC004.AG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Tuchoměřice (Central Bohemian Region, Prague-West District)	124.951	73.217	0.2194	0.2319	AADR_LABELED_SIBLING	1.0d siblings
+VEM003	VEM044	VERIFIED_FULL_SIB	slavic_period	Velim	257.899	134.634	0.2955	0.2858	UNANNOTATED_LINK	
+VEM016	VEM021	VERIFIED_FULL_SIB	slavic_period	Velim	171.946	100.068	0.1792	0.1719	UNANNOTATED_LINK	
+VEM025	VEM033	VERIFIED_FULL_SIB	slavic_period	Velim	253.679	133.411	0.2344	0.2417	UNANNOTATED_LINK	
+VEM056	VEM057	VERIFIED_FULL_SIB	slavic_period	Velim	232.815	141.371	0.2668	0.2563	UNANNOTATED_LINK	
+VIN001.AG	VS5001.AG	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Vinsady-4 (Stavropol Krai, Predgorny District)	82.448	25.69	0.3586	0.3438	AADR_GENERIC_1D	1.0d
+VK1.SG	VK11.SG	VERIFIED_FULL_SIB	americas	64 (Eastern Settlement)	100.103	22.569	0.2995	0.2631	AADR_GENERIC_1D	1.0d
+VK110.SG	VK230.SG	VERIFIED_FULL_SIB	viking_scandinavia	Hofstadir (Northeastern Region, Skútustaðahreppur)	294.135	156.616	0.256	0.2773	AADR_GENERIC_1D	1.0d
+VK155.SG	VK157.SG	VERIFIED_FULL_SIB	carpathian_migration	Bodzia (Kuyavian-Pomeranian Province, Wrocław County, Brześć Kujawski)	81.775	26.183	0.2271	0.2395	AADR_GENERIC_1D	1.0d
+VK234.SG	VK236.SG	VERIFIED_FULL_SIB	late_medieval_early_modern_europe	Church 2 (Sandoy, Sandur)	181.476	94.038	0.2037	0.2689	AADR_GENERIC_1D	1.0d
+VK234.SG	VK25.SG	VERIFIED_FULL_SIB	late_medieval_early_modern_europe	Church 2 (Sandoy, Sandur)	207.569	98.298	0.1949	0.2181	AADR_GENERIC_1D	1.0d
+VK236.SG	VK25.SG	VERIFIED_FULL_SIB	late_medieval_early_modern_europe	Church 2 (Sandoy, Sandur)	211.229	122.804	0.2091	0.2424	AADR_GENERIC_1D	1.0d
+VK245.SG	VK45.SG	VERIFIED_FULL_SIB	late_medieval_early_modern_europe	Church 2 (Sandoy, Sandur)	108.713	36.915	0.2543	0.2743	AADR_LABELED_SIBLING	1.0d brother
+VK483.SG	VK485.SG	VERIFIED_FULL_SIB	viking_scandinavia	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	104.869	51.522	0.1683	0.2093	AADR_LABELED_SIBLING	1.0d brothers
+VK483.SG	VK490.SG	VERIFIED_FULL_SIB	viking_scandinavia	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	167.215	130.187	0.2137	0.2257	AADR_LABELED_SIBLING	1.0d brothers
+VK483.SG	VK497.SG	VERIFIED_FULL_SIB	viking_scandinavia	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	268.919	181.434	0.3222	0.3614	AADR_LABELED_SIBLING	1.0d brothers
+VK485.SG	VK490.SG	VERIFIED_FULL_SIB	viking_scandinavia	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	183.411	79.526	0.2462	0.2538	AADR_LABELED_SIBLING	1.0d brothers
+VK485.SG	VK497.SG	VERIFIED_FULL_SIB	viking_scandinavia	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	185.368	87.281	0.2171	0.239	AADR_LABELED_SIBLING	1.0d brothers
+VK490.SG	VK497.SG	VERIFIED_FULL_SIB	viking_scandinavia	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	160.479	132.406	0.2435	0.2431	AADR_LABELED_SIBLING	1.0d brothers
+VK517.SG	VK527.SG	VERIFIED_FULL_SIB	viking_scandinavia	Skomsta (Uppsala län, Uppsala)	270.341	126.127	0.2837	0.2792	AADR_GENERIC_1D	1.0d
+VK539.SG	VK540.SG	VERIFIED_FULL_SIB	carpathian_migration	Shestovytsia (Chernihiv Oblast, Chernihiv District, Kyjinka Municipality)	256.341	117.692	0.2263	0.2268	AADR_GENERIC_1D	1.0d
+WBK15.SG	WBK19.SG	VERIFIED_FULL_SIB	iron_age_nw_europe	Winterbourne Kingston (England, Dorset)	222.413	149.202	0.2038	0.238	AADR_GENERIC_1D	1.0d
+WBK34.SG	WBK40.SG	VERIFIED_FULL_SIB	iron_age_nw_europe	Winterbourne Kingston (England, Dorset)	195.123	116.821	0.1923	0.2223	AADR_GENERIC_1D	1.0d
+XingyiM18.SG	XingyiM19.SG	VERIFIED_FULL_SIB	east_asia_tibet_sw	Xingyi (Yunnan, Central_YN)	136.843	70.688	0.2595	0.2736	UNANNOTATED_LINK	
+b1-1.AG.SG	b1-2.AG.SG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	170.366	123.323	0.15	0.2008	AADR_LABELED_SIBLING	1.0d brothers
+b1-1.AG.SG	b27-1.SG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	216.802	101.165	0.1857	0.1823	AADR_LABELED_SIBLING	1.0d siblings
+b1-1.AG.SG	b28-1.AG.SG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	228.6	115.499	0.2532	0.262	AADR_LABELED_SIBLING	1.0d brothers
+b1-1.AG.SG	b4-1.AG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	186.74	115.375	0.2907	0.3564	AADR_LABELED_SIBLING	1.0d brothers
+b1-1.AG.SG	j15-2.SG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	170.123	129.418	0.1928	0.228	AADR_LABELED_SIBLING	1.0d siblings
+b1-2.AG.SG	b27-1.SG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	179.498	103.345	0.2146	0.2051	AADR_LABELED_SIBLING	1.0d siblings
+b1-2.AG.SG	b28-1.AG.SG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	274.876	154.674	0.2276	0.2499	AADR_LABELED_SIBLING	1.0d brothers
+b1-2.AG.SG	b4-1.AG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	198.512	78.332	0.2458	0.2623	AADR_LABELED_SIBLING	1.0d brothers
+b1-2.AG.SG	j15-2.SG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	220.339	146.849	0.2513	0.3061	AADR_LABELED_SIBLING	1.0d siblings
+b27-1.SG	b28-1.AG.SG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	228.96	141.11	0.1819	0.1816	AADR_LABELED_SIBLING	1.0d siblings
+b27-1.SG	b4-1.AG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	125.427	68.734	0.1843	0.21	AADR_LABELED_SIBLING	1.0d siblings
+b27-1.SG	j15-2.SG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	201.926	93.093	0.2558	0.2555	AADR_LABELED_SIBLING	1.0d sisters
+b28-1.AG.SG	b4-1.AG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	161.205	71.453	0.155	0.1772	AADR_LABELED_SIBLING	1.0d brothers
+b28-1.AG.SG	j15-2.SG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	286.238	160.44	0.1727	0.1935	AADR_LABELED_SIBLING	1.0d siblings
+b2a-1.AG.SG	b2b-1.AG.SG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	284.049	157.139	0.231	0.2521	AADR_LABELED_SIBLING	1.0d brothers
+b2a-1.AG.SG	b32-1.AG.SG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	319.442	173.35	0.2589	0.2626	AADR_LABELED_SIBLING	1.0d brothers
+b2b-1.AG.SG	b32-1.AG.SG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	307.254	201.106	0.2497	0.2713	AADR_LABELED_SIBLING	1.0d brothers
+b3-1.AG	j6-1.SG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	125.267	64.675	0.2655	0.3214	AADR_LABELED_SIBLING	1.0d siblings
+b4-1.AG	j15-2.SG	VERIFIED_FULL_SIB	siberia_far_east	Nepluyevsky Barrow Necropolis (Chelyabinsk Oblast, Kartaly District, Nepluyevka)	154.052	78.97	0.2303	0.2472	AADR_LABELED_SIBLING	1.0d siblings
+kzb005.SG	kzb008.SG	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Kazburun-1 (Bashkortostan, Aurgazinsky District, Usmanovo Village)	173.601	83.777	0.2596	0.2539	AADR_LABELED_SIBLING	1.0d brothers
+ldo037.SG	ldo062.SG	VERIFIED_FULL_SIB	roman_iberia	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	252.665	139.22	0.2372	0.2442	AADR_LABELED_SIBLING	1.0d brothers
+ldo038.SG	ldo048.SG	VERIFIED_FULL_SIB	roman_iberia	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	198.527	125.214	0.2028	0.2383	AADR_LABELED_SIBLING	1.0d siblings
+ldo038.SG	ldo160.SG	VERIFIED_FULL_SIB	roman_iberia	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	133.884	75.74	0.1785	0.208	AADR_LABELED_SIBLING	1.0d siblings
+ldo048.SG	ldo160.SG	VERIFIED_FULL_SIB	roman_iberia	Las Gobas (Northern Iberia, Castile and León, Burgos, Condado de Treviño, Laño)	151.77	82.136	0.1683	0.2036	AADR_LABELED_SIBLING	1.0d brothers
+poz552.SG	poz554.SG	VERIFIED_FULL_SIB	central_europe_steppe_ba	Brodzica-19 (Lublin Province, Hrubieszów County, Hrubieszów)	52.093	12.257	0.2278	0.2341	AADR_GENERIC_1D	1.0d
+ukr159.SG	ukr160.SG	VERIFIED_FULL_SIB	pontic_volga_steppe_ba	Yasynuvatka (Zaporizhia Oblast, Zaporizhia District, Petro-Mykhailivka Municipality)	68.739	29.01	0.226	0.2686	AADR_LABELED_SIBLING	1.0d brothers
+yak023.SG	yak024.SG	VERIFIED_FULL_SIB	siberia_far_east	Kamenka-2 (Sakha Republic, Srednekolymsky Ulus)	254.778	106.501	0.4295	0.4278	AADR_GENERIC_1D	1.0d

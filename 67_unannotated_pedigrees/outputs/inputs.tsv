@@ -1,0 +1,4 @@
+input_id	public_source_accession	sha256	notes
+genetic-networks/releases/0974284a/checksums.tsv	genetic-networks canonical-registry-v1 release 0974284a	0974284a9c9df601ad31f48300975ce74960f6c7f20a62426494767354c661af	Base 43-panel + 10-evidence-layer release (13,955 people, 3,856 linked pairs, 389 directed PC arms)
+66_historical_metadata_and_pedigrees/outputs/unified_historical_profiles.tsv	Study 66 unified historical profiles (AADR v66.p1 + 43 panels)	78c8f05d9f8f79e23909b6f78ee86036b2a53937ba92750bde157b67d9a19e9b	13,955 canonical historical/osteological/date profiles
+66_historical_metadata_and_pedigrees/outputs/module_a1_final_disposition.tsv	Study 66 Module A1 audited parent-child disposition	2ac72cdafecbb788d5195cf02d0965a03b1ce16874eacf36389d34d89da252f0	452 previously audited AADR parent-child pairs (source of 24 PC calibration controls)
