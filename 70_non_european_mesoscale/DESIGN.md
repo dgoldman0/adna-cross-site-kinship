@@ -56,3 +56,86 @@ Study 70 performs a **100% zero-download (`0 GB`), on-disk Phase 1** mesoscale a
   - Temp disk: **`< 1.0 GB`** (compact regional `.npz` working caches in `~/adna-cross-site-kinship/70_non_european_mesoscale/work/`).
   - Wall-clock on `geekom`: `~2 min` for Module 0 + Module 1 + Module 2 + Module 4 (`16`-thread NumPy/OpenBLAS streaming `2M.geno.zst` once), plus `~6–10 min` for Module 3 (`4` regional `Adaptive Kinship 0.4.0` screens + targeted `stage2_validate.py` on candidates). Total `< 15 min`.
 - **Phase 2 (optional raw-BAM diploid `GLIMPSE2`/`ancIBD` follow-up):** Out of scope for Phase 1. If Module 3 surfaces concrete non-founder ancient-to-modern leads or pivotal `1500–1890 CE` burials warranting `4–8+ cM` diploid phasing, we will query ENA/AWS S3 run sizes and ask for explicit approval before downloading any sequencing reads.
+
+## Phase 2. Can a single chromosome copy account for each of the three Phase 1 matches?
+
+The primary comparisons freeze the three intervals in
+[the original hit table](outputs/module3c_roh_anchored_modern_hits.tsv).
+Use their recorded genetic coordinates on the Phase 1 map for discovery
+checks and the reported physical endpoints on GRCh37 for comparisons
+between maps. The two 10 cM Huaqiao intervals overlap by 2 cM. Neither
+the overlap nor a change in best match identifies a crossover. The Brazilian
+interval is 8 cM. All three were selected on low opposing homozygosity.
+Reusing the same people's reads is a check on the measurement. It supplies
+no independent replication of the selection or a date for shared ancestry.
+
+### Samples and controls
+
+* Use the individually identified nuclear alignments of Huaqiao NL26,
+  Huatuyan NL02, NL06, NL11, NL17, NL18, NL19, NL21 and Sambaqui do Limão
+  EPS001. Check published size and MD5, record SHA-256, verify GRCh37,
+  check archive identifiers against distinct Study 64 and 50 master IDs,
+  and compare each file with its own and the other eight archived profiles
+  using directly covered transversions. Show the neighboring burials
+  separately. Several are relatives. Each is a comparator, never an
+  independent vote. NL18 has overlapping parental homozygosity.
+* Retain only Phase 1 unrelated core members in the Miao, Dai (HGDP),
+  She, Tujia, Han (HGDP), Lahu, Yi, Naxi, Maya, Pima, Karitiana, Suruí,
+  Piapoco, Mixe, Nahua, Zapotec and Quechua strata. Use the first ten
+  Sardinians and ten Yoruba (HGDP) by identifier as distant controls.
+  Check disjointness with the 1000 Genomes reference. Add HGDP00623
+  and the Study 52 Tell el-Hesi I11095 checkpoint as a positive control
+  for recovery of the chromosome 13 tract spanning 74.11–99.32 Mb.
+  Require an overlapping call of at least 12 cM before interpreting
+  genome-wide absence. Audit typed-site preservation (at least 99.5%).
+* Use Study 52's Beagle workflow for moderns, without ancient genotypes.
+  For a second phase estimate on chromosomes 8 and 20, use directly typed
+  genotypes from the larger Phase 1 unrelated core without a reference
+  panel. Keep sites with matching positions and alleles. Allow either
+  whole-copy orientation. Compare each modern copy with the ancient calls
+  at typed heterozygotes, including a separate transversion comparison.
+  A switch of favored copy within a tract can also be phasing error.
+
+### Tests and decisions
+
+1. Before imputation, mask seven terminal bases on untreated libraries
+   and at least two on others (seven for appreciable residual damage).
+   Exclude duplicate, secondary, supplementary and low mapping quality
+   reads. Use mapping and base qualities of at least 30 for direct counts.
+   Compare the observed ancient alleles with each modern copy on the
+   full interval, in 1 Mb bins and in flanks. Use one observation per
+   site (a majority, excluding ties). Report mismatches at transversions
+   using both modern homozygotes and informative heterozygotes separately.
+   Compare the same interval against regional peers. Examine each of the
+   seven Huatuyan burials against both Miao participants at the same loci.
+   Sparse or heterozygous neighbors cannot be excluded by a single
+   discordant read.
+2. Impute the two focal individuals, one genome at a time, with GLIMPSE2
+   and the 1000 Genomes Phase 3 reference. Only interpret short segments
+   when at least 65% of called sites have genotype probability at least
+   0.99 and high-confidence homozygotes agree with the archived
+   transversions at least 99% of the time. Report missingness. Direct
+   counts remain primary in the event of reference bias.
+3. Scan all 22 autosomes with ancIBD for both focal people against the
+   modern panel. Tabulate calls from 4 cM, flag density below 220 sites
+   per cM, and prioritize calls of at least 8 cM. Examine opposing
+   homozygotes at probability 0.99 and raw transversion support inside
+   and outside each candidate. Use genomic controls and regional ranks.
+   Outside the ancient homozygous regions, heterozygosity can mask real
+   sharing. Analyze overlapping calls once per pair and locus.
+4. For a fixed candidate, require at least 80 directly compared modern
+   homozygous transversions and 20 heterozygous transversions, at most
+   1.5% opposite homozygotes and at most 5% mismatches to one fixed
+   modern copy at heterozygous transversions in both phase estimates
+   for strong raw support. Require agreement in direction on all SNPs.
+   Report separately whether an eligible ancIBD call covers at least
+   half the candidate. Show partial support, phase instability and
+   failure to meet coverage separately. No threshold establishes a
+   pedigree, ethnicity, travel route, founder date or exact recombination
+   boundary. No kinship registry changes are part of these tests.
+
+The sequencing follow-up uses raw and phased evidence. The Phase 1
+population and Adaptive Kinship screens remain fixed. Track new scripts,
+tables, plots and checks separately. Keep compact per-sample likelihood,
+genotype and pileup checkpoints with input identities for reuse.
+
