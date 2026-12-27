@@ -1,0 +1,9 @@
+sample	interval	scope	compared_tv	different_tv	different_with_both_alleles	two_reads_tv	two_reads_mixed_tv
+HuaqiaoNL26	HGDP01196.DG	inside	427	0	0	77	0
+HuaqiaoNL26	HGDP01196.DG	rest_chr	4060	56	41	709	27
+HuaqiaoNL26	HGDP01197.DG	inside	419	0	0	78	0
+HuaqiaoNL26	HGDP01197.DG	rest_chr	4068	56	41	708	27
+HuaqiaoNL26		all_autosomes	167359	3111	2404	30002	1536
+EPS001	HGDP00868.DG	inside	450	0	0	132	0
+EPS001	HGDP00868.DG	rest_chr	7913	56	27	1945	90
+EPS001		all_autosomes	137083	1067	591	34090	1457

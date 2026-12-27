@@ -138,4 +138,3 @@ The sequencing follow-up uses raw and phased evidence. The Phase 1
 population and Adaptive Kinship screens remain fixed. Track new scripts,
 tables, plots and checks separately. Keep compact per-sample likelihood,
 genotype and pileup checkpoints with input identities for reuse.
-

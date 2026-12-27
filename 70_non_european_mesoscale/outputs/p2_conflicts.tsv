@@ -1,0 +1,13 @@
+ancient	modern	chrom	direct_2M	gp_hom	gp_opp	gp_tv_hom	gp_tv_opp	raw_conflict	raw_tv_conflict	tv_conflicts_with_reads	tv_reads_support_ancient_gp
+HuaqiaoNL26	HGDP01196.DG	20	both	859	13	154	2	13	2	2	2
+HuaqiaoNL26	HGDP01196.DG	20	ancient	31	0	14	0	0	0	0	0
+HuaqiaoNL26	HGDP01196.DG	20	modern	373	13	79	3	0	0	0	0
+HuaqiaoNL26	HGDP01196.DG	20	neither	598	24	118	9	0	0	5	5
+HuaqiaoNL26	HGDP01197.DG	20	both	802	12	152	2	12	2	2	2
+HuaqiaoNL26	HGDP01197.DG	20	ancient	21	0	1	0	0	0	0	0
+HuaqiaoNL26	HGDP01197.DG	20	modern	431	2	99	1	0	0	0	0
+HuaqiaoNL26	HGDP01197.DG	20	neither	581	8	113	0	0	0	0	0
+EPS001	HGDP00868.DG	8	both	959	12	191	1	12	1	1	1
+EPS001	HGDP00868.DG	8	ancient	28	0	13	0	0	0	0	0
+EPS001	HGDP00868.DG	8	modern	1127	18	249	6	0	0	0	0
+EPS001	HGDP00868.DG	8	neither	915	20	189	6	0	0	2	2

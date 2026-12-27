@@ -1,0 +1,4 @@
+ancient	target	chrom	lo_cm	hi_cm	original_hom	original_opp	original_tv_hom	original_tv_opp	hom	opp	tv_hom	tv_opp	het	tv_het	ref_0	ref_1	ref_tv0	ref_tv1	ref_copy	ref_tv_best	ref_direction	core_0	core_1	core_tv0	core_tv1	core_copy	core_tv_best	core_direction	phase_disagree	phase_disagree_tv	coverage	low_opp	fixed_copy	strong
+HuaqiaoNL26.AG	HGDP01197.DG	20	27.57	37.57	1327	16	375	4	1327	16	375	4	258	71	106	152	29	42	0	29	1	119	139	32	39	0	32	1	25	7	1	1	0	0
+HuaqiaoNL26.AG	HGDP01196.DG	20	35.57	45.57	1473	14	374	3	1473	14	374	3	257	54	153	104	38	16	1	16	1	109	148	25	29	0	25	1	75	13	1	1	0	0
+EPS001.AG	HGDP00868.DG	8	93.71	101.71	1800	18	426	1	1800	20	426	1	234	50	185	49	45	5	1	5	1	137	97	32	18	1	18	1	112	19	1	1	0	0

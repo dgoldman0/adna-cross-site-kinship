@@ -387,22 +387,22 @@ def main() -> int:
     axD.fill_between(xs[m1], yp05[m1], ymed[m1], color="#A0AEC0", alpha=0.28, zorder=1, label="735 East/SE Asian moderns (P5–median)")
     axD.fill_between(xs[m2], yp05[m2], ymed[m2], color="#A0AEC0", alpha=0.28, zorder=1)
     plot_gapped(xs, ymed, color="#4A5568", ls="--", lw=1.1, zorder=2, label="East/SE Asian median TV OH")
-    plot_gapped(xs, y18, color="#B7950B", ls=":", lw=0.95, alpha=0.55, zorder=2, label="HuatuyanNL18 (1550 CE neighbor, diff. hap.)")
+    plot_gapped(xs, y18, color="#B7950B", ls=":", lw=0.95, alpha=0.55, zorder=2, label="Huatuyan NL18 (neighboring burial)")
     plot_gapped(xs, y97, color="#1B9E77", lw=2.0, zorder=4, label="HGDP01197.DG (Miao): left 10 cM, #1/3,143")
     plot_gapped(xs, y96, color="#D95F02", lw=2.0, zorder=5, label="HGDP01196.DG (Miao): right 10 cM, #1/3,143")
 
-    # Mark recombination handoff at ~15.8 Mb
-    axD.axvline(15.8, color="#2D3748", ls="-.", lw=0.95, alpha=0.8, zorder=3)
+    # Show the physical overlap of the two selected windows.
+    axD.axvspan(15.07, 15.69, color="#464475", alpha=0.23, zorder=3)
     axD.annotate(
-        "Recombination handoff (~15.8 Mb)\nTwo unrelated living Miao\n(HGDP01196×1197 TV OH = 3.8–4.6%)",
-        xy=(15.8, 2.5), xytext=(31.2, 16.5),
+        "The two intervals overlap by 2 cM\n(15.07–15.69 Mb). The location of\nany crossover remains unknown.",
+        xy=(15.38, 2.5), xytext=(31.2, 16.5),
         fontsize=7.2, color="#1A202C",
         bbox=dict(boxstyle="round,pad=0.35", facecolor="white", edgecolor="#CBD5E0", alpha=0.95),
         arrowprops=dict(arrowstyle="->", color="#2D3748", lw=0.9, connectionstyle="arc3,rad=0.14"),
         zorder=7,
     )
     axD.annotate(
-        "0/251 TV OH (11–15 Mb)\nTop 3/3,143 all Miao",
+        "4/375 differences\nin the left 10 cM",
         xy=(13.0, 0.2), xytext=(0.8, 21.0),
         fontsize=7.1, color="#0F6B50", fontweight="bold",
         bbox=dict(boxstyle="round,pad=0.28", facecolor="#F0FDF4", edgecolor="#1B9E77", lw=0.7),
@@ -410,7 +410,7 @@ def main() -> int:
         zorder=7,
     )
     axD.annotate(
-        "0/298 TV OH (16–20 Mb)\n1/337 (0.30%) core vs #2 CDX 3.29%",
+        "3/374 differences\nin the right 10 cM",
         xy=(18.0, 0.2), xytext=(31.2, 11.4),
         fontsize=7.1, color="#A84300", fontweight="bold",
         bbox=dict(boxstyle="round,pad=0.28", facecolor="#FFF7ED", edgecolor="#D95F02", lw=0.7),
@@ -421,9 +421,8 @@ def main() -> int:
     # Module 3C global specificity summary box (compact, clear of curves)
     axD.text(
         0.985, 0.025,
-        "Module 3C Global Audit (136 ≥8 cM ROH blocks × 3,143 moderns = 427,448 probes):\n"
-        "Only 3 strict zero-OH hits globally (all #1/3,143; 0 CEU FP across M3/3B/3C):\n"
-        "• HuaqiaoNL26 (1505 CE GX) × 2 Miao halves (10 cM each)  • EPS001 (1491 CE BR) × Mayan chr8 (8 cM, 1/426)",
+        "Three of 427,448 comparisons passed the Phase 1 screen.\n"
+        "At sites where the modern copies differ, the screen cannot tell which copy matches.",
         transform=axD.transAxes, ha="right", va="bottom", fontsize=6.3,
         color="#1A202C",
         bbox=dict(boxstyle="round,pad=0.35", facecolor="#F7FAFC", edgecolor="#A0AEC0", lw=0.75, alpha=0.96),
@@ -432,9 +431,9 @@ def main() -> int:
 
     axD.set_xlim(0, 62)
     axD.set_ylim(-0.6, 26.0)
-    axD.set_xlabel("Chromosome 20 Position (Mb; 2 Mb sliding windows, 1 Mb step)")
+    axD.set_xlabel("Chromosome 20 position (Mb) in 2 Mb windows at 1 Mb steps")
     axD.set_ylabel("Transversion Opposing-Homozygote Rate (%)")
-    axD.set_title("D. ROH-Anchored Haplotype Probing: HuaqiaoNL26 (1505 CE) × Living Miao", loc="left", pad=8)
+    axD.set_title("D. Chromosome 20 in Huaqiao NL26 and two modern Miao participants", loc="left", pad=8)
     axD.legend(loc="upper right", frameon=True, framealpha=0.93, edgecolor="#CBD5E0", fontsize=6.7, ncol=1)
 
     png_path = FIG_DIR / "study70_non_european_mesoscale.png"

@@ -1,0 +1,4 @@
+ancient	target	chrom	lo_bp	hi_bp	modern	group	panel	hom	opp	tv_hom	tv_opp	het	tv_het	ref_0	ref_1	ref_tv0	ref_tv1	ref_copy	ref_tv_best	ref_direction	core_0	core_1	core_tv0	core_tv1	core_copy	core_tv_best	core_direction	phase_disagree	phase_disagree_tv	coverage	low_opp	fixed_copy	strong	tv_opp_rank	ref_tv_best_rank	core_tv_best_rank	panel_n
+HuaqiaoNL26	HGDP01197.DG	20	10050000	15690000	HGDP01197.DG	China_Miao	East	1425	17	333	3	274	68	117	157	27	41	0	27	1	128	146	30	38	0	30	1	27	7	1	1	0	0	1	29	52	107
+HuaqiaoNL26	HGDP01196.DG	20	15070000	19880000	HGDP01196.DG	China_Miao	East	1591	18	333	2	282	52	165	117	36	16	1	16	1	124	158	25	27	0	25	1	81	13	1	1	0	0	1	11	88	107
+EPS001	HGDP00868.DG	8	75160000	88190000	HGDP00868.DG	Mexico_Mayan	Americas	1593	19	373	1	209	43	167	42	39	4	1	4	1	118	91	27	16	1	16	1	99	16	1	1	0	0	1	1	18	64

@@ -1,0 +1,4 @@
+ancient	modern	chrom	lo_bp	hi_bp	overlap_bp	fraction	call_cm	call_lo	call_hi	eligible	half	grid	called	gp99	gp99_het	gp_hom	gp_opp	gp_tv_hom	gp_tv_opp	outside_gp_hom	outside_gp_opp	raw_tv_hom	raw_tv_opp	outside_raw_tv_hom	outside_raw_tv_opp
+HuaqiaoNL26	HGDP01196.DG	20	15070000	19880000	3968308	0.825012	6.958401	15702037	19670344	1	1	2915	2915	2568	5	1861	50	365	14	14807	1291	333	2	3354	211
+HuaqiaoNL26	HGDP01197.DG	20	10050000	15690000	4671832	0.828339	7.115299	10866996	15538827	1	1	2976	2976	2583	12	1835	22	365	3	15217	1409	333	3	3349	183
+EPS001	HGDP00868.DG	8	75160000	88190000	0	0.0	0			1	0	4164	4164	3774	0	3029	50	642	13	32747	2297	373	1	6459	334

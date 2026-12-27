@@ -3,3 +3,16 @@ v66.p1_1240K.aadr.PUB.anno	AADR v66.p1 doi:10.7910/DVN/FFIDCW	4a8e15d0b8d5a8bd6c
 v66.p1_2M_compatibility.aadr.patch.PUB.ind	AADR v66.p1 doi:10.7910/DVN/FFIDCW	90f4afa19115bcbacc65ad5c4cf149a80cf8b9cd7d622cf0591da64ff0e3fe8b	2M sample index
 v66.p1_2M_compatibility.aadr.patch.PUB.snp	AADR v66.p1 doi:10.7910/DVN/FFIDCW	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0	1,243,531 autosomal 2M SNP grid
 genetic-networks/releases/fefae2d7/checksums.tsv	genetic-networks canonical-registry-v1 release fefae2d7	fefae2d7bd6f2e565c8e517b74bc5ad549d04cba6f22e1f48071a6184967c15d	43-panel + 11-evidence-layer release (+281 Study 67 directed arms)
+2M.geno.zst	AADR v66.p1 doi:10.7910/DVN/FFIDCW	298918b354106031b568d552e5655219a7e919c05c7f15060c5c7eb447c1bd92	Public TGENO archive
+beagle.27Feb25.75f.jar	Beagle 5.5	7319f4af9638be05c18dcc1bfb8fb41a58a09293507ebf0d54617d0e40df5a70	Two modern phase estimates
+p2_references.tsv	1000 Genomes Phase 3 GRCh37 and Study 52	5feb19e26484e980f326765098a06098ab644ab324a0ce4289da9beadabd542c	Per-file hashes of all reference files and executables
+I11095.npz	Study 52 Tell el-Hesi	f4a25ba791afd4567d91acb53bfcd4ab2d4cde5f2ced9374bf9ce1b4bad51d28	Ancient chromosome 13 control and genome-wide check
+HRR174414.bam	HRA000451 doi:10.1016/j.cell.2021.05.018	9217d6f24ec952a6e55ecfcf54e44007f1b0e6d536f958e73affca2a4a07ebd4	HuaqiaoNL26.AG
+ERR11769648.sra	PRJEB51863 doi:10.1038/s41559-023-02114-9	bdb790e590b365be221d2d75d01a58b8259ade78edc61d4473902c82115cbe19	EPS001.AG
+HRR174418.bam	HRA000451 doi:10.1016/j.cell.2021.05.018	6b2758ccb50839d34b2940d9fe8aa43d2b4afaee70b45dbde6fab036c8e2312a	HuatuyanNL18.AG.SG
+HRR174412.bam	HRA000451 doi:10.1016/j.cell.2021.05.018	8850c1b41b35d373957f36a5997a2e2288ff36935769c8f3352c0dbc97ae6ad7	HuatuyanNL21.AG.SG
+HRR174408.bam	HRA000451 doi:10.1016/j.cell.2021.05.018	c04c1fb426572987cb25506bef4606c409fed892012d6904aff83cb766b410ae	HuatuyanNL02.AG.SG
+HRR174417.bam	HRA000451 doi:10.1016/j.cell.2021.05.018	96802ddcdc8892e4d519f052502b3e6d677c46340d4b7fa1a30bd70078f210c5	HuatuyanNL06.AG.SG
+HRR174409.bam	HRA000451 doi:10.1016/j.cell.2021.05.018	3963046eef10519ea26a5639b3e27321d52a59ed271465e5853db9bbae052793	HuatuyanNL11.AG
+HRR174410.bam	HRA000451 doi:10.1016/j.cell.2021.05.018	f31d0b01f23fc99db2dd00891a4bfb25deb76d583d2f1eb75bde761bba91e66a	HuatuyanNL17.AG
+HRR174411.bam	HRA000451 doi:10.1016/j.cell.2021.05.018	b975962e1ce19d1bacd542e8190d081ce1abd7c66dbe7d0907dbefef9d547d7f	HuatuyanNL19.AG

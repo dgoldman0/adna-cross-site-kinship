@@ -98,7 +98,7 @@ def audit(sid, ch, intervals, ids):
                  gp_tv_hom=int((inside & tv & hom).sum()), gp_tv_opp=int((inside & tv & opp).sum()),
                  outside_gp_hom=int((~inside & hom).sum()), outside_gp_opp=int((~inside & opp).sum()))
         if sid == CONTROL:
-            r.update(raw_tv_hom="", raw_tv_opp="", outside_raw_tv_hom="", outside_raw_tv_opp="")
+            r.update(raw_tv_hom="NA", raw_tv_opp="NA", outside_raw_tv_hom="NA", outside_raw_tv_opp="NA")
             continue
         within = (rpos >= a) & (rpos <= b)
         comp = rtv & (raw >= 0) & ((g[k] == 0) | (g[k] == 2))

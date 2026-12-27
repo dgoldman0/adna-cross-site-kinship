@@ -52,7 +52,7 @@ def read_report(sid, anno):
     with pysam.AlignmentFile(WORK / f"filtered/{sid}.mq30.bam", "rb") as f:
         mapped = {s.contig.removeprefix("chr"): s.mapped for s in f.get_index_statistics()}
     r["reads_x"] = mapped["X"]
-    r["reads_y"] = mapped["Y"] if sid != "EPS001" else ""
+    r["reads_y"] = mapped["Y"] if sid != "EPS001" else "NA"
     return r
 
 
@@ -77,7 +77,8 @@ def collect():
         "Ancient chromosome 13 control and genome-wide check")
     for rec, src in zip(RUNS, read(OUT / "p2_sources.tsv"), strict=True):
         assert all(src[key] == v for key, v in rec.items())
-        assert json.loads((WORK / ("source/" + rec["sample"] + ".json")).read_text()) == src
+        local = json.loads((WORK / ("source/" + rec["sample"] + ".json")).read_text())
+        assert local == dict(src, bam_bytes=int(src["bam_bytes"]))
         name = src["run"] + (".bam" if src["run"].startswith("HRR") else ".sra")
         assert sha(WORK / "source" / name) == src["sha256"]
         add(name, rec["study"] + " doi:" + rec["doi"], src["sha256"], rec["genetic_id"])

@@ -14,6 +14,8 @@ import csv
 import sys
 from pathlib import Path
 
+from verify_phase2 import verify as verify_phase2
+
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "outputs"
 FIG = ROOT / "figures"
@@ -39,7 +41,7 @@ def main() -> int:
     for p in sorted(ROOT.rglob("*")):
         if not p.is_file() or p.suffix.lower() in {".png", ".pdf", ".npz", ".pyc"}:
             continue
-        if p.name == "verify.py":
+        if p.name == "verify.py" or "work" in p.relative_to(ROOT).parts:
             continue
         txt = p.read_text(encoding="utf-8", errors="ignore")
         checked_files += 1
@@ -166,6 +168,7 @@ def main() -> int:
     assert tot_exact == 102 and tot_desc == 632
     print(f"[OK] Module 4: {len(m4_rows)} Y-DNA continuity rows ({tot_exact} same-corridor exact, {tot_desc} descendant).")
 
+    verify_phase2(inp, m3c_hits, m0)
     print("\nALL STUDY 70 VERIFICATION CHECKS PASSED.")
     return 0
 
