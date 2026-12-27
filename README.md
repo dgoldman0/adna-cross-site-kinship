@@ -6,10 +6,11 @@ Routine paleogenomic pipelines analyze kinship within single excavations and res
 
 ## Current Baseline
 
-The empirical studies in this repository feed the versioned `genetic-networks` registry (current `canonical-registry-v1` / `pair-support-v1` release `fefae2d7`):
+The `genetic-networks` registry combines 43 primary panels and 12 evidence layers under `canonical-registry-v1` and `pair-support-v1`. The [family review](67_unannotated_pedigrees/README.md#family-review-across-studies-66-and-67) extends the pedigree in release `fefae2d7`, the baseline used by Study 70.
 
-- **Historical network scale:** `43` primary panels and `11` same-map `role: evidence` layers covering `13,955` distinct historical individuals (`12,531` from `AADR v66.p1` + `1,424` from Poseidon/Cell/ENA releases across `121` countries and `3,036` sites), `3,856` linked pairs (`3,655` within-site, `201` cross-site), `7,591` measured chromosome segments, `7,365` pedigree or hold arms (`671` `parent_child` [`670` directed], `39` reviewed duplicate/conflict holds), and `14,113` tree-projected Y-DNA and mtDNA placements (`YFull 14` / `PhyloTree RSRS 17.2`, `7,006` nodes).
-- **Ancient-to-modern mesoscale continuity:** Calibrated diploid ROH benchmarks and haplotype probing across `3,121` deduplicated unrelated modern `.DG` genomes (`105` strata) in the Levant–Arabian transect ([Study 52](52_levant_palestinian_mesoscale/README.md)) and four non-European corridors spanning Africa/Indian Ocean, South/Central Asia, East/SE Asia, and the Americas/Oceania ([Study 70](70_non_european_mesoscale/README.md)).
+- **Historical network scale.** The 13,955 historical individuals include 12,531 from AADR v66.p1 and 1,424 from Poseidon, Cell and ENA releases across 121 countries and 3,036 sites. The 7,591 measured chromosome segments link 3,856 pairs, including 201 across sites.
+- **Family evidence.** The 7,381 pedigree records include 878 parent–child pairs (670 directed and 208 undirected), 506 full-sibling relationships from the joint review and 39 identity holds. Warnings on conflicting mitochondrial calls leave 14,098 Y and mitochondrial tree placements across 7,006 reference nodes.
+- **Ancient-to-modern mesoscale continuity.** Calibrated diploid ROH benchmarks and haplotype probing across `3,121` deduplicated unrelated modern `.DG` genomes (`105` strata) in the Levant–Arabian transect ([Study 52](52_levant_palestinian_mesoscale/README.md)) and four non-European corridors spanning Africa/Indian Ocean, South/Central Asia, East/SE Asia, and the Americas/Oceania ([Study 70](70_non_european_mesoscale/README.md)).
 
 ## Companion Ecosystem & Navigation
 

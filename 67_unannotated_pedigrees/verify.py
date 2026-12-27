@@ -7,6 +7,8 @@ import csv
 import json
 from pathlib import Path
 
+import export_relationships
+
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "outputs"
 FIG = HERE / "figures"
@@ -181,6 +183,25 @@ def main() -> int:
                 q.append(v)
     assert vis == len(nodes), f"Combined Study 66 + Study 67 DAG contains a cycle ({vis}/{len(nodes)})"
 
+    # The subsequent cross-study review never supplies a direction or a segment.
+    for name, data in export_relationships.build().items():
+        assert (OUT / name).read_bytes() == data, f"Rebuild {name} with export_relationships.py"
+    reviews = read_tsv("relationship_review.tsv")
+    assert Counter((r["study"], r["relationship"], r["decision"]) for r in reviews) == {
+        ("66", "parent_child", "accept"): 39, ("67", "parent_child", "accept"): 168,
+        ("67", "full_sibling", "accept"): 506, ("67", "full_sibling", "review"): 4,
+        ("66", "second_degree", "revise"): 1, ("66", "grandparent_grandchild", "revise"): 1,
+        ("67", "second_degree_or_more_distant", "revise"): 2, ("67", "unresolved", "revise"): 1,
+    }
+    extra = [json.loads(s) for s in (OUT / "relationship_evidence.jsonl").read_text().splitlines()]
+    assert Counter(r["kind"] for r in extra) == {"evidence_layer": 1, "person_check": 1124, "arm": 718}
+    pairs = {(r["a"], r["b"]) for r in extra if r["kind"] == "arm"}
+    assert pairs.isdisjoint(edge_pairs) and len(pairs) == 718
+    assert all(r["parent"] == "unknown" and r["markers"] > 0 for r in extra if r["kind"] == "arm")
+    assert pairs == {(r["a"], r["b"]) for r in reviews if r["decision"] != "review"}
+    print("Family review passed for 207 undirected parent-child pairs, 506 sibling pairs, "
+          "4 conflicting sibling calls and 5 other label revisions.")
+
     # 7. Figures and dossiers exist
     for fn in ("study67_unannotated_pedigrees.png", "study67_unannotated_pedigrees.pdf"):
         fp = FIG / fn
@@ -191,7 +212,7 @@ def main() -> int:
     print(
         f"Study 67 verify.py PASSED: 3,738 queued, 56/56 calib controls, 1,831 scored, "
         f"461 verified PC (281 strict directed + 6 low-TV + 168 undirected + 6 held), "
-        f"510 verified full sibs, 46 endogamous 2nd/3q-sib, 9 hapROH flips, "
+        f"510 pairwise full-sibling calls, 46 endogamous 2nd/3q-sib, 9 hapROH flips, "
         f"combined S66+S67 DAG ({len(edge_pairs)} edges, 0 cycles, 0 multi-parent conflicts)."
     )
     return 0
