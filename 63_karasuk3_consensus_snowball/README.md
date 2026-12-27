@@ -6,6 +6,14 @@
 
 Scanning `2,744` Mendelian-phased `8 cM` consensus templates from the true-diploid Karasuk-3 Afanasievo nuclear family (`~2757–2529 BCE`, Khakassia) across all `11,503` historical genomes in the `32`-panel `genetic-networks` catalog recovers a sharply localized earlier-to-even-earlier Steppe haplotype signal—reversing the null observed in earlier imputed medieval Jewish → Roman tests. After filtering recurrent hotspots and pericentromeric windows (`> 5` continuous hits/window or `> 20 Mb` per `8 cM`), **`62 / 63` (`98.4%`)** individuals carrying `>= 2` clean rank-`<= 3` chromosomes sit inside **`pontic_volga_steppe_ba` (`51`)**, **`central_europe_steppe_ba` (`6`)**, or **`xinjiang` (`5`)**, against **`1 / 9,791`** across the remaining `29` panels combined. Strictly earlier (`< -2757 / -2700 CE`) multi-chromosome matches span Pontic–Volga, Lower Don, Kalmykia, Ukraine, and Hungarian Yamnaya burials across `2,700–4,900 km`, include distinct parent-of-origin splits onto father-only or mother-only chromosomes, and unite earlier Yamnaya, intermediate Altai/Xinjiang Afanasievo, and Karasuk-3 at **`43` three-horizon phased loci (`41` unique windows)**.
 
+The [chromosome 2 family test](paternal_chr2/README.md) shows why two
+father–son searches can return the same people. From 96 to 100 cM,
+the father's two copies differed at only two of 1,471 called sites.
+All 58 predictions that the mother added fell between 101 and 104 cM.
+Two burials missed the peer criterion there and the third lacked
+enough transversions. Both family controls fell below threshold,
+leaving the three original matches as leads.
+
 ### True-diploid Mendelian phasing and the Karasuk-3 positive control
 
 Unlike prior ancient consensus trials that relied on low-coverage imputed genomes across a few dozen loci, `AADR v66.p1` preserves native `0/1/2` diploid calls for a complete four-person nuclear family at Karasuk-3: father `I3950.DG` (`27.5×`), mother `I3388.DG` (`11.5×`), and two full sons `I3949.DG` (`27.1×`) and `I6714.DG` (`22.7×`). Autosomal call rates reach `92.4%–99.4%` with `14.1%–15.2%` native heterozygosity, `99.72%–99.77%` homozygote polarity concordance against their pseudo-haploid `.SG` replicates, and expected Mendelian opposite-homozygote rates (`0.11%–0.18%` father–son, `0.45%–0.47%` mother–son, `1.12%` full brothers, and `4.02%` between parents; [`outputs/karasuk3_diploid_qc.tsv`](outputs/karasuk3_diploid_qc.tsv)). Tiling `8 cM` windows (`4 cM` step) across all `22` autosomes partitions sibling transmission into `269` shared paternal (`PAT_BOTH`), `581` split paternal (`PAT_S1`/`S2`), `369` shared maternal (`MAT_BOTH`), and `481` split maternal (`MAT_S1`/`S2`) windows—`2,762` phased templates in total, of which `2,744` pass template QC ([`outputs/loci_and_run_summary.tsv`](outputs/loci_and_run_summary.tsv)).
