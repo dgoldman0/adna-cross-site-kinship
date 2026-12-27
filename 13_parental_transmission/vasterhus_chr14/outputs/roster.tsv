@@ -1,0 +1,74 @@
+role	genetic_id	master_id	sex	locality	country	date_ce	full_date	data_type	udg	snps_1240k	pub	mt_haplo	y_haplo
+peer	VK108.SG	VK108	F	Ljungbacka (Skåne län, Vellinge)	Sweden	1000.0	800-1200 CE	Shotgun	ds.minus	687742	MargaryanWillerslevNature2020	J2b1a	n/a (female)
+peer	VK127.SG	VK127	M	Hringsdalur (Westfjords, Vesturbyggð)	Iceland	950.0	900-1000 CE	Shotgun	ds.minus	580149	MargaryanWillerslevNature2020	H3g1b	R-Y94575
+peer	VK129_d.SG	VK129	M	Ingiridarstadir (Northeastern Region, Þingeyjarsveit)	Iceland	950.0	900-1000 CE	Shotgun	ds.minus	586670	MargaryanWillerslevNature2020	..	..
+peer	VK134.SG	VK134	M	Galgedil (Funen Region)	Denmark	950.0	800-1100 CE	Shotgun	ds.minus	579198	MargaryanWillerslevNature2020	H1cg	R-L47
+peer	VK138.SG	VK138	M	Galgedil (Funen Region)	Denmark	950.0	800-1100 CE	Shotgun	ds.minus	370233	MargaryanWillerslevNature2020	T2b5	R-M269
+peer	VK139.SG	VK139	M	Galgedil (Funen Region)	Denmark	950.0	800-1100 CE	Shotgun	ds.minus	519926	MargaryanWillerslevNature2020	J1c3k	R-L1029
+peer	VK147.SG	VK147	M	St John's College Oxford (England, Oxford)	United Kingdom	925.0	850-1000 CE	Shotgun	ds.minus	659913	MargaryanWillerslevNature2020	T1a1q	R-CTS13028
+peer	VK159.SG	VK159	M	Pskov (Pskov Oblast, Pskov Municipality)	Russia	1000.0	900-1100 CE	Shotgun	ds.minus	384618	MargaryanWillerslevNature2020	U2e2a1d	R-BY60917
+peer	VK17.SG	VK17	M	Staraya-Ladoga (Leningrad Oblast, Olhava District)	Russia	1050.0	900-1200 CE	Shotgun	ds.minus	514767	MargaryanWillerslevNature2020	U5a2a1b	T-Y138678
+peer	VK175.SG	VK175	M	St John's College Oxford (England, Oxford)	United Kingdom	925.0	850-1000 CE	Shotgun	ds.minus	678192	MargaryanWillerslevNature2020	H1a1	R-L52
+peer	VK178.SG	VK178	M	St John's College Oxford (England, Oxford)	United Kingdom	925.0	850-1000 CE	Shotgun	ds.minus	637632	MargaryanWillerslevNature2020	K2a5	R-Z330
+peer	VK18.SG	VK18	M	Staraya-Ladoga (Leningrad Oblast, Olhava District)	Russia	1050.0	900-1200 CE	Shotgun	ds.minus	683160	MargaryanWillerslevNature2020	H1b1	R-Y69949
+peer	VK186.SG	VK186	M	64 (Eastern Settlement)	Greenland	1050.0	900-1200 CE	Shotgun	ds.minus	696017	MargaryanWillerslevNature2020	H1ao	I-Y79817
+target	VK20.SG	VK20	M	Staraya-Ladoga (Leningrad Oblast, Olhava District)	Russia	1050.0	1000-1100 CE	Shotgun	ds.minus	488599	MargaryanWillerslevNature2020	H6c	I1
+peer	VK207.SG	VK207	F	Brough Road Birsay (Scotland, Orkney)	United Kingdom	1020.0	880-1160 calCE	Shotgun	ds.minus	609769	MargaryanWillerslevNature2020	U4b1b1	n/a (female)
+peer	VK212.SG	VK212	M	Cedynia (West Pomeranian Province, Grodzisk County, Cedynia)	Poland	1042.0	990-1154 calCE (1010±30 BP, Poz-75117)	Shotgun	ds.minus	354086	MargaryanWillerslevNature2020	H1+152	R-CTS11962
+peer	VK218.SG	VK218	M	Staraya-Ladoga (Leningrad Oblast, Olhava District)	Russia	1050.0	900-1200 CE	Shotgun	ds.minus	561435	MargaryanWillerslevNature2020	H5	R-L151
+peer	VK223.SG	VK223	M	Gnezdovo (Smolensk Oblast, Smolensky District, Gnezdovo Village)	Russia	1000.0	900-1100 CE	Shotgun	ds.minus	348277	MargaryanWillerslevNature2020	H13a1a1c	I-FT401330
+excluded_link	VK225.SG	VK225	M	Hofstadir (Northeastern Region, Skútustaðahreppur)	Iceland	1100.0	900-1300 CE	Shotgun	ds.minus	539135	MargaryanWillerslevNature2020	H3v+16093	R-Y195965
+peer	VK227.SG	VK227	F	Hofstadir (Northeastern Region, Skútustaðahreppur)	Iceland	1100.0	900-1300 CE	Shotgun	ds.minus	496926	MargaryanWillerslevNature2020	K1b2a2	n/a (female)
+peer	VK23.SG	VK23	M	Staraya-Ladoga (Leningrad Oblast, Olhava District)	Russia	1050.0	900-1200 CE	Shotgun	ds.minus	357974	MargaryanWillerslevNature2020	U4a1a	I
+peer	VK232.SG	VK232	M	Kopparsvik (Gotlands län, Gotland)	Sweden	975.0	900-1050 CE	Shotgun	ds.minus	321341	MargaryanWillerslevNature2020	N1a1a1	R-M269
+peer	VK254.SG	VK254	F	Gnezdovo (Smolensk Oblast, Smolensky District, Gnezdovo Village)	Russia	1000.0	900-1100 CE	Shotgun	ds.minus	502078	MargaryanWillerslevNature2020	HV0a1	n/a (female)
+peer	VK260.SG	VK260	M	Ridgeway Hill Mass Grave (England, Dorset, Weymouth)	United Kingdom	1000.0	950-1050 CE	Shotgun	ds.minus	695923	MargaryanWillerslevNature2020	H1e1a	Q-L527
+peer	VK266.SG	VK266	F	Karda (Jönköpings län, Värnamo)	Sweden	950.0	800-1100 CE	Shotgun	ds.minus	605339	MargaryanWillerslevNature2020	V	n/a (female)
+peer	VK275.SG	VK275	M	Kaagarden (Langeland Region)	Denmark	950.0	900-1000 CE	Shotgun	ds.minus	443102	MargaryanWillerslevNature2020	H	I-Y154876
+peer	VK278.SG	VK278	F	Galgedil (Funen Region)	Denmark	950.0	800-1100 CE	Shotgun	ds.minus	574061	MargaryanWillerslevNature2020	U5a2a1	n/a (female)
+peer	VK280.SG	VK280	M	Galgedil (Funen Region)	Denmark	950.0	800-1100 CE	Shotgun	ds.minus	346246	MargaryanWillerslevNature2020	H11a	I-BY166660
+peer	VK282.SG	VK282	M	Stengade I (Langeland Region)	Denmark	950.0	900-1000 CE	Shotgun	ds.minus	444187	MargaryanWillerslevNature2020	H4a1a4b	R-M417
+peer	VK285.SG	VK285	F	Kaagarden (Langeland Region)	Denmark	950.0	900-1000 CE	Shotgun	ds.minus	573475	MargaryanWillerslevNature2020	H7a1	n/a (female)
+peer	VK286.SG	VK286	M	Bogevej (Langeland Region)	Denmark	950.0	900-1000 CE	Shotgun	ds.minus	675104	MargaryanWillerslevNature2020	J1c+16261	R-Y6789
+peer	VK287.SG	VK287	M	Kaagarden (Langeland Region)	Denmark	950.0	900-1000 CE	Shotgun	ds.minus	475756	MargaryanWillerslevNature2020	T2b	R-Z330
+excluded_link	VK288.SG	VK288	F	Bogevej (Langeland Region)	Denmark	950.0	900-1000 CE	Shotgun	ds.minus	672860	MargaryanWillerslevNature2020	H3b3	n/a (female)
+peer	VK289.SG	VK289	M	Bodkergarden (Langeland Region)	Denmark	850.0	800-900 CE	Shotgun	ds.minus	660084	MargaryanWillerslevNature2020	J2b1a	R-Y353782
+peer	VK295.SG	VK295	M	Hessum (Funen Region)	Denmark	950.0	800-1100 CE	Shotgun	ds.minus	542434	MargaryanWillerslevNature2020	T1a1	I-S4663
+peer	VK296.SG	VK296	M	Hundstrup Mose (Zealand Region)	Denmark	720.0	660-780 calCE	Shotgun	ds.minus	439301	MargaryanWillerslevNature2020	HV6	I-P109
+peer	VK297.SG	VK297	M	Hundstrup Mose (Zealand Region)	Denmark	750.0	670-830 calCE	Shotgun	ds.minus	591225	MargaryanWillerslevNature2020	J1c2h	I-L121
+peer	VK298.SG	VK298	F	Besser (Zealand Region)	Denmark	900.0	800-1000 CE	Shotgun	ds.minus	403989	MargaryanWillerslevNature2020	U5a1a1d	n/a (female)
+peer	VK30.SG	VK30	M	Varnhem (Västra Götalands län, Skara)	Sweden	1050.0	900-1200 CE	Shotgun	ds.minus	566574	MargaryanWillerslevNature2020	U5b1c2b	R-M417
+peer	VK300.SG	VK300	F	Hesselbjerg (Jutland Region)	Denmark	875.0	850-900 CE	Shotgun	ds.minus	474852	MargaryanWillerslevNature2020	H3	n/a (female)
+peer	VK301.SG	VK301	M	Ladby (Funen Region)	Denmark	765.0	515-1015 calCE	Shotgun	ds.minus	632928	MargaryanWillerslevNature2020	R0a2b	I-CTS8647
+peer	VK309.SG	VK309	M	Varnhem (Västra Götalands län, Skara)	Sweden	1050.0	900-1200 CE	Shotgun	ds.minus	326117	MargaryanWillerslevNature2020	K1b1c	R-L1029
+peer	VK312.SG	VK312	F	Rantzausminde (Funen Region)	Denmark	875.0	850-900 CE	Shotgun	ds.minus	366407	MargaryanWillerslevNature2020	H13a1a1a	n/a (female)
+peer	VK313.SG	VK313	M	Rantzausminde (Funen Region)	Denmark	875.0	850-900 CE	Shotgun	ds.minus	340591	MargaryanWillerslevNature2020	H1b	R-M269
+peer	VK314.SG	VK314	F	Rantzausminde (Funen Region)	Denmark	875.0	850-900 CE	Shotgun	ds.minus	310051	MargaryanWillerslevNature2020	H6a1b2	n/a (female)
+peer	VK315.SG	VK315	M	Bakkendrup (Zealand Region)	Denmark	875.0	850-900 CE	Shotgun	ds.minus	527739	MargaryanWillerslevNature2020	T1a1b	I-L121
+peer	VK319.SG	VK319	F	Ladby (Funen Region)	Denmark	800.0	700-900 CE	Shotgun	ds.minus	514219	MargaryanWillerslevNature2020	H1bq	n/a (female)
+peer	VK325.SG	VK325	F	Ribe (Jutland Region)	Denmark	805.0	702-885 calCE (1223±25 BP, AAR-20098)	Shotgun	ds.minus	537247	MargaryanWillerslevNature2020	U5b3e	n/a (female)
+peer	VK334.SG	VK334	F	Oland	Sweden	1057.0	901-1162 calCE (1005±45 BP, LuSNo-10552)	Shotgun	ds.minus	495784	MargaryanWillerslevNature2020	U5a2b	n/a (female)
+peer	VK338.SG	VK338	M	Bogevej (Langeland Region)	Denmark	950.0	900-1000 CE	Shotgun	ds.minus	519645	MargaryanWillerslevNature2020	W3a1	R-A6707
+peer	VK340.SG	VK340	F	Hesselbjerg (Jutland Region)	Denmark	875.0	850-900 CE	Shotgun	ds.minus	572773	MargaryanWillerslevNature2020	H1c	n/a (female)
+peer	VK362.SG	VK362	M	Bogevej (Langeland Region)	Denmark	950.0	900-1000 CE	Shotgun	ds.minus	590842	MargaryanWillerslevNature2020	V7b	E-V13
+peer	VK365.SG	VK365	M	Bogevej (Langeland Region)	Denmark	950.0	900-1000 CE	Shotgun	ds.minus	669698	MargaryanWillerslevNature2020	U8a2	R-Y6951
+peer	VK366.SG	VK366	F	Bogevej (Langeland Region)	Denmark	950.0	900-1000 CE	Shotgun	ds.minus	618224	MargaryanWillerslevNature2020	J2a1a1a	n/a (female)
+peer	VK371.SG	VK371	F	Galgedil (Funen Region)	Denmark	875.0	750-1000 CE	Shotgun	ds.minus	578154	MargaryanWillerslevNature2020	H1a1	n/a (female)
+peer	VK432.SG	VK432	F	Frojel (Gotlands län, Gotland)	Sweden	975.0	900-1050 CE	Shotgun	ds.minus	329016	MargaryanWillerslevNature2020	J1b1a1	n/a (female)
+peer	VK444.SG	VK444	M	Oland	Sweden	853.0	706-987 calCE (1180±45 BP, LuSNo-10553)	Shotgun	ds.minus	679691	MargaryanWillerslevNature2020	K1a	R-FT9791
+peer	VK460.SG	VK460	F	Frojel (Gotlands län, Gotland)	Sweden	975.0	900-1050 CE	Shotgun	ds.minus	314054	MargaryanWillerslevNature2020	I3	n/a (female)
+peer	VK461.SG	VK461	M	Frojel (Gotlands län, Gotland)	Sweden	975.0	900-1050 CE	Shotgun	ds.minus	307705	MargaryanWillerslevNature2020	H7b	N-Y5005
+peer	VK48.SG	VK48	M	Kopparsvik (Gotlands län, Gotland)	Sweden	975.0	900-1050 CE	Shotgun	ds.minus	501545	MargaryanWillerslevNature2020	H10e	R-S5301
+peer	VK504.SG	VK504	M	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	Estonia	750.0	700-800 CE	Shotgun	ds.minus	679711	MargaryanWillerslevNature2020	H28a	N-Z4908
+peer	VK507.SG	VK507	M	Salme (Saare County, Saaremaa Municipality, Tehumardi Village)	Estonia	829.0	706-945 calCE (1200±30 BP, Beta-509634)	Shotgun	ds.minus	688800	MargaryanWillerslevNature2020	HV6	I-FGC65549
+peer	VK51.SG	VK51	M	Kopparsvik (Gotlands län, Gotland)	Sweden	975.0	900-1050 CE	Shotgun	ds.minus	550105	MargaryanWillerslevNature2020	U5b1e1	N-CTS6967
+peer	VK515.SG	VK515	M	Rønvik nedre (32/100, Rønvik) (Nordland, Bodø)	Norway	950.0	900-1000 CE	Shotgun	ds.minus	603570	MargaryanWillerslevNature2020	H52	I-S9939
+peer	VK518.SG	VK518	F	Nordland, (17/- Vågehamn) (Nordland, Værøy)	Norway	850.0	800-900 CE	Shotgun	ds.minus	450138	MargaryanWillerslevNature2020	U5b1b1a	n/a (female)
+peer	VK53.SG	VK53	M	Kopparsvik (Gotlands län, Gotland)	Sweden	975.0	900-1050 CE	Shotgun	ds.minus	617850	MargaryanWillerslevNature2020	HV9b	I-L621
+peer	VK65.SG	VK65	F	Tollemosegard (Zealand Region)	Denmark	850.0	700-1000 CE	Shotgun	ds.minus	481455	MargaryanWillerslevNature2020	V25	n/a (female)
+peer	VK69.SG	VK69	F	Tollemosegard (Zealand Region)	Denmark	850.0	700-1000 CE	Shotgun	ds.minus	634169	MargaryanWillerslevNature2020	H2a2a1	n/a (female)
+peer	VK75.SG	VK75	M	V051 (Western Settlement)	Greenland	1019.0	893-1155 calCE (1030±45 BP, AAR-1143)	Shotgun	ds.minus	300548	MargaryanWillerslevNature2020	H54	R-Y141037
+peer	VK90.SG	VK90	F	Lejre (Zealand Region)	Denmark	875.0	850-900 CE	Shotgun	ds.minus	331554	MargaryanWillerslevNature2020	H3+152	n/a (female)
+peer	VK92.SG	VK92	F	Lejre (Zealand Region)	Denmark	875.0	850-900 CE	Shotgun	ds.minus	349873	MargaryanWillerslevNature2020	H1c3b	n/a (female)
+peer	VK99.SG	VK99	F	Hofstadir (Northeastern Region, Skútustaðahreppur)	Iceland	1100.0	900-1300 CE	Shotgun	ds.minus	645345	MargaryanWillerslevNature2020	I2a1	n/a (female)
+daughter	wes056.SG	wes056	F	Vasterhus (Jämtlands län, Östersund)	Sweden	1085.0	1016-1155 calCE	Shotgun	..	1064917	Rodríguez-VarelaGötherströmCell2023	V	n/a (female)

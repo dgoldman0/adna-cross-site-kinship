@@ -1,0 +1,9 @@
+package	version
+python	3.13.18
+numpy	2.5.5
+adaptive-kinship	0.4.0
+genetic-kinship	0.2.3
+genetic-network-discovery	0.8.3
+python_analysis	3.11.18
+numpy_analysis	2.4.6
+h5py_analysis	3.16.0

@@ -1,0 +1,11 @@
+region	markers	sites	missing	incompatible	resolved	different	predictions
+core	all	2854	122	4	2670	1	128
+core	tv	694	27	1	653	0	27
+left	all	1612	54	3	1535	1	63
+left	tv	403	12	1	386	0	15
+right	all	1242	68	1	1135	0	65
+right	tv	291	15	0	267	0	12
+before	all	1378	71	5	1270	0	30
+before	tv	322	20	0	295	0	9
+after	all	1063	28	3	987	0	48
+after	tv	230	6	0	217	0	11
