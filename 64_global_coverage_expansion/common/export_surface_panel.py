@@ -62,6 +62,66 @@ def write_tsv(path: Path, rows: list[dict], fields: list[str] | None = None) -> 
         w.writerows(rows)
 
 
+def _float_or_zero(val: str | None) -> float:
+    if not val or val in ("NA", "-"):
+        return 0.0
+    try:
+        return float(val)
+    except ValueError:
+        return 0.0
+
+
+def filter_replay_leads(
+    raw_ml: list[dict[str, str]],
+    raw_tl: list[dict[str, str]],
+    raw_mw: list[dict[str, str]],
+    raw_tw: list[dict[str, str]],
+    focal_set: set[str],
+    fam_by_pair: dict[tuple[str, str], str],
+) -> tuple[list[dict[str, str]], list[dict[str, str]]]:
+    """Retain compact focal replay rows for main_leads.tsv and tv_only_leads.tsv.
+
+    Keeps the symmetric union of focal pairs that qualify in either main or tv_only
+    (trigger=1, joint=1, reproducible=1, original=quarantine, or cross_site with
+    z>=4.0 and z_tv>=2.5), appear in main_windows/tv_only_windows, or belong to
+    aadr_family_edges. Raw unfiltered tables remain in work/.
+    """
+    keep_pairs: set[tuple[str, str]] = set(fam_by_pair)
+    for w in raw_mw + raw_tw:
+        if w["a"] in focal_set and w["b"] in focal_set:
+            keep_pairs.add(tuple(sorted((w["a"], w["b"]))))
+    for r in raw_ml + raw_tl:
+        if r.get("scope") == "cross_panel":
+            continue
+        if r["a"] not in focal_set or r["b"] not in focal_set:
+            continue
+        if (
+            r.get("trigger") == "1"
+            or r.get("joint") == "1"
+            or r.get("reproducible") == "1"
+            or r.get("original") == "quarantine"
+            or (
+                r.get("geo") == "cross_site"
+                and _float_or_zero(r.get("z")) >= 4.0
+                and _float_or_zero(r.get("z_tv")) >= 2.5
+            )
+        ):
+            keep_pairs.add(tuple(sorted((r["a"], r["b"]))))
+    filt_ml = [
+        r for r in raw_ml
+        if r.get("scope") != "cross_panel"
+        and r["a"] in focal_set and r["b"] in focal_set
+        and tuple(sorted((r["a"], r["b"]))) in keep_pairs
+    ]
+    filt_tl = [
+        r for r in raw_tl
+        if r.get("scope") != "cross_panel"
+        and r["a"] in focal_set and r["b"] in focal_set
+        and tuple(sorted((r["a"], r["b"]))) in keep_pairs
+    ]
+    return filt_ml, filt_tl
+
+
 def extend_trees(base_trees: Path, refs_dir: Path, focal_people: list[dict], out_path: Path) -> tuple[int, int, int, int, int]:
     y_children = json.loads((refs_dir / "y.json").read_text(encoding="utf-8"))
     mt_root = ET.parse(refs_dir / "mt.xml").getroot()
@@ -141,6 +201,8 @@ def main() -> None:
     ap.add_argument("--aadr-ind", type=Path, required=True)
     ap.add_argument("--extra-input", action="append", default=[], help="Extra input formatted as id|accession|path")
     ap.add_argument("--extra-input-meta", action="append", default=[], help="Extra input formatted as id|accession|size|sha256")
+    ap.add_argument("--keep-raw-leads", action="store_true",
+                    help="Write unfiltered main_leads.tsv and tv_only_leads.tsv (legacy reproduction only)")
     args = ap.parse_args()
 
     sys.path.insert(0, str(args.builder.resolve()))
@@ -302,9 +364,14 @@ def main() -> None:
         "a", "b", "window", "chrom", "start_bp", "end_bp", "all_sites", "all_observed", "all_expected",
         "tv_sites", "tv_observed", "tv_expected", "both_alleles_excess", "scope", "geography", "priority_votes",
     ]
-    write_tsv(args.out / "main_leads.tsv", raw_ml, lead_fields)
+    if args.keep_raw_leads:
+        out_ml, out_tl = raw_ml, raw_tl
+    else:
+        out_ml, out_tl = filter_replay_leads(raw_ml, raw_tl, raw_mw, raw_tw, focal_set, fam_by_pair)
+        print(f"  leads compacted: main {len(raw_ml)} -> {len(out_ml)}, tv_only {len(raw_tl)} -> {len(out_tl)}")
+    write_tsv(args.out / "main_leads.tsv", out_ml, lead_fields)
     write_tsv(args.out / "main_windows.tsv", raw_mw, win_fields if not raw_mw else list(raw_mw[0].keys()))
-    write_tsv(args.out / "tv_only_leads.tsv", raw_tl, lead_fields)
+    write_tsv(args.out / "tv_only_leads.tsv", out_tl, lead_fields)
     write_tsv(args.out / "tv_only_windows.tsv", raw_tw, win_fields if not raw_tw else list(raw_tw[0].keys()))
 
     # Augment seam_leads with any cross-panel AK anchor triggers
@@ -339,8 +406,8 @@ def main() -> None:
     # 4. Build standalone panel.jsonl under strict conservative within-site surface rules
     mw_by_pair = {tuple(sorted((w["a"], w["b"]))): w for w in raw_mw if w["a"] in focal_set and w["b"] in focal_set}
     tw_by_pair = {tuple(sorted((w["a"], w["b"]))): w for w in raw_tw if w["a"] in focal_set and w["b"] in focal_set}
-    ml_by_pair = {tuple(sorted((r["a"], r["b"]))): r for r in raw_ml if r["a"] in focal_set and r["b"] in focal_set}
-    tl_by_pair = {tuple(sorted((r["a"], r["b"]))): r for r in raw_tl if r["a"] in focal_set and r["b"] in focal_set}
+    ml_by_pair = {tuple(sorted((r["a"], r["b"]))): r for r in out_ml if r["a"] in focal_set and r["b"] in focal_set}
+    tl_by_pair = {tuple(sorted((r["a"], r["b"]))): r for r in out_tl if r["a"] in focal_set and r["b"] in focal_set}
 
     clean_lbl = lambda s: re.sub(r"\s+", " ", (s or "")).strip()
     panel_rows: list[dict] = [
