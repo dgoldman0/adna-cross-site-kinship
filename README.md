@@ -19,7 +19,7 @@ The `genetic-networks` registry combines 45 primary panels and 13 evidence layer
 |---|---|
 | [`STUDIES.md`](STUDIES.md) | Complete chronological study-by-study log (`01`–`67`, `70`–`71`) |
 | [`paper2/README.md`](paper2/README.md) | Cross-study manuscript scoping, empirical baseline, and late-2026 literature audit |
-| [`paper2/HISTORICAL_FINDS.md`](paper2/HISTORICAL_FINDS.md) | Thematic historical and anthropological synthesis across Studies `1–67` and `70` |
+| [`paper2/HISTORICAL_FINDS.md`](paper2/HISTORICAL_FINDS.md) | Thematic historical and anthropological synthesis across Studies `1–67` and `70–71` |
 | [`genetic-network-discovery`](https://github.com/dgoldman0/genetic-network-discovery) | Reusable Python/C/ROCm packages (`adaptive-kinship 0.4.0`, `genetic-kinship 0.2.3`, `genetic-network-discovery 0.8.3`) and cohort-packing / OOF-SVD / Stage-2 tools |
 | `genetic-networks` | Versioned `canonical-registry-v1` portable panels, evidence layers, lineage trees, and release checksums |
 
