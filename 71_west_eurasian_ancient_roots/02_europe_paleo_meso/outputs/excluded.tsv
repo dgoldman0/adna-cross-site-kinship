@@ -1,0 +1,358 @@
+genetic_id	master_id	country	site	mean_ce	snps_1240k	assessment	publication	reason	detail
+Asp6.SG	Asp6	Austria	Asparn Schletz	-5578	1149616	Pass	MarchiExcoffierCell2022	already_owned_genetic_id	panels=central_europe_neolithic_ca
+BDB001.AG	BDB001	Germany	Bad-Dürrenberg	-6650	814351	Pass	RivollatHaakSciAdv2020	already_owned_genetic_id	panels=central_europe_neolithic_ca
+BOT004.AG	BOT004	Germany	Bottendorf	-5600	34746	Pass	RivollatHaakSciAdv2020	already_owned_genetic_id	panels=central_europe_neolithic_ca
+BOT005.AG	BOT005	Germany	Bottendorf	-5598	87618	Pass	RivollatHaakSciAdv2020	already_owned_genetic_id	panels=central_europe_neolithic_ca
+Bockstein.AG	Bockstein	Germany	Bockstein	-6441	107098	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=central_europe_neolithic_ca
+CRW001.AG	CRW001	Germany	Criewen	-4762	577923	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=central_europe_neolithic_ca
+DOB001.AG	DOB001	Germany	Urdhöhle	-7533	871059	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=central_europe_neolithic_ca
+DRI001.AG	DRI001	Germany	Drigge	-5194	796532	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=central_europe_neolithic_ca
+Falkenstein_alt.AG	Falkenstein	Germany	Falkenstein-Höhle	-7211	50195	PROVISIONAL_PASS	FuReichNature2016	already_owned_genetic_id	panels=central_europe_neolithic_ca
+GFW001.AG	GFW001	Germany	Gross Fredenwalde	-5821	537144	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=central_europe_neolithic_ca
+GFW002.003.AG	GFW002.003	Germany	Gross Fredenwalde	-5928	900156	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=central_europe_neolithic_ca
+GFW004.AG	GFW004	Germany	Gross Fredenwalde	-6426	675682	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=central_europe_neolithic_ca
+GFW005.AG	GFW005	Germany	Gross Fredenwalde	-5096	925390	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=central_europe_neolithic_ca
+GFW007.AG	GFW007	Germany	Gross Fredenwalde	-6044	532948	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=central_europe_neolithic_ca
+GFW008.AG	GFW008	Germany	Gross Fredenwalde	-6025	107989	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=central_europe_neolithic_ca
+GFW009.AG	GFW009	Germany	Gross Fredenwalde	-6143	48432	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=central_europe_neolithic_ca
+SPI001.AG	SPI001	Germany	Spiekeroog	-5459	170736	Pass	OlaldeReichNature2026	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I0174.AG	I0174	Hungary	Mérnöki-telep	-5608	227122	Pass	MathiesonReichNature2015	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I14962.AG	I14962	Hungary	Szentpéterszeg-Körtvélyes-2	-5594	828807	Pass	GelabertReichNatHumBehav2024	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I14965.AG	I14965	Hungary	Szentpéterszeg-Körtvélyes-2	-5550	324028	Pass	GelabertReichNatHumBehav2024	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I15073.AG	I15073	Hungary	Szentpéterszeg-Körtvélyes-2	-5660	830286	Pass	GelabertReichNatHumBehav2024	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I15074.AG	I15074	Hungary	Szentpéterszeg-Körtvélyes-2	-5550	668036	Pass	GelabertReichNatHumBehav2024	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I1508.AG	I1508	Hungary	Berettyóújfalu-Morotva-Liget	-5641	583817	Pass	MathiesonReichNature2015	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I17927.AG	I17927	Hungary	Vörs-Màriaasszonysziget	-5569	639226	Pass	GelabertReichNatHumBehav2024	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I17931.AG	I17931	Hungary	Dévaványa-Katonaföldek	-5550	690160	Pass	GelabertReichNatHumBehav2024	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I18614.AG	I18614	Hungary	Szentpéterszeg-Körtvélyes-2	-5600	42648	Pass	GelabertReichNatHumBehav2024	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I1876.AG	I1876	Hungary	Mérnöki-telep	-5591	216198	Pass	LipsonReichNature2017	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I1877.AG	I1877	Hungary	Mérnöki-telep	-5617	747243	Pass	LipsonReichNature2017	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I1878.AG	I1878	Hungary	Mérnöki-telep	-5737	964417	Pass	AkbariReichNature2026	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I1880.AG	I1880	Hungary	Lánycsók-Gata-Csatola	-5650	792527	Pass	AkbariReichNature2026	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I2373.AG	I2373	Hungary	Törökszentmiklos-Tiszapüspöki-Karanycs-haromag-3-lh	-5750	301008	Pass	LipsonReichNature2017	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I2374.AG	I2374	Hungary	Törökszentmiklos-Tiszapüspöki-Karanycs-haromag-3-lh	-5750	25638	Pass	LipsonReichNature2017	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I2794.AG	I2794	Hungary	Törökszentmiklós-4 / 3	-5614	993803	Pass	LipsonReichNature2017	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I29876.TW	I29876	Hungary	Siklós-elkerülö út	-5600	958936	Pass	GelabertReichNatHumBehav2024	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I29877.TW	I29877	Hungary	Egerág-Gyilkos-tó	-5990	1001863	Pass	GelabertReichNatHumBehav2024	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I4971.AG	I4971	Hungary	Tiszaszőlős-Domaháza_Unknown-Site-2	-5649	401024	Pass	LipsonReichNature2017	already_owned_genetic_id	panels=central_europe_neolithic_ca
+KO1.AG	KO1	Hungary	Tiszaszőlős-Domaháza_unknown-site-2	-5711	797882	Pass	MathiesonReichNature2015	already_owned_genetic_id	panels=central_europe_neolithic_ca
+NEO130.SG	NEO130	Hungary	Dezsk	-5808	104534	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=central_europe_neolithic_ca
+NEO137.SG	NEO137	Hungary	Hödmezövasarhely Kotac	-5597	189356	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=central_europe_neolithic_ca
+KRZ001.AG	KRZ001	Poland	Krzyż	-8109	47258	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=central_europe_neolithic_ca
+poz503.SG	poz503	Poland	Kamienskie	-6647	86514	Pass	MattilaJakobssonCommunBiol2023	already_owned_genetic_id	panels=central_europe_neolithic_ca
+I0061.AG	I0061	Russia	Yuzhny Oleniy Ostrov	-6500	1011320	Pass	MathiesonReichNature2015	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+I0124.AG	I0124	Russia	Lebyazhinka	-5594	484117	Pass	MathiesonReichNature2015	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+I0211.AG.TW	I0211	Russia	Yuzhny Oleniy Ostrov	-6500	281396	Pass	MathiesonReichNature2015	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+I6413.SG	I6413	Russia	Chekalino-4	-8173	1084996	Pass	ZengReichNature2025	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+I6910.AG	I6910	Russia	Labazy	-6391	879757	Pass	LazaridisReichNature2025	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+I6916.SG	I6916	Russia	Labazy	-6310	1080949	Pass	ZengReichNature2025	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+I8416.AG	I8416	Russia	Sakhtysh-2a	-5573	804915	Pass	ZengReichNature2025	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+KAR001.SG	KAR001	Russia	Karavaikha	-6371	201322	Pass	SaagMetspaluSciAdv2021	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+KVH001.SG	KVH001	Russia	Karavaikha	-6423	760426	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+KVH002.AG	KVH002	Russia	Karavaikha	-6380	466379	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+MN2001.AG	MN2001	Russia	Minino-2	-8600	324248	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+MN2002.AG	MN2002	Russia	Minino-2	-8707	669154	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+MN2003.AG	MN2003	Russia	Minino-2	-8576	627470	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+MNN001.002.AG	MNN001.002	Russia	Minino 1	-6590	897137	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+MNN003.AG	MNN003	Russia	Minino-2	-5605	56769	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+MNN004.AG	MNN004	Russia	Minino 1	-5639	101467	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+MNN005.AG	MNN005	Russia	Minino 1	-8549	1033055	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+MNN006.AG	MNN006	Russia	Minino 1	-8702	721109	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+MNN007.AG	MNN007	Russia	Minino 1	-8966	189468	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO100.SG	NEO100	Russia	Ural-River	-8244	129745	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO212.SG	NEO212	Russia	Golubaya-Krinitsa	-5597	1093054	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO536.SG	NEO536	Russia	Minino 1	-8231	209456	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO537.SG	NEO537	Russia	Minino 1	-6484	154746	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO554.SG	NEO554	Russia	Pogostishche-1	-6286	46615	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO555.SG	NEO555	Russia	Karavaikha	-6506	1011909	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO556.SG	NEO556	Russia	Karavaikha	-5508	761196	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO557.SG	NEO557	Russia	Karavaikha	-6392	527276	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO558.SG	NEO558	Russia	Karavaikha	-6314	529015	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO560.SG	NEO560	Russia	Karavaikha	-6167	873929	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO561.SG	NEO561	Russia	Karavaikha	-6459	830603	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO87.SG	NEO87	Russia	Zamostye-2	-6469	228503	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO88.SG	NEO88	Russia	Zamostye-2	-6315	1071430	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+Popovo2.AG	Popovo2	Russia	Popovo	-5000	70798	MERGE_PASS	MittnikKrauseNatComm2018	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+SJG001.AG	SJG001	Russia	Satanay Grotto	-6153	411367	Pass	GhalichiHaakNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+Sidelkino.SG	Sidelkino	Russia	Sidel'kino-2	-9371	1060553	Pass	DamgaardWillerslevScience2018	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+UOO004.AG	UOO004	Russia	Yuzhny Oleniy Ostrov	-6063	59319	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+UOO012.AG	UOO012	Russia	Yuzhny Oleniy Ostrov	-6175	501878	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+UOO015.AG	UOO015	Russia	Yuzhny Oleniy Ostrov	-6175	174512	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+UOO023.AG	UOO023	Russia	Yuzhny Oleniy Ostrov	-6175	743752	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+UOO025.AG	UOO025	Russia	Yuzhny Oleniy Ostrov	-6175	246224	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+UOO029.AG	UOO029	Russia	Yuzhny Oleniy Ostrov	-6175	73025	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+UOO033.AG	UOO033	Russia	Yuzhny Oleniy Ostrov	-6346	862431	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+UOO035.056.AG	UOO035.056	Russia	Yuzhny Oleniy Ostrov	-6170	364890	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+UOO037.AG	UOO037	Russia	Yuzhny Oleniy Ostrov	-6175	754924	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+UOO047.AG	UOO047	Russia	Yuzhny Oleniy Ostrov	-6270	484571	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+UOO049.AG	UOO049	Russia	Yuzhny Oleniy Ostrov	-6027	247875	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+UOO051.AG	UOO051	Russia	Yuzhny Oleniy Ostrov	-6175	72082	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+UOO052.AG	UOO052	Russia	Yuzhny Oleniy Ostrov	-6175	468502	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+UOO053.AG	UOO053	Russia	Yuzhny Oleniy Ostrov	-6175	345773	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+UOO059.AG	UOO059	Russia	Yuzhny Oleniy Ostrov	-6175	232107	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+UzOO77.AG	UzOO77	Russia	Yuzhny Oleniy Ostrov	-5250	534413	Pass	MittnikKrauseNatComm2018	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+I1733.AG.BY	I1733	Ukraine	Vasylivka-Zaporizhia	-8250	267123	Pass	MathiesonReichNature2018	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+I1734.SG	I1734	Ukraine	Vasylivka-Zaporizhia	-6150	1148728	Pass	RohlandReichGenomeRes2022	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+I1736.AG	I1736	Ukraine	Vasylivka-Zaporizhia	-6160	670265	Pass	MathiesonReichNature2018	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+I1737.AG	I1737	Ukraine	Vasylivka-Zaporizhia	-8408	81268	Pass	MathiesonReichNature2018	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+I1763.SG	I1763	Ukraine	Vasylivka-Zaporizhia	-8131	1059292	Pass	AkbariReichNature2026	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+I3715.AG.TW	I3715	Ukraine	Vilnianka	-5576	688630	Pass	AkbariReichNature2026	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+I5876.AG	I5876	Ukraine	Deriivka	-6882	480761	Pass	MathiesonReichNature2018	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+I5885.SG	I5885	Ukraine	Deriivka	-6149	916351	Pass	AkbariReichNature2026	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+IGR001.SG	IGR001	Ukraine	Igren'-8	-5598	298683	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO268.SG	NEO268	Ukraine	Mamai-Gora	-5700	102174	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO270.SG	NEO270	Ukraine	Mamai-Gora	-5655	148240	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO492.SG	NEO492	Ukraine	Vasylivka-Dnieperpetrovsk-1	-9325	64539	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO497.SG	NEO497	Ukraine	Vasylivka-Dnieperpetrovsk-1	-9325	102982	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO501.SG	NEO501	Ukraine	Vasylivka-Dnieperpetrovsk-1	-9304	143662	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO521.SG	NEO521	Ukraine	Igren'-8	-6794	166838	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO522.SG	NEO522	Ukraine	Volos'ke	-4525	104564	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO527.SG	NEO527	Ukraine	Volos'ke	-9583	94398	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO549.SG	NEO549	Ukraine	Vasylivka-Dnieperpetrovsk-1	-9257	45251	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO550.SG	NEO550	Ukraine	Vasylivka-Dnieperpetrovsk-1	-9936	36817	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+NEO551.SG	NEO551	Ukraine	Vovnihy-1	-5639	84989	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+UKR008.SG	UKR008	Ukraine	Mamay-Gora	-6500	90826	Pass	SaagThomasSciAdv2025	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+Ukraine_HG1.AG	Ukraine_HG1	Ukraine	Vasylivka-Zaporizhia-3	-8708	811106	Pass	MathiesonReichNature2018	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+VO2001.AG	VO2001	Ukraine	Vovnihy-2	-5581	654089	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+VSL002.AG	VSL002	Ukraine	Vasylivka-Dnieperpetrovsk-1	-8550	484590	Pass	PosthKrauseNature2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+VSL003.SG	VSL003	Ukraine	Vasylivka-Dnieperpetrovsk-1	-8408	46568	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+VSL004.SG	VSL004	Ukraine	Vasylivka-Dnieperpetrovsk-1	-8400	74486	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+ukr125.SG	ukr125	Ukraine	Deriivka	-8594	274803	PROVISIONAL_PASS	MattilaJakobssonCommunBiol2023	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+ukr161.TW	ukr161	Ukraine	Yasynuvatka	-5575	232538	Pass	NikitinReichNature2025	already_owned_genetic_id	panels=pontic_volga_steppe_ba
+Asp6.AG	Asp6	Austria	Asparn Schletz	-5578	595809	Pass	GelabertReichNatHumBehav2024	already_owned_master_id	Asp6.SG(central_europe_neolithic_ca);Asp6.SG(central_europe_neolithic_ca)
+Falkenstein.AG	Falkenstein	Germany	Falkenstein-Höhle	-7211	166783	Questionable	MathiesonReichNature2018	already_owned_master_id	Falkenstein_alt.AG(central_europe_neolithic_ca);Falkenstein_alt.AG(central_europe_neolithic_ca)
+I1508.SG	I1508	Hungary	Berettyóújfalu-Morotva-Liget	-5641	95684	Pass	GambaPinhasiNatComm2014	already_owned_master_id	I1508.AG(central_europe_neolithic_ca);I1508.AG(central_europe_neolithic_ca)
+KO1.DG	KO1	Hungary	Tiszaszőlős-Domaháza_unknown-site-2	-5711	1133465	Pass	RohlandReichGenomeRes2022	already_owned_master_id	KO1.AG(central_europe_neolithic_ca);KO1.AG(central_europe_neolithic_ca)
+KO1.SG	KO1	Hungary	Tiszaszőlős-Domaháza_unknown-site-2	-5711	1145330	MERGE_PASS	RohlandReichGenomeRes2022	already_owned_master_id	KO1.AG(central_europe_neolithic_ca);KO1.AG(central_europe_neolithic_ca)
+KO1_alt.SG	KO1	Hungary	Tiszaszőlős-Domaháza_unknown-site-2	-5711	774862	MERGE_PASS	GambaPinhasiNatComm2014	already_owned_master_id	KO1.AG(central_europe_neolithic_ca);KO1.AG(central_europe_neolithic_ca)
+I0061.SG	I0061	Russia	Yuzhny Oleniy Ostrov	-6500	998310	Pass	FuReichNature2016	already_owned_master_id	I0061.AG(pontic_volga_steppe_ba);I0061.AG(pontic_volga_steppe_ba)
+I0211.AG	I0211	Russia	Yuzhny Oleniy Ostrov	-6500	151946	Pass	MathiesonReichNature2015	already_owned_master_id	I0211.AG.TW(pontic_volga_steppe_ba);I0211.AG.TW(pontic_volga_steppe_ba)
+I0211.TW	I0211	Russia	Yuzhny Oleniy Ostrov	-6500	263818	Pass	MathiesonReichNature2015	already_owned_master_id	I0211.AG.TW(pontic_volga_steppe_ba);I0211.AG.TW(pontic_volga_steppe_ba)
+I6413.AG	I6413	Russia	Chekalino-4	-8173	842462	Pass	ZengReichNature2025	already_owned_master_id	I6413.SG(pontic_volga_steppe_ba);I6413.SG(pontic_volga_steppe_ba)
+I6916.AG	I6916	Russia	Labazy	-6310	872381	Pass	ZengReichNature2025	already_owned_master_id	I6916.SG(pontic_volga_steppe_ba);I6916.SG(pontic_volga_steppe_ba)
+KVH001.AG	KVH001	Russia	Karavaikha	-6423	96411	Pass	PosthKrauseNature2023	already_owned_master_id	KVH001.SG(pontic_volga_steppe_ba);KVH001.SG(pontic_volga_steppe_ba)
+MNN006.SG	MNN006	Russia	Minino 1	-8702	264721	Pass	AllentoftWillerslevNature2024	already_owned_master_id	MNN006.AG(pontic_volga_steppe_ba);MNN006.AG(pontic_volga_steppe_ba)
+I1733.AG	I1733	Ukraine	Vasylivka-Zaporizhia	-8250	266998	Pass	MathiesonReichNature2018	already_owned_master_id	I1733.AG.BY(pontic_volga_steppe_ba);I1733.AG.BY(pontic_volga_steppe_ba)
+I1734.AG	I1734	Ukraine	Vasylivka-Zaporizhia	-6150	766038	Pass	MathiesonReichNature2018	already_owned_master_id	I1734.SG(pontic_volga_steppe_ba);I1734.SG(pontic_volga_steppe_ba)
+I1734.DG	I1734	Ukraine	Vasylivka-Zaporizhia	-6150	1140400	Pass	RohlandReichGenomeRes2022	already_owned_master_id	I1734.SG(pontic_volga_steppe_ba);I1734.SG(pontic_volga_steppe_ba)
+I1763.AG	I1763	Ukraine	Vasylivka-Zaporizhia	-8131	828040	Pass	MathiesonReichNature2018	already_owned_master_id	I1763.SG(pontic_volga_steppe_ba);I1763.SG(pontic_volga_steppe_ba)
+I3715.AG	I3715	Ukraine	Vilnianka	-5576	473777	Pass	MathiesonReichNature2018	already_owned_master_id	I3715.AG.TW(pontic_volga_steppe_ba);I3715.AG.TW(pontic_volga_steppe_ba)
+I3715.TW	I3715	Ukraine	Vilnianka	-5576	425413	Pass	AkbariReichNature2026	already_owned_master_id	I3715.AG.TW(pontic_volga_steppe_ba);I3715.AG.TW(pontic_volga_steppe_ba)
+I5885.AG	I5885	Ukraine	Deriivka	-6149	170312	Pass	MathiesonReichNature2018	already_owned_master_id	I5885.SG(pontic_volga_steppe_ba);I5885.SG(pontic_volga_steppe_ba)
+IGR001.AG	IGR001	Ukraine	Igren'-8	-5598	666221	Questionable	PosthKrauseNature2023	already_owned_master_id	IGR001.SG(pontic_volga_steppe_ba);IGR001.SG(pontic_volga_steppe_ba)
+IGR001_d.AG	IGR001	Ukraine	Igren'-8	-5598	70363	Pass	PosthKrauseNature2023	already_owned_master_id	IGR001.SG(pontic_volga_steppe_ba);IGR001.SG(pontic_volga_steppe_ba)
+Ukraine_HG1.SG	Ukraine_HG1	Ukraine	Vasylivka-Zaporizhia-3	-8708	855141	MERGE_PASS	AkbariReichNature2026	already_owned_master_id	Ukraine_HG1.AG(pontic_volga_steppe_ba);Ukraine_HG1.AG(pontic_volga_steppe_ba)
+Ukraine_HG1_alt.SG	Ukraine_HG1	Ukraine	Vasylivka-Zaporizhia-3	-8708	167721	MERGE_PASS	JonesBradleyCurrBiol2017	already_owned_master_id	Ukraine_HG1.AG(pontic_volga_steppe_ba);Ukraine_HG1.AG(pontic_volga_steppe_ba)
+VSL003.AG	VSL003	Ukraine	Vasylivka-Dnieperpetrovsk-1	-8408	154937	Questionable	PosthKrauseNature2023	already_owned_master_id	VSL003.SG(pontic_volga_steppe_ba);VSL003.SG(pontic_volga_steppe_ba)
+VSL003_d.AG	VSL003	Ukraine	Vasylivka-Dnieperpetrovsk-1	-8408	19836	Pass	PosthKrauseNature2023	already_owned_master_id	VSL003.SG(pontic_volga_steppe_ba);VSL003.SG(pontic_volga_steppe_ba)
+VSL004.AG	VSL004	Ukraine	Vasylivka-Dnieperpetrovsk-1	-8400	328356	Questionable	PosthKrauseNature2023	already_owned_master_id	VSL004.SG(pontic_volga_steppe_ba);VSL004.SG(pontic_volga_steppe_ba)
+VSL004_d.AG	VSL004	Ukraine	Vasylivka-Dnieperpetrovsk-1	-8400	23506	Pass	PosthKrauseNature2023	already_owned_master_id	VSL004.SG(pontic_volga_steppe_ba);VSL004.SG(pontic_volga_steppe_ba)
+Goyet_final.SG	Goyet_final	Belgium	Goyet Cave	-40486	958375	Questionable	HajdinjakKelsoNature2018	archaic_hominin_excluded	group=GoyetCave_Neanderthal;mean_ce=-40486
+Spy_final.SG	Spy_final	Belgium	Spy Cave	-38972	425283	Questionable	HajdinjakKelsoNature2018	archaic_hominin_excluded	group=SpyCave_Neanderthal;mean_ce=-38972
+Vindija.DG	Vindija	Croatia	Vindija Cave	-48050	1061414	Pass	PrüferPääboScience2017	archaic_hominin_excluded	group=VindijaCave_Neanderthal;mean_ce=-48050
+VindijaG1_final.SG	VindijaG1_final	Croatia	Vindija Cave	-48050	528415	Questionable	HajdinjakKelsoNature2018	archaic_hominin_excluded	group=VindijaCave_Neanderthal;mean_ce=-48050
+Les_Cottes_final.SG	Les_Cottes_final	France	Les Cottés cave	-40896	757353	Questionable	HajdinjakKelsoNature2018	archaic_hominin_excluded	group=LesCottescave_Neanderthal;mean_ce=-40896
+Mandrin_1600.WGC.SG	Mandrin_1600	France	Grotte Mandrin	-52000	850951	Pass	SlimakSikoraCellGenom2024	archaic_hominin_excluded	group=France_GrotteMandrin_Neanderthal;mean_ce=-52000
+Mezmaiskaya1.SG	Mezmaiskaya1	Russia	Mezmaiskaya-cave	-63050	534468	Pass	PrüferPääboScience2017	archaic_hominin_excluded	group=Mezmaiskayacave_Neanderthal;mean_ce=-63050
+Mezmaiskaya2_final.SG	Mezmaiskaya2_final	Russia	Mezmaiskaya-cave	-41499	686526	Questionable	HajdinjakKelsoNature2018	archaic_hominin_excluded	group=Mezmaiskayacave_Neanderthal;mean_ce=-41499
+WOL001_d.AG	WOL001	Austria	Wöllersdorf	-6834	18125	Pass	PosthKrauseNature2023	below_min_snps_20000	snps_1240k=18125
+GOY001_d.AG	GOY001	Belgium	Goyet Cave	-25492	5185	Pass	PosthKrauseNature2023	below_min_snps_20000	snps_1240k=5185
+GOY007_d.AG	GOY007	Belgium	Goyet Cave	-25842	14919	Pass	PosthKrauseNature2023	below_min_snps_20000	snps_1240k=14919
+GOY009_d.AG	GOY009	Belgium	Goyet Cave	-24200	8386	Pass	PosthKrauseNature2023	below_min_snps_20000	snps_1240k=8386
+GOY014_d.AG	GOY014	Belgium	Goyet Cave	-25976	5392	Pass	PosthKrauseNature2023	below_min_snps_20000	snps_1240k=5392
+GoyetQ53-1_d.AG	GoyetQ53-1	Belgium	Goyet Cave	-26132	10589	Pass	PosthKrauseNature2023	below_min_snps_20000	snps_1240k=10589
+GoyetQ56-16_d.AG	GoyetQ56-16	Belgium	Goyet Cave	-24350	7786	Pass	FuReichNature2016	below_min_snps_20000	snps_1240k=7786
+NEO1.SG	NEO1	Denmark	Holmegard-Djursland	-4984	9949	Pass	AllentoftWillerslevNature2024	below_min_snps_20000	snps_1240k=9949
+NEO13.SG	NEO13	Denmark	Hedegaard	-7654	18038	Pass	AllentoftWillerslevNature2024	below_min_snps_20000	snps_1240k=18038
+Iboussieres39.AG	Iboussieres39	France	Iboussières	-9791	7403	PROVISIONAL_PASS	FuReichNature2016	below_min_snps_20000	snps_1240k=7403
+LRO001_d.AG	LRO001	France	La Rochette	-25724	8149	Pass	PosthKrauseNature2023	below_min_snps_20000	snps_1240k=8149
+LesCloseaux13_d.AG	LesCloseaux13	France	Les-Closeaux	-7983	6643	Pass	FuReichNature2016	below_min_snps_20000	snps_1240k=6643
+HohleFels79.AG	HohleFels79	Germany	Hohle-Fels-Ach-Valley	-12741	9107	PROVISIONAL_PASS	FuReichNature2016	below_min_snps_20000	snps_1240k=9107
+I4972.AG	I4972	Hungary	Tiszaszőlős-Domaháza_Unknown-Site-2	-5750	9532	Pass	LipsonReichNature2017	below_min_snps_20000	snps_1240k=9532
+Continenza.AG	Continenza	Italy	Grotta Continenza	-8925	6340	PROVISIONAL_PASS	FuReichNature2016	below_min_snps_20000	snps_1240k=6340
+Ostuni2.AG	Ostuni2	Italy	Ostuni	-27166	11678	PROVISIONAL_PASS	FuReichNature2016	below_min_snps_20000	snps_1240k=11678
+DOG004_d.AG	DOG004	Netherlands	Brown Bank	-8117	10513	Pass	PosthKrauseNature2023	below_min_snps_20000	snps_1240k=10513
+I13024.AG	I13024	Netherlands	Polderweg	-5705	8838	Pass	OlaldeReichNature2026	below_min_snps_20000	snps_1240k=8838
+SWA004.AG	SWA004	Netherlands	Swifterbant S2	-4100	7359	Pass	OlaldeReichNature2026	below_min_snps_20000	snps_1240k=7359
+CIO001_d.AG	CIO001	Romania	Cioclovina	-30719	13519	Pass	PosthKrauseNature2023	below_min_snps_20000	snps_1240k=13519
+I6661.AG	I6661	Romania	Cârcea	-5556	18766	Pass	LazaridisReichScience2022	below_min_snps_20000	snps_1240k=18766
+buk012.SG	buk012	Romania	Gârlești	-5553	15800	Pass	MattilaJakobssonCommunBiol2023	below_min_snps_20000	snps_1240k=15800
+I7868.AG	I7868	Serbia	Bac-Topole-unknown-site-2	-6017	9308	Pass	GelabertReichNatHumBehav2024	below_min_snps_20000	snps_1240k=9308
+I8109.AG	I8109	Serbia	Starčevo-Grad	-5700	12939	Pass	GelabertReichNatHumBehav2024	below_min_snps_20000	snps_1240k=12939
+I8130.AG	I8130	Spain	Cueva de la Cocina	-6007	13066	Pass	OlaldeReichScience2019	below_min_snps_20000	snps_1240k=13066
+RIE002_d.AG	RIE002	Spain	La Riera	-18922	5192	Pass	PosthKrauseNature2023	below_min_snps_20000	snps_1240k=5192
+NEO496.SG	NEO496	Ukraine	Vasylivka-Dnieperpetrovsk-1	-9325	10959	Pass	AllentoftWillerslevNature2024	below_min_snps_20000	snps_1240k=10959
+NEO210.SG	NEO210	Russia	Golubaya-Krinitsa	-5557	76989	Pass	AllentoftWillerslevNature2024	cross_panel_duplicate_hold	dup_of=I12491.AG(pontic_volga_steppe_ba);med=0.4687;n_le65=22
+I21906_d.AG	I21906	Romania	Torja-Apor Kúria-kertje	-5560	405629	Pass	GelabertReichNatHumBehav2024	damage_restricted_d_superseded	kept=I21906.AG(snps=874088,udg=ss.USER)
+I2483.AG	I2483	Austria	Krems-Wachtberg	-28296	700324	MERGE_QUESTIONABLE	Teschler-NicolaPinhasiCommunBiol2020	non_pass_assessment	assessment=MERGE_QUESTIONABLE
+WOL001.AG	WOL001	Austria	Wöllersdorf	-6834	209539	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+GOY001.AG	GOY001	Belgium	Goyet Cave	-25492	297571	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+GOY007.AG	GOY007	Belgium	Goyet Cave	-25842	427128	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+GOY009.AG	GOY009	Belgium	Goyet Cave	-24200	255173	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+GOY014.AG	GOY014	Belgium	Goyet Cave	-25976	190545	Questionable	PosthKrauseNature2023	non_pass_assessment	assessment=Questionable
+GoyetQ-2.AG	GoyetQ-2	Belgium	Goyet Cave	-13127	408814	CRITICAL	Villalba-MoucoHaakCurrBiol2019	non_pass_assessment	assessment=CRITICAL
+GoyetQ116-1.SG	GoyetQ116-1	Belgium	Goyet Cave	-33258	293296	Questionable	FuReichNature2016	non_pass_assessment	assessment=Questionable
+GoyetQ53-1.AG	GoyetQ53-1	Belgium	Goyet Cave	-26132	165520	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+WCX002.AG	WCX002	Belgium	Waulsort Caverne X	-8545	374354	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+WCX004.AG	WCX004	Belgium	Waulsort Caverne X	-8521	171219	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+AA7-738.AG.BY.AA	AA7-738	Bulgaria	Bacho-Kiro Cave	-41300	5505	CRITICAL	HajdinjakPääboNature2021	non_pass_assessment	assessment=CRITICAL
+BK-1653.AG.BY.AA	BK-1653	Bulgaria	Bacho-Kiro Cave	-32998	938793	Questionable	HajdinjakPääboNature2021	non_pass_assessment	assessment=Questionable
+CC7-2289.AG.BY.AA	CC7-2289	Bulgaria	Bacho-Kiro Cave	-41739	875	CRITICAL	HajdinjakPääboNature2021	non_pass_assessment	assessment=CRITICAL
+CC7-335.AG.BY.AA	CC7-335	Bulgaria	Bacho-Kiro Cave	-43167	519447	Questionable	HajdinjakPääboNature2021	non_pass_assessment	assessment=Questionable
+I0697.AG	I0697	Bulgaria	Yabalkovo	-5691	3842	Questionable	LazaridisReichScience2022	non_pass_assessment	assessment=Questionable
+I2215.AG	I2215	Bulgaria	Malak-Preslavets	-6026	129219	CRITICAL	LazaridisReichScience2022	non_pass_assessment	assessment=CRITICAL
+Vestonice15.AG	Vestonice15	Czechia	Dolní Věstonice-2	-29031	681437	Questionable	PosthKrauseNature2023	non_pass_assessment	assessment=Questionable
+ZKU002.AG.SG	ZKU002	Czechia	Zlatý-kůň	-43925	1085445	Questionable	PrüferKrauseNatEcolEvol2021	non_pass_assessment	assessment=Questionable
+ACR001.AG	ACR001	France	Achères	-7165	53559	Questionable	PosthKrauseNature2023	non_pass_assessment	assessment=Questionable
+Chaudardes1.AG	Chaudardes1	France	Cuiry-lès-Chaudardes	-6243	277335	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+FRL006.AG	FRL006	France	Fournol	-26775	599603	Questionable	PosthKrauseNature2023	non_pass_assessment	assessment=Questionable
+LMA001.AG	LMA001	France	La Marche	-16127	130939	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+LPI002.AG	LPI002	France	Le Piage	-21528	561583	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+LRO001.AG	LRO001	France	La Rochette	-25724	74221	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+tev002_France.SG	tev002_France	France	Téviec	-5425	1880	CRITICAL	SimõesJakobssonPNAS2024	non_pass_assessment	assessment=CRITICAL
+Brillenhohle.AG	Brillenhohle	Germany	Brillenhöhle-Ach-Valley	-12867	238287	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+Burkhardtshohle.AG	Burkhardtshohle	Germany	Westerheim	-12670	156532	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+HohleFels10_79.AG	HohleFels10_79	Germany	Hohle-Fels-Ach-Valley	-12729	113736	Questionable	PosthKrauseNature2023	non_pass_assessment	assessment=Questionable
+Ofnet_d.AG	Ofnet	Germany	Ofnet	-6327	4712	Questionable	FuReichNature2016	non_pass_assessment	assessment=Questionable
+RNI084.AG	RNI084	Germany	Ranis	-43925	2974	Questionable	SümerKrauseNature2024	non_pass_assessment	assessment=Questionable
+APO029.AG	APO029	Greece	Heraklion	-5975	196748	Questionable	SkourtaniotiStockhammerNatEcolEvol2023	non_pass_assessment	assessment=Questionable
+APO037.AG	APO037	Greece	Heraklion	-6031	157466	CRITICAL	SkourtaniotiStockhammerNatEcolEvol2023	non_pass_assessment	assessment=CRITICAL
+APO044.AG	APO044	Greece	Heraklion	-5996	131709	Questionable	SkourtaniotiStockhammerNatEcolEvol2023	non_pass_assessment	assessment=Questionable
+Nea2.SG	Nea2	Greece	Nea Nikomedeia	-6153	1149771	PROVISIONAL_QUESTIONABLE	MarchiExcoffierCell2022	non_pass_assessment	assessment=PROVISIONAL_QUESTIONABLE
+KGH6.SG	KGH6	Ireland	Killuragh	-4708	811894	Questionable	CassidyBradleyNature2020	non_pass_assessment	assessment=Questionable
+SRA62.SG	SRA62	Ireland	Sramore	-4051	1149931	Questionable	CassidyBradleyNature2020	non_pass_assessment	assessment=Questionable
+AC16.AG	AC16	Italy	Arene Candide	-10806	1103864	Questionable	PosthKrauseNature2023	non_pass_assessment	assessment=Questionable
+PRD001.AG	PRD001	Italy	Grotte di Pradis	-11041	241389	Questionable	PosthKrauseNature2023	non_pass_assessment	assessment=Questionable
+Paglicci108_d.AG	Paglicci108	Italy	Paglicci	-25950	3215	Questionable	FuReichNature2016	non_pass_assessment	assessment=Questionable
+Paglicci133.AG	Paglicci133	Italy	Paglicci	-30936	67312	Questionable	PosthKrauseNature2023	non_pass_assessment	assessment=Questionable
+Paglicci133_alt.AG	Paglicci133	Italy	Paglicci	-30936	78761	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+RIP001.AG	RIP001	Italy	Riparo Tagliente	-14786	651634	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+RIP001.SG	RIP001	Italy	Riparo Tagliente	-14786	186096	Questionable	BortoliniBenazziCurrBiol2021	non_pass_assessment	assessment=Questionable
+UZZ026.AG	UZZ026	Italy	Grotta dell'Uzzo	-8716	71198	CRITICAL	YuKrauseiScience2022	non_pass_assessment	assessment=CRITICAL
+UZZ040.AG	UZZ040	Italy	Grotta dell'Uzzo	-6329	265446	CRITICAL	YuKrauseiScience2022	non_pass_assessment	assessment=CRITICAL
+UZZ081.AG	UZZ081	Italy	Grotta dell'Uzzo	-6628	316876	Questionable	YuKrauseiScience2022	non_pass_assessment	assessment=Questionable
+Villabruna_alt.AG.BY.AA	Villabruna	Italy	Villabruna	-12071	870494	Questionable	FuReichNature2016	non_pass_assessment	assessment=Questionable
+DON005.AG	DON005	Lithuania	Donkalnis	-6423	291606	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+DON006.AG	DON006	Lithuania	Donkalnis	-4678	38176	Questionable	PosthKrauseNature2023	non_pass_assessment	assessment=Questionable
+Kretuonas2.AG	Kretuonas2	Lithuania	Kretuonas 1B	-4400	685255	PROVISIONAL_CRITICAL	MittnikKrauseNatComm2018	non_pass_assessment	assessment=PROVISIONAL_CRITICAL
+Kretuonas2_d.AG	Kretuonas2	Lithuania	Kretuonas 1B	-4400	6762	PROVISIONAL_CRITICAL	MittnikKrauseNatComm2018	non_pass_assessment	assessment=PROVISIONAL_CRITICAL
+DOG004.AG	DOG004	Netherlands	Brown Bank	-8117	94025	Questionable	PosthKrauseNature2023	non_pass_assessment	assessment=Questionable
+DOG009.AG	DOG009	Netherlands	Maasvlakte-2	-6863	739738	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+DOG010.AG	DOG010	Netherlands	Maasvlakte-2	-6749	641884	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+SWA002.AG	SWA002	Netherlands	Swifterbant S2	-4100	2192	CRITICAL	OlaldeReichNature2026	non_pass_assessment	assessment=CRITICAL
+MAZ001.AG	MAZ001	Poland	Maszycka	-16322	521274	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+MAZ001_d.AG	MAZ001	Poland	Maszycka	-16322	2791	Questionable	PosthKrauseNature2023	non_pass_assessment	assessment=Questionable
+MAZ003.AG	MAZ003	Poland	Maszycka	-13622	706193	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+poz297.SG	poz297	Poland	Łojewo	-5550	314003	Questionable	MattilaJakobssonCommunBiol2023	non_pass_assessment	assessment=Questionable
+CIO001.AG	CIO001	Romania	Cioclovina	-30719	145985	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+I6181.AG	I6181	Romania	Teleor-3	-5650	128833	CRITICAL	GelabertReichNatHumBehav2024	non_pass_assessment	assessment=CRITICAL
+OC.SG	OC	Romania	Ostrovul-Corbului	-6754	879203	Questionable	González-FortesHofreiterCurrBiol2017	non_pass_assessment	assessment=Questionable
+Oase1.AG.BY.AA	Oase1	Romania	Oase Cave	-38032	255760	CRITICAL	HajdinjakPääboNature2021	non_pass_assessment	assessment=CRITICAL
+Kostenki14.SG	Kostenki14	Russia	Kostenki	-36102	1053623	Questionable	Seguin-OrlandoWillerslevScience2014	non_pass_assessment	assessment=Questionable
+PES001_alt.SG	PES001	Russia	Peschanitsa	-10761	1147659	PROVISIONAL_CRITICAL	SaagMetspaluSciAdv2021	non_pass_assessment	assessment=PROVISIONAL_CRITICAL
+PES001_d.SG	PES001	Russia	Peschanitsa	-10761	523557	PROVISIONAL_QUESTIONABLE	SaagMetspaluSciAdv2021	non_pass_assessment	assessment=PROVISIONAL_QUESTIONABLE
+I8116.AG	I8116	Serbia	Starčevo-Grad	-5700	820006	MERGE_CRITICAL	GelabertReichNatHumBehav2024	non_pass_assessment	assessment=MERGE_CRITICAL
+I8117.AG	I8117	Serbia	Starčevo-Grad	-5698	275710	Questionable	GelabertReichNatHumBehav2024	non_pass_assessment	assessment=Questionable
+BAL051.AG	BAL051	Spain	Balma Guilanyà	-11065	340628	CRITICAL	Villalba-MoucoHaakCurrBiol2019	non_pass_assessment	assessment=CRITICAL
+CRN002.AG	CRN002	Spain	Casa Corona	-5988	759375	Questionable	PosthKrauseNature2023	non_pass_assessment	assessment=Questionable
+GER002.AG	GER002	Spain	Reclau Viver	-24194	202296	Questionable	PosthKrauseNature2023	non_pass_assessment	assessment=Questionable
+GER003.AG	GER003	Spain	Mollet III	-25253	262820	Questionable	PosthKrauseNature2023	non_pass_assessment	assessment=Questionable
+MLZ005003.AG	MLZ005003	Spain	Cueva del Malalmuerzo	-20939	215607	Questionable	Villalba-MoucoHaakNatEcolEvol2023	non_pass_assessment	assessment=Questionable
+RIE002.AG	RIE002	Spain	La Riera	-18922	427090	CRITICAL	PosthKrauseNature2023	non_pass_assessment	assessment=CRITICAL
+SBj.SG	SBj	Sweden	Stora Bjers	-6821	299583	Questionable	GüntherJakobssonPLoSBiol2018	non_pass_assessment	assessment=Questionable
+SF11.SG	SF11	Sweden	Stora Förvar	-6942	112423	CRITICAL	GüntherJakobssonPLoSBiol2018	non_pass_assessment	assessment=CRITICAL
+SF9.SG	SF9	Sweden	Stora Förvar	-7194	745990	Questionable	GüntherJakobssonPLoSBiol2018	non_pass_assessment	assessment=Questionable
+StoraForvar11.SG	StoraForvar11	Sweden	Stora-Karlsö	-5415	86018	CRITICAL	SkoglundJakobssonScience2014	non_pass_assessment	assessment=CRITICAL
+ukr102.SG	ukr102	Ukraine	Deriivka	-6433	1088839	Questionable	MattilaJakobssonCommunBiol2023	non_pass_assessment	assessment=Questionable
+ukr108.SG	ukr108	Ukraine	Deriivka	-5993	437721	Questionable	MattilaJakobssonCommunBiol2023	non_pass_assessment	assessment=Questionable
+I3004.AG	I3004	United Kingdom	Aveline's Hole	-8443	112612	CRITICAL	BraceBarnesNatEcolEvol2019	non_pass_assessment	assessment=CRITICAL
+I3025.AG	I3025	United Kingdom	Kent's Cavern	-7307	90826	Questionable	BraceBarnesNatEcolEvol2019	non_pass_assessment	assessment=Questionable
+I3065.AG	I3065	United Kingdom	Cnoc Coig	-4340	16018	CRITICAL	BraceBarnesNatEcolEvol2019	non_pass_assessment	assessment=CRITICAL
+I1577.AG.BY	I1577	Austria	Krems-Wachtberg	-28250	229786	Pass	FuReichNature2016	same_master_id_replicate	kept=I1577.AG(snps=229810,udg=ds.half,ds.half)
+I2483.AG.BY	I2483	Austria	Krems-Wachtberg	-28296	344091	MERGE_PASS	Teschler-NicolaPinhasiCommunBiol2020	same_master_id_replicate	kept=I2483.TW(snps=352749,udg=ds.minus,ds.half,ds.half,ds.half,ds.half)
+I2483_alt.AG	I2483	Austria	Krems-Wachtberg	-28296	343813	MERGE_PASS	Teschler-NicolaPinhasiCommunBiol2020	same_master_id_replicate	kept=I2483.TW(snps=352749,udg=ds.minus,ds.half,ds.half,ds.half,ds.half)
+I0679.AG	I0679	Bulgaria	Krepost	-5667	868471	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I0679.AG.TW(snps=1081178,udg=ds.half,ds.half,ds.half,ds.half,ds.half,ds.half)
+I0679.TW	I0679	Bulgaria	Krepost	-5667	1062198	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I0679.AG.TW(snps=1081178,udg=ds.half,ds.half,ds.half,ds.half,ds.half,ds.half)
+I0705.AG	I0705	Bulgaria	Dzhulyunitsa	-5553	797771	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I0705.SG(snps=1034491,udg=ds.half)
+I2529.AG	I2529	Bulgaria	Yabalkovo	-5660	744009	Pass	LazaridisReichScience2022	same_master_id_replicate	kept=I2529.AG.TW(snps=883482,udg=ds.half,ds.half,ds.half,ds.half,ds.half,ds.half)
+I3433.AG	I3433	Croatia	Zemunica Cave	-5850	797400	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I3433.SG(snps=941363,udg=ds.half)
+I10433.AG	I10433	Greece	Nea Nikomedeia	-6157	769844	PROVISIONAL_PASS	MarchiExcoffierCell2022	same_master_id_replicate	kept=I10433.AG.SG(snps=1149951,udg=plus,plus,plus,plus,ds.half)
+I4432.AG	I4432	Latvia	Zvejnieki	-6008	745606	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4432.SG(snps=1143816,udg=ds.half)
+I4432.DG	I4432	Latvia	Zvejnieki	-6008	1128489	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I4432.SG(snps=1143816,udg=ds.half)
+I4434.AG	I4434	Latvia	Zvejnieki	-5491	744690	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4434.SG(snps=1080627,udg=ds.half)
+I4438.AG	I4438	Latvia	Zvejnieki	-5298	756840	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4438.SG(snps=1147061,udg=ds.half)
+I4438.DG	I4438	Latvia	Zvejnieki	-5298	1136439	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I4438.SG(snps=1147061,udg=ds.half)
+I4439.AG	I4439	Latvia	Zvejnieki	-5696	757253	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4439.SG(snps=1083106,udg=ds.half)
+I4440.AG	I4440	Latvia	Zvejnieki	-5124	735671	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4440.SG(snps=1029580,udg=ds.half)
+I4441.AG	I4441	Latvia	Zvejnieki	-4768	746466	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4441.SG(snps=1077418,udg=ds.half)
+I4550.AG	I4550	Latvia	Zvejnieki	-6539	774358	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4550.SG(snps=1045564,udg=ds.half)
+I4551.AG	I4551	Latvia	Zvejnieki	-5720	709324	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4551.SG(snps=968935,udg=ds.half)
+I4552.AG	I4552	Latvia	Zvejnieki	-5419	757727	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4552.SG(snps=969218,udg=ds.half)
+I4553.AG	I4553	Latvia	Zvejnieki	-5420	519363	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4553.SG(snps=774254,udg=ds.half)
+I4595.AG	I4595	Latvia	Zvejnieki	-5687	796672	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4595.SG(snps=1038453,udg=ds.half)
+I4596.AG	I4596	Latvia	Zvejnieki	-6020	822091	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4596.SG(snps=1147378,udg=ds.half)
+I4596.DG	I4596	Latvia	Zvejnieki	-6020	1138135	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I4596.SG(snps=1147378,udg=ds.half)
+I4626.SG	I4626	Latvia	Zvejnieki	-5727	1112130	Pass	JonesBradleyCurrBiol2017	same_master_id_replicate	kept=I4626.AG(snps=386827,udg=ds.half)
+I4630.AG	I4630	Latvia	Zvejnieki	-7268	763265	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4630.AG.TW(snps=1073776,udg=ds.half)
+I4630.TW	I4630	Latvia	Zvejnieki	-7268	1055186	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I4630.AG.TW(snps=1073776,udg=ds.half)
+Latvia_HG1.SG	Latvia_HG1	Latvia	Zvejnieki	-6366	982397	MERGE_PASS	AkbariReichNature2026	same_master_id_replicate	kept=Latvia_HG1.AG(snps=797465,udg=ds.half)
+Latvia_HG1_alt.SG	Latvia_HG1	Latvia	Zvejnieki	-6366	771015	MERGE_PASS	JonesBradleyCurrBiol2017	same_master_id_replicate	kept=Latvia_HG1.AG(snps=797465,udg=ds.half)
+Latvia_HG3.AG	Latvia_HG3	Latvia	Zvejnieki	-5083	1077020	Pass	LazaridisReichNature2025	same_master_id_replicate	kept=Latvia_HG3.TW(snps=1077020,udg=ds.half)
+Latvia_HG3.AG.TW	Latvia_HG3	Latvia	Zvejnieki	-5083	1077020	Pass	LazaridisReichNature2025	same_master_id_replicate	kept=Latvia_HG3.TW(snps=1077020,udg=ds.half)
+Latvia_HG3.SG	Latvia_HG3	Latvia	Zvejnieki	-5083	664711	MERGE_PASS	AkbariReichNature2026	same_master_id_replicate	kept=Latvia_HG3.TW(snps=1077020,udg=ds.half)
+Latvia_HG3.SG.AG.TW	Latvia_HG3	Latvia	Zvejnieki	-5083	1119542	Pass	ZengReichNature2025	same_master_id_replicate	kept=Latvia_HG3.TW(snps=1077020,udg=ds.half)
+Latvia_HG3_alt.SG	Latvia_HG3	Latvia	Zvejnieki	-5083	645139	MERGE_PASS	JonesBradleyCurrBiol2017	same_master_id_replicate	kept=Latvia_HG3.TW(snps=1077020,udg=ds.half)
+Loschbour.DG	Loschbour	Luxembourg	Loschbour	-6075	1139327	Pass	LazaridisKrauseNature2014	same_master_id_replicate	kept=Loschbour.AG(snps=463455,udg=..)
+I12091.AG	I12091	Netherlands	Het Klooster	-4746	406248	Pass	OlaldeReichNature2026	same_master_id_replicate	kept=I12091.AG.TW(snps=503422,udg=ds.half,ds.half)
+I12091.TW	I12091	Netherlands	Het Klooster	-4746	163337	Pass	OlaldeReichNature2026	same_master_id_replicate	kept=I12091.AG.TW(snps=503422,udg=ds.half,ds.half)
+I12094.AG	I12094	Netherlands	Het Klooster	-4800	259773	Pass	OlaldeReichNature2026	same_master_id_replicate	kept=I12094.AG.TW(snps=285721,udg=ds.half,ds.half)
+I12094.TW	I12094	Netherlands	Het Klooster	-4800	35418	Pass	OlaldeReichNature2026	same_master_id_replicate	kept=I12094.AG.TW(snps=285721,udg=ds.half,ds.half)
+I13024.TW	I13024	Netherlands	Polderweg	-5705	103965	Pass	OlaldeReichNature2026	same_master_id_replicate	kept=I13024.AG.TW(snps=111490,udg=ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half)
+I17968.TW	I17968	Netherlands	Het Klooster	-4800	41972	Pass	OlaldeReichNature2026	same_master_id_replicate	kept=I17968.AG.TW(snps=62134,udg=ss.USER,ss.USER,ss.USER,ss.USER,ds.half,ds.half)
+I2532.AG	I2532	Romania	Coțatcu	-5664	706515	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I2532.AG.TW(snps=1040215,udg=ds.half)
+I2532.TW	I2532	Romania	Coțatcu	-5664	1019453	Pass	LazaridisReichNature2025	same_master_id_replicate	kept=I2532.AG.TW(snps=1040215,udg=ds.half)
+I4081.SG	I4081	Romania	Ostrovul-Corbului	-7762	436111	Pass	MattilaJakobssonCommunBiol2023	same_master_id_replicate	kept=I4081.AG(snps=319091,udg=ds.half,ds.half)
+I4582.SG	I4582	Romania	Ostrovul-Corbului	-7299	490748	MERGE_PASS	AkbariReichNature2026	same_master_id_replicate	kept=I4582.AG(snps=942017,udg=ds.half,ds.half,ds.half,ds.half)
+I4582_alt.SG	I4582	Romania	Ostrovul-Corbului	-7299	195989	MERGE_PASS	MattilaJakobssonCommunBiol2023	same_master_id_replicate	kept=I4582.AG(snps=942017,udg=ds.half,ds.half,ds.half,ds.half)
+Muierii2.AG	Muierii2	Romania	Peştera-Muierilor	-32465	69510	PROVISIONAL_PASS	FuReichNature2016	same_master_id_replicate	kept=Muierii2.SG(snps=1149640,udg=..)
+I4873.AG	I4873	Serbia	Vlasac	-5917	814969	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4873.SG(snps=1149215,udg=ds.half)
+I4873.DG	I4873	Serbia	Vlasac	-5917	1143496	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I4873.SG(snps=1149215,udg=ds.half)
+I4874.AG	I4874	Serbia	Vlasac	-6549	812674	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4874.SG(snps=1053687,udg=ds.half)
+I4875.AG	I4875	Serbia	Vlasac	-6508	827588	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4875.SG(snps=1148368,udg=ds.half)
+I4875.DG	I4875	Serbia	Vlasac	-6508	1139358	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I4875.SG(snps=1148368,udg=ds.half)
+I4876.SG	I4876	Serbia	Vlasac	-6505	774654	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I4876.AG(snps=814023,udg=ds.half)
+I4877.AG	I4877	Serbia	Vlasac	-6555	829372	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4877.SG(snps=1149428,udg=ds.half)
+I4877.DG	I4877	Serbia	Vlasac	-6555	1144728	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I4877.SG(snps=1149428,udg=ds.half)
+I4878.AG	I4878	Serbia	Vlasac	-5853	811929	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4878.SG(snps=1148765,udg=ds.half)
+I4878.DG	I4878	Serbia	Vlasac	-5853	1142347	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I4878.SG(snps=1148765,udg=ds.half)
+I4880.AG	I4880	Serbia	Vlasac	-5863	822438	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4880.SG(snps=1028273,udg=ds.half)
+I4881.AG	I4881	Serbia	Vlasac	-6919	836540	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4881.SG(snps=1075072,udg=ds.half)
+I4882.AG	I4882	Serbia	Vlasac	-5875	844262	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4882.SG(snps=1056607,udg=ds.half)
+I4914.AG	I4914	Serbia	Hajdučka-Vodenica	-6138	820783	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4914.SG(snps=1148990,udg=ds.half)
+I4914.DG	I4914	Serbia	Hajdučka-Vodenica	-6138	1142472	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I4914.SG(snps=1148990,udg=ds.half)
+I4915.AG	I4915	Serbia	Hajdučka-Vodenica	-6165	830559	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4915.SG(snps=993002,udg=ds.half)
+I4916.AG	I4916	Serbia	Hajdučka-Vodenica	-6813	801655	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4916.SG(snps=1147544,udg=ds.half)
+I4916.DG	I4916	Serbia	Hajdučka-Vodenica	-6813	1131110	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I4916.SG(snps=1147544,udg=ds.half)
+I4917.AG	I4917	Serbia	Hajdučka-Vodenica	-6108	802405	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4917.SG(snps=1089301,udg=ds.half)
+I4918.AG	I4918	Serbia	Saraorci-Jezava	-5650	829174	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I4918.SG(snps=1109070,udg=ds.half)
+I5232.AG	I5232	Serbia	Padina	-5951	827537	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I5232.SG(snps=1125975,udg=ds.half)
+I5233.AG	I5233	Serbia	Padina	-6051	837873	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I5233.SG(snps=1149962,udg=ds.half)
+I5233.DG	I5233	Serbia	Padina	-6051	1145569	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I5233.SG(snps=1149962,udg=ds.half)
+I5234.AG	I5234	Serbia	Padina	-7550	724002	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I5234.SG(snps=989449,udg=ds.half)
+I5235.AG	I5235	Serbia	Padina	-8885	834196	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I5235.SG(snps=1149994,udg=ds.half)
+I5235.DG	I5235	Serbia	Padina	-8885	1146065	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I5235.SG(snps=1149994,udg=ds.half)
+I5236.AG	I5236	Serbia	Padina	-8088	836914	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I5236.SG(snps=1150036,udg=ds.half)
+I5236.DG	I5236	Serbia	Padina	-8088	1146741	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I5236.SG(snps=1150036,udg=ds.half)
+I5237.AG	I5237	Serbia	Padina	-7550	838304	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I5237.SG(snps=1091750,udg=ds.half)
+I5238.AG	I5238	Serbia	Padina	-8043	836593	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I5238.SG(snps=1095454,udg=ds.half)
+I5239.AG	I5239	Serbia	Padina	-8383	822394	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I5239.SG(snps=1061927,udg=ds.half)
+I5240.AG	I5240	Serbia	Padina	-8855	823688	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I5240.SG(snps=1110933,udg=ds.half)
+I5241.AG	I5241	Serbia	Padina	-9248	830705	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I5241.AG.BY(snps=867373,udg=ds.half)
+I5242.AG	I5242	Serbia	Padina	-8580	849350	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I5242.SG(snps=1107441,udg=ds.half)
+I5244.AG	I5244	Serbia	Padina	-8835	822045	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I5244.SG(snps=1095321,udg=ds.half)
+I5407.SG	I5407	Serbia	Lepenski-Vir	-5875	899112	MERGE_PASS	AkbariReichNature2026	same_master_id_replicate	kept=I5407.AG(snps=862841,udg=ds.half)
+I5407_alt.SG	I5407	Serbia	Lepenski-Vir	-5875	258721	MERGE_PASS	AllentoftWillerslevNature2024	same_master_id_replicate	kept=I5407.AG(snps=862841,udg=ds.half)
+I5772.AG	I5772	Serbia	Vlasac	-8273	453012	Pass	MathiesonReichNature2018	same_master_id_replicate	kept=I5772.SG(snps=1149551,udg=plus,plus,plus,plus)
+LaBrana1.SG	LaBrana1	Spain	La Braña-Arintero	-5861	1149760	Pass	AkbariReichNature2026	same_master_id_replicate	kept=LaBrana1.AG(snps=598875,udg=ds.half)
+I0017.AG	I0017	Sweden	Kanaljorden	-5674	910294	Pass	MathiesonReichNature2015	same_master_id_replicate	kept=I0017.SG(snps=1023986,udg=ds.plus)
+I3016.AG.SG	I3016	United Kingdom	Gough's Cave	-8330	1107120	Pass	BraceBarnesNatEcolEvol2019	same_master_id_replicate	kept=I3016.AG(snps=885322,udg=ds.half,ds.half,ds.plus,ds.plus,ds.plus,ds.plus,ds.plus)

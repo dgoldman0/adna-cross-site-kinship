@@ -1,0 +1,21 @@
+{
+  "panel_name": "anatolia_levant_early_neolithic",
+  "bundle_name": "s71_01_anat_lev_en",
+  "panel_title": "Anatolia and Levant Epipaleolithic to Early Neolithic Horizon (AADR v66.p1)",
+  "cluster_prefix": "ALEN",
+  "min_snps": 20000,
+  "allow_damage_restricted_fallback": true,
+  "include_rules": [
+    {
+      "countries": ["Turkey", "Israel", "Jordan", "Lebanon", "Syria", "Palestine", "Iran", "Iraq", "Cyprus"],
+      "max_ce": -5549.999
+    }
+  ],
+  "anchor_quotas": [
+    {"name": "middle_east", "panels": ["middle_east"], "limit": 65, "min_called": 100000},
+    {"name": "south_caucasus", "panels": ["south_caucasus"], "limit": 50, "min_called": 150000},
+    {"name": "aegean_anatolia_ba", "panels": ["aegean_anatolia_ba"], "limit": 50, "min_called": 150000},
+    {"name": "central_europe_neolithic_ca", "panels": ["central_europe_neolithic_ca"], "limit": 40, "min_called": 200000},
+    {"name": "mediterranean", "panels": ["mediterranean"], "limit": 25, "min_called": 100000}
+  ]
+}

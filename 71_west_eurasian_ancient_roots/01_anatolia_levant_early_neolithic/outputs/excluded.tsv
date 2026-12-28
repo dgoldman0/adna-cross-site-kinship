@@ -1,0 +1,128 @@
+genetic_id	master_id	country	site	mean_ce	snps_1240k	assessment	publication	reason	detail
+AH1.SG	AH1	Iran	Tepe-Abdul-Hosein	-7975	790546	Pass	BroushakiBurgerScience2016	already_owned_genetic_id	panels=middle_east
+AH2.SG	AH2	Iran	Tepe-Abdul-Hosein	-7971	559905	Pass	BroushakiBurgerScience2016	already_owned_genetic_id	panels=middle_east
+AH4.SG	AH4	Iran	Tepe-Abdul-Hosein	-7968	681571	Pass	BroushakiBurgerScience2016	already_owned_genetic_id	panels=middle_east
+I1290.AG.BY	I1290	Iran	Ganj Dareh	-7856	856018	Pass	LazaridisReichNature2016	already_owned_genetic_id	panels=middle_east
+I1293.AG	I1293	Iran	Hotu Cave	-8850	129095	PROVISIONAL_PASS	NarasimhanReichScience2019	already_owned_genetic_id	panels=middle_east
+I1671.AG.TW	I1671	Iran	Seh Gabi	-5736	839567	Pass	LazaridisReichNature2025	already_owned_genetic_id	panels=middle_east
+I1944.AG	I1944	Iran	Ganj Dareh	-7850	63531	Pass	NarasimhanReichScience2019	already_owned_genetic_id	panels=middle_east
+I1945.AG.TW.BY	I1945	Iran	Ganj Dareh	-7850	254816	Pass	LazaridisReichNature2025	already_owned_genetic_id	panels=middle_east
+I1946.AG	I1946	Iran	Ganj Dareh	-8025	167840	Pass	NarasimhanReichScience2019	already_owned_genetic_id	panels=middle_east
+I1947.AG	I1947	Iran	Ganj Dareh	-8042	926654	Pass	NarasimhanReichScience2019	already_owned_genetic_id	panels=middle_east
+I1949.AG	I1949	Iran	Ganj Dareh	-8092	147356	Pass	NarasimhanReichScience2019	already_owned_genetic_id	panels=middle_east
+I1954.AG.BY	I1954	Iran	Ganj Dareh	-8212	933422	Pass	AkbariReichNature2026	already_owned_genetic_id	panels=middle_east
+I2323.AG	I2323	Iran	Hajji Firuz	-5960	553708	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=middle_east
+I4241.SG	I4241	Iran	Hajji Firuz	-5954	1042288	Pass	AkbariReichNature2026	already_owned_genetic_id	panels=middle_east
+I4349.AG	I4349	Iran	Hajji Firuz	-5797	888495	Pass	NarasimhanReichScience2019	already_owned_genetic_id	panels=middle_east
+I4351.AG	I4351	Iran	Hajji Firuz	-5970	730796	Pass	NarasimhanReichScience2019	already_owned_genetic_id	panels=middle_east
+I7526.AG.TW	I7526	Iran	Ganj Dareh	-7950	901019	Pass	LazaridisReichNature2025	already_owned_genetic_id	panels=middle_east
+NEO816.SG	NEO816	Iran	Tepe Guran	-7300	639215	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=middle_east
+NEO819.SG	NEO819	Iran	Tepe Guran	-7296	259573	Pass	AllentoftWillerslevNature2024	already_owned_genetic_id	panels=middle_east
+WC1.SG	WC1	Iran	Wezmeh-Cave	-7264	1147335	Pass	BroushakiBurgerScience2016	already_owned_genetic_id	panels=middle_east
+I3882.AG	I3882	Iraq	Shanidar	-8175	61551	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=middle_east
+I6445.AG	I6445	Iraq	Nemrik 9	-8750	311960	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=middle_east
+I6457.AG	I6457	Iraq	Nemrik 9	-8750	73929	Pass	LazaridisReichScience2022	already_owned_genetic_id	panels=middle_east
+I1290.AG	I1290	Iran	Ganj Dareh	-7856	855842	Pass	LazaridisReichNature2016	already_owned_master_id	I1290.AG.BY(middle_east);I1290.AG.BY(middle_east)
+I1290.SG	I1290	Iran	Ganj Dareh	-7856	820698	Pass	AkbariReichNature2026	already_owned_master_id	I1290.AG.BY(middle_east);I1290.AG.BY(middle_east)
+I1671.AG	I1671	Iran	Seh Gabi	-5736	530758	Questionable	LazaridisReichNature2016	already_owned_master_id	I1671.AG.TW(middle_east);I1671.AG.TW(middle_east)
+I1671.TW	I1671	Iran	Seh Gabi	-5736	610816	Pass	LazaridisReichNature2025	already_owned_master_id	I1671.AG.TW(middle_east);I1671.AG.TW(middle_east)
+I1945.AG	I1945	Iran	Ganj Dareh	-7850	254766	Pass	LazaridisReichNature2025	already_owned_master_id	I1945.AG.TW.BY(middle_east);I1945.AG.TW.BY(middle_east)
+I1947.SG	I1947	Iran	Ganj Dareh	-8042	632854	Pass	AkbariReichNature2026	already_owned_master_id	I1947.AG(middle_east);I1947.AG(middle_east)
+I1954.AG	I1954	Iran	Ganj Dareh	-8212	929338	Pass	NarasimhanReichScience2019	already_owned_master_id	I1954.AG.BY(middle_east);I1954.AG.BY(middle_east)
+I4241.AG	I4241	Iran	Hajji Firuz	-5954	933443	Pass	LazaridisReichScience2022	already_owned_master_id	I4241.SG(middle_east);I4241.SG(middle_east)
+I7526.AG	I7526	Iran	Ganj Dareh	-7950	104206	MERGE_PASS	NarasimhanReichScience2019	already_owned_master_id	I7526.AG.TW(middle_east);I7526.AG.TW(middle_east)
+I7526.TW	I7526	Iran	Ganj Dareh	-7950	881866	Pass	LazaridisReichNature2025	already_owned_master_id	I7526.AG.TW(middle_east);I7526.AG.TW(middle_east)
+I3883.AG	I3883	Iraq	Shanidar	-8331	14886	Pass	LazaridisReichScience2022	below_min_snps_20000	snps_1240k=14886
+I0861_d.AG	I0861	Israel	Raqefet Cave	-10750	15770	Pass	LazaridisReichScience2022	below_min_snps_20000	snps_1240k=15770
+I1685_d.AG	I1685	Israel	Raqefet Cave	-10750	15728	Pass	LazaridisReichNature2025	below_min_snps_20000	snps_1240k=15728
+I8554.AG	I8554	Jordan	'Ain Ghazal	-7950	12811	Pass	LazaridisReichScience2022	below_min_snps_20000	snps_1240k=12811
+Ash128.SG	Ash128	Turkey	Aşıklı-Höyük	-8068	13701	Pass	YakaSomelCurrBiol2021	below_min_snps_20000	snps_1240k=13701
+Ash129.SG	Ash129	Turkey	Aşıklı-Höyük	-7887	17838	Pass	YakaSomelCurrBiol2021	below_min_snps_20000	snps_1240k=17838
+Ash131.SG	Ash131	Turkey	Aşıklı-Höyük	-7938	6595	Pass	YakaSomelCurrBiol2021	below_min_snps_20000	snps_1240k=6595
+Ash136.SG	Ash136	Turkey	Aşıklı-Höyük	-7877	9347	Pass	YakaSomelCurrBiol2021	below_min_snps_20000	snps_1240k=9347
+Bon005.WGC.SG	Bon005	Turkey	Boncuklu	-8270	18919	Pass	KılınçGötherströmCurrBiol2016	below_min_snps_20000	snps_1240k=18919
+CCH083.SG	CCH083	Turkey	Çatalhöyük	-6738	2635	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=2635
+CCH289.SG	CCH289	Turkey	Çatalhöyük	-6711	10503	Pass	YakaSomelCurrBiol2021	below_min_snps_20000	snps_1240k=10503
+CCH311.SG	CCH311	Turkey	Çatalhöyük	-6550	18082	Pass	YakaSomelCurrBiol2021	below_min_snps_20000	snps_1240k=18082
+I11948.AG	I11948	Turkey	Barcın-Höyük	-6350	16180	Pass	LazaridisReichScience2022	below_min_snps_20000	snps_1240k=16180
+Tep001.WGC.SG	Tep001	Turkey	Tepecik-Ciftlik	-6568	11588	Pass	KılınçGötherströmCurrBiol2016	below_min_snps_20000	snps_1240k=11588
+cay014.SG	cay014	Turkey	Boncuklu	-6958	17719	Pass	AltınışıkSomelSciAdv2022	below_min_snps_20000	snps_1240k=17719
+cay015.SG	cay015	Turkey	Boncuklu	-8150	13799	Pass	AltınışıkSomelSciAdv2022	below_min_snps_20000	snps_1240k=13799
+cay1820.SG	cay1820	Turkey	Boncuklu	-8150	15198	Pass	AltınışıkSomelSciAdv2022	below_min_snps_20000	snps_1240k=15198
+cch017.SG	cch017	Turkey	Çatalhöyük	-6550	18041	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=18041
+cch073.SG	cch073	Turkey	Çatalhöyük	-6550	5877	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=5877
+cch097.SG	cch097	Turkey	Çatalhöyük	-6475	18306	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=18306
+cch106.SG	cch106	Turkey	Çatalhöyük	-6550	17563	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=17563
+cch107.SG	cch107	Turkey	Çatalhöyük	-6550	4480	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=4480
+cch126.SG	cch126	Turkey	Çatalhöyük	-6550	18686	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=18686
+cch154.SG	cch154	Turkey	Çatalhöyük	-6550	19062	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=19062
+cch156.SG	cch156	Turkey	Çatalhöyük	-6425	17822	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=17822
+cch157.SG	cch157	Turkey	Çatalhöyük	-6425	16426	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=16426
+cch159.SG	cch159	Turkey	Çatalhöyük	-6475	5250	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=5250
+cch169.SG	cch169	Turkey	Çatalhöyük	-6550	2817	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=2817
+cch282.SG	cch282	Turkey	Çatalhöyük	-6550	18888	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=18888
+cch292.SG	cch292	Turkey	Çatalhöyük	-6363	18239	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=18239
+cch329.SG	cch329	Turkey	Çatalhöyük	-6550	4090	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=4090
+cch330.SG	cch330	Turkey	Çatalhöyük	-6650	17718	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=17718
+cch335.SG	cch335	Turkey	Çatalhöyük	-6550	15568	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=15568
+cch461.SG	cch461	Turkey	Çatalhöyük	-6650	11323	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=11323
+cch531.SG	cch531	Turkey	Çatalhöyük	-6650	18091	PROVISIONAL_PASS	YüncüSomelScience2025	below_min_snps_20000	snps_1240k=18091
+cth006.SG	cth006	Turkey	Çatalhöyük	-6567	18016	Pass	YakaSomelCurrBiol2021	below_min_snps_20000	snps_1240k=18016
+cth217.SG	cth217	Turkey	Çatalhöyük	-6324	16081	Pass	YakaSomelCurrBiol2021	below_min_snps_20000	snps_1240k=16081
+cth728.SG	cth728	Turkey	Çatalhöyük	-6618	12654	Pass	YakaSomelCurrBiol2021	below_min_snps_20000	snps_1240k=12654
+cth747.SG	cth747	Turkey	Çatalhöyük	-6556	14222	Pass	YakaSomelCurrBiol2021	below_min_snps_20000	snps_1240k=14222
+pch034.SG	pch034	Turkey	Çatalhöyük	-6550	14766	Pass	YakaSomelCurrBiol2021	below_min_snps_20000	snps_1240k=14766
+I1685_d.AG.TW	I1685	Israel	Raqefet Cave	-10750	21036	Pass	LazaridisReichNature2025	damage_restricted_d_superseded	kept=I1685.AG(snps=115355,udg=ds.half,ds.half,ds.half,ds.half,ss.USER,ss.USER,ss.USER,ss.USER)
+I1690_d.AG.TW	I1690	Israel	Raqefet Cave	-10750	21624	Pass	LazaridisReichNature2025	damage_restricted_d_superseded	kept=I1690.AG(snps=30183,udg=ds.half,ds.half,ds.half)
+I1700.AG	I1700	Jordan	'Ain Ghazal	-8100	131455	Pass	LazaridisReichScience2022	duplicate_within_cohort	cluster=DUP01;representative=I8554.AG.TW
+cch320.SG	cch320	Turkey	Çatalhöyük	-6550	80992	PROVISIONAL_PASS	YüncüSomelScience2025	duplicate_within_cohort	cluster=DUP02;representative=cch328.SG
+I1952.AG	I1952	Iran	Ganj Dareh	-8002	208641	CRITICAL	NarasimhanReichScience2019	non_pass_assessment	assessment=CRITICAL
+I2312.AG	I2312	Iran	Belt Cave	-10000	365954	CRITICAL	NarasimhanReichScience2019	non_pass_assessment	assessment=CRITICAL
+I3883_alt.AG	I3883	Iraq	Shanidar	-8331	25217	Questionable	LazaridisReichScience2022	non_pass_assessment	assessment=Questionable
+I6443.AG	I6443	Iraq	Nemrik 9	-8750	10100	Questionable	LazaridisReichScience2022	non_pass_assessment	assessment=Questionable
+I8843.AG	I8843	Iraq	Bestansur	-7500	6362	Questionable	LazaridisReichScience2022	non_pass_assessment	assessment=Questionable
+I8936.AG	I8936	Iraq	Bestansur	-7500	4578	Questionable	LazaridisReichScience2022	non_pass_assessment	assessment=Questionable
+I8955.AG	I8955	Iraq	Bestansur	-7500	13784	Questionable	LazaridisReichScience2022	non_pass_assessment	assessment=Questionable
+I0867.AG	I0867	Israel	Motza	-5750	755075	Questionable	LazaridisReichNature2016	non_pass_assessment	assessment=Questionable
+I1685.AG.TW	I1685	Israel	Raqefet Cave	-10750	161880	CRITICAL	LazaridisReichNature2025	non_pass_assessment	assessment=CRITICAL
+I1685_alt.AG	I1685	Israel	Raqefet Cave	-10750	115088	CRITICAL	LazaridisReichNature2025	non_pass_assessment	assessment=CRITICAL
+I1690.AG.TW	I1690	Israel	Raqefet Cave	-10750	171428	CRITICAL	LazaridisReichNature2025	non_pass_assessment	assessment=CRITICAL
+I1690.TW	I1690	Israel	Raqefet Cave	-10750	114743	CRITICAL	LazaridisReichNature2025	non_pass_assessment	assessment=CRITICAL
+I1690_alt.AG	I1690	Israel	Raqefet Cave	-10750	66145	CRITICAL	LazaridisReichNature2025	non_pass_assessment	assessment=CRITICAL
+I1416.AG	I1416	Jordan	'Ain Ghazal	-8100	11078	CRITICAL	LazaridisReichNature2016	non_pass_assessment	assessment=CRITICAL
+I1704.AG	I1704	Jordan	'Ain Ghazal	-7209	175863	CRITICAL	LazaridisReichNature2016	non_pass_assessment	assessment=CRITICAL
+I1707.AG	I1707	Jordan	'Ain Ghazal	-7619	154807	CRITICAL	LazaridisReichNature2016	non_pass_assessment	assessment=CRITICAL
+I1710.AG.TW	I1710	Jordan	'Ain Ghazal	-7615	619403	Questionable	LazaridisReichNature2025	non_pass_assessment	assessment=Questionable
+I1710.TW	I1710	Jordan	'Ain Ghazal	-7615	569200	Questionable	LazaridisReichNature2025	non_pass_assessment	assessment=Questionable
+Ash002.SG	Ash002	Turkey	Aşıklı-Höyük	-7533	2711	Questionable	YakaSomelCurrBiol2021	non_pass_assessment	assessment=Questionable
+Ash040.SG	Ash040	Turkey	Aşıklı-Höyük	-7697	2546	Questionable	YakaSomelCurrBiol2021	non_pass_assessment	assessment=Questionable
+Bar31.SG	Bar31	Turkey	Barcın-Höyük	-6322	925864	Questionable	HofmanováBurgerPNAS2016	non_pass_assessment	assessment=Questionable
+I14445.AG	I14445	Turkey	Boncuklu Tarla	-8750	2569	Questionable	LazaridisReichScience2022	non_pass_assessment	assessment=Questionable
+I3121.AG	I3121	Turkey	Ilıpınar	-5975	762567	Questionable	LazaridisReichScience2022	non_pass_assessment	assessment=Questionable
+I8435.AG	I8435	Turkey	Boncuklu Tarla	-8750	4841	Questionable	LazaridisReichScience2022	non_pass_assessment	assessment=Questionable
+ZKO.AG	ZKO	Turkey	Boncuklu	-7950	640357	Questionable	FeldmanKrauseNatComm2019	non_pass_assessment	assessment=Questionable
+I4207_alt.AG	I4207	Cyprus	Kissonerga-Mylouthkia	-7650	34627	MERGE_PASS	LazaridisReichScience2022	same_master_id_replicate	kept=I4207.AG(snps=36139,udg=ds.half,ds.half,ds.half,ds.half)
+I0861.AG	I0861	Israel	Raqefet Cave	-10750	116215	Pass	LazaridisReichNature2016	same_master_id_replicate	kept=I0861.AG.BY(snps=120724,udg=ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ss.USER,ss.USER,ss.USER,ss.USER)
+I1685.TW	I1685	Israel	Raqefet Cave	-10750	38706	Pass	LazaridisReichNature2025	same_master_id_replicate	kept=I1685.AG(snps=115355,udg=ds.half,ds.half,ds.half,ds.half,ss.USER,ss.USER,ss.USER,ss.USER)
+I1699.AG	I1699	Jordan	'Ain Ghazal	-6750	306760	Pass	LazaridisReichNature2016	same_master_id_replicate	kept=I1699.AG.TW(snps=1094406,udg=ds.half,ds.half,ds.half,ds.half)
+I1699.TW	I1699	Jordan	'Ain Ghazal	-6750	1085932	Pass	LazaridisReichNature2025	same_master_id_replicate	kept=I1699.AG.TW(snps=1094406,udg=ds.half,ds.half,ds.half,ds.half)
+I8554.TW	I8554	Jordan	'Ain Ghazal	-7950	187621	Pass	LazaridisReichNature2025	same_master_id_replicate	kept=I8554.AG.TW(snps=197885,udg=ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half)
+I0707.SG	I0707	Turkey	Barcın-Höyük	-6146	992107	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I0707.AG(snps=998116,udg=ds.half)
+I0708.AG	I0708	Turkey	Barcın-Höyük	-6151	970418	Pass	MathiesonReichNature2015	same_master_id_replicate	kept=I0708.SG(snps=1149662,udg=ds.half)
+I0708.DG	I0708	Turkey	Barcın-Höyük	-6151	1139823	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I0708.SG(snps=1149662,udg=ds.half)
+I0709.SG	I0709	Turkey	Barcın-Höyük	-6135	955250	Pass	AkbariReichNature2026	same_master_id_replicate	kept=I0709.AG(snps=976430,udg=ds.half)
+I0726.TW	I0726	Turkey	Menteşe	-6000	689279	Pass	LazaridisReichNature2025	same_master_id_replicate	kept=I0726.AG.TW(snps=764796,udg=ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half,ds.half)
+I0745.AG	I0745	Turkey	Barcın-Höyük	-6293	985211	Pass	MathiesonReichNature2015	same_master_id_replicate	kept=I0745.SG(snps=1116019,udg=ds.half)
+I1098.AG	I1098	Turkey	Barcın-Höyük	-6332	796036	Pass	MathiesonReichNature2015	same_master_id_replicate	kept=I1098.SG(snps=935873,udg=ds.half)
+I1099.AG	I1099	Turkey	Barcın-Höyük	-6350	553192	Pass	MathiesonReichNature2015	same_master_id_replicate	kept=I1099.AG.TW(snps=988816,udg=ds.half,ds.half,ds.half)
+I1099.TW	I1099	Turkey	Barcın-Höyük	-6350	945394	Pass	LazaridisReichNature2025	same_master_id_replicate	kept=I1099.AG.TW(snps=988816,udg=ds.half,ds.half,ds.half)
+I1100.AG	I1100	Turkey	Barcın-Höyük	-6350	305943	Pass	MathiesonReichNature2015	same_master_id_replicate	kept=I1100.AG.TW(snps=696256,udg=ds.half,ds.half,ds.half)
+I1100.TW	I1100	Turkey	Barcın-Höyük	-6350	579490	Pass	LazaridisReichNature2025	same_master_id_replicate	kept=I1100.AG.TW(snps=696256,udg=ds.half,ds.half,ds.half)
+I1102.AG	I1102	Turkey	Barcın-Höyük	-6350	422714	Pass	MathiesonReichNature2015	same_master_id_replicate	kept=I1102.AG.TW(snps=832432,udg=ds.half,ds.half,ds.half)
+I1102.TW	I1102	Turkey	Barcın-Höyük	-6350	740032	Pass	LazaridisReichNature2025	same_master_id_replicate	kept=I1102.AG.TW(snps=832432,udg=ds.half,ds.half,ds.half)
+I1103.AG	I1103	Turkey	Barcın-Höyük	-6350	614980	Pass	MathiesonReichNature2015	same_master_id_replicate	kept=I1103.AG.TW(snps=988504,udg=ds.half,ds.half,ds.half)
+I1103.TW	I1103	Turkey	Barcın-Höyük	-6350	937350	Pass	LazaridisReichNature2025	same_master_id_replicate	kept=I1103.AG.TW(snps=988504,udg=ds.half,ds.half,ds.half)
+I1580.AG	I1580	Turkey	Barcın-Höyük	-6255	984129	Pass	LazaridisReichScience2022	same_master_id_replicate	kept=I1580.SG(snps=1055234,udg=ds.half)
+I1581.AG	I1581	Turkey	Barcın-Höyük	-6302	903988	Pass	LazaridisReichScience2022	same_master_id_replicate	kept=I1581.SG(snps=923233,udg=ds.half)
+I1583.AG	I1583	Turkey	Barcın-Höyük	-6323	1013428	Pass	LazaridisReichScience2022	same_master_id_replicate	kept=I1583.SG(snps=1144605,udg=ds.half)
+I1583.DG	I1583	Turkey	Barcın-Höyük	-6323	1130481	Pass	GokhmanCarmelNatComm2020	same_master_id_replicate	kept=I1583.SG(snps=1144605,udg=ds.half)

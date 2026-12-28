@@ -1,0 +1,6 @@
+a	b	master_a	master_b	site_a	site_b	country_a	country_b	aadr_relation	raw_token
+I0736.AG	I0854.AG	I0736	I0854	Barcın-Höyük	Barcın-Höyük	Turkey	Turkey	1.0d	1.0d:I0736:I0854
+I0744.AG	I1097.AG	I0744	I1097	Barcın-Höyük	Barcın-Höyük	Turkey	Turkey	2.5d	2.5d:I0744:I1097
+I1699.AG.TW	I1708.AG	I1699	I1708	'Ain Ghazal	'Ain Ghazal	Jordan	Jordan	1.0d	1.0d:I1699:I1708
+cay004.SG	cay027.SG	cay004	cay027	Boncuklu	Boncuklu	Turkey	Turkey	1.0d	1.0d:cay004:cay027
+cay008.SG	cay013.SG	cay008	cay013	Boncuklu	Boncuklu	Turkey	Turkey	2.5d	2.5d:cay008:cay013

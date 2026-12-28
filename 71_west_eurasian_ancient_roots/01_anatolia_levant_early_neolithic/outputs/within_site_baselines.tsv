@@ -1,0 +1,8 @@
+country	site	n_focal	n_scored_pairs_main	main_median_ratio_all	main_median_ratio_tv	tv_only_scored_pairs	tv_only_median_ratio	main_compressed_lt_099	tv_compressed_lt_099
+Turkey	Çatalhöyük	92	2441	0.99886	0.99694	869	0.99086	0	0
+Turkey	Barcın-Höyük	23	253	0.9985	0.9981	253	0.99764	0	0
+Turkey	Boncuklu	16	87	0.99703	0.99679	65	0.99061	0	0
+Jordan	'Ain Ghazal	10	32	0.98582	0.98269	13	0.9712	1	1
+Israel	Raqefet Cave	6	0	NA	NA	3	0.86742	0	1
+Turkey	Menteşe	5	10	0.99948	0.9988	8	0.99635	0	0
+Turkey	Tell-Kurdu	5	9	0.99404	1.01054	4	1.00771	0	0

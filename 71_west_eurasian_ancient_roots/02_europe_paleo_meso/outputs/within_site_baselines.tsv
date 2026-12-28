@@ -1,0 +1,17 @@
+country	site	n_focal	n_scored_pairs_main	main_median_ratio_all	main_median_ratio_tv	tv_only_scored_pairs	tv_only_median_ratio	main_compressed_lt_099	tv_compressed_lt_099
+Serbia	Vlasac	21	207	0.99796	0.9963	189	0.99552	0	0
+Latvia	Zvejnieki	17	136	0.99781	0.99602	136	0.9904	0	0
+Serbia	Padina	13	78	0.99701	0.9972	78	0.99637	0	0
+Bulgaria	Malak-Preslavets	10	45	1.00082	0.99865	27	0.9971	0	0
+Italy	Grotta dell'Uzzo	10	36	0.98991	0.99302	35	0.99462	1	0
+Germany	Ranis	8	25	0.93192	0.90736	17	0.92668	1	1
+Romania	Schela-Cladovei	8	28	0.99729	0.99432	25	0.98966	0	1
+Bulgaria	Dzhulyunitsa	7	21	0.99915	1.00172	21	0.99972	0	0
+Italy	Grotta Continenza	7	21	0.99904	0.99766	21	1.00097	0	0
+Serbia	Lepenski-Vir	7	19	0.99905	1.00091	11	1.00164	0	0
+Sweden	Kanaljorden	7	21	0.99865	0.99451	20	0.99318	0	0
+Serbia	Hajdučka-Vodenica	6	15	0.99899	0.99866	15	0.99905	0	0
+Czechia	Dolní Věstonice-2	5	4	0.99439	0.99777	2	0.95561	0	1
+Denmark	Henriksholm-Bøgebakken	5	10	0.94912	0.93	7	0.96079	1	1
+France	Hoedic	5	10	0.99755	0.99707	8	0.98356	0	1
+Greece	Heraklion	5	4	0.96677	0.93119	1	0.95124	1	1

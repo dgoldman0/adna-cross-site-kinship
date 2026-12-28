@@ -1,0 +1,8 @@
+a	b	window	start_bp	end_bp	all_sites	all_observed	all_expected	all_ratio	tv_sites	tv_observed	tv_expected	tv_ratio	r00_excess	r11_excess	both_alleles_excess	scope	geography	priority_votes
+I1699.AG.TW	I1708.AG	1:28.98:40.98	14984655	20429861	547	55.0	142.5161	0.3859	94	11.0	25.1301	0.4377	27.61	62.52	1	within_cohort	within_site	20
+I0736.AG	I0854.AG	1:35.45:47.45	18242350	25305705	1234	154.0	291.2956	0.5287	203	23.0	50.1326	0.4588	32.63	115.2	1	within_cohort	within_site	20
+I0744.AG	I1097.AG	9:132.86:144.86	121787054	132112484	1377	242.0	306.6468	0.7892	217	33.0	46.9159	0.7034	36.52	41.08	1	within_cohort	within_site	20
+Bon001.WGC.SG	ZHJ.AG	2:89.06:101.06	67601816	77285117	90	13.0	19.5197	0.666	19	1.0	3.3104	0.3021	2.93	4.88	1	within_cohort	within_site	11
+Tep004.WGC.SG	Tep006.WGC.SG	6:54.04:66.04	35034800	43168117	85	10.0	17.9765	0.5563	22	2.0	4.4484	0.4496	8.47	-0.16	0	within_cohort	within_site	19
+cch131.SG	cch328.SG	1:68.40:80.40	42046782	56871526	317	56.0	79.6474	0.7031	65	14.0	18.0475	0.7757	6.73	18.2	1	within_cohort	within_site	20
+cch328.SG	cch331.SG	12:11.22:23.22	4399087	9876521	51	10.0	14.2195	0.7033	12	3.0	4.1786	0.7179	2.34	2.23	1	within_cohort	within_site	20

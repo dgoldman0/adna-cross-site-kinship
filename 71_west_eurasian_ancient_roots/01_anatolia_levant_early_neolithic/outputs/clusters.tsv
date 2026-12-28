@@ -1,0 +1,5 @@
+cluster_id	size	n_links	cross_site	countries	sites	date_span_ce	members
+ALEN_C001	3	2	0	Turkey	Çatalhöyük	-6550..-6550	cch131.SG,cch328.SG,cch331.SG
+ALEN_C002	2	1	0	Turkey	Boncuklu	-8240..-8082	Bon001.WGC.SG,ZHJ.AG
+ALEN_C003	2	1	0	Turkey	Barcın-Höyük	-6350..-6154	I0736.AG,I0854.AG
+ALEN_C004	2	1	0	Jordan	'Ain Ghazal	-6750..-6750	I1699.AG.TW,I1708.AG

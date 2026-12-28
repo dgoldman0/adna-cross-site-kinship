@@ -1,0 +1,12 @@
+cluster_id	size	n_links	cross_site	countries	sites	date_span_ce	members
+EUPM_C001	2	1	0	Bulgaria	Malak-Preslavets	-5600..-5600	I0700.AG,I1108.AG
+EUPM_C002	2	1	0	Spain	La Braña-Arintero	-5908..-5861	I0843.AG,LaBrana1.AG
+EUPM_C003	2	1	0	Netherlands	Het Klooster	-4800..-4797	I12093.AG,I12094.AG.TW
+EUPM_C004	2	1	0	Latvia	Zvejnieki	-5727..-5696	I4439.SG,I4626.AG
+EUPM_C005	2	1	0	Latvia	Zvejnieki	-5720..-5687	I4551.SG,I4595.SG
+EUPM_C006	2	1	0	Serbia	Vlasac	-5875..-5863	I4880.SG,I4882.SG
+EUPM_C007	2	1	0	Croatia	Kargadur	-5632..-5595	I5071.AG,I5072.AG
+EUPM_C008	2	1	0	Denmark	Ertebølle	-4507..-4401	NEO568.SG,NEO569.SG
+EUPM_C009	2	1	0	Denmark	Dragsholm	-5136..-5136	NEO732.SG,NEO733.SG
+EUPM_C010	2	1	0	France	Les-Perrats	-7100..-7100	PER3123.SG,PER503.SG
+EUPM_C011	2	1	0	France	Téviec	-5452..-5403	tev001.SG,tev003_France.SG

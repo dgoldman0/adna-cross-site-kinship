@@ -1,0 +1,7 @@
+input_id	public_source_accession	size_bytes	sha256
+stage2_targets.tsv	Study 71 pre-registered Stage-2 target roster	12978	971f75190c75b7d8c4d374ba7a7bc882fe48a58a7fc6f20170873fc9cab9f41a
+local_sensitivity_summary.tsv	Study 71 5-pool regional local-peer Stage-2 summary	24064	fdab44ef1f0bc76a2de7597c5402cf7672c16b29b35ce02937b1b31dadbfbc63
+local_sensitivity_tracts.tsv	Study 71 5-pool regional local-peer Stage-2 tracts	39916	54487aa06380e415badbd17a70aa988f607c41e17a3464af7e58c3112cccf95b
+final_disposition.tsv	Study 71 121-pair calibrated disposition audit	37471	068f4a60c0f56cbadc9699b9f3fe02a1dc3f6c70f8f3b488906f8cb69a5f559f
+anatolia_levant_early_neolithic_panel.jsonl	Study 71 Panel 1 standalone surface panel	53153	0333dc63c9ff836899e3b888e873293f2bf01813ffe4981e9401558a454044ca
+europe_paleo_meso_panel.jsonl	Study 71 Panel 2 standalone surface panel	104933	b0e8010bdba07aa3799956532f7f372d34fd1efb53ef930e0777c3b2f5f15cd8

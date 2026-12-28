@@ -1,0 +1,57 @@
+{
+  "panel_name": "europe_paleo_meso",
+  "bundle_name": "s71_02_eu_paleo_meso",
+  "panel_title": "European Paleolithic, Mesolithic, and Earliest Holocene Horizon (AADR v66.p1)",
+  "cluster_prefix": "EUPM",
+  "min_snps": 20000,
+  "allow_damage_restricted_fallback": true,
+  "include_rules": [
+    {
+      "countries": [
+        "Albania", "Andorra", "Austria", "Belarus", "Belgium", "Bosnia-Herzegovina",
+        "Bulgaria", "Crimea", "Croatia", "Czechia", "Denmark", "Estonia", "Finland",
+        "France", "Germany", "Greece", "Hungary", "Iceland", "Ireland", "Italy",
+        "Latvia", "Lithuania", "Luxembourg", "Moldova", "Montenegro", "Netherlands",
+        "North Macedonia", "Norway", "Poland", "Portugal", "Romania", "Serbia",
+        "Slovakia", "Slovenia", "Spain", "Sweden", "Switzerland", "Ukraine",
+        "United Kingdom"
+      ],
+      "max_ce": -5549.999
+    },
+    {
+      "countries": ["Russia"],
+      "max_lon": 60.0,
+      "max_ce": -5549.999
+    },
+    {
+      "countries": [
+        "Albania", "Andorra", "Austria", "Belarus", "Belgium", "Bosnia-Herzegovina",
+        "Bulgaria", "Crimea", "Croatia", "Czechia", "Denmark", "Estonia", "Finland",
+        "France", "Germany", "Greece", "Hungary", "Iceland", "Ireland", "Italy",
+        "Latvia", "Lithuania", "Luxembourg", "Moldova", "Montenegro", "Netherlands",
+        "North Macedonia", "Norway", "Poland", "Portugal", "Romania", "Serbia",
+        "Slovakia", "Slovenia", "Spain", "Sweden", "Switzerland", "Ukraine",
+        "United Kingdom"
+      ],
+      "min_ce": -5550.0,
+      "max_ce": -2549.999,
+      "include_regex": "(?:Mesolithic|Ertebolle|Kongemose|Maglemose|Narva|Kunda|Swifterbant|_HG\\b)",
+      "exclude_regex": "(?:-oWHG|_BA\\b|_IA\\b|_CA\\b|_C\\b|Yamnaya|Corded|BellBeaker|TRB|FunnelBeaker)"
+    },
+    {
+      "countries": ["Russia"],
+      "max_lon": 60.0,
+      "min_ce": -5550.0,
+      "max_ce": -2549.999,
+      "include_regex": "(?:Mesolithic|Ertebolle|Kongemose|Maglemose|Narva|Kunda|Swifterbant|_HG\\b)",
+      "exclude_regex": "(?:-oWHG|_BA\\b|_IA\\b|_CA\\b|_C\\b|Yamnaya|Corded|BellBeaker|TRB|FunnelBeaker)"
+    }
+  ],
+  "anchor_quotas": [
+    {"name": "central_europe_neolithic_ca", "panels": ["central_europe_neolithic_ca"], "limit": 65, "min_called": 200000},
+    {"name": "pontic_volga_steppe_ba", "panels": ["pontic_volga_steppe_ba"], "limit": 55, "min_called": 200000},
+    {"name": "south_caucasus", "panels": ["south_caucasus"], "limit": 40, "min_called": 150000},
+    {"name": "siberia_far_east", "panels": ["siberia_far_east"], "limit": 35, "min_called": 150000},
+    {"name": "maghreb_canaries", "panels": ["maghreb_canaries"], "limit": 20, "min_called": 100000}
+  ]
+}

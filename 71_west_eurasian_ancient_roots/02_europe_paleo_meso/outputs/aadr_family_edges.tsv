@@ -1,0 +1,15 @@
+a	b	master_a	master_b	site_a	site_b	country_a	country_b	aadr_relation	raw_token
+APO004.AG	APO028.AG	APO004	APO028	Heraklion	Heraklion	Greece	Greece	1.0d	1.0d:APO004:APO028
+I0700.AG	I1108.AG	I0700	I1108	Malak-Preslavets	Malak-Preslavets	Bulgaria	Bulgaria	1.0d	1.0d:I0700:I1108
+I12091.AG.TW	I12093.AG	I12091	I12093	Het Klooster	Het Klooster	Netherlands	Netherlands	2.5d	2.5d:I12091:I12093
+I12091.AG.TW	I12094.AG.TW	I12091	I12094	Het Klooster	Het Klooster	Netherlands	Netherlands	2.5d	2.5d:I12091:I12094
+I12093.AG	I12094.AG.TW	I12093	I12094	Het Klooster	Het Klooster	Netherlands	Netherlands	1.0d mother-daughter	1.0d mother-daughter:I12093:I12094
+I4880.SG	I4882.SG	I4880	I4882	Vlasac	Vlasac	Serbia	Serbia	1.0d brothers	1.0d brothers:I4880:I4882
+I5071.AG	I5072.AG	I5071	I5072	Kargadur	Kargadur	Croatia	Croatia	2.5d	2.5d:I5071:I5072
+I5236.SG	I5241.AG.BY	I5236	I5241	Padina	Padina	Serbia	Serbia	1.0d father-daughter	1.0d father-daughter:I5236:I5241
+NEO568.SG	NEO569.SG	NEO568	NEO569	Ertebølle	Ertebølle	Denmark	Denmark	1.0d	1.0d:NEO568:NEO569
+NEO732.SG	NEO733.SG	NEO732	NEO733	Dragsholm	Dragsholm	Denmark	Denmark	1.0d	1.0d:NEO732:NEO733
+NEO745.SG	NEO748.SG	NEO745	NEO748	Henriksholm-Bøgebakken	Henriksholm-Bøgebakken	Denmark	Denmark	2.0d	2.0d:NEO745:NEO748
+PER3123.SG	PER503.SG	PER3123	PER503	Les-Perrats	Les-Perrats	France	France	1.0d	1.0d:PER3123:PER503
+UZZ071.AG	UZZ088.AG	UZZ071	UZZ088	Grotta dell'Uzzo	Grotta dell'Uzzo	Italy	Italy	2.0d	2.0d:UZZ071:UZZ088
+UZZ096.AG	UZZ5054.AG	UZZ096	UZZ5054	Grotta dell'Uzzo	Grotta dell'Uzzo	Italy	Italy	1.0d	1.0d:UZZ096:UZZ5054
