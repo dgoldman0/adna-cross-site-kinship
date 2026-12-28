@@ -6,7 +6,7 @@ Routine paleogenomic pipelines analyze kinship within single excavations and res
 
 ## Current Baseline
 
-The `genetic-networks` registry combines 45 primary panels and 13 evidence layers under `canonical-registry-v1` and `pair-support-v1` (release `a836c695`). The [family review](67_unannotated_pedigrees/README.md#family-review-across-studies-66-and-67) extends the pedigree in release `fefae2d7`, the baseline used by Study 70, and [Study 71](71_west_eurasian_ancient_roots/README.md) closes West Eurasian Upper Paleolithic, Mesolithic, and Early Neolithic coverage.
+The `genetic-networks` registry combines 45 primary panels and 13 evidence layers under `canonical-registry-v1` and `pair-support-v1` (release `5b5f6c49`). The [family review](67_unannotated_pedigrees/README.md#family-review-across-studies-66-and-67) extends the pedigree in release `fefae2d7`, the baseline used by Study 70, and [Study 71](71_west_eurasian_ancient_roots/README.md) closes West Eurasian Upper Paleolithic, Mesolithic, and Early Neolithic coverage.
 
 - **Historical network scale.** The 14,475 historical individuals include 13,051 from AADR v66.p1 and 1,424 from Poseidon, Cell and ENA releases across 124 countries and 3,218 sites. The 7,706 measured chromosome segments link 3,885 pairs, including 202 across sites.
 - **Family evidence.** The 7,502 pedigree records include 878 parent–child pairs (670 directed and 208 undirected), 506 full-sibling relationships from the joint review and 39 identity holds. Warnings on conflicting mitochondrial calls leave 14,549 Y and mitochondrial tree placements across 7,031 reference nodes.
@@ -21,7 +21,14 @@ The `genetic-networks` registry combines 45 primary panels and 13 evidence layer
 | [`paper2/README.md`](paper2/README.md) | Cross-study manuscript scoping, empirical baseline, and late-2026 literature audit |
 | [`paper2/HISTORICAL_FINDS.md`](paper2/HISTORICAL_FINDS.md) | Thematic historical and anthropological synthesis across Studies `1–67` and `70–71` |
 | [`genetic-network-discovery`](https://github.com/dgoldman0/genetic-network-discovery) | Reusable Python/C/ROCm packages (`adaptive-kinship 0.4.0`, `genetic-kinship 0.2.3`, `genetic-network-discovery 0.8.3`) and cohort-packing / OOF-SVD / Stage-2 tools |
-| `genetic-networks` | Versioned `canonical-registry-v1` portable panels, evidence layers, lineage trees, and release checksums |
+| [`genetic-networks`](https://github.com/dgoldman0/genetic-networks) | Versioned portable panels, evidence layers, lineage trees and the release bindings for the shared genotype bundle |
+
+[Study 71](71_west_eurasian_ancient_roots/README.md) assembled the first
+45-panel genotype bundle. Genetic Networks now maintains the
+[verified shared copy](https://github.com/dgoldman0/genetic-networks/blob/main/GENOTYPES.md).
+For a new cross-panel analysis, select the bundle by registry collection
+and record the collection and merge manifest digests. Each study retains
+its source genotypes, local subsets and original input pins for replay.
 
 ## Pipeline Architecture
 
