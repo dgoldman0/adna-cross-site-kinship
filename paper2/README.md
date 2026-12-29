@@ -2,7 +2,9 @@
 
 > **Core thesis:** Moving from a stack of overlapping regional maps by rival publishers to a reconciled surveyor's edition—borders aligned, phantom roads erased, and faint backroads plotted.
 
-This directory preserves the late-2026 literature reconnaissance, novelty boundaries, and empirical anchors for a planned cross-study synthesis manuscript built on the `adna-cross-site-kinship` and `genetic-networks` ecosystem. The manuscript itself is not yet drafted; this folder captures the positioning and primary-source audit so drafting can start directly in a fresh session.
+[**Five millennia of allele sharing around *EPAS1* on the Tibetan Plateau**](epas1/paper.pdf) follows a pair of transversions from Zongri to Gelintang and examines where they recur in the intervening millennia. The [LaTeX source](epas1/paper.tex) accompanies the short paper.
+
+This directory preserves the late-2026 literature reconnaissance, novelty boundaries, and empirical anchors for a planned cross-study synthesis manuscript built on the `adna-cross-site-kinship` and `genetic-networks` ecosystem.
 
 ## Empirical Baseline (December 2026)
 
