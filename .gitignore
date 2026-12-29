@@ -1,6 +1,7 @@
 # Large intermediates, genotype matrices, BAMs/VCFs, and build artifacts
 **/work/
 work/
+/paper2/epas1/build/
 *.npz
 *.npy
 *.h5
