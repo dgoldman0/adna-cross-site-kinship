@@ -38,6 +38,8 @@ def main():
     east, = [r for r in regional if r["hap_id"] == "rcl_25978aeb469536e4:h2"]
     assert east["n_conf_held_peak"] == "41" and east["peak_region"] == "East_SE_Asia"
     assert (east["pi_em_held_peak"], east["pi_em_held_rest"]) == ("0.158712", "0.00132")
+    assert east["held_reg_earliest"] == "C4783_C202|China|-3032.0"
+    assert east["held_reg_latest"] == "CSP147|China|1823.0"
 
     pair_rows = read(HERE / "outputs/pairs.tsv")
     markers = {m["position"]: m for m in read(HERE / "outputs/markers.tsv")}
@@ -50,6 +52,7 @@ def main():
     assert all(int(markers["46690452"][x]) for x in ("Vestonice16", "CSP147", "C4783_C202"))
     loci = {p[k] for p in shared for k in ("left", "right")}
     assert Counter(markers[x]["interval"] for x in loci) == {"core": 6, "downstream": 3}
+    assert sum(markers[x]["wang_column"] != "." for x in loci) == 3
     mask = [i for i, p in enumerate(shared) if all(markers[p[k]]["wang_column"] == "."
                                                     for k in ("left", "right"))]
     outside = [shared[i] for i in mask]
@@ -57,8 +60,9 @@ def main():
               if markers[p["left"]]["interval"] != markers[p["right"]]["interval"]]
     assert len(mask) == 11 and len(bridge) == 7
     assert len({p[k] for p in outside for k in ("left", "right")}) == 6
-    assert [(r["tibetan"], r["alternative"]) for r in read(HERE / "outputs/reads.tsv")
-            if r["sites"] == "outside_cluster"] == [("107", "0"), ("39", "21")]
+    assert {r["person"]: (r["n"], r["tibetan"], r["alternative"])
+            for r in read(HERE / "outputs/reads.tsv") if r["sites"] == "outside_cluster"} == {
+        "C4783_C202": ("13", "107", "0"), "CSP147": ("13", "39", "21")}
 
     series = read(HERE / "outputs/series.tsv")
     assert len(series) == len({r["person"] for r in series}) == 123
@@ -77,19 +81,29 @@ def main():
     assert (left["marker"], right["marker"]) == ("rs76347095", "rs116871724")
     assert left["minor"] == right["minor"] == "A"
     assert int(right["position"]) - int(left["position"]) == 104670
-    table = [[counts([r for r in test if r["copies"] == k], subset)
-              for subset in (range(11), bridge, [focal])] for k in "012"]
-    assert table == [[(0, 5), (0, 5), (0, 4)], [(8, 14), (7, 14), (6, 13)], [(5, 5), (5, 5), (5, 5)]]
-    for subset, expected in [
-        ([r for r in test if "." not in r["separate_in_pair_order"]], [(0, 4), (6, 8)]),
-        ([r for r in test if r["annotated_links_in_test"] == "."], [(0, 3), (7, 9)]),
-    ]:
+    complete = [r for r in test if "." not in r["separate_in_pair_order"]]
+    no_recorded_ties = [r for r in test if r["annotated_links_in_test"] == "."]
+    columns = [(test, range(11)), (complete, range(11)), (no_recorded_ties, range(11)),
+               (test, bridge), (test, [focal])]
+    table = [[counts([r for r in group if r["copies"] == k], pairs)
+              for group, pairs in columns] for k in "012"]
+    manuscript = (HERE.parent / "paper.tex").read_text(encoding="utf-8")
+    body = manuscript.split(r"\midrule")[1].split(r"\bottomrule")[0]
+    printed = [[cell.strip() for cell in row.split("&")] for row in body.split(r"\\") if row.strip()]
+    assert printed == [[copies, *[f"{n}/{d}" for n, d in row]]
+                       for copies, row in zip(("Zero", "One", "Two"), table, strict=True)]
+    for subset, expected in [(complete, [(0, 4), (6, 8)]), (no_recorded_ties, [(0, 3), (7, 9)])]:
         assert [counts([r for r in subset if r["copies"] in k], range(11)) for k in ("0", "12")] == expected
     instances = [r for r in test if r["separate_in_pair_order"][focal] == "+"]
     assert counts(test, [focal]) == (11, 22)
+    assert Counter(r["copies"] for r in instances) == {"1": 6, "2": 5}
     assert sum(r["site"] == "Zongri" for r in instances) == 3
-    assert {r["person"] for r in instances if r["date_source"] == "direct"} == {
-        "CSP048", "C3991", "C5173", "C5153", "C5171"}
+    assert any(r["site"] == "Rhirhi" and r["date_source"] == "contextual" for r in instances)
+    figure = sorted([r for r in instances if r["date_source"] == "direct"] +
+                    [r for r in series if r["subset"] == "index"], key=lambda r: float(r["date_ce"]))
+    assert [(r["person"], r["copies"]) for r in figure] == [
+        ("C4783_C202", "2"), ("CSP048", "1"), ("C3991", "1"), ("C5173", "1"),
+        ("C5153", "1"), ("C5171", "2"), ("CSP147", "1")]
     print("PASS: 98 pairs, 9 shared sites, 7 cross-interval pairs, 24 comparable people, "
           "all table cells, both sensitivity checks and the directly dated matches.")
 

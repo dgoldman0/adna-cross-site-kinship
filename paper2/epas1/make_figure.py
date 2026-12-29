@@ -36,7 +36,7 @@ def main():
     ax.axis("off")
     ink, slate, light = "#132D40", "#485F6A", "#D7E0E3"
     teal, rust = "#026862", "#A4411B"
-    xs = [269 + 22.5*i + (10 if i >= 6 else 0) for i in range(9)]
+    xs = [303 + 18.5*i + (9 if i >= 6 else 0) for i in range(9)]
 
     def label(x, y, txt, size=8.5, color=ink, align="left", bold=False, **kwargs):
         ax.text(x, y, txt, fontsize=size, color=color, va="center", ha=align,
@@ -47,16 +47,17 @@ def main():
 
     for first, last, title in [(0, 5, "Core"), (6, 8, "Downstream")]:
         label((xs[first]+xs[last])/2, 219, title, 9, teal, "center", True)
-        rule(xs[first]-11, xs[last]+11, 210, teal, 1)
+        rule(xs[first]-9, xs[last]+9, 210, teal, 1)
     for x, bp in zip(xs, loci):
         if bp in focal:
-            ax.add_patch(Rectangle((x-9, 26), 18, 124, color="#FBEADC", ec="none"))
+            ax.add_patch(Rectangle((x-7.5, 26), 15, 124, color="#FBEADC", ec="none"))
         marker = variant[bp]
         t = f"{int(bp):,} {marker['minor']}" + ("*" if marker["wang_column"] != "." else "")
         label(x-8, 154, t, 8, rust if bp in focal else ink,
               bold=bp in focal, rotation=60, rotation_mode="anchor")
     for x, text, ha in [(2, "Site", "left"), (81, "Individual", "left"),
-                        (187, "cal BP", "right"), (245, "Elevation", "right")]:
+                        (187, "cal BP", "right"), (241, "Elevation", "right"),
+                        (268, "Copies", "center")]:
         label(x, 160, text, 8.4, slate, ha, True)
 
     rule(1, 481, 150, slate, .75)
@@ -65,7 +66,8 @@ def main():
         label(2, y, person["site"], 8.4, bold=person["subset"] == "index")
         label(81, y, person["person"], 8.0)
         label(187, y, person["cal_bp"].replace("-", "–"), 8.1, align="right")
-        label(245, y, f'{int(person["altitude_m"]):,} m', 8.1, align="right")
+        label(241, y, f'{int(person["altitude_m"]):,} m', 8.1, align="right")
+        label(268, y, person["copies"], 8.6, align="center", bold=True)
         for x, bp in zip(xs, loci):
             codes = [code for pr, code in zip(pairs, person["all_in_pair_order"], strict=True)
                      if bp in (pr["left"], pr["right"])]
@@ -80,14 +82,14 @@ def main():
             rule(1, 481, y-8.8)
     rule(1, 481, 26, slate, .75)
     ax.scatter(6, 211, s=26, c=rust, marker="D", lw=0)
-    label(15, 211, "Focal pair", 8.1)
+    label(15, 211, "Recurrent pair", 8.1)
     ax.scatter(6, 197, s=26, c=teal, lw=0)
     label(15, 197, "Other match", 8.1)
     ax.scatter(105, 211, s=21, edgecolors=slate, facecolors="none", lw=.8)
     label(114, 211, "Assessed, unmatched", 8.1)
     rule(102, 108, 197, slate, 1)
     label(114, 197, "Unassessed", 8.1)
-    label(2, 182, "* Site in the published diagnostic panel", 8.1)
+    label(2, 182, "* Site used by Wang et al. to infer haplotype copies", 8.1)
     folder = HERE / "figures"
     folder.mkdir(exist_ok=True)
     fig.savefig(folder / "recurrence.pdf", metadata={"CreationDate": None})

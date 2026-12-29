@@ -2,7 +2,7 @@
 
 > **Core thesis:** Moving from a stack of overlapping regional maps by rival publishers to a reconciled surveyor's edition—borders aligned, phantom roads erased, and faint backroads plotted.
 
-[**Five millennia of allele sharing around *EPAS1* on the Tibetan Plateau**](epas1/paper.pdf) follows a pair of transversions from Zongri to Gelintang and examines where they recur in the intervening millennia. The [LaTeX source](epas1/paper.tex) accompanies the short paper.
+[**Five millennia of allele sharing around *EPAS1* on the Tibetan Plateau**](epas1/paper.pdf) traces how a worldwide search for regional patterns of inheritance led to a comparison of two burials at Zongri and Gelintang. Because the man at Zongri carried two copies of the adaptive *EPAS1* haplotype, we can place a neighboring allele on a chromosome bearing the adaptation five thousand years ago. [LaTeX source](epas1/paper.tex)
 
 This directory preserves the late-2026 literature reconnaissance, novelty boundaries, and empirical anchors for a planned cross-study synthesis manuscript built on the `adna-cross-site-kinship` and `genetic-networks` ecosystem.
 
