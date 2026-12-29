@@ -1,4 +1,4 @@
-"""Draw the dated occurrences of the most recurrent cross-interval pair."""
+"""Show the nine sites in directly dated burials with a match across both regions."""
 
 import csv
 from pathlib import Path
@@ -27,12 +27,15 @@ def main():
     focal = [pairs[best][k] for k in ("left", "right")]
     assert focal == ["46589323", "46693993"]
     people = sorted([r for r in pool + [x for x in data("series") if x["subset"] == "index"]
-                     if r["date_source"] == "direct" and r["all_in_pair_order"][best] == "+"],
+                     if r["date_source"] == "direct" and any(r["all_in_pair_order"][i] == "+" for i in cross)],
                     key=lambda r: float(r["date_ce"]))
-    assert len(people) == 7 and len(loci) == 9 and len(cross) == 7
+    assert len(people) == 8 and len(loci) == 9 and len(cross) == 7
+    assert [r["person"] for r in people if r["all_in_pair_order"][best] != "+"] == ["C403"]
     # Coordinates below are typographic points at the final article width.
-    fig = plt.figure(figsize=(485/72, 206/72))
-    ax = fig.add_axes([0, 0, 1, 1], xlim=(0, 485), ylim=(22, 228))
+    row_height = 17.6
+    bottom = 150 - row_height * len(people)
+    fig = plt.figure(figsize=(485/72, (232-bottom)/72))
+    ax = fig.add_axes([0, 0, 1, 1], xlim=(0, 485), ylim=(bottom-4, 228))
     ax.axis("off")
     ink, slate, light = "#132D40", "#485F6A", "#D7E0E3"
     teal, rust = "#026862", "#A4411B"
@@ -50,7 +53,7 @@ def main():
         rule(xs[first]-9, xs[last]+9, 210, teal, 1)
     for x, bp in zip(xs, loci):
         if bp in focal:
-            ax.add_patch(Rectangle((x-7.5, 26), 15, 124, color="#FBEADC", ec="none"))
+            ax.add_patch(Rectangle((x-7.5, bottom), 15, 150-bottom, color="#FBEADC", ec="none"))
         marker = variant[bp]
         t = f"{int(bp):,} {marker['minor']}" + ("*" if marker["wang_column"] != "." else "")
         label(x-8, 154, t, 8, rust if bp in focal else ink,
@@ -62,7 +65,7 @@ def main():
 
     rule(1, 481, 150, slate, .75)
     for i, person in enumerate(people):
-        y = 141 - i*17.6
+        y = 150 - (i+0.5)*row_height
         label(2, y, person["site"], 8.4, bold=person["subset"] == "index")
         label(81, y, person["person"], 8.0)
         label(187, y, person["cal_bp"].replace("-", "–"), 8.1, align="right")
@@ -78,11 +81,11 @@ def main():
                 ax.scatter(x, y, s=21, facecolors="none", edgecolors=slate, lw=.8)
             else:
                 rule(x-2.8, x+2.8, y, slate, 1)
-        if i < 6:
-            rule(1, 481, y-8.8)
-    rule(1, 481, 26, slate, .75)
+        if i < len(people) - 1:
+            rule(1, 481, y-row_height/2)
+    rule(1, 481, bottom, slate, .75)
     ax.scatter(6, 211, s=26, c=rust, marker="D", lw=0)
-    label(15, 211, "Recurrent pair", 8.1)
+    label(15, 211, "A at focal site", 8.1)
     ax.scatter(6, 197, s=26, c=teal, lw=0)
     label(15, 197, "Other match", 8.1)
     ax.scatter(105, 211, s=21, edgecolors=slate, facecolors="none", lw=.8)

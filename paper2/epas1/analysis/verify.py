@@ -48,6 +48,7 @@ def main():
     assert sum("missing" not in (p["C4783_C202"], p["CSP147"]) for p in pair_rows) == 64
     shared = [p for p in pair_rows if p["C4783_C202"] == p["CSP147"] == "match"]
     assert len(shared) == 29 and all(p["Vestonice16"] == "observed" for p in shared)
+    assert [p for p in pair_rows if p["CSP147"] == "match"] == shared
     assert markers["46690452"]["marker"] == "rs1868082"
     assert all(int(markers["46690452"][x]) for x in ("Vestonice16", "CSP147", "C4783_C202"))
     loci = {p[k] for p in shared for k in ("left", "right")}
@@ -92,20 +93,61 @@ def main():
     printed = [[cell.strip() for cell in row.split("&")] for row in body.split(r"\\") if row.strip()]
     assert printed == [[copies, *[f"{n}/{d}" for n, d in row]]
                        for copies, row in zip(("Zero", "One", "Two"), table, strict=True)]
+    assert [row[3] for row in table] == [(0, 5), (7, 14), (5, 5)]
+    assert sum(r["copies"] == "0" and all(r["separate_in_pair_order"][i] != "." for i in bridge)
+               for r in test) == 4
     for subset, expected in [(complete, [(0, 4), (6, 8)]), (no_recorded_ties, [(0, 3), (7, 9)])]:
         assert [counts([r for r in subset if r["copies"] in k], range(11)) for k in ("0", "12")] == expected
+        assert sum(r["copies"] == "2" for r in subset) == 1
+    spanning = [r for r in test if any(r["separate_in_pair_order"][i] == "+" for i in bridge)]
     instances = [r for r in test if r["separate_in_pair_order"][focal] == "+"]
+    assert counts(test, bridge) == (12, 24)
     assert counts(test, [focal]) == (11, 22)
     assert Counter(r["copies"] for r in instances) == {"1": 6, "2": 5}
     assert sum(r["site"] == "Zongri" for r in instances) == 3
-    assert any(r["site"] == "Rhirhi" and r["date_source"] == "contextual" for r in instances)
-    figure = sorted([r for r in instances if r["date_source"] == "direct"] +
+    assert any((r["site"], r["date_source"], r["copies"]) == ("Rhirhi", "contextual", "2")
+               for r in instances)
+
+    # The three contextual burials are distinct from the directly dated
+    # individual at the same site in the figure.
+    longsangquduo = [r for r in instances if r["site"] == "Longsangquduo" and r["copies"] == "2"]
+    assert {r["person"] for r in longsangquduo} == {"C5155", "C5163", "C5164"}
+    roster = ROOT / "64_global_coverage_expansion/05_east_asia_tibet_sw/outputs/people.tsv"
+    pin, = [r for r in sources if r["source"] == "Study 64 05_east_asia_tibet_sw"]
+    assert hashlib.sha256(roster.read_bytes()).hexdigest() == pin["sha256"]
+    people = {r["genetic_id"]: r for r in read(roster)}
+    for row in longsangquduo:
+        person = people[row["assay"]]
+        assert (person["date_type"], person["early"], person["late"]) == ("contextual", "900", "1200")
+        if row["person"] in ("C5163", "C5164"):
+            assert "siblings:C5163:C5164" in person["family_labels"]
+
+    # Compare the same core A with each downstream site in genomic order.
+    # A failed match at the middle site differs from a missing observation.
+    across = [i for i in bridge if outside[i]["left"] == left["position"]]
+    assert [outside[i]["right"] for i in across] == ["46690452", "46693993", "46724022"]
+    sila, = [r for r in spanning if r not in instances]
+    ousui, = [r for r in spanning if r["site"] == "Ousui"]
+    assert sila["site"] == "Sila"
+    assert (people[sila["assay"]]["sex"], people[ousui["assay"]]["sex"]) == ("F", "M")
+    assert ["".join(r["separate_in_pair_order"][i] for i in across)
+            for r in (ousui, sila)] == ["+++", "+-+"]
+
+    latuotanggu, = [r for r in instances if r["site"] == "Latuotanggu"]
+    man = people[latuotanggu["assay"]]
+    assert (man["sex"], man["early"], man["late"]) == ("M", "1178", "1276")
+    observations = list(zip(shared, latuotanggu["all_in_pair_order"], strict=True))
+    assert all(code in "+." for _, code in observations)
+    observed_sites = {p[k] for p, code in observations if code == "+" for k in ("left", "right")}
+    assert loci - observed_sites == {"46724022"}
+    figure = sorted([r for r in spanning if r["date_source"] == "direct"] +
                     [r for r in series if r["subset"] == "index"], key=lambda r: float(r["date_ce"]))
     assert [(r["person"], r["copies"]) for r in figure] == [
-        ("C4783_C202", "2"), ("CSP048", "1"), ("C3991", "1"), ("C5173", "1"),
+        ("C4783_C202", "2"), ("CSP048", "1"), ("C3991", "1"), ("C403", "1"), ("C5173", "1"),
         ("C5153", "1"), ("C5171", "2"), ("CSP147", "1")]
     print("PASS: 98 pairs, 9 shared sites, 7 cross-interval pairs, 24 comparable people, "
-          "all table cells, both sensitivity checks and the directly dated matches.")
+          "12 spanning matches, 11 focal matches, both sensitivity checks, all table cells "
+          "and 8 directly dated burials including Sila and Latuotanggu.")
 
 
 if __name__ == "__main__":
