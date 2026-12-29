@@ -17,7 +17,7 @@ The `genetic-networks` registry combines 45 primary panels and 13 evidence layer
 
 | Resource | Role |
 |---|---|
-| [`STUDIES.md`](STUDIES.md) | Complete chronological study-by-study log (`01`–`67`, `70`–`71`) |
+| [`STUDIES.md`](STUDIES.md) | Completed studies (`01`–`67`, `70`–`71`) and proposed investigations |
 | [`paper2/README.md`](paper2/README.md) | Cross-study manuscript scoping, empirical baseline, and late-2026 literature audit |
 | [`paper2/HISTORICAL_FINDS.md`](paper2/HISTORICAL_FINDS.md) | Thematic historical and anthropological synthesis across Studies `1–67` and `70–71` |
 | [`genetic-network-discovery`](https://github.com/dgoldman0/genetic-network-discovery) | Reusable Python/C/ROCm packages (`adaptive-kinship 0.4.0`, `genetic-kinship 0.2.3`, `genetic-network-discovery 0.8.3`) and cohort-packing / OOF-SVD / Stage-2 tools |
@@ -53,12 +53,13 @@ Empirical calibration across Studies `01`–`71` documents five recurring constr
 
 ## Thematic Map of Studies
 
-See [`STUDIES.md`](STUDIES.md) for the complete chronological catalog (`01`–`67`, `70`–`71`).
+See [`STUDIES.md`](STUDIES.md) for the chronological catalog and study queue.
 
 | Theme | Key Studies | Scope |
 |---|---|---|
 | **Regional Portable Panels** | [`01`](01_viking_age_pilot/README.md), [`02`](02_pacific/README.md), [`04`](04_eastern_mediterranean/README.md), [`05`](05_americas/README.md), [`14`](14_south_caucasus/README.md), [`15`](15_eurasian_steppe/README.md), [`17`](17_east_africa/swahili_coast/README.md), [`20`](20_middle_east/README.md), [`28`](28_silk_road/README.md), [`32`](32_roman_iberia/README.md), [`34`](34_roman_italy/README.md), [`36`](36_punic_greek_med/README.md), [`37`](37_carpathian_migration/README.md), [`41–42`](42_iron_age_nw_europe/README.md), [`44–45`](45_medieval_nw_europe/README.md), [`47–48`](48_steppe_altai/README.md), [`50–51`](51_poseidon_steppe_danube/README.md), [`54`](54_slavic_period/README.md), [`56`](56_viking_scandinavia/README.md), [`58–60`](60_pontic_volga_steppe_ba/README.md), [`64`](64_global_coverage_expansion/README.md), [`66`](66_historical_metadata_and_pedigrees/README.md), [`71`](71_west_eurasian_ancient_roots/README.md) | `45` disjoint `GRCh37` panels spanning Paleolithic through Early Modern Europe, the Mediterranean, Anatolia/Levant, Eurasia Steppe, Silk Road, Africa, South/East/SE Asia, Oceania, and the Americas |
 | **Global Cross-Panel Sweeps** | [`09`](09_network_bridges/README.md), [`22`](22_network_sweep/README.md), [`27`](27_registry_update/README.md), [`46`](46_network_sweep/README.md), [`49`](49_network_sweep_22panel/README.md), [`53`](53_network_sweep_27panel/README.md), [`55`](55_pan_mediterranean/README.md), [`57`](57_isolated_connected_sweeps/README.md), [`61`](61_network_sweep_32panel/README.md), [`64/10`](64_global_coverage_expansion/10_unified_deep_sweep/README.md), [`71`](71_west_eurasian_ancient_roots/README.md) | Progressive `5`-panel to `45`-panel topology-partitioned OOF-SVD sweeps, cross-panel duplicate holds, and local-peer Stage-2 evidence layers |
+| **Ancient migration** | [`72`](72_ancient_migration_links/README.md) | Prepared study of previously unrecognized movements between communities using unusual genetic patterns, independent sites and dated regional comparisons |
 | **Targeted Diploid Stage-3 Validation** | [`37`](37_carpathian_migration/README.md), [`42`](42_iron_age_nw_europe/README.md), [`51`](51_poseidon_steppe_danube/README.md), [`62`](62_ostorf_tangermunde_whg_kinship/README.md), [`63`](63_karasuk3_consensus_snowball/README.md), [`65`](65_seima_turbino_kotias_klde_stage3/README.md) | Raw-BAM `GLIMPSE2`/`ancIBD` validation (Cífer-Pác–Mödling, Skåne–Bornholm, Ostorf–Tangermünde WHG, Seima-Turbino & Kotias Klde founder audits) and true-diploid Karasuk-3 consensus snowballing |
 | **Directed Pedigrees & Curation Audits** | [`43`](43_late_antique_frontier_mtdna/README.md), [`66`](66_historical_metadata_and_pedigrees/README.md), [`67`](67_unannotated_pedigrees/README.md) | Atlas-wide `birth` unification, `670` directed `parent_child` arms, `hapROH --roh` orientation, `mtDNA`/`Y`/date forensics, and named historical burials (Winstrup, Béla of Macsó) |
 | **Ancient-to-Modern Mesoscale Continuity** | [`12`](12_modern_network/README.md), [`19`](19_backward_snowball/README.md), [`52`](52_levant_palestinian_mesoscale/README.md), [`70`](70_non_european_mesoscale/README.md) | Phased Levant–Palestinian–Bedouin IBD/ROH transect (`Study 52`) and four-corridor non-European continuity, global diploid ROH calibration, and ROH-anchored probing (`Study 70`) |

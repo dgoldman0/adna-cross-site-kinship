@@ -1,0 +1,4 @@
+lag_bins	bin_center_gap_years	distant	ordered	local	four_cells	both_baselines	destinations
+1	500	629792	471507	118989	1282	1181	117
+2	1000	538709	538709	100251	195	195	34
+3	1500	434913	434913	45356	27	24	6
