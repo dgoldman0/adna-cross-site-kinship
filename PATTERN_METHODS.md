@@ -8,6 +8,8 @@ The [linked-marker comparison in Study 82](82_linked_pattern_affinity/METHODS.md
 
 The [ancient imputation comparison in Study 83](83_imputed_regional_affinity/METHODS.md) uses the Study 78 roster and family exclusions to sample 288 people in two periods. It compares regional rankings across separate chromosomes and changes the modern donors while holding the ancient observations fixed. The [reproduction script](83_imputed_regional_affinity/reproduce.sh) also checks the original imputation products from nine earlier studies.
 
+The [mini-Y time comparison in Study 87](87_mini_y_time_depth/README.md#reproduction-and-records) uses the complete registered genotype bundle and the Atlas family partition. It rebuilds the rare patterns on the original calls, then measures agreement outside each pattern in four people at a time. Its [input ledger](87_mini_y_time_depth/outputs/inputs.tsv) and [reproduction script](87_mini_y_time_depth/reproduce.sh) cover this separate analysis.
+
 ## Inputs and execution
 
 The [original study designs](https://github.com/dgoldman0/adna-cross-site-kinship/tree/ae0a8fbb40ad3d2c03a71b3636007a9c7ff9d032) precede the data checks. Each local design retains the proposed tests and identifies changes made after inspecting coverage. In Study 77 we adopted the favorable power model after counting the available samples and before examining any reserved affinities. Study 78 also identifies a separate diagnostic proposed after inspecting the first simulations. The historical coverage work ran alongside the simulator preparation. No estimates of historical routes entered any model.

@@ -1,0 +1,958 @@
+key	carriers	dated	first_by_midpoint	last_by_midpoint	broad_regions	max_tested_band	max_supported_band
+01_670_692_1	28	28	LJM3 (-2966..-2237, China)	I13872 (1550..1950, Kenya)	CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:9,Europe_and_PonticSteppe:4,Levant_NearEast_Iran:1,North_Africa_Canaries:1,Oceania_Pacific_ISEA:3,South_Asia_Himalayas:3,South_Caucasus:1,SubSaharan_Nubia_Swahili:3	none	none
+01_3278_3352_1	12	12	KH150610 (-3465..-3102, Germany)	MGS255 (550..800, Austria)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:10,South_Asia_Himalayas:1	none	none
+01_5334_5345_1	7	7	XingyiM4 (-1715..-1513, China)	I24257 (1300..1600, Guam_Latte)	East_SE_Asia:2,Oceania_Pacific_ISEA:5	none	none
+01_5874_5903_1	8	8	hoe002 (-5459..-5211, France)	ST0186 (1558..1950, Belgium)	Europe_and_PonticSteppe:8	none	none
+01_6585_6612_1	10	10	CSP048 (-2959..-2504, China)	BOU001 (1712..1950, Fiji)	East_SE_Asia:4,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:3,Siberia_FarEast:1,South_Asia_Himalayas:1	none	none
+01_14216_14237_1	13	13	USR1 (-9800..-9250, USA)	cambridgeshire702 (900..1500, United Kingdom)	Americas:1,CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:7,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+01_14247_14392_1	0	0	.	.	.	none	none
+01_14351_14389_1	18	18	BLG-M13-14 (-6100..-4000, China)	I24339 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:14	none	none
+01_14564_14580_1	12	12	DER002 (-5500..-4900, Germany)	ST1279 (1250..1600, Belgium)	Anatolia_Aegean:1,Europe_and_PonticSteppe:11	none	none
+01_14764_14800_1	6	6	XingyiM17 (-1832..-1541, China)	I24264 (1200..1550, Guam_Latte)	East_SE_Asia:3,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:2	none	none
+01_16255_16327_1	16	16	C4778 (-3500..-1900, China)	I24260 (1200..1650, Guam_Latte)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:5,South_Asia_Himalayas:1	none	none
+01_17995_18039_1	10	10	I0243 (-3420..-2885, Russia)	VEM001 (600..900, Croatia)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:8,South_Caucasus:1	none	none
+01_19342_19539_1	12	12	KUG004 (-3462..-3104, Russia)	cambridgeshire905 (900..1500, United Kingdom)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:11	none	none
+01_19990_20037_1	2	2	LEU012 (-2300..-1950, Germany)	LEO106 (550..800, Austria)	Europe_and_PonticSteppe:2	none	none
+01_20446_20547_1	1	1	CGG_2_107017 (450..800, Norway)	CGG_2_107017 (450..800, Norway)	Europe_and_PonticSteppe:1	none	none
+01_21069_21155_1	36	36	I11557 (-5826..-5631, USA)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	Americas:25,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:5,Siberia_FarEast:2	5000+	none
+01_21499_21505_1	10	10	I23651 (-5550..-5200, Russia)	I24617 (1200..1550, Guam_Latte)	Americas:2,East_SE_Asia:1,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:2,South_Asia_Himalayas:2	none	none
+01_22057_22448_1	16	16	I16011 (-5500..-4900, Slovakia)	I17412 (1400..1700, Kenya)	Anatolia_Aegean:2,Europe_and_PonticSteppe:13,SubSaharan_Nubia_Swahili:1	none	none
+01_24221_24225_1	33	33	DA248 (-5862..-5629, Russia)	BOU010 (1450..1900, Fiji)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:10,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:13,Siberia_FarEast:4,South_Asia_Himalayas:1	2000-4999	none
+01_25464_25475_1	6	6	I14151 (-5000..-4300, Hungary)	LEO083 (550..800, Austria)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:2,South_Caucasus:2,SubSaharan_Nubia_Swahili:1	none	none
+01_25757_25892_1	24	24	I5401 (-7176..-6699, Serbia)	I20329 (1350..1650, Turkey)	Americas:12,Anatolia_Aegean:1,East_SE_Asia:1,Europe_and_PonticSteppe:7,Siberia_FarEast:3	2000-4999	none
+01_27289_27318_1	9	9	I26782 (-2962..-2573, Russia)	I21475 (1354..1623, Kenya)	Europe_and_PonticSteppe:8,SubSaharan_Nubia_Swahili:1	none	none
+01_27395_27428_1	22	22	I2138 (-7135..-6651, Russia)	NBR002 (1300..1550, Papua New Guinea)	CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:10,North_Africa_Canaries:1,Oceania_Pacific_ISEA:1,Siberia_FarEast:7	2000-4999	none
+01_27914_27959_1	38	38	BLSM27S (-3650..-3050, China)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:4,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:29,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	2000-4999	none
+01_32099_32164_1	8	8	I5279 (-3111..-2897, Russia)	ST2000 (900..1300, Belgium)	Europe_and_PonticSteppe:6,Siberia_FarEast:1,South_Caucasus:1	none	none
+01_32743_32769_1	32	32	I11558 (-5824..-5631, USA)	BOU012 (1510..1900, Fiji)	Americas:20,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:3,Siberia_FarEast:2	5000+	none
+01_38398_38573_1	16	16	I4634 (-3412..-2920, Turkmenistan)	NDW028 (900..1200, Germany)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:11,South_Caucasus:1	none	none
+01_38444_38500_1	13	13	I14180 (-5500..-4900, Slovakia)	I20329 (1350..1650, Turkey)	Anatolia_Aegean:2,Europe_and_PonticSteppe:10,Siberia_FarEast:1	none	none
+01_39596_39659_1	5	5	NEO236 (-5930..-5622, Russia)	SIG013 (160..430, Fiji)	East_SE_Asia:1,Oceania_Pacific_ISEA:1,Siberia_FarEast:3	none	none
+01_40415_40420_1	18	18	I8795 (-4400..-4000, Hungary)	I21475 (1354..1623, Kenya)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:13,Oceania_Pacific_ISEA:1,SubSaharan_Nubia_Swahili:2	none	none
+01_40975_41009_1	4	4	I16542 (-5050..-4650, Hungary)	cambridgeshire911 (900..1500, United Kingdom)	Europe_and_PonticSteppe:4	none	none
+01_42838_42853_1	9	9	I6728 (-3176..-2912, Russia)	I14897 (1195..1349, Germany_Medieval_Jewish-highEastEU)	Europe_and_PonticSteppe:7,North_Africa_Canaries:2	none	none
+01_43944_43996_1	10	10	I6904 (-4253..-3962, Russia)	COR001 (785..992, Italy)	Europe_and_PonticSteppe:9,South_Caucasus:1	none	none
+01_44766_44809_1	11	11	I4595 (-5829..-5638, Latvia)	cambridgeshire911 (900..1500, United Kingdom)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:9	none	none
+01_45368_45455_1	4	4	DA334 (-2384..-2055, Russia)	SB604 (1050..1250, United Kingdom)	Europe_and_PonticSteppe:2,Siberia_FarEast:2	none	none
+01_46797_46809_1	7	7	NEO235 (-5902..-5628, Russia)	JinlianshanM29_4_2 (-150..550, China)	East_SE_Asia:5,Europe_and_PonticSteppe:1,Siberia_FarEast:1	none	none
+01_50364_50374_1	11	11	I5236 (-8391..-7826, Serbia)	wes056 (916..1155, Sweden)	Europe_and_PonticSteppe:6,Siberia_FarEast:3,SubSaharan_Nubia_Swahili:2	none	none
+01_50890_50980_1	10	10	I19329 (-1485..-1131, Armenia)	I17412 (1400..1700, Kenya)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:1,South_Caucasus:2,SubSaharan_Nubia_Swahili:3	none	none
+01_50890_50980_2	8	8	I20314 (-4542..-4266, Russia)	A1811 (600..800, Hungary)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:4,Siberia_FarEast:1,South_Caucasus:1	none	none
+01_53812_54289_1	4	4	I6550 (-142..108, Pakistan)	SB676 (1050..1250, United Kingdom)	Europe_and_PonticSteppe:3,South_Asia_Himalayas:1	none	none
+01_53812_54289_2	6	6	I5099 (-4345..-4050, Hungary)	I13835 (1544..1797, Albania)	Europe_and_PonticSteppe:5,SubSaharan_Nubia_Swahili:1	none	none
+01_53831_53859_1	19	19	I0449 (-5100..-4500, Hungary)	I14736 (1150..1349, Germany_Medieval_Jewish-lowEastEU)	Anatolia_Aegean:1,Europe_and_PonticSteppe:18	none	none
+01_55696_55797_1	23	23	I0012 (-5815..-5569, Sweden)	ST0027 (891..1121, Belgium)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:15,Siberia_FarEast:3,South_Asia_Himalayas:1,South_Caucasus:1	2000-4999	none
+01_56452_56590_1	10	10	I6107 (-5035..-4786, Russia)	VK245 (1400..1700, Faroe Islands)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:7,South_Asia_Himalayas:1,South_Caucasus:1	none	none
+01_57009_57040_1	21	21	I17940 (-5450..-5000, Hungary)	SB605 (1050..1250, United Kingdom)	Anatolia_Aegean:1,Europe_and_PonticSteppe:17,South_Caucasus:3	2000-4999	none
+01_58890_59083_1	36	36	C4778 (-3500..-1900, China)	I24610 (1401..1641, Guam_Latte)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:5,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:28	2000-4999	none
+01_60538_60645_1	15	15	NEO302 (-5580..-5365, Ukraine)	VK539 (800..1200, Ukraine)	Anatolia_Aegean:2,East_SE_Asia:1,Europe_and_PonticSteppe:11,South_Caucasus:1	none	none
+01_60830_60992_1	10	10	I24280 (-5400..-5000, Austria)	MGS320 (550..800, Austria)	Anatolia_Aegean:2,Europe_and_PonticSteppe:8	none	none
+01_61067_61311_1	3	3	WBK15 (-145..120, United Kingdom)	I17412 (1400..1700, Kenya)	Europe_and_PonticSteppe:2,SubSaharan_Nubia_Swahili:1	none	none
+01_66749_66924_1	7	7	I11698 (-5730..-5483, Mongolia)	I12724 (1226..1461, Argentina)	Americas:4,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1	none	none
+01_67691_67723_1	5	5	I23654 (-3011..-2881, Russia)	RKF063 (550..900, Hungary)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:4	none	none
+01_68134_68170_1	8	8	GFW002.003 (-6122..-5832, Germany)	VK512 (600..800, Estonia)	Europe_and_PonticSteppe:7,Siberia_FarEast:1	none	none
+01_69175_69202_1	16	16	I10873 (-1317..-1055, Cameroon)	BOU014 (1539..1950, Fiji)	Americas:2,East_SE_Asia:1,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:8,SubSaharan_Nubia_Swahili:2	none	none
+01_69695_69713_1	11	11	I2074 (-5710..-5376, Russia)	I13872 (1550..1950, Kenya)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:3,Europe_and_PonticSteppe:1,Siberia_FarEast:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:3	none	none
+01_72335_72381_1	5	5	RISE1159 (-2984..-2671, Poland)	I17412 (1400..1700, Kenya)	Europe_and_PonticSteppe:3,Levant_NearEast_Iran:1,SubSaharan_Nubia_Swahili:1	none	none
+01_72394_72409_1	11	11	GFW002.003 (-6122..-5832, Germany)	WBK20 (-74..207, United Kingdom)	Europe_and_PonticSteppe:8,Siberia_FarEast:2,SubSaharan_Nubia_Swahili:1	none	none
+01_73097_73110_1	13	13	LJM3 (-2966..-2237, China)	BOU003 (1600..1950, Fiji)	East_SE_Asia:1,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:10	none	none
+01_73752_73799_1	14	14	I2138 (-7135..-6651, Russia)	RKF104 (550..900, Hungary)	Anatolia_Aegean:1,Europe_and_PonticSteppe:10,Siberia_FarEast:2,South_Asia_Himalayas:1	none	none
+01_83075_83100_1	8	8	ATK003 (-2100..-1700, Georgia)	I14741 (1185..1349, Germany_Medieval_Jewish-lowEastEU)	Europe_and_PonticSteppe:7,South_Caucasus:1	none	none
+01_83712_83761_1	15	15	RNI080 (-47700..-40250, Germany)	ST0027 (891..1121, Belgium)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:3,Europe_and_PonticSteppe:8,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+01_84761_84828_1	14	14	I24280 (-5400..-5000, Austria)	SB676 (1050..1250, United Kingdom)	Anatolia_Aegean:1,Europe_and_PonticSteppe:10,Levant_NearEast_Iran:1,Siberia_FarEast:1,South_Caucasus:1	none	none
+01_84899_84947_1	11	11	I11698 (-5730..-5483, Mongolia)	I24243 (1300..1600, Guam_Latte)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:8,Oceania_Pacific_ISEA:1	none	none
+01_85219_85330_1	8	8	RISE674 (-2384..-1972, Russia)	ST0348 (1500..1800, Belgium)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:5,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+01_85294_85367_1	13	13	I29883 (-5309..-5005, Hungary)	I24348 (1250..1550, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:6,Oceania_Pacific_ISEA:2,SubSaharan_Nubia_Swahili:1	none	none
+01_85911_85931_1	12	12	BLG-M13-6 (-6100..-4000, China)	I24257 (1300..1600, Guam_Latte)	East_SE_Asia:5,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:2,Siberia_FarEast:2	none	none
+01_86089_86272_1	7	7	I21910 (-4400..-4000, Hungary)	VK102 (800..1300, Iceland)	Anatolia_Aegean:1,Europe_and_PonticSteppe:4,North_Africa_Canaries:1,Siberia_FarEast:1	none	none
+01_86325_86898_1	18	18	I14600 (-5500..-4900, Slovakia)	I21475 (1354..1623, Kenya)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:12,Levant_NearEast_Iran:1,SubSaharan_Nubia_Swahili:3	2000-4999	none
+01_88178_88203_1	12	12	I10874 (-1377..-1059, Cameroon)	I17412 (1400..1700, Kenya)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:7,SubSaharan_Nubia_Swahili:3	none	none
+01_88592_88692_1	10	10	I10874 (-1377..-1059, Cameroon)	I21475 (1354..1623, Kenya)	Europe_and_PonticSteppe:7,SubSaharan_Nubia_Swahili:3	none	none
+01_88725_88772_1	8	8	C050 (-3001..-2700, China)	I14567 (1357..1626, Argentina)	Americas:5,East_SE_Asia:2,SubSaharan_Nubia_Swahili:1	none	none
+01_89521_89751_1	6	6	I1636 (-172..60, Armenia)	I20142 (1100..1400, Turkey)	Anatolia_Aegean:1,Europe_and_PonticSteppe:4,South_Caucasus:1	none	none
+01_90612_90669_1	2	2	KH150630 (-3587..-3106, Germany)	RKF063 (550..900, Hungary)	Europe_and_PonticSteppe:2	none	none
+01_90612_90669_2	5	5	I0736 (-6600..-6200, Turkey)	VK44 (1400..1700, Faroe Islands)	Anatolia_Aegean:1,Europe_and_PonticSteppe:4	none	none
+01_93363_93543_1	20	20	I4634 (-3412..-2920, Turkmenistan)	VK234 (1400..1700, Faroe Islands)	Americas:4,Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:4,Europe_and_PonticSteppe:10	2000-4999	none
+01_93363_93543_2	29	29	DA248 (-5862..-5629, Russia)	I21475 (1354..1623, Kenya)	CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:5,Europe_and_PonticSteppe:13,Siberia_FarEast:2,South_Asia_Himalayas:3,SubSaharan_Nubia_Swahili:2	2000-4999	none
+01_93822_93882_1	12	12	RISE1162 (-3012..-2676, Poland)	DAV-A8 (800..1000, Iceland)	East_SE_Asia:1,Europe_and_PonticSteppe:11	none	none
+01_97044_97080_1	36	36	I14000 (-5722..-5418, Mongolia)	BOU002 (1450..1900, Fiji)	CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:11,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:13,Siberia_FarEast:3,South_Asia_Himalayas:1	2000-4999	none
+02_99551_99579_1	30	30	I13698 (-5721..-5482, Mongolia)	BOU010 (1450..1900, Fiji)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:7,East_SE_Asia:3,Europe_and_PonticSteppe:9,Oceania_Pacific_ISEA:3,Siberia_FarEast:7	5000+	none
+02_105421_105426_1	6	6	DER003 (-5500..-4900, Germany)	ROQ4 (1248..1348, Spain)	Europe_and_PonticSteppe:6	none	none
+02_105683_105810_1	15	15	I11697 (-5720..-5481, Mongolia)	I22821 (900..1600, Colombia)	Americas:1,Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:9,North_Africa_Canaries:1	none	none
+02_108307_108359_1	15	15	USR1 (-9800..-9250, USA)	I10930 (1150..1650, Colombia)	Americas:11,Europe_and_PonticSteppe:4	none	none
+02_110234_110243_1	21	21	I18641 (-5350..-4950, Hungary)	ST0287 (1500..1800, Belgium)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:19	2000-4999	none
+02_110582_110612_1	19	19	BLG-M13-6 (-6100..-4000, China)	ST0027 (891..1121, Belgium)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:7,Europe_and_PonticSteppe:10,Siberia_FarEast:1	none	none
+02_110803_110811_1	21	21	I2139 (-7135..-6651, Russia)	KFJ047 (600..850, Hungary)	Americas:1,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:8,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:1,Siberia_FarEast:3,South_Asia_Himalayas:1	2000-4999	none
+02_110857_110884_1	6	6	RISE662 (-2391..-1946, Russia)	BOU003 (1600..1950, Fiji)	Americas:1,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:2,Siberia_FarEast:1	none	none
+02_110865_110943_1	24	24	USR1 (-9800..-9250, USA)	I17412 (1400..1700, Kenya)	Americas:13,East_SE_Asia:5,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:1,Siberia_FarEast:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	5000+	none
+02_110865_110943_2	1	1	I1636 (-172..60, Armenia)	I1636 (-172..60, Armenia)	South_Caucasus:1	none	none
+02_111457_111481_1	1	1	RKC046 (550..900, Hungary)	RKC046 (550..900, Hungary)	Europe_and_PonticSteppe:1	none	none
+02_114443_114554_1	7	7	NEO555 (-6740..-6461, Russia)	AHPS207W (600..900, Hungary)	Europe_and_PonticSteppe:6,North_Africa_Canaries:1	none	none
+02_115094_115151_1	38	38	GFW001 (-6068..-5732, Germany)	NBR009 (1350..1630, Papua New Guinea)	Americas:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:6,Europe_and_PonticSteppe:12,Levant_NearEast_Iran:2,Oceania_Pacific_ISEA:8,Siberia_FarEast:8	5000+	none
+02_116207_116299_1	19	19	I32851 (-3200..-2800, Russia)	win001 (1505..1679, Sweden)	Europe_and_PonticSteppe:17,South_Caucasus:2	2000-4999	none
+02_117368_117426_1	30	30	I23651 (-5550..-5200, Russia)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	Americas:2,East_SE_Asia:2,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:23	5000+	none
+02_118066_118203_1	6	6	KH150204_KH150634 (-3452..-3099, Germany)	ldo060 (400..1000, Spain)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:4,South_Asia_Himalayas:1	none	none
+02_118430_118440_1	20	20	NEO560 (-6451..-6072, Russia)	SED018 (300..1100, United Kingdom)	Europe_and_PonticSteppe:20	none	none
+02_119463_119470_1	4	4	I5402 (-6461..-6050, Serbia)	RKF098 (550..900, Hungary)	Europe_and_PonticSteppe:4	none	none
+02_119929_120017_1	21	21	I32868 (-3200..-2800, Russia)	I21475 (1354..1623, Kenya)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:15,South_Asia_Himalayas:1,South_Caucasus:1,SubSaharan_Nubia_Swahili:2	2000-4999	none
+02_119929_120017_2	39	39	RNI080 (-47700..-40250, Germany)	BOU001 (1712..1950, Fiji)	Americas:5,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:4,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:16,Siberia_FarEast:5,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	5000+	none
+02_120031_120283_1	1	1	I19326 (-1350..-1150, Armenia)	I19326 (-1350..-1150, Armenia)	South_Caucasus:1	none	none
+02_120078_120112_1	15	15	I14782 (-1950..-1600, Turkey)	I21475 (1354..1623, Kenya)	Anatolia_Aegean:1,Europe_and_PonticSteppe:11,SubSaharan_Nubia_Swahili:3	none	none
+02_124355_124737_1	9	9	I4914 (-6460..-5986, Serbia)	RKC046 (550..900, Hungary)	East_SE_Asia:1,Europe_and_PonticSteppe:8	none	none
+02_124355_124737_2	21	21	C4783_C202 (-3411..-2914, China)	I20329 (1350..1650, Turkey)	Anatolia_Aegean:1,East_SE_Asia:18,South_Asia_Himalayas:2	2000-4999	none
+02_126791_126801_1	8	8	yak022 (-2045..-1751, Russia)	BOU003 (1600..1950, Fiji)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:4,Siberia_FarEast:1	none	none
+02_127798_127876_1	20	20	I0736 (-6600..-6200, Turkey)	SB676 (1050..1250, United Kingdom)	Anatolia_Aegean:1,Europe_and_PonticSteppe:17,South_Caucasus:2	2000-4999	none
+02_129492_129568_1	13	13	CGG_2_022461 (-580..-400, France)	TK4-5 (1200..1406, Mongolia)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:10,South_Caucasus:1	none	none
+02_129845_130072_1	24	24	I14183 (-5500..-4900, Slovakia)	I20570 (1365..1633, Turkey)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:19,South_Asia_Himalayas:1	2000-4999	none
+02_129845_130072_2	5	5	KNK005 (-2983..-2636, Russia)	I14738 (1150..1349, Germany_Medieval_Jewish-highEastEU)	Europe_and_PonticSteppe:5	none	none
+02_133865_133942_1	5	5	I5236 (-8391..-7826, Serbia)	CGG_2_023682 (-862..-547, France)	Europe_and_PonticSteppe:5	none	none
+02_134490_134542_1	7	7	I0736 (-6600..-6200, Turkey)	AHPS154 (800..1000, Hungary)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:3,Siberia_FarEast:1,South_Caucasus:1	none	none
+02_136089_136271_1	33	33	USR1 (-9800..-9250, USA)	I10928 (1407..1642, Colombia)	Americas:8,Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:7,Europe_and_PonticSteppe:12,Siberia_FarEast:3,SubSaharan_Nubia_Swahili:1	5000+	none
+02_136092_136103_1	1	1	I19401 (1335..1479, Kenya)	I19401 (1335..1479, Kenya)	SubSaharan_Nubia_Swahili:1	none	none
+02_137213_137233_1	6	6	NEO300 (-5562..-5216, Ukraine)	C833 (-442..-54, China)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:3,Siberia_FarEast:1	none	none
+02_138396_138592_1	7	7	I24280 (-5400..-5000, Austria)	RKC016 (550..800, Hungary)	Anatolia_Aegean:2,Europe_and_PonticSteppe:5	none	none
+02_139094_139125_1	11	11	I23651 (-5550..-5200, Russia)	I25542 (1180..1395, Russia)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:9	none	none
+02_139373_139423_1	16	16	I0843 (-6115..-5789, Spain)	MGS070 (550..800, Austria)	Europe_and_PonticSteppe:15,South_Asia_Himalayas:1	none	none
+02_140805_140871_1	21	21	BLG-M13-69 (-6100..-4000, China)	I24532 (1300..1600, Guam_Latte)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:5,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:10,Siberia_FarEast:2	2000-4999	none
+02_141547_141562_1	7	7	I10565 (-2989..-2668, Russia)	I22632 (900..1600, Colombia)	Americas:2,Europe_and_PonticSteppe:3,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+02_141654_141724_1	24	24	USR1 (-9800..-9250, USA)	I10928 (1407..1642, Colombia)	Americas:7,CentralAsia_Steppe_Xinjiang:7,East_SE_Asia:3,Europe_and_PonticSteppe:4,Siberia_FarEast:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	500-1999	none
+02_142415_142564_1	19	19	I11698 (-5730..-5483, Mongolia)	VK110 (800..1300, Iceland)	CentralAsia_Steppe_Xinjiang:8,East_SE_Asia:2,Europe_and_PonticSteppe:7,South_Caucasus:2	2000-4999	none
+02_142415_142564_2	10	10	XingyiM13 (-2994..-2701, China)	NBR010 (1410..1800, Papua New Guinea)	East_SE_Asia:3,Oceania_Pacific_ISEA:6,SubSaharan_Nubia_Swahili:1	none	none
+02_145441_145616_1	46	46	I4351 (-6165..-5889, Iran)	BOU008 (1450..1900, Fiji)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Europe_and_PonticSteppe:5,Levant_NearEast_Iran:1,Oceania_Pacific_ISEA:36	5000+	none
+02_145489_145608_1	11	11	RISE1163 (-2991..-2674, Poland)	I20705 (800..1150, Yemen)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:7,Levant_NearEast_Iran:1	none	none
+02_149194_149315_1	45	45	XingyiM12 (-2762..-2468, China)	BOU003 (1600..1950, Fiji)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:6,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:32,Siberia_FarEast:1,South_Asia_Himalayas:1	2000-4999	none
+02_149421_149526_1	14	14	I10963 (-5850..-5500, Russia)	I24607 (1200..1650, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:5,Siberia_FarEast:1,South_Caucasus:1	none	none
+02_153755_153779_1	9	9	hoe002 (-5459..-5211, France)	NBR010 (1410..1800, Papua New Guinea)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:2	none	none
+02_154072_154221_1	8	8	I10001 (-1100..-800, Pakistan)	I13872 (1550..1950, Kenya)	Europe_and_PonticSteppe:4,South_Asia_Himalayas:1,South_Caucasus:1,SubSaharan_Nubia_Swahili:2	none	none
+02_154072_154221_2	8	8	I0073 (-2500..-1700, Greece)	I25542 (1180..1395, Russia)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:4,SubSaharan_Nubia_Swahili:2	none	none
+02_155403_155760_1	6	6	NEO302 (-5580..-5365, Ukraine)	ST0027 (891..1121, Belgium)	Europe_and_PonticSteppe:6	none	none
+02_156544_156614_1	7	7	NEO212 (-5819..-5565, Russia)	I13872 (1550..1950, Kenya)	East_SE_Asia:1,Europe_and_PonticSteppe:2,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:3	none	none
+02_158102_158117_1	5	5	BUR003 (-200..150, Mongolia)	I25545 (1050..1450, Russia)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:4	none	none
+02_159562_159627_1	24	24	I17940 (-5450..-5000, Hungary)	I19401 (1335..1479, Kenya)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Europe_and_PonticSteppe:16,South_Caucasus:1,SubSaharan_Nubia_Swahili:2	2000-4999	none
+02_160381_160495_1	27	27	I1946 (-8300..-7850, Iran)	NBR003 (1350..1640, Papua New Guinea)	Anatolia_Aegean:2,East_SE_Asia:2,Europe_and_PonticSteppe:18,Levant_NearEast_Iran:1,North_Africa_Canaries:1,Oceania_Pacific_ISEA:1,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	2000-4999	none
+02_160388_160490_1	20	20	GFW001 (-6068..-5732, Germany)	BOU015 (1515..1950, Fiji)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:3,Europe_and_PonticSteppe:8,Oceania_Pacific_ISEA:4,South_Caucasus:1,SubSaharan_Nubia_Swahili:1	2000-4999	none
+02_161643_161651_1	7	7	NEO160 (-4078..-3795, Russia)	I14738 (1150..1349, Germany_Medieval_Jewish-highEastEU)	Europe_and_PonticSteppe:6,Siberia_FarEast:1	none	none
+02_162237_162279_1	5	5	I11697 (-5720..-5481, Mongolia)	QLSZ1 (150..450, China)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:3	none	none
+02_164144_164151_1	25	25	I2138 (-7135..-6651, Russia)	VK244 (1400..1700, Faroe Islands)	Americas:4,CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:2,Europe_and_PonticSteppe:12,Siberia_FarEast:2,South_Asia_Himalayas:1,South_Caucasus:1	5000+	none
+02_169313_169611_1	15	15	KNK005 (-2983..-2636, Russia)	I20329 (1350..1650, Turkey)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:10,Siberia_FarEast:1,South_Asia_Himalayas:1	none	none
+02_169313_169611_2	24	24	NEO235 (-5902..-5628, Russia)	I30482 (1300..1500, Federated States of Micronesia)	CentralAsia_Steppe_Xinjiang:8,East_SE_Asia:7,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:2,Siberia_FarEast:2	5000+	none
+02_170210_170266_1	23	23	USR1 (-9800..-9250, USA)	BOU008 (1450..1900, Fiji)	Americas:2,Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:2,Europe_and_PonticSteppe:7,Oceania_Pacific_ISEA:2,Siberia_FarEast:5	5000+	none
+02_173282_173318_1	8	8	NEO733 (-5399..-5063, Denmark)	VK237 (1400..1700, Faroe Islands)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Europe_and_PonticSteppe:5	none	none
+02_175212_175265_1	25	25	USR1 (-9800..-9250, USA)	I24511 (1200..1800, USA_NorthernMariana_Latte_Chamoru)	Americas:7,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:6,Siberia_FarEast:4	5000+	none
+02_176900_177071_1	27	27	I0014 (-5985..-5624, Sweden)	BOU001 (1712..1950, Fiji)	Anatolia_Aegean:1,Europe_and_PonticSteppe:19,Levant_NearEast_Iran:1,Oceania_Pacific_ISEA:3,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:2	5000+	none
+02_181762_181784_1	17	17	I1965 (-4137..-3797, Russia)	I24508 (1353..1625, USA_NorthernMariana_Latte_Chamoru)	Americas:5,East_SE_Asia:3,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:4,Siberia_FarEast:2,South_Asia_Himalayas:1	none	none
+02_182765_182786_1	14	14	I2138 (-7135..-6651, Russia)	I24587 (1200..1650, Guam_Latte)	CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:6,Oceania_Pacific_ISEA:2,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:2	none	none
+02_186374_186488_1	26	26	I14000 (-5722..-5418, Mongolia)	I21475 (1354..1623, Kenya)	Americas:2,CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:3,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:7,Siberia_FarEast:2,South_Asia_Himalayas:3,SubSaharan_Nubia_Swahili:1	5000+	none
+02_192385_192414_1	17	17	I4551 (-5888..-5663, Latvia)	I21475 (1354..1623, Kenya)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:5,Europe_and_PonticSteppe:4,Siberia_FarEast:1,South_Caucasus:1,SubSaharan_Nubia_Swahili:4	none	none
+02_195453_195475_1	8	8	I5107 (-4341..-4050, Hungary)	VEM064 (550..900, Croatia)	East_SE_Asia:2,Europe_and_PonticSteppe:5,Siberia_FarEast:1	none	none
+02_197324_197340_1	5	5	RISE1165 (-3006..-2675, Poland)	ROQ4 (1248..1348, Spain)	Europe_and_PonticSteppe:4,SubSaharan_Nubia_Swahili:1	none	none
+02_197571_197586_1	7	7	I4439 (-5869..-5628, Latvia)	I21475 (1354..1623, Kenya)	Europe_and_PonticSteppe:5,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	none	none
+02_199253_199442_1	23	23	I2138 (-7135..-6651, Russia)	VK245 (1400..1700, Faroe Islands)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Europe_and_PonticSteppe:17,Siberia_FarEast:3	5000+	none
+02_200270_200276_1	13	13	XingyiM13 (-2994..-2701, China)	I24339 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:4,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:7	none	none
+02_200939_200941_1	19	19	I4351 (-6165..-5889, Iran)	I24339 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	Americas:3,CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:2,Europe_and_PonticSteppe:4,Levant_NearEast_Iran:1,Oceania_Pacific_ISEA:2,Siberia_FarEast:2,South_Asia_Himalayas:1	none	none
+02_200947_200961_1	4	4	GaozhaiM4_14 (-700..-100, China)	RKF183 (450..700, Hungary)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:2	none	none
+02_200947_200961_2	5	5	I16015 (-5500..-4900, Slovakia)	VK154 (800..1100, Poland)	Europe_and_PonticSteppe:5	none	none
+02_201986_201996_1	23	23	STMM01 (-5850..-5450, China)	I13872 (1550..1950, Kenya)	CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:6,Europe_and_PonticSteppe:7,Siberia_FarEast:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:4	none	none
+03_205633_205702_1	2	2	I10874 (-1377..-1059, Cameroon)	I33886 (200..500, Croatia)	Europe_and_PonticSteppe:1,SubSaharan_Nubia_Swahili:1	none	none
+03_206338_206356_1	6	6	M10 (-2750..-2050, China)	I24583 (1200..1650, Guam_Latte)	East_SE_Asia:2,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:2	none	none
+03_206516_206677_1	11	11	I8290 (-5416..-5134, Russia)	KFJ047 (600..850, Hungary)	Europe_and_PonticSteppe:11	none	none
+03_207677_207713_1	12	12	I23648 (-5650..-5250, Russia)	SB604 (1050..1250, United Kingdom)	Europe_and_PonticSteppe:12	none	none
+03_208454_208458_1	8	8	GFW002.003 (-6122..-5832, Germany)	ERI006 (1380..1640, Papua New Guinea)	Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:2,SubSaharan_Nubia_Swahili:2	none	none
+03_208486_208586_1	3	3	BNL005 (-2371..-2037, Czechia)	MGS301 (550..800, Austria)	Europe_and_PonticSteppe:3	none	none
+03_209833_209870_1	13	13	I6408 (-5309..-5006, Russia)	I14850 (1197..1349, Germany_Medieval_Jewish-highEastEU)	Anatolia_Aegean:1,East_SE_Asia:1,Europe_and_PonticSteppe:10,Oceania_Pacific_ISEA:1	none	none
+03_211256_211306_1	8	8	tev003_France (-5712..-5329, France)	VK489 (600..800, Estonia)	Europe_and_PonticSteppe:8	none	none
+03_213878_214032_1	51	51	NEO236 (-5930..-5622, Russia)	BOU002 (1450..1900, Fiji)	Americas:16,Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:1,Europe_and_PonticSteppe:16,Oceania_Pacific_ISEA:9,Siberia_FarEast:4	5000+	none
+03_216370_216403_1	20	20	I18693 (-5000..-4400, Hungary)	I20570 (1365..1633, Turkey)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:11,Siberia_FarEast:2,South_Asia_Himalayas:1,South_Caucasus:3	2000-4999	none
+03_218626_218673_1	20	20	USR2 (-9800..-9250, USA)	I21475 (1354..1623, Kenya)	Americas:1,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:13,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	500-1999	none
+03_220114_220179_1	18	18	BLG-M13-4 (-6100..-4000, China)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:6,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:8,South_Asia_Himalayas:2	500-1999	none
+03_220843_220929_1	10	10	NEO733 (-5399..-5063, Denmark)	GRO015 (900..1050, Netherlands)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:9	none	none
+03_222634_222638_1	19	19	I20314 (-4542..-4266, Russia)	ROQ2 (1248..1348, Spain)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:12,Siberia_FarEast:1,South_Caucasus:2,SubSaharan_Nubia_Swahili:1	2000-4999	none
+03_223222_223250_1	17	17	JBT021 (-500..-202, Brazil)	I13872 (1550..1950, Kenya)	Americas:10,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:4,SubSaharan_Nubia_Swahili:2	none	none
+03_225155_225274_1	20	20	I2075 (-5651..-5369, Russia)	CHV001 (1600..1900, Russia)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:4,Europe_and_PonticSteppe:7,Oceania_Pacific_ISEA:5,Siberia_FarEast:2,South_Asia_Himalayas:1	2000-4999	none
+03_225420_225457_1	28	28	I10965 (-4137..-3807, Russia)	I21475 (1354..1623, Kenya)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:14,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:5,Siberia_FarEast:2,South_Asia_Himalayas:2,SubSaharan_Nubia_Swahili:1	2000-4999	none
+03_225528_225580_1	26	26	I2075 (-5651..-5369, Russia)	ldo254 (400..1000, Spain)	CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:18,Oceania_Pacific_ISEA:1,Siberia_FarEast:2,South_Caucasus:2	2000-4999	none
+03_225765_225866_1	14	14	BLG-M13-69 (-6100..-4000, China)	ST0186 (1558..1950, Belgium)	East_SE_Asia:1,Europe_and_PonticSteppe:13	none	none
+03_226437_226590_1	33	33	USR1 (-9800..-9250, USA)	I22816 (1361..1630, Colombia)	Americas:12,CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:10,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:2,Siberia_FarEast:2	5000+	none
+03_227000_227074_1	23	23	NEO560 (-6451..-6072, Russia)	I24605 (1300..1500, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:9,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:4,Siberia_FarEast:2,SubSaharan_Nubia_Swahili:1	5000+	none
+03_227124_227143_1	14	14	I6918 (-2947..-2492, Russia)	I24243 (1300..1600, Guam_Latte)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:4,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+03_227406_227413_1	8	8	PLTM311 (-2301..-1984, China)	VEM058 (605..879, Croatia)	East_SE_Asia:2,Europe_and_PonticSteppe:4,SubSaharan_Nubia_Swahili:2	none	none
+03_227712_227725_1	43	43	I1946 (-8300..-7850, Iran)	BOU003 (1600..1950, Fiji)	CentralAsia_Steppe_Xinjiang:10,East_SE_Asia:4,Europe_and_PonticSteppe:2,Levant_NearEast_Iran:1,Oceania_Pacific_ISEA:21,Siberia_FarEast:4,South_Asia_Himalayas:1	5000+	none
+03_227735_227743_1	13	13	I4916 (-7135..-6590, Serbia)	VK110 (800..1300, Iceland)	East_SE_Asia:1,Europe_and_PonticSteppe:12	none	none
+03_229753_229791_1	23	23	I4916 (-7135..-6590, Serbia)	ST0008 (925..1158, Belgium)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:20,Siberia_FarEast:1	2000-4999	none
+03_233288_233304_1	10	10	USR1 (-9800..-9250, USA)	I13189 (1060..1257, Dominican Republic)	Americas:3,Europe_and_PonticSteppe:6,SubSaharan_Nubia_Swahili:1	none	none
+03_233645_233923_1	30	30	I6069 (-5567..-5223, Russia)	BOU004 (1520..1900, Fiji)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Europe_and_PonticSteppe:19,Levant_NearEast_Iran:2,Oceania_Pacific_ISEA:3,Siberia_FarEast:1,South_Asia_Himalayas:1	5000+	none
+03_233645_233923_2	18	18	NEO560 (-6451..-6072, Russia)	VK237 (1400..1700, Faroe Islands)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:15,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	2000-4999	none
+03_233707_233837_1	4	4	I10597 (-3400..-2500, Russia)	cambridgeshire905 (900..1500, United Kingdom)	Europe_and_PonticSteppe:3,Siberia_FarEast:1	none	none
+03_233962_233975_1	10	10	KH150204_KH150634 (-3452..-3099, Germany)	BOU004 (1520..1900, Fiji)	East_SE_Asia:1,Europe_and_PonticSteppe:7,Oceania_Pacific_ISEA:2	none	none
+03_234334_234439_1	8	8	WBK42 (-300..50, United Kingdom)	VK46 (1400..1700, Faroe Islands)	Europe_and_PonticSteppe:8	none	none
+03_235546_235590_1	3	3	I12412 (-487..-205, United Kingdom)	CSK035 (500..800, Austria)	Europe_and_PonticSteppe:3	none	none
+03_237445_237450_1	4	4	I10874 (-1377..-1059, Cameroon)	SDN016 (800..1200, Germany)	Europe_and_PonticSteppe:3,SubSaharan_Nubia_Swahili:1	none	none
+03_237891_237999_1	26	26	I6062 (-5424..-5214, Russia)	ROQ4 (1248..1348, Spain)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:18,Siberia_FarEast:1,South_Asia_Himalayas:1,South_Caucasus:3	2000-4999	none
+03_239371_239607_1	31	31	NEO560 (-6451..-6072, Russia)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	Americas:2,CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:2,Europe_and_PonticSteppe:12,Oceania_Pacific_ISEA:10,Siberia_FarEast:1,South_Caucasus:1	5000+	none
+03_240680_240737_1	19	19	USR1 (-9800..-9250, USA)	I22802 (1050..1400, Colombia)	Americas:5,Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Europe_and_PonticSteppe:9,Siberia_FarEast:1	5000+	none
+03_241331_241401_1	7	7	NEO300 (-5562..-5216, Ukraine)	A1810 (600..800, Hungary)	East_SE_Asia:4,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:1	none	none
+03_244191_244264_1	23	23	NEO235 (-5902..-5628, Russia)	NBR010 (1410..1800, Papua New Guinea)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:6,Oceania_Pacific_ISEA:10,Siberia_FarEast:3,SubSaharan_Nubia_Swahili:1	2000-4999	none
+03_244191_244264_2	12	12	C050 (-3001..-2700, China)	I21475 (1354..1623, Kenya)	Americas:2,Anatolia_Aegean:1,East_SE_Asia:4,Europe_and_PonticSteppe:4,SubSaharan_Nubia_Swahili:1	none	none
+03_244331_244388_1	9	9	tev003_France (-5712..-5329, France)	I14567 (1357..1626, Argentina)	Americas:4,East_SE_Asia:3,Europe_and_PonticSteppe:1,South_Asia_Himalayas:1	none	none
+03_252217_252223_1	25	25	MNN006 (-8881..-8630, Russia)	C5171 (1078..1276, China)	CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:6,Europe_and_PonticSteppe:13,Siberia_FarEast:1,South_Asia_Himalayas:2	5000+	none
+03_253263_253293_1	16	16	I11557 (-5826..-5631, USA)	ST0186 (1558..1950, Belgium)	Americas:5,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:6,Levant_NearEast_Iran:1,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+03_254008_254045_1	3	3	pcw040 (-2671..-2305, Poland)	CGG_2_023659 (-710..-450, France)	Europe_and_PonticSteppe:3	none	none
+03_255319_255365_1	20	20	I5241 (-9402..-9165, Serbia)	SB605 (1050..1250, United Kingdom)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:16,Levant_NearEast_Iran:1,Siberia_FarEast:1	5000+	none
+03_255728_255807_1	25	25	C4780 (-3500..-1900, China)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	Americas:1,East_SE_Asia:2,Oceania_Pacific_ISEA:22	2000-4999	none
+03_258624_258700_1	12	12	I0736 (-6600..-6200, Turkey)	ST1319 (1205..1410, Belgium)	Anatolia_Aegean:2,Europe_and_PonticSteppe:10	none	none
+03_259506_259568_1	9	9	I4551 (-5888..-5663, Latvia)	MGS473 (550..800, Austria)	Europe_and_PonticSteppe:8,Levant_NearEast_Iran:1	none	none
+03_260397_260413_1	15	15	RNI080 (-47700..-40250, Germany)	I13872 (1550..1950, Kenya)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:3,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:1,Siberia_FarEast:2,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:2	none	none
+03_260838_260871_1	5	5	I10873 (-1317..-1055, Cameroon)	BOU001 (1712..1950, Fiji)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:1,SubSaharan_Nubia_Swahili:1	none	none
+03_261248_261451_1	9	9	I10565 (-2989..-2668, Russia)	I22802 (1050..1400, Colombia)	Americas:4,East_SE_Asia:1,Europe_and_PonticSteppe:2,Siberia_FarEast:2	none	none
+03_263475_263554_1	6	6	I10965 (-4137..-3807, Russia)	TK5-2 (1230..1442, Mongolia)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Oceania_Pacific_ISEA:1,Siberia_FarEast:2	none	none
+03_264148_264162_1	6	6	NEO235 (-5902..-5628, Russia)	BOU014 (1539..1950, Fiji)	Americas:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:1,Siberia_FarEast:1	none	none
+03_266265_266319_1	9	9	I10597 (-3400..-2500, Russia)	VK240 (1400..1700, Faroe Islands)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:5,Siberia_FarEast:1,South_Asia_Himalayas:1	none	none
+03_266275_266302_1	18	18	RISE680 (-3000..-1800, Russia)	I13872 (1550..1950, Kenya)	Americas:5,CentralAsia_Steppe_Xinjiang:4,Oceania_Pacific_ISEA:2,Siberia_FarEast:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:5	500-1999	none
+03_268401_268424_1	4	4	I4916 (-7135..-6590, Serbia)	I13611 (1250..1550, Kenya)	Europe_and_PonticSteppe:3,SubSaharan_Nubia_Swahili:1	none	none
+03_268401_268424_2	2	2	KH150622 (-3364..-2926, Germany)	I4887 (-2301..-2037, Czechia)	Europe_and_PonticSteppe:2	none	none
+03_268410_268464_1	11	11	I4595 (-5829..-5638, Latvia)	I30482 (1300..1500, Federated States of Micronesia)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:6,Oceania_Pacific_ISEA:1,Siberia_FarEast:1,South_Asia_Himalayas:1	none	none
+03_270226_270260_1	13	13	I0014 (-5985..-5624, Sweden)	I13835 (1544..1797, Albania)	Europe_and_PonticSteppe:9,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:3	none	none
+03_271067_271103_1	9	9	I4439 (-5869..-5628, Latvia)	MGS070 (550..800, Austria)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:7,South_Asia_Himalayas:1	none	none
+03_271220_271300_1	8	8	I6062 (-5424..-5214, Russia)	LP111_5 (400..1800, Portugal)	Europe_and_PonticSteppe:7,SubSaharan_Nubia_Swahili:1	none	none
+03_274651_274734_1	7	7	I4635 (-3800..-3300, Turkmenistan)	MGS263 (550..800, Austria)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:5	none	none
+03_274880_274962_1	3	3	KH150189_KH150632_KH150636 (-3446..-3095, Germany)	IND001 (300..800, Germany)	Europe_and_PonticSteppe:3	none	none
+03_275613_275675_1	17	17	I11698 (-5730..-5483, Mongolia)	I21475 (1354..1623, Kenya)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:13,SubSaharan_Nubia_Swahili:1	none	none
+03_278427_278439_1	18	18	I2139 (-7135..-6651, Russia)	CGG_2_018920 (700..950, Slovakia)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:15,Siberia_FarEast:1	none	none
+03_278716_278721_1	25	25	USR1 (-9800..-9250, USA)	BOU015 (1515..1950, Fiji)	Americas:5,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:10,Siberia_FarEast:3,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	5000+	none
+03_279990_280004_1	12	12	I0443 (-3431..-2930, Russia)	NBR003 (1350..1640, Papua New Guinea)	East_SE_Asia:2,Europe_and_PonticSteppe:7,Oceania_Pacific_ISEA:3	none	none
+03_281408_281423_1	13	13	tev003_France (-5712..-5329, France)	APN001 (1603..1763, Tonga)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:8,Levant_NearEast_Iran:1,Oceania_Pacific_ISEA:1,South_Caucasus:1	none	none
+03_284859_284872_1	4	4	NEO212 (-5819..-5565, Russia)	I3707 (-1513..-1264, Jordan)	East_SE_Asia:1,Europe_and_PonticSteppe:1,Levant_NearEast_Iran:1,Siberia_FarEast:1	none	none
+03_288056_288086_1	13	13	I6301 (-5313..-5035, Russia)	I12358 (1230..1650, Argentina)	Americas:2,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:9,Siberia_FarEast:1	none	none
+03_288925_288937_1	18	18	LJM3 (-2966..-2237, China)	BOU008 (1450..1900, Fiji)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:10,Oceania_Pacific_ISEA:5	none	none
+03_289327_289338_1	6	6	I10873 (-1317..-1055, Cameroon)	MGS191 (550..800, Austria)	Europe_and_PonticSteppe:4,Levant_NearEast_Iran:1,SubSaharan_Nubia_Swahili:1	none	none
+03_289709_289754_1	4	4	NEO235 (-5902..-5628, Russia)	MGS305 (550..800, Austria)	Europe_and_PonticSteppe:2,Siberia_FarEast:2	none	none
+03_290709_290729_1	14	14	I13698 (-5721..-5482, Mongolia)	I20329 (1350..1650, Turkey)	Americas:1,Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:7,Europe_and_PonticSteppe:2,Siberia_FarEast:2,South_Asia_Himalayas:1	none	none
+04_294106_294154_1	16	16	NEO236 (-5930..-5622, Russia)	I20327 (1350..1650, Turkey)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:1,Europe_and_PonticSteppe:7,Oceania_Pacific_ISEA:1,Siberia_FarEast:3	none	none
+04_296547_296557_1	6	6	DER009 (-5309..-4957, Germany)	I13864 (1150..1349, Germany_Medieval_Jewish-lowEastEU)	Anatolia_Aegean:1,Europe_and_PonticSteppe:5	none	none
+04_296742_296836_1	5	5	UKR095 (-489..-204, Ukraine)	I14847 (1150..1349, Germany_Medieval_Jewish-highEastEU)	Europe_and_PonticSteppe:5	none	none
+04_297100_297532_1	18	18	I10963 (-5850..-5500, Russia)	C5171 (1078..1276, China)	East_SE_Asia:10,Europe_and_PonticSteppe:3,Siberia_FarEast:3,South_Asia_Himalayas:1,South_Caucasus:1	none	none
+04_297431_297643_1	6	6	I11696 (-5732..-5484, Mongolia)	I24500 (1150..1550, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:1,Oceania_Pacific_ISEA:1	none	none
+04_299273_299335_1	31	31	MNN006 (-8881..-8630, Russia)	I13611 (1250..1550, Kenya)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:24,Siberia_FarEast:2,SubSaharan_Nubia_Swahili:3	5000+	none
+04_299952_300096_1	15	15	I10014 (-5000..-4400, Hungary)	VK234 (1400..1700, Faroe Islands)	Europe_and_PonticSteppe:15	none	none
+04_301800_301809_1	17	17	I13698 (-5721..-5482, Mongolia)	I21475 (1354..1623, Kenya)	CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:7,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:1,Siberia_FarEast:2,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	none	none
+04_302755_302775_1	14	14	I10010 (-4450..-4000, Hungary)	MGS219 (550..800, Austria)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:11,Oceania_Pacific_ISEA:1,South_Asia_Himalayas:1	none	none
+04_303130_303158_1	6	6	AG3019 (-400..-200, Armenia)	I21475 (1354..1623, Kenya)	Europe_and_PonticSteppe:2,South_Caucasus:2,SubSaharan_Nubia_Swahili:2	none	none
+04_303651_303775_1	13	13	NEO236 (-5930..-5622, Russia)	I22813 (1300..1700, Colombia)	Americas:7,East_SE_Asia:2,Europe_and_PonticSteppe:1,Siberia_FarEast:2,South_Asia_Himalayas:1	none	none
+04_304597_304630_1	31	31	I13698 (-5721..-5482, Mongolia)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:6,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:21	5000+	none
+04_305966_305999_1	4	4	NEO235 (-5902..-5628, Russia)	BRE009 (-150..150, Kazakhstan)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Siberia_FarEast:1	none	none
+04_306721_306873_1	8	8	I7483 (-2981..-2671, Russia)	ROQ4 (1248..1348, Spain)	Europe_and_PonticSteppe:6,Siberia_FarEast:2	none	none
+04_307315_307323_1	10	10	CGG_2_023687 (-710..-450, France)	SB676 (1050..1250, United Kingdom)	Europe_and_PonticSteppe:10	none	none
+04_308808_308814_1	19	19	I0122 (-5036..-4730, Russia)	ST2542 (900..1300, Belgium)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:15	2000-4999	none
+04_309032_309038_1	8	8	hoe003 (-6200..-5000, France)	I24264 (1200..1550, Guam_Latte)	East_SE_Asia:3,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:2,Siberia_FarEast:1,South_Asia_Himalayas:1	none	none
+04_311642_311660_1	12	12	C050 (-3001..-2700, China)	I23710 (1225..1425, Mexico)	Americas:3,East_SE_Asia:9	none	none
+04_313265_313270_1	3	3	I10001 (-1100..-800, Pakistan)	VK242 (1400..1700, Faroe Islands)	Europe_and_PonticSteppe:2,South_Asia_Himalayas:1	none	none
+04_313453_313603_1	1	1	I1053 (-2028..-1751, Russia)	I1053 (-2028..-1751, Russia)	Siberia_FarEast:1	none	none
+04_316219_316245_1	7	7	I7780 (-2940..-2490, Russia)	ST1248 (1426..1799, Belgium)	Europe_and_PonticSteppe:4,Siberia_FarEast:3	none	none
+04_319359_319368_1	12	12	I18693 (-5000..-4400, Hungary)	I13869 (1176..1349, Germany_Medieval_Jewish-highEastEU)	Anatolia_Aegean:1,Europe_and_PonticSteppe:11	none	none
+04_319988_320088_1	12	12	I14600 (-5500..-4900, Slovakia)	I13611 (1250..1550, Kenya)	Europe_and_PonticSteppe:11,SubSaharan_Nubia_Swahili:1	none	none
+04_319994_320130_1	26	26	I2139 (-7135..-6651, Russia)	I34980 (953..1216, Croatia)	CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:19,Siberia_FarEast:2,South_Caucasus:2	5000+	none
+04_321415_321421_1	13	13	I6402 (-4889..-4613, Russia)	MGS146 (550..800, Austria)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:4,South_Asia_Himalayas:3,South_Caucasus:2,SubSaharan_Nubia_Swahili:2	none	none
+04_324532_324549_1	27	27	NEO300 (-5562..-5216, Ukraine)	I21475 (1354..1623, Kenya)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:22,Siberia_FarEast:1,South_Caucasus:1,SubSaharan_Nubia_Swahili:1	2000-4999	none
+04_325997_326101_1	4	4	I1947 (-8311..-7827, Iran)	I14850 (1197..1349, Germany_Medieval_Jewish-highEastEU)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:2,Levant_NearEast_Iran:1	none	none
+04_327462_327493_1	21	21	I6063 (-5568..-5225, Russia)	ST0011 (800..1250, Belgium)	East_SE_Asia:4,Europe_and_PonticSteppe:16,South_Asia_Himalayas:1	2000-4999	none
+04_328346_328396_1	15	15	I1717 (-4700..-4400, Russia)	I19401 (1335..1479, Kenya)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:8,Levant_NearEast_Iran:1,SubSaharan_Nubia_Swahili:1	none	none
+04_329531_329547_1	9	9	I23568 (-2968..-2580, Russia)	VEM036 (550..900, Croatia)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:4,Levant_NearEast_Iran:1,South_Asia_Himalayas:1,South_Caucasus:1,SubSaharan_Nubia_Swahili:1	none	none
+04_333570_333612_1	21	21	I5456 (-5579..-5419, Belize)	I24508 (1353..1625, USA_NorthernMariana_Latte_Chamoru)	Americas:4,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Oceania_Pacific_ISEA:13,Siberia_FarEast:1	none	none
+04_334261_334326_1	18	18	BQ4589 (-4150..-2650, China)	I24511 (1200..1800, USA_NorthernMariana_Latte_Chamoru)	Anatolia_Aegean:3,East_SE_Asia:6,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:4,SubSaharan_Nubia_Swahili:1	none	none
+04_334261_334326_2	3	3	I10874 (-1377..-1059, Cameroon)	RKF253 (450..850, Hungary)	Europe_and_PonticSteppe:2,SubSaharan_Nubia_Swahili:1	none	none
+04_335245_335251_1	12	12	GS1693 (-3150..-2750, China)	BOU008 (1450..1900, Fiji)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:4,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:4,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+04_336077_336104_1	10	10	I14000 (-5722..-5418, Mongolia)	NBR020 (1340..1630, Papua New Guinea)	CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:3,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:1	none	none
+04_336137_336152_1	22	22	DA341 (-5814..-5561, Russia)	I25535 (800..1000, Russia)	CentralAsia_Steppe_Xinjiang:7,East_SE_Asia:7,Europe_and_PonticSteppe:5,Siberia_FarEast:3	2000-4999	none
+04_337980_337992_1	62	62	BLG-M13-14 (-6100..-4000, China)	NBR010 (1410..1800, Papua New Guinea)	Americas:22,CentralAsia_Steppe_Xinjiang:6,East_SE_Asia:11,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:22	2000-4999	none
+04_338991_339021_1	19	19	DER012 (-5150..-4750, Germany)	MGS283 (550..800, Austria)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:14,Siberia_FarEast:1,South_Asia_Himalayas:1	2000-4999	none
+04_339831_339909_1	10	10	STMM06 (-5850..-5450, China)	LEO141 (550..800, Austria)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:3,Europe_and_PonticSteppe:2,Siberia_FarEast:3	none	none
+04_340689_340718_1	2	2	I13167 (-1316..-1052, Montenegro)	I33810 (200..400, Croatia)	Europe_and_PonticSteppe:2	none	none
+04_340943_341312_1	17	17	I10873 (-1317..-1055, Cameroon)	VK238 (1400..1700, Faroe Islands)	Europe_and_PonticSteppe:16,SubSaharan_Nubia_Swahili:1	none	none
+04_340943_341312_2	7	7	NEO302 (-5580..-5365, Ukraine)	I21475 (1354..1623, Kenya)	Europe_and_PonticSteppe:5,SubSaharan_Nubia_Swahili:2	none	none
+04_343915_343946_1	18	18	NEO235 (-5902..-5628, Russia)	2417J (1000..1250, Mexico)	Americas:3,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:4,Siberia_FarEast:7	2000-4999	none
+04_348347_348363_1	4	4	I10874 (-1377..-1059, Cameroon)	I13872 (1550..1950, Kenya)	SubSaharan_Nubia_Swahili:4	none	none
+04_348828_348856_1	13	13	I0736 (-6600..-6200, Turkey)	ST1279 (1250..1600, Belgium)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:6,Siberia_FarEast:1,South_Caucasus:1,SubSaharan_Nubia_Swahili:2	none	none
+04_350107_350120_1	13	13	I4882 (-6150..-5700, Serbia)	I13872 (1550..1950, Kenya)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:1,South_Asia_Himalayas:2,SubSaharan_Nubia_Swahili:2	none	none
+04_350269_350279_1	16	16	CGG_2_022452 (-580..-450, France)	BOU015 (1515..1950, Fiji)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:12,Oceania_Pacific_ISEA:2	none	none
+04_350291_350354_1	32	32	I11698 (-5730..-5483, Mongolia)	I24508 (1353..1625, USA_NorthernMariana_Latte_Chamoru)	Americas:2,CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:5,Europe_and_PonticSteppe:9,Oceania_Pacific_ISEA:6,Siberia_FarEast:6	5000+	none
+04_352689_352863_1	18	18	KH150641 (-3439..-3028, Germany)	I19401 (1335..1479, Kenya)	Europe_and_PonticSteppe:15,South_Caucasus:2,SubSaharan_Nubia_Swahili:1	2000-4999	none
+04_352689_352863_2	3	3	NEO212 (-5819..-5565, Russia)	C830 (-650..100, China)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:2	none	none
+04_352902_352947_1	5	5	NEO212 (-5819..-5565, Russia)	ldo254 (400..1000, Spain)	Europe_and_PonticSteppe:5	none	none
+04_353989_354109_1	13	13	I4882 (-6150..-5700, Serbia)	I30482 (1300..1500, Federated States of Micronesia)	Anatolia_Aegean:1,East_SE_Asia:2,Europe_and_PonticSteppe:3,Levant_NearEast_Iran:1,Oceania_Pacific_ISEA:4,Siberia_FarEast:1,South_Asia_Himalayas:1	none	none
+04_355196_355234_1	27	27	I4551 (-5888..-5663, Latvia)	TK4-5 (1200..1406, Mongolia)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:21,Siberia_FarEast:1,South_Asia_Himalayas:1	2000-4999	none
+04_355847_355865_1	26	26	I11696 (-5732..-5484, Mongolia)	I24339 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:4,Europe_and_PonticSteppe:7,Oceania_Pacific_ISEA:13,Siberia_FarEast:1	5000+	none
+04_357060_357080_1	22	22	I4634 (-3412..-2920, Turkmenistan)	VK245 (1400..1700, Faroe Islands)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:17,Levant_NearEast_Iran:1,South_Asia_Himalayas:1,South_Caucasus:1,SubSaharan_Nubia_Swahili:1	none	none
+04_357997_358062_1	13	13	I6058 (-5316..-5045, Russia)	I14738 (1150..1349, Germany_Medieval_Jewish-highEastEU)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:10,Siberia_FarEast:1,South_Caucasus:1	none	none
+04_358342_358477_1	18	18	HGO-26 (-5100..-4500, Hungary)	I13867 (1150..1349, Germany_Medieval_Jewish-lowEastEU)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:17	none	none
+04_358954_358971_1	18	18	I0736 (-6600..-6200, Turkey)	I14847 (1150..1349, Germany_Medieval_Jewish-highEastEU)	Anatolia_Aegean:3,Europe_and_PonticSteppe:14,South_Caucasus:1	none	none
+04_360127_360283_1	1	1	CGG_2_021839 (-467..-201, Czechia)	CGG_2_021839 (-467..-201, Czechia)	Europe_and_PonticSteppe:1	none	none
+04_360127_360283_2	10	10	I8799 (-4450..-4000, Hungary)	I19401 (1335..1479, Kenya)	Anatolia_Aegean:1,Europe_and_PonticSteppe:7,SubSaharan_Nubia_Swahili:2	none	none
+04_360195_360316_1	28	28	I2075 (-5651..-5369, Russia)	I24614 (1200..1600, Guam_Latte)	CentralAsia_Steppe_Xinjiang:5,East_SE_Asia:2,Europe_and_PonticSteppe:15,Oceania_Pacific_ISEA:3,Siberia_FarEast:2,South_Asia_Himalayas:1	2000-4999	none
+04_360195_360316_2	17	17	I11696 (-5732..-5484, Mongolia)	A1810 (600..800, Hungary)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:7,Europe_and_PonticSteppe:3,Siberia_FarEast:3,SubSaharan_Nubia_Swahili:2	none	none
+04_360990_361027_1	21	21	NEO236 (-5930..-5622, Russia)	TK4-5 (1200..1406, Mongolia)	Americas:4,CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:5,Europe_and_PonticSteppe:5,Siberia_FarEast:4	none	none
+04_361172_361198_1	13	13	USR1 (-9800..-9250, USA)	I23707 (1205..1400, Mexico)	Americas:7,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:3,Siberia_FarEast:2	none	none
+04_361374_361394_1	37	37	BQ4580 (-4150..-2650, China)	BOU008 (1450..1900, Fiji)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:11,Europe_and_PonticSteppe:3,Levant_NearEast_Iran:1,Oceania_Pacific_ISEA:19,Siberia_FarEast:1,South_Asia_Himalayas:1	2000-4999	none
+05_370635_370671_1	12	12	I2139 (-7135..-6651, Russia)	TK4-5 (1200..1406, Mongolia)	CentralAsia_Steppe_Xinjiang:5,East_SE_Asia:1,Europe_and_PonticSteppe:5,Siberia_FarEast:1	none	none
+05_371865_371871_1	20	20	I0014 (-5985..-5624, Sweden)	I11199 (1381..1635, Colombia)	Americas:4,Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:1,Europe_and_PonticSteppe:5,Siberia_FarEast:2,South_Asia_Himalayas:3,SubSaharan_Nubia_Swahili:1	none	none
+05_375485_375501_1	17	17	NEO236 (-5930..-5622, Russia)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	East_SE_Asia:2,Oceania_Pacific_ISEA:14,Siberia_FarEast:1	none	none
+05_376711_376756_1	21	21	ZHJ (-8369..-8210, Turkey)	OLN002 (600..1000, Mongolia)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:15,South_Caucasus:2,SubSaharan_Nubia_Swahili:1	2000-4999	none
+05_377007_377022_1	9	9	I6402 (-4889..-4613, Russia)	NDW009 (900..1200, Germany)	Europe_and_PonticSteppe:8,North_Africa_Canaries:1	none	none
+05_379750_379774_1	6	6	DER009 (-5309..-4957, Germany)	KFJ005 (600..850, Hungary)	Anatolia_Aegean:1,Europe_and_PonticSteppe:5	none	none
+05_380224_380287_1	8	8	I3718 (-5459..-5212, Ukraine)	I19117 (700..900, Russia)	Europe_and_PonticSteppe:6,Siberia_FarEast:1,South_Asia_Himalayas:1	none	none
+05_381424_381426_1	21	21	RNI085 (-47700..-40250, Germany)	BOU012 (1510..1900, Fiji)	CentralAsia_Steppe_Xinjiang:6,East_SE_Asia:4,Europe_and_PonticSteppe:6,Oceania_Pacific_ISEA:2,Siberia_FarEast:2,SubSaharan_Nubia_Swahili:1	2000-4999	none
+05_382638_382660_1	12	12	PER3123 (-7300..-7000, France)	MGS224 (550..800, Austria)	Anatolia_Aegean:1,Europe_and_PonticSteppe:9,Oceania_Pacific_ISEA:1,Siberia_FarEast:1	none	none
+05_383009_383088_1	17	17	I0843 (-6115..-5789, Spain)	I30480 (1309..1444, Federated States of Micronesia)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:14,Oceania_Pacific_ISEA:1,SubSaharan_Nubia_Swahili:1	none	none
+05_383719_383748_1	7	7	I2075 (-5651..-5369, Russia)	I17412 (1400..1700, Kenya)	CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:1,Siberia_FarEast:2,SubSaharan_Nubia_Swahili:1	none	none
+05_384657_384764_1	30	30	ZHJ (-8369..-8210, Turkey)	BOU003 (1600..1950, Fiji)	Americas:4,Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:7,Oceania_Pacific_ISEA:13,Siberia_FarEast:3,South_Asia_Himalayas:1	5000+	none
+05_385309_385359_1	2	2	I24280 (-5400..-5000, Austria)	I18693 (-5000..-4400, Hungary)	Europe_and_PonticSteppe:2	none	none
+05_390115_390127_1	16	16	I4114 (-5574..-5324, Ukraine)	TK4-5 (1200..1406, Mongolia)	CentralAsia_Steppe_Xinjiang:4,Europe_and_PonticSteppe:11,South_Asia_Himalayas:1	none	none
+05_391895_391938_1	12	12	DA248 (-5862..-5629, Russia)	ERI006 (1380..1640, Papua New Guinea)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:4,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:1,Siberia_FarEast:3	none	none
+05_392896_392918_1	6	6	C050 (-3001..-2700, China)	I24519 (1200..1550, Guam_Latte)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:1,SubSaharan_Nubia_Swahili:1	none	none
+05_393000_393472_1	13	13	I2138 (-7135..-6651, Russia)	I21475 (1354..1623, Kenya)	Europe_and_PonticSteppe:10,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:2	none	none
+05_393000_393472_2	8	8	I1450 (-3433..-3028, Russia)	ST0083 (700..1050, Belgium)	Anatolia_Aegean:1,Europe_and_PonticSteppe:5,Siberia_FarEast:1,South_Caucasus:1	none	none
+05_398798_398821_1	8	8	I11752 (-3000..-2500, Russia)	VK102 (800..1300, Iceland)	Anatolia_Aegean:2,Europe_and_PonticSteppe:4,Siberia_FarEast:1,South_Caucasus:1	none	none
+05_401939_401960_1	6	6	I13698 (-5721..-5482, Mongolia)	I24567 (1200..1650, Guam_Latte)	Americas:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:1,Siberia_FarEast:1	none	none
+05_403322_403424_1	35	35	RNI080 (-47700..-40250, Germany)	I13862 (1150..1349, Germany_Medieval_Jewish-highEastEU)	CentralAsia_Steppe_Xinjiang:4,Europe_and_PonticSteppe:26,North_Africa_Canaries:1,Siberia_FarEast:2,SubSaharan_Nubia_Swahili:2	5000+	none
+05_404099_404147_1	6	6	I10874 (-1377..-1059, Cameroon)	ROQ2 (1248..1348, Spain)	Europe_and_PonticSteppe:3,South_Caucasus:2,SubSaharan_Nubia_Swahili:1	none	none
+05_404342_404370_1	19	19	I2139 (-7135..-6651, Russia)	I13835 (1544..1797, Albania)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:12,Levant_NearEast_Iran:1,Siberia_FarEast:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:2	2000-4999	none
+05_405776_405802_1	6	6	I4626 (-5938..-5631, Latvia)	KUP009 (600..850, Hungary)	Europe_and_PonticSteppe:6	none	none
+05_405932_405975_1	18	18	NE2 (-5397..-5048, Hungary)	I14738 (1150..1349, Germany_Medieval_Jewish-highEastEU)	Europe_and_PonticSteppe:16,South_Asia_Himalayas:1,South_Caucasus:1	2000-4999	none
+05_406555_406590_1	6	6	IL3 (40..338, Peru)	I23712 (1100..1450, Mexico)	Americas:5,Europe_and_PonticSteppe:1	none	none
+05_406689_406770_1	14	14	I4634 (-3412..-2920, Turkmenistan)	VK489 (600..800, Estonia)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:10,South_Caucasus:1	none	none
+05_407676_407738_1	10	10	KUG003 (-3469..-3103, Russia)	CHV001 (1600..1900, Russia)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:7,Siberia_FarEast:2	none	none
+05_408415_408433_1	8	8	I11697 (-5720..-5481, Mongolia)	LEO105 (550..800, Austria)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:3,Europe_and_PonticSteppe:3	none	none
+05_411225_411242_1	5	5	BLG-M13-86 (-6100..-4000, China)	SIG020 (440..710, Fiji)	East_SE_Asia:3,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:1	none	none
+05_412588_412646_1	1	1	RKF026 (450..850, Hungary)	RKF026 (450..850, Hungary)	Europe_and_PonticSteppe:1	none	none
+05_412588_412646_2	10	10	hoe002 (-5459..-5211, France)	VK237 (1400..1700, Faroe Islands)	Europe_and_PonticSteppe:9,South_Caucasus:1	none	none
+05_413104_413155_1	13	13	USR1 (-9800..-9250, USA)	VEM006 (674..885, Croatia)	Americas:1,Europe_and_PonticSteppe:9,Levant_NearEast_Iran:1,Siberia_FarEast:2	none	none
+05_414499_414723_1	28	28	I4439 (-5869..-5628, Latvia)	ST1279 (1250..1600, Belgium)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:25,SubSaharan_Nubia_Swahili:2	2000-4999	none
+05_415789_415812_1	7	7	RNI081 (-47700..-40250, Germany)	ST0186 (1558..1950, Belgium)	Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:2	none	none
+05_415891_416090_1	8	8	RNI081 (-47700..-40250, Germany)	A1811 (600..800, Hungary)	East_SE_Asia:2,Europe_and_PonticSteppe:5,Siberia_FarEast:1	none	none
+05_417344_417475_1	9	9	PLTM310 (-2377..-2035, China)	I22820 (900..1600, Colombia)	Americas:3,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:3	none	none
+05_417359_417383_1	12	12	I5402 (-6461..-6050, Serbia)	I13862 (1150..1349, Germany_Medieval_Jewish-highEastEU)	East_SE_Asia:3,Europe_and_PonticSteppe:8,Siberia_FarEast:1	none	none
+05_417420_417425_1	16	16	NEO212 (-5819..-5565, Russia)	I13835 (1544..1797, Albania)	Americas:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:14	none	none
+05_423223_423290_1	16	16	NEO555 (-6740..-6461, Russia)	RKF150 (550..900, Hungary)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:12,South_Caucasus:1,SubSaharan_Nubia_Swahili:1	none	none
+05_423359_423378_1	27	27	BOK017 (-2998..-2679, Russia)	I20329 (1350..1650, Turkey)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:17,Siberia_FarEast:5,South_Asia_Himalayas:1	2000-4999	none
+05_424774_424781_1	6	6	NE2 (-5397..-5048, Hungary)	RKF255 (450..850, Hungary)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:4,SubSaharan_Nubia_Swahili:1	none	none
+05_425071_425111_1	10	10	I10007 (-4450..-4000, Hungary)	I13862 (1150..1349, Germany_Medieval_Jewish-highEastEU)	Europe_and_PonticSteppe:10	none	none
+05_425399_425449_1	10	10	tev003_France (-5712..-5329, France)	MGS119 (550..800, Austria)	Europe_and_PonticSteppe:8,Siberia_FarEast:1,South_Caucasus:1	none	none
+05_427320_427325_1	10	10	I6407 (-5083..-4795, Russia)	SZRV-212 (600..800, Hungary)	East_SE_Asia:1,Europe_and_PonticSteppe:8,SubSaharan_Nubia_Swahili:1	none	none
+05_427838_427872_1	7	7	MYG003 (-1696..-1438, Greece)	I21475 (1354..1623, Kenya)	Anatolia_Aegean:1,Europe_and_PonticSteppe:4,SubSaharan_Nubia_Swahili:2	none	none
+05_428644_428691_1	20	20	RNI080 (-47700..-40250, Germany)	ERI003 (1380..1640, Papua New Guinea)	CentralAsia_Steppe_Xinjiang:6,East_SE_Asia:3,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:3,Siberia_FarEast:4,South_Asia_Himalayas:1	none	none
+05_429264_429268_1	5	5	I10963 (-5850..-5500, Russia)	RKF223 (450..750, Hungary)	CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:1,Siberia_FarEast:1	none	none
+05_431989_432095_1	10	10	BQ4614 (-4150..-2650, China)	I24530 (1173..1378, Guam_Latte)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:5,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:1,Siberia_FarEast:1,South_Asia_Himalayas:1	none	none
+05_433205_433251_1	8	8	DER011 (-5350..-4950, Germany)	MGS255 (550..800, Austria)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:7	none	none
+05_433229_433505_1	23	23	I0843 (-6115..-5789, Spain)	VK237 (1400..1700, Faroe Islands)	Europe_and_PonticSteppe:23	5000+	none
+05_435877_436029_1	30	30	I5236 (-8391..-7826, Serbia)	I14738 (1150..1349, Germany_Medieval_Jewish-highEastEU)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:4,Europe_and_PonticSteppe:24,Levant_NearEast_Iran:1	5000+	none
+05_439184_439209_1	23	23	I5241 (-9402..-9165, Serbia)	I24265 (1347..1621, Guam_Latte)	Americas:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:14,South_Caucasus:1,SubSaharan_Nubia_Swahili:2	5000+	none
+05_439246_439285_1	15	15	I4351 (-6165..-5889, Iran)	VK517 (900..1100, Sweden)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:8,Levant_NearEast_Iran:1,Siberia_FarEast:1	none	none
+05_439458_439508_1	3	3	I17934 (-5350..-4950, Hungary)	PTL004 (350..500, Hungary)	Anatolia_Aegean:1,Europe_and_PonticSteppe:2	none	none
+05_439736_439799_1	24	24	I4351 (-6165..-5889, Iran)	VK234 (1400..1700, Faroe Islands)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:17,Levant_NearEast_Iran:2,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:2	2000-4999	none
+05_441390_441432_1	3	3	CGG_2_022452 (-580..-450, France)	I18744 (550..750, Hungary)	Europe_and_PonticSteppe:3	none	none
+05_442275_442289_1	3	3	C050 (-3001..-2700, China)	I17412 (1400..1700, Kenya)	East_SE_Asia:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	none	none
+05_442858_442890_1	7	7	SIG014 (350..650, Fiji)	I24532 (1300..1600, Guam_Latte)	Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:3	none	none
+05_444486_444495_1	7	7	I12487 (-3500..-2800, Turkmenistan)	CGG_2_021922 (-24..206, Hungary)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:6	none	none
+06_447842_447849_1	17	17	I4916 (-7135..-6590, Serbia)	I25542 (1180..1395, Russia)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:15,Siberia_FarEast:1	none	none
+06_452820_452895_1	6	6	I4635 (-3800..-3300, Turkmenistan)	MGS135 (550..800, Austria)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:1,Siberia_FarEast:1	none	none
+06_452820_452895_2	21	21	I2139 (-7135..-6651, Russia)	CHV002 (1600..1900, Russia)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:3,Europe_and_PonticSteppe:14,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:2	none	none
+06_453712_453745_1	36	36	BLG-M13-14 (-6100..-4000, China)	I30482 (1300..1500, Federated States of Micronesia)	CentralAsia_Steppe_Xinjiang:7,East_SE_Asia:19,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:5,Siberia_FarEast:1	2000-4999	none
+06_456091_456113_1	20	20	I2139 (-7135..-6651, Russia)	I24614 (1200..1600, Guam_Latte)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:8,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:1,Siberia_FarEast:3,South_Asia_Himalayas:1	2000-4999	none
+06_456953_456996_1	16	16	I2323 (-6164..-5846, Iran)	I13872 (1550..1950, Kenya)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:12,Levant_NearEast_Iran:1,North_Africa_Canaries:1,SubSaharan_Nubia_Swahili:1	none	none
+06_456955_457056_1	13	13	I5236 (-8391..-7826, Serbia)	cambridgeshire702 (900..1500, United Kingdom)	Europe_and_PonticSteppe:12,Siberia_FarEast:1	none	none
+06_458825_458829_1	7	7	I10874 (-1377..-1059, Cameroon)	I13872 (1550..1950, Kenya)	Europe_and_PonticSteppe:5,SubSaharan_Nubia_Swahili:2	none	none
+06_459875_459889_1	4	4	RISE1159 (-2984..-2671, Poland)	VK240 (1400..1700, Faroe Islands)	Europe_and_PonticSteppe:4	none	none
+06_471216_471472_1	16	16	I7286 (-2503..-2199, Czechia)	I20329 (1350..1650, Turkey)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:11,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	none	none
+06_471820_471858_1	30	30	I4439 (-5869..-5628, Latvia)	I22816 (1361..1630, Colombia)	Americas:3,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:21,Siberia_FarEast:3,South_Asia_Himalayas:1	2000-4999	none
+06_474040_474067_1	8	8	I32868 (-3200..-2800, Russia)	I32157 (400..700, Spain)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:5,SubSaharan_Nubia_Swahili:1	none	none
+06_474244_474354_1	31	31	I18660 (-5574..-5315, Hungary)	I20143 (1100..1400, Turkey)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:25,South_Caucasus:2	5000+	none
+06_474471_474589_1	17	17	I0843 (-6115..-5789, Spain)	I11199 (1381..1635, Colombia)	Americas:2,Europe_and_PonticSteppe:14,South_Asia_Himalayas:1	none	none
+06_474780_474814_1	6	6	I11747 (-4100..-3800, Russia)	I22494 (1050..1400, Colombia)	Americas:4,Siberia_FarEast:2	none	none
+06_474780_474814_2	7	7	NE2 (-5397..-5048, Hungary)	I19401 (1335..1479, Kenya)	Europe_and_PonticSteppe:5,SubSaharan_Nubia_Swahili:2	none	none
+06_475476_475535_1	40	40	USR1 (-9800..-9250, USA)	I24339 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	Americas:5,CentralAsia_Steppe_Xinjiang:8,East_SE_Asia:3,Europe_and_PonticSteppe:13,North_Africa_Canaries:1,Oceania_Pacific_ISEA:7,Siberia_FarEast:3	5000+	none
+06_479599_479773_1	25	25	I8290 (-5416..-5134, Russia)	ST0027 (891..1121, Belgium)	Americas:1,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:22	2000-4999	none
+06_481879_481893_1	10	10	LaBrana1 (-6082..-5741, Spain)	VK245 (1400..1700, Faroe Islands)	Anatolia_Aegean:2,Europe_and_PonticSteppe:7,South_Caucasus:1	none	none
+06_483697_483747_1	2	2	I10016 (-5000..-4400, Hungary)	AITI_72 (-2031..-1742, Germany)	Europe_and_PonticSteppe:2	none	none
+06_483697_483747_2	17	17	NEO236 (-5930..-5622, Russia)	I13872 (1550..1950, Kenya)	Americas:4,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:4,Siberia_FarEast:4,SubSaharan_Nubia_Swahili:3	none	none
+06_484992_485029_1	14	14	I23648 (-5650..-5250, Russia)	I14903 (1150..1349, Germany_Medieval_Jewish-lowEastEU)	East_SE_Asia:2,Europe_and_PonticSteppe:12	none	none
+06_487055_487135_1	31	31	BLG-M13-14 (-6100..-4000, China)	I20570 (1365..1633, Turkey)	Americas:6,Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:7,Europe_and_PonticSteppe:7,Levant_NearEast_Iran:1,Oceania_Pacific_ISEA:1,Siberia_FarEast:2,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	2000-4999	none
+06_487504_487550_1	16	16	I6736 (-5087..-4797, Russia)	I30482 (1300..1500, Federated States of Micronesia)	Americas:7,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:1,South_Asia_Himalayas:2	none	none
+06_488167_488500_1	11	11	I11696 (-5732..-5484, Mongolia)	I25542 (1180..1395, Russia)	Americas:1,CentralAsia_Steppe_Xinjiang:5,East_SE_Asia:1,Europe_and_PonticSteppe:3,Siberia_FarEast:1	none	none
+06_490148_490230_1	9	9	NEO555 (-6740..-6461, Russia)	I24339 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:3,Siberia_FarEast:1	none	none
+06_491205_491230_1	13	13	I4914 (-6460..-5986, Serbia)	NDW042 (900..1200, Germany)	Europe_and_PonticSteppe:10,Siberia_FarEast:1,South_Caucasus:1,SubSaharan_Nubia_Swahili:1	none	none
+06_494291_494334_1	7	7	I3388 (-2900..-2600, Russia)	I21475 (1354..1623, Kenya)	Europe_and_PonticSteppe:5,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+06_494620_494839_1	9	9	I10565 (-2989..-2668, Russia)	VK279 (800..1000, Denmark)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:7,Siberia_FarEast:1	none	none
+06_494974_495032_1	10	10	I10873 (-1317..-1055, Cameroon)	I24236 (1200..1650, Guam_Latte)	Europe_and_PonticSteppe:6,Oceania_Pacific_ISEA:3,SubSaharan_Nubia_Swahili:1	none	none
+06_497241_497488_1	35	35	NEO555 (-6740..-6461, Russia)	APN005 (1521..1681, Tonga)	East_SE_Asia:1,Europe_and_PonticSteppe:29,Levant_NearEast_Iran:1,Oceania_Pacific_ISEA:2,Siberia_FarEast:1,South_Caucasus:1	5000+	none
+06_498826_498852_1	9	9	I11697 (-5720..-5481, Mongolia)	I19108 (700..1000, Russia)	CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:5,Siberia_FarEast:1	none	none
+06_499310_499337_1	15	15	XJS1309_M4 (-6100..-5750, China)	NBR003 (1350..1640, Papua New Guinea)	CentralAsia_Steppe_Xinjiang:6,East_SE_Asia:1,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:2,Siberia_FarEast:3	none	none
+06_500713_500797_1	4	4	I6408 (-5309..-5006, Russia)	I15951 (-485..-206, Czechia)	Europe_and_PonticSteppe:2,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+06_503749_503816_1	14	14	RNI080 (-47700..-40250, Germany)	APN005 (1521..1681, Tonga)	Americas:3,East_SE_Asia:1,Europe_and_PonticSteppe:8,Oceania_Pacific_ISEA:1,South_Caucasus:1	none	none
+06_504294_504526_1	12	12	RNI080 (-47700..-40250, Germany)	RKC040 (550..800, Hungary)	Europe_and_PonticSteppe:10,Siberia_FarEast:2	none	none
+06_505714_505729_1	10	10	I26638 (-2989..-2672, Russia)	I14740 (1204..1349, Germany_Medieval_Jewish-highEastEU)	East_SE_Asia:2,Europe_and_PonticSteppe:5,Siberia_FarEast:1,South_Caucasus:2	none	none
+06_506167_506221_1	5	5	I10014 (-5000..-4400, Hungary)	ST0103 (892..1151, Belgium)	Europe_and_PonticSteppe:4,Siberia_FarEast:1	none	none
+06_506476_506498_1	11	11	I6062 (-5424..-5214, Russia)	I24258 (1100..1650, Guam_Latte)	East_SE_Asia:1,Europe_and_PonticSteppe:7,Oceania_Pacific_ISEA:1,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+06_510532_510602_1	12	12	AITI_43 (-1988..-1700, Germany)	ST0070 (900..1300, Belgium)	Europe_and_PonticSteppe:12	none	none
+06_511313_511346_1	7	7	BQ4619 (-3800..-3450, China)	VK156 (800..1100, Poland)	East_SE_Asia:2,Europe_and_PonticSteppe:5	none	none
+06_512417_512432_1	10	10	I1947 (-8311..-7827, Iran)	KRW003 (1100..1300, Ukraine)	Europe_and_PonticSteppe:6,Levant_NearEast_Iran:1,South_Asia_Himalayas:1,South_Caucasus:2	none	none
+06_512539_512596_1	6	6	I10874 (-1377..-1059, Cameroon)	I20329 (1350..1650, Turkey)	Anatolia_Aegean:1,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:1,SubSaharan_Nubia_Swahili:2	none	none
+06_512613_512726_1	15	15	I2139 (-7135..-6651, Russia)	I17412 (1400..1700, Kenya)	Americas:3,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:2,Siberia_FarEast:5,SubSaharan_Nubia_Swahili:2	none	none
+06_512879_512925_1	8	8	I10874 (-1377..-1059, Cameroon)	I21475 (1354..1623, Kenya)	Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:1,SubSaharan_Nubia_Swahili:4	none	none
+06_513276_513379_1	6	6	I23672 (-2931..-2466, Colombia)	I5319 (950..1400, USA)	Americas:6	none	none
+06_514353_514553_1	12	12	I8799 (-4450..-4000, Hungary)	ST0103 (892..1151, Belgium)	Europe_and_PonticSteppe:12	none	none
+06_515164_515215_1	6	6	I10874 (-1377..-1059, Cameroon)	I21475 (1354..1623, Kenya)	Europe_and_PonticSteppe:4,SubSaharan_Nubia_Swahili:2	none	none
+06_515694_515764_1	16	16	PREC002 (-4050..-3788, Colombia)	I23710 (1225..1425, Mexico)	Americas:14,East_SE_Asia:1,Europe_and_PonticSteppe:1	none	none
+06_516256_516385_1	6	6	I6299 (-5309..-4958, Russia)	wes056 (916..1155, Sweden)	Europe_and_PonticSteppe:6	none	none
+06_516315_516369_1	25	25	USR1 (-9800..-9250, USA)	I24511 (1200..1800, USA_NorthernMariana_Latte_Chamoru)	Americas:2,Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:6,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:7,Siberia_FarEast:2,SubSaharan_Nubia_Swahili:2	5000+	none
+06_516840_517096_1	6	6	I29883 (-5309..-5005, Hungary)	VK237 (1400..1700, Faroe Islands)	Europe_and_PonticSteppe:6	none	none
+06_516840_517096_2	25	25	NEO236 (-5930..-5622, Russia)	I24236 (1200..1650, Guam_Latte)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:3,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:8,Siberia_FarEast:4,South_Asia_Himalayas:3,South_Caucasus:1	2000-4999	none
+06_517597_517619_1	26	26	hoe002 (-5459..-5211, France)	I22818 (1300..1700, Colombia)	Americas:17,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:2,Siberia_FarEast:2	5000+	none
+06_524326_524328_1	8	8	I3387 (-3000..-2600, Russia)	VK484 (600..800, Estonia)	Europe_and_PonticSteppe:7,Siberia_FarEast:1	none	none
+06_525199_525232_1	4	4	I10565 (-2989..-2668, Russia)	I14850 (1197..1349, Germany_Medieval_Jewish-highEastEU)	Europe_and_PonticSteppe:3,Siberia_FarEast:1	none	none
+06_529149_529244_1	10	10	I11698 (-5730..-5483, Mongolia)	I24527 (1302..1439, Guam_Latte)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:2,Siberia_FarEast:1,South_Asia_Himalayas:1	none	none
+06_531043_531095_1	11	11	BLG-M13-14 (-6100..-4000, China)	I24567 (1200..1650, Guam_Latte)	Americas:5,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:1,South_Asia_Himalayas:1	none	none
+07_531437_531490_1	29	29	GFW002.003 (-6122..-5832, Germany)	VK46 (1400..1700, Faroe Islands)	East_SE_Asia:2,Europe_and_PonticSteppe:27	5000+	none
+07_531759_531927_1	48	48	I5241 (-9402..-9165, Serbia)	I10928 (1407..1642, Colombia)	Americas:8,CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:8,Europe_and_PonticSteppe:22,Siberia_FarEast:6	5000+	none
+07_532729_532743_1	8	8	I4882 (-6150..-5700, Serbia)	cambridgeshire950 (900..1500, United Kingdom)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:7	none	none
+07_535090_535162_1	5	5	I21842 (-5600..-4750, Hungary)	MGS459 (550..800, Austria)	Europe_and_PonticSteppe:5	none	none
+07_535488_535520_1	9	9	I6062 (-5424..-5214, Russia)	CSK061 (500..800, Austria)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:7	none	none
+07_539488_539512_1	14	14	USR1 (-9800..-9250, USA)	I15051 (930..1155, Dominican Republic)	Americas:2,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:1,Siberia_FarEast:4	none	none
+07_542182_542315_1	5	5	pcw040 (-2671..-2305, Poland)	MGS295 (550..800, Austria)	Europe_and_PonticSteppe:4,South_Caucasus:1	none	none
+07_542644_542810_1	4	4	I1965 (-4137..-3797, Russia)	OLN009 (600..1050, Mongolia)	CentralAsia_Steppe_Xinjiang:2,Siberia_FarEast:2	none	none
+07_542644_542810_2	15	15	DA341 (-5814..-5561, Russia)	C3426 (900..1250, China)	Americas:1,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:6,Europe_and_PonticSteppe:4,Siberia_FarEast:2	none	none
+07_543081_543098_1	47	47	BLG-M13-6 (-6100..-4000, China)	BOU014 (1539..1950, Fiji)	East_SE_Asia:11,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:32,South_Asia_Himalayas:1	5000+	none
+07_545155_545187_1	12	12	I10965 (-4137..-3807, Russia)	OLN011 (600..1000, Mongolia)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:4,Europe_and_PonticSteppe:4,Siberia_FarEast:2,South_Asia_Himalayas:1	none	none
+07_547367_547369_1	19	19	NEO555 (-6740..-6461, Russia)	I13872 (1550..1950, Kenya)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:3,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:5,South_Asia_Himalayas:2,SubSaharan_Nubia_Swahili:3	none	none
+07_549117_549138_1	1	1	MGS198 (550..800, Austria)	MGS198 (550..800, Austria)	Europe_and_PonticSteppe:1	none	none
+07_549348_549468_1	8	8	I21768 (-5600..-4750, Hungary)	LP114_5 (1000..1600, Portugal)	Europe_and_PonticSteppe:7,South_Caucasus:1	none	none
+07_549483_549492_1	3	3	RISE664 (-2559..-2203, Russia)	I10873 (-1317..-1055, Cameroon)	Europe_and_PonticSteppe:1,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+07_550301_550426_1	17	17	I5402 (-6461..-6050, Serbia)	TK4-5 (1200..1406, Mongolia)	CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:1,Europe_and_PonticSteppe:11,South_Asia_Himalayas:1	none	none
+07_551535_551626_1	11	11	C4783_C202 (-3411..-2914, China)	I13835 (1544..1797, Albania)	CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:3,Europe_and_PonticSteppe:3,Siberia_FarEast:1	none	none
+07_553918_553928_1	10	10	I6068 (-5466..-5217, Russia)	I13866 (1150..1349, Germany_Medieval_Jewish-highEastEU)	Americas:1,Europe_and_PonticSteppe:8,South_Asia_Himalayas:1	none	none
+07_554747_554753_1	5	5	I10014 (-5000..-4400, Hungary)	I13611 (1250..1550, Kenya)	Europe_and_PonticSteppe:3,SubSaharan_Nubia_Swahili:2	none	none
+07_555600_555660_1	13	13	I17910 (-5300..-5050, Hungary)	LEO035 (550..800, Austria)	Europe_and_PonticSteppe:9,Siberia_FarEast:3,South_Caucasus:1	none	none
+07_555671_555796_1	8	8	GFW001 (-6068..-5732, Germany)	I17412 (1400..1700, Kenya)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:4,SubSaharan_Nubia_Swahili:1	none	none
+07_555671_555796_2	3	3	I7483 (-2981..-2671, Russia)	MGS263 (550..800, Austria)	Europe_and_PonticSteppe:2,South_Caucasus:1	none	none
+07_555761_555838_1	10	10	I14819 (-3850..-3600, Russia)	RKC022 (550..800, Hungary)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:5,Siberia_FarEast:3	none	none
+07_557082_557093_1	5	5	Aes23 (-2985..-2669, Switzerland)	I34980 (953..1216, Croatia)	Anatolia_Aegean:1,Europe_and_PonticSteppe:3,SubSaharan_Nubia_Swahili:1	none	none
+07_557892_557926_1	7	7	I14183 (-5500..-4900, Slovakia)	ROQ3 (1248..1348, Spain)	Europe_and_PonticSteppe:7	none	none
+07_559482_559532_1	5	5	I26230 (-3100..-2900, Kazakhstan)	I34980 (953..1216, Croatia)	Americas:2,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:1,Siberia_FarEast:1	none	none
+07_560063_560135_1	25	25	STMM01 (-5850..-5450, China)	C5171 (1078..1276, China)	CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:4,Europe_and_PonticSteppe:15,North_Africa_Canaries:1,South_Asia_Himalayas:1	2000-4999	none
+07_565768_565843_1	15	15	I0821 (-5305..-4847, Germany)	I14738 (1150..1349, Germany_Medieval_Jewish-highEastEU)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:13	none	none
+07_566482_566528_1	14	14	I18658 (-5600..-4800, Hungary)	I13868 (1150..1349, Germany_Medieval_Jewish-highEastEU)	Europe_and_PonticSteppe:12,SubSaharan_Nubia_Swahili:2	none	none
+07_569045_569096_1	2	2	I15749 (-1350..-1150, Armenia)	CGG_2_107390 (-135..110, Denmark)	Europe_and_PonticSteppe:1,South_Caucasus:1	none	none
+07_572699_572724_1	12	12	I6109 (-4936..-4715, Russia)	ROQ4 (1248..1348, Spain)	Europe_and_PonticSteppe:11,Siberia_FarEast:1	none	none
+07_573558_573814_1	8	8	I2495 (-2660..-2295, Turkey)	ST0657 (1197..1397, Belgium)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:4	none	none
+07_573558_573814_2	11	11	NEO587 (-5850..-5500, Denmark)	KIL047 (600..1300, Ireland)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:9	none	none
+07_576327_576335_1	7	7	I26638 (-2989..-2672, Russia)	VK237 (1400..1700, Faroe Islands)	Europe_and_PonticSteppe:7	none	none
+07_576444_576451_1	5	5	I4880 (-6100..-5725, Serbia)	I33810 (200..400, Croatia)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:3	none	none
+07_579245_579264_1	15	15	I23648 (-5650..-5250, Russia)	ROQ2 (1248..1348, Spain)	Europe_and_PonticSteppe:13,Levant_NearEast_Iran:1,SubSaharan_Nubia_Swahili:1	none	none
+07_582064_582145_1	24	24	I5102 (-4429..-4056, Hungary)	I21475 (1354..1623, Kenya)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:17,South_Caucasus:1,SubSaharan_Nubia_Swahili:3	2000-4999	none
+07_582846_582861_1	6	6	USR1 (-9800..-9250, USA)	BOU008 (1450..1900, Fiji)	Americas:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:2	none	none
+07_582871_582884_1	6	6	USR1 (-9800..-9250, USA)	KRW003 (1100..1300, Ukraine)	Americas:1,East_SE_Asia:2,Europe_and_PonticSteppe:1,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+07_585301_585332_1	47	47	DA248 (-5862..-5629, Russia)	BOU004 (1520..1900, Fiji)	CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:13,Europe_and_PonticSteppe:6,Oceania_Pacific_ISEA:20,Siberia_FarEast:1,South_Asia_Himalayas:2,SubSaharan_Nubia_Swahili:1	5000+	none
+07_585573_585690_1	11	11	NEO300 (-5562..-5216, Ukraine)	SB676 (1050..1250, United Kingdom)	Europe_and_PonticSteppe:11	none	none
+07_585907_585914_1	7	7	I3387 (-3000..-2600, Russia)	CHV002 (1600..1900, Russia)	Europe_and_PonticSteppe:3,Levant_NearEast_Iran:2,Siberia_FarEast:1,South_Asia_Himalayas:1	none	none
+07_586556_586704_1	5	5	I12687 (-3004..-2701, Russia)	RKC040 (550..800, Hungary)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:4	none	none
+07_586556_586704_2	36	36	NEO236 (-5930..-5622, Russia)	I24265 (1347..1621, Guam_Latte)	CentralAsia_Steppe_Xinjiang:6,East_SE_Asia:10,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:11,Siberia_FarEast:7,South_Asia_Himalayas:1	5000+	none
+07_587285_587347_1	11	11	I6109 (-4936..-4715, Russia)	NBR010 (1410..1800, Papua New Guinea)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:1,South_Asia_Himalayas:2	none	none
+07_588082_588112_1	14	14	USR1 (-9800..-9250, USA)	I23710 (1225..1425, Mexico)	Americas:6,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:4,South_Asia_Himalayas:1	none	none
+07_588213_588237_1	14	14	STMM01 (-5850..-5450, China)	VK539 (800..1200, Ukraine)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:5,Europe_and_PonticSteppe:5,SubSaharan_Nubia_Swahili:2	none	none
+07_588213_588237_2	2	2	KBD002 (-2292..-1985, Russia)	RKF165 (450..850, Hungary)	Europe_and_PonticSteppe:2	none	none
+07_591477_591707_1	12	12	GFW002.003 (-6122..-5832, Germany)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:5,SubSaharan_Nubia_Swahili:2	none	none
+07_597399_597449_1	19	19	USR1 (-9800..-9250, USA)	CHV001 (1600..1900, Russia)	Americas:4,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:6,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+07_597933_597949_1	16	16	I14183 (-5500..-4900, Slovakia)	C5171 (1078..1276, China)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:4,Europe_and_PonticSteppe:8,Levant_NearEast_Iran:1,South_Asia_Himalayas:1	none	none
+08_598905_598998_1	12	12	I14599 (-5500..-4900, Slovakia)	SB604 (1050..1250, United Kingdom)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:10,Levant_NearEast_Iran:1	none	none
+08_598913_599078_1	7	7	C830 (-650..100, China)	I24265 (1347..1621, Guam_Latte)	CentralAsia_Steppe_Xinjiang:1,Oceania_Pacific_ISEA:6	none	none
+08_599501_599521_1	9	9	RNI085 (-47700..-40250, Germany)	CSK035 (500..800, Austria)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:3,Europe_and_PonticSteppe:4,Siberia_FarEast:1	none	none
+08_599848_599860_1	28	28	I4439 (-5869..-5628, Latvia)	I24265 (1347..1621, Guam_Latte)	East_SE_Asia:2,Europe_and_PonticSteppe:15,Oceania_Pacific_ISEA:11	5000+	none
+08_600125_600221_1	18	18	DA248 (-5862..-5629, Russia)	I10928 (1407..1642, Colombia)	Americas:8,East_SE_Asia:6,Europe_and_PonticSteppe:3,Siberia_FarEast:1	none	none
+08_600125_600221_2	5	5	KUP027 (450..700, Hungary)	I20570 (1365..1633, Turkey)	Americas:1,Anatolia_Aegean:1,East_SE_Asia:1,Europe_and_PonticSteppe:2	none	none
+08_600223_600237_1	9	9	I6107 (-5035..-4786, Russia)	VK484 (600..800, Estonia)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:7,Siberia_FarEast:1	none	none
+08_600698_600819_1	21	21	I4351 (-6165..-5889, Iran)	MGS200 (550..800, Austria)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:14,Levant_NearEast_Iran:1,Siberia_FarEast:1,South_Asia_Himalayas:1,South_Caucasus:1	none	none
+08_601734_601765_1	3	3	USR1 (-9800..-9250, USA)	R10499 (157..404, Portugal)	Americas:1,Europe_and_PonticSteppe:1,SubSaharan_Nubia_Swahili:1	none	none
+08_602973_603021_1	7	7	I4914 (-6460..-5986, Serbia)	win002 (1578..1680, Sweden)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:6	none	none
+08_603061_603138_1	15	15	I11698 (-5730..-5483, Mongolia)	TK4-5 (1200..1406, Mongolia)	CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:6,Europe_and_PonticSteppe:5,Siberia_FarEast:1	none	none
+08_603073_603100_1	6	6	I4551 (-5888..-5663, Latvia)	I19401 (1335..1479, Kenya)	Anatolia_Aegean:2,Europe_and_PonticSteppe:2,SubSaharan_Nubia_Swahili:2	none	none
+08_603432_603442_1	8	8	I12093 (-4945..-4726, Netherlands)	VK110 (800..1300, Iceland)	Europe_and_PonticSteppe:6,North_Africa_Canaries:2	none	none
+08_604626_604721_1	14	14	DA340 (-5317..-4852, Russia)	I11199 (1381..1635, Colombia)	Americas:2,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:4,Siberia_FarEast:2,South_Asia_Himalayas:2	none	none
+08_604861_604924_1	5	5	I11557 (-5826..-5631, USA)	I12724 (1226..1461, Argentina)	Americas:4,Europe_and_PonticSteppe:1	none	none
+08_604959_604999_1	19	19	NEO932 (-5850..-5500, Denmark)	I14738 (1150..1349, Germany_Medieval_Jewish-highEastEU)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Europe_and_PonticSteppe:14,South_Asia_Himalayas:1	2000-4999	none
+08_605064_605137_1	10	10	RISE664 (-2559..-2203, Russia)	RKC014 (550..800, Hungary)	CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:1,Europe_and_PonticSteppe:3,Siberia_FarEast:2	none	none
+08_606089_606096_1	17	17	I5099 (-4345..-4050, Hungary)	KRW011 (1100..1300, Ukraine)	Anatolia_Aegean:1,Europe_and_PonticSteppe:15,South_Caucasus:1	none	none
+08_610177_610187_1	16	16	C4774 (-3500..-1900, China)	I13835 (1544..1797, Albania)	East_SE_Asia:2,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:9	none	none
+08_613944_614014_1	17	17	I18658 (-5600..-4800, Hungary)	CGG_2_018920 (700..950, Slovakia)	Anatolia_Aegean:3,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:9,Siberia_FarEast:1,South_Caucasus:2	none	none
+08_614262_614332_1	7	7	I1732 (-5472..-5134, Ukraine)	cambridgeshire702 (900..1500, United Kingdom)	Europe_and_PonticSteppe:6,Siberia_FarEast:1	none	none
+08_615799_615823_1	10	10	I24280 (-5400..-5000, Austria)	I17412 (1400..1700, Kenya)	Anatolia_Aegean:2,Europe_and_PonticSteppe:6,SubSaharan_Nubia_Swahili:2	none	none
+08_617768_617822_1	10	10	I0854 (-6328..-6081, Turkey)	I17412 (1400..1700, Kenya)	Anatolia_Aegean:3,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:5,SubSaharan_Nubia_Swahili:1	none	none
+08_618093_618179_1	28	28	BOO003 (-2150..-1500, Russia)	BOU003 (1600..1950, Fiji)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:7,Oceania_Pacific_ISEA:19	500-1999	none
+08_618601_618687_1	9	9	I23648 (-5650..-5250, Russia)	S10_S13 (250..1000, Nepal)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:6,South_Asia_Himalayas:1	none	none
+08_618601_618687_2	5	5	I5236 (-8391..-7826, Serbia)	MGS140 (550..800, Austria)	Europe_and_PonticSteppe:3,Levant_NearEast_Iran:2	none	none
+08_618959_618980_1	13	13	I4438 (-5475..-5216, Latvia)	I12576 (700..1200, Haiti)	Americas:1,East_SE_Asia:6,Europe_and_PonticSteppe:5,SubSaharan_Nubia_Swahili:1	none	none
+08_623587_623792_1	8	8	RNI085 (-47700..-40250, Germany)	CSK061 (500..800, Austria)	Europe_and_PonticSteppe:8	none	none
+08_623693_623998_1	19	19	USR1 (-9800..-9250, USA)	BOU015 (1515..1950, Fiji)	Americas:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:8,Oceania_Pacific_ISEA:4,Siberia_FarEast:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:3	5000+	none
+08_623693_623998_2	15	15	DER002 (-5500..-4900, Germany)	I13872 (1550..1950, Kenya)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:13,SubSaharan_Nubia_Swahili:1	none	none
+08_624789_624811_1	10	10	I14819 (-3850..-3600, Russia)	I24605 (1300..1500, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:1,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+08_627784_627804_1	7	7	I11557 (-5826..-5631, USA)	I15173 (1196..1394, USA)	Americas:6,Europe_and_PonticSteppe:1	none	none
+08_628217_628238_1	21	21	I6740 (-5306..-4909, Russia)	I21475 (1354..1623, Kenya)	Anatolia_Aegean:1,Europe_and_PonticSteppe:15,Levant_NearEast_Iran:1,Siberia_FarEast:2,SubSaharan_Nubia_Swahili:2	2000-4999	none
+08_628614_628641_1	4	4	I10874 (-1377..-1059, Cameroon)	I21475 (1354..1623, Kenya)	Europe_and_PonticSteppe:2,SubSaharan_Nubia_Swahili:2	none	none
+08_632921_633120_1	16	16	I1947 (-8311..-7827, Iran)	OLN002 (600..1000, Mongolia)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:11,Levant_NearEast_Iran:1,Siberia_FarEast:2,South_Caucasus:1	none	none
+08_632921_633120_2	3	3	I5236 (-8391..-7826, Serbia)	MGS007 (550..800, Austria)	Europe_and_PonticSteppe:3	none	none
+08_634481_634816_1	24	24	I6068 (-5466..-5217, Russia)	I20143 (1100..1400, Turkey)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:21	2000-4999	none
+08_638136_638163_1	34	34	I5456 (-5579..-5419, Belize)	I10928 (1407..1642, Colombia)	Americas:29,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:1,SubSaharan_Nubia_Swahili:1	2000-4999	none
+08_638296_638311_1	36	36	C050 (-3001..-2700, China)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:5,Europe_and_PonticSteppe:6,Oceania_Pacific_ISEA:24	2000-4999	none
+08_643326_643526_1	18	18	I16543 (-4992..-4718, Hungary)	I20327 (1350..1650, Turkey)	Anatolia_Aegean:2,Europe_and_PonticSteppe:15,Levant_NearEast_Iran:1	none	none
+08_643326_643526_2	4	4	I4916 (-7135..-6590, Serbia)	MGS182 (550..800, Austria)	Europe_and_PonticSteppe:3,South_Asia_Himalayas:1	none	none
+08_643538_643605_1	14	14	C4778 (-3500..-1900, China)	BOU012 (1510..1900, Fiji)	East_SE_Asia:3,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:4,Siberia_FarEast:2,SubSaharan_Nubia_Swahili:1	none	none
+08_644449_644638_1	4	4	I2495 (-2660..-2295, Turkey)	CSK009 (500..800, Austria)	Anatolia_Aegean:1,Europe_and_PonticSteppe:2,South_Caucasus:1	none	none
+08_648187_648230_1	11	11	BLG-M13-6 (-6100..-4000, China)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	Americas:3,East_SE_Asia:1,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:3,Siberia_FarEast:1	none	none
+08_648226_648354_1	23	23	DER002 (-5500..-4900, Germany)	CGG_2_018924 (700..950, Slovakia)	Anatolia_Aegean:1,Europe_and_PonticSteppe:20,Levant_NearEast_Iran:1,Siberia_FarEast:1	none	none
+08_651700_651808_1	8	8	RISE1163 (-2991..-2674, Poland)	VK46 (1400..1700, Faroe Islands)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:5,South_Caucasus:1	none	none
+08_651852_651883_1	4	4	MAJ017 (-3011..-2704, Ukraine)	I21475 (1354..1623, Kenya)	Europe_and_PonticSteppe:3,SubSaharan_Nubia_Swahili:1	none	none
+08_654059_654145_1	10	10	KVH002 (-6543..-6258, Russia)	ST0083 (700..1050, Belgium)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Europe_and_PonticSteppe:5,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+08_657232_657253_1	8	8	I5279 (-3111..-2897, Russia)	ST0103 (892..1151, Belgium)	Europe_and_PonticSteppe:6,Siberia_FarEast:2	none	none
+08_657333_657368_1	27	27	I16015 (-5500..-4900, Slovakia)	CHV002 (1600..1900, Russia)	CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:24	2000-4999	none
+08_659840_659930_1	26	26	I1947 (-8311..-7827, Iran)	I25545 (1050..1450, Russia)	Anatolia_Aegean:1,East_SE_Asia:1,Europe_and_PonticSteppe:22,Levant_NearEast_Iran:1,South_Caucasus:1	5000+	none
+08_660322_660374_1	15	15	I4880 (-6100..-5725, Serbia)	ERI006 (1380..1640, Papua New Guinea)	East_SE_Asia:2,Europe_and_PonticSteppe:11,Oceania_Pacific_ISEA:1,Siberia_FarEast:1	none	none
+08_661071_661253_1	20	20	USR1 (-9800..-9250, USA)	TK5-2 (1230..1442, Mongolia)	Americas:2,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:11,Siberia_FarEast:2,South_Caucasus:1	5000+	none
+08_661944_661952_1	12	12	I0854 (-6328..-6081, Turkey)	I20570 (1365..1633, Turkey)	Anatolia_Aegean:2,Europe_and_PonticSteppe:10	none	none
+08_662661_662674_1	9	9	RISE670 (-2291..-1884, Russia)	I19384 (1250..1700, Kenya)	Europe_and_PonticSteppe:4,Siberia_FarEast:1,South_Caucasus:2,SubSaharan_Nubia_Swahili:2	none	none
+08_662727_662744_1	26	26	I1965 (-4137..-3797, Russia)	I24265 (1347..1621, Guam_Latte)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:3,Europe_and_PonticSteppe:10,Oceania_Pacific_ISEA:9,Siberia_FarEast:2,South_Asia_Himalayas:1	2000-4999	none
+08_663779_663834_1	14	14	I1947 (-8311..-7827, Iran)	VK156 (800..1100, Poland)	Anatolia_Aegean:4,Europe_and_PonticSteppe:7,Levant_NearEast_Iran:1,Siberia_FarEast:2	none	none
+08_663955_663966_1	9	9	I1965 (-4137..-3797, Russia)	TK4-5 (1200..1406, Mongolia)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:5,Oceania_Pacific_ISEA:1,Siberia_FarEast:1	none	none
+08_664577_664632_1	12	12	NEO236 (-5930..-5622, Russia)	S10_S13 (250..1000, Nepal)	Americas:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:3,Europe_and_PonticSteppe:3,Siberia_FarEast:3,South_Asia_Himalayas:1	none	none
+08_665958_666008_1	6	6	Aes11 (-3111..-2892, Switzerland)	I21475 (1354..1623, Kenya)	Europe_and_PonticSteppe:5,SubSaharan_Nubia_Swahili:1	none	none
+08_666078_666124_1	19	19	I16008 (-5500..-4900, Slovakia)	VEM016 (588..877, Croatia)	East_SE_Asia:1,Europe_and_PonticSteppe:15,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:2	500-1999	none
+08_666323_666345_1	23	23	DA248 (-5862..-5629, Russia)	I25542 (1180..1395, Russia)	CentralAsia_Steppe_Xinjiang:7,East_SE_Asia:4,Europe_and_PonticSteppe:9,Siberia_FarEast:3	2000-4999	none
+08_669071_669090_1	17	17	I11698 (-5730..-5483, Mongolia)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	Americas:1,CentralAsia_Steppe_Xinjiang:5,East_SE_Asia:1,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:4,South_Asia_Himalayas:1	none	none
+09_670585_670593_1	21	21	I5401 (-7176..-6699, Serbia)	win001 (1505..1679, Sweden)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:17,Levant_NearEast_Iran:1,SubSaharan_Nubia_Swahili:1	none	none
+09_670620_670625_1	17	17	I2138 (-7135..-6651, Russia)	TK4-5 (1200..1406, Mongolia)	CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:3,Europe_and_PonticSteppe:9,Siberia_FarEast:2	none	none
+09_671679_671751_1	8	8	I4635 (-3800..-3300, Turkmenistan)	TK4-5 (1200..1406, Mongolia)	CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:3,Europe_and_PonticSteppe:1,SubSaharan_Nubia_Swahili:1	none	none
+09_673472_673486_1	8	8	I14000 (-5722..-5418, Mongolia)	I15973 (1177..1384, Dominican Republic)	Americas:6,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1	none	none
+09_675892_675917_1	14	14	I4595 (-5829..-5638, Latvia)	COR001 (785..992, Italy)	Europe_and_PonticSteppe:14	none	none
+09_676266_676414_1	20	20	NE2 (-5397..-5048, Hungary)	I14741 (1185..1349, Germany_Medieval_Jewish-lowEastEU)	Americas:1,CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:3,Europe_and_PonticSteppe:11,South_Asia_Himalayas:1	500-1999	none
+09_677561_677571_1	5	5	I2139 (-7135..-6651, Russia)	MGS459 (550..800, Austria)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:1,Siberia_FarEast:2,South_Asia_Himalayas:1	none	none
+09_677716_677860_1	3	3	I0756 (900..1250, USA)	I22816 (1361..1630, Colombia)	Americas:3	none	none
+09_678022_678049_1	7	7	CGG_2_023676 (-710..-450, France)	LP114_3 (1000..1600, Portugal)	Europe_and_PonticSteppe:7	none	none
+09_681729_681738_1	9	9	USR1 (-9800..-9250, USA)	I24613 (1100..1500, Guam_Latte)	Americas:5,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:1	none	none
+09_682394_682451_1	9	9	DA341 (-5814..-5561, Russia)	APN005 (1521..1681, Tonga)	East_SE_Asia:1,Oceania_Pacific_ISEA:7,Siberia_FarEast:1	none	none
+09_683398_683562_1	15	15	NEO212 (-5819..-5565, Russia)	OLN011 (600..1000, Mongolia)	CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:8,Siberia_FarEast:3,South_Caucasus:1	none	none
+09_684047_684134_1	8	8	BNL008 (-2212..-1892, Czechia)	I24255 (1206..1401, Guam_Latte)	East_SE_Asia:1,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:2,SubSaharan_Nubia_Swahili:2	none	none
+09_685482_685530_1	13	13	I3594 (-2400..-2150, Germany)	GRO016 (800..1100, Netherlands)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:11,South_Caucasus:1	none	none
+09_686716_686831_1	9	9	USR1 (-9800..-9250, USA)	I12358 (1230..1650, Argentina)	Americas:5,CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:1	none	none
+09_688337_688376_1	14	14	MK5004 (-3500..-3000, Russia)	CGG_2_018924 (700..950, Slovakia)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:9,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+09_688937_688968_1	19	19	KH150610 (-3465..-3102, Germany)	BOU003 (1600..1950, Fiji)	Europe_and_PonticSteppe:8,Oceania_Pacific_ISEA:10,SubSaharan_Nubia_Swahili:1	none	none
+09_689592_689699_1	11	11	I11558 (-5824..-5631, USA)	I23710 (1225..1425, Mexico)	Americas:7,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:3	none	none
+09_690024_690106_1	9	9	I10963 (-5850..-5500, Russia)	RKF254 (450..850, Hungary)	CentralAsia_Steppe_Xinjiang:4,Europe_and_PonticSteppe:2,Siberia_FarEast:2,South_Asia_Himalayas:1	none	none
+09_692338_692374_1	30	30	I3387 (-3000..-2600, Russia)	I17412 (1400..1700, Kenya)	East_SE_Asia:3,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:22,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:2	2000-4999	none
+09_702396_702460_1	7	7	I21842 (-5600..-4750, Hungary)	NDW047 (900..1200, Germany)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:6	none	none
+09_703223_703251_1	8	8	RISE1165 (-3006..-2675, Poland)	RKF050 (450..700, Hungary)	Anatolia_Aegean:1,Europe_and_PonticSteppe:6,North_Africa_Canaries:1	none	none
+09_703967_703973_1	16	16	I6736 (-5087..-4797, Russia)	I13862 (1150..1349, Germany_Medieval_Jewish-highEastEU)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:11,Siberia_FarEast:2,South_Caucasus:1	none	none
+09_704979_705091_1	34	34	I6068 (-5466..-5217, Russia)	I22818 (1300..1700, Colombia)	Americas:13,Anatolia_Aegean:1,East_SE_Asia:11,Europe_and_PonticSteppe:3,Siberia_FarEast:2,South_Asia_Himalayas:2,SubSaharan_Nubia_Swahili:2	5000+	none
+09_707660_707719_1	33	33	STMM06 (-5850..-5450, China)	I24339 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	East_SE_Asia:9,Oceania_Pacific_ISEA:19,Siberia_FarEast:3,South_Asia_Himalayas:2	5000+	none
+09_708387_708426_1	15	15	I6069 (-5567..-5223, Russia)	MGS019 (550..800, Austria)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:14	none	none
+09_708441_708444_1	7	7	I10769 (-1650..-1450, Israel)	BOU001 (1712..1950, Fiji)	Europe_and_PonticSteppe:2,Levant_NearEast_Iran:1,Oceania_Pacific_ISEA:4	none	none
+09_709015_709073_1	20	20	I2075 (-5651..-5369, Russia)	ELY005 (300..1100, United Kingdom)	Europe_and_PonticSteppe:19,Siberia_FarEast:1	none	none
+09_709275_709498_1	9	9	KMM008 (-3450..-3099, Russia)	ERI006 (1380..1640, Papua New Guinea)	East_SE_Asia:5,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:1	none	none
+09_709543_709619_1	11	11	I17910 (-5300..-5050, Hungary)	I14741 (1185..1349, Germany_Medieval_Jewish-lowEastEU)	Anatolia_Aegean:1,Europe_and_PonticSteppe:9,Siberia_FarEast:1	none	none
+09_710898_710925_1	7	7	I12687 (-3004..-2701, Russia)	RKF026 (450..850, Hungary)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:3,SubSaharan_Nubia_Swahili:2	none	none
+09_714540_714591_1	3	3	KMM008 (-3450..-3099, Russia)	RKC014 (550..800, Hungary)	Europe_and_PonticSteppe:2,South_Caucasus:1	none	none
+09_715657_715662_1	12	12	I10963 (-5850..-5500, Russia)	I20680 (300..600, United Kingdom)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:3,Siberia_FarEast:5,SubSaharan_Nubia_Swahili:1	none	none
+09_716555_716577_1	9	9	I11696 (-5732..-5484, Mongolia)	I21475 (1354..1623, Kenya)	Americas:1,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:3,Europe_and_PonticSteppe:2,SubSaharan_Nubia_Swahili:1	none	none
+09_716755_716850_1	17	17	I16015 (-5500..-4900, Slovakia)	AHPS207W (600..900, Hungary)	Europe_and_PonticSteppe:17	none	none
+09_719874_719988_1	5	5	RNI080 (-47700..-40250, Germany)	I13872 (1550..1950, Kenya)	Europe_and_PonticSteppe:3,SubSaharan_Nubia_Swahili:2	none	none
+09_720887_720891_1	3	3	I10873 (-1317..-1055, Cameroon)	I17412 (1400..1700, Kenya)	Europe_and_PonticSteppe:1,SubSaharan_Nubia_Swahili:2	none	none
+09_721035_721055_1	2	2	I23672 (-2931..-2466, Colombia)	333B (1200..1400, Mexico)	Americas:2	none	none
+09_721035_721055_2	23	23	I2138 (-7135..-6651, Russia)	KFJ047 (600..850, Hungary)	CentralAsia_Steppe_Xinjiang:5,East_SE_Asia:1,Europe_and_PonticSteppe:9,Siberia_FarEast:7,SubSaharan_Nubia_Swahili:1	5000+	none
+09_723035_723156_1	8	8	KH150626 (-3450..-3050, Germany)	WBK15 (-145..120, United Kingdom)	Europe_and_PonticSteppe:6,South_Caucasus:1,SubSaharan_Nubia_Swahili:1	none	none
+09_723445_723489_1	17	17	I11696 (-5732..-5484, Mongolia)	I0750 (900..1250, USA)	Americas:2,CentralAsia_Steppe_Xinjiang:6,East_SE_Asia:2,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:1,Siberia_FarEast:1	none	none
+09_723976_724078_1	14	14	I12628 (-4058..-3798, Russia)	I13872 (1550..1950, Kenya)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:5,Siberia_FarEast:1,South_Asia_Himalayas:1,South_Caucasus:2,SubSaharan_Nubia_Swahili:2	none	none
+09_723976_724078_2	14	14	I4914 (-6460..-5986, Serbia)	CGG_2_018920 (700..950, Slovakia)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:8,Siberia_FarEast:2,South_Asia_Himalayas:1	none	none
+09_726365_726384_1	8	8	I18657 (-5410..-5071, Hungary)	LEO105 (550..800, Austria)	Europe_and_PonticSteppe:6,SubSaharan_Nubia_Swahili:2	none	none
+10_730072_730119_1	5	5	PLTM311 (-2301..-1984, China)	RKF150 (550..900, Hungary)	Anatolia_Aegean:1,East_SE_Asia:2,Europe_and_PonticSteppe:1,SubSaharan_Nubia_Swahili:1	none	none
+10_732665_732672_1	52	52	BLG-M13-86 (-6100..-4000, China)	I11199 (1381..1635, Colombia)	Americas:32,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:4,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:12,Siberia_FarEast:1	2000-4999	none
+10_732919_732942_1	8	8	I29883 (-5309..-5005, Hungary)	VK238 (1400..1700, Faroe Islands)	East_SE_Asia:1,Europe_and_PonticSteppe:7	none	none
+10_733559_733659_1	9	9	MX191 (-2937..-2472, Switzerland)	I19105 (700..1000, Russia)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:8	none	none
+10_734910_735056_1	11	11	KH150204_KH150634 (-3452..-3099, Germany)	I12514 (925..1160, Spain)	Europe_and_PonticSteppe:11	none	none
+10_735504_735513_1	24	24	RNI085 (-47700..-40250, Germany)	CHV002 (1600..1900, Russia)	East_SE_Asia:3,Europe_and_PonticSteppe:11,Oceania_Pacific_ISEA:10	2000-4999	none
+10_735541_735614_1	15	15	DER018 (-5500..-4900, Germany)	GRO015 (900..1050, Netherlands)	Anatolia_Aegean:2,East_SE_Asia:3,Europe_and_PonticSteppe:10	none	none
+10_736122_736160_1	6	6	I5107 (-4341..-4050, Hungary)	NDW053 (900..1200, Germany)	Europe_and_PonticSteppe:6	none	none
+10_736541_736553_1	34	34	I2139 (-7135..-6651, Russia)	I20327 (1350..1650, Turkey)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:7,East_SE_Asia:4,Europe_and_PonticSteppe:11,Siberia_FarEast:8,South_Asia_Himalayas:3	5000+	none
+10_737581_737598_1	3	3	C050 (-3001..-2700, China)	I20440 (-1363..-1121, Armenia)	East_SE_Asia:2,South_Caucasus:1	none	none
+10_738190_738235_1	8	8	QLSZ8 (-550..-200, China)	ROQ13 (1248..1348, Spain)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:1	none	none
+10_738609_738631_1	16	16	I2138 (-7135..-6651, Russia)	C5164 (800..1200, China)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:8,Europe_and_PonticSteppe:2,Siberia_FarEast:3,South_Asia_Himalayas:1	none	none
+10_739040_739082_1	15	15	I11696 (-5732..-5484, Mongolia)	I24582 (1200..1650, Guam_Latte)	CentralAsia_Steppe_Xinjiang:5,East_SE_Asia:4,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:3,SubSaharan_Nubia_Swahili:1	none	none
+10_739048_739091_1	21	21	I2075 (-5651..-5369, Russia)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	Americas:2,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:3,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:10,Siberia_FarEast:3	2000-4999	none
+10_741547_741618_1	25	25	BLG-M13-6 (-6100..-4000, China)	BOU001 (1712..1950, Fiji)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:5,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:11,Siberia_FarEast:2,South_Asia_Himalayas:2	2000-4999	none
+10_742466_742641_1	5	5	I7290 (-2600..-2000, Czechia)	I13864 (1150..1349, Germany_Medieval_Jewish-lowEastEU)	Europe_and_PonticSteppe:4,North_Africa_Canaries:1	none	none
+10_742638_742920_1	29	29	I23648 (-5650..-5250, Russia)	I13872 (1550..1950, Kenya)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:16,South_Caucasus:3,SubSaharan_Nubia_Swahili:7	2000-4999	none
+10_742638_742920_2	14	14	I4438 (-5475..-5216, Latvia)	GRK001 (936..1164, Poland)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:12,South_Caucasus:1	none	none
+10_743534_743634_1	12	12	JBT009 (-555..-183, Brazil)	I22816 (1361..1630, Colombia)	Americas:11,Europe_and_PonticSteppe:1	none	none
+10_744488_744493_1	10	10	XingyiW4 (-2045..-1773, China)	BOU003 (1600..1950, Fiji)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:3,Oceania_Pacific_ISEA:4,SubSaharan_Nubia_Swahili:2	none	none
+10_745135_745151_1	9	9	I20314 (-4542..-4266, Russia)	I24610 (1401..1641, Guam_Latte)	Americas:1,East_SE_Asia:1,Oceania_Pacific_ISEA:6,Siberia_FarEast:1	none	none
+10_745682_745838_1	14	14	NEO212 (-5819..-5565, Russia)	I24511 (1200..1800, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:3,Europe_and_PonticSteppe:6,Oceania_Pacific_ISEA:3,South_Asia_Himalayas:1	none	none
+10_746984_747091_1	3	3	I3703 (-1650..-1150, Jordan)	RKF255 (450..850, Hungary)	East_SE_Asia:1,Europe_and_PonticSteppe:1,Levant_NearEast_Iran:1	none	none
+10_747805_747810_1	11	11	I10874 (-1377..-1059, Cameroon)	I24519 (1200..1550, Guam_Latte)	East_SE_Asia:6,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	none	none
+10_748415_748487_1	8	8	I18640 (-5350..-4950, Hungary)	I20329 (1350..1650, Turkey)	Anatolia_Aegean:1,Europe_and_PonticSteppe:7	none	none
+10_756052_756172_1	8	8	I12757 (-447..-66, Argentina)	I0751 (1057..1225, USA)	Americas:7,East_SE_Asia:1	none	none
+10_760403_760413_1	19	19	I5402 (-6461..-6050, Serbia)	VK240 (1400..1700, Faroe Islands)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:15,SubSaharan_Nubia_Swahili:1	5000+	none
+10_762993_763002_1	5	5	I23654 (-3011..-2881, Russia)	CGG_2_018917 (546..675, Slovakia)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:2,South_Asia_Himalayas:2	none	none
+10_764692_764824_1	0	0	.	.	.	none	none
+10_765268_765314_1	25	25	STMM06 (-5850..-5450, China)	NBR003 (1350..1640, Papua New Guinea)	Americas:5,CentralAsia_Steppe_Xinjiang:6,East_SE_Asia:2,Europe_and_PonticSteppe:8,Oceania_Pacific_ISEA:2,Siberia_FarEast:2	2000-4999	none
+10_765950_765963_1	10	10	Aes10 (-3012..-2784, Switzerland)	MGS174 (550..800, Austria)	Anatolia_Aegean:3,Europe_and_PonticSteppe:4,Levant_NearEast_Iran:1,Siberia_FarEast:2	none	none
+10_767081_767130_1	12	12	KH150204_KH150634 (-3452..-3099, Germany)	cambridgeshire905 (900..1500, United Kingdom)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:8,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+10_768305_768329_1	11	11	DA248 (-5862..-5629, Russia)	C5171 (1078..1276, China)	CentralAsia_Steppe_Xinjiang:5,East_SE_Asia:3,Europe_and_PonticSteppe:1,Siberia_FarEast:2	none	none
+10_768460_768570_1	5	5	I14154 (-5000..-4300, Hungary)	MGS255 (550..800, Austria)	Europe_and_PonticSteppe:5	none	none
+10_769780_770006_1	15	15	I2139 (-7135..-6651, Russia)	VK102 (800..1300, Iceland)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:10,North_Africa_Canaries:2,Siberia_FarEast:1	none	none
+10_769780_770006_2	19	19	I0843 (-6115..-5789, Spain)	ST0011 (800..1250, Belgium)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:16,Siberia_FarEast:1	2000-4999	none
+10_771780_771807_1	15	15	DER002 (-5500..-4900, Germany)	cambridgeshire905 (900..1500, United Kingdom)	Anatolia_Aegean:1,Europe_and_PonticSteppe:14	none	none
+10_772111_772170_1	15	15	I20189 (-5411..-5073, Russia)	win001 (1505..1679, Sweden)	East_SE_Asia:1,Europe_and_PonticSteppe:12,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+10_774585_774593_1	4	4	C4774 (-3500..-1900, China)	HNF052 (350..600, Hungary)	East_SE_Asia:2,Europe_and_PonticSteppe:2	none	none
+10_776385_776477_1	4	4	STB001 (-2954..-2576, Russia)	C5171 (1078..1276, China)	East_SE_Asia:1,Europe_and_PonticSteppe:2,Siberia_FarEast:1	none	none
+10_776655_776670_1	6	6	I10016 (-5000..-4400, Hungary)	KRW011 (1100..1300, Ukraine)	Europe_and_PonticSteppe:6	none	none
+10_777827_777903_1	7	7	I14000 (-5722..-5418, Mongolia)	BRE013 (32..323, Kazakhstan)	CentralAsia_Steppe_Xinjiang:5,East_SE_Asia:1,Siberia_FarEast:1	none	none
+10_778653_778698_1	9	9	C4774 (-3500..-1900, China)	ERI006 (1380..1640, Papua New Guinea)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:4,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:1,South_Asia_Himalayas:1	none	none
+10_778653_778698_2	14	14	XingyiW4 (-2045..-1773, China)	I13872 (1550..1950, Kenya)	East_SE_Asia:4,Oceania_Pacific_ISEA:2,South_Asia_Himalayas:3,SubSaharan_Nubia_Swahili:5	none	none
+10_779135_779139_1	7	7	NEO236 (-5930..-5622, Russia)	I24243 (1300..1600, Guam_Latte)	East_SE_Asia:1,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:2,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:2	none	none
+10_781018_781081_1	25	25	KH150610 (-3465..-3102, Germany)	VK46 (1400..1700, Faroe Islands)	Anatolia_Aegean:2,Europe_and_PonticSteppe:22,South_Caucasus:1	2000-4999	none
+10_781387_781460_1	10	10	I12459 (-1100..-800, Pakistan)	I14847 (1150..1349, Germany_Medieval_Jewish-highEastEU)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:7,South_Asia_Himalayas:1	none	none
+10_781545_781669_1	15	15	I4634 (-3412..-2920, Turkmenistan)	I24610 (1401..1641, Guam_Latte)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:3,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:5,SubSaharan_Nubia_Swahili:2	none	none
+10_785497_785509_1	14	14	BLG-M13-4 (-6100..-4000, China)	KFJ029 (550..850, Hungary)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:3,Europe_and_PonticSteppe:6,North_Africa_Canaries:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:2	none	none
+10_785714_785723_1	12	12	TRM006 (-2962..-2573, Czechia)	I20327 (1350..1650, Turkey)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:9,South_Asia_Himalayas:1	none	none
+10_786555_786620_1	21	21	NEO212 (-5819..-5565, Russia)	CHV001 (1600..1900, Russia)	Europe_and_PonticSteppe:20,South_Caucasus:1	2000-4999	none
+10_786733_786755_1	24	24	GS1693 (-3150..-2750, China)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:15,Siberia_FarEast:1	500-1999	none
+10_787107_787131_1	1	1	I10874 (-1377..-1059, Cameroon)	I10874 (-1377..-1059, Cameroon)	SubSaharan_Nubia_Swahili:1	none	none
+10_787554_787580_1	43	43	I2323 (-6164..-5846, Iran)	I13872 (1550..1950, Kenya)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:33,Levant_NearEast_Iran:2,South_Caucasus:2,SubSaharan_Nubia_Swahili:2	5000+	none
+10_787782_787863_1	7	7	I23672 (-2931..-2466, Colombia)	I12358 (1230..1650, Argentina)	Americas:3,East_SE_Asia:2,Oceania_Pacific_ISEA:2	none	none
+10_788177_788217_1	12	12	BLG-M13-14 (-6100..-4000, China)	I0751 (1057..1225, USA)	Americas:3,East_SE_Asia:5,Europe_and_PonticSteppe:1,Siberia_FarEast:3	none	none
+10_789563_789599_1	12	12	I4880 (-6100..-5725, Serbia)	I13862 (1150..1349, Germany_Medieval_Jewish-highEastEU)	Europe_and_PonticSteppe:11,Siberia_FarEast:1	none	none
+10_789770_789921_1	32	32	NEO236 (-5930..-5622, Russia)	ROQ4 (1248..1348, Spain)	CentralAsia_Steppe_Xinjiang:5,East_SE_Asia:10,Europe_and_PonticSteppe:9,Levant_NearEast_Iran:2,Siberia_FarEast:3,South_Asia_Himalayas:2,SubSaharan_Nubia_Swahili:1	2000-4999	none
+11_798663_798706_1	11	11	MX280 (-2211..-1897, Germany)	ROQ5 (1248..1348, Spain)	Europe_and_PonticSteppe:6,North_Africa_Canaries:2,South_Caucasus:3	none	none
+11_798814_798855_1	5	5	I32868 (-3200..-2800, Russia)	I34980 (953..1216, Croatia)	Europe_and_PonticSteppe:5	none	none
+11_799823_799907_1	17	17	DER003 (-5500..-4900, Germany)	I13835 (1544..1797, Albania)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:15	none	none
+11_800523_800590_1	5	5	I6718 (-1715..-1466, Russia)	VK354 (792..1153, Sweden)	Europe_and_PonticSteppe:4,Siberia_FarEast:1	none	none
+11_800852_800875_1	15	15	I14180 (-5500..-4900, Slovakia)	I13835 (1544..1797, Albania)	Europe_and_PonticSteppe:15	none	none
+11_801940_802005_1	10	10	I3954 (-2974..-2586, Russia)	ROQ4 (1248..1348, Spain)	Europe_and_PonticSteppe:7,Siberia_FarEast:3	none	none
+11_805349_805494_1	7	7	NEO236 (-5930..-5622, Russia)	I10928 (1407..1642, Colombia)	Americas:4,East_SE_Asia:1,Europe_and_PonticSteppe:1,Siberia_FarEast:1	none	none
+11_805549_805616_1	24	24	NEO236 (-5930..-5622, Russia)	I13872 (1550..1950, Kenya)	Americas:3,CentralAsia_Steppe_Xinjiang:6,East_SE_Asia:4,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:3,Siberia_FarEast:2,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:3	500-1999	none
+11_807766_807774_1	18	18	I0736 (-6600..-6200, Turkey)	I6336 (673..978, Sudan)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:15,SubSaharan_Nubia_Swahili:1	none	none
+11_807813_807848_1	18	18	I2139 (-7135..-6651, Russia)	I22813 (1300..1700, Colombia)	Americas:10,Europe_and_PonticSteppe:5,Siberia_FarEast:2,South_Caucasus:1	none	none
+11_808824_808912_1	19	19	tev001 (-5613..-5235, France)	I17412 (1400..1700, Kenya)	Anatolia_Aegean:2,Europe_and_PonticSteppe:13,South_Caucasus:1,SubSaharan_Nubia_Swahili:3	2000-4999	none
+11_808988_809081_1	2	2	I32501 (-3100..-2600, Russia)	CSK041 (500..800, Austria)	Europe_and_PonticSteppe:1,Siberia_FarEast:1	none	none
+11_808988_809081_2	3	3	I3394 (-2000..-1400, Russia)	DRU015 (500..900, Germany)	Europe_and_PonticSteppe:2,Siberia_FarEast:1	none	none
+11_809208_809322_1	11	11	I14154 (-5000..-4300, Hungary)	VK244 (1400..1700, Faroe Islands)	Europe_and_PonticSteppe:9,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	none	none
+11_809208_809322_2	16	16	XingyiM12 (-2762..-2468, China)	I24582 (1200..1650, Guam_Latte)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:4,Europe_and_PonticSteppe:6,Oceania_Pacific_ISEA:3,South_Caucasus:1	none	none
+11_814341_814350_1	13	13	I11558 (-5824..-5631, USA)	I13835 (1544..1797, Albania)	Americas:7,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:3,Siberia_FarEast:1	none	none
+11_814374_814471_1	9	9	USR1 (-9800..-9250, USA)	CGG_2_018917 (546..675, Slovakia)	Americas:2,Europe_and_PonticSteppe:7	none	none
+11_814374_814471_2	6	6	I12987 (-1100..-800, Pakistan)	I13835 (1544..1797, Albania)	Europe_and_PonticSteppe:5,South_Asia_Himalayas:1	none	none
+11_815879_815885_1	11	11	RNI080 (-47700..-40250, Germany)	SDN016 (800..1200, Germany)	CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:6,Levant_NearEast_Iran:1,South_Asia_Himalayas:1	none	none
+11_816002_816009_1	10	10	MX209 (-3400..-3050, Switzerland)	VK483 (574..877, Estonia)	Europe_and_PonticSteppe:7,Levant_NearEast_Iran:2,South_Asia_Himalayas:1	none	none
+11_816417_816582_1	12	12	I2139 (-7135..-6651, Russia)	SB604 (1050..1250, United Kingdom)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:6,Siberia_FarEast:4,South_Caucasus:1	none	none
+11_821751_821764_1	8	8	BLSM45 (-3453..-3093, China)	I17412 (1400..1700, Kenya)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,South_Asia_Himalayas:2,SubSaharan_Nubia_Swahili:4	none	none
+11_822566_822713_1	31	31	NEO560 (-6451..-6072, Russia)	BOU012 (1510..1900, Fiji)	Americas:1,Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:5,East_SE_Asia:5,Europe_and_PonticSteppe:14,Levant_NearEast_Iran:1,Oceania_Pacific_ISEA:3,Siberia_FarEast:1	5000+	none
+11_823459_823471_1	30	30	I20314 (-4542..-4266, Russia)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	East_SE_Asia:6,Oceania_Pacific_ISEA:22,Siberia_FarEast:2	5000+	none
+11_824664_824881_1	15	15	DA340 (-5317..-4852, Russia)	I24260 (1200..1650, Guam_Latte)	Americas:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:3,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:1,Siberia_FarEast:6	none	none
+11_826176_826320_1	17	17	I4114 (-5574..-5324, Ukraine)	I13862 (1150..1349, Germany_Medieval_Jewish-highEastEU)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:14,South_Caucasus:1,SubSaharan_Nubia_Swahili:1	none	none
+11_826364_826379_1	11	11	BQ4582 (-3611..-3424, China)	CHV001 (1600..1900, Russia)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:7,Europe_and_PonticSteppe:1,South_Asia_Himalayas:1	none	none
+11_828921_828945_1	8	8	NEO236 (-5930..-5622, Russia)	ROQ13 (1248..1348, Spain)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:5,Siberia_FarEast:2	none	none
+11_829346_829450_1	13	13	I29568 (-3000..-2600, Russia)	win002 (1578..1680, Sweden)	Europe_and_PonticSteppe:10,Levant_NearEast_Iran:1,South_Caucasus:1,SubSaharan_Nubia_Swahili:1	none	none
+11_829798_829864_1	20	20	I1947 (-8311..-7827, Iran)	BOU012 (1510..1900, Fiji)	Europe_and_PonticSteppe:17,Levant_NearEast_Iran:2,Oceania_Pacific_ISEA:1	5000+	none
+11_832515_832718_1	21	21	USR1 (-9800..-9250, USA)	I24511 (1200..1800, USA_NorthernMariana_Latte_Chamoru)	Americas:2,CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:2,Europe_and_PonticSteppe:9,Oceania_Pacific_ISEA:2,Siberia_FarEast:3	5000+	none
+11_832727_832735_1	6	6	C4778 (-3500..-1900, China)	MGS267 (550..800, Austria)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:3	none	none
+11_833499_833533_1	14	14	I1947 (-8311..-7827, Iran)	ldo038 (400..1000, Spain)	Anatolia_Aegean:1,Europe_and_PonticSteppe:11,Levant_NearEast_Iran:1,South_Asia_Himalayas:1	none	none
+11_833592_833605_1	11	11	I2133 (-2723..-2458, Russia)	I25545 (1050..1450, Russia)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:7,Levant_NearEast_Iran:1,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+11_833643_833674_1	5	5	DER002 (-5500..-4900, Germany)	I21475 (1354..1623, Kenya)	Europe_and_PonticSteppe:4,SubSaharan_Nubia_Swahili:1	none	none
+11_834229_834237_1	17	17	I23651 (-5550..-5200, Russia)	VK102 (800..1300, Iceland)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:4,Europe_and_PonticSteppe:11,Siberia_FarEast:1	none	none
+11_834523_834723_1	11	11	YPN030 (100..450, Thailand)	I24265 (1347..1621, Guam_Latte)	East_SE_Asia:1,Oceania_Pacific_ISEA:10	none	none
+11_834540_834579_1	11	11	I17950 (-5450..-4950, Hungary)	I24605 (1300..1500, USA_NorthernMariana_Latte_Chamoru)	Anatolia_Aegean:1,Europe_and_PonticSteppe:2,Levant_NearEast_Iran:3,Oceania_Pacific_ISEA:5	none	none
+11_834722_834883_1	5	5	I5402 (-6461..-6050, Serbia)	MGS286 (550..800, Austria)	Europe_and_PonticSteppe:5	none	none
+11_834722_834883_2	8	8	NEO932 (-5850..-5500, Denmark)	TK5-2 (1230..1442, Mongolia)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:6	none	none
+11_836100_836136_1	12	12	DA341 (-5814..-5561, Russia)	KFJ047 (600..850, Hungary)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:6,Siberia_FarEast:2,SubSaharan_Nubia_Swahili:1	none	none
+11_838665_838686_1	23	23	I10006 (-4450..-4000, Hungary)	cambridgeshire936 (900..1500, United Kingdom)	Anatolia_Aegean:1,Europe_and_PonticSteppe:18,Siberia_FarEast:2,South_Caucasus:2	2000-4999	none
+11_839326_839383_1	8	8	HGC033 (-2400..-1900, Greece)	MGS320 (550..800, Austria)	Anatolia_Aegean:2,Europe_and_PonticSteppe:4,Levant_NearEast_Iran:2	none	none
+11_840949_841015_1	2	2	R12246 (458..639, Lebanon)	CGG_2_018917 (546..675, Slovakia)	Europe_and_PonticSteppe:1,Levant_NearEast_Iran:1	none	none
+11_841837_841873_1	26	26	NEO236 (-5930..-5622, Russia)	I13872 (1550..1950, Kenya)	CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:5,Europe_and_PonticSteppe:9,Oceania_Pacific_ISEA:1,Siberia_FarEast:2,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:5	2000-4999	none
+11_844670_844728_1	9	9	DA341 (-5814..-5561, Russia)	I24240 (1100..1400, Guam_Latte)	East_SE_Asia:3,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:1,Siberia_FarEast:2	none	none
+11_844738_844749_1	9	9	RNI081 (-47700..-40250, Germany)	I24518 (1314..1444, Guam_Latte)	East_SE_Asia:3,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:3,Siberia_FarEast:1,South_Asia_Himalayas:1	none	none
+11_845910_845959_1	44	44	I10963 (-5850..-5500, Russia)	VK44 (1400..1700, Faroe Islands)	Americas:6,East_SE_Asia:9,Europe_and_PonticSteppe:12,Oceania_Pacific_ISEA:16,Siberia_FarEast:1	5000+	none
+11_846052_846076_1	28	28	I4626 (-5938..-5631, Latvia)	I17412 (1400..1700, Kenya)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:5,Europe_and_PonticSteppe:19,Levant_NearEast_Iran:1,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	2000-4999	none
+11_847002_847045_1	11	11	USR1 (-9800..-9250, USA)	KUP017 (600..850, Hungary)	Americas:1,CentralAsia_Steppe_Xinjiang:4,Europe_and_PonticSteppe:5,Siberia_FarEast:1	none	none
+11_851086_851110_1	8	8	Aes13 (-3113..-2900, Switzerland)	SB604 (1050..1250, United Kingdom)	Anatolia_Aegean:1,Europe_and_PonticSteppe:5,Levant_NearEast_Iran:2	none	none
+11_854684_854695_1	18	18	I11696 (-5732..-5484, Mongolia)	I24610 (1401..1641, Guam_Latte)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:6,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:8,Siberia_FarEast:1	none	none
+11_854741_854748_1	11	11	I6068 (-5466..-5217, Russia)	I21475 (1354..1623, Kenya)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:7,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:2	none	none
+11_854855_854872_1	20	20	I1717 (-4700..-4400, Russia)	ROQ4 (1248..1348, Spain)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:16,South_Caucasus:2	none	none
+11_855346_855363_1	7	7	C4127 (-490..-202, China)	I19107 (700..1000, Russia)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:6	none	none
+12_856663_856682_1	15	15	I21842 (-5600..-4750, Hungary)	OBM029 (800..1100, Germany)	Anatolia_Aegean:1,Europe_and_PonticSteppe:11,Levant_NearEast_Iran:1,South_Caucasus:2	none	none
+12_864438_864570_1	22	22	C4774 (-3500..-1900, China)	I24610 (1401..1641, Guam_Latte)	CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:2,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:8,Siberia_FarEast:2,SubSaharan_Nubia_Swahili:1	500-1999	none
+12_865124_865170_1	26	26	NEO236 (-5930..-5622, Russia)	I22813 (1300..1700, Colombia)	Americas:3,CentralAsia_Steppe_Xinjiang:6,East_SE_Asia:5,Europe_and_PonticSteppe:8,Siberia_FarEast:4	5000+	none
+12_865590_865600_1	7	7	I2323 (-6164..-5846, Iran)	KUP017 (600..850, Hungary)	Europe_and_PonticSteppe:5,Levant_NearEast_Iran:1,South_Caucasus:1	none	none
+12_868554_868579_1	13	13	USR1 (-9800..-9250, USA)	I22818 (1300..1700, Colombia)	Americas:7,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Oceania_Pacific_ISEA:3,Siberia_FarEast:1	none	none
+12_869866_869873_1	12	12	DER006 (-5500..-4900, Germany)	VK240 (1400..1700, Faroe Islands)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:9,North_Africa_Canaries:2	none	none
+12_870449_870565_1	13	13	I16008 (-5500..-4900, Slovakia)	KRW006 (1100..1300, Ukraine)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:11	none	none
+12_871505_871736_1	21	21	BLSM27S (-3650..-3050, China)	I22816 (1361..1630, Colombia)	Americas:11,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:3	2000-4999	none
+12_871505_871736_2	17	17	I11696 (-5732..-5484, Mongolia)	I24610 (1401..1641, Guam_Latte)	CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:3,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:5,Siberia_FarEast:3	none	none
+12_871589_871596_1	0	0	.	.	.	none	none
+12_871683_871754_1	3	3	NEO733 (-5399..-5063, Denmark)	cambridgeshire911 (900..1500, United Kingdom)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:2	none	none
+12_874601_874641_1	3	3	I8456 (-4778..-4494, Russia)	I13865 (1150..1349, Germany_Medieval_Jewish-lowEastEU)	Europe_and_PonticSteppe:3	none	none
+12_874826_875112_1	28	28	NEO236 (-5930..-5622, Russia)	C3426 (900..1250, China)	CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:13,Europe_and_PonticSteppe:7,Siberia_FarEast:4	2000-4999	none
+12_875843_875869_1	37	37	I2138 (-7135..-6651, Russia)	I11199 (1381..1635, Colombia)	Americas:18,CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:5,Europe_and_PonticSteppe:5,Siberia_FarEast:5	5000+	none
+12_875925_876083_1	25	25	I25161 (-3000..-2500, Russia)	I13872 (1550..1950, Kenya)	Anatolia_Aegean:1,Europe_and_PonticSteppe:20,Siberia_FarEast:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:2	2000-4999	none
+12_876253_876430_1	18	18	RNI080 (-47700..-40250, Germany)	I22816 (1361..1630, Colombia)	Americas:5,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:5,Europe_and_PonticSteppe:6,Siberia_FarEast:1	none	none
+12_880082_880095_1	10	10	I20314 (-4542..-4266, Russia)	I24511 (1200..1800, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:2,Siberia_FarEast:3,SubSaharan_Nubia_Swahili:1	none	none
+12_880967_881079_1	5	5	SIG027 (350..650, Fiji)	APN005 (1521..1681, Tonga)	Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:4	none	none
+12_884693_884807_1	12	12	BLSM45 (-3453..-3093, China)	I22818 (1300..1700, Colombia)	Americas:6,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:4,Siberia_FarEast:1	none	none
+12_887472_887485_1	14	14	DA341 (-5814..-5561, Russia)	I17412 (1400..1700, Kenya)	CentralAsia_Steppe_Xinjiang:4,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:1,Siberia_FarEast:1,South_Caucasus:1,SubSaharan_Nubia_Swahili:3	none	none
+12_891763_892152_1	3	3	I6590 (-2600..-2000, Germany)	WBK05 (-74..205, United Kingdom)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:2	none	none
+12_893007_893341_1	13	13	tev003_France (-5712..-5329, France)	HAD004 (300..1100, United Kingdom)	Europe_and_PonticSteppe:12,SubSaharan_Nubia_Swahili:1	none	none
+12_893139_893214_1	4	4	I1965 (-4137..-3797, Russia)	OLN009 (600..1050, Mongolia)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Siberia_FarEast:2	none	none
+12_893267_893299_1	9	9	I18662 (-5600..-4750, Hungary)	RKC015 (550..900, Hungary)	East_SE_Asia:3,Europe_and_PonticSteppe:4,South_Asia_Himalayas:2	none	none
+12_894359_894417_1	12	12	I7960 (-2250..-1850, Czechia)	BOU003 (1600..1950, Fiji)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:7,Oceania_Pacific_ISEA:2,South_Asia_Himalayas:1	none	none
+12_895167_895222_1	9	9	BLG-M13-14 (-6100..-4000, China)	I24519 (1200..1550, Guam_Latte)	Americas:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:3,Oceania_Pacific_ISEA:1,Siberia_FarEast:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	none	none
+12_899375_899449_1	10	10	NEO555 (-6740..-6461, Russia)	RKF183 (450..700, Hungary)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:8	none	none
+12_900934_901045_1	5	5	I6068 (-5466..-5217, Russia)	SB676 (1050..1250, United Kingdom)	East_SE_Asia:3,Europe_and_PonticSteppe:2	none	none
+12_900957_900972_1	16	16	I2138 (-7135..-6651, Russia)	A1811 (600..800, Hungary)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:6,Europe_and_PonticSteppe:5,Siberia_FarEast:4	none	none
+12_902517_902682_1	53	53	USR1 (-9800..-9250, USA)	I24610 (1401..1641, Guam_Latte)	Americas:12,CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:8,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:26,South_Asia_Himalayas:2	5000+	none
+12_904240_904312_1	25	25	I18659 (-5600..-4750, Hungary)	BOU008 (1450..1900, Fiji)	Americas:3,Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:11,Oceania_Pacific_ISEA:1,Siberia_FarEast:2,SubSaharan_Nubia_Swahili:2	2000-4999	none
+12_905254_905351_1	25	25	I4551 (-5888..-5663, Latvia)	ST1248 (1426..1799, Belgium)	Europe_and_PonticSteppe:25	2000-4999	none
+12_908864_908871_1	17	17	I17940 (-5450..-5000, Hungary)	I13611 (1250..1550, Kenya)	Anatolia_Aegean:1,Europe_and_PonticSteppe:14,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	none	none
+12_909571_909582_1	1	1	I37257 (300..500, Spain)	I37257 (300..500, Spain)	Europe_and_PonticSteppe:1	none	none
+12_909740_909771_1	4	4	I4886 (-2370..-2039, Czechia)	OLN011 (600..1000, Mongolia)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:1,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+12_911924_911955_1	26	26	NEO238 (-5812..-5484, Russia)	NBR010 (1410..1800, Papua New Guinea)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:3,Europe_and_PonticSteppe:11,Oceania_Pacific_ISEA:6,Siberia_FarEast:4,SubSaharan_Nubia_Swahili:1	2000-4999	none
+13_917991_917997_1	11	11	I4916 (-7135..-6590, Serbia)	ST0348 (1500..1800, Belgium)	Europe_and_PonticSteppe:9,Siberia_FarEast:1,South_Caucasus:1	none	none
+13_918851_918867_1	19	19	BLG-M13-6 (-6100..-4000, China)	BOU014 (1539..1950, Fiji)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:12,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:3	none	none
+13_923614_923659_1	26	26	I6736 (-5087..-4797, Russia)	I17412 (1400..1700, Kenya)	CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:2,Europe_and_PonticSteppe:12,Levant_NearEast_Iran:1,South_Caucasus:5,SubSaharan_Nubia_Swahili:3	2000-4999	none
+13_926104_926181_1	15	15	I6728 (-3176..-2912, Russia)	I13835 (1544..1797, Albania)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:12,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+13_929995_930186_1	13	13	I11696 (-5732..-5484, Mongolia)	I19401 (1335..1479, Kenya)	Americas:2,CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:6,South_Caucasus:1,SubSaharan_Nubia_Swahili:1	none	none
+13_931488_931497_1	10	10	NEO560 (-6451..-6072, Russia)	I13872 (1550..1950, Kenya)	Americas:2,East_SE_Asia:1,Europe_and_PonticSteppe:6,SubSaharan_Nubia_Swahili:1	none	none
+13_932574_932617_1	29	29	I10963 (-5850..-5500, Russia)	I13872 (1550..1950, Kenya)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:20,Siberia_FarEast:3,South_Caucasus:1,SubSaharan_Nubia_Swahili:3	2000-4999	none
+13_932609_932665_1	27	27	I11557 (-5826..-5631, USA)	ST0186 (1558..1950, Belgium)	Americas:13,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:5,Europe_and_PonticSteppe:5,Siberia_FarEast:2	5000+	none
+13_936341_936359_1	13	13	TRM006 (-2962..-2573, Czechia)	VK102 (800..1300, Iceland)	Europe_and_PonticSteppe:11,Levant_NearEast_Iran:1,South_Caucasus:1	none	none
+13_936894_936943_1	7	7	I4439 (-5869..-5628, Latvia)	VEM025 (550..900, Croatia)	Europe_and_PonticSteppe:6,Siberia_FarEast:1	none	none
+13_936896_936937_1	36	36	NEO555 (-6740..-6461, Russia)	ROQ2 (1248..1348, Spain)	Europe_and_PonticSteppe:35,Siberia_FarEast:1	5000+	none
+13_937025_937032_1	18	18	I21842 (-5600..-4750, Hungary)	VK238 (1400..1700, Faroe Islands)	Americas:1,Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:15	none	none
+13_937797_937876_1	10	10	I10873 (-1317..-1055, Cameroon)	I19401 (1335..1479, Kenya)	Americas:8,SubSaharan_Nubia_Swahili:2	none	none
+13_937921_937938_1	8	8	I10017 (-4798..-4500, Hungary)	MGS125 (550..800, Austria)	Anatolia_Aegean:2,Europe_and_PonticSteppe:6	none	none
+13_938538_938564_1	3	3	I20549 (-2554..-2201, Russia)	I19106 (700..1000, Russia)	Europe_and_PonticSteppe:2,Siberia_FarEast:1	none	none
+13_940189_940210_1	12	12	BQ4586 (-4150..-2650, China)	BOU003 (1600..1950, Fiji)	East_SE_Asia:4,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:4,Siberia_FarEast:1	none	none
+13_942513_942582_1	19	19	I2075 (-5651..-5369, Russia)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:4,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:8,Siberia_FarEast:2	none	none
+13_943304_943339_1	19	19	I4916 (-7135..-6590, Serbia)	VK245 (1400..1700, Faroe Islands)	Americas:4,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:11,Siberia_FarEast:2	2000-4999	none
+13_943715_943843_1	43	43	I0843 (-6115..-5789, Spain)	I17412 (1400..1700, Kenya)	CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:3,Europe_and_PonticSteppe:29,Levant_NearEast_Iran:1,Siberia_FarEast:2,South_Caucasus:3,SubSaharan_Nubia_Swahili:1	5000+	none
+13_945266_945287_1	10	10	USR1 (-9800..-9250, USA)	I21475 (1354..1623, Kenya)	Americas:3,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:2,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+13_945397_945453_1	12	12	I16241 (-5500..-4900, Slovakia)	ST0348 (1500..1800, Belgium)	Europe_and_PonticSteppe:12	none	none
+13_945575_945641_1	17	17	NEO235 (-5902..-5628, Russia)	I17412 (1400..1700, Kenya)	Americas:1,CentralAsia_Steppe_Xinjiang:6,East_SE_Asia:2,Europe_and_PonticSteppe:4,Siberia_FarEast:3,SubSaharan_Nubia_Swahili:1	none	none
+13_947110_947150_1	11	11	I4880 (-6100..-5725, Serbia)	ldo066 (400..1000, Spain)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:7,South_Asia_Himalayas:1	none	none
+13_948441_948571_1	11	11	I32868 (-3200..-2800, Russia)	I21475 (1354..1623, Kenya)	Europe_and_PonticSteppe:8,SubSaharan_Nubia_Swahili:3	none	none
+13_949187_949218_1	16	16	I5072 (-5757..-5558, Croatia)	ROQ4 (1248..1348, Spain)	Europe_and_PonticSteppe:16	none	none
+13_950715_950763_1	22	22	BLG-M13-69 (-6100..-4000, China)	I24582 (1200..1650, Guam_Latte)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:8,Europe_and_PonticSteppe:8,Levant_NearEast_Iran:1,Oceania_Pacific_ISEA:3,South_Asia_Himalayas:1	2000-4999	none
+13_951523_951627_1	5	5	I18656 (-5400..-4950, Hungary)	ST2000 (900..1300, Belgium)	Europe_and_PonticSteppe:5	none	none
+13_952460_952512_1	25	25	I2139 (-7135..-6651, Russia)	I24528 (1200..1650, Guam_Latte)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:8,Europe_and_PonticSteppe:7,Oceania_Pacific_ISEA:3,Siberia_FarEast:6	2000-4999	none
+13_952999_953033_1	2	2	I10873 (-1317..-1055, Cameroon)	I19401 (1335..1479, Kenya)	SubSaharan_Nubia_Swahili:2	none	none
+13_954774_954788_1	8	8	I6736 (-5087..-4797, Russia)	VK240 (1400..1700, Faroe Islands)	Europe_and_PonticSteppe:8	none	none
+13_955932_956017_1	4	4	CGG_2_023692 (-850..-400, France)	CGG_2_106718 (-99..200, Denmark)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:3	none	none
+14_961598_961627_1	7	7	I11698 (-5730..-5483, Mongolia)	I15463 (600..800, Croatia)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Europe_and_PonticSteppe:4	none	none
+14_962611_962680_1	9	9	CGG_2_106718 (-99..200, Denmark)	I30482 (1300..1500, Federated States of Micronesia)	Europe_and_PonticSteppe:7,Oceania_Pacific_ISEA:2	none	none
+14_967337_967410_1	11	11	NEO560 (-6451..-6072, Russia)	RKF063 (550..900, Hungary)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:9,South_Caucasus:1	none	none
+14_967337_967410_2	9	9	I29883 (-5309..-5005, Hungary)	RKF053 (450..700, Hungary)	CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:5,South_Caucasus:1	none	none
+14_967949_968050_1	15	15	I2138 (-7135..-6651, Russia)	VK245 (1400..1700, Faroe Islands)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:12,Siberia_FarEast:2	none	none
+14_971410_971417_1	8	8	RISE674 (-2384..-1972, Russia)	I8366 (400..700, Turkey)	Anatolia_Aegean:1,Europe_and_PonticSteppe:1,Levant_NearEast_Iran:2,Siberia_FarEast:2,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	none	none
+14_971969_972002_1	8	8	I1947 (-8311..-7827, Iran)	KIL034 (600..1300, Ireland)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:4,Levant_NearEast_Iran:1,Siberia_FarEast:1	none	none
+14_974094_974114_1	7	7	XingyiM12 (-2762..-2468, China)	BOU015 (1515..1950, Fiji)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:2	none	none
+14_974387_974402_1	7	7	I24280 (-5400..-5000, Austria)	I21475 (1354..1623, Kenya)	Europe_and_PonticSteppe:3,SubSaharan_Nubia_Swahili:4	none	none
+14_974747_975237_1	7	7	I11752 (-3000..-2500, Russia)	NDW011 (900..1200, Germany)	Europe_and_PonticSteppe:6,Siberia_FarEast:1	none	none
+14_975195_975588_1	1	1	I3735 (276..532, Taiwan)	I3735 (276..532, Taiwan)	Oceania_Pacific_ISEA:1	none	none
+14_975195_975588_2	25	25	I6068 (-5466..-5217, Russia)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:4,Europe_and_PonticSteppe:10,Oceania_Pacific_ISEA:9,Siberia_FarEast:1	5000+	none
+14_976752_976803_1	6	6	I10597 (-3400..-2500, Russia)	VK241 (1400..1700, Faroe Islands)	Europe_and_PonticSteppe:6	none	none
+14_977178_977218_1	18	18	USR1 (-9800..-9250, USA)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	Americas:6,East_SE_Asia:4,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:5	none	none
+14_979824_979911_1	8	8	I6904 (-4253..-3962, Russia)	VK154 (800..1100, Poland)	Europe_and_PonticSteppe:7,South_Caucasus:1	none	none
+14_982216_982234_1	0	0	.	.	.	none	none
+14_983961_984020_1	8	8	I8290 (-5416..-5134, Russia)	MGS119 (550..800, Austria)	Europe_and_PonticSteppe:5,South_Caucasus:3	none	none
+14_985800_985807_1	9	9	I8454 (-4546..-4346, Russia)	BOU003 (1600..1950, Fiji)	Anatolia_Aegean:1,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:2,SubSaharan_Nubia_Swahili:1	none	none
+14_987763_987802_1	15	15	RISE1250 (-3050..-2650, Poland)	MGS123 (550..800, Austria)	Anatolia_Aegean:1,East_SE_Asia:2,Europe_and_PonticSteppe:9,Levant_NearEast_Iran:1,South_Caucasus:1,SubSaharan_Nubia_Swahili:1	none	none
+14_988380_988573_1	21	21	I10016 (-5000..-4400, Hungary)	NDW190 (900..1200, Germany)	Anatolia_Aegean:1,Europe_and_PonticSteppe:18,Levant_NearEast_Iran:1,South_Caucasus:1	2000-4999	none
+14_988715_988720_1	19	19	I13698 (-5721..-5482, Mongolia)	I21475 (1354..1623, Kenya)	Americas:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:4,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:7,Siberia_FarEast:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:3	none	none
+14_993793_993799_1	6	6	I10998 (-2121..-1884, Russia)	XingyiM5 (-12..326, China)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:3,Siberia_FarEast:1,South_Asia_Himalayas:1	none	none
+14_994351_994398_1	36	36	I5236 (-8391..-7826, Serbia)	I21475 (1354..1623, Kenya)	Anatolia_Aegean:1,Europe_and_PonticSteppe:32,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:2	5000+	none
+14_994486_994503_1	8	8	I25160 (-3000..-2500, Russia)	I19384 (1250..1700, Kenya)	Anatolia_Aegean:3,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:1,Siberia_FarEast:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	none	none
+14_994709_994867_1	10	10	NEO236 (-5930..-5622, Russia)	I24504 (1229..1436, USA_NorthernMariana_Latte_Chamoru)	Americas:1,CentralAsia_Steppe_Xinjiang:4,Oceania_Pacific_ISEA:2,Siberia_FarEast:3	none	none
+14_996023_996049_1	6	6	I8456 (-4778..-4494, Russia)	ROQ5 (1248..1348, Spain)	Europe_and_PonticSteppe:5,SubSaharan_Nubia_Swahili:1	none	none
+14_996124_996153_1	13	13	I11696 (-5732..-5484, Mongolia)	I12724 (1226..1461, Argentina)	Americas:2,CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:2,Europe_and_PonticSteppe:1,Siberia_FarEast:5	none	none
+14_996992_997033_1	4	4	I3987 (-1528..-1290, Jordan)	I17412 (1400..1700, Kenya)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Levant_NearEast_Iran:1,SubSaharan_Nubia_Swahili:1	none	none
+15_1000595_1000649_1	14	14	I5072 (-5757..-5558, Croatia)	I13872 (1550..1950, Kenya)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:7,Siberia_FarEast:1,South_Caucasus:2,SubSaharan_Nubia_Swahili:1	none	none
+15_1000595_1000649_2	9	9	pcw040 (-2671..-2305, Poland)	NDW047 (900..1200, Germany)	Europe_and_PonticSteppe:5,Levant_NearEast_Iran:2,SubSaharan_Nubia_Swahili:2	none	none
+15_1001734_1001772_1	14	14	C4783_C202 (-3411..-2914, China)	I24508 (1353..1625, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:5,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:3,Siberia_FarEast:1	none	none
+15_1002807_1002814_1	6	6	BLG-M13-86 (-6100..-4000, China)	I30482 (1300..1500, Federated States of Micronesia)	East_SE_Asia:2,Oceania_Pacific_ISEA:2,South_Asia_Himalayas:2	none	none
+15_1003452_1003486_1	20	20	I4351 (-6165..-5889, Iran)	VK240 (1400..1700, Faroe Islands)	Anatolia_Aegean:3,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:13,Levant_NearEast_Iran:1,Siberia_FarEast:1	2000-4999	none
+15_1006252_1006279_1	4	4	PLTM311 (-2301..-1984, China)	I20570 (1365..1633, Turkey)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,SubSaharan_Nubia_Swahili:1	none	none
+15_1008501_1008525_1	3	3	DA248 (-5862..-5629, Russia)	I22821 (900..1600, Colombia)	Americas:2,Siberia_FarEast:1	none	none
+15_1009017_1009058_1	16	16	I4439 (-5869..-5628, Latvia)	OLN011 (600..1000, Mongolia)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:9,Siberia_FarEast:6	none	none
+15_1009190_1009332_1	9	9	tev003_France (-5712..-5329, France)	I23733 (900..1600, Colombia)	Americas:2,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:5,SubSaharan_Nubia_Swahili:1	none	none
+15_1009190_1009332_2	3	3	I0843 (-6115..-5789, Spain)	I22712 (600..1000, Colombia)	Americas:1,Europe_and_PonticSteppe:2	none	none
+15_1011174_1011219_1	10	10	BLSM27S (-3650..-3050, China)	I24617 (1200..1550, Guam_Latte)	Americas:2,East_SE_Asia:5,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:1	none	none
+15_1012027_1012044_1	13	13	I0012 (-5815..-5569, Sweden)	I14567 (1357..1626, Argentina)	Americas:6,East_SE_Asia:1,Europe_and_PonticSteppe:4,Siberia_FarEast:1,South_Asia_Himalayas:1	none	none
+15_1012143_1012300_1	35	35	I0843 (-6115..-5789, Spain)	ST0348 (1500..1800, Belgium)	CentralAsia_Steppe_Xinjiang:7,East_SE_Asia:3,Europe_and_PonticSteppe:15,Levant_NearEast_Iran:1,Oceania_Pacific_ISEA:6,Siberia_FarEast:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	5000+	none
+15_1012508_1012540_1	19	19	NEO236 (-5930..-5622, Russia)	BOU004 (1520..1900, Fiji)	East_SE_Asia:1,Oceania_Pacific_ISEA:15,Siberia_FarEast:2,South_Asia_Himalayas:1	none	none
+15_1013012_1013098_1	4	4	CGG_2_023682 (-862..-547, France)	VK238 (1400..1700, Faroe Islands)	Europe_and_PonticSteppe:4	none	none
+15_1013037_1013223_1	20	20	I1947 (-8311..-7827, Iran)	VK238 (1400..1700, Faroe Islands)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:18,Levant_NearEast_Iran:1	5000+	none
+15_1015128_1015188_1	26	26	I4595 (-5829..-5638, Latvia)	ERI003 (1380..1640, Papua New Guinea)	Americas:1,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:7,Europe_and_PonticSteppe:8,Oceania_Pacific_ISEA:2,Siberia_FarEast:4,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	2000-4999	none
+15_1015643_1015803_1	13	13	MK5004 (-3500..-3000, Russia)	I20702 (650..1050, Yemen)	Europe_and_PonticSteppe:10,Levant_NearEast_Iran:2,SubSaharan_Nubia_Swahili:1	none	none
+15_1017569_1017596_1	5	5	N47 (-2700..-2250, Poland)	I30480 (1309..1444, Federated States of Micronesia)	Americas:1,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:1	none	none
+15_1018796_1018830_1	9	9	I0012 (-5815..-5569, Sweden)	BUR003 (-200..150, Mongolia)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:8	none	none
+15_1020320_1020325_1	16	16	ZHJ (-8369..-8210, Turkey)	NBR003 (1350..1640, Papua New Guinea)	Anatolia_Aegean:1,East_SE_Asia:3,Europe_and_PonticSteppe:10,Oceania_Pacific_ISEA:1,South_Asia_Himalayas:1	none	none
+15_1022064_1022097_1	19	19	CGG_2_105928 (-296..218, Sweden)	BOU015 (1515..1950, Fiji)	Americas:13,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:3,SubSaharan_Nubia_Swahili:1	none	none
+15_1022789_1022840_1	18	18	C4783_C202 (-3411..-2914, China)	BOU015 (1515..1950, Fiji)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:10,Oceania_Pacific_ISEA:2,South_Asia_Himalayas:3	none	none
+15_1022906_1022967_1	17	17	DA248 (-5862..-5629, Russia)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:7,Siberia_FarEast:2	none	none
+15_1023331_1023407_1	26	26	I4914 (-6460..-5986, Serbia)	BOU012 (1510..1900, Fiji)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:3,Europe_and_PonticSteppe:18,Oceania_Pacific_ISEA:2,SubSaharan_Nubia_Swahili:2	5000+	none
+15_1024546_1024570_1	10	10	I14599 (-5500..-4900, Slovakia)	I32375 (550..750, Russia)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:7,SubSaharan_Nubia_Swahili:1	none	none
+15_1024825_1024898_1	6	6	NEO236 (-5930..-5622, Russia)	I24532 (1300..1600, Guam_Latte)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Oceania_Pacific_ISEA:2,Siberia_FarEast:1	none	none
+15_1024825_1024898_2	10	10	I11698 (-5730..-5483, Mongolia)	I24265 (1347..1621, Guam_Latte)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:3	none	none
+15_1027189_1027287_1	3	3	I21842 (-5600..-4750, Hungary)	I10769 (-1650..-1450, Israel)	Europe_and_PonticSteppe:2,Levant_NearEast_Iran:1	none	none
+15_1027645_1027671_1	5	5	I4914 (-6460..-5986, Serbia)	QLSZ1 (150..450, China)	East_SE_Asia:2,Europe_and_PonticSteppe:3	none	none
+15_1027810_1028045_1	12	12	I4595 (-5829..-5638, Latvia)	KUP017 (600..850, Hungary)	Europe_and_PonticSteppe:12	none	none
+15_1029153_1029198_1	17	17	STMM06 (-5850..-5450, China)	I14740 (1204..1349, Germany_Medieval_Jewish-highEastEU)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:13	none	none
+15_1030778_1030819_1	13	13	DA248 (-5862..-5629, Russia)	I24236 (1200..1650, Guam_Latte)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:4,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:3,Siberia_FarEast:1,South_Asia_Himalayas:1	none	none
+15_1031162_1031176_1	27	27	BRE027 (-500..-200, Kazakhstan)	APN001 (1603..1763, Tonga)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:22	500-1999	none
+15_1031628_1031649_1	5	5	TRM006 (-2962..-2573, Czechia)	I24527 (1302..1439, Guam_Latte)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:1	none	none
+15_1031927_1031931_1	8	8	yak023 (-1982..-1689, Russia)	C3426 (900..1250, China)	East_SE_Asia:1,Europe_and_PonticSteppe:3,Siberia_FarEast:2,SubSaharan_Nubia_Swahili:2	none	none
+15_1035020_1035039_1	10	10	I5241 (-9402..-9165, Serbia)	ST0103 (892..1151, Belgium)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:8,South_Caucasus:1	none	none
+15_1036361_1036378_1	2	2	I10874 (-1377..-1059, Cameroon)	C1203 (-850..-350, China)	CentralAsia_Steppe_Xinjiang:1,SubSaharan_Nubia_Swahili:1	none	none
+15_1036419_1036450_1	22	22	I1947 (-8311..-7827, Iran)	I17412 (1400..1700, Kenya)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:3,Europe_and_PonticSteppe:10,Levant_NearEast_Iran:1,Siberia_FarEast:1,South_Asia_Himalayas:1,South_Caucasus:2,SubSaharan_Nubia_Swahili:2	2000-4999	none
+15_1036419_1036450_2	10	10	I4439 (-5869..-5628, Latvia)	I13872 (1550..1950, Kenya)	Americas:5,East_SE_Asia:1,Europe_and_PonticSteppe:2,SubSaharan_Nubia_Swahili:2	none	none
+15_1036845_1036925_1	25	25	I5241 (-9402..-9165, Serbia)	CHV001 (1600..1900, Russia)	Americas:3,Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:5,East_SE_Asia:3,Europe_and_PonticSteppe:13	5000+	none
+15_1037409_1037498_1	19	19	I11558 (-5824..-5631, USA)	I22818 (1300..1700, Colombia)	Americas:15,Europe_and_PonticSteppe:3,SubSaharan_Nubia_Swahili:1	none	none
+16_1039172_1039179_1	25	25	DA341 (-5814..-5561, Russia)	I10928 (1407..1642, Colombia)	Americas:15,CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:3,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:1,Siberia_FarEast:1	none	none
+16_1040475_1040500_1	15	15	I18660 (-5574..-5315, Hungary)	cambridgeshire911 (900..1500, United Kingdom)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:10,Levant_NearEast_Iran:1	none	none
+16_1041754_1041808_1	21	21	I10963 (-5850..-5500, Russia)	I24339 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:5,East_SE_Asia:3,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:8,Siberia_FarEast:3	none	none
+16_1042168_1042203_1	2	2	I10873 (-1317..-1055, Cameroon)	I13611 (1250..1550, Kenya)	SubSaharan_Nubia_Swahili:2	none	none
+16_1044015_1044059_1	16	16	I16543 (-4992..-4718, Hungary)	ST0657 (1197..1397, Belgium)	Anatolia_Aegean:2,Europe_and_PonticSteppe:13,Levant_NearEast_Iran:1	none	none
+16_1048010_1048038_1	9	9	KUG003 (-3469..-3103, Russia)	MGS020 (550..800, Austria)	Anatolia_Aegean:2,Europe_and_PonticSteppe:7	none	none
+16_1048266_1048326_1	5	5	MK5001 (-3500..-3000, Russia)	VK46 (1400..1700, Faroe Islands)	Anatolia_Aegean:1,Europe_and_PonticSteppe:3,Siberia_FarEast:1	none	none
+16_1050296_1050338_1	8	8	CGG_2_022426 (-580..-450, France)	VK483 (574..877, Estonia)	Europe_and_PonticSteppe:8	none	none
+16_1050785_1050806_1	9	9	I10874 (-1377..-1059, Cameroon)	I21475 (1354..1623, Kenya)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:6,SubSaharan_Nubia_Swahili:2	none	none
+16_1054418_1054426_1	3	3	GaozhaiM4_20 (-641..-406, China)	MGS473 (550..800, Austria)	East_SE_Asia:2,Europe_and_PonticSteppe:1	none	none
+16_1057570_1057589_1	5	5	I3388 (-2900..-2600, Russia)	SB604 (1050..1250, United Kingdom)	Europe_and_PonticSteppe:3,Siberia_FarEast:2	none	none
+16_1059153_1059173_1	8	8	I4635 (-3800..-3300, Turkmenistan)	I20329 (1350..1650, Turkey)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:4,SubSaharan_Nubia_Swahili:1	none	none
+16_1059716_1059735_1	6	6	I17892 (-509..-365, Venezuela)	I24583 (1200..1650, Guam_Latte)	Americas:4,Oceania_Pacific_ISEA:2	none	none
+16_1060855_1060909_1	8	8	I11696 (-5732..-5484, Mongolia)	ERI006 (1380..1640, Papua New Guinea)	CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:1,Oceania_Pacific_ISEA:4	none	none
+16_1062106_1062154_1	16	16	I4916 (-7135..-6590, Serbia)	I20329 (1350..1650, Turkey)	Anatolia_Aegean:1,Europe_and_PonticSteppe:13,Siberia_FarEast:2	none	none
+16_1062268_1062312_1	5	5	DA341 (-5814..-5561, Russia)	CGG_2_107017 (450..800, Norway)	Europe_and_PonticSteppe:3,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+16_1063716_1063754_1	36	36	RNI080 (-47700..-40250, Germany)	BOU003 (1600..1950, Fiji)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:20,Levant_NearEast_Iran:2,Oceania_Pacific_ISEA:6,Siberia_FarEast:1,South_Asia_Himalayas:2,South_Caucasus:2	5000+	none
+16_1068521_1068599_1	23	23	I18660 (-5574..-5315, Hungary)	I2251 (1000..1400, Peru)	Americas:2,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:12,Siberia_FarEast:4,South_Asia_Himalayas:1,South_Caucasus:2	2000-4999	none
+16_1069602_1069646_1	15	15	I24086 (-3111..-2887, Russia)	ST0070 (900..1300, Belgium)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:14	none	none
+16_1069684_1069965_1	7	7	GFW002.003 (-6122..-5832, Germany)	I13863 (1150..1349, Germany_Medieval_Jewish-lowEastEU)	Europe_and_PonticSteppe:7	none	none
+16_1069704_1069751_1	10	10	I1947 (-8311..-7827, Iran)	VK279 (800..1000, Denmark)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:8,Levant_NearEast_Iran:1	none	none
+16_1070164_1070251_1	4	4	SA6002 (-3432..-3021, Russia)	MGS106 (550..800, Austria)	Europe_and_PonticSteppe:4	none	none
+16_1071610_1071764_1	13	13	I16543 (-4992..-4718, Hungary)	ROQ2 (1248..1348, Spain)	Anatolia_Aegean:1,Europe_and_PonticSteppe:12	none	none
+16_1071761_1071991_1	19	19	I11557 (-5826..-5631, USA)	I22813 (1300..1700, Colombia)	Americas:11,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:2,Siberia_FarEast:3	2000-4999	none
+16_1071869_1071884_1	14	14	BQ4614 (-4150..-2650, China)	I19401 (1335..1479, Kenya)	East_SE_Asia:7,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:2,Siberia_FarEast:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	none	none
+16_1072342_1072369_1	11	11	KMM008 (-3450..-3099, Russia)	VK539 (800..1200, Ukraine)	Europe_and_PonticSteppe:9,Levant_NearEast_Iran:1,Siberia_FarEast:1	none	none
+16_1072746_1072882_1	19	19	C4778 (-3500..-1900, China)	C5171 (1078..1276, China)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:5,Europe_and_PonticSteppe:10,Siberia_FarEast:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	500-1999	none
+16_1073154_1073158_1	8	8	BLSM27S (-3650..-3050, China)	I24605 (1300..1500, USA_NorthernMariana_Latte_Chamoru)	Americas:1,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:2	none	none
+16_1074506_1074537_1	6	6	I21768 (-5600..-4750, Hungary)	I19108 (700..1000, Russia)	Europe_and_PonticSteppe:5,North_Africa_Canaries:1	none	none
+16_1075177_1075289_1	14	14	I2139 (-7135..-6651, Russia)	ST0070 (900..1300, Belgium)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:3,North_Africa_Canaries:1,Siberia_FarEast:5,South_Caucasus:1	none	none
+16_1075177_1075289_2	5	5	I1947 (-8311..-7827, Iran)	CSK035 (500..800, Austria)	Europe_and_PonticSteppe:3,Levant_NearEast_Iran:1,South_Asia_Himalayas:1	none	none
+16_1076081_1076262_1	28	28	I11557 (-5826..-5631, USA)	I11199 (1381..1635, Colombia)	Americas:16,CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:2,Europe_and_PonticSteppe:3,Siberia_FarEast:3	5000+	none
+16_1076584_1076655_1	14	14	I18658 (-5600..-4800, Hungary)	I20327 (1350..1650, Turkey)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:9,Levant_NearEast_Iran:2,North_Africa_Canaries:1	none	none
+16_1078818_1078879_1	6	6	I0843 (-6115..-5789, Spain)	CHN016 (-499..-231, Mongolia)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:5	none	none
+16_1079126_1079135_1	6	6	I0700 (-5900..-5400, Bulgaria)	ST0027 (891..1121, Belgium)	Europe_and_PonticSteppe:6	none	none
+16_1079902_1080036_1	23	23	I5241 (-9402..-9165, Serbia)	LAK002 (300..1100, United Kingdom)	CentralAsia_Steppe_Xinjiang:3,Europe_and_PonticSteppe:13,Siberia_FarEast:4,South_Asia_Himalayas:1,South_Caucasus:2	5000+	none
+16_1079902_1080036_2	6	6	NEO587 (-5850..-5500, Denmark)	WBK18 (-254..20, United Kingdom)	Europe_and_PonticSteppe:5,Siberia_FarEast:1	none	none
+16_1080361_1080373_1	26	26	I18662 (-5600..-4750, Hungary)	I17412 (1400..1700, Kenya)	Anatolia_Aegean:3,Europe_and_PonticSteppe:18,Levant_NearEast_Iran:2,South_Caucasus:2,SubSaharan_Nubia_Swahili:1	none	none
+16_1081289_1081481_1	5	5	KSH001 (-881..-544, Kazakhstan)	CGG_2_107017 (450..800, Norway)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:4	none	none
+16_1081289_1081481_2	2	2	I3387 (-3000..-2600, Russia)	I13835 (1544..1797, Albania)	Europe_and_PonticSteppe:1,Siberia_FarEast:1	none	none
+17_1082881_1083060_1	6	6	DER002 (-5500..-4900, Germany)	SB604 (1050..1250, United Kingdom)	Europe_and_PonticSteppe:6	none	none
+17_1083019_1083071_1	21	21	XJS1309_M4 (-6100..-5750, China)	I24573 (1200..1550, Guam_Latte)	East_SE_Asia:7,Europe_and_PonticSteppe:10,Levant_NearEast_Iran:1,Oceania_Pacific_ISEA:3	none	none
+17_1085677_1085749_1	19	19	I0700 (-5900..-5400, Bulgaria)	cambridgeshire911 (900..1500, United Kingdom)	Anatolia_Aegean:1,Europe_and_PonticSteppe:15,Levant_NearEast_Iran:1,Siberia_FarEast:1,South_Caucasus:1	2000-4999	none
+17_1089826_1089864_1	21	21	USR1 (-9800..-9250, USA)	BOU012 (1510..1900, Fiji)	Americas:1,CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:2,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:12,Siberia_FarEast:1	none	none
+17_1094393_1094402_1	14	14	I13698 (-5721..-5482, Mongolia)	I30482 (1300..1500, Federated States of Micronesia)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:8,Levant_NearEast_Iran:1,Oceania_Pacific_ISEA:2	none	none
+17_1096877_1096908_1	17	17	I2075 (-5651..-5369, Russia)	TK5-2 (1230..1442, Mongolia)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:9,Siberia_FarEast:3,South_Asia_Himalayas:2,SubSaharan_Nubia_Swahili:1	none	none
+17_1101074_1101156_1	7	7	DER002 (-5500..-4900, Germany)	QED-7 (146..405, Lebanon)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:5,Levant_NearEast_Iran:1	none	none
+17_1101438_1101533_1	9	9	KH150418 (-3400..-3100, Germany)	BOU015 (1515..1950, Fiji)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:7,Oceania_Pacific_ISEA:1	none	none
+17_1102945_1102957_1	17	17	I4351 (-6165..-5889, Iran)	I17412 (1400..1700, Kenya)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:13,Levant_NearEast_Iran:1,South_Caucasus:1,SubSaharan_Nubia_Swahili:1	none	none
+17_1104666_1104681_1	9	9	RNI085 (-47700..-40250, Germany)	I24532 (1300..1600, Guam_Latte)	East_SE_Asia:1,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:5	none	none
+17_1109817_1109873_1	11	11	USR1 (-9800..-9250, USA)	I24339 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	Americas:1,East_SE_Asia:1,Oceania_Pacific_ISEA:6,SubSaharan_Nubia_Swahili:3	none	none
+17_1112410_1112431_1	14	14	BLG-M13-75 (-6100..-4000, China)	I19401 (1335..1479, Kenya)	East_SE_Asia:10,Europe_and_PonticSteppe:3,SubSaharan_Nubia_Swahili:1	none	none
+17_1112957_1113053_1	20	20	BLG-M13-6 (-6100..-4000, China)	CHV001 (1600..1900, Russia)	Americas:3,CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:5,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:1,Siberia_FarEast:1,South_Asia_Himalayas:1	none	none
+18_1127894_1127929_1	16	16	I0014 (-5985..-5624, Sweden)	I13872 (1550..1950, Kenya)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:9,SubSaharan_Nubia_Swahili:5	none	none
+18_1132425_1132512_1	8	8	NEO212 (-5819..-5565, Russia)	ST0348 (1500..1800, Belgium)	Anatolia_Aegean:1,Europe_and_PonticSteppe:4,Siberia_FarEast:3	none	none
+18_1134192_1134258_1	3	3	I4551 (-5888..-5663, Latvia)	I6107 (-5035..-4786, Russia)	Europe_and_PonticSteppe:3	none	none
+18_1136089_1136125_1	19	19	BQ4585 (-4150..-2650, China)	I13611 (1250..1550, Kenya)	Americas:1,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:5,Europe_and_PonticSteppe:8,Oceania_Pacific_ISEA:1,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	2000-4999	none
+18_1136273_1136339_1	9	9	I11557 (-5826..-5631, USA)	I12724 (1226..1461, Argentina)	Americas:8,South_Caucasus:1	none	none
+18_1136740_1136842_1	35	35	RNI081 (-47700..-40250, Germany)	I24610 (1401..1641, Guam_Latte)	Americas:1,CentralAsia_Steppe_Xinjiang:5,East_SE_Asia:13,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:4,Siberia_FarEast:6,South_Asia_Himalayas:1	5000+	none
+18_1136808_1136921_1	9	9	I4882 (-6150..-5700, Serbia)	VEM036 (550..900, Croatia)	Europe_and_PonticSteppe:9	none	none
+18_1137109_1137137_1	12	12	NEO236 (-5930..-5622, Russia)	I10930 (1150..1650, Colombia)	Americas:4,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:2,Oceania_Pacific_ISEA:2,Siberia_FarEast:1	none	none
+18_1137450_1137735_1	7	7	GFW002.003 (-6122..-5832, Germany)	VK238 (1400..1700, Faroe Islands)	Americas:1,Europe_and_PonticSteppe:6	none	none
+18_1138910_1138916_1	23	23	I5236 (-8391..-7826, Serbia)	I24532 (1300..1600, Guam_Latte)	Europe_and_PonticSteppe:22,Oceania_Pacific_ISEA:1	5000+	none
+18_1138941_1138951_1	7	7	I4440 (-5316..-5016, Latvia)	KFJ034 (550..750, Hungary)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:6	none	none
+18_1139308_1139391_1	6	6	I8283 (-5412..-5212, Russia)	CGG_2_107390 (-135..110, Denmark)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:4	none	none
+18_1139308_1139391_2	18	18	NEO235 (-5902..-5628, Russia)	I24265 (1347..1621, Guam_Latte)	Americas:3,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:1,Oceania_Pacific_ISEA:7,Siberia_FarEast:2,South_Asia_Himalayas:1	none	none
+18_1140633_1140648_1	3	3	KH150627 (-3435..-3024, Germany)	CGG_2_018917 (546..675, Slovakia)	Europe_and_PonticSteppe:3	none	none
+18_1141405_1141417_1	3	3	I0843 (-6115..-5789, Spain)	COR001 (785..992, Italy)	Europe_and_PonticSteppe:2,Siberia_FarEast:1	none	none
+18_1141572_1141657_1	47	47	I16015 (-5500..-4900, Slovakia)	ERI003 (1380..1640, Papua New Guinea)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Europe_and_PonticSteppe:16,Oceania_Pacific_ISEA:24,South_Caucasus:1,SubSaharan_Nubia_Swahili:2	5000+	none
+18_1142661_1142671_1	22	22	I17940 (-5450..-5000, Hungary)	NDW047 (900..1200, Germany)	Europe_and_PonticSteppe:21,South_Caucasus:1	2000-4999	none
+18_1143078_1143089_1	18	18	I4916 (-7135..-6590, Serbia)	I20704 (800..1150, Yemen)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:3,East_SE_Asia:2,Europe_and_PonticSteppe:9,Levant_NearEast_Iran:2,South_Asia_Himalayas:1	none	none
+18_1144034_1144093_1	16	16	I0736 (-6600..-6200, Turkey)	VK102 (800..1300, Iceland)	Anatolia_Aegean:2,Europe_and_PonticSteppe:14	none	none
+18_1145334_1145344_1	7	7	I26782 (-2962..-2573, Russia)	NDW087 (900..1200, Germany)	Europe_and_PonticSteppe:6,SubSaharan_Nubia_Swahili:1	none	none
+18_1145375_1145397_1	7	7	KVH002 (-6543..-6258, Russia)	I24567 (1200..1650, Guam_Latte)	Anatolia_Aegean:1,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:1	none	none
+18_1146608_1146666_1	18	18	KH150630 (-3587..-3106, Germany)	ST2228 (900..1300, Belgium)	Anatolia_Aegean:1,Europe_and_PonticSteppe:15,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	none	none
+18_1146776_1146817_1	15	15	NEO235 (-5902..-5628, Russia)	I25545 (1050..1450, Russia)	Americas:3,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Europe_and_PonticSteppe:8,Siberia_FarEast:1	none	none
+18_1149368_1149393_1	16	16	I23648 (-5650..-5250, Russia)	I24515 (1150..1450, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:2,Europe_and_PonticSteppe:6,Oceania_Pacific_ISEA:2,Siberia_FarEast:3,SubSaharan_Nubia_Swahili:1	none	none
+18_1151618_1151742_1	19	19	I14600 (-5500..-4900, Slovakia)	I21475 (1354..1623, Kenya)	Anatolia_Aegean:2,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:12,South_Caucasus:1,SubSaharan_Nubia_Swahili:3	2000-4999	none
+19_1154773_1154895_1	17	17	I4351 (-6165..-5889, Iran)	I13872 (1550..1950, Kenya)	Anatolia_Aegean:2,Europe_and_PonticSteppe:11,Levant_NearEast_Iran:2,SubSaharan_Nubia_Swahili:2	none	none
+19_1154773_1154895_2	16	16	I10965 (-4137..-3807, Russia)	BOU012 (1510..1900, Fiji)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:4,Europe_and_PonticSteppe:4,Oceania_Pacific_ISEA:2,Siberia_FarEast:3,South_Asia_Himalayas:1	none	none
+19_1160357_1160373_1	10	10	I6736 (-5087..-4797, Russia)	ST0027 (891..1121, Belgium)	Europe_and_PonticSteppe:8,Siberia_FarEast:2	none	none
+19_1164899_1164902_1	4	4	I21847 (-5313..-5008, Hungary)	MGS199 (550..800, Austria)	Europe_and_PonticSteppe:3,South_Asia_Himalayas:1	none	none
+19_1166801_1166835_1	6	6	I10007 (-4450..-4000, Hungary)	ldo039 (500..700, Spain)	East_SE_Asia:1,Europe_and_PonticSteppe:4,South_Caucasus:1	none	none
+19_1167251_1167270_1	38	38	DA340 (-5317..-4852, Russia)	BOU001 (1712..1950, Fiji)	Americas:4,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:5,Europe_and_PonticSteppe:8,Oceania_Pacific_ISEA:15,Siberia_FarEast:1,South_Asia_Himalayas:2,SubSaharan_Nubia_Swahili:2	500-1999	none
+19_1171176_1171270_1	22	22	USR1 (-9800..-9250, USA)	NBR010 (1410..1800, Papua New Guinea)	Americas:5,Oceania_Pacific_ISEA:16,Siberia_FarEast:1	5000+	none
+19_1171489_1171534_1	17	17	I4916 (-7135..-6590, Serbia)	VK244 (1400..1700, Faroe Islands)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:16	none	none
+19_1172172_1172203_1	3	3	I10007 (-4450..-4000, Hungary)	I13863 (1150..1349, Germany_Medieval_Jewish-lowEastEU)	Europe_and_PonticSteppe:3	none	none
+19_1173140_1173242_1	14	14	I14180 (-5500..-4900, Slovakia)	KRW003 (1100..1300, Ukraine)	Anatolia_Aegean:1,Europe_and_PonticSteppe:11,North_Africa_Canaries:1,South_Caucasus:1	none	none
+20_1175764_1175769_1	13	13	I4551 (-5888..-5663, Latvia)	ST0027 (891..1121, Belgium)	Anatolia_Aegean:1,Europe_and_PonticSteppe:12	none	none
+20_1175892_1175906_1	5	5	NEO932 (-5850..-5500, Denmark)	SB605 (1050..1250, United Kingdom)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:4	none	none
+20_1176526_1176537_1	14	14	I13260 (-4350..-3700, Russia)	I23708 (1200..1450, Mexico)	Americas:6,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:3,Siberia_FarEast:3,South_Asia_Himalayas:1	none	none
+20_1178455_1178472_1	9	9	I24086 (-3111..-2887, Russia)	I13872 (1550..1950, Kenya)	Europe_and_PonticSteppe:8,SubSaharan_Nubia_Swahili:1	none	none
+20_1182642_1182733_1	13	13	BQ4584 (-4150..-2650, China)	ROQ2 (1248..1348, Spain)	CentralAsia_Steppe_Xinjiang:4,East_SE_Asia:2,Europe_and_PonticSteppe:6,Levant_NearEast_Iran:1	none	none
+20_1184683_1184734_1	14	14	STMM06 (-5850..-5450, China)	I12724 (1226..1461, Argentina)	Americas:7,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:4,Europe_and_PonticSteppe:1,Siberia_FarEast:1	none	none
+20_1185314_1185327_1	14	14	DER009 (-5309..-4957, Germany)	I14740 (1204..1349, Germany_Medieval_Jewish-highEastEU)	Europe_and_PonticSteppe:14	none	none
+20_1186070_1186081_1	22	22	I1965 (-4137..-3797, Russia)	LEO117 (550..800, Austria)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:10,Europe_and_PonticSteppe:9,Siberia_FarEast:1,South_Asia_Himalayas:1	2000-4999	none
+20_1187651_1187670_1	15	15	BQ4619 (-3800..-3450, China)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:9,SubSaharan_Nubia_Swahili:1	none	none
+20_1194005_1194070_1	14	14	DER013 (-5500..-4900, Germany)	I14790 (850..1050, Turkey)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:12	none	none
+20_1194231_1194340_1	4	4	I14151 (-5000..-4300, Hungary)	QED-2 (150..416, Lebanon)	Europe_and_PonticSteppe:3,Levant_NearEast_Iran:1	none	none
+20_1194631_1194706_1	15	15	I1657 (-3439..-3012, Armenia)	NDW042 (900..1200, Germany)	Anatolia_Aegean:1,Europe_and_PonticSteppe:10,Levant_NearEast_Iran:2,South_Asia_Himalayas:1,South_Caucasus:1	none	none
+20_1196158_1196219_1	2	2	CGG_2_023719 (-710..-450, France)	WBK195 (-295..-42, United Kingdom)	Europe_and_PonticSteppe:2	none	none
+20_1198734_1198845_1	6	6	I18641 (-5350..-4950, Hungary)	RKF105 (450..700, Hungary)	Anatolia_Aegean:1,Europe_and_PonticSteppe:5	none	none
+20_1198898_1198906_1	15	15	I16008 (-5500..-4900, Slovakia)	I17412 (1400..1700, Kenya)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:10,North_Africa_Canaries:1,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+20_1200841_1200887_1	13	13	I21847 (-5313..-5008, Hungary)	VK153 (800..1100, Poland)	Anatolia_Aegean:2,Europe_and_PonticSteppe:10,Levant_NearEast_Iran:1	none	none
+20_1201440_1201463_1	8	8	I1946 (-8300..-7850, Iran)	VK110 (800..1300, Iceland)	Europe_and_PonticSteppe:7,Levant_NearEast_Iran:1	none	none
+20_1202579_1202597_1	16	16	MX209 (-3400..-3050, Switzerland)	I10928 (1407..1642, Colombia)	Americas:5,Anatolia_Aegean:1,East_SE_Asia:2,Europe_and_PonticSteppe:7,Levant_NearEast_Iran:1	none	none
+20_1202731_1202789_1	24	24	I4635 (-3800..-3300, Turkmenistan)	I30480 (1309..1444, Federated States of Micronesia)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:10,Europe_and_PonticSteppe:7,Oceania_Pacific_ISEA:3,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	2000-4999	none
+20_1202890_1203006_1	24	24	MK5004 (-3500..-3000, Russia)	VK102 (800..1300, Iceland)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:21,Siberia_FarEast:1	2000-4999	none
+20_1202890_1203006_2	9	9	I4916 (-7135..-6590, Serbia)	I24605 (1300..1500, USA_NorthernMariana_Latte_Chamoru)	East_SE_Asia:1,Europe_and_PonticSteppe:6,Oceania_Pacific_ISEA:1,Siberia_FarEast:1	none	none
+21_1208862_1208903_1	18	18	DA248 (-5862..-5629, Russia)	I21475 (1354..1623, Kenya)	Americas:3,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:5,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:2,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:3	none	none
+21_1208862_1208903_2	10	10	C4778 (-3500..-1900, China)	I17412 (1400..1700, Kenya)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:3,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:3	none	none
+21_1209925_1209956_1	15	15	I2138 (-7135..-6651, Russia)	I19107 (700..1000, Russia)	CentralAsia_Steppe_Xinjiang:4,Europe_and_PonticSteppe:3,Siberia_FarEast:8	none	none
+21_1212483_1212503_1	16	16	I2038 (-5400..-5000, Germany)	I13862 (1150..1349, Germany_Medieval_Jewish-highEastEU)	Anatolia_Aegean:1,Europe_and_PonticSteppe:13,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+21_1212699_1212703_1	5	5	USR1 (-9800..-9250, USA)	ST0657 (1197..1397, Belgium)	Americas:1,Europe_and_PonticSteppe:3,Siberia_FarEast:1	none	none
+21_1214971_1214990_1	36	36	ZHJ (-8369..-8210, Turkey)	I24511 (1200..1800, USA_NorthernMariana_Latte_Chamoru)	Anatolia_Aegean:3,CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:18,Levant_NearEast_Iran:2,Oceania_Pacific_ISEA:6,Siberia_FarEast:4,South_Caucasus:1	5000+	none
+21_1215462_1215505_1	27	27	USR1 (-9800..-9250, USA)	I22810 (1150..1450, Colombia)	Americas:9,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Europe_and_PonticSteppe:11,Oceania_Pacific_ISEA:1,Siberia_FarEast:2,South_Asia_Himalayas:1	5000+	none
+21_1215741_1215824_1	14	14	I5072 (-5757..-5558, Croatia)	SB676 (1050..1250, United Kingdom)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:12,Siberia_FarEast:1	none	none
+21_1215940_1215947_1	16	16	I16013 (-5500..-4900, Slovakia)	NDW181 (900..1200, Germany)	East_SE_Asia:1,Europe_and_PonticSteppe:15	none	none
+21_1216520_1216533_1	20	20	XJS1309_M4 (-6100..-5750, China)	BOU003 (1600..1950, Fiji)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:8,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:4,Siberia_FarEast:3	2000-4999	none
+21_1217339_1217353_1	5	5	I19326 (-1350..-1150, Armenia)	MGS187 (550..800, Austria)	CentralAsia_Steppe_Xinjiang:1,Europe_and_PonticSteppe:3,South_Caucasus:1	none	none
+21_1219456_1219558_1	31	31	RNI080 (-47700..-40250, Germany)	I13872 (1550..1950, Kenya)	Americas:3,CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:12,Oceania_Pacific_ISEA:7,Siberia_FarEast:4,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:2	none	none
+21_1220814_1220818_1	20	20	I4882 (-6150..-5700, Serbia)	I14741 (1185..1349, Germany_Medieval_Jewish-lowEastEU)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:1,Europe_and_PonticSteppe:17,SubSaharan_Nubia_Swahili:1	500-1999	none
+21_1220931_1221046_1	15	15	I14000 (-5722..-5418, Mongolia)	I14740 (1204..1349, Germany_Medieval_Jewish-highEastEU)	CentralAsia_Steppe_Xinjiang:1,East_SE_Asia:2,Europe_and_PonticSteppe:10,SubSaharan_Nubia_Swahili:2	none	none
+21_1220931_1221046_2	3	3	MYG004 (-1709..-1446, Greece)	MGS019 (550..800, Austria)	Anatolia_Aegean:1,Europe_and_PonticSteppe:2	none	none
+21_1221073_1221100_1	20	20	I8283 (-5412..-5212, Russia)	I13835 (1544..1797, Albania)	Anatolia_Aegean:2,Europe_and_PonticSteppe:16,Siberia_FarEast:2	2000-4999	none
+21_1221163_1221172_1	11	11	PREC007 (-4050..-3787, Colombia)	333B (1200..1400, Mexico)	Americas:6,East_SE_Asia:2,Europe_and_PonticSteppe:2,South_Asia_Himalayas:1	none	none
+22_1227114_1227127_1	7	7	I6062 (-5424..-5214, Russia)	I19401 (1335..1479, Kenya)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:2,North_Africa_Canaries:1,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	none	none
+22_1227686_1227705_1	12	12	I6063 (-5568..-5225, Russia)	VK279 (800..1000, Denmark)	Europe_and_PonticSteppe:11,South_Caucasus:1	none	none
+22_1231595_1231732_1	8	8	I3954 (-2974..-2586, Russia)	BOU015 (1515..1950, Fiji)	Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:1,Siberia_FarEast:1,South_Caucasus:1	none	none
+22_1232968_1232989_1	10	10	I6736 (-5087..-4797, Russia)	SB604 (1050..1250, United Kingdom)	Europe_and_PonticSteppe:9,South_Caucasus:1	none	none
+22_1233500_1233723_1	18	18	I13470 (-2222..-1926, Czechia)	I13869 (1176..1349, Germany_Medieval_Jewish-highEastEU)	Europe_and_PonticSteppe:15,South_Asia_Himalayas:1,South_Caucasus:1,SubSaharan_Nubia_Swahili:1	none	none
+22_1233876_1233900_1	35	35	I4882 (-6150..-5700, Serbia)	I24346 (1350..1700, USA_NorthernMariana_Latte_Chamoru)	Anatolia_Aegean:1,CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:1,Europe_and_PonticSteppe:21,Oceania_Pacific_ISEA:5,Siberia_FarEast:3,South_Caucasus:2	5000+	none
+22_1234127_1234180_1	26	26	BLG-M13-7 (-6100..-4000, China)	I17412 (1400..1700, Kenya)	East_SE_Asia:2,Europe_and_PonticSteppe:3,Oceania_Pacific_ISEA:19,Siberia_FarEast:1,SubSaharan_Nubia_Swahili:1	2000-4999	none
+22_1234478_1234503_1	11	11	I13224 (-1100..-800, Pakistan)	BOU015 (1515..1950, Fiji)	East_SE_Asia:2,Europe_and_PonticSteppe:5,Oceania_Pacific_ISEA:2,South_Asia_Himalayas:2	none	none
+22_1240145_1240191_1	22	22	I4439 (-5869..-5628, Latvia)	I21475 (1354..1623, Kenya)	Europe_and_PonticSteppe:19,Levant_NearEast_Iran:1,South_Asia_Himalayas:1,SubSaharan_Nubia_Swahili:1	none	none
+22_1241309_1241320_1	10	10	I0014 (-5985..-5624, Sweden)	A1815 (600..800, Hungary)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:7,Siberia_FarEast:1	none	none
+22_1243362_1243441_1	23	23	I4914 (-6460..-5986, Serbia)	I17412 (1400..1700, Kenya)	CentralAsia_Steppe_Xinjiang:2,East_SE_Asia:3,Europe_and_PonticSteppe:14,Oceania_Pacific_ISEA:1,South_Asia_Himalayas:1,South_Caucasus:1,SubSaharan_Nubia_Swahili:1	none	none
+22_1243455_1243524_1	6	6	CSP003 (-1599..72, Kazakhstan)	I13835 (1544..1797, Albania)	CentralAsia_Steppe_Xinjiang:2,Europe_and_PonticSteppe:4	none	none

@@ -30,6 +30,12 @@ When we searched all 64 possible corridors per network and allowed the model to 
 
 These experiments leave open whether a regional association follows successive partners during an actual change of pattern membership. In [an artificial test](81_mesoscale_pattern_affinity/README.md#what-complete-pattern-turnover-could-reveal), imposing such associations at identical frequencies made the change informative. All 25 local states in Study 81 were only partially represented, and no sequence of three definitions remained intact after the exclusions for deep ancestry and structural variation. No historical corridor has been established by these tests.
 
+## How much of an ancient pattern survives outside the markers used to find it?
+
+Two people can share rare alleles across thousands of years. To ask whether a longer stretch of DNA survived with them, we can hide the matching positions and compare the DNA just beyond them. [Study 86](86_mini_y_lineage_benchmark/README.md) found a larger estimate for linked rare variants than for single variants in one comparison across regions. [Study 87](87_mini_y_time_depth/README.md) rebuilt the patterns without geographic selection and allowed for the repeated use of each person. The average excess agreement was positive in all three time bands from 500 years onward, but each adjusted lower bound fell below zero. Neither single-variant comparison established an advantage for the linked patterns.
+
+For an individual pattern, the distinction between a carrier assignment and evidence of continuity is consequential. The earliest possible carrier of the [strongest chromosome 2 candidate](87_mini_y_time_depth/figures/chromosome_2.pdf) came from Ranis in Germany more than 40,000 years ago. There was no suitable comparison person for that burial. The strongest evidence came from other carriers with minimum gaps of 2,000–4,999 years and remained inconclusive after adjustment for the number of tests.
+
 ## Evidence by study
 
 | Question | Result | Limit on interpretation |
@@ -41,6 +47,7 @@ These experiments leave open whether a regional association follows successive p
 | [81 · Do changing groups recover regional networks?](81_mesoscale_pattern_affinity/README.md) | With different settlements accounting for the two connections, the model accepted 8.5% of real corridors. Where the same settlement continued into the last population it accepted 67.8%. | Continuing the settlement also strengthened the later connection. Neither comparison established a useful gain from grouping the chromosomes. |
 | [82 · Do linked sites distinguish regional partners?](82_linked_pattern_affinity/README.md) | In the fresh 200-generation test with complete phase, short separations between blocks gave 1,377 correct corridors and long separations gave 1,226, using the same markers. | Only 54 of 449 regional Atlas clusters had at least two usable variable sites. The advantage in the larger matched panel does not establish the value of those specific haplotypes. |
 | [83 · How much does the imputation panel matter?](83_imputed_regional_affinity/README.md) | At shared sites, imputed frequencies reproduced 109 or 112 of 147 regional comparisons, up from 91. Five choices changed with the reference donors. | The groups share ancestry and the same people appear in multiple comparisons. The 18 other chromosomes supply a reproducibility check. |
+| [87 · How far back can we follow a mini-Y?](87_mini_y_time_depth/README.md) | Of 957 candidates, 207 had enough observations for 463 individual tests. None passed the correction for multiple tests. | The other 750 were too sparse to test individually. The data leave the age and continuity of the patterns unresolved. |
 
 [Methods, design changes and reproduction instructions](PATTERN_METHODS.md)
 

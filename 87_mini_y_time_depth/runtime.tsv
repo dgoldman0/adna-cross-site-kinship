@@ -1,0 +1,5 @@
+run	workers	wall_seconds	analysis_seconds	max_rss_kib	exit_code	identical_tables	identical_chromosome_files
+primary	12	36.76	32.15	6943140	0	12	22
+replay	8	38.06	33.49	6940764	0	12	22
+lead_primary	1	17.87	NA	5665692	0	1	NA
+lead_replay	1	17.79	NA	5666036	0	1	NA

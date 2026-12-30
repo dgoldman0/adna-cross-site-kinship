@@ -193,6 +193,8 @@ The [ancestry studies](PATTERN_ANCESTRY.md) examine what the internal organizati
 
 - [Study 83. Imputation and regional affinity](83_imputed_regional_affinity/README.md) used ancient allele observations from 288 people. At the same 4,155 markers, imputed frequencies reproduced 109 or 112 of 147 regional comparisons on other chromosomes, up from 91 using recorded alleles. Short pairs gave no consistent further improvement. [Changing the reference donors](83_imputed_regional_affinity/figures/regions.html) reversed five same-site choices and 35 choices based on pairs alone. Separate rare-marker weights helped in the full test but lost their advantage when chromosome 20 was removed.
 
+- [Study 87. How far back can we follow an autosomal mini-Y?](87_mini_y_time_depth/README.md) rebuilt 957 rare patterns without geographic selection. Estimated agreement at nearby positions rose by 0.54–0.82 percentage points, with uncertainty extending across zero in all three time bands. Of 207 individually testable patterns, none passed the correction for multiple comparisons. [Observed alleles in the strongest candidate](87_mini_y_time_depth/figures/chromosome_2.pdf).
+
 ## Proposed / Queued Studies
 
 | Study | Proposed investigation |
