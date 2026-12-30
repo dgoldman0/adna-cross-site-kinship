@@ -1,0 +1,15 @@
+metric	value	note
+AllRare_TVs	65451	reference <3% MAF
+AtlasRare_TVs	8425	3131 connected clusters
+MatchedRare_TVs	8425	1-to-1 MAF x ref-cov matched
+CatReg_clusters_cat_only	829	overlap Study73 non-Eur=282/308
+CatReg_Tier1_m>=3	241	catalog-only non-structural non-OOA >=5x
+CommonTV_short_ld	73485	3660 short_ld windows
+catalog_NWEurope_bg	1305	iron_age_nw_europe + medieval_nw_europe
+fit_local_controls	83	pure NW Europe negative controls
+fit_admix_hosts	100	NW Europe hosts for mosaic trials
+admix_trials_per_cell	300	10 donor regions x 30
+call_frac_alpha_0.05	0.58253	local_ctrl=0.57493
+call_frac_alpha_0.10	0.58167	local_ctrl=0.57493
+call_frac_alpha_0.25	0.58125	local_ctrl=0.57493
+call_frac_alpha_1.00	0.57583	local_ctrl=0.57493

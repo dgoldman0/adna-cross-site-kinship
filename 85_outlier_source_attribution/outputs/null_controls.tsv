@@ -1,0 +1,5 @@
+control	metric1	metric2
+AllRare_perm	0.03667	0.01667
+CommonTV_perm	0.1	0.08667
+AtlasRare_perm	0.09667	0.05
+AtlasRare_perm_locus_fdr05	0.0681	0.0

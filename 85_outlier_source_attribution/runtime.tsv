@@ -1,0 +1,4 @@
+stage	worker_processes	wall_seconds	max_rss_kb	notes
+unit_tests_5	1	0.02	-	test_outlier.py synthetic mosaic, trace-mixture, profile-grid, noise, and locus-FDR tests
+primary_22chroms	12	68.04	8178788	all 22 autosomes, 13,152 archive members, 4 alphas x 5 noise modes + real fit_only audit (1,853 burials)
+replay_22chroms	8	84.59	8174048	determinism replay; all 14 output TSVs verified byte-identical (cmp exit 0)
