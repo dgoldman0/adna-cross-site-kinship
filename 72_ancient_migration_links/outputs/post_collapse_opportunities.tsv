@@ -1,0 +1,10 @@
+collapse_mode	lag_bins	bin_center_gap_years	pre_collapse_both_baselines	post_component_and_anchor_excl	post_spanning_comp_excl	band_5_9	band_10_19	band_20_plus	max_min_cell	all_cells_exchangeable	even_3chr_observable	odd_2chr_observable	fully_assessable_and_calibrated	unique_4cell_sets	already_linked_site_pairs
+links_and_accepted_rels	1	500	1181	302	302	302	0	0	8	302	302	302	302	150	0
+links_and_accepted_rels	2	1000	195	15	15	15	0	0	5	15	15	15	15	5	0
+links_and_accepted_rels	3	1500	24	5	5	5	0	0	5	5	0	5	0	5	0
+links_accepted_no_unresolved	1	500	1181	302	302	302	0	0	8	302	302	302	302	150	0
+links_accepted_no_unresolved	2	1000	195	15	15	15	0	0	5	15	15	15	15	5	0
+links_accepted_no_unresolved	3	1500	24	5	5	5	0	0	5	5	0	5	0	5	0
+plus_pedigree_arms	1	500	1181	269	269	269	0	0	7	269	269	269	269	118	0
+plus_pedigree_arms	2	1000	195	0	0	0	0	0	0	0	0	0	0	0	0
+plus_pedigree_arms	3	1500	24	0	0	0	0	0	0	0	0	0	0	0	0
