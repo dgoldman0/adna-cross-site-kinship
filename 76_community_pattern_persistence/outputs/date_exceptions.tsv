@@ -1,0 +1,10 @@
+site	assay_id	early_ce	late_ce	mean_ce	action
+Rákóczifalva	RKF071.AG	-650.0	-550.0	600.0	retain_width_only
+Rákóczifalva	RKF074.AG	-650.0	-600.0	625.0	retain_width_only
+Rákóczifalva	RKC012.AG	-800.0	-650.0	725.0	retain_width_only
+Rákóczifalva	RKC021.AG	-800.0	-650.0	725.0	retain_width_only
+Rákóczifalva	RKC033.AG	-800.0	-650.0	725.0	retain_width_only
+Rákóczifalva	RKC038.AG	-800.0	-650.0	725.0	retain_width_only
+Rákóczifalva	RKF148.AG	-650.0	-600.0	625.0	retain_width_only
+Rákóczifalva	RKF152.AG	-800.0	-650.0	725.0	retain_width_only
+Rákóczifalva	RKF172.AG	-650.0	-550.0	600.0	retain_width_only

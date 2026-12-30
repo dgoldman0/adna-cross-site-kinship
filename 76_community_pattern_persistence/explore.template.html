@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marriage networks over 20 generations | Study 76</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f4;color:#172d39;font:16px/1.5 Arial,sans-serif}
+main{max-width:1050px;margin:auto;padding:34px 30px}h1{font:600 clamp(28px,4.5vw,43px)/1.12 Georgia,serif;letter-spacing:-.8px;margin:10px 0}
+small{font-weight:700;letter-spacing:1.7px;color:#1d6e6b}p{margin:.5em 0;max-width:875px}
+section{background:white;border:1px solid #d9e1df;border-radius:12px;margin:24px 0 14px;padding:24px}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px}
+label{font-weight:bold;font-size:14px}select{display:block;width:100%;font:16px Arial;color:inherit;padding:9px 6px;background:#f8faf9;border:1px solid #b7c7c6;border-radius:5px;margin-top:3px}
+#note{min-height:3em;margin:20px 0 14px;color:#455c65}
+#legend{display:flex;gap:14px 25px;flex-wrap:wrap;font-size:15px;font-weight:bold;margin-bottom:8px}
+#legend span:before{content:"";display:inline-block;width:22px;border-top:3px solid;margin-right:7px;vertical-align:middle}
+#control:before{border-top-style:dashed!important}
+svg{width:100%;display:block;overflow:visible}
+input{width:100%;min-width:0;accent-color:#097469}footer{font-size:14px;color:#465962}
+#details{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline}
+#details b{font-size:19px;font-variant-numeric:tabular-nums}
+#chosen,#av{color:#006c65}#control,#bv{color:#a0471d}
+@media(max-width:620px){main{padding:20px 12px}section{padding:16px 12px}form{grid-template-columns:1fr}#note{font-size:14px}#legend{gap:6px}#details{font-size:14px}}
+</style>
+<main>
+<small>STUDY 76 &nbsp; / &nbsp; SIMULATED FAMILIES</small>
+<h1>Marriage networks over 20 generations</h1>
+<p>Follow the same genetic combinations in communities that started with identical founders. Each line averages 256 simulation trials. One generation represents 25 years.</p>
+<section>
+<form>
+<label>Marriage rule<select id="arm">
+<option value="isolated_to_open">Isolated sites open to one another</option>
+<option value="open_to_isolated">Open population divides by site</option>
+<option value="assortative_to_open">Ancestry matching ends</option>
+<option value="open_to_assortative">Ancestry matching begins</option>
+<option value="open_to_immigration">Immigration begins</option>
+<option value="isolated">Isolated sites throughout</option>
+<option value="assortative">Ancestry matching throughout</option>
+<option value="exogamy">Women move between paired sites</option>
+<option value="neighbours">Exchange with neighbouring sites</option>
+<option value="immigration">Immigration throughout</option></select></label>
+<label>Founder sources<select id="contrast"><option value="wide">Europe and East Asia</option><option value="europe">Northern and southern Europe</option></select></label>
+<label>Chromosomes in the pattern<select id="group"><option value="all">Average of the three groups</option><option value="1">1, 15, 9 and 14</option><option value="2">2, 18, 4 and 11</option><option value="3">7, 11, 16 and 19</option></select></label>
+<label>Measure<select id="metric"><option>Excess joint carriage</option><option>Between-site contribution</option><option>Within-site contribution</option><option>Children carrying at least two parts</option><option>Children carrying all four parts</option><option>Pairs newly assembled in children</option><option>Parental pairs lost in children</option></select></label>
+</form>
+<p id="note"></p>
+<div id="legend"><span id="chosen"></span><span id="control"></span></div>
+<svg id="plot" role="img" aria-label="Generations one through twenty in two simulated histories"></svg>
+<label>Generation <output id="gen" for="slider"></output><input type="range" id="slider" min="1" max="20" value="20"></label>
+<div id="details" aria-live="polite"><span id="av"></span><span id="bv"></span><span id="diff"></span></div>
+</section>
+<footer>The chart includes all births on the simulated marker grid before cemetery sampling and dating error. Small differences between means can arise by chance. The study report gives uncertainty intervals and tests how often the sampled observations reveal the change.</footer>
+</main>
+<script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+const desc=[
+"Mean covariance of carrying two parts in the same child, over six pairs per group. Zero is the expectation if the parts occur independently.",
+"Contribution to pooled covariance from differences in the frequencies of each part across the four sites. This can be positive even if each site has little association internally.",
+"Contribution from associations among children born at the same site. Together with the between-site contribution this gives the pooled covariance.",
+"Mean number of children per 80 births who carry any two or more of the four local sequences.",
+"Mean number of children per 80 births who carry all four local sequences.",
+"Share of pairs carried by children for which neither parent carried both parts. A child can inherit one part from each parent.",
+"Share of pairs present in at least one parent that the child does not carry together. Each child and pair count once."];
+function draw(){
+ const arm=el('arm').value, k=el('metric').selectedIndex;
+ const prefix=el('contrast').value+'|'+el('group').value+'|';
+ const change=arm.includes('_to_'), base=change?arm.split('_to_')[0]:'open';
+ const a=data[prefix+arm].map(row=>row[k]),b=data[prefix+base].map(row=>row[k]);
+ const label={isolated:'Sites stay isolated',open:'Open throughout',assortative:'Ancestry matching continues'}[base];
+ const t=Number(el('slider').value), pct=k>=5;
+ const fmt=x=>pct?(100*x).toFixed(1)+'%':x.toFixed(k<3?5:2);
+ el('note').textContent=desc[k]; el('gen').textContent=t;
+ el('chosen').textContent=el('arm').selectedOptions[0].textContent; el('control').textContent=label;
+ el('av').innerHTML='Selected <b>'+fmt(a[t-1])+'</b>'; el('bv').innerHTML='Comparison <b>'+fmt(b[t-1])+'</b>';
+ el('diff').innerHTML='Difference <b>'+(pct?((a[t-1]-b[t-1])*100).toFixed(1)+' percentage points':fmt(a[t-1]-b[t-1]))+'</b>';
+ const w=Math.max(300,el('plot').clientWidth), h=w<550?235:292, l=k<3?72:54;
+ const low=Math.min(...a,...b,0),high=Math.max(...a,...b,0);
+ const delta=Math.max(high-low,1e-6)*1.1, x=i=>l+i*(w-l-14)/19, y=v=>h-37-(h-70)*(v-low)/delta;
+ const path=arr=>arr.map((v,i)=>(i?'L':'M')+x(i)+' '+y(v)).join(' ');
+ const txt=(xx,yy,val,pos='end')=>'<text text-anchor="'+pos+'" fill="#455c65" font-size="12" x="'+xx+'" y="'+yy+'">'+val+'</text>';
+ let s='';
+ for(let i=0;i<=4;i++){let v=low+i*delta/4;s+='<path stroke="#e3eaea" d="M'+l+' '+y(v)+'H'+(w-14)+'"/>'+txt(l-6,y(v)+4,fmt(v))}
+ s+='<path stroke="#7d9397" d="M'+l+' '+y(0)+'H'+(w-14)+'"/>';
+ for(const j of [1,5,10,15,20])s+=txt(x(j-1),h-14,j,'middle');
+ if(change)s+='<path stroke="#849698" stroke-dasharray="3 4" d="M'+x(9.5)+' 24V'+(h-31)+'"/>'+txt(x(9.5),16,'Rule changes','middle');
+ s+='<path d="'+path(a)+'" fill="none" stroke="#006c65" stroke-width="3"/><path d="'+path(b)+'" fill="none" stroke="#a0471d" stroke-width="2.5" stroke-dasharray="6 4"/>';
+ s+='<path stroke="#233a45" d="M'+x(t-1)+' 27V'+(h-31)+'"/>';
+ for(const arr of [a,b])s+='<circle cx="'+x(t-1)+'" cy="'+y(arr[t-1])+'" r="4" fill="'+(arr===a?'#006c65':'#a0471d')+'" stroke="white"/>';
+ el('plot').setAttribute('height',h); el('plot').innerHTML=s;
+}
+document.querySelector('form').addEventListener('change',draw);el('slider').addEventListener('input',draw);
+window.addEventListener('resize',draw);draw();
+</script>
+</html>

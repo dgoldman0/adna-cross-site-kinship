@@ -1,0 +1,9 @@
+contrast	site	n	background_snps	mean_coverage	median_span_years	point_dates	inverted
+wide	Kunszállás	52	1763	0.695787	150.00	0	0
+wide	Leobersdorf	102	1763	0.446204	150.00	0	0
+wide	Mödling	318	1763	0.422422	150.00	0	0
+wide	Rákóczifalva	304	1763	0.623401	200.00	0	0
+europe	Kunszállás	52	1764	0.693714	150.00	0	0
+europe	Leobersdorf	102	1764	0.446595	150.00	0	0
+europe	Mödling	318	1764	0.421508	150.00	0	0
+europe	Rákóczifalva	304	1764	0.622339	200.00	0	0

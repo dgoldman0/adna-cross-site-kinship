@@ -1,0 +1,13 @@
+contrast	source	labels	role	n
+wide	0	CEU,FIN,GBR,IBS,TSI	validate	121
+wide	0	CEU,FIN,GBR,IBS,TSI	fit	65
+wide	0	CEU,FIN,GBR,IBS,TSI	select	126
+wide	1	CDX,CHB,CHS,JPT,KHV	validate	144
+wide	1	CDX,CHB,CHS,JPT,KHV	fit	76
+wide	1	CDX,CHB,CHS,JPT,KHV	select	152
+europe	0	FIN,GBR	validate	75
+europe	0	FIN,GBR	fit	39
+europe	0	FIN,GBR	select	76
+europe	1	TSI,IBS	validate	44
+europe	1	TSI,IBS	fit	24
+europe	1	TSI,IBS	select	46
