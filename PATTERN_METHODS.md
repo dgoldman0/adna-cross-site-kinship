@@ -2,6 +2,8 @@
 
 [Results and interpretation](PATTERN_ANCESTRY.md) · [Ancestry measurement](77_nested_pattern_ancestry/README.md) · [Population histories](78_ancestry_through_turnover/README.md) · [Pedigrees](79_pedigree_path_validation/README.md) · [Historical sampling](80_ancient_population_paths/README.md)
 
+The [regional network experiment in Study 81](81_mesoscale_pattern_affinity/METHODS.md) reuses the European donor arrays and definitions prepared here. It has separate simulation, calibration and reproduction instructions.
+
 ## Inputs and execution
 
 The [original study designs](https://github.com/dgoldman0/adna-cross-site-kinship/tree/ae0a8fbb40ad3d2c03a71b3636007a9c7ff9d032) precede the data checks. Each local design retains the proposed tests and identifies changes made after inspecting coverage. In Study 77 we adopted the favorable power model after counting the available samples and before examining any reserved affinities. Study 78 also identifies a separate diagnostic proposed after inspecting the first simulations. The historical coverage work ran alongside the simulator preparation. No estimates of historical routes entered any model.

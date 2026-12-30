@@ -1,6 +1,6 @@
 # Chronological Study Log and Planned Studies
 
-This file records Studies `01`–`67` and `70`–`80` in the `adna-cross-site-kinship` repository. Studies `68`–`69` remain deferred. The [study queue](#proposed--queued-studies) follows the results. For the current-state overview, architecture, and thematic guide, see [`README.md`](README.md). For the cross-study synthesis and late-2026 literature audit, see [`paper2/README.md`](paper2/README.md) and [`paper2/HISTORICAL_FINDS.md`](paper2/HISTORICAL_FINDS.md).
+This file records Studies `01`–`67` and `70`–`81` in the `adna-cross-site-kinship` repository. Studies `68`–`69` remain deferred. The [study queue](#proposed--queued-studies) follows the results. For the current-state overview, architecture, and thematic guide, see [`README.md`](README.md). For the cross-study synthesis and late-2026 literature audit, see [`paper2/README.md`](paper2/README.md) and [`paper2/HISTORICAL_FINDS.md`](paper2/HISTORICAL_FINDS.md).
 
 ---
 
@@ -186,6 +186,8 @@ The [ancestry studies](PATTERN_ANCESTRY.md) examine what the internal organizati
 - [Study 79. Known family paths](79_pedigree_path_validation/README.md) found that genome-wide sharing identified the parent connecting a grandparent to a child in 468 of 512 simulated families. Adding the pattern score to the combined predictors changed 415 correct choices to 414. The 56 eligible historical paths came from six independent family groups.
 
 - [Study 80. Ancient population paths](80_ancient_population_paths/README.md) counted 248 pairs of earlier and later neighborhoods. None had two eligible intermediates in the original calendar intervals. All 207 potential comparisons under shifted intervals disappeared when every reported pedigree link counted. The historical route search stopped at coverage.
+
+- [Study 81. Regional ancestry across changing families](81_mesoscale_pattern_affinity/README.md) tested regional connections across 40, 100 and 200 generations. Given a middle community with two connections across 100 generations, a model including changing groups of chromosomes identified both partners in 93.1% of comparisons. The same measurements without the associations reached 93.0%. A blind search accepted 131 of 1,536 real corridors and one false corridor. The same data without cross-chromosome associations recovered 139 real corridors and one false one. [Compare the simulated networks](81_mesoscale_pattern_affinity/figures/affinity.html).
 
 ## Proposed / Queued Studies
 

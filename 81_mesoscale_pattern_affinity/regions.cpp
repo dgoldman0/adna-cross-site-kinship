@@ -192,3 +192,17 @@ extern "C" int regions(uint64_t seed, int drift, const double *ends,
   }
   return retries;
 }
+
+// The transmission check uses one parent with distinguishable parental copies.
+extern "C" void sample_gametes(uint64_t seed, int count, const double *ends,
+                               const double *pos, uint64_t *dest) {
+  Map map(pos, ends);
+  Adult test{};
+  test.h[1].fill(~uint64_t(0));
+  RNG rng(seed);
+  for (int i = 0; i < count; ++i) {
+    Copy g;
+    map.gamete(test, g, rng);
+    std::copy(g.begin(), g.end(), dest + i * words);
+  }
+}

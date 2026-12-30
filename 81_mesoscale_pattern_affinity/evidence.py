@@ -236,8 +236,7 @@ def features(state, alleles, pc, ids, nodes, rng, b, masks, clean, chrom):
 
 
 def initialize(prep, run):
-    global bank, root, masks, clean, chrom, block_matrix
-    root = run
+    global bank, masks, clean, chrom, block_matrix
     bank = b = setup(prep)
     masks = matrices(split(b)[:48])
     terms = [b.info["terms"][k] for k in b.route]
@@ -270,7 +269,7 @@ def initialize(prep, run):
     print("inventory", len(cols), sum(good), len(groups), sum(r[-1] for r in groups), flush=True)
 
 
-def measure(g, indices, seed, drift, gap, views):
+def readouts(g, indices, seed, drift, gap):
     b = bank
     nodes, _, _, left, right = indices
     rng = np.random.default_rng([SEED, seed, drift, gap, 3])
@@ -289,6 +288,13 @@ def measure(g, indices, seed, drift, gap, views):
     error = (rng.random(valid.shape, dtype="f") < 0.005)[order]
     masked = np.where(draw, x[:, 0], x[:, 1]) ^ error
     masked[~valid] = -1
+    return x, masked, rng
+
+
+def measure(g, indices, seed, drift, gap, views):
+    b = bank
+    nodes, _, _, left, right = indices
+    x, masked, rng = readouts(g, indices, seed, drift, gap)
     result = []
     for name in views:
         sparse = name.startswith("sparse")
