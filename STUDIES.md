@@ -1,6 +1,6 @@
 # Chronological Study Log and Planned Studies
 
-This file preserves the study-by-study execution log across the `adna-cross-site-kinship` repository (Studies `01`–`67` and `70`–`71`, with `68`–`69` deferred). For the current-state overview, architecture, and thematic guide, see [`README.md`](README.md). For the cross-study synthesis and late-2026 literature audit, see [`paper2/README.md`](paper2/README.md) and [`paper2/HISTORICAL_FINDS.md`](paper2/HISTORICAL_FINDS.md).
+This file records Studies `01`–`67` and `70`–`76` in the `adna-cross-site-kinship` repository. Studies `68`–`69` remain deferred. The [study queue](#proposed--queued-studies) includes four proposed studies of ancestry and changing genetic patterns. For the current-state overview, architecture, and thematic guide, see [`README.md`](README.md). For the cross-study synthesis and late-2026 literature audit, see [`paper2/README.md`](paper2/README.md) and [`paper2/HISTORICAL_FINDS.md`](paper2/HISTORICAL_FINDS.md).
 
 ---
 
@@ -179,7 +179,13 @@ The [Study 28 follow-up](03_adaptive_kinship/followup/README.md) compared 152 po
 
 ## Proposed / Queued Studies
 
+The [plan for Studies 77–80](PATTERN_ANCESTRY.md) separates the value of sampling an intermediate population from the value of knowing which local genetic states occur together. Study 78 is the proposed starting point. The inventory of pattern definitions establishes which comparisons could be made. No historical routes have been scored.
+
 | Study | Proposed investigation |
 |---|---|
+| [77. Nested patterns and ancestry](77_nested_pattern_ancestry/DESIGN.md) | Does the subgroup on chromosomes 5, 6, 7 and 12 improve prediction of regional affinity measured on six other chromosomes? |
+| [78. Ancestry through pattern turnover](78_ancestry_through_turnover/DESIGN.md) | Can a series of changing patterns distinguish descent through one community from two contacts involving different families? |
+| [79. Known family paths](79_pedigree_path_validation/DESIGN.md) | With the connecting relationship hidden, can the pattern identify which of a child's two parents descends from a particular grandparent? |
+| [80. Ancient population paths](80_ancient_population_paths/DESIGN.md) | Where simulation establishes adequate power, does the proposed intermediate population also show both genetic affinities in separate families at other sites? |
 | [16. South Asia](16_south_asia/README.md) | [Swat Valley](16_south_asia/swat_valley/README.md) *(Swat Valley cohort also packaged in Study 64 `south_asia_himalayas` and analyzed in Study 70)* |
 | Person-centered profiling with evolutionarily classified autosomal patterns | Apply nested evolutionary classification of compact autosomal patterns (building on [Study 73](73_regional_lineage_markers/README.md)) to individual burials—including women and sparse pseudo-haploid genomes—across the gap between close IBD (`~10–15` generations) and genome-wide ancestry averages. Targets include discrete trace-ancestry detection, directionality and time-depth from derived branches and flanking extensions, separating recent kinship (extended flanks or multi-chromosome co-sharing) from deep regional descent (core-only), and chromosome-level parental labeling inside pedigrees. Respects autosomal inheritance limits: segregation and recombination allow patterns to persist across millennia in descendant pools while continually dropping from individual lines, so presence supports a genealogical path whereas single-marker absence does not exclude descent, one shared compact pattern does not measure kinship closeness, and neutral regional lineages remain separate from strongly selected loci (such as *EPAS1*). |

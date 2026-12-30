@@ -54,6 +54,8 @@ Empirical calibration across Studies `01`–`75` documents six recurring constra
 
 In the [community simulations](76_community_pattern_persistence/README.md), more children could carry all four parts of a genetic pattern even as the association among those parts weakened. Across isolated sites, differences in the local frequencies of the parts accounted for nearly all the excess joint carriage in the wider founder comparison. In sparse samples, genome-wide ancestry detected the opening of those communities earlier and more often.
 
+The [proposed studies of ancestry and changing patterns](PATTERN_ANCESTRY.md) ask whether smaller groups within a pattern improve regional ancestry estimates and whether intermediate communities can reveal a connection after all the original members of a pattern have changed.
+
 ## Thematic Map of Studies
 
 See [`STUDIES.md`](STUDIES.md) for the chronological catalog and study queue.
