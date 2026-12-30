@@ -173,8 +173,9 @@ The [Study 28 follow-up](03_adaptive_kinship/followup/README.md) compared 152 po
 
 [Study 72. Reconstructing overlooked movements between ancient communities](72_ancient_migration_links/README.md) asks where, when and in which direction people may have moved between distant communities. The [design](72_ancient_migration_links/DESIGN.md) uses unusual local genetic patterns to find leads and tests competing histories in other families, sites and chromosomes. The sampling census is complete. Genetic scoring and historical review are pending.
 
-## Proposed / Queued Regional Studies
+## Proposed / Queued Studies
 
 | Study | Proposed investigation |
 |---|---|
 | [16. South Asia](16_south_asia/README.md) | [Swat Valley](16_south_asia/swat_valley/README.md) *(Swat Valley cohort also packaged in Study 64 `south_asia_himalayas` and analyzed in Study 70)* |
+| Person-centered profiling with evolutionarily classified autosomal patterns | Apply nested evolutionary classification of compact autosomal patterns (building on [Study 73](73_regional_lineage_markers/README.md)) to individual burials—including women and sparse pseudo-haploid genomes—across the gap between close IBD (`~10–15` generations) and genome-wide ancestry averages. Targets include discrete trace-ancestry detection, directionality and time-depth from derived branches and flanking extensions, separating recent kinship (extended flanks or multi-chromosome co-sharing) from deep regional descent (core-only), and chromosome-level parental labeling inside pedigrees. Respects autosomal inheritance limits: segregation and recombination allow patterns to persist across millennia in descendant pools while continually dropping from individual lines, so presence supports a genealogical path whereas single-marker absence does not exclude descent, one shared compact pattern does not measure kinship closeness, and neutral regional lineages remain separate from strongly selected loci (such as *EPAS1*). |
