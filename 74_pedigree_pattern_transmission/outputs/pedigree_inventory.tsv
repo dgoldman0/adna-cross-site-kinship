@@ -1,0 +1,46 @@
+scope_type	label	n_directed_pc	n_mother_child	n_father_child	n_sex_unknown_parent	n_all_trios	n_mf_trios	n_mf_couples	n_full_sibs	n_3gen_chains	n_4gen_chains	n_pc_shared_ibd_clade	n_same_site_unrel_pairs
+global	ALL_DIRECTED_PEDIGREES	621	297	295	29	146	140	86	445	153	38	552	18503
+panel	carpathian_migration	346	171	165	10	94	94	57	214	125	32	293	3452
+panel	slavic_period	72	38	34	0	18	18	12	40	16	3	72	2437
+panel	central_europe_steppe_ba	52	28	24	0	10	10	5	37	3	0	50	1576
+panel	central_europe_neolithic_ca	22	11	11	0	5	5	4	16	0	0	21	2661
+panel	jewish	16	3	9	4	2	2	1	7	5	3	4	1687
+panel	iron_age_nw_europe	13	6	5	2	5	4	3	11	0	0	13	985
+panel	east_asia_tibet_sw	12	3	9	0	2	2	2	5	0	0	12	441
+panel	east_asia_plains_ne_jp_kr	9	0	3	6	3	0	0	7	0	0	9	345
+panel	pontic_volga_steppe_ba	9	5	4	0	0	0	0	19	0	0	9	982
+panel	siberia_far_east	8	4	4	0	2	2	1	13	0	0	8	266
+panel	roman_italy	7	4	3	0	2	2	1	1	0	0	7	437
+panel	pacific	6	5	1	0	0	0	0	6	1	0	6	1000
+panel	south_asia_himalayas	6	3	3	0	1	1	1	2	0	0	6	537
+panel	south_caucasus	6	2	4	0	0	0	0	0	2	0	6	343
+panel	balkans_adriatic_ia	4	0	4	0	0	0	0	6	0	0	4	18
+panel	lake_sevan	4	3	1	0	0	0	0	1	0	0	4	251
+panel	medieval_nw_europe	4	0	4	0	0	0	0	3	0	0	4	255
+panel	roman_iberia	4	0	0	4	2	0	0	3	0	0	4	285
+panel	xiongnu_mongolia	4	3	1	0	0	0	0	2	1	0	4	41
+panel	oceania_isea	3	0	1	2	0	0	0	5	0	0	3	741
+panel	steppe_altai	3	2	1	0	0	0	0	1	0	0	3	94
+panel	medieval_mediterranean	2	2	0	0	0	0	0	0	0	0	2	10
+panel	middle_east	2	1	1	0	0	0	0	0	0	0	2	127
+panel	viking_scandinavia	2	2	0	0	0	0	0	8	0	0	2	87
+panel	aegean_anatolia_ba	1	0	1	0	0	0	0	3	0	0	1	75
+panel	americas	1	1	0	0	0	0	0	15	0	0	1	16
+panel	late_medieval_early_modern_europe	1	0	1	0	0	0	0	4	0	0	1	299
+panel	sarmatian_wielbark	1	0	0	1	0	0	0	2	0	0	1	274
+panel	swahili_coast	1	0	1	0	0	0	0	1	0	0	0	42
+top_site	Rákóczifalva	163	75	88	0	56	56	36	85	69	20	138	500
+top_site	Mödling	101	56	40	5	21	21	11	64	42	13	82	500
+top_site	Niederwünsch	60	33	27	0	16	16	10	30	16	3	60	500
+top_site	Kunszállás	36	21	12	3	8	8	4	26	14	2	20	500
+top_site	Leobersdorf	32	13	17	2	6	6	3	38	2	0	28	500
+top_site	Leubingen-1	23	10	13	0	7	7	2	12	2	0	23	504
+top_site	Hajdúnánás (Hajdú-Bihar County, Hajdúnánás)	9	4	5	0	4	4	2	1	2	0	9	72
+top_site	Koszyce-3	8	7	1	0	1	1	1	4	0	0	8	50
+top_site	BeiQian (Qingdao, Jimo)	6	0	0	6	3	0	0	1	0	0	6	299
+top_site	Collegno (Piedmont, Turin)	6	4	2	0	2	2	1	0	0	0	6	190
+top_site	Polgár-Basatanya	6	4	2	0	2	2	1	2	0	0	6	349
+top_site	Steuden	6	3	3	0	2	2	2	2	0	0	6	437
+top_site	Winterbourne Kingston	6	3	3	0	3	3	2	2	0	0	6	500
+top_site	Aesch (Basel-Landschaft, Laufen)	5	3	2	0	0	0	0	1	1	0	5	272
+top_site	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	5	2	3	0	1	1	1	3	0	0	5	261

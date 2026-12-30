@@ -1,0 +1,70 @@
+{
+  "controls": {
+    "c1_zero_leakage_dag": true,
+    "c2_parity_3204_and_28_biographies": true,
+    "c3_mendelian_order_local_comb": true,
+    "c3_mendelian_order_s73_regional": true,
+    "c3_naive_diploid_040_065_s73_regional": false,
+    "c4_autosomal_sex_symmetry_all_rare": true,
+    "c4_autosomal_sex_symmetry_lc": true,
+    "c5_1gen_pc_interior_gt_flank_prereg": false,
+    "c5_distant_ped_interior_gt_flank": true,
+    "c5_shared_gt_unshared_and_trio_tx_gt_other": true
+  },
+  "output_sha256": {
+    "inputs.tsv": "215209144d53bf95f8a3c45e88e46854c0747dc86e39bc8f11c25b0f6585fb9c",
+    "module1_mendelian_transmission.tsv": "018bd8a9967ccd1694670feb7455bdd46e0fcaac5defc251a15bfc534cbd519e",
+    "module1b_pseudohaploid_curve.tsv": "f165539bd1357fd395b9ae01fc5865e60b003b98e25b23f4dddceb13d01a1a17",
+    "module2_biography_dissolution.tsv": "36c1a9e595674a5033333ae9be55f09c2898b9ed0eb9e38e45d8e59e0537f869",
+    "module2_carpathian_site_breakdown.tsv": "3cc12ff52c20a55c80ef235e2a2a0d0d46754430a7d35ab6ff8b9f2bc68ef0fd",
+    "module3_sex_biased_entry.tsv": "bb90a5f78dfaf2c023065a3c8c287fb29d1288a94010aff5bb964530b24a6e0f",
+    "module3_trio_parental_labeling.tsv": "25477c6772f28dc4d4a650e72c213cdb902209b732f2b810bf826f28da0a04e9",
+    "module4_cross_scale_integrity.tsv": "1323f75fa889102abb94ca969a19d549882d60aa0497e65adb7a9bd02e4d2e87",
+    "pedigree_inventory.tsv": "731d79d52c23df2a1fa6fe509ec69da1d4fc97ae68d370d3c4800733bec6b555"
+  },
+  "pattern_counts": {
+    "n_biographies": 28,
+    "n_biography_constituents": 132,
+    "n_biography_short_ld": 5,
+    "n_cross_scale_short_ld": 13409,
+    "n_local_combinations": 919,
+    "n_rare_haplotypes": 3204
+  },
+  "pedigree_counts": {
+    "n_3gen_chains": 153,
+    "n_4gen_chains": 38,
+    "n_all_trios": 146,
+    "n_directed_pc": 621,
+    "n_directed_pc_catalog": 0,
+    "n_directed_pc_fit": 619,
+    "n_directed_pc_ref": 2,
+    "n_full_sibs": 445,
+    "n_mf_couples": 86,
+    "n_mf_trios": 140,
+    "n_pedigree_components": 354,
+    "n_same_site_unrel_pairs": 18503,
+    "n_trio_two_sided_ibd_children": 110
+  },
+  "pins": {
+    "atlas_catalog_manifest": "91f503e7c065c42034514d6a3eda50969a461399954da146eb641d9b5f7dca41",
+    "biography_history_graph": "f77344056d877460301d2c17b28b0122cee5df5254a5ff83a65c8658a02c0f6f",
+    "bundle_markers.snp": "8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0",
+    "bundle_merge_manifest.tsv": "8baa81f0ea69c0d42334b4ea3313f770f698499d59fae51043329f8eec9d2c33",
+    "bundle_panel.tsv": "2ef43b5927511c870bd68a6b56a82037a7723942233d4c96e307359027ee9302",
+    "genetic_networks_collection": "5b5f6c49e43a5d416ecfbb9a874afc4afc3c019d36966f75db30f7582571552b",
+    "genetic_pattern_atlas_commit": "bbc951afdfa756861258fd918d681be1f94588ba",
+    "pattern_lives_summary": "c741fd49bbc06e897d87bde45ece96a08e1e58ff03691c0e6dbf7ba759bd4a59",
+    "study73_all_rare_haplotypes": "66fc51eb0dd8132f3e15233e789d3fc1d1ca7335d76172a4f6d9986ac30d2c58"
+  },
+  "study": "74_pedigree_pattern_transmission",
+  "versions": {
+    "atlas_commit": "bbc951afdfa756861258fd918d681be1f94588ba",
+    "numpy": "2.5.5",
+    "python": "3.13.18",
+    "toolkit": {
+      "adaptive_kinship": "0.5.0",
+      "genetic_kinship": "0.2.6",
+      "genetic_network": "0.9.0"
+    }
+  }
+}

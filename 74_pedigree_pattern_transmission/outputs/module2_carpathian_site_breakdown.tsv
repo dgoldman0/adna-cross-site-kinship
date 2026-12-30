@@ -1,0 +1,11 @@
+biography_id	site	n_ped_people	n_people_ge2	n_people_ge4	max_chroms	n_directed_pc	n_pc_parent_ge2	pc_child_stays_ge2	pc_ret_rate_ge2	n_mf_couples	couples_father_ge2	couples_mother_ge2	couples_both_ge2	couple_father_mean_chroms	couple_mother_mean_chroms
+hpat_685c92bd9ef3	Rákóczifalva	162	27	4	7	163	24	3	0.1864	36	2	7	1	0.556	0.778
+hpat_685c92bd9ef3	Kunszállás	37	27	11	9	36	23	15	0.2660	4	1	4	1	0.750	3.250
+hpat_685c92bd9ef3	Leobersdorf	43	24	7	5	32	22	14	0.3973	3	3	2	2	3.333	2.000
+hpat_685c92bd9ef3	Mödling	118	0	0	1	101	0	0	.	11	0	0	0	0.000	0.000
+hpat_685c92bd9ef3	Niederwünsch	71	1	0	2	60	0	0	.	10	0	0	0	0.000	0.000
+hpat_e7a7b55f1bc9	Rákóczifalva	162	26	1	5	163	23	7	0.2609	36	5	10	0	0.639	0.694
+hpat_e7a7b55f1bc9	Kunszállás	37	19	3	5	36	16	7	0.1458	4	1	3	0	1.250	2.000
+hpat_e7a7b55f1bc9	Leobersdorf	43	20	5	6	32	19	10	0.3276	3	2	1	1	3.000	1.000
+hpat_e7a7b55f1bc9	Mödling	118	0	0	1	101	0	0	.	11	0	0	0	0.091	0.000
+hpat_e7a7b55f1bc9	Niederwünsch	71	0	0	1	60	0	0	.	10	0	0	0	0.000	0.000

@@ -1,0 +1,141 @@
+child_id	father_id	mother_id	site	panel	child_snps	father_snps	mother_snps	s73_reg_carried	s73_reg_pat_only	s73_reg_mat_only	s73_reg_both_par	s73_reg_neither_par	s73_reg_unassigned	lc_carried	lc_pat_only	lc_mat_only	lc_both_par	lc_neither_par	lc_unassigned	bio132_carried	bio132_pat_only	bio132_mat_only	bio132_both_par	bio132_neither_par	bio132_unassigned	pat_s73_regions	mat_s73_regions
+CL83	CL97	CL87	Collegno (Piedmont, Turin)	roman_italy	0	0	0	2	1	0	0	0	1	3	0	0	0	0	3	0	0	0	0	0	0	Europe_and_PonticSteppe:1	.
+CL84	CL97	CL87	Collegno (Piedmont, Turin)	roman_italy	0	0	0	3	1	0	0	0	2	3	0	0	0	0	3	0	0	0	0	0	0	Europe_and_PonticSteppe:1	.
+GaozhaiM4_4	GaozhaiM4_6	GaozhaiM4_20	Gaozhai (Yunnan, West_YN)	east_asia_tibet_sw	685733	772805	803093	7	1	0	0	2	4	24	1	0	6	2	15	13	0	0	4	0	9	East_SE_Asia:1	.
+HNJ011	HNJ016	HNJ008	Hajdúnánás (Hajdú-Bihar County, Hajdúnánás)	carpathian_migration	0	0	0	6	0	2	0	0	4	11	0	0	0	0	11	7	0	0	0	0	7	.	Europe_and_PonticSteppe:1;East_SE_Asia:1
+HNJ012	HNJ011	HNJ010	Hajdúnánás (Hajdú-Bihar County, Hajdúnánás)	carpathian_migration	0	0	0	4	0	0	0	3	1	12	1	0	1	2	8	6	1	0	0	1	4	.	.
+HNJ015	HNJ016	HNJ008	Hajdúnánás (Hajdú-Bihar County, Hajdúnánás)	carpathian_migration	0	0	0	5	0	2	0	0	3	12	0	0	0	0	12	9	0	0	0	0	9	.	Europe_and_PonticSteppe:1;East_SE_Asia:1
+HNJ026	HNJ016	HNJ008	Hajdúnánás (Hajdú-Bihar County, Hajdúnánás)	carpathian_migration	0	0	0	6	0	0	0	1	5	17	0	0	0	0	17	8	0	0	0	0	8	.	.
+I10009	I10007	I10012	Polgár-Basatanya	central_europe_neolithic_ca	875425	884601	864107	0	0	0	0	0	0	6	0	0	0	0	6	0	0	0	0	0	0	.	.
+I10016	I16541	I10131	Polgár-Csőszhalom (Hajdú-Bihar County, Hajdúnánás)	central_europe_neolithic_ca	896222	512754	845249	2	0	0	0	0	2	18	1	0	0	0	17	3	0	0	0	0	3	.	.
+I10356	I10007	I10012	Polgár-Basatanya	central_europe_neolithic_ca	815130	884601	864107	1	0	1	0	0	0	7	0	0	0	2	5	0	0	0	0	0	0	.	Europe_and_PonticSteppe:1
+I11158	I14193	I7198	Praha-Jinonice (Prague Region, Prague District, Prague-5)	central_europe_steppe_ba	701871	800728	1120947	3	1	1	0	0	1	7	1	0	0	2	4	0	0	0	0	0	0	Europe_and_PonticSteppe:1	Europe_and_PonticSteppe:1
+I19360	I19358	I19362	Chemin de Coupetz (Grand Est Region, Marne Department, Châlons-en-Champagne Arrondissement)	iron_age_nw_europe	0	0	0	1	0	0	0	0	1	7	0	0	0	0	7	0	0	0	0	0	0	.	.
+I21825	I18658	I21826	Polgár-Ferenci-hát (Hajdú-Bihar County, Hajdúnánás)	central_europe_neolithic_ca	727354	622555	793150	1	0	0	0	0	1	6	0	1	0	0	5	1	0	0	0	0	1	.	.
+I2435	I2440	I2433	Kierzkowo (Kuyavian-Pomeranian Province, Żnin County, Żnin)	central_europe_steppe_ba	26168	192900	542025	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	.	.
+I3949	I3950	I3388	Karasuk-3 (Khakassia Republic of, Bogradsky District, Pervomayskoye Village)	siberia_far_east	1145034	1147539	1107454	3	0	1	0	0	2	11	0	1	1	2	7	0	0	0	0	0	0	.	Europe_and_PonticSteppe:1
+I6554	I10000	I6292	Loebanr (Khyber Pakhtunkwa, Swat Valley)	south_asia_himalayas	793857	764936	845573	2	0	0	0	1	1	5	1	0	0	1	3	1	0	0	0	0	1	.	.
+I6714	I3950	I3388	Karasuk-3 (Khakassia Republic of, Bogradsky District, Pervomayskoye Village)	siberia_far_east	1149537	1147539	1107454	2	1	0	0	1	0	15	1	1	0	3	10	2	0	0	0	0	2	Europe_and_PonticSteppe:1	.
+KFJ006	KFJ007	KFJ005	Kunszállás	carpathian_migration	0	0	0	5	3	0	0	0	2	21	2	0	1	2	16	9	1	0	2	0	6	East_SE_Asia:1;CentralAsia_Steppe_Xinjiang:1;Oceania_Pacific_ISEA:1	.
+KFJ007	KFJ020	KFJ011	Kunszállás	carpathian_migration	0	0	0	7	2	1	0	1	3	11	0	0	1	1	9	7	0	1	1	1	4	East_SE_Asia:1;Oceania_Pacific_ISEA:1	East_SE_Asia:1
+KFJ012	KFJ020	KFJ009	Kunszállás	carpathian_migration	0	0	0	11	1	2	0	2	6	20	0	0	2	1	17	14	0	0	2	1	11	East_SE_Asia:1	Americas:1;Siberia_FarEast:1
+KFJ017	KFJ020	KFJ009	Kunszállás	carpathian_migration	0	0	0	5	2	0	0	1	2	21	0	2	0	2	17	11	1	1	0	0	9	East_SE_Asia:2	.
+KFJ022	KFJ020	KFJ009	Kunszállás	carpathian_migration	0	0	0	4	1	0	0	0	3	19	1	0	2	0	16	12	1	0	2	0	9	East_SE_Asia:1	.
+KFJ037	KFJ020	KFJ041	Kunszállás	carpathian_migration	0	0	0	3	0	1	0	0	2	3	0	0	0	0	3	2	1	0	0	0	1	.	Oceania_Pacific_ISEA:1
+KFJ040	KFJ020	KFJ009	Kunszállás	carpathian_migration	0	0	0	9	1	0	0	3	5	17	0	0	1	2	14	9	0	0	1	1	7	East_SE_Asia:1	.
+KFJ045	KFJ020	KFJ041	Kunszállás	carpathian_migration	0	0	0	10	1	1	0	3	5	11	0	0	1	1	9	5	0	0	2	0	3	Oceania_Pacific_ISEA:1	Oceania_Pacific_ISEA:1
+KOB001	KOB007	KOB002	Kolín-Šťáralka (Central Bohemian Region, Kolín District)	central_europe_neolithic_ca	115289	210017	680502	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	.	.
+KUP023	KUP010	KUP007	Kunpeszér-Felsőpeszéri-út (Bács-Kiskun County, Kunszentmiklós)	carpathian_migration	0	0	0	3	0	0	0	0	3	6	1	1	0	1	3	0	0	0	0	0	0	.	.
+LEO026	LEO073	LEO046	Leobersdorf	carpathian_migration	0	0	0	3	2	0	0	0	1	7	2	0	1	0	4	4	1	0	2	0	1	East_SE_Asia:2	.
+LEO047	LEO073	LEO046	Leobersdorf	carpathian_migration	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	.	.
+LEO048	LEO073	LEO046	Leobersdorf	carpathian_migration	0	0	0	4	1	0	0	1	2	10	0	0	1	0	9	5	0	0	2	1	2	East_SE_Asia:1	.
+LEO062	LEO023	LEO022	Leobersdorf	carpathian_migration	0	0	0	3	1	0	0	0	2	11	0	0	0	0	11	8	0	0	0	0	8	East_SE_Asia:1	.
+LEO096	LEO056	LEO055	Leobersdorf	carpathian_migration	0	0	0	2	0	0	0	2	0	10	1	0	3	0	6	7	0	0	4	0	3	.	.
+LEO128	LEO023	LEO022	Leobersdorf	carpathian_migration	0	0	0	1	0	0	0	0	1	10	0	0	0	0	10	6	0	0	0	0	6	.	.
+LEU008	LEU009	LEU018	Leubingen-1	central_europe_steppe_ba	399029	634914	603930	0	0	0	0	0	0	2	0	1	0	0	1	0	0	0	0	0	0	.	.
+LEU010	LEU009	LEU018	Leubingen-1	central_europe_steppe_ba	700907	634914	603930	3	0	1	0	1	1	4	0	0	0	1	3	1	0	0	0	0	1	.	East_SE_Asia:1
+LEU013	LEU009	LEU018	Leubingen-1	central_europe_steppe_ba	650921	634914	603930	0	0	0	0	0	0	3	0	0	0	0	3	0	0	0	0	0	0	.	.
+LEU024	LEU053	LEU014	Leubingen-1	central_europe_steppe_ba	739036	394958	694736	0	0	0	0	0	0	3	0	0	0	0	3	0	0	0	0	0	0	.	.
+LEU02651	LEU053	LEU014	Leubingen-1	central_europe_steppe_ba	744900	394958	694736	0	0	0	0	0	0	7	0	0	0	0	7	1	0	0	0	0	1	.	.
+LEU052	LEU053	LEU014	Leubingen-1	central_europe_steppe_ba	733334	394958	694736	0	0	0	0	0	0	5	0	0	0	0	5	1	0	0	0	0	1	.	.
+LEU055	LEU053	LEU014	Leubingen-1	central_europe_steppe_ba	706743	394958	694736	0	0	0	0	0	0	8	0	0	0	0	8	1	0	0	0	0	1	.	.
+MGS022	MGS417	MGS171	Mödling	carpathian_migration	0	0	0	1	0	0	0	0	1	4	0	0	0	0	4	0	0	0	0	0	0	.	.
+MGS028	MGS139	MGS035	Mödling	carpathian_migration	0	0	0	1	0	0	0	1	0	6	0	1	0	0	5	0	0	0	0	0	0	.	.
+MGS029	MGS139	MGS035	Mödling	carpathian_migration	0	0	0	1	0	0	0	1	0	1	0	0	0	0	1	0	0	0	0	0	0	.	.
+MGS030	MGS029	MGS165	Mödling	carpathian_migration	0	0	0	2	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	.	.
+MGS040	MGS036	MGS016	Mödling	carpathian_migration	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	.	.
+MGS044	MGS122	MGS067	Mödling	carpathian_migration	0	0	0	2	0	0	0	0	2	7	0	0	0	0	7	0	0	0	0	0	0	.	.
+MGS047	MGS253	MGS082	Mödling	carpathian_migration	0	0	0	1	0	0	0	0	1	5	0	0	0	0	5	1	0	0	0	0	1	.	.
+MGS060	MGS051	MGS055	Mödling	carpathian_migration	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	.	.
+MGS079	MGS253	MGS107	Mödling	carpathian_migration	0	0	0	1	0	0	0	0	1	7	0	0	0	0	7	1	0	0	0	0	1	.	.
+MGS175	MGS139	MGS035	Mödling	carpathian_migration	0	0	0	1	0	0	0	0	1	1	0	0	0	0	1	0	0	0	0	0	0	.	.
+MGS202	MGS139	MGS035	Mödling	carpathian_migration	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	0	1	.	.
+MGS207	MGS288	MGS201	Mödling	carpathian_migration	0	0	0	1	0	0	0	0	1	4	0	0	0	0	4	0	0	0	0	0	0	.	.
+MGS230	MGS051	MGS055	Mödling	carpathian_migration	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	.	.
+MGS245	MGS253	MGS082	Mödling	carpathian_migration	0	0	0	1	0	0	0	0	1	2	0	0	0	0	2	0	0	0	0	0	0	.	.
+MGS289	MGS323	MGS413	Mödling	carpathian_migration	0	0	0	1	0	0	0	0	1	4	0	1	0	0	3	1	0	0	0	0	1	.	.
+MGS306	MGS417	MGS171	Mödling	carpathian_migration	0	0	0	1	0	0	0	0	1	7	0	0	0	0	7	0	0	0	0	0	0	.	.
+MGS314	MGS036	MGS016	Mödling	carpathian_migration	0	0	0	4	0	1	0	0	3	3	0	0	0	0	3	3	0	0	0	0	3	.	East_SE_Asia:1
+MGS315	MGS253	MGS082	Mödling	jewish	0	0	0	0	0	0	0	0	0	8	0	0	0	0	8	0	0	0	0	0	0	.	.
+MGS316	MGS253	MGS082	Mödling	jewish	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	.	.
+MGS323	MGS414	MGS324	Mödling	carpathian_migration	0	0	0	3	0	0	0	1	2	3	0	0	0	0	3	0	0	0	0	0	0	.	.
+MGS328	MGS417	MGS171	Mödling	carpathian_migration	0	0	0	1	0	0	0	0	1	4	0	0	0	0	4	0	0	0	0	0	0	.	.
+NDW004	NDW179	NDW026	Niederwünsch	slavic_period	284071	155997	882419	1	0	0	0	0	1	2	0	0	0	0	2	0	0	0	0	0	0	.	.
+NDW040	NDW025	NDW128	Niederwünsch	slavic_period	445463	598116	218951	0	0	0	0	0	0	5	0	1	0	0	4	0	0	0	0	0	0	.	.
+NDW044	NDW055	NDW082	Niederwünsch	slavic_period	519307	826562	852135	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	.	.
+NDW056	NDW036	NDW099	Niederwünsch	slavic_period	90677	582908	681985	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	.	.
+NDW057	NDW184	NDW183	Niederwünsch	slavic_period	554467	883961	871306	0	0	0	0	0	0	2	0	0	0	0	2	0	0	0	0	0	0	.	.
+NDW062	NDW053	NDW160	Niederwünsch	slavic_period	738412	509644	674134	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	.	.
+NDW091	NDW179	NDW026	Niederwünsch	slavic_period	693854	155997	882419	1	0	0	0	0	1	5	0	0	0	0	5	0	0	0	0	0	0	.	.
+NDW096	NDW197	NDW192	Niederwünsch	slavic_period	183441	389577	821107	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	.	.
+NDW098	NDW036	NDW099	Niederwünsch	slavic_period	347514	582908	681985	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	Europe_and_PonticSteppe:1	.
+NDW101	NDW140	NDW042	Niederwünsch	slavic_period	741109	608686	646985	1	0	0	0	1	0	3	0	0	1	1	1	0	0	0	0	0	0	.	.
+NDW114	NDW039	NDW170	Niederwünsch	slavic_period	651258	112450	741332	1	0	0	0	0	1	1	0	0	0	0	1	0	0	0	0	0	0	.	.
+NDW144	NDW032	NDW022	Niederwünsch	slavic_period	830095	225215	653592	0	0	0	0	0	0	6	0	0	0	0	6	3	0	0	0	0	3	.	.
+NDW152	NDW184	NDW183	Niederwünsch	slavic_period	59094	883961	871306	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	.	.
+NDW179	NDW036	NDW099	Niederwünsch	slavic_period	155997	582908	681985	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	.	.
+NDW182	NDW140	NDW042	Niederwünsch	slavic_period	563692	608686	646985	2	0	0	0	0	2	3	0	0	1	0	2	0	0	0	0	0	0	.	.
+NDW184	NDW140	NDW042	Niederwünsch	slavic_period	883961	608686	646985	1	0	0	0	0	1	5	1	0	0	1	3	1	0	0	0	0	1	.	.
+QLSZ2	QLSZ12	QLSZ1	Qulongsazha (Tibet, Ngari Prefecture)	east_asia_tibet_sw	989245	265000	981531	7	0	0	2	0	5	23	0	0	1	0	22	9	0	0	0	0	9	.	.
+RISE1160	RISE1168	RISE1159	Koszyce-3	central_europe_steppe_ba	1006247	1070564	1093163	3	0	0	0	2	1	8	2	0	0	0	6	1	1	0	0	0	0	.	.
+RKC008	RKC021	RKC007	Rákóczifalva	carpathian_migration	0	0	0	2	1	0	0	0	1	9	0	1	0	1	7	4	0	0	1	0	3	SubSaharan_Nubia_Swahili:1	.
+RKC009	RKC018	RKC007	Rákóczifalva	carpathian_migration	0	0	0	0	0	0	0	0	0	9	0	1	0	0	8	2	0	0	0	0	2	.	.
+RKC011	RKC028	RKC044	Rákóczifalva	carpathian_migration	0	0	0	2	0	0	0	0	2	6	0	0	0	0	6	1	0	0	0	0	1	.	.
+RKC020	RKF142	RKC019	Rákóczifalva	carpathian_migration	0	0	0	5	0	0	0	2	3	12	1	1	0	1	9	4	2	0	0	0	2	.	.
+RKC023	RKF142	RKC019	Rákóczifalva	carpathian_migration	0	0	0	4	2	0	0	1	1	12	1	0	0	1	10	8	2	2	0	1	3	Americas:1;Oceania_Pacific_ISEA:1	.
+RKC027	RKC011	RKC010	Rákóczifalva	carpathian_migration	0	0	0	3	0	0	0	2	1	2	1	0	0	0	1	3	0	0	0	0	3	.	.
+RKC028	RKC038	RKC024	Rákóczifalva	carpathian_migration	0	0	0	4	0	2	0	0	2	8	1	1	0	1	5	2	0	0	0	1	1	.	South_Asia_Himalayas:1;East_SE_Asia:1
+RKC029	RKC011	RKC013	Rákóczifalva	carpathian_migration	0	0	0	3	1	0	0	0	2	3	0	1	0	0	2	1	1	0	0	0	0	Oceania_Pacific_ISEA:1	.
+RKC035	RKC031	RKC032	Rákóczifalva	carpathian_migration	0	0	0	4	0	0	0	1	3	5	1	0	0	1	3	1	0	0	0	0	1	.	.
+RKF010	RKF042	RKF028	Rákóczifalva	carpathian_migration	0	0	0	3	2	0	0	1	0	5	0	3	0	1	1	3	0	2	0	0	1	Europe_and_PonticSteppe:1;Oceania_Pacific_ISEA:1	.
+RKF012	RKF042	RKF144	Rákóczifalva	carpathian_migration	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	.	.
+RKF013	RKF012	RKF017	Rákóczifalva	carpathian_migration	0	0	0	3	0	0	0	0	3	8	0	0	0	0	8	1	0	0	0	0	1	.	.
+RKF014	RKC028	RKF140	Rákóczifalva	carpathian_migration	0	0	0	2	2	0	0	0	0	8	1	0	0	1	6	2	0	0	0	0	2	South_Asia_Himalayas:1;Americas:1	.
+RKF015	RKF019	RKF120	Rákóczifalva	carpathian_migration	0	0	0	3	0	0	0	2	1	5	1	0	0	0	4	3	0	0	0	0	3	.	.
+RKF016	RKF042	RKF140	Rákóczifalva	carpathian_migration	0	0	0	4	2	0	0	0	2	5	0	0	0	3	2	1	0	0	0	0	1	Oceania_Pacific_ISEA:1;East_SE_Asia:1	.
+RKF019	RKF012	RKF017	Rákóczifalva	carpathian_migration	0	0	0	0	0	0	0	0	0	5	0	0	0	0	5	0	0	0	0	0	0	.	.
+RKF020	RKF218	RKF018	Rákóczifalva	carpathian_migration	0	0	0	2	0	0	0	1	1	9	0	2	1	2	4	4	0	0	1	0	3	.	.
+RKF032	RKF040	RKF212	Rákóczifalva	carpathian_migration	0	0	0	0	0	0	0	0	0	5	0	0	0	0	5	1	0	0	0	0	1	.	.
+RKF033	RKF213	RKF143	Rákóczifalva	carpathian_migration	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	.	.
+RKF034	RKF213	RKF143	Rákóczifalva	carpathian_migration	0	0	0	1	0	0	0	1	0	4	1	0	0	0	3	1	0	0	0	0	1	.	.
+RKF036	RKF031	RKF153	Rákóczifalva	carpathian_migration	0	0	0	3	1	2	0	0	0	7	0	0	0	3	4	3	0	1	0	0	2	Oceania_Pacific_ISEA:1	SubSaharan_Nubia_Swahili:1;East_SE_Asia:1
+RKF037	RKF047	RKF211	Rákóczifalva	carpathian_migration	0	0	0	1	0	0	0	0	1	9	0	0	0	2	7	1	0	0	0	0	1	.	.
+RKF038	RKF152	RKF235	Rákóczifalva	carpathian_migration	0	0	0	0	0	0	0	0	0	5	0	0	0	0	5	3	0	0	0	0	3	.	.
+RKF041	RKF040	RKF212	Rákóczifalva	carpathian_migration	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	.	.
+RKF046	RKF040	RKF043	Rákóczifalva	carpathian_migration	0	0	0	3	0	1	0	0	2	8	1	0	0	2	5	0	0	0	0	0	0	.	Oceania_Pacific_ISEA:1
+RKF081	RKF180	RKF061	Rákóczifalva	carpathian_migration	0	0	0	2	0	0	0	0	2	9	0	0	0	0	9	3	0	0	0	0	3	.	.
+RKF099	RKF152	RKF011	Rákóczifalva	carpathian_migration	0	0	0	1	0	0	0	0	1	9	0	0	0	0	9	4	0	0	0	0	4	.	.
+RKF100	RKF012	RKF140	Rákóczifalva	carpathian_migration	0	0	0	0	0	0	0	0	0	2	0	0	0	0	2	1	0	0	0	0	1	.	.
+RKF114	RKF193	RKF083	Rákóczifalva	carpathian_migration	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	0	1	.	.
+RKF118	RKF152	RKF235	Rákóczifalva	carpathian_migration	0	0	0	3	0	0	0	0	3	13	0	0	0	0	13	3	0	0	0	0	3	.	.
+RKF127	RKF218	RKF017	Rákóczifalva	carpathian_migration	0	0	0	3	0	1	0	0	2	9	0	1	1	0	7	6	0	0	1	0	5	.	Oceania_Pacific_ISEA:1
+RKF139	RKF157	RKF004	Rákóczifalva	carpathian_migration	0	0	0	3	1	0	0	1	1	4	0	1	0	2	1	3	0	0	0	1	2	SubSaharan_Nubia_Swahili:1	.
+RKF142	RKF042	RKF140	Rákóczifalva	carpathian_migration	0	0	0	4	1	1	0	0	2	4	0	1	0	0	3	3	0	2	0	0	1	Oceania_Pacific_ISEA:1	Americas:1
+RKF145	RKF180	RKF061	Rákóczifalva	carpathian_migration	0	0	0	1	0	0	0	0	1	5	0	0	0	0	5	1	0	0	0	0	1	.	.
+RKF147	RKF148	RKF207	Rákóczifalva	carpathian_migration	0	0	0	4	0	0	1	2	1	7	1	1	1	0	4	1	0	0	0	0	1	.	.
+RKF148	RKF182	RKF185	Rákóczifalva	carpathian_migration	0	0	0	6	1	1	0	2	2	6	1	2	0	0	3	4	0	2	0	0	2	Europe_and_PonticSteppe:1	East_SE_Asia:1
+RKF155	RKF031	RKF153	Rákóczifalva	carpathian_migration	0	0	0	2	1	1	0	0	0	9	0	1	0	0	8	3	0	0	0	0	3	Europe_and_PonticSteppe:1	East_SE_Asia:1
+RKF156	RKF152	RKF235	Rákóczifalva	carpathian_migration	0	0	0	1	0	0	0	0	1	6	0	0	0	0	6	2	0	0	0	0	2	.	.
+RKF158	RKF219	RKF151	Rákóczifalva	carpathian_migration	0	0	0	1	0	0	0	0	1	4	0	0	0	0	4	2	0	0	0	0	2	.	.
+RKF160	RKF047	RKF211	Rákóczifalva	carpathian_migration	0	0	0	5	1	0	0	1	3	5	0	0	0	1	4	2	0	0	0	0	2	Oceania_Pacific_ISEA:1	.
+RKF162	RKF118	RKF005	Rákóczifalva	carpathian_migration	0	0	0	4	0	0	0	1	3	10	0	0	0	0	10	2	0	0	0	0	2	.	.
+RKF170	RKF213	RKF143	Rákóczifalva	carpathian_migration	0	0	0	2	0	0	0	0	2	10	1	1	0	1	7	0	0	0	0	0	0	.	.
+RKF184	RKF218	RKF018	Rákóczifalva	carpathian_migration	0	0	0	1	0	1	0	0	0	4	0	0	1	2	1	3	0	0	1	0	2	.	North_Africa_Canaries:1
+RKF191	RKF152	RKF011	Rákóczifalva	carpathian_migration	0	0	0	3	0	0	0	0	3	13	0	0	0	0	13	5	0	0	0	0	5	.	.
+RKF193	RKF060	RKF078	Rákóczifalva	carpathian_migration	0	0	0	2	0	0	0	0	2	3	0	0	0	0	3	1	0	0	0	0	1	.	.
+RKF198	RKF218	RKF190	Rákóczifalva	carpathian_migration	0	0	0	2	0	0	0	1	1	6	0	0	0	1	5	6	0	1	0	0	5	.	.
+RKF201	RKF129	RKF179	Rákóczifalva	carpathian_migration	0	0	0	2	0	0	0	1	1	6	0	1	0	1	4	3	0	0	0	0	3	.	.
+RKF209	RKF042	RKF140	Rákóczifalva	carpathian_migration	0	0	0	0	0	0	0	0	0	11	1	1	0	3	6	5	1	1	0	2	1	.	.
+RKF218	RKF042	RKF028	Rákóczifalva	carpathian_migration	0	0	0	1	1	0	0	0	0	11	0	0	0	3	8	7	0	0	0	0	7	Oceania_Pacific_ISEA:1	.
+RKF219	RKF031	RKF153	Rákóczifalva	carpathian_migration	0	0	0	0	0	0	0	0	0	2	0	1	0	1	0	0	0	0	0	0	0	.	.
+RKF226	RKF148	RKF207	Rákóczifalva	carpathian_migration	0	0	0	4	1	0	0	0	3	12	0	0	1	2	9	3	0	0	0	0	3	East_SE_Asia:1	.
+RKF231	RKF019	RKF120	Rákóczifalva	carpathian_migration	0	0	0	2	0	0	0	0	2	5	1	0	0	0	4	1	0	0	0	0	1	.	.
+RKF237	RKF148	RKF207	Rákóczifalva	carpathian_migration	0	0	0	6	3	0	1	1	1	12	0	1	1	4	6	3	0	0	0	1	2	East_SE_Asia:1;Europe_and_PonticSteppe:1;Americas:1	.
+RKF238	RKC031	RKF140	Rákóczifalva	carpathian_migration	0	0	0	1	0	0	0	1	0	5	1	1	1	0	2	1	0	1	0	0	0	.	.
+RKF250	RKF273	RKF270	Rákóczifalva	carpathian_migration	0	0	0	0	0	0	0	0	0	6	2	0	0	0	4	0	0	0	0	0	0	.	.
+RKF268	RKF273	RKF270	Rákóczifalva	carpathian_migration	0	0	0	0	0	0	0	0	0	6	1	1	0	0	4	0	0	0	0	0	0	.	.
+SDN010	SDN009	SDN008	Steuden	slavic_period	660423	815056	144157	0	0	0	0	0	0	5	0	0	0	0	5	1	0	0	0	0	1	.	.
+SDN019	SDN017	SDN016	Steuden	slavic_period	795004	577013	832801	2	0	0	0	1	1	5	0	0	0	1	4	1	0	0	0	0	1	.	.
+WBK05	WBK06	WBK16	Winterbourne Kingston	iron_age_nw_europe	0	0	0	2	0	0	0	1	1	6	0	0	0	2	4	0	0	0	0	0	0	.	.
+WBK15	WBK30	WBK22	Winterbourne Kingston	iron_age_nw_europe	0	0	0	5	0	1	0	1	3	7	0	0	0	0	7	2	0	0	0	0	2	.	Europe_and_PonticSteppe:1
+WBK19	WBK30	WBK22	Winterbourne Kingston	iron_age_nw_europe	0	0	0	4	0	1	0	2	1	1	0	0	0	0	1	2	0	0	0	1	1	.	Europe_and_PonticSteppe:1
