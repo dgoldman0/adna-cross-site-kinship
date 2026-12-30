@@ -1,0 +1,272 @@
+components	shift	start	anchor	discovery	replication	sites	callable_a	callable_b	callable_c
+primary	0	-2500	czechia|kněževes (central bohemian region, prague-west district)	15	5	5	8	14	11
+primary	0	-500	united kingdom|amesbury down (england, wiltshire)	66	5	4	24	24	24
+primary	0	-500	united kingdom|bradley fen (england, cambridgeshire, whittlesey)	57	8	5	24	24	24
+primary	0	-500	united kingdom|broom quarry (england, bedfordshire)	68	8	5	24	24	24
+primary	0	-500	united kingdom|burstwick (england, east riding of yorkshire)	30	6	4	24	24	24
+primary	0	-500	united kingdom|carsington pasture cave (england, derbyshire, brassington)	57	6	4	24	24	24
+primary	0	-500	united kingdom|dibbles farm (england, somerset, christon)	57	5	4	24	24	24
+primary	0	-500	united kingdom|linton (england, cambridgeshire)	67	8	5	24	24	24
+primary	0	-500	united kingdom|raf st athan (wales, glamorgan)	48	5	4	24	24	24
+primary	0	0	croatia|popova-zemlja (osijek-baranja county, grad beli manastir)	88	5	5	24	24	24
+primary	0	0	hungary|budapest xiii, népfürdő st. (budapest)	76	5	5	14	24	20
+primary	0	0	hungary|kapolcs	66	6	6	24	24	24
+primary	0	500	austria|ovilava (upper austria, wels)	9	13	3	24	24	24
+primary	0	500	austria|pottenbrunn (lower austria, st. polten)	20	17	6	24	24	24
+primary	0	500	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	57	16	6	24	24	24
+primary	0	500	croatia|glina (sisak-moslavina county, grad glina)	22	9	2	24	24	24
+primary	0	500	croatia|jagodnjak-krčevine (osijek-baranja county, općina jagodnjak)	65	16	6	24	24	24
+primary	0	500	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	56	16	6	24	24	24
+primary	0	500	hungary|alattyán-tulát (jász-nagykun-szolnok county, jászapáti)	76	20	9	24	24	24
+primary	0	500	hungary|algyő-258-kútkörzet (csongrád-csanád county, hódmezővásárhely)	77	18	7	24	24	24
+primary	0	500	hungary|alsónyék-elkerülö 2 (tolna county, szekszárd)	80	16	6	24	24	24
+primary	0	500	hungary|berettyóújfalu-nagybócs-dűlő-unknown-site-2 (hajdú-bihar county, berettyóújfalu)	58	16	6	24	24	24
+primary	0	500	hungary|budapest-csepel-kavicsbánya (pest county, ráckeve)	83	33	12	24	24	24
+primary	0	500	hungary|csákberény-arató-szérű (fejér county, mór)	84	33	12	24	24	24
+primary	0	500	hungary|derecske-bikás-dűlő (hajdú-bihar county, derecske)	58	18	7	24	24	24
+primary	0	500	hungary|hajós-cifrahegy (bács-kiskun county, kalocsa)	83	20	9	24	24	24
+primary	0	500	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	41	30	10	24	24	24
+primary	0	500	hungary|karakas dűlő (hajdú-bihar county, derecske)	57	16	6	24	24	24
+primary	0	500	hungary|kiskundorozsma (kiskundorozsma)	82	16	6	24	24	24
+primary	0	500	hungary|kölked-feketekapu (baranya county, mohács)	67	16	6	24	24	24
+primary	0	500	hungary|kövegy-nagyfoldek (hajdú-bihar county, hajdúböszörmény)	58	18	7	24	24	24
+primary	0	500	hungary|makó-mikócsa-halom (csongrád-csanád county, makó)	69	18	7	24	24	24
+primary	0	500	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	82	18	7	24	24	24
+primary	0	500	hungary|nagytarcsa-homokbánya (pest county, aszód)	77	33	12	24	24	24
+primary	0	500	hungary|szarvas-kovács-halom-8 / 1 (békés county, szarvas)	71	18	7	24	24	24
+primary	0	500	hungary|sükösd-ságod (bács-kiskun county, jánoshalma)	83	18	7	24	24	24
+primary	0	500	hungary|tiszafüred-majoros-halom (borsod-abaúj-zemplén county, mezőkövesd)	60	19	8	24	24	24
+primary	0	500	hungary|tiszanána-csehtanya (heves county, füzesabony)	62	20	9	24	24	24
+primary	0	500	hungary|visonta-nagycsapás (heves county, gyöngyös)	75	20	9	24	24	24
+primary	0	500	hungary|vörs-papkert-b (zala county, keszthely)	62	31	11	24	24	24
+primary	0	500	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	58	30	10	24	24	24
+primary	0	500	hungary|árkus-homokbánya (hajdú-bihar county, balmazújváros)	60	18	7	24	24	24
+primary	0	500	slovakia|vȳčapy-opatovce (nitra region, nitra district, výčapy-opatovce)	45	31	11	24	24	24
+primary	250	-2250	czechia|kněževes (central bohemian region, prague-west district)	14	14	9	24	24	24
+primary	250	-2250	czechia|kolín-7 (central bohemian region, kolín district)	8	12	7	0	0	0
+primary	250	-2250	czechia|praha-miškovice (prague region, prague district)	10	13	8	12	12	11
+primary	250	-2250	germany|eulau (saxony-anhalt, burgenlandkreis, henne)	12	9	6	24	24	24
+primary	250	-2250	poland|chociwel (lower silesian province, strzelin county, strzelin)	9	12	7	12	12	11
+primary	250	-1250	pakistan|aligrama (khyber pakhtunkwa, swat valley)	26	7	2	24	24	24
+primary	250	-750	france|jardin des aubépines (grand est region, haut-rhin department, colmar arrondissement)	20	5	5	22	24	22
+primary	250	-750	france|maisey-le-duc_tumulus_de_la_tête_de_maise (bourgogne_franche_compt)	19	6	4	24	24	24
+primary	250	-250	denmark|alken_enge (jutland)	71	5	3	10	24	15
+primary	250	-250	denmark|almager (zealand)	72	5	3	10	24	15
+primary	250	-250	denmark|bårse (zealand/ bårse)	66	5	3	10	24	15
+primary	250	-250	denmark|elkenoere (falster)	65	5	3	10	24	15
+primary	250	-250	denmark|hastrup (zealand)	70	5	3	10	24	15
+primary	250	-250	denmark|hvidovre (zealand)	71	5	3	10	24	15
+primary	250	-250	denmark|mellemholm (jutland/ hornum)	61	5	3	10	24	15
+primary	250	-250	"denmark|nordenbrogård \hesselbjerg\"""" (langelands sønder)"	66	5	3	10	24	15
+primary	250	-250	denmark|sdr.tranders (jutland/ aalborg)	62	5	3	10	24	15
+primary	250	-250	denmark|slusegård (bornholms sønder)	56	5	3	10	24	15
+primary	250	-250	denmark|smidie (jutland/ hellum)	67	5	3	10	24	15
+primary	250	-250	denmark|sondrup østergaard, ulstrup sogn (jutland)	62	5	3	10	24	15
+primary	250	-250	denmark|strandby (jutland)	51	5	3	10	24	15
+primary	250	-250	denmark|vendsyssel_svennum (jutland)	43	5	3	10	24	15
+primary	250	-250	sweden|albäcksbacken maglarp (southern sweden/ skåne)	67	5	3	10	24	15
+primary	250	-250	sweden|höja gård (southern sweden/ skåne)	68	5	3	10	24	15
+primary	250	-250	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	9	5	2	20	20	11
+primary	250	250	croatia|ščitarjevo (zagreb county, grad velika gorica)	19	5	2	24	24	24
+primary	250	250	czechia|konobrže (ústecký region, most district)	20	8	3	24	24	24
+primary	250	250	hungary|bicske-galagonyás (fejér county, bicske)	39	18	8	24	24	24
+primary	250	250	hungary|csongrád-berzsenyiutca (csongrád-csanád county, szentes)	39	16	6	24	24	24
+primary	250	250	hungary|derecske-bikás-dűlő (hajdú-bihar county, derecske)	34	12	5	24	24	24
+primary	250	250	hungary|előszállás-bajcsihegy (fejér county, dunaújváros)	38	18	8	24	24	24
+primary	250	250	hungary|kapolcs	35	17	7	24	24	24
+primary	250	250	hungary|kiskőrös-vágóhídidűlő (bács-kiskun county, kiskőrös)	39	17	7	24	24	24
+primary	250	250	hungary|kölked-feketekapu (baranya county, mohács)	34	15	5	24	24	24
+primary	250	250	hungary|kövegy-nagyfoldek (hajdú-bihar county, hajdúböszörmény)	33	12	5	24	24	24
+primary	250	250	hungary|makó-mikócsa-halom (csongrád-csanád county, makó)	38	16	6	24	24	24
+primary	250	250	hungary|mocsolyás	35	13	6	24	24	24
+primary	250	250	hungary|orondpuszta (fejér county, mór)	40	18	8	24	24	24
+primary	250	250	hungary|sükösd-ságod (bács-kiskun county, jánoshalma)	40	16	6	24	24	24
+primary	250	250	hungary|tiszafüred-majoros-halom (borsod-abaúj-zemplén county, mezőkövesd)	33	13	6	24	24	24
+primary	250	250	hungary|tiszagyenda-lakhatom (northern great plain)	37	17	7	24	24	24
+primary	250	250	hungary|árpás-dombiföld-szérűskert (győr-moson-sopron county, tét)	32	17	7	24	24	24
+primary	250	250	spain|almería, cuevas del almazora, villaricos	10	5	2	15	12	12
+primary	250	250	spain|el castillón (andalusia, granada, montefrío)	10	6	3	15	12	12
+primary	250	750	czechia|chouč (ústecký region, teplice district)	17	17	4	23	24	21
+primary	250	750	hungary|abasár bolt-tető (heves county, gyöngyös district, abasár village)	56	5	2	23	24	21
+primary	250	750	hungary|algyő-258-kútkörzet (csongrád-csanád county, hódmezővásárhely)	50	5	2	23	24	21
+primary	250	750	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	36	5	2	23	24	21
+primary	250	750	hungary|homokmégy-székes (bács-kiskun county, kalocsa)	54	5	2	23	24	21
+primary	250	750	hungary|kiskundorozsma-hosszúhát (csongrád-csanád county, szeged)	49	5	2	23	24	21
+primary	250	750	hungary|kiszombor (csongrád-csanád county, makó)	39	5	2	23	24	21
+primary	250	750	hungary|makó-igási-járandó (csongrád-csanád county, makó)	35	5	2	23	24	21
+primary	250	750	hungary|püspökladány-eperjesvölgy (hajdú-bihar county, püspökladány)	36	5	2	23	24	21
+primary	250	750	hungary|vörs-papkert-b (zala county, keszthely)	47	5	2	23	24	21
+primary	250	750	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	46	5	2	23	24	21
+primary	250	750	poland|cedynia (west pomeranian province, grodzisk county, cedynia)	57	13	3	24	24	24
+resolved	0	-2500	czechia|kněževes (central bohemian region, prague-west district)	15	5	5	8	14	11
+resolved	0	-500	united kingdom|amesbury down (england, wiltshire)	66	5	4	24	24	24
+resolved	0	-500	united kingdom|bradley fen (england, cambridgeshire, whittlesey)	57	8	5	24	24	24
+resolved	0	-500	united kingdom|broom quarry (england, bedfordshire)	68	8	5	24	24	24
+resolved	0	-500	united kingdom|burstwick (england, east riding of yorkshire)	30	6	4	24	24	24
+resolved	0	-500	united kingdom|carsington pasture cave (england, derbyshire, brassington)	57	6	4	24	24	24
+resolved	0	-500	united kingdom|dibbles farm (england, somerset, christon)	57	5	4	24	24	24
+resolved	0	-500	united kingdom|linton (england, cambridgeshire)	67	8	5	24	24	24
+resolved	0	-500	united kingdom|raf st athan (wales, glamorgan)	48	5	4	24	24	24
+resolved	0	0	croatia|popova-zemlja (osijek-baranja county, grad beli manastir)	88	5	5	24	24	24
+resolved	0	0	hungary|budapest xiii, népfürdő st. (budapest)	76	5	5	14	24	20
+resolved	0	0	hungary|kapolcs	66	6	6	24	24	24
+resolved	0	500	austria|ovilava (upper austria, wels)	9	13	3	24	24	24
+resolved	0	500	austria|pottenbrunn (lower austria, st. polten)	20	17	6	24	24	24
+resolved	0	500	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	57	16	6	24	24	24
+resolved	0	500	croatia|glina (sisak-moslavina county, grad glina)	22	9	2	24	24	24
+resolved	0	500	croatia|jagodnjak-krčevine (osijek-baranja county, općina jagodnjak)	65	16	6	24	24	24
+resolved	0	500	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	56	16	6	24	24	24
+resolved	0	500	hungary|alattyán-tulát (jász-nagykun-szolnok county, jászapáti)	76	20	9	24	24	24
+resolved	0	500	hungary|algyő-258-kútkörzet (csongrád-csanád county, hódmezővásárhely)	77	18	7	24	24	24
+resolved	0	500	hungary|alsónyék-elkerülö 2 (tolna county, szekszárd)	80	16	6	24	24	24
+resolved	0	500	hungary|berettyóújfalu-nagybócs-dűlő-unknown-site-2 (hajdú-bihar county, berettyóújfalu)	58	16	6	24	24	24
+resolved	0	500	hungary|budapest-csepel-kavicsbánya (pest county, ráckeve)	83	33	12	24	24	24
+resolved	0	500	hungary|csákberény-arató-szérű (fejér county, mór)	84	33	12	24	24	24
+resolved	0	500	hungary|derecske-bikás-dűlő (hajdú-bihar county, derecske)	58	18	7	24	24	24
+resolved	0	500	hungary|hajós-cifrahegy (bács-kiskun county, kalocsa)	83	20	9	24	24	24
+resolved	0	500	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	41	30	10	24	24	24
+resolved	0	500	hungary|karakas dűlő (hajdú-bihar county, derecske)	57	16	6	24	24	24
+resolved	0	500	hungary|kiskundorozsma (kiskundorozsma)	82	16	6	24	24	24
+resolved	0	500	hungary|kölked-feketekapu (baranya county, mohács)	67	16	6	24	24	24
+resolved	0	500	hungary|kövegy-nagyfoldek (hajdú-bihar county, hajdúböszörmény)	58	18	7	24	24	24
+resolved	0	500	hungary|makó-mikócsa-halom (csongrád-csanád county, makó)	69	18	7	24	24	24
+resolved	0	500	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	82	18	7	24	24	24
+resolved	0	500	hungary|nagytarcsa-homokbánya (pest county, aszód)	77	33	12	24	24	24
+resolved	0	500	hungary|szarvas-kovács-halom-8 / 1 (békés county, szarvas)	71	18	7	24	24	24
+resolved	0	500	hungary|sükösd-ságod (bács-kiskun county, jánoshalma)	83	18	7	24	24	24
+resolved	0	500	hungary|tiszafüred-majoros-halom (borsod-abaúj-zemplén county, mezőkövesd)	60	19	8	24	24	24
+resolved	0	500	hungary|tiszanána-csehtanya (heves county, füzesabony)	62	20	9	24	24	24
+resolved	0	500	hungary|visonta-nagycsapás (heves county, gyöngyös)	75	20	9	24	24	24
+resolved	0	500	hungary|vörs-papkert-b (zala county, keszthely)	62	31	11	24	24	24
+resolved	0	500	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	58	30	10	24	24	24
+resolved	0	500	hungary|árkus-homokbánya (hajdú-bihar county, balmazújváros)	60	18	7	24	24	24
+resolved	0	500	slovakia|vȳčapy-opatovce (nitra region, nitra district, výčapy-opatovce)	45	31	11	24	24	24
+resolved	250	-2250	czechia|kněževes (central bohemian region, prague-west district)	14	14	9	24	24	24
+resolved	250	-2250	czechia|kolín-7 (central bohemian region, kolín district)	8	12	7	0	0	0
+resolved	250	-2250	czechia|praha-miškovice (prague region, prague district)	10	13	8	12	12	11
+resolved	250	-2250	germany|eulau (saxony-anhalt, burgenlandkreis, henne)	12	9	6	24	24	24
+resolved	250	-2250	poland|chociwel (lower silesian province, strzelin county, strzelin)	9	12	7	12	12	11
+resolved	250	-1250	pakistan|aligrama (khyber pakhtunkwa, swat valley)	26	7	2	24	24	24
+resolved	250	-750	france|jardin des aubépines (grand est region, haut-rhin department, colmar arrondissement)	20	5	5	22	24	22
+resolved	250	-750	france|maisey-le-duc_tumulus_de_la_tête_de_maise (bourgogne_franche_compt)	19	6	4	24	24	24
+resolved	250	-250	denmark|alken_enge (jutland)	71	5	3	10	24	15
+resolved	250	-250	denmark|almager (zealand)	72	5	3	10	24	15
+resolved	250	-250	denmark|bårse (zealand/ bårse)	66	5	3	10	24	15
+resolved	250	-250	denmark|elkenoere (falster)	65	5	3	10	24	15
+resolved	250	-250	denmark|hastrup (zealand)	70	5	3	10	24	15
+resolved	250	-250	denmark|hvidovre (zealand)	71	5	3	10	24	15
+resolved	250	-250	denmark|mellemholm (jutland/ hornum)	61	5	3	10	24	15
+resolved	250	-250	"denmark|nordenbrogård \hesselbjerg\"""" (langelands sønder)"	66	5	3	10	24	15
+resolved	250	-250	denmark|sdr.tranders (jutland/ aalborg)	62	5	3	10	24	15
+resolved	250	-250	denmark|slusegård (bornholms sønder)	56	5	3	10	24	15
+resolved	250	-250	denmark|smidie (jutland/ hellum)	67	5	3	10	24	15
+resolved	250	-250	denmark|sondrup østergaard, ulstrup sogn (jutland)	62	5	3	10	24	15
+resolved	250	-250	denmark|strandby (jutland)	51	5	3	10	24	15
+resolved	250	-250	denmark|vendsyssel_svennum (jutland)	43	5	3	10	24	15
+resolved	250	-250	sweden|albäcksbacken maglarp (southern sweden/ skåne)	67	5	3	10	24	15
+resolved	250	-250	sweden|höja gård (southern sweden/ skåne)	68	5	3	10	24	15
+resolved	250	-250	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	9	5	2	20	20	11
+resolved	250	250	croatia|ščitarjevo (zagreb county, grad velika gorica)	19	5	2	24	24	24
+resolved	250	250	czechia|konobrže (ústecký region, most district)	20	8	3	24	24	24
+resolved	250	250	hungary|bicske-galagonyás (fejér county, bicske)	39	18	8	24	24	24
+resolved	250	250	hungary|csongrád-berzsenyiutca (csongrád-csanád county, szentes)	39	16	6	24	24	24
+resolved	250	250	hungary|derecske-bikás-dűlő (hajdú-bihar county, derecske)	34	12	5	24	24	24
+resolved	250	250	hungary|előszállás-bajcsihegy (fejér county, dunaújváros)	38	18	8	24	24	24
+resolved	250	250	hungary|kapolcs	35	17	7	24	24	24
+resolved	250	250	hungary|kiskőrös-vágóhídidűlő (bács-kiskun county, kiskőrös)	39	17	7	24	24	24
+resolved	250	250	hungary|kölked-feketekapu (baranya county, mohács)	34	15	5	24	24	24
+resolved	250	250	hungary|kövegy-nagyfoldek (hajdú-bihar county, hajdúböszörmény)	33	12	5	24	24	24
+resolved	250	250	hungary|makó-mikócsa-halom (csongrád-csanád county, makó)	38	16	6	24	24	24
+resolved	250	250	hungary|mocsolyás	35	13	6	24	24	24
+resolved	250	250	hungary|orondpuszta (fejér county, mór)	40	18	8	24	24	24
+resolved	250	250	hungary|sükösd-ságod (bács-kiskun county, jánoshalma)	40	16	6	24	24	24
+resolved	250	250	hungary|tiszafüred-majoros-halom (borsod-abaúj-zemplén county, mezőkövesd)	33	13	6	24	24	24
+resolved	250	250	hungary|tiszagyenda-lakhatom (northern great plain)	37	17	7	24	24	24
+resolved	250	250	hungary|árpás-dombiföld-szérűskert (győr-moson-sopron county, tét)	32	17	7	24	24	24
+resolved	250	250	spain|almería, cuevas del almazora, villaricos	10	5	2	15	12	12
+resolved	250	250	spain|el castillón (andalusia, granada, montefrío)	10	6	3	15	12	12
+resolved	250	750	czechia|chouč (ústecký region, teplice district)	17	17	4	23	24	21
+resolved	250	750	hungary|abasár bolt-tető (heves county, gyöngyös district, abasár village)	56	5	2	23	24	21
+resolved	250	750	hungary|algyő-258-kútkörzet (csongrád-csanád county, hódmezővásárhely)	50	5	2	23	24	21
+resolved	250	750	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	36	5	2	23	24	21
+resolved	250	750	hungary|homokmégy-székes (bács-kiskun county, kalocsa)	54	5	2	23	24	21
+resolved	250	750	hungary|kiskundorozsma-hosszúhát (csongrád-csanád county, szeged)	49	5	2	23	24	21
+resolved	250	750	hungary|kiszombor (csongrád-csanád county, makó)	39	5	2	23	24	21
+resolved	250	750	hungary|makó-igási-járandó (csongrád-csanád county, makó)	35	5	2	23	24	21
+resolved	250	750	hungary|püspökladány-eperjesvölgy (hajdú-bihar county, püspökladány)	36	5	2	23	24	21
+resolved	250	750	hungary|vörs-papkert-b (zala county, keszthely)	47	5	2	23	24	21
+resolved	250	750	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	46	5	2	23	24	21
+resolved	250	750	poland|cedynia (west pomeranian province, grodzisk county, cedynia)	57	13	3	24	24	24
+all_arms	0	-2500	czechia|kněževes (central bohemian region, prague-west district)	14	5	5	8	14	11
+all_arms	0	-500	united kingdom|bradley fen (england, cambridgeshire, whittlesey)	57	8	5	24	24	24
+all_arms	0	-500	united kingdom|broom quarry (england, bedfordshire)	68	8	5	24	24	24
+all_arms	0	-500	united kingdom|burstwick (england, east riding of yorkshire)	30	6	4	24	24	24
+all_arms	0	-500	united kingdom|carsington pasture cave (england, derbyshire, brassington)	57	6	4	24	24	24
+all_arms	0	-500	united kingdom|linton (england, cambridgeshire)	67	8	5	24	24	24
+all_arms	0	500	austria|csokorgasse (vienna)	44	10	5	24	24	24
+all_arms	0	500	austria|pottenbrunn (lower austria, st. polten)	42	8	4	24	24	24
+all_arms	0	500	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	59	10	5	24	24	24
+all_arms	0	500	croatia|glina (sisak-moslavina county, grad glina)	22	9	2	24	24	24
+all_arms	0	500	croatia|jagodnjak-krčevine (osijek-baranja county, općina jagodnjak)	67	10	5	24	24	24
+all_arms	0	500	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	58	10	5	24	24	24
+all_arms	0	500	hungary|alattyán-tulát (jász-nagykun-szolnok county, jászapáti)	78	14	8	24	24	24
+all_arms	0	500	hungary|algyő-258-kútkörzet (csongrád-csanád county, hódmezővásárhely)	79	12	6	24	24	24
+all_arms	0	500	hungary|alsónyék-elkerülö 2 (tolna county, szekszárd)	82	10	5	24	24	24
+all_arms	0	500	hungary|berettyóújfalu-nagybócs-dűlő-unknown-site-2 (hajdú-bihar county, berettyóújfalu)	60	10	5	24	24	24
+all_arms	0	500	hungary|budapest-csepel-kavicsbánya (pest county, ráckeve)	108	18	9	24	24	24
+all_arms	0	500	hungary|csákberény-arató-szérű (fejér county, mór)	109	18	9	24	24	24
+all_arms	0	500	hungary|derecske-bikás-dűlő (hajdú-bihar county, derecske)	60	12	6	24	24	24
+all_arms	0	500	hungary|hajós-cifrahegy (bács-kiskun county, kalocsa)	85	14	8	24	24	24
+all_arms	0	500	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	65	15	7	24	24	24
+all_arms	0	500	hungary|karakas dűlő (hajdú-bihar county, derecske)	59	10	5	24	24	24
+all_arms	0	500	hungary|kiskundorozsma (kiskundorozsma)	84	10	5	24	24	24
+all_arms	0	500	hungary|kölked-feketekapu (baranya county, mohács)	69	10	5	24	24	24
+all_arms	0	500	hungary|kövegy-nagyfoldek (hajdú-bihar county, hajdúböszörmény)	60	12	6	24	24	24
+all_arms	0	500	hungary|makó-mikócsa-halom (csongrád-csanád county, makó)	71	12	6	24	24	24
+all_arms	0	500	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	84	12	6	24	24	24
+all_arms	0	500	hungary|nagytarcsa-homokbánya (pest county, aszód)	102	18	9	24	24	24
+all_arms	0	500	hungary|szarvas-kovács-halom-8 / 1 (békés county, szarvas)	73	12	6	24	24	24
+all_arms	0	500	hungary|sükösd-ságod (bács-kiskun county, jánoshalma)	85	12	6	24	24	24
+all_arms	0	500	hungary|tiszafüred-majoros-halom (borsod-abaúj-zemplén county, mezőkövesd)	62	13	7	24	24	24
+all_arms	0	500	hungary|tiszanána-csehtanya (heves county, füzesabony)	64	14	8	24	24	24
+all_arms	0	500	hungary|visonta-nagycsapás (heves county, gyöngyös)	77	14	8	24	24	24
+all_arms	0	500	hungary|vörs-papkert-b (zala county, keszthely)	87	16	8	24	24	24
+all_arms	0	500	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	83	15	7	24	24	24
+all_arms	0	500	hungary|árkus-homokbánya (hajdú-bihar county, balmazújváros)	62	12	6	24	24	24
+all_arms	0	500	slovakia|vȳčapy-opatovce (nitra region, nitra district, výčapy-opatovce)	70	16	8	24	24	24
+all_arms	250	-2250	czechia|kněževes (central bohemian region, prague-west district)	14	13	9	24	24	24
+all_arms	250	-2250	czechia|kolín-7 (central bohemian region, kolín district)	8	11	7	0	0	0
+all_arms	250	-2250	czechia|praha-miškovice (prague region, prague district)	10	12	8	12	12	11
+all_arms	250	-2250	germany|eulau (saxony-anhalt, burgenlandkreis, henne)	12	8	6	24	24	24
+all_arms	250	-2250	poland|chociwel (lower silesian province, strzelin county, strzelin)	9	11	7	12	12	11
+all_arms	250	-750	france|jardin des aubépines (grand est region, haut-rhin department, colmar arrondissement)	20	5	5	22	24	22
+all_arms	250	-750	france|maisey-le-duc_tumulus_de_la_tête_de_maise (bourgogne_franche_compt)	19	6	4	24	24	24
+all_arms	250	250	croatia|ščitarjevo (zagreb county, grad velika gorica)	19	5	2	24	24	24
+all_arms	250	250	czechia|konobrže (ústecký region, most district)	20	8	3	24	24	24
+all_arms	250	250	hungary|bicske-galagonyás (fejér county, bicske)	40	15	7	24	24	24
+all_arms	250	250	hungary|csongrád-berzsenyiutca (csongrád-csanád county, szentes)	40	13	5	24	24	24
+all_arms	250	250	hungary|derecske-bikás-dűlő (hajdú-bihar county, derecske)	34	9	4	24	24	24
+all_arms	250	250	hungary|előszállás-bajcsihegy (fejér county, dunaújváros)	39	15	7	24	24	24
+all_arms	250	250	hungary|kapolcs	36	14	6	24	24	24
+all_arms	250	250	hungary|kiskőrös-vágóhídidűlő (bács-kiskun county, kiskőrös)	40	14	6	24	24	24
+all_arms	250	250	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	38	15	7	24	24	24
+all_arms	250	250	hungary|kölked-feketekapu (baranya county, mohács)	35	12	4	24	24	24
+all_arms	250	250	hungary|makó-mikócsa-halom (csongrád-csanád county, makó)	39	13	5	24	24	24
+all_arms	250	250	hungary|mocsolyás	36	10	5	24	24	24
+all_arms	250	250	hungary|orondpuszta (fejér county, mór)	41	15	7	24	24	24
+all_arms	250	250	hungary|sükösd-ságod (bács-kiskun county, jánoshalma)	41	13	5	24	24	24
+all_arms	250	250	hungary|tiszafüred-majoros-halom (borsod-abaúj-zemplén county, mezőkövesd)	34	10	5	24	24	24
+all_arms	250	250	hungary|tiszagyenda-lakhatom (northern great plain)	38	14	6	24	24	24
+all_arms	250	250	hungary|árpás-dombiföld-szérűskert (győr-moson-sopron county, tét)	33	14	6	24	24	24
+all_arms	250	750	czechia|chouč (ústecký region, teplice district)	17	15	4	23	24	21
+all_arms	250	750	hungary|abasár bolt-tető (heves county, gyöngyös district, abasár village)	56	5	2	23	24	21
+all_arms	250	750	hungary|algyő-258-kútkörzet (csongrád-csanád county, hódmezővásárhely)	50	5	2	23	24	21
+all_arms	250	750	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	36	5	2	23	24	21
+all_arms	250	750	hungary|homokmégy-székes (bács-kiskun county, kalocsa)	54	5	2	23	24	21
+all_arms	250	750	hungary|kiskundorozsma-hosszúhát (csongrád-csanád county, szeged)	49	5	2	23	24	21
+all_arms	250	750	hungary|kiszombor (csongrád-csanád county, makó)	39	5	2	23	24	21
+all_arms	250	750	hungary|makó-igási-járandó (csongrád-csanád county, makó)	35	5	2	23	24	21
+all_arms	250	750	hungary|püspökladány-eperjesvölgy (hajdú-bihar county, püspökladány)	36	5	2	23	24	21
+all_arms	250	750	hungary|vörs-papkert-b (zala county, keszthely)	47	5	2	23	24	21
+all_arms	250	750	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	46	5	2	23	24	21
+all_arms	250	750	poland|cedynia (west pomeranian province, grodzisk county, cedynia)	57	11	3	24	24	24

@@ -1,0 +1,1299 @@
+model	terms	site	n	mse
+adjusted	background	albania|barç (korçë county, korçë municipality)	1	0.006734598872
+adjusted	background	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.021272490161
+adjusted	background	austria|krems-wachtberg	1	0.005085070587
+adjusted	background	austria|ovilava (upper austria, wels)	1	0.054343987001
+adjusted	background	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.020440806557
+adjusted	background	bulgaria|dzhulyunitsa	1	0.002038754114
+adjusted	background	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.073879440512
+adjusted	background	croatia|glina (sisak-moslavina county, grad glina)	1	0.027383079771
+adjusted	background	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.015702176631
+adjusted	background	czechia|blšany (ústecký region, louny district)	2	0.005879324235
+adjusted	background	denmark|aamosen-gammelvind (zealand)	2	0.056012949434
+adjusted	background	denmark|alken_enge (jutland)	2	0.089790371289
+adjusted	background	denmark|bjørnsholm	1	0.080265992968
+adjusted	background	denmark|bodkergarden (langeland region)	1	0.157785685776
+adjusted	background	denmark|ribe (jutland region)	3	0.063168272327
+adjusted	background	france|camp_du_château (bourgogne_franche_compt)	2	0.003939507081
+adjusted	background	hungary|balatonújlak (somogy county, marcali)	8	0.119770189292
+adjusted	background	hungary|halmok	1	0.007435390057
+adjusted	background	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.032996469689
+adjusted	background	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.004223007107
+adjusted	background	ireland|eyrephort (galway county)	1	0.005235524687
+adjusted	background	ireland|finglas (dublin county)	2	0.010577780343
+adjusted	background	italy|anas necropolis (lazio, rome, acilia)	2	0.027102379209
+adjusted	background	italy|chiusi (tuscany, siena)	1	0.00086328194
+adjusted	background	italy|la mattonara (lazio, rome, civitavecchia)	1	0.028189314692
+adjusted	background	italy|poggio pelliccia (tuscany, grosseto)	1	0.141137493987
+adjusted	background	italy|venosa (basilicata, potenza)	1	0.098192826786
+adjusted	background	montenegro|doclea bjelovine (podgorica)	1	0.005893710486
+adjusted	background	netherlands|martinikerkhof (groningen)	1	0.008887772702
+adjusted	background	norway|balsnes (northern norway/ troms)	1	0.005412305763
+adjusted	background	norway|enge, sømna m (northern norway/ nordland)	2	0.039350536192
+adjusted	background	norway|engholmen (northern norway/troms)	1	0.210101761593
+adjusted	background	norway|horvnes (nordland, alstahaug)	2	0.011834669871
+adjusted	background	norway|joa (central norway/ trøndelag)	2	0.078895576947
+adjusted	background	norway|leines (6/-) (nordland, steigen)	1	0.014054556116
+adjusted	background	norway|lund (northern norway/ nordland)	1	0.077117447643
+adjusted	background	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.002836530155
+adjusted	background	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.03607275778
+adjusted	background	norway|vik, klepp (western norway/ rogaland)	3	0.044933315143
+adjusted	background	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.024629256913
+adjusted	background	portugal|gruta_do_caldeirão (estremadura)	1	0.00382066012
+adjusted	background	portugal|monte da nora (portalegre, elvas)	2	0.034324234491
+adjusted	background	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.045857844105
+adjusted	background	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	4.7573296e-05
+adjusted	background	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.003818534471
+adjusted	background	slovakia|jelsovce (nitra region, nitra district)	1	0.105568060769
+adjusted	background	spain|camino_de_las_yeseras (madrid)	1	0.004079991178
+adjusted	background	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.045568012414
+adjusted	background	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.031994820362
+adjusted	background	spain|madrid, boadilla	1	0.011144067976
+adjusted	background	spain|malaga, pizarra, castillejos de quintana	1	0.049107214603
+adjusted	background	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.000277157036
+adjusted	background	spain|zaragoza, épila, las lomas del molino	1	0.009136146481
+adjusted	background	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.082563171423
+adjusted	background	sweden|oland	9	0.117171299943
+adjusted	background	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	7.254657e-05
+adjusted	background	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.050460031908
+adjusted	background	united kingdom|catcote (england, durham, hartlepool)	2	0.013486066019
+adjusted	background	united kingdom|wolverton (england, buckinghamshire)	1	0.043789558748
+adjusted	mask_only	albania|barç (korçë county, korçë municipality)	1	0.006812803039
+adjusted	mask_only	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.053745518955
+adjusted	mask_only	austria|krems-wachtberg	1	0.004686561458
+adjusted	mask_only	austria|ovilava (upper austria, wels)	1	0.017027339184
+adjusted	mask_only	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.029471896344
+adjusted	mask_only	bulgaria|dzhulyunitsa	1	0.017842593425
+adjusted	mask_only	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.080786586678
+adjusted	mask_only	croatia|glina (sisak-moslavina county, grad glina)	1	0.012988730113
+adjusted	mask_only	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.009650759304
+adjusted	mask_only	czechia|blšany (ústecký region, louny district)	2	0.00675064376
+adjusted	mask_only	denmark|aamosen-gammelvind (zealand)	2	0.054761616641
+adjusted	mask_only	denmark|alken_enge (jutland)	2	0.047653140656
+adjusted	mask_only	denmark|bjørnsholm	1	0.088994505791
+adjusted	mask_only	denmark|bodkergarden (langeland region)	1	0.065133476291
+adjusted	mask_only	denmark|ribe (jutland region)	3	0.025154062739
+adjusted	mask_only	france|camp_du_château (bourgogne_franche_compt)	2	0.005228913521
+adjusted	mask_only	hungary|balatonújlak (somogy county, marcali)	8	0.108060238457
+adjusted	mask_only	hungary|halmok	1	0.000712095051
+adjusted	mask_only	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.035514140889
+adjusted	mask_only	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.000242940263
+adjusted	mask_only	ireland|eyrephort (galway county)	1	0.003151534728
+adjusted	mask_only	ireland|finglas (dublin county)	2	0.005148688365
+adjusted	mask_only	italy|anas necropolis (lazio, rome, acilia)	2	0.02583421402
+adjusted	mask_only	italy|chiusi (tuscany, siena)	1	0.027533225886
+adjusted	mask_only	italy|la mattonara (lazio, rome, civitavecchia)	1	0.004409079946
+adjusted	mask_only	italy|poggio pelliccia (tuscany, grosseto)	1	0.107603139652
+adjusted	mask_only	italy|venosa (basilicata, potenza)	1	0.07018372327
+adjusted	mask_only	montenegro|doclea bjelovine (podgorica)	1	0.006596790267
+adjusted	mask_only	netherlands|martinikerkhof (groningen)	1	0.010019077962
+adjusted	mask_only	norway|balsnes (northern norway/ troms)	1	0.013997624099
+adjusted	mask_only	norway|enge, sømna m (northern norway/ nordland)	2	0.063018021427
+adjusted	mask_only	norway|engholmen (northern norway/troms)	1	0.239186593301
+adjusted	mask_only	norway|horvnes (nordland, alstahaug)	2	0.029763683161
+adjusted	mask_only	norway|joa (central norway/ trøndelag)	2	0.09777758658
+adjusted	mask_only	norway|leines (6/-) (nordland, steigen)	1	0.007985722427
+adjusted	mask_only	norway|lund (northern norway/ nordland)	1	0.041379706197
+adjusted	mask_only	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.000761455423
+adjusted	mask_only	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.032931323433
+adjusted	mask_only	norway|vik, klepp (western norway/ rogaland)	3	0.040332214035
+adjusted	mask_only	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.027620966961
+adjusted	mask_only	portugal|gruta_do_caldeirão (estremadura)	1	0.011677579427
+adjusted	mask_only	portugal|monte da nora (portalegre, elvas)	2	0.038338437594
+adjusted	mask_only	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.068109339858
+adjusted	mask_only	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.003812728929
+adjusted	mask_only	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.000190420831
+adjusted	mask_only	slovakia|jelsovce (nitra region, nitra district)	1	0.056965404053
+adjusted	mask_only	spain|camino_de_las_yeseras (madrid)	1	0.001063722451
+adjusted	mask_only	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.019402252633
+adjusted	mask_only	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.076399535747
+adjusted	mask_only	spain|madrid, boadilla	1	0.020002088934
+adjusted	mask_only	spain|malaga, pizarra, castillejos de quintana	1	0.038379131952
+adjusted	mask_only	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.004752255379
+adjusted	mask_only	spain|zaragoza, épila, las lomas del molino	1	0.018040055575
+adjusted	mask_only	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.017314273056
+adjusted	mask_only	sweden|oland	9	0.10178511091
+adjusted	mask_only	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.00186182288
+adjusted	mask_only	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.032693897998
+adjusted	mask_only	united kingdom|catcote (england, durham, hartlepool)	2	0.003789801453
+adjusted	mask_only	united kingdom|wolverton (england, buckinghamshire)	1	0.080975208609
+adjusted	alleles_without_mask	albania|barç (korçë county, korçë municipality)	1	0.021428546058
+adjusted	alleles_without_mask	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.012312604075
+adjusted	alleles_without_mask	austria|krems-wachtberg	1	1.7975995e-05
+adjusted	alleles_without_mask	austria|ovilava (upper austria, wels)	1	0.091191991298
+adjusted	alleles_without_mask	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.029873737586
+adjusted	alleles_without_mask	bulgaria|dzhulyunitsa	1	0.008109994156
+adjusted	alleles_without_mask	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.057317838248
+adjusted	alleles_without_mask	croatia|glina (sisak-moslavina county, grad glina)	1	0.020078073049
+adjusted	alleles_without_mask	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.023180627929
+adjusted	alleles_without_mask	czechia|blšany (ústecký region, louny district)	2	0.010154419525
+adjusted	alleles_without_mask	denmark|aamosen-gammelvind (zealand)	2	0.048269183229
+adjusted	alleles_without_mask	denmark|alken_enge (jutland)	2	0.079728679563
+adjusted	alleles_without_mask	denmark|bjørnsholm	1	0.162524056759
+adjusted	alleles_without_mask	denmark|bodkergarden (langeland region)	1	0.147598458371
+adjusted	alleles_without_mask	denmark|ribe (jutland region)	3	0.057375731707
+adjusted	alleles_without_mask	france|camp_du_château (bourgogne_franche_compt)	2	0.006004462124
+adjusted	alleles_without_mask	hungary|balatonújlak (somogy county, marcali)	8	0.119999410337
+adjusted	alleles_without_mask	hungary|halmok	1	0.00102597722
+adjusted	alleles_without_mask	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.018433905307
+adjusted	alleles_without_mask	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.000531646937
+adjusted	alleles_without_mask	ireland|eyrephort (galway county)	1	1.2613155e-05
+adjusted	alleles_without_mask	ireland|finglas (dublin county)	2	0.015257904368
+adjusted	alleles_without_mask	italy|anas necropolis (lazio, rome, acilia)	2	0.022425099535
+adjusted	alleles_without_mask	italy|chiusi (tuscany, siena)	1	0.006367251921
+adjusted	alleles_without_mask	italy|la mattonara (lazio, rome, civitavecchia)	1	0.076362836582
+adjusted	alleles_without_mask	italy|poggio pelliccia (tuscany, grosseto)	1	0.032822651408
+adjusted	alleles_without_mask	italy|venosa (basilicata, potenza)	1	0.156255216339
+adjusted	alleles_without_mask	montenegro|doclea bjelovine (podgorica)	1	0.000646739324
+adjusted	alleles_without_mask	netherlands|martinikerkhof (groningen)	1	0.050644787346
+adjusted	alleles_without_mask	norway|balsnes (northern norway/ troms)	1	0.000178699452
+adjusted	alleles_without_mask	norway|enge, sømna m (northern norway/ nordland)	2	0.022406242474
+adjusted	alleles_without_mask	norway|engholmen (northern norway/troms)	1	0.129534996371
+adjusted	alleles_without_mask	norway|horvnes (nordland, alstahaug)	2	0.009314426736
+adjusted	alleles_without_mask	norway|joa (central norway/ trøndelag)	2	0.073489199797
+adjusted	alleles_without_mask	norway|leines (6/-) (nordland, steigen)	1	0.015089757829
+adjusted	alleles_without_mask	norway|lund (northern norway/ nordland)	1	0.097018699969
+adjusted	alleles_without_mask	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.02645696489
+adjusted	alleles_without_mask	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.085927720671
+adjusted	alleles_without_mask	norway|vik, klepp (western norway/ rogaland)	3	0.020056252392
+adjusted	alleles_without_mask	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.014854607577
+adjusted	alleles_without_mask	portugal|gruta_do_caldeirão (estremadura)	1	3.5532812e-05
+adjusted	alleles_without_mask	portugal|monte da nora (portalegre, elvas)	2	0.029577080368
+adjusted	alleles_without_mask	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.027197029906
+adjusted	alleles_without_mask	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.043738228368
+adjusted	alleles_without_mask	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.005104671048
+adjusted	alleles_without_mask	slovakia|jelsovce (nitra region, nitra district)	1	0.032181679807
+adjusted	alleles_without_mask	spain|camino_de_las_yeseras (madrid)	1	0.000613224148
+adjusted	alleles_without_mask	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.015506663435
+adjusted	alleles_without_mask	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.010807462134
+adjusted	alleles_without_mask	spain|madrid, boadilla	1	0.016711219048
+adjusted	alleles_without_mask	spain|malaga, pizarra, castillejos de quintana	1	0.003557975948
+adjusted	alleles_without_mask	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	1.3076834e-05
+adjusted	alleles_without_mask	spain|zaragoza, épila, las lomas del molino	1	0.002390305162
+adjusted	alleles_without_mask	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.113389570594
+adjusted	alleles_without_mask	sweden|oland	9	0.108113926771
+adjusted	alleles_without_mask	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.007588874048
+adjusted	alleles_without_mask	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.066506035212
+adjusted	alleles_without_mask	united kingdom|catcote (england, durham, hartlepool)	2	0.029433965949
+adjusted	alleles_without_mask	united kingdom|wolverton (england, buckinghamshire)	1	0.156725098223
+adjusted	additive	albania|barç (korçë county, korçë municipality)	1	0.00648685992
+adjusted	additive	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.020345696426
+adjusted	additive	austria|krems-wachtberg	1	0.00160155783
+adjusted	additive	austria|ovilava (upper austria, wels)	1	0.063310448099
+adjusted	additive	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.036960368124
+adjusted	additive	bulgaria|dzhulyunitsa	1	0.018131632383
+adjusted	additive	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.064711518508
+adjusted	additive	croatia|glina (sisak-moslavina county, grad glina)	1	0.011499647778
+adjusted	additive	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.016592142639
+adjusted	additive	czechia|blšany (ústecký region, louny district)	2	0.011180522831
+adjusted	additive	denmark|aamosen-gammelvind (zealand)	2	0.042816779545
+adjusted	additive	denmark|alken_enge (jutland)	2	0.057229197013
+adjusted	additive	denmark|bjørnsholm	1	0.097599286059
+adjusted	additive	denmark|bodkergarden (langeland region)	1	0.100963131306
+adjusted	additive	denmark|ribe (jutland region)	3	0.029351042655
+adjusted	additive	france|camp_du_château (bourgogne_franche_compt)	2	0.00583607014
+adjusted	additive	hungary|balatonújlak (somogy county, marcali)	8	0.112642451699
+adjusted	additive	hungary|halmok	1	0.000105363707
+adjusted	additive	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.021061800531
+adjusted	additive	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.000616335289
+adjusted	additive	ireland|eyrephort (galway county)	1	0.000506869769
+adjusted	additive	ireland|finglas (dublin county)	2	0.010653278948
+adjusted	additive	italy|anas necropolis (lazio, rome, acilia)	2	0.018269507502
+adjusted	additive	italy|chiusi (tuscany, siena)	1	0.013827543808
+adjusted	additive	italy|la mattonara (lazio, rome, civitavecchia)	1	0.022525247083
+adjusted	additive	italy|poggio pelliccia (tuscany, grosseto)	1	0.059560467542
+adjusted	additive	italy|venosa (basilicata, potenza)	1	0.100856449925
+adjusted	additive	montenegro|doclea bjelovine (podgorica)	1	0.005865037403
+adjusted	additive	netherlands|martinikerkhof (groningen)	1	0.031847839267
+adjusted	additive	norway|balsnes (northern norway/ troms)	1	0.012459431286
+adjusted	additive	norway|enge, sømna m (northern norway/ nordland)	2	0.036659139714
+adjusted	additive	norway|engholmen (northern norway/troms)	1	0.149864018498
+adjusted	additive	norway|horvnes (nordland, alstahaug)	2	0.020711477778
+adjusted	additive	norway|joa (central norway/ trøndelag)	2	0.077861011051
+adjusted	additive	norway|leines (6/-) (nordland, steigen)	1	0.014539549989
+adjusted	additive	norway|lund (northern norway/ nordland)	1	0.071441360939
+adjusted	additive	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.009491351908
+adjusted	additive	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.058235708263
+adjusted	additive	norway|vik, klepp (western norway/ rogaland)	3	0.015173472393
+adjusted	additive	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.015424211727
+adjusted	additive	portugal|gruta_do_caldeirão (estremadura)	1	0.003402011341
+adjusted	additive	portugal|monte da nora (portalegre, elvas)	2	0.033762549018
+adjusted	additive	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.042893844568
+adjusted	additive	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.00687693338
+adjusted	additive	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.001758803086
+adjusted	additive	slovakia|jelsovce (nitra region, nitra district)	1	0.034712077823
+adjusted	additive	spain|camino_de_las_yeseras (madrid)	1	0.000385160231
+adjusted	additive	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.011865875045
+adjusted	additive	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.048427302269
+adjusted	additive	spain|madrid, boadilla	1	0.017775829141
+adjusted	additive	spain|malaga, pizarra, castillejos de quintana	1	0.009127604161
+adjusted	additive	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.001242063472
+adjusted	additive	spain|zaragoza, épila, las lomas del molino	1	0.004858895302
+adjusted	additive	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.069728909814
+adjusted	additive	sweden|oland	9	0.09831153403
+adjusted	additive	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.006042216594
+adjusted	additive	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.053902437874
+adjusted	additive	united kingdom|catcote (england, durham, hartlepool)	2	0.022319006684
+adjusted	additive	united kingdom|wolverton (england, buckinghamshire)	1	0.100271314211
+adjusted	states	albania|barç (korçë county, korçë municipality)	1	0.006932253331
+adjusted	states	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.021875798711
+adjusted	states	austria|krems-wachtberg	1	0.001442935427
+adjusted	states	austria|ovilava (upper austria, wels)	1	0.062986267714
+adjusted	states	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.036012032924
+adjusted	states	bulgaria|dzhulyunitsa	1	0.018181310414
+adjusted	states	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.065175159476
+adjusted	states	croatia|glina (sisak-moslavina county, grad glina)	1	0.011158124314
+adjusted	states	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.015854871807
+adjusted	states	czechia|blšany (ústecký region, louny district)	2	0.010858219085
+adjusted	states	denmark|aamosen-gammelvind (zealand)	2	0.042290520506
+adjusted	states	denmark|alken_enge (jutland)	2	0.058628426593
+adjusted	states	denmark|bjørnsholm	1	0.103088459708
+adjusted	states	denmark|bodkergarden (langeland region)	1	0.104776019139
+adjusted	states	denmark|ribe (jutland region)	3	0.029382940814
+adjusted	states	france|camp_du_château (bourgogne_franche_compt)	2	0.005879056154
+adjusted	states	hungary|balatonújlak (somogy county, marcali)	8	0.115865173853
+adjusted	states	hungary|halmok	1	5.3950417e-05
+adjusted	states	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.021296120667
+adjusted	states	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.000907177589
+adjusted	states	ireland|eyrephort (galway county)	1	0.000461594034
+adjusted	states	ireland|finglas (dublin county)	2	0.010973648224
+adjusted	states	italy|anas necropolis (lazio, rome, acilia)	2	0.02071227182
+adjusted	states	italy|chiusi (tuscany, siena)	1	0.015436686451
+adjusted	states	italy|la mattonara (lazio, rome, civitavecchia)	1	0.019761999934
+adjusted	states	italy|poggio pelliccia (tuscany, grosseto)	1	0.061446204336
+adjusted	states	italy|venosa (basilicata, potenza)	1	0.101533045557
+adjusted	states	montenegro|doclea bjelovine (podgorica)	1	0.006152279556
+adjusted	states	netherlands|martinikerkhof (groningen)	1	0.031421683818
+adjusted	states	norway|balsnes (northern norway/ troms)	1	0.010757339199
+adjusted	states	norway|enge, sømna m (northern norway/ nordland)	2	0.036458826285
+adjusted	states	norway|engholmen (northern norway/troms)	1	0.148487581602
+adjusted	states	norway|horvnes (nordland, alstahaug)	2	0.018504648524
+adjusted	states	norway|joa (central norway/ trøndelag)	2	0.077116937288
+adjusted	states	norway|leines (6/-) (nordland, steigen)	1	0.01375452718
+adjusted	states	norway|lund (northern norway/ nordland)	1	0.073319642645
+adjusted	states	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.009976257216
+adjusted	states	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.059366266291
+adjusted	states	norway|vik, klepp (western norway/ rogaland)	3	0.014688142131
+adjusted	states	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.015500663444
+adjusted	states	portugal|gruta_do_caldeirão (estremadura)	1	0.003835128779
+adjusted	states	portugal|monte da nora (portalegre, elvas)	2	0.033592079142
+adjusted	states	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.043161234784
+adjusted	states	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.012380613205
+adjusted	states	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.002365920288
+adjusted	states	slovakia|jelsovce (nitra region, nitra district)	1	0.037452114272
+adjusted	states	spain|camino_de_las_yeseras (madrid)	1	0.000330427125
+adjusted	states	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.011409944658
+adjusted	states	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.048895729293
+adjusted	states	spain|madrid, boadilla	1	0.018153359158
+adjusted	states	spain|malaga, pizarra, castillejos de quintana	1	0.008116589045
+adjusted	states	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.001293805253
+adjusted	states	spain|zaragoza, épila, las lomas del molino	1	0.005210795275
+adjusted	states	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.072212974104
+adjusted	states	sweden|oland	9	0.09949154826
+adjusted	states	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.011079855925
+adjusted	states	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.053928247047
+adjusted	states	united kingdom|catcote (england, durham, hartlepool)	2	0.022529241871
+adjusted	states	united kingdom|wolverton (england, buckinghamshire)	1	0.106081233223
+adjusted	whole	albania|barç (korçë county, korçë municipality)	1	0.006986807566
+adjusted	whole	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.021897141302
+adjusted	whole	austria|krems-wachtberg	1	0.001420297907
+adjusted	whole	austria|ovilava (upper austria, wels)	1	0.062516420365
+adjusted	whole	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.03596893984
+adjusted	whole	bulgaria|dzhulyunitsa	1	0.017922949028
+adjusted	whole	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.064953991442
+adjusted	whole	croatia|glina (sisak-moslavina county, grad glina)	1	0.010891988648
+adjusted	whole	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.015936193191
+adjusted	whole	czechia|blšany (ústecký region, louny district)	2	0.010924395705
+adjusted	whole	denmark|aamosen-gammelvind (zealand)	2	0.042102849097
+adjusted	whole	denmark|alken_enge (jutland)	2	0.05904510307
+adjusted	whole	denmark|bjørnsholm	1	0.102444875397
+adjusted	whole	denmark|bodkergarden (langeland region)	1	0.104179262759
+adjusted	whole	denmark|ribe (jutland region)	3	0.029378759422
+adjusted	whole	france|camp_du_château (bourgogne_franche_compt)	2	0.005965939511
+adjusted	whole	hungary|balatonújlak (somogy county, marcali)	8	0.11574458916
+adjusted	whole	hungary|halmok	1	4.8464346e-05
+adjusted	whole	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.021276522501
+adjusted	whole	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.00085878198
+adjusted	whole	ireland|eyrephort (galway county)	1	0.000478032083
+adjusted	whole	ireland|finglas (dublin county)	2	0.010957579103
+adjusted	whole	italy|anas necropolis (lazio, rome, acilia)	2	0.02059693547
+adjusted	whole	italy|chiusi (tuscany, siena)	1	0.015715398599
+adjusted	whole	italy|la mattonara (lazio, rome, civitavecchia)	1	0.019780891318
+adjusted	whole	italy|poggio pelliccia (tuscany, grosseto)	1	0.061584144184
+adjusted	whole	italy|venosa (basilicata, potenza)	1	0.100809098836
+adjusted	whole	montenegro|doclea bjelovine (podgorica)	1	0.00607995828
+adjusted	whole	netherlands|martinikerkhof (groningen)	1	0.031100288254
+adjusted	whole	norway|balsnes (northern norway/ troms)	1	0.010825949638
+adjusted	whole	norway|enge, sømna m (northern norway/ nordland)	2	0.036594406194
+adjusted	whole	norway|engholmen (northern norway/troms)	1	0.147918456163
+adjusted	whole	norway|horvnes (nordland, alstahaug)	2	0.018313973786
+adjusted	whole	norway|joa (central norway/ trøndelag)	2	0.076773155286
+adjusted	whole	norway|leines (6/-) (nordland, steigen)	1	0.013843802056
+adjusted	whole	norway|lund (northern norway/ nordland)	1	0.073668074227
+adjusted	whole	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.009905400958
+adjusted	whole	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.059322797367
+adjusted	whole	norway|vik, klepp (western norway/ rogaland)	3	0.014659064001
+adjusted	whole	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.015575883195
+adjusted	whole	portugal|gruta_do_caldeirão (estremadura)	1	0.003711048989
+adjusted	whole	portugal|monte da nora (portalegre, elvas)	2	0.033712477946
+adjusted	whole	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.043082597484
+adjusted	whole	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.010783005569
+adjusted	whole	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.002319799408
+adjusted	whole	slovakia|jelsovce (nitra region, nitra district)	1	0.037388116783
+adjusted	whole	spain|camino_de_las_yeseras (madrid)	1	0.000312263339
+adjusted	whole	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.011365621654
+adjusted	whole	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.04899784917
+adjusted	whole	spain|madrid, boadilla	1	0.018004645815
+adjusted	whole	spain|malaga, pizarra, castillejos de quintana	1	0.008135309752
+adjusted	whole	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.001321740805
+adjusted	whole	spain|zaragoza, épila, las lomas del molino	1	0.005350420887
+adjusted	whole	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.072288729246
+adjusted	whole	sweden|oland	9	0.099518581938
+adjusted	whole	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.012266403696
+adjusted	whole	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.053775035356
+adjusted	whole	united kingdom|catcote (england, durham, hartlepool)	2	0.022480025329
+adjusted	whole	united kingdom|wolverton (england, buckinghamshire)	1	0.105662643855
+adjusted	nested	albania|barç (korçë county, korçë municipality)	1	0.007051162219
+adjusted	nested	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.021881584032
+adjusted	nested	austria|krems-wachtberg	1	0.001385940206
+adjusted	nested	austria|ovilava (upper austria, wels)	1	0.061902688347
+adjusted	nested	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.03594289999
+adjusted	nested	bulgaria|dzhulyunitsa	1	0.017547008656
+adjusted	nested	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.064641928838
+adjusted	nested	croatia|glina (sisak-moslavina county, grad glina)	1	0.010450754707
+adjusted	nested	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.016083430031
+adjusted	nested	czechia|blšany (ústecký region, louny district)	2	0.011058125841
+adjusted	nested	denmark|aamosen-gammelvind (zealand)	2	0.041884059988
+adjusted	nested	denmark|alken_enge (jutland)	2	0.059630747032
+adjusted	nested	denmark|bjørnsholm	1	0.101623383181
+adjusted	nested	denmark|bodkergarden (langeland region)	1	0.103656372754
+adjusted	nested	denmark|ribe (jutland region)	3	0.029407534839
+adjusted	nested	france|camp_du_château (bourgogne_franche_compt)	2	0.006070398376
+adjusted	nested	hungary|balatonújlak (somogy county, marcali)	8	0.115747471217
+adjusted	nested	hungary|halmok	1	4.3138946e-05
+adjusted	nested	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.021330920118
+adjusted	nested	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.000802266467
+adjusted	nested	ireland|eyrephort (galway county)	1	0.00051236925
+adjusted	nested	ireland|finglas (dublin county)	2	0.010924721204
+adjusted	nested	italy|anas necropolis (lazio, rome, acilia)	2	0.020442213837
+adjusted	nested	italy|chiusi (tuscany, siena)	1	0.016055316593
+adjusted	nested	italy|la mattonara (lazio, rome, civitavecchia)	1	0.019877705824
+adjusted	nested	italy|poggio pelliccia (tuscany, grosseto)	1	0.06181024382
+adjusted	nested	italy|venosa (basilicata, potenza)	1	0.099995845155
+adjusted	nested	montenegro|doclea bjelovine (podgorica)	1	0.005983874784
+adjusted	nested	netherlands|martinikerkhof (groningen)	1	0.03067203906
+adjusted	nested	norway|balsnes (northern norway/ troms)	1	0.010805654909
+adjusted	nested	norway|enge, sømna m (northern norway/ nordland)	2	0.036750542267
+adjusted	nested	norway|engholmen (northern norway/troms)	1	0.147175439029
+adjusted	nested	norway|horvnes (nordland, alstahaug)	2	0.018036411836
+adjusted	nested	norway|joa (central norway/ trøndelag)	2	0.076291868427
+adjusted	nested	norway|leines (6/-) (nordland, steigen)	1	0.013972282698
+adjusted	nested	norway|lund (northern norway/ nordland)	1	0.074149207051
+adjusted	nested	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.009786453655
+adjusted	nested	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.059236795711
+adjusted	nested	norway|vik, klepp (western norway/ rogaland)	3	0.014548933064
+adjusted	nested	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.015696369015
+adjusted	nested	portugal|gruta_do_caldeirão (estremadura)	1	0.003516621919
+adjusted	nested	portugal|monte da nora (portalegre, elvas)	2	0.033810621747
+adjusted	nested	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.042954798932
+adjusted	nested	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.007871042249
+adjusted	nested	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.002268176189
+adjusted	nested	slovakia|jelsovce (nitra region, nitra district)	1	0.037278357113
+adjusted	nested	spain|camino_de_las_yeseras (madrid)	1	0.000283522837
+adjusted	nested	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.011306206376
+adjusted	nested	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.054533058715
+adjusted	nested	spain|madrid, boadilla	1	0.01789017447
+adjusted	nested	spain|malaga, pizarra, castillejos de quintana	1	0.008208088287
+adjusted	nested	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.001362909952
+adjusted	nested	spain|zaragoza, épila, las lomas del molino	1	0.005534965951
+adjusted	nested	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.072322635038
+adjusted	nested	sweden|oland	9	0.099499202541
+adjusted	nested	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.01308858693
+adjusted	nested	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.053446161482
+adjusted	nested	united kingdom|catcote (england, durham, hartlepool)	2	0.022425716183
+adjusted	nested	united kingdom|wolverton (england, buckinghamshire)	1	0.105155213004
+adjusted	interactions	albania|barç (korçë county, korçë municipality)	1	0.009035415228
+adjusted	interactions	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.025391064826
+adjusted	interactions	austria|krems-wachtberg	1	0.000975933024
+adjusted	interactions	austria|ovilava (upper austria, wels)	1	0.061843200593
+adjusted	interactions	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.035188150598
+adjusted	interactions	bulgaria|dzhulyunitsa	1	0.015860962692
+adjusted	interactions	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.065254085577
+adjusted	interactions	croatia|glina (sisak-moslavina county, grad glina)	1	0.010627482684
+adjusted	interactions	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.014472156751
+adjusted	interactions	czechia|blšany (ústecký region, louny district)	2	0.012877314978
+adjusted	interactions	denmark|aamosen-gammelvind (zealand)	2	0.041169426336
+adjusted	interactions	denmark|alken_enge (jutland)	2	0.063420484209
+adjusted	interactions	denmark|bjørnsholm	1	0.106651541349
+adjusted	interactions	denmark|bodkergarden (langeland region)	1	0.112065305009
+adjusted	interactions	denmark|ribe (jutland region)	3	0.029842899781
+adjusted	interactions	france|camp_du_château (bourgogne_franche_compt)	2	0.005785137235
+adjusted	interactions	hungary|balatonújlak (somogy county, marcali)	8	0.115945134681
+adjusted	interactions	hungary|halmok	1	4.59933e-07
+adjusted	interactions	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.019684646264
+adjusted	interactions	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.0007973907
+adjusted	interactions	ireland|eyrephort (galway county)	1	3.1837377e-05
+adjusted	interactions	ireland|finglas (dublin county)	2	0.010605449864
+adjusted	interactions	italy|anas necropolis (lazio, rome, acilia)	2	0.020547654677
+adjusted	interactions	italy|chiusi (tuscany, siena)	1	0.009670155038
+adjusted	interactions	italy|la mattonara (lazio, rome, civitavecchia)	1	0.020753646082
+adjusted	interactions	italy|poggio pelliccia (tuscany, grosseto)	1	0.067101189834
+adjusted	interactions	italy|venosa (basilicata, potenza)	1	0.096175719905
+adjusted	interactions	montenegro|doclea bjelovine (podgorica)	1	0.006685166692
+adjusted	interactions	netherlands|martinikerkhof (groningen)	1	0.024414115413
+adjusted	interactions	norway|balsnes (northern norway/ troms)	1	0.009220057486
+adjusted	interactions	norway|enge, sømna m (northern norway/ nordland)	2	0.034188895525
+adjusted	interactions	norway|engholmen (northern norway/troms)	1	0.140492056447
+adjusted	interactions	norway|horvnes (nordland, alstahaug)	2	0.013728590162
+adjusted	interactions	norway|joa (central norway/ trøndelag)	2	0.077639719022
+adjusted	interactions	norway|leines (6/-) (nordland, steigen)	1	0.015952550685
+adjusted	interactions	norway|lund (northern norway/ nordland)	1	0.074659338689
+adjusted	interactions	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.010791762364
+adjusted	interactions	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.05602958891
+adjusted	interactions	norway|vik, klepp (western norway/ rogaland)	3	0.015560588178
+adjusted	interactions	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.018569160743
+adjusted	interactions	portugal|gruta_do_caldeirão (estremadura)	1	0.002412879766
+adjusted	interactions	portugal|monte da nora (portalegre, elvas)	2	0.035522059891
+adjusted	interactions	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.043371511341
+adjusted	interactions	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.003806394075
+adjusted	interactions	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.003961508276
+adjusted	interactions	slovakia|jelsovce (nitra region, nitra district)	1	0.044404971884
+adjusted	interactions	spain|camino_de_las_yeseras (madrid)	1	4.8602567e-05
+adjusted	interactions	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.012396147456
+adjusted	interactions	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.058522378751
+adjusted	interactions	spain|madrid, boadilla	1	0.018100952787
+adjusted	interactions	spain|malaga, pizarra, castillejos de quintana	1	0.005527500854
+adjusted	interactions	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.001477136079
+adjusted	interactions	spain|zaragoza, épila, las lomas del molino	1	0.00552523945
+adjusted	interactions	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.076815675416
+adjusted	interactions	sweden|oland	9	0.099728802695
+adjusted	interactions	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.020301472864
+adjusted	interactions	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.052194795899
+adjusted	interactions	united kingdom|catcote (england, durham, hartlepool)	2	0.023147497441
+adjusted	interactions	united kingdom|wolverton (england, buckinghamshire)	1	0.11204792462
+adjusted	nine	albania|barç (korçë county, korçë municipality)	1	0.007147452589
+adjusted	nine	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.021938955617
+adjusted	nine	austria|krems-wachtberg	1	0.001341322081
+adjusted	nine	austria|ovilava (upper austria, wels)	1	0.061871939492
+adjusted	nine	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.035901722303
+adjusted	nine	bulgaria|dzhulyunitsa	1	0.017415084268
+adjusted	nine	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.064810712262
+adjusted	nine	croatia|glina (sisak-moslavina county, grad glina)	1	0.010359260059
+adjusted	nine	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.016024815002
+adjusted	nine	czechia|blšany (ústecký region, louny district)	2	0.011086917056
+adjusted	nine	denmark|aamosen-gammelvind (zealand)	2	0.041769362261
+adjusted	nine	denmark|alken_enge (jutland)	2	0.059707009554
+adjusted	nine	denmark|bjørnsholm	1	0.101185892975
+adjusted	nine	denmark|bodkergarden (langeland region)	1	0.102925695063
+adjusted	nine	denmark|ribe (jutland region)	3	0.029350593411
+adjusted	nine	france|camp_du_château (bourgogne_franche_compt)	2	0.006133966815
+adjusted	nine	hungary|balatonújlak (somogy county, marcali)	8	0.115652557242
+adjusted	nine	hungary|halmok	1	4.5325902e-05
+adjusted	nine	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.021391268233
+adjusted	nine	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.000734091188
+adjusted	nine	ireland|eyrephort (galway county)	1	0.000483678908
+adjusted	nine	ireland|finglas (dublin county)	2	0.010859809455
+adjusted	nine	italy|anas necropolis (lazio, rome, acilia)	2	0.020399977542
+adjusted	nine	italy|chiusi (tuscany, siena)	1	0.016443887823
+adjusted	nine	italy|la mattonara (lazio, rome, civitavecchia)	1	0.020267150799
+adjusted	nine	italy|poggio pelliccia (tuscany, grosseto)	1	0.061706554612
+adjusted	nine	italy|venosa (basilicata, potenza)	1	0.099656979862
+adjusted	nine	montenegro|doclea bjelovine (podgorica)	1	0.005963670782
+adjusted	nine	netherlands|martinikerkhof (groningen)	1	0.030455965017
+adjusted	nine	norway|balsnes (northern norway/ troms)	1	0.011062056356
+adjusted	nine	norway|enge, sømna m (northern norway/ nordland)	2	0.036760834632
+adjusted	nine	norway|engholmen (northern norway/troms)	1	0.147061286345
+adjusted	nine	norway|horvnes (nordland, alstahaug)	2	0.018023830693
+adjusted	nine	norway|joa (central norway/ trøndelag)	2	0.076219878366
+adjusted	nine	norway|leines (6/-) (nordland, steigen)	1	0.014085661595
+adjusted	nine	norway|lund (northern norway/ nordland)	1	0.074456258764
+adjusted	nine	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.009794994488
+adjusted	nine	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.059061132316
+adjusted	nine	norway|vik, klepp (western norway/ rogaland)	3	0.014608990882
+adjusted	nine	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.015716776851
+adjusted	nine	portugal|gruta_do_caldeirão (estremadura)	1	0.003544052294
+adjusted	nine	portugal|monte da nora (portalegre, elvas)	2	0.034004052686
+adjusted	nine	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.042918690758
+adjusted	nine	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.008018795415
+adjusted	nine	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.002238884129
+adjusted	nine	slovakia|jelsovce (nitra region, nitra district)	1	0.037264784356
+adjusted	nine	spain|camino_de_las_yeseras (madrid)	1	0.000293146515
+adjusted	nine	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.011299051512
+adjusted	nine	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.051419925668
+adjusted	nine	spain|madrid, boadilla	1	0.017710556927
+adjusted	nine	spain|malaga, pizarra, castillejos de quintana	1	0.008098108564
+adjusted	nine	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.001365444557
+adjusted	nine	spain|zaragoza, épila, las lomas del molino	1	0.005631914556
+adjusted	nine	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.072356827221
+adjusted	nine	sweden|oland	9	0.099746377192
+adjusted	nine	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.015357900455
+adjusted	nine	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.053496138119
+adjusted	nine	united kingdom|catcote (england, durham, hartlepool)	2	0.022390582116
+adjusted	nine	united kingdom|wolverton (england, buckinghamshire)	1	0.104852029201
+adjusted	within_quartet	albania|barç (korçë county, korçë municipality)	1	0.006924351584
+adjusted	within_quartet	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.021879723552
+adjusted	within_quartet	austria|krems-wachtberg	1	0.001452816868
+adjusted	within_quartet	austria|ovilava (upper austria, wels)	1	0.062972160574
+adjusted	within_quartet	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.036036093504
+adjusted	within_quartet	bulgaria|dzhulyunitsa	1	0.018192289129
+adjusted	within_quartet	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.06520171665
+adjusted	within_quartet	croatia|glina (sisak-moslavina county, grad glina)	1	0.011204029384
+adjusted	within_quartet	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.015864188835
+adjusted	within_quartet	czechia|blšany (ústecký region, louny district)	2	0.010852552271
+adjusted	within_quartet	denmark|aamosen-gammelvind (zealand)	2	0.042297748563
+adjusted	within_quartet	denmark|alken_enge (jutland)	2	0.058673688921
+adjusted	within_quartet	denmark|bjørnsholm	1	0.10307283251
+adjusted	within_quartet	denmark|bodkergarden (langeland region)	1	0.105149131758
+adjusted	within_quartet	denmark|ribe (jutland region)	3	0.029377191384
+adjusted	within_quartet	france|camp_du_château (bourgogne_franche_compt)	2	0.005874646024
+adjusted	within_quartet	hungary|balatonújlak (somogy county, marcali)	8	0.115968989117
+adjusted	within_quartet	hungary|halmok	1	5.3625551e-05
+adjusted	within_quartet	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.021295267578
+adjusted	within_quartet	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.000901127443
+adjusted	within_quartet	ireland|eyrephort (galway county)	1	0.00046908073
+adjusted	within_quartet	ireland|finglas (dublin county)	2	0.010972449402
+adjusted	within_quartet	italy|anas necropolis (lazio, rome, acilia)	2	0.020706067269
+adjusted	within_quartet	italy|chiusi (tuscany, siena)	1	0.015433303177
+adjusted	within_quartet	italy|la mattonara (lazio, rome, civitavecchia)	1	0.019771017262
+adjusted	within_quartet	italy|poggio pelliccia (tuscany, grosseto)	1	0.061449062928
+adjusted	within_quartet	italy|venosa (basilicata, potenza)	1	0.101933668032
+adjusted	within_quartet	montenegro|doclea bjelovine (podgorica)	1	0.006159733286
+adjusted	within_quartet	netherlands|martinikerkhof (groningen)	1	0.031464253387
+adjusted	within_quartet	norway|balsnes (northern norway/ troms)	1	0.010739614204
+adjusted	within_quartet	norway|enge, sømna m (northern norway/ nordland)	2	0.036459088768
+adjusted	within_quartet	norway|engholmen (northern norway/troms)	1	0.148471986101
+adjusted	within_quartet	norway|horvnes (nordland, alstahaug)	2	0.018511903441
+adjusted	within_quartet	norway|joa (central norway/ trøndelag)	2	0.077117046582
+adjusted	within_quartet	norway|leines (6/-) (nordland, steigen)	1	0.013743769067
+adjusted	within_quartet	norway|lund (northern norway/ nordland)	1	0.073307943559
+adjusted	within_quartet	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.009990830431
+adjusted	within_quartet	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.059357904371
+adjusted	within_quartet	norway|vik, klepp (western norway/ rogaland)	3	0.014684739807
+adjusted	within_quartet	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.01550082999
+adjusted	within_quartet	portugal|gruta_do_caldeirão (estremadura)	1	0.003836017468
+adjusted	within_quartet	portugal|monte da nora (portalegre, elvas)	2	0.033591087354
+adjusted	within_quartet	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.043186788549
+adjusted	within_quartet	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.012366286869
+adjusted	within_quartet	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.00237494228
+adjusted	within_quartet	slovakia|jelsovce (nitra region, nitra district)	1	0.037494476325
+adjusted	within_quartet	spain|camino_de_las_yeseras (madrid)	1	0.000328936192
+adjusted	within_quartet	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.011408067385
+adjusted	within_quartet	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.054528166119
+adjusted	within_quartet	spain|madrid, boadilla	1	0.018190529883
+adjusted	within_quartet	spain|malaga, pizarra, castillejos de quintana	1	0.008127699345
+adjusted	within_quartet	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.001293391645
+adjusted	within_quartet	spain|zaragoza, épila, las lomas del molino	1	0.005205050776
+adjusted	within_quartet	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.072249191742
+adjusted	within_quartet	sweden|oland	9	0.099489509394
+adjusted	within_quartet	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.011090275664
+adjusted	within_quartet	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.053936247378
+adjusted	within_quartet	united kingdom|catcote (england, durham, hartlepool)	2	0.022521639627
+adjusted	within_quartet	united kingdom|wolverton (england, buckinghamshire)	1	0.106080847432
+adjusted	within_rest	albania|barç (korçë county, korçë municipality)	1	0.006979106913
+adjusted	within_rest	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.02192026457
+adjusted	within_rest	austria|krems-wachtberg	1	0.001431655692
+adjusted	within_rest	austria|ovilava (upper austria, wels)	1	0.062545558197
+adjusted	within_rest	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.03597562943
+adjusted	within_rest	bulgaria|dzhulyunitsa	1	0.017969644331
+adjusted	within_rest	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.064997637829
+adjusted	within_rest	croatia|glina (sisak-moslavina county, grad glina)	1	0.01099046527
+adjusted	within_rest	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.01591889499
+adjusted	within_rest	czechia|blšany (ústecký region, louny district)	2	0.010893070834
+adjusted	within_rest	denmark|aamosen-gammelvind (zealand)	2	0.042116236367
+adjusted	within_rest	denmark|alken_enge (jutland)	2	0.059035191951
+adjusted	within_rest	denmark|bjørnsholm	1	0.102484933476
+adjusted	within_rest	denmark|bodkergarden (langeland region)	1	0.104312171782
+adjusted	within_rest	denmark|ribe (jutland region)	3	0.02935878017
+adjusted	within_rest	france|camp_du_château (bourgogne_franche_compt)	2	0.005960216721
+adjusted	within_rest	hungary|balatonújlak (somogy county, marcali)	8	0.115743989166
+adjusted	within_rest	hungary|halmok	1	4.7904989e-05
+adjusted	within_rest	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.021245902307
+adjusted	within_rest	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.000855250202
+adjusted	within_rest	ireland|eyrephort (galway county)	1	0.000476895008
+adjusted	within_rest	ireland|finglas (dublin county)	2	0.010964213197
+adjusted	within_rest	italy|anas necropolis (lazio, rome, acilia)	2	0.02060314505
+adjusted	within_rest	italy|chiusi (tuscany, siena)	1	0.015707186645
+adjusted	within_rest	italy|la mattonara (lazio, rome, civitavecchia)	1	0.019752712641
+adjusted	within_rest	italy|poggio pelliccia (tuscany, grosseto)	1	0.061554479831
+adjusted	within_rest	italy|venosa (basilicata, potenza)	1	0.101015541059
+adjusted	within_rest	montenegro|doclea bjelovine (podgorica)	1	0.006092041146
+adjusted	within_rest	netherlands|martinikerkhof (groningen)	1	0.031156689165
+adjusted	within_rest	norway|balsnes (northern norway/ troms)	1	0.010857429937
+adjusted	within_rest	norway|enge, sømna m (northern norway/ nordland)	2	0.036596490734
+adjusted	within_rest	norway|engholmen (northern norway/troms)	1	0.147954687975
+adjusted	within_rest	norway|horvnes (nordland, alstahaug)	2	0.018347743294
+adjusted	within_rest	norway|joa (central norway/ trøndelag)	2	0.076822161905
+adjusted	within_rest	norway|leines (6/-) (nordland, steigen)	1	0.013821124831
+adjusted	within_rest	norway|lund (northern norway/ nordland)	1	0.073608332927
+adjusted	within_rest	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.0099339975
+adjusted	within_rest	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.059332756119
+adjusted	within_rest	norway|vik, klepp (western norway/ rogaland)	3	0.014695325305
+adjusted	within_rest	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.015559134243
+adjusted	within_rest	portugal|gruta_do_caldeirão (estremadura)	1	0.003738091275
+adjusted	within_rest	portugal|monte da nora (portalegre, elvas)	2	0.03372679618
+adjusted	within_rest	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.043121131905
+adjusted	within_rest	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.011153972753
+adjusted	within_rest	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.002326073788
+adjusted	within_rest	slovakia|jelsovce (nitra region, nitra district)	1	0.037434926703
+adjusted	within_rest	spain|camino_de_las_yeseras (madrid)	1	0.000315309444
+adjusted	within_rest	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.011369392185
+adjusted	within_rest	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.048880855346
+adjusted	within_rest	spain|madrid, boadilla	1	0.018004969459
+adjusted	within_rest	spain|malaga, pizarra, castillejos de quintana	1	0.00811956719
+adjusted	within_rest	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.001317353548
+adjusted	within_rest	spain|zaragoza, épila, las lomas del molino	1	0.005335649402
+adjusted	within_rest	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.072344705308
+adjusted	within_rest	sweden|oland	9	0.099551257022
+adjusted	within_rest	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.01290043518
+adjusted	within_rest	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.053860730792
+adjusted	within_rest	united kingdom|catcote (england, durham, hartlepool)	2	0.02247204594
+adjusted	within_rest	united kingdom|wolverton (england, buckinghamshire)	1	0.105683825865
+raw	background	albania|barç (korçë county, korçë municipality)	1	0.001483772885
+raw	background	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.02868473891
+raw	background	austria|krems-wachtberg	1	0.002181030655
+raw	background	austria|ovilava (upper austria, wels)	1	0.054831901882
+raw	background	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.019533651627
+raw	background	bulgaria|dzhulyunitsa	1	0.003630053873
+raw	background	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.080455193721
+raw	background	croatia|glina (sisak-moslavina county, grad glina)	1	0.012064461238
+raw	background	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.012385032245
+raw	background	czechia|blšany (ústecký region, louny district)	2	0.012058283689
+raw	background	denmark|aamosen-gammelvind (zealand)	2	0.057061325563
+raw	background	denmark|alken_enge (jutland)	2	0.077343054873
+raw	background	denmark|bjørnsholm	1	0.146134225556
+raw	background	denmark|bodkergarden (langeland region)	1	0.134147865154
+raw	background	denmark|ribe (jutland region)	3	0.054501078656
+raw	background	france|camp_du_château (bourgogne_franche_compt)	2	0.008563380383
+raw	background	hungary|balatonújlak (somogy county, marcali)	8	0.117656126128
+raw	background	hungary|halmok	1	0.000591974238
+raw	background	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.026657511318
+raw	background	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.005370462226
+raw	background	ireland|eyrephort (galway county)	1	0.002117735429
+raw	background	ireland|finglas (dublin county)	2	0.006537379414
+raw	background	italy|anas necropolis (lazio, rome, acilia)	2	0.014757442686
+raw	background	italy|chiusi (tuscany, siena)	1	0.000479858676
+raw	background	italy|la mattonara (lazio, rome, civitavecchia)	1	0.021905269177
+raw	background	italy|poggio pelliccia (tuscany, grosseto)	1	0.104556078172
+raw	background	italy|venosa (basilicata, potenza)	1	0.075634841921
+raw	background	montenegro|doclea bjelovine (podgorica)	1	0.00418016413
+raw	background	netherlands|martinikerkhof (groningen)	1	0.004565793706
+raw	background	norway|balsnes (northern norway/ troms)	1	6.2584442e-05
+raw	background	norway|enge, sømna m (northern norway/ nordland)	2	0.048575545855
+raw	background	norway|engholmen (northern norway/troms)	1	0.18650054293
+raw	background	norway|horvnes (nordland, alstahaug)	2	0.009536436528
+raw	background	norway|joa (central norway/ trøndelag)	2	0.082987430661
+raw	background	norway|leines (6/-) (nordland, steigen)	1	0.00686025879
+raw	background	norway|lund (northern norway/ nordland)	1	0.080204507105
+raw	background	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.000281327235
+raw	background	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.023732614706
+raw	background	norway|vik, klepp (western norway/ rogaland)	3	0.037669630112
+raw	background	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.023189678429
+raw	background	portugal|gruta_do_caldeirão (estremadura)	1	0.00514180096
+raw	background	portugal|monte da nora (portalegre, elvas)	2	0.041663316163
+raw	background	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.056226694051
+raw	background	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	7.84472e-07
+raw	background	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.013192725044
+raw	background	slovakia|jelsovce (nitra region, nitra district)	1	0.096111953127
+raw	background	spain|camino_de_las_yeseras (madrid)	1	0.000183400657
+raw	background	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.03420648489
+raw	background	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.05619210566
+raw	background	spain|madrid, boadilla	1	0.010733544526
+raw	background	spain|malaga, pizarra, castillejos de quintana	1	0.045530038209
+raw	background	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.001234652281
+raw	background	spain|zaragoza, épila, las lomas del molino	1	0.022496361948
+raw	background	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.075423689084
+raw	background	sweden|oland	9	0.104469620102
+raw	background	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.001262257751
+raw	background	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.047044394762
+raw	background	united kingdom|catcote (england, durham, hartlepool)	2	0.015933888995
+raw	background	united kingdom|wolverton (england, buckinghamshire)	1	0.082108421017
+raw	mask_only	albania|barç (korçë county, korçë municipality)	1	0.006550263156
+raw	mask_only	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.055907848619
+raw	mask_only	austria|krems-wachtberg	1	0.002069400264
+raw	mask_only	austria|ovilava (upper austria, wels)	1	0.02210966856
+raw	mask_only	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.029066275184
+raw	mask_only	bulgaria|dzhulyunitsa	1	0.027466613476
+raw	mask_only	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.092235043416
+raw	mask_only	croatia|glina (sisak-moslavina county, grad glina)	1	0.010313798823
+raw	mask_only	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.006861912262
+raw	mask_only	czechia|blšany (ústecký region, louny district)	2	0.009862741633
+raw	mask_only	denmark|aamosen-gammelvind (zealand)	2	0.058719327211
+raw	mask_only	denmark|alken_enge (jutland)	2	0.041272178028
+raw	mask_only	denmark|bjørnsholm	1	0.12154124638
+raw	mask_only	denmark|bodkergarden (langeland region)	1	0.066263735829
+raw	mask_only	denmark|ribe (jutland region)	3	0.025419144546
+raw	mask_only	france|camp_du_château (bourgogne_franche_compt)	2	0.008230782744
+raw	mask_only	hungary|balatonújlak (somogy county, marcali)	8	0.107613564518
+raw	mask_only	hungary|halmok	1	1.5455967e-05
+raw	mask_only	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.033713360535
+raw	mask_only	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	3.0536062e-05
+raw	mask_only	ireland|eyrephort (galway county)	1	7.915204e-05
+raw	mask_only	ireland|finglas (dublin county)	2	0.002891607587
+raw	mask_only	italy|anas necropolis (lazio, rome, acilia)	2	0.026762484943
+raw	mask_only	italy|chiusi (tuscany, siena)	1	0.029500793874
+raw	mask_only	italy|la mattonara (lazio, rome, civitavecchia)	1	0.005494647339
+raw	mask_only	italy|poggio pelliccia (tuscany, grosseto)	1	0.090189016071
+raw	mask_only	italy|venosa (basilicata, potenza)	1	0.065525042105
+raw	mask_only	montenegro|doclea bjelovine (podgorica)	1	0.004440372502
+raw	mask_only	netherlands|martinikerkhof (groningen)	1	0.013565737622
+raw	mask_only	norway|balsnes (northern norway/ troms)	1	0.036684206025
+raw	mask_only	norway|enge, sømna m (northern norway/ nordland)	2	0.064900072986
+raw	mask_only	norway|engholmen (northern norway/troms)	1	0.230512855366
+raw	mask_only	norway|horvnes (nordland, alstahaug)	2	0.025350694182
+raw	mask_only	norway|joa (central norway/ trøndelag)	2	0.120713761583
+raw	mask_only	norway|leines (6/-) (nordland, steigen)	1	0.003565981905
+raw	mask_only	norway|lund (northern norway/ nordland)	1	0.04673074189
+raw	mask_only	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.000584900253
+raw	mask_only	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.027673912491
+raw	mask_only	norway|vik, klepp (western norway/ rogaland)	3	0.033347337674
+raw	mask_only	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.031877025846
+raw	mask_only	portugal|gruta_do_caldeirão (estremadura)	1	0.012644147112
+raw	mask_only	portugal|monte da nora (portalegre, elvas)	2	0.047329208004
+raw	mask_only	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.075940893484
+raw	mask_only	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.006159855591
+raw	mask_only	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	9.3140169e-05
+raw	mask_only	slovakia|jelsovce (nitra region, nitra district)	1	0.053284540143
+raw	mask_only	spain|camino_de_las_yeseras (madrid)	1	4.0300901e-05
+raw	mask_only	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.016905413638
+raw	mask_only	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.107984602859
+raw	mask_only	spain|madrid, boadilla	1	0.018865217222
+raw	mask_only	spain|malaga, pizarra, castillejos de quintana	1	0.045903484561
+raw	mask_only	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.005982303008
+raw	mask_only	spain|zaragoza, épila, las lomas del molino	1	0.022466804593
+raw	mask_only	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.014676417623
+raw	mask_only	sweden|oland	9	0.102742771026
+raw	mask_only	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.004708204193
+raw	mask_only	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.029778219638
+raw	mask_only	united kingdom|catcote (england, durham, hartlepool)	2	0.008221804406
+raw	mask_only	united kingdom|wolverton (england, buckinghamshire)	1	0.09928429833
+raw	alleles_without_mask	albania|barç (korçë county, korçë municipality)	1	0.019966274921
+raw	alleles_without_mask	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.013736547097
+raw	alleles_without_mask	austria|krems-wachtberg	1	6.0188016e-05
+raw	alleles_without_mask	austria|ovilava (upper austria, wels)	1	0.102008191184
+raw	alleles_without_mask	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.033463673004
+raw	alleles_without_mask	bulgaria|dzhulyunitsa	1	0.010346060134
+raw	alleles_without_mask	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.060423500698
+raw	alleles_without_mask	croatia|glina (sisak-moslavina county, grad glina)	1	0.01596783171
+raw	alleles_without_mask	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.022402141011
+raw	alleles_without_mask	czechia|blšany (ústecký region, louny district)	2	0.012333040531
+raw	alleles_without_mask	denmark|aamosen-gammelvind (zealand)	2	0.051450949865
+raw	alleles_without_mask	denmark|alken_enge (jutland)	2	0.073669060791
+raw	alleles_without_mask	denmark|bjørnsholm	1	0.180678665102
+raw	alleles_without_mask	denmark|bodkergarden (langeland region)	1	0.134687133418
+raw	alleles_without_mask	denmark|ribe (jutland region)	3	0.051066121906
+raw	alleles_without_mask	france|camp_du_château (bourgogne_franche_compt)	2	0.008676457683
+raw	alleles_without_mask	hungary|balatonújlak (somogy county, marcali)	8	0.11710462817
+raw	alleles_without_mask	hungary|halmok	1	0.004384320217
+raw	alleles_without_mask	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.016691908271
+raw	alleles_without_mask	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.001634869188
+raw	alleles_without_mask	ireland|eyrephort (galway county)	1	0.00052876882
+raw	alleles_without_mask	ireland|finglas (dublin county)	2	0.014335879292
+raw	alleles_without_mask	italy|anas necropolis (lazio, rome, acilia)	2	0.01594580697
+raw	alleles_without_mask	italy|chiusi (tuscany, siena)	1	0.00784551214
+raw	alleles_without_mask	italy|la mattonara (lazio, rome, civitavecchia)	1	0.080209168388
+raw	alleles_without_mask	italy|poggio pelliccia (tuscany, grosseto)	1	0.023295352377
+raw	alleles_without_mask	italy|venosa (basilicata, potenza)	1	0.162130339377
+raw	alleles_without_mask	montenegro|doclea bjelovine (podgorica)	1	0.000328251506
+raw	alleles_without_mask	netherlands|martinikerkhof (groningen)	1	0.044338206858
+raw	alleles_without_mask	norway|balsnes (northern norway/ troms)	1	0.000736070094
+raw	alleles_without_mask	norway|enge, sømna m (northern norway/ nordland)	2	0.021963344364
+raw	alleles_without_mask	norway|engholmen (northern norway/troms)	1	0.116727404629
+raw	alleles_without_mask	norway|horvnes (nordland, alstahaug)	2	0.007609397496
+raw	alleles_without_mask	norway|joa (central norway/ trøndelag)	2	0.078416147208
+raw	alleles_without_mask	norway|leines (6/-) (nordland, steigen)	1	0.009649601717
+raw	alleles_without_mask	norway|lund (northern norway/ nordland)	1	0.097508058698
+raw	alleles_without_mask	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.016996553141
+raw	alleles_without_mask	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.088203317786
+raw	alleles_without_mask	norway|vik, klepp (western norway/ rogaland)	3	0.022025590791
+raw	alleles_without_mask	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.014926448775
+raw	alleles_without_mask	portugal|gruta_do_caldeirão (estremadura)	1	0.000297761412
+raw	alleles_without_mask	portugal|monte da nora (portalegre, elvas)	2	0.028816070075
+raw	alleles_without_mask	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.030255142313
+raw	alleles_without_mask	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.03616002734
+raw	alleles_without_mask	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.008143433691
+raw	alleles_without_mask	slovakia|jelsovce (nitra region, nitra district)	1	0.024010542336
+raw	alleles_without_mask	spain|camino_de_las_yeseras (madrid)	1	0.000427452663
+raw	alleles_without_mask	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.012765257221
+raw	alleles_without_mask	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.01505090289
+raw	alleles_without_mask	spain|madrid, boadilla	1	0.014821592099
+raw	alleles_without_mask	spain|malaga, pizarra, castillejos de quintana	1	0.002426226889
+raw	alleles_without_mask	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.000515215714
+raw	alleles_without_mask	spain|zaragoza, épila, las lomas del molino	1	0.007972066366
+raw	alleles_without_mask	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.114573087948
+raw	alleles_without_mask	sweden|oland	9	0.10567527374
+raw	alleles_without_mask	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.007457392723
+raw	alleles_without_mask	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.068367598404
+raw	alleles_without_mask	united kingdom|catcote (england, durham, hartlepool)	2	0.031227051966
+raw	alleles_without_mask	united kingdom|wolverton (england, buckinghamshire)	1	0.174445124272
+raw	additive	albania|barç (korçë county, korçë municipality)	1	0.005727571029
+raw	additive	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.020415049893
+raw	additive	austria|krems-wachtberg	1	0.001133499668
+raw	additive	austria|ovilava (upper austria, wels)	1	0.068378138271
+raw	additive	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.038567850343
+raw	additive	bulgaria|dzhulyunitsa	1	0.021231537539
+raw	additive	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.068186386165
+raw	additive	croatia|glina (sisak-moslavina county, grad glina)	1	0.010219417148
+raw	additive	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.015987245761
+raw	additive	czechia|blšany (ústecký region, louny district)	2	0.012039045346
+raw	additive	denmark|aamosen-gammelvind (zealand)	2	0.044368364546
+raw	additive	denmark|alken_enge (jutland)	2	0.052125852675
+raw	additive	denmark|bjørnsholm	1	0.104786324621
+raw	additive	denmark|bodkergarden (langeland region)	1	0.102441250193
+raw	additive	denmark|ribe (jutland region)	3	0.029297536349
+raw	additive	france|camp_du_château (bourgogne_franche_compt)	2	0.006937013068
+raw	additive	hungary|balatonújlak (somogy county, marcali)	8	0.111582554493
+raw	additive	hungary|halmok	1	0.000672292316
+raw	additive	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.020386714751
+raw	additive	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.00101146998
+raw	additive	ireland|eyrephort (galway county)	1	0.00185881336
+raw	additive	ireland|finglas (dublin county)	2	0.009722523329
+raw	additive	italy|anas necropolis (lazio, rome, acilia)	2	0.016677747859
+raw	additive	italy|chiusi (tuscany, siena)	1	0.015522926698
+raw	additive	italy|la mattonara (lazio, rome, civitavecchia)	1	0.024870530226
+raw	additive	italy|poggio pelliccia (tuscany, grosseto)	1	0.053548818805
+raw	additive	italy|venosa (basilicata, potenza)	1	0.099921402873
+raw	additive	montenegro|doclea bjelovine (podgorica)	1	0.005226799592
+raw	additive	netherlands|martinikerkhof (groningen)	1	0.031559224547
+raw	additive	norway|balsnes (northern norway/ troms)	1	0.019667790508
+raw	additive	norway|enge, sømna m (northern norway/ nordland)	2	0.037725371185
+raw	additive	norway|engholmen (northern norway/troms)	1	0.147224095134
+raw	additive	norway|horvnes (nordland, alstahaug)	2	0.018796668266
+raw	additive	norway|joa (central norway/ trøndelag)	2	0.084154715221
+raw	additive	norway|leines (6/-) (nordland, steigen)	1	0.010239032847
+raw	additive	norway|lund (northern norway/ nordland)	1	0.074515476867
+raw	additive	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.007216096142
+raw	additive	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.057437900967
+raw	additive	norway|vik, klepp (western norway/ rogaland)	3	0.012926737621
+raw	additive	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.015899170565
+raw	additive	portugal|gruta_do_caldeirão (estremadura)	1	0.003667630215
+raw	additive	portugal|monte da nora (portalegre, elvas)	2	0.036251016245
+raw	additive	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.045677047379
+raw	additive	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.005069835738
+raw	additive	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.002659817502
+raw	additive	slovakia|jelsovce (nitra region, nitra district)	1	0.033099915653
+raw	additive	spain|camino_de_las_yeseras (madrid)	1	4.5577437e-05
+raw	additive	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.010464003685
+raw	additive	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.059122600479
+raw	additive	spain|madrid, boadilla	1	0.019305145183
+raw	additive	spain|malaga, pizarra, castillejos de quintana	1	0.0079550848
+raw	additive	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.002195261341
+raw	additive	spain|zaragoza, épila, las lomas del molino	1	0.007190517557
+raw	additive	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.070010373641
+raw	additive	sweden|oland	9	0.098140255865
+raw	additive	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.007238427012
+raw	additive	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.053881661062
+raw	additive	united kingdom|catcote (england, durham, hartlepool)	2	0.025423806199
+raw	additive	united kingdom|wolverton (england, buckinghamshire)	1	0.11089634142
+raw	states	albania|barç (korçë county, korçë municipality)	1	0.005675316547
+raw	states	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.023334032715
+raw	states	austria|krems-wachtberg	1	0.001160528166
+raw	states	austria|ovilava (upper austria, wels)	1	0.065892226284
+raw	states	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.035861030997
+raw	states	bulgaria|dzhulyunitsa	1	0.018756696898
+raw	states	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.068962421717
+raw	states	croatia|glina (sisak-moslavina county, grad glina)	1	0.010686330115
+raw	states	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.014804626379
+raw	states	czechia|blšany (ústecký region, louny district)	2	0.011307678448
+raw	states	denmark|aamosen-gammelvind (zealand)	2	0.044812700099
+raw	states	denmark|alken_enge (jutland)	2	0.054541147456
+raw	states	denmark|bjørnsholm	1	0.112020260331
+raw	states	denmark|bodkergarden (langeland region)	1	0.108031147888
+raw	states	denmark|ribe (jutland region)	3	0.031821160214
+raw	states	france|camp_du_château (bourgogne_franche_compt)	2	0.007029309027
+raw	states	hungary|balatonújlak (somogy county, marcali)	8	0.114913314848
+raw	states	hungary|halmok	1	0.000382157159
+raw	states	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.0213549426
+raw	states	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.000738621706
+raw	states	ireland|eyrephort (galway county)	1	0.000977070277
+raw	states	ireland|finglas (dublin county)	2	0.00968083678
+raw	states	italy|anas necropolis (lazio, rome, acilia)	2	0.018928496228
+raw	states	italy|chiusi (tuscany, siena)	1	0.015583146626
+raw	states	italy|la mattonara (lazio, rome, civitavecchia)	1	0.022006978117
+raw	states	italy|poggio pelliccia (tuscany, grosseto)	1	0.059672965034
+raw	states	italy|venosa (basilicata, potenza)	1	0.098058526491
+raw	states	montenegro|doclea bjelovine (podgorica)	1	0.004854286313
+raw	states	netherlands|martinikerkhof (groningen)	1	0.028348808122
+raw	states	norway|balsnes (northern norway/ troms)	1	0.014737507501
+raw	states	norway|enge, sømna m (northern norway/ nordland)	2	0.039349422854
+raw	states	norway|engholmen (northern norway/troms)	1	0.152609775427
+raw	states	norway|horvnes (nordland, alstahaug)	2	0.015004479407
+raw	states	norway|joa (central norway/ trøndelag)	2	0.084368425452
+raw	states	norway|leines (6/-) (nordland, steigen)	1	0.009154073193
+raw	states	norway|lund (northern norway/ nordland)	1	0.076719897764
+raw	states	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.006440114816
+raw	states	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.054643047215
+raw	states	norway|vik, klepp (western norway/ rogaland)	3	0.013811036876
+raw	states	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.016714234276
+raw	states	portugal|gruta_do_caldeirão (estremadura)	1	0.002787389227
+raw	states	portugal|monte da nora (portalegre, elvas)	2	0.036415594873
+raw	states	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.046247011719
+raw	states	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.007198667835
+raw	states	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.003928392307
+raw	states	slovakia|jelsovce (nitra region, nitra district)	1	0.040415404025
+raw	states	spain|camino_de_las_yeseras (madrid)	1	1.5307622e-05
+raw	states	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.011760998712
+raw	states	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.059734800032
+raw	states	spain|madrid, boadilla	1	0.018743782362
+raw	states	spain|malaga, pizarra, castillejos de quintana	1	0.008842527582
+raw	states	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.002146300239
+raw	states	spain|zaragoza, épila, las lomas del molino	1	0.007945228607
+raw	states	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.071612326668
+raw	states	sweden|oland	9	0.099604628925
+raw	states	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.011911807218
+raw	states	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.052118323716
+raw	states	united kingdom|catcote (england, durham, hartlepool)	2	0.024010182233
+raw	states	united kingdom|wolverton (england, buckinghamshire)	1	0.114217974753
+raw	whole	albania|barç (korçë county, korçë municipality)	1	0.005704447339
+raw	whole	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.023364893265
+raw	whole	austria|krems-wachtberg	1	0.001146667502
+raw	whole	austria|ovilava (upper austria, wels)	1	0.065574867058
+raw	whole	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.035846331678
+raw	whole	bulgaria|dzhulyunitsa	1	0.018575001083
+raw	whole	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.068835434608
+raw	whole	croatia|glina (sisak-moslavina county, grad glina)	1	0.010500011001
+raw	whole	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.014870266914
+raw	whole	czechia|blšany (ústecký region, louny district)	2	0.011369891279
+raw	whole	denmark|aamosen-gammelvind (zealand)	2	0.044667693543
+raw	whole	denmark|alken_enge (jutland)	2	0.054838662005
+raw	whole	denmark|bjørnsholm	1	0.111571621336
+raw	whole	denmark|bodkergarden (langeland region)	1	0.107633610291
+raw	whole	denmark|ribe (jutland region)	3	0.031791510601
+raw	whole	france|camp_du_château (bourgogne_franche_compt)	2	0.00709715535
+raw	whole	hungary|balatonújlak (somogy county, marcali)	8	0.114796691161
+raw	whole	hungary|halmok	1	0.000370237991
+raw	whole	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.021337174184
+raw	whole	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.000709571788
+raw	whole	ireland|eyrephort (galway county)	1	0.000994435212
+raw	whole	ireland|finglas (dublin county)	2	0.009667609837
+raw	whole	italy|anas necropolis (lazio, rome, acilia)	2	0.018864254449
+raw	whole	italy|chiusi (tuscany, siena)	1	0.015815051973
+raw	whole	italy|la mattonara (lazio, rome, civitavecchia)	1	0.021997636029
+raw	whole	italy|poggio pelliccia (tuscany, grosseto)	1	0.059742048686
+raw	whole	italy|venosa (basilicata, potenza)	1	0.097525725218
+raw	whole	montenegro|doclea bjelovine (podgorica)	1	0.004799691552
+raw	whole	netherlands|martinikerkhof (groningen)	1	0.028118908968
+raw	whole	norway|balsnes (northern norway/ troms)	1	0.014832615694
+raw	whole	norway|enge, sømna m (northern norway/ nordland)	2	0.039468061794
+raw	whole	norway|engholmen (northern norway/troms)	1	0.152211075927
+raw	whole	norway|horvnes (nordland, alstahaug)	2	0.014876209442
+raw	whole	norway|joa (central norway/ trøndelag)	2	0.084118335733
+raw	whole	norway|leines (6/-) (nordland, steigen)	1	0.009211873933
+raw	whole	norway|lund (northern norway/ nordland)	1	0.076990787355
+raw	whole	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.006408628466
+raw	whole	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.054601000353
+raw	whole	norway|vik, klepp (western norway/ rogaland)	3	0.01379741719
+raw	whole	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.01678144027
+raw	whole	portugal|gruta_do_caldeirão (estremadura)	1	0.002714445793
+raw	whole	portugal|monte da nora (portalegre, elvas)	2	0.036540130845
+raw	whole	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.046195001552
+raw	whole	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.006148424627
+raw	whole	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.00388125036
+raw	whole	slovakia|jelsovce (nitra region, nitra district)	1	0.040357651353
+raw	whole	spain|camino_de_las_yeseras (madrid)	1	1.2569806e-05
+raw	whole	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.011713628773
+raw	whole	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.059850768149
+raw	whole	spain|madrid, boadilla	1	0.018630559991
+raw	whole	spain|malaga, pizarra, castillejos de quintana	1	0.008853090327
+raw	whole	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.002178056004
+raw	whole	spain|zaragoza, épila, las lomas del molino	1	0.008073087049
+raw	whole	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.07171096793
+raw	whole	sweden|oland	9	0.099673133363
+raw	whole	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.012990697336
+raw	whole	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.052029515179
+raw	whole	united kingdom|catcote (england, durham, hartlepool)	2	0.023985229718
+raw	whole	united kingdom|wolverton (england, buckinghamshire)	1	0.113897258346
+raw	nested	albania|barç (korçë county, korçë municipality)	1	0.005725110444
+raw	nested	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.023380389504
+raw	nested	austria|krems-wachtberg	1	0.001133187366
+raw	nested	austria|ovilava (upper austria, wels)	1	0.065110934642
+raw	nested	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.035869408787
+raw	nested	bulgaria|dzhulyunitsa	1	0.018296231981
+raw	nested	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.068647395028
+raw	nested	croatia|glina (sisak-moslavina county, grad glina)	1	0.010205716836
+raw	nested	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.015003086515
+raw	nested	czechia|blšany (ústecký region, louny district)	2	0.011487172292
+raw	nested	denmark|aamosen-gammelvind (zealand)	2	0.044500214275
+raw	nested	denmark|alken_enge (jutland)	2	0.055311558814
+raw	nested	denmark|bjørnsholm	1	0.110945882673
+raw	nested	denmark|bodkergarden (langeland region)	1	0.107601574923
+raw	nested	denmark|ribe (jutland region)	3	0.031760309687
+raw	nested	france|camp_du_château (bourgogne_franche_compt)	2	0.007170159971
+raw	nested	hungary|balatonújlak (somogy county, marcali)	8	0.114794716633
+raw	nested	hungary|halmok	1	0.000356625361
+raw	nested	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.02137586852
+raw	nested	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.000669210258
+raw	nested	ireland|eyrephort (galway county)	1	0.001042194463
+raw	nested	ireland|finglas (dublin county)	2	0.009639225074
+raw	nested	italy|anas necropolis (lazio, rome, acilia)	2	0.018773109676
+raw	nested	italy|chiusi (tuscany, siena)	1	0.016081376937
+raw	nested	italy|la mattonara (lazio, rome, civitavecchia)	1	0.022054382251
+raw	nested	italy|poggio pelliccia (tuscany, grosseto)	1	0.059859166407
+raw	nested	italy|venosa (basilicata, potenza)	1	0.097136493629
+raw	nested	montenegro|doclea bjelovine (podgorica)	1	0.004735095475
+raw	nested	netherlands|martinikerkhof (groningen)	1	0.027871697798
+raw	nested	norway|balsnes (northern norway/ troms)	1	0.014826290382
+raw	nested	norway|enge, sømna m (northern norway/ nordland)	2	0.03962154165
+raw	nested	norway|engholmen (northern norway/troms)	1	0.151608159827
+raw	nested	norway|horvnes (nordland, alstahaug)	2	0.014697116271
+raw	nested	norway|joa (central norway/ trøndelag)	2	0.083759582973
+raw	nested	norway|leines (6/-) (nordland, steigen)	1	0.009288759415
+raw	nested	norway|lund (northern norway/ nordland)	1	0.077293773314
+raw	nested	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.006365760957
+raw	nested	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.054521037663
+raw	nested	norway|vik, klepp (western norway/ rogaland)	3	0.013722177462
+raw	nested	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.016881385644
+raw	nested	portugal|gruta_do_caldeirão (estremadura)	1	0.002593197148
+raw	nested	portugal|monte da nora (portalegre, elvas)	2	0.036628305498
+raw	nested	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.046117388226
+raw	nested	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.004208913186
+raw	nested	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.0038388192
+raw	nested	slovakia|jelsovce (nitra region, nitra district)	1	0.040290719297
+raw	nested	spain|camino_de_las_yeseras (madrid)	1	8.549393e-06
+raw	nested	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.011639031531
+raw	nested	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.065413140871
+raw	nested	spain|madrid, boadilla	1	0.018594945687
+raw	nested	spain|malaga, pizarra, castillejos de quintana	1	0.008924547572
+raw	nested	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.002222451326
+raw	nested	spain|zaragoza, épila, las lomas del molino	1	0.008226866514
+raw	nested	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.071833862357
+raw	nested	sweden|oland	9	0.099726816443
+raw	nested	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.01386013113
+raw	nested	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.051783670259
+raw	nested	united kingdom|catcote (england, durham, hartlepool)	2	0.023931604435
+raw	nested	united kingdom|wolverton (england, buckinghamshire)	1	0.11351130022
+raw	interactions	albania|barç (korçë county, korçë municipality)	1	0.008211872706
+raw	interactions	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.025497048504
+raw	interactions	austria|krems-wachtberg	1	0.000647943144
+raw	interactions	austria|ovilava (upper austria, wels)	1	0.066609412614
+raw	interactions	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.036772129167
+raw	interactions	bulgaria|dzhulyunitsa	1	0.018848781416
+raw	interactions	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.069453349117
+raw	interactions	croatia|glina (sisak-moslavina county, grad glina)	1	0.009353720547
+raw	interactions	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.013871588389
+raw	interactions	czechia|blšany (ústecký region, louny district)	2	0.013921483049
+raw	interactions	denmark|aamosen-gammelvind (zealand)	2	0.0431344996
+raw	interactions	denmark|alken_enge (jutland)	2	0.058512801715
+raw	interactions	denmark|bjørnsholm	1	0.113969050157
+raw	interactions	denmark|bodkergarden (langeland region)	1	0.113344198433
+raw	interactions	denmark|ribe (jutland region)	3	0.029168681393
+raw	interactions	france|camp_du_château (bourgogne_franche_compt)	2	0.006778940865
+raw	interactions	hungary|balatonújlak (somogy county, marcali)	8	0.114705135161
+raw	interactions	hungary|halmok	1	0.000263626543
+raw	interactions	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.019262311342
+raw	interactions	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.001235606173
+raw	interactions	ireland|eyrephort (galway county)	1	0.000694871753
+raw	interactions	ireland|finglas (dublin county)	2	0.009785127166
+raw	interactions	italy|anas necropolis (lazio, rome, acilia)	2	0.019454118476
+raw	interactions	italy|chiusi (tuscany, siena)	1	0.010971636785
+raw	interactions	italy|la mattonara (lazio, rome, civitavecchia)	1	0.022610282942
+raw	interactions	italy|poggio pelliccia (tuscany, grosseto)	1	0.060301041029
+raw	interactions	italy|venosa (basilicata, potenza)	1	0.094448177317
+raw	interactions	montenegro|doclea bjelovine (podgorica)	1	0.00610996937
+raw	interactions	netherlands|martinikerkhof (groningen)	1	0.02454343109
+raw	interactions	norway|balsnes (northern norway/ troms)	1	0.015571122616
+raw	interactions	norway|enge, sømna m (northern norway/ nordland)	2	0.035179008527
+raw	interactions	norway|engholmen (northern norway/troms)	1	0.136062060414
+raw	interactions	norway|horvnes (nordland, alstahaug)	2	0.012244091254
+raw	interactions	norway|joa (central norway/ trøndelag)	2	0.083918770622
+raw	interactions	norway|leines (6/-) (nordland, steigen)	1	0.01194152236
+raw	interactions	norway|lund (northern norway/ nordland)	1	0.077327139781
+raw	interactions	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.008986556582
+raw	interactions	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.054924984278
+raw	interactions	norway|vik, klepp (western norway/ rogaland)	3	0.013504572038
+raw	interactions	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.019076909915
+raw	interactions	portugal|gruta_do_caldeirão (estremadura)	1	0.002800746358
+raw	interactions	portugal|monte da nora (portalegre, elvas)	2	0.037833416712
+raw	interactions	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.045216103494
+raw	interactions	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.002662496048
+raw	interactions	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.005217246818
+raw	interactions	slovakia|jelsovce (nitra region, nitra district)	1	0.042028862489
+raw	interactions	spain|camino_de_las_yeseras (madrid)	1	2.0873375e-05
+raw	interactions	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.010862156182
+raw	interactions	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.068020272547
+raw	interactions	spain|madrid, boadilla	1	0.019717291942
+raw	interactions	spain|malaga, pizarra, castillejos de quintana	1	0.00495262246
+raw	interactions	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.002363341758
+raw	interactions	spain|zaragoza, épila, las lomas del molino	1	0.007478322475
+raw	interactions	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.077431291461
+raw	interactions	sweden|oland	9	0.099716318691
+raw	interactions	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.024603598305
+raw	interactions	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.052066518449
+raw	interactions	united kingdom|catcote (england, durham, hartlepool)	2	0.026469515849
+raw	interactions	united kingdom|wolverton (england, buckinghamshire)	1	0.123244414514
+raw	nine	albania|barç (korçë county, korçë municipality)	1	0.005790887821
+raw	nine	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.023420278811
+raw	nine	austria|krems-wachtberg	1	0.001103681729
+raw	nine	austria|ovilava (upper austria, wels)	1	0.065160637647
+raw	nine	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.035820089612
+raw	nine	bulgaria|dzhulyunitsa	1	0.0182369322
+raw	nine	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.068847023728
+raw	nine	croatia|glina (sisak-moslavina county, grad glina)	1	0.010126487955
+raw	nine	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.014951553755
+raw	nine	czechia|blšany (ústecký region, louny district)	2	0.011509548424
+raw	nine	denmark|aamosen-gammelvind (zealand)	2	0.044411627155
+raw	nine	denmark|alken_enge (jutland)	2	0.055314073509
+raw	nine	denmark|bjørnsholm	1	0.110737360831
+raw	nine	denmark|bodkergarden (langeland region)	1	0.106985183803
+raw	nine	denmark|ribe (jutland region)	3	0.031729976268
+raw	nine	france|camp_du_château (bourgogne_franche_compt)	2	0.007226174485
+raw	nine	hungary|balatonújlak (somogy county, marcali)	8	0.114670082858
+raw	nine	hungary|halmok	1	0.000363469883
+raw	nine	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.02141092535
+raw	nine	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.000633225102
+raw	nine	ireland|eyrephort (galway county)	1	0.001004500481
+raw	nine	ireland|finglas (dublin county)	2	0.009601847464
+raw	nine	italy|anas necropolis (lazio, rome, acilia)	2	0.018750242462
+raw	nine	italy|chiusi (tuscany, siena)	1	0.016390307561
+raw	nine	italy|la mattonara (lazio, rome, civitavecchia)	1	0.022304351743
+raw	nine	italy|poggio pelliccia (tuscany, grosseto)	1	0.059809152307
+raw	nine	italy|venosa (basilicata, potenza)	1	0.096750286987
+raw	nine	montenegro|doclea bjelovine (podgorica)	1	0.004708015988
+raw	nine	netherlands|martinikerkhof (groningen)	1	0.027690263676
+raw	nine	norway|balsnes (northern norway/ troms)	1	0.015080379285
+raw	nine	norway|enge, sømna m (northern norway/ nordland)	2	0.039612494258
+raw	nine	norway|engholmen (northern norway/troms)	1	0.15166539647
+raw	nine	norway|horvnes (nordland, alstahaug)	2	0.014679244384
+raw	nine	norway|joa (central norway/ trøndelag)	2	0.083739126257
+raw	nine	norway|leines (6/-) (nordland, steigen)	1	0.009351902387
+raw	nine	norway|lund (northern norway/ nordland)	1	0.077590097351
+raw	nine	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.006352993725
+raw	nine	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.054416989755
+raw	nine	norway|vik, klepp (western norway/ rogaland)	3	0.013772793384
+raw	nine	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.016894015543
+raw	nine	portugal|gruta_do_caldeirão (estremadura)	1	0.002619709634
+raw	nine	portugal|monte da nora (portalegre, elvas)	2	0.036812861397
+raw	nine	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.046102809255
+raw	nine	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.004413473499
+raw	nine	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.003800242342
+raw	nine	slovakia|jelsovce (nitra region, nitra district)	1	0.040254901685
+raw	nine	spain|camino_de_las_yeseras (madrid)	1	9.765751e-06
+raw	nine	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.011642740762
+raw	nine	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.062169187748
+raw	nine	spain|madrid, boadilla	1	0.01841280025
+raw	nine	spain|malaga, pizarra, castillejos de quintana	1	0.008828082481
+raw	nine	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.002226509845
+raw	nine	spain|zaragoza, épila, las lomas del molino	1	0.008319742139
+raw	nine	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.071839642477
+raw	nine	sweden|oland	9	0.099931128203
+raw	nine	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.015681091246
+raw	nine	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.051885373028
+raw	nine	united kingdom|catcote (england, durham, hartlepool)	2	0.02393962577
+raw	nine	united kingdom|wolverton (england, buckinghamshire)	1	0.113515587316
+raw	within_quartet	albania|barç (korçë county, korçë municipality)	1	0.00565836902
+raw	within_quartet	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.023342654951
+raw	within_quartet	austria|krems-wachtberg	1	0.001176413946
+raw	within_quartet	austria|ovilava (upper austria, wels)	1	0.065838851984
+raw	within_quartet	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.035900750447
+raw	within_quartet	bulgaria|dzhulyunitsa	1	0.018765214927
+raw	within_quartet	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.068979810281
+raw	within_quartet	croatia|glina (sisak-moslavina county, grad glina)	1	0.01075417238
+raw	within_quartet	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.014819557984
+raw	within_quartet	czechia|blšany (ústecký region, louny district)	2	0.011294474487
+raw	within_quartet	denmark|aamosen-gammelvind (zealand)	2	0.044824798925
+raw	within_quartet	denmark|alken_enge (jutland)	2	0.054605959818
+raw	within_quartet	denmark|bjørnsholm	1	0.111965525723
+raw	within_quartet	denmark|bodkergarden (langeland region)	1	0.108598976862
+raw	within_quartet	denmark|ribe (jutland region)	3	0.031804857772
+raw	within_quartet	france|camp_du_château (bourgogne_franche_compt)	2	0.007014833283
+raw	within_quartet	hungary|balatonújlak (somogy county, marcali)	8	0.115022502738
+raw	within_quartet	hungary|halmok	1	0.000379462503
+raw	within_quartet	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.021350744252
+raw	within_quartet	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.000727254419
+raw	within_quartet	ireland|eyrephort (galway county)	1	0.000997998424
+raw	within_quartet	ireland|finglas (dublin county)	2	0.009682043137
+raw	within_quartet	italy|anas necropolis (lazio, rome, acilia)	2	0.018920242232
+raw	within_quartet	italy|chiusi (tuscany, siena)	1	0.015565533109
+raw	within_quartet	italy|la mattonara (lazio, rome, civitavecchia)	1	0.022026973472
+raw	within_quartet	italy|poggio pelliccia (tuscany, grosseto)	1	0.059676502761
+raw	within_quartet	italy|venosa (basilicata, potenza)	1	0.098591305695
+raw	within_quartet	montenegro|doclea bjelovine (podgorica)	1	0.004869090533
+raw	within_quartet	netherlands|martinikerkhof (groningen)	1	0.028430762316
+raw	within_quartet	norway|balsnes (northern norway/ troms)	1	0.014677655384
+raw	within_quartet	norway|enge, sømna m (northern norway/ nordland)	2	0.03935672758
+raw	within_quartet	norway|engholmen (northern norway/troms)	1	0.152542681688
+raw	within_quartet	norway|horvnes (nordland, alstahaug)	2	0.015018499361
+raw	within_quartet	norway|joa (central norway/ trøndelag)	2	0.084368489625
+raw	within_quartet	norway|leines (6/-) (nordland, steigen)	1	0.009134129539
+raw	within_quartet	norway|lund (northern norway/ nordland)	1	0.076648420748
+raw	within_quartet	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.006460739867
+raw	within_quartet	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.054628129474
+raw	within_quartet	norway|vik, klepp (western norway/ rogaland)	3	0.013803949992
+raw	within_quartet	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.01670657078
+raw	within_quartet	portugal|gruta_do_caldeirão (estremadura)	1	0.002785729347
+raw	within_quartet	portugal|monte da nora (portalegre, elvas)	2	0.036383401203
+raw	within_quartet	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.046280511493
+raw	within_quartet	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.007162618392
+raw	within_quartet	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.003951680677
+raw	within_quartet	slovakia|jelsovce (nitra region, nitra district)	1	0.040477387604
+raw	within_quartet	spain|camino_de_las_yeseras (madrid)	1	1.4921012e-05
+raw	within_quartet	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.011755093892
+raw	within_quartet	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.065413472058
+raw	within_quartet	spain|madrid, boadilla	1	0.018815424556
+raw	within_quartet	spain|malaga, pizarra, castillejos de quintana	1	0.008863057391
+raw	within_quartet	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.002143808053
+raw	within_quartet	spain|zaragoza, épila, las lomas del molino	1	0.007929161885
+raw	within_quartet	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.071674584132
+raw	within_quartet	sweden|oland	9	0.09960063059
+raw	within_quartet	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.011906885752
+raw	within_quartet	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.052099105237
+raw	within_quartet	united kingdom|catcote (england, durham, hartlepool)	2	0.023979194239
+raw	within_quartet	united kingdom|wolverton (england, buckinghamshire)	1	0.114218446958
+raw	within_rest	albania|barç (korçë county, korçë municipality)	1	0.005700615723
+raw	within_rest	albania|kënetë (northeastern, durrës county, shtrazë)	1	0.023379928912
+raw	within_rest	austria|krems-wachtberg	1	0.001154361744
+raw	within_rest	austria|ovilava (upper austria, wels)	1	0.065593546432
+raw	within_rest	belgium|sint-truiden groenmarkt (flemish region, limburg, of hasselt arrondissement)	3	0.0358507439
+raw	within_rest	bulgaria|dzhulyunitsa	1	0.018610786474
+raw	within_rest	croatia|cepinski-martinci (osijek-baranja county, općina čepin)	3	0.06886296908
+raw	within_rest	croatia|glina (sisak-moslavina county, grad glina)	1	0.010573820697
+raw	within_rest	croatia|nuštar (vukovar-syrmia county, općina nuštar, dvorac)	7	0.014854055236
+raw	within_rest	czechia|blšany (ústecký region, louny district)	2	0.011342779443
+raw	within_rest	denmark|aamosen-gammelvind (zealand)	2	0.044679652391
+raw	within_rest	denmark|alken_enge (jutland)	2	0.054823388797
+raw	within_rest	denmark|bjørnsholm	1	0.111601512351
+raw	within_rest	denmark|bodkergarden (langeland region)	1	0.107723333936
+raw	within_rest	denmark|ribe (jutland region)	3	0.031781785226
+raw	within_rest	france|camp_du_château (bourgogne_franche_compt)	2	0.007091715604
+raw	within_rest	hungary|balatonújlak (somogy county, marcali)	8	0.11480565114
+raw	within_rest	hungary|halmok	1	0.000368727529
+raw	within_rest	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	5	0.021313909574
+raw	within_rest	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	1	0.000706638203
+raw	within_rest	ireland|eyrephort (galway county)	1	0.000994123291
+raw	within_rest	ireland|finglas (dublin county)	2	0.009674729412
+raw	within_rest	italy|anas necropolis (lazio, rome, acilia)	2	0.01886742197
+raw	within_rest	italy|chiusi (tuscany, siena)	1	0.015809892117
+raw	within_rest	italy|la mattonara (lazio, rome, civitavecchia)	1	0.021979016061
+raw	within_rest	italy|poggio pelliccia (tuscany, grosseto)	1	0.05972749352
+raw	within_rest	italy|venosa (basilicata, potenza)	1	0.097679661949
+raw	within_rest	montenegro|doclea bjelovine (podgorica)	1	0.004808631309
+raw	within_rest	netherlands|martinikerkhof (groningen)	1	0.028154243886
+raw	within_rest	norway|balsnes (northern norway/ troms)	1	0.014851742263
+raw	within_rest	norway|enge, sømna m (northern norway/ nordland)	2	0.039467063642
+raw	within_rest	norway|engholmen (northern norway/troms)	1	0.152242538618
+raw	within_rest	norway|horvnes (nordland, alstahaug)	2	0.014897907582
+raw	within_rest	norway|joa (central norway/ trøndelag)	2	0.0841555764
+raw	within_rest	norway|leines (6/-) (nordland, steigen)	1	0.009195922123
+raw	within_rest	norway|lund (northern norway/ nordland)	1	0.07695122451
+raw	within_rest	norway|nord-trøndelag (stjørdal, kil søndre)	1	0.006423019483
+raw	within_rest	norway|trygstad i bø (188/10) (troms, tromsø, tussøy)	1	0.054606512055
+raw	within_rest	norway|vik, klepp (western norway/ rogaland)	3	0.013822095673
+raw	within_rest	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	7	0.016767551869
+raw	within_rest	portugal|gruta_do_caldeirão (estremadura)	1	0.002730830999
+raw	within_rest	portugal|monte da nora (portalegre, elvas)	2	0.036547901044
+raw	within_rest	russia|bolshoye-davydovskoye-2 (ivanovo oblast, gavrilovo-posadsky district, bolshoye davydovskoye village)	2	0.046222978369
+raw	within_rest	russia|bustanayevo (bashkortostan, burayevsky district, bustanayevo village)	1	0.006396677226
+raw	within_rest	serbia|timacum-minus-kuline (zaječar district, knjaževac municipality, ravna)	1	0.003888657474
+raw	within_rest	slovakia|jelsovce (nitra region, nitra district)	1	0.04039194487
+raw	within_rest	spain|camino_de_las_yeseras (madrid)	1	1.2995166e-05
+raw	within_rest	spain|guadalajara, gualda, el tesoro-carramantiel	3	0.011719738173
+raw	within_rest	spain|l'esquerda (catalonia, barcelona, roda de ter)	1	0.05977581332
+raw	within_rest	spain|madrid, boadilla	1	0.018627615842
+raw	within_rest	spain|malaga, pizarra, castillejos de quintana	1	0.008838174148
+raw	within_rest	spain|necrópolis de las delicias (andalusia, granada, ventas de zafarraya)	1	0.002173441014
+raw	within_rest	spain|zaragoza, épila, las lomas del molino	1	0.008062731582
+raw	within_rest	sweden|albäcksbacken maglarp (southern sweden/ skåne)	1	0.071746799325
+raw	within_rest	sweden|oland	9	0.099691563304
+raw	within_rest	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	1	0.013530221805
+raw	within_rest	united kingdom|ares site (england, cambridgeshire, babraham research campus (arc05))	4	0.052096847331
+raw	within_rest	united kingdom|catcote (england, durham, hartlepool)	2	0.023978329913
+raw	within_rest	united kingdom|wolverton (england, buckinghamshire)	1	0.11391279906

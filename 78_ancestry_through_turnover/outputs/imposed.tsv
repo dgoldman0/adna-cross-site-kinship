@@ -1,0 +1,5 @@
+association	people	draws	ordered	interrupted	identical_correct	identical_n
+strong	8	512	147	57	512	1024
+strong	64	512	511	224	512	1024
+moderate	8	512	25	17	512	1024
+moderate	64	512	444	198	512	1024

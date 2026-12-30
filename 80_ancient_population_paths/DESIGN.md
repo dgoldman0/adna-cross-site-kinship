@@ -1,6 +1,10 @@
 # Study 80. Can an intermediate community connect two ancient populations?
 
-**Conditional historical study in the [population series](../PATTERN_ANCESTRY.md).** Given earlier and later communities with several possible intermediates, does a changing pattern identify a middle population whose genetic affinities replicate in other families? The key distinction is whether the people connected to the earlier group also show evidence of connection to the later one. A cemetery can contain both sets of relatives in separate families.
+[Results and limits](README.md) · [Series methods](../PATTERN_METHODS.md)
+
+## Original design
+
+Given earlier and later communities with several possible intermediates, does a changing pattern identify a middle population whose genetic affinities replicate in other families? The key distinction is whether the people connected to the earlier group also show evidence of connection to the later one. A cemetery can contain both sets of relatives in separate families.
 
 ## A count of definitions before looking at people
 
@@ -15,7 +19,7 @@ Require adjacent groups to share exact constituent identifiers numbering at leas
 
 The [31 triples](definition_triples.tsv) have lexical endpoint order. The 24 with disjoint chromosomes form the primary set. They cover 20 endpoint pairs. Every one of the 24 contains the same states on 5 and 6. Ten split the [four-member subgroup](../PATTERN_ANCESTRY.md#a-worked-example-from-the-atlas) between the two overlaps, with 5 and 6 on one side and 7 and 12 on the other. Treat the entire search as dependent. Use the seven of 31 with shared endpoint chromosomes only for sensitivity checks. A worldwide definition may be tested in regional samples. The zero in the regional inventory is a consequence of the definitions and rule. It cannot exclude West Eurasian continuity.
 
-Reproduce the count with `python3 -BS verify_design.py --graph "$HISTORY/graph.json" --store "$STORE"` in this directory. The [check](verify_design.py) verifies both digests and the catalog vertex file. It checks exact constituent identities in the worked example, including membership in the reported early partition, and verifies both sets of reserved chromosomes. It reads identifiers and chromosome metadata without consulting carrier scores, timelines of activity or geographical distributions. This inventory is the only completed part of the design.
+Reproduce the count with `python3 -BS verify_design.py --graph "$HISTORY/graph.json" --store "$STORE"` in this directory. The [check](verify_design.py) verifies both digests and the catalog vertex file. It checks exact constituent identities in the worked example, including membership in the reported early partition, and verifies both sets of reserved chromosomes. It reads identifiers and chromosome metadata without consulting carrier scores, timelines of activity or geographical distributions. The inventory preceded the [historical coverage count](README.md).
 
 ## Two middle groups for the same endpoints
 
@@ -72,3 +76,7 @@ For the population comparison, assign each method the replication margin of its 
 Run 999 complete null searches exchanging whole components among comparable site slots within era, region, assay and coverage tertile. Freeze strata on discovery data, retain dates and masks with observations, and correct for maximization over neighborhoods, triples, orientations and all method variants. Use a one-sided rank including the observed score. Require a corrected probability ≤0.05, positive replication margin, the paired gain above and survival of date, site, pedigree and transversion checks. Repeat the entire decision in the exact simulation layouts before historical use. A single selected example cannot establish general usefulness.
 
 Report a supported connection through a sampled population only at the resolution the rival tests can separate. A tie warrants the set of compatible intermediates. If direct contact, shared background or an unsampled source fits equally well, leave the route unresolved. Earlier and later observations alone cannot establish a journey or identify a particular ancestor. Save the candidate ledger, abstentions, matched alternatives, search maxima, replication margins and the result after each exclusion. Keep the original graph unchanged.
+
+## Execution after the sample census
+
+Start with a permissive count using reference-variable nonfocal markers on odd and even chromosomes before requiring measurements in individual comparison groups. Require the full component and two-site minima on the focal call masks. Count rivals after shared-site exclusion. The entire set remains an upper bound until independent references and a matching simulation qualify. The Study 78 donor audit found no exactly represented route. Keep historical scores sealed for both boundary choices.

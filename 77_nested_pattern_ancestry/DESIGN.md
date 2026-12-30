@@ -1,6 +1,10 @@
 # Study 77. Does a nested pattern improve ancestry estimates?
 
-**Proposed study.** Two people can have similar genome-wide ancestry scores and carry different combinations of the same local states. Can the arrangement of those states predict which historical samples their DNA resembles on chromosomes excluded from the prediction? A gain for a smaller group inside a larger one would give the project a reason to preserve that distinction.
+[Results and limits](README.md) · [Series methods](../PATTERN_METHODS.md)
+
+## Original design
+
+Two people can have similar genome-wide ancestry scores and carry different combinations of the same local states. Can the arrangement of those states predict which historical samples their DNA resembles on chromosomes excluded from the prediction? A gain for a smaller group inside a larger one would give the project a reason to preserve that distinction.
 
 ## The comparison
 
@@ -47,3 +51,9 @@ Report per-site errors, calibration by coverage, source stability, subgroup rank
 ## A separate test of time depth
 
 In the [Study 78 simulator](../78_ancestry_through_turnover/DESIGN.md) fix 20 generations of reproduction and introduce five parents from the other source once, 5, 10 or 20 generations before sampling. Match founder pools, present-day masks and realized source fractions within two percentage points. Withhold the dates and any earlier samples. Compare the models above on mean absolute error in generations using separate training and evaluation histories. Include a baseline with local haplotype lengths and one with the exact source fraction. Randomize the contact times within matched sets as a control. Report the improvement separately for the four and sixteen members. This exploratory test concerns the recency of simulated contact. It supplies no date for a population split or an ancient pattern.
+
+## Execution after the sample census
+
+The sample census used marker availability and reference allele frequencies without test outcomes. Europe requires a European or western Eurasian source panel or an explicit European country from Study 73 in addition to the region code. Include the Slavic period panel. Reserve eligible fit sites and their connected 25 km neighbors. Keep ambiguous-strand markers out of all tests. Before opening the reserved affinities, check detection power with the effect and direction supplied to an oracle under independent normal residuals. Its residualized quartet predictor has unit variance. With known nuisance parameters this gives the most powerful one-sided test for the specified mean shift at fixed type I error. If even this test has power below 80% at all three effect sizes, keep the reserved outcomes sealed. Report the sample size needed in that favorable model, the simulated detection rates, and dependence on the assumptions. The oracle bound is specific to this calibration model. It cannot bound every possible source of historical variation.
+
+The evaluation count of 46 gave only 46.5% power at a five-percent effect in the favorable calibration. Retain the reserved outcomes untouched. As a separate descriptive diagnostic, compute site-deletion errors **within the discovery sample** in the one supported bin. Remove the held sites throughout. Use catalog representatives to estimate all template weights, reference representatives for ancestry axes, and all 1,820 partitions of the 16 states for comparison. Use unambiguous transversions. Compute the affinity outcome outside each sample's own site group. Report tuning errors, rank and site stability. All comparisons reuse discovery observations in the common transforms and penalty selection. They cannot qualify a pattern, so leave the confirmatory searches and exchanges closed.

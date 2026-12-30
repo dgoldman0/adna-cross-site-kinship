@@ -1,0 +1,17 @@
+scenario	people	gain	draws	oracle_detections	exact_power	minimum_n
+inheritance	46	0	512	23	0.05	NA
+inheritance	46	0.01	512	86	0.167723	613
+inheritance	46	0.02	512	126	0.249536	303
+inheritance	46	0.05	512	232	0.464588	118
+frequency	46	0	512	26	0.05	NA
+frequency	46	0.01	512	83	0.167723	613
+frequency	46	0.02	512	149	0.249536	303
+frequency	46	0.05	512	245	0.464588	118
+association	46	0	512	28	0.05	NA
+association	46	0.01	512	79	0.167723	613
+association	46	0.02	512	121	0.249536	303
+association	46	0.05	512	237	0.464588	118
+assay	46	0	512	31	0.05	NA
+assay	46	0.01	512	98	0.167723	613
+assay	46	0.02	512	138	0.249536	303
+assay	46	0.05	512	251	0.464588	118

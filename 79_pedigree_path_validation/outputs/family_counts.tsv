@@ -1,0 +1,10 @@
+components	subset	chains	couples	pedigrees	sites	outside_carpathian
+primary	eligible	56	25	6	3	9
+primary	callable	56	25	6	3	9
+primary	strict	56	25	6	3	9
+resolved	eligible	56	25	6	3	9
+resolved	callable	56	25	6	3	9
+resolved	strict	56	25	6	3	9
+all_arms	eligible	56	25	5	3	9
+all_arms	callable	56	25	5	3	9
+all_arms	strict	56	25	5	3	9

@@ -1,6 +1,10 @@
 # Study 79. Which parent connects a grandparent to a child?
 
-**Proposed pedigree test.** Suppose both parents of a child are known. One is the recorded child of a particular grandparent. Can a changing multi-chromosome pattern identify that parent when both sides of the family have similar ancestry? Both candidates have contributed DNA to the child. Only one carries the recorded route from this grandparent.
+[Results and limits](README.md) · [Series methods](../PATTERN_METHODS.md)
+
+## Original design
+
+Suppose both parents of a child are known. One is the recorded child of a particular grandparent. Can a changing multi-chromosome pattern identify that parent when both sides of the family have similar ancestry? Both candidates have contributed DNA to the child. Only one carries the recorded route from this grandparent.
 
 This tests the weakest step in a proposed population path. A community can hold evidence from two different families while only one contributes to the next generation. A known pedigree lets us ask whether the method can tell those families apart. It also sets a limit on interpretation. Even a perfectly identified parent need not have passed any of the pattern's original members to that child.
 
@@ -35,3 +39,7 @@ Measure the fraction of all eligible cases with a correct top choice, counting a
 Require at least 80% correct calls on simulated evaluation pedigrees under the observed masks. Before opening the real answers estimate power for gains of five and ten percentage points at the observed pedigree count. Require at least 80% power for the effect size claimed. In the real cases require a gain of at least five points over the strongest comparator, a positive lower 95% paired bound, one-sided corrected probability ≤0.05 and the same direction outside the largest site. An underpowered set can document observed transmission and mistakes. It cannot qualify a family score for population inference.
 
 Save the masked candidate and control scores, component-level decisions, source dependence, abstentions and per-condition calibration. A successful result permits a test of family corroboration at comparable depths in Study 78. It supplies no direct validation of a path across centuries. If ordinary kinship already resolves all the cases, retain it for corroboration. The population test can proceed without an added family score.
+
+## Execution after the sample census
+
+Use seed 79001. Require existence of integer birth years respecting all three parent relationships. Analyze known alternative paths by taking the transitive closure of directed descent. Track allowed assignments on the intersected call masks. Use the same projected states as in Study 78 for simulations, recording that assignment to the two parents is an internal test with dependent conventional evidence. Before opening historical parent choices compute the probability of at least five favorable independent pedigrees at gains of 5 and 10 percentage points in a model of independent, all-or-none improvements without regressions. Five is the minimum for a one-sided paired randomization test at 5% under that model. Also evaluate the most favorable case of high concordance by retaining the score and margin calibration in simulations. Do not train on the real answer key.

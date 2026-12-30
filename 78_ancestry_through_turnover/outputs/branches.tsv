@@ -1,0 +1,9 @@
+method	n	cutoff	correct	wrong	broken	drift	bypass	shared	replacement	isolated	recovered	partitions
+inclusive	512	0.99666762	18	0	15	0	0	0	0	0	2044	2048
+within_person	512	0.99652886	18	0	17	0	0	0	0	0	2044	2048
+balanced	512	0.99616462	22	0	25	0	0	0	0	0	2044	2048
+balanced_linked	512	0.99645842	22	1	25	1	1	1	1	2	2044	2048
+unequal	512	0.99597937	21	0	23	0	0	0	0	0	2044	2048
+known	512	0.99613457	22	0	25	0	0	0	0	0	2044	2048
+grouped	512	0.99726716	23	1	24	1	1	1	1	2	2044	2048
+omit_5_6	512	0.99658858	26	1	25	1	1	1	1	2	2044	2048
