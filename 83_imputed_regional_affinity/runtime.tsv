@@ -1,0 +1,9 @@
+stage	worker_processes	wall_seconds
+pilot_chr20	1	0.189
+pilot_chr22	1	0.496
+prepare	1	42.015
+archive	1	6.383
+archive_panel	1	25.284
+impute_5760	12	898.002
+archive_rank	1	0.951
+checks	1	6.091

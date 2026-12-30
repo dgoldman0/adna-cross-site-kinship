@@ -1,0 +1,34 @@
+sample	group	site	midpoint	status
+CGG_2_018927	north_central	slovakia|cifer-pac (trnava)	825.0	selected
+CGG_2_106718	north_central	denmark|simonsborg (zealand/ alsted)	50.5	selected
+CGG_2_106749	north_central	denmark|slusegård (bornholms sønder)	50.5	selected
+R10668	north_central	austria|ovilava (upper austria, wels)	138.0	selected
+R11109	mediterranean	italy|isola sacra (lazio, rome)	150.5	selected
+R11563	north_central	france|pons saravi-marxberg (grand est region, moselle department, sarrebourg arrondissement)	137.0	selected
+R11832	mediterranean	italy|sant' imbenia (sardinia, sassari, porto conte)	244.0	site
+R1291	mediterranean	italy|palazzo della cancelleria (lazio, rome, campo marzio)	900.0	selected
+R1557	mediterranean	italy|urbino bivio c.m. (marche, pesaro e urbino)	75.5	selected
+R3481	mediterranean	montenegro|doclea bjelovine (podgorica)	215.5	selected
+R9919	mediterranean	montenegro|doclea bjelovine (podgorica)	912.0	selected
+I6336	elsewhere	sudan|kulubnarti 21-s-46 (nubia, batn el hajar, s cemetery)	825.5	outside
+gun005	elsewhere	canary islands|gran canaria (canary islands, canarias, palmas, las)	907.0	outside
+gun011	elsewhere	canary islands|tenerife (canary islands, canarias, santa cruz de tenerife)	745.5	outside
+RISE497	elsewhere	russia|arban-1 (khakassia republic of, askizsky district, poltakov village)	-1200.0	outside
+RISE502	elsewhere	russia|bystrovka (khakassia republic of, tashtypsky district)	-1452.5	outside
+AKB001	elsewhere	kazakhstan|akbeit-1 (karaganda region, qarqaralı district)	-736.5	outside
+I11095	levant	israel|tell el-hesi (southern district, ashkelon)	1500.0	selected
+I20703	elsewhere	yemen|zaflah (soqotra, momi)	661.5	outside
+I20705	elsewhere	yemen|zaflah (soqotra, momi)	975.0	outside
+I6326	elsewhere	sudan|kulubnarti 21-s-46 (nubia, batn el hajar, s cemetery)	674.5	outside
+R12229	levant	lebanon|ej-jaouze tombs (mount lebanon)	438.0	selected
+R3359	levant	syria|tell masaikh (syrian middle euphrates)	703.5	selected
+R3361	levant	syria|tell masaikh (syrian middle euphrates)	1170.0	selected
+R3473	levant	lebanon|chhim (mount lebanon, chouf, iqlim el-kharrub)	654.5	selected
+syr013	levant	syria|tellqarassa (al-hasakah governorate, al qamisil, hasawiyah fawgani)	665.5	selected
+I1565	elsewhere	germany|blätterhöhle cave (nordrhein-westfalen, arnsberg, hagen-kreisfreie stadt)	-3740.0	outside
+OST002	elsewhere	germany|ostorf (mecklenburg-vorpommern)	-3344.5	outside
+I20309	elsewhere	russia|sosnoviy mys-2 (irkutsk oblast, ust'-ilimsky district, kata, sosnovy island)	-1600.0	outside
+I20549	elsewhere	russia|tatarka-hill (krasnoyarsk krai, sharypovsky district, bolshoye ozero village)	-2377.5	outside
+I23448	elsewhere	russia|ogonyok (sakha republic, yakutsk municipality)	-3050.0	outside
+KK1	elsewhere	georgia|kotias klde (imereti, raion chiatura, chiatura)	-7819.5	outside
+NEO283	elsewhere	georgia|kotias klde (imereti, raion chiatura, chiatura)	-23735.0	outside

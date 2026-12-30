@@ -1,0 +1,1814 @@
+period	area	roster_index	site	component	early	late	assay	chr1_coverage	status
+0	france	853	france|vix_les_mousselots (bourgogne_franche_compt)	CGG_2_023310	-860	-539	1	0.999704	selected
+0	france	874	france|parançot (bourgogne_franche_compt)	CGG_2_023685	-864	-543	1	0.999704	selected
+0	france	10612	france|les_moidons (bourgogne_franche_compt)	CGG_2_023659	-850	-400	1	0.999620	selected
+0	france	863	france|laignes_tumulus_de_toucheboeuf (bourgogne_franche_compt)	CGG_2_023653	-816	-408	1	0.999325	selected
+0	france	884	france|le_mesnay_les_ecomboles (bourgogne_franche_compt)	CGG_2_023720	-850	-400	1	0.998902	selected
+0	france	10602	france|camp_du_château (bourgogne_franche_compt)	CGG_2_023659	-710	-450	1	0.995990	component
+0	france	837	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022438	-550	-450	1	0.993246	selected
+0	france	860	france|maisey-le-duc_tumulus_de_la_tête_de_maise (bourgogne_franche_compt)	CGG_2_023647	-710	-450	1	0.992232	selected
+0	france	859	france|tumulus_de_la_forêt_de_châtillon (bourgogne_franche_compt)	CGG_2_023644	-850	-400	1	0.851064	selected
+0	france	857	france|vix_les_locheres (bourgogne_franche_compt)	CGG_2_023634	-853	-407	1	0.735731	selected
+0	france	879	france|parançot (bourgogne_franche_compt)	CGG_2_023706	-710	-450	1	0.999662	selected
+0	france	881	france|les_moidons (bourgogne_franche_compt)	CGG_2_023714	-850	-400	1	0.999493	selected
+0	france	845	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022454	-580	-450	1	0.986787	selected
+0	france	10614	france|parançot (bourgogne_franche_compt)	CGG_2_023659	-710	-450	1	0.999536	component
+0	france	10609	france|les_moidons (bourgogne_franche_compt)	CGG_2_023659	-710	-450	1	0.999113	component
+0	france	10594	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022426	-590	-460	1	0.985140	selected
+0	france	10623	france|parançot (bourgogne_franche_compt)	CGG_2_023659	-710	-450	1	0.999451	component
+0	france	10625	france|les_moidons (bourgogne_franche_compt)	CGG_2_023659	-850	-400	1	0.998607	component
+0	france	8480	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022428	-580	-450	1	0.984422	selected
+0	france	10616	france|parançot (bourgogne_franche_compt)	CGG_2_023659	-710	-450	1	0.999367	component
+0	france	10613	france|les_moidons (bourgogne_franche_compt)	CGG_2_023659	-850	-400	1	0.998438	component
+0	france	829	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022418	-580	-450	1	0.984211	selected
+0	france	10624	france|parançot (bourgogne_franche_compt)	CGG_2_023659	-710	-450	1	0.998522	component
+0	france	10619	france|les_moidons (bourgogne_franche_compt)	CGG_2_023659	-710	-450	1	0.996876	component
+0	france	832	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022425	-580	-450	1	0.979694	selected
+0	france	873	france|parançot (bourgogne_franche_compt)	CGG_2_023679	-710	-450	1	0.998396	quota
+0	france	883	france|les_moidons (bourgogne_franche_compt)	CGG_2_023718	-710	-450	1	0.994174	quota
+0	france	10598	france|bucy_le_long (aisne_haut_de_france)	BLH447	-580	-450	1	0.965932	quota
+0	france	10620	france|parançot (bourgogne_franche_compt)	CGG_2_023704	-710	-450	1	0.998396	quota
+0	france	10605	france|les_moidons (bourgogne_franche_compt)	CGG_2_023659	-710	-450	1	0.980581	component
+0	france	850	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022463	-580	-450	1	0.958207	quota
+0	france	10607	france|parançot (bourgogne_franche_compt)	CGG_2_023659	-710	-450	1	0.998058	component
+0	france	868	france|les_moidons (bourgogne_franche_compt)	CGG_2_023662	-710	-450	1	0.968127	quota
+0	france	10593	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022429	-614	-397	1	0.955505	quota
+0	france	10606	france|parançot (bourgogne_franche_compt)	CGG_2_023659	-710	-450	1	0.997045	component
+0	france	875	france|les_moidons (bourgogne_franche_compt)	CGG_2_023693	-710	-450	1	0.952381	quota
+0	france	833	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022427	-580	-450	1	0.924941	quota
+0	france	10618	france|parançot (bourgogne_franche_compt)	CGG_2_023659	-710	-450	1	0.995314	component
+0	france	8479	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022417	-615	-389	1	0.913121	quota
+0	france	8490	france|les_moidons (bourgogne_franche_compt)	CGG_2_023717	-710	-450	1	0.765071	quota
+0	france	872	france|parançot (bourgogne_franche_compt)	CGG_2_023677	-897	-596	1	0.971969	quota
+0	france	10589	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022421	-614	-397	1	0.870356	quota
+0	france	10622	france|les_moidons (bourgogne_franche_compt)	CGG_2_023659	-710	-450	1	0.737504	component
+0	france	10617	france|parançot (bourgogne_franche_compt)	CGG_2_023704	-710	-450	1	0.953056	quota
+0	france	10591	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022426	-580	-450	1	0.812015	component
+0	france	10603	france|les_moidons (bourgogne_franche_compt)	CGG_2_023659	-710	-450	1	0.720027	component
+0	france	10608	france|parançot (bourgogne_franche_compt)	CGG_2_023659	-862	-547	1	0.871116	component
+0	france	10600	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022421	-580	-450	1	0.810621	quota
+0	france	880	france|les_moidons (bourgogne_franche_compt)	CGG_2_023708	-710	-450	1	0.717072	quota
+0	france	877	france|parançot (bourgogne_franche_compt)	CGG_2_023699	-850	-400	1	0.809313	quota
+0	france	831	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022420	-834	-412	1	0.800363	quota
+0	france	10611	france|les_moidons (bourgogne_franche_compt)	CGG_2_023659	-710	-450	1	0.482861	component
+0	france	841	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022445	-757	-406	1	0.792342	quota
+0	france	10621	france|parançot (bourgogne_franche_compt)	CGG_2_023659	-870	-544	1	0.781197	component
+0	france	8488	france|parançot (bourgogne_franche_compt)	CGG_2_023672	-710	-450	1	0.666498	quota
+0	france	8484	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022458	-590	-460	1	0.591734	quota
+0	france	10595	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022429	-843	-412	1	0.533730	quota
+0	france	848	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022459	-590	-460	1	0.389733	quota
+0	germany	10850	germany|esperstedt (saxony-anhalt, saalekreis)	I0104	-2663	-2295	0	0.748818	selected
+0	germany	886	germany|rubenheim (saarland)	CGG_2_023734	-871	-547	1	0.737546	selected
+0	germany	5315	germany|magdalenenberg (baden-württemberg, villingen-schwenningen)	MBG017	-750	-500	0	0.734887	selected
+0	germany	8666	germany|augsburg-hugo-eckener-strasse (bayern, schwaben, augsburg-kreisfreie stadt)	HUGO_168	-2391	-2140	0	0.725895	selected
+0	germany	1677	germany|halberstadt-sonntagsfeld (saxony-anhalt, harz)	I0047	-2216	-1888	0	0.674223	selected
+0	germany	5223	"germany|ludwigsburg ""römerhügel"" (baden-württemberg, ludwigsburg)"	LWB003	-650	-500	0	0.671901	selected
+0	germany	1633	"germany|eberdingen-hochdorf ""biegel"" (baden-württemberg, ludwigsburg)"	HOC004	-650	-500	0	0.657548	selected
+0	germany	10394	germany|kleinaitingen-gewerbegebiet-nord (bayern, schwaben, augsburg-landkreis)	AITI_119	-1988	-1700	0	0.655226	selected
+0	germany	11595	germany|irlbach-lkr (bayern, niederbayern, straubing-bogen)	I4249	-2600	-2000	0	0.649021	selected
+0	germany	5149	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU041	-2298	-2034	0	0.646572	selected
+0	germany	9592	germany|leubingen-2 (thüringen, kyffhäuserkreis)	LEU039	-2300	-1700	0	0.616557	selected
+0	germany	1687	germany|rothenschirmbach (saxony-anhalt, mansfeld-südharz, eisleben)	I0108	-2675	-2297	0	0.547788	selected
+0	germany	1682	germany|benzingerode-heimburg (saxony-anhalt, harz)	I0059	-2443	-2137	0	0.542511	selected
+0	germany	9311	germany|stkr -straubing (bayern, niederbayern, straubing-kreisfreie stadt)	I3601	-2400	-2150	0	0.504897	selected
+0	germany	12274	germany|singen (baden-württemberg, freiburg, konstanz)	MX254	-2200	-1900	0	0.464835	selected
+0	germany	8679	germany|quedlinburg-12 (saxony-anhalt, landkreis harz)	I0113	-2496	-2034	0	0.429120	selected
+0	germany	4230	germany|osterhofen-altenmarkt (bayern, niederbayern, deggendorf)	I5023	-2600	-2000	0	0.392224	quota
+0	germany	203	"germany|asperg ""grafenbuehl"" (baden-württemberg, ludwigsburg)"	APG003	-600	-450	0	0.391928	quota
+0	germany	13063	germany|wehringen-hochfeld (bayern, schwaben, augsburg-landkreis)	OBKR_67	-2130	-1900	0	0.352288	quota
+0	germany	6106	germany|haunstetten-postillionstrasse (bayern, schwaben, augsburg-kreisfreie stadt)	OBKR_67	-2127	-1898	0	0.337259	quota
+0	germany	1604	germany|heuneburg (baden-württemberg, herbertingen)	HEU001	-650	-500	0	0.333418	quota
+0	germany	12446	germany|königsbrunn-obere-kreuzstrasse (baugebiet-110) (bayern, schwaben, augsburg-landkreis)	OBKR_67	-2135	-1892	0	0.317714	quota
+0	germany	11971	germany|magdalenenberg (baden-württemberg, villingen-schwenningen)	HOC003	-750	-500	0	0.689674	quota
+0	germany	10852	germany|esperstedt (saxony-anhalt, saalekreis)	I0114	-2376	-2037	0	0.648810	quota
+0	germany	11594	germany|irlbach-lkr (bayern, niederbayern, straubing-bogen)	I4249	-2600	-2000	0	0.646488	component
+0	germany	11942	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU014	-2300	-1950	0	0.578141	quota
+0	germany	11946	germany|leubingen-2 (thüringen, kyffhäuserkreis)	LEU044	-2124	-1887	0	0.546057	quota
+0	germany	11537	germany|augsburg-hugo-eckener-strasse (bayern, schwaben, augsburg-kreisfreie stadt)	I4132	-2600	-2000	0	0.534954	quota
+0	germany	10395	germany|kleinaitingen-gewerbegebiet-nord (bayern, schwaben, augsburg-landkreis)	AITI_119	-2031	-1742	0	0.524738	component
+0	germany	11470	germany|stkr -straubing (bayern, niederbayern, straubing-kreisfreie stadt)	I3588	-2400	-2150	0	0.465046	quota
+0	germany	12279	germany|singen (baden-württemberg, freiburg, konstanz)	MX254	-2301	-1985	0	0.462386	component
+0	germany	1632	"germany|eberdingen-hochdorf ""biegel"" (baden-württemberg, ludwigsburg)"	HOC002	-650	-500	0	0.413754	quota
+0	germany	1688	germany|rothenschirmbach (saxony-anhalt, mansfeld-südharz, eisleben)	I0111	-2574	-2201	0	0.396614	quota
+0	germany	10403	"germany|asperg ""grafenbuehl"" (baden-württemberg, ludwigsburg)"	APG001	-600	-450	0	0.326874	quota
+0	germany	6109	germany|haunstetten-postillionstrasse (bayern, schwaben, augsburg-kreisfreie stadt)	OBKR_76	-2233	-1931	0	0.292638	quota
+0	germany	13064	germany|wehringen-hochfeld (bayern, schwaben, augsburg-landkreis)	OBKR_67	-2052	-1776	0	0.255446	quota
+0	germany	5311	germany|magdalenenberg (baden-württemberg, villingen-schwenningen)	MBG007	-750	-500	0	0.630952	quota
+0	germany	5145	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU027	-2108	-1776	0	0.576410	quota
+0	germany	10851	germany|esperstedt (saxony-anhalt, saalekreis)	I0114	-2241	-1947	0	0.533983	quota
+0	germany	8668	germany|augsburg-hugo-eckener-strasse (bayern, schwaben, augsburg-kreisfreie stadt)	HUGO_190	-2375	-2041	0	0.532844	quota
+0	germany	11545	germany|irlbach-lkr (bayern, niederbayern, straubing-bogen)	I4249	-2600	-2000	0	0.525667	component
+0	germany	147	germany|kleinaitingen-gewerbegebiet-nord (bayern, schwaben, augsburg-landkreis)	AITI_66	-2017	-1694	0	0.523641	quota
+0	germany	11947	germany|leubingen-2 (thüringen, kyffhäuserkreis)	LEU044	-2127	-1893	0	0.445964	quota
+0	germany	12278	germany|singen (baden-württemberg, freiburg, konstanz)	MX279	-2211	-1897	0	0.432202	quota
+0	germany	4013	germany|stkr -straubing (bayern, niederbayern, straubing-kreisfreie stadt)	I3589	-2400	-2150	0	0.398430	quota
+0	germany	8328	"germany|asperg ""grafenbuehl"" (baden-württemberg, ludwigsburg)"	APG002	-600	-450	0	0.319951	quota
+0	germany	11932	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU014	-2300	-1950	0	0.572104	quota
+0	germany	5312	germany|magdalenenberg (baden-württemberg, villingen-schwenningen)	MBG008	-750	-500	0	0.512158	quota
+0	germany	4314	germany|irlbach-lkr (bayern, niederbayern, straubing-bogen)	I5834	-2600	-2000	0	0.479948	quota
+0	germany	10397	germany|kleinaitingen-gewerbegebiet-nord (bayern, schwaben, augsburg-landkreis)	AITI_119	-1991	-1690	0	0.464243	component
+0	germany	11939	germany|leubingen-2 (thüringen, kyffhäuserkreis)	LEU044	-2150	-1850	0	0.440476	quota
+0	germany	1678	germany|esperstedt (saxony-anhalt, saalekreis)	I0049	-2563	-2206	0	0.374156	quota
+0	germany	11466	germany|stkr -straubing (bayern, niederbayern, straubing-kreisfreie stadt)	I3588	-2400	-2150	0	0.313070	quota
+0	germany	12276	germany|singen (baden-württemberg, freiburg, konstanz)	MX254	-2236	-1957	0	0.300743	component
+0	germany	11924	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU012	-2300	-1950	0	0.564336	quota
+0	germany	11596	germany|irlbach-lkr (bayern, niederbayern, straubing-bogen)	I4249	-2600	-2000	0	0.469098	component
+0	germany	10398	germany|kleinaitingen-gewerbegebiet-nord (bayern, schwaben, augsburg-landkreis)	AITI_95	-1972	-1624	0	0.452465	quota
+0	germany	11948	germany|leubingen-2 (thüringen, kyffhäuserkreis)	LEU044	-2150	-1850	0	0.356932	quota
+0	germany	11054	germany|esperstedt (saxony-anhalt, saalekreis)	I1532	-2600	-2050	0	0.337133	quota
+0	germany	11468	germany|stkr -straubing (bayern, niederbayern, straubing-kreisfreie stadt)	I3588	-2441	-2141	0	0.310579	quota
+0	germany	11972	germany|magdalenenberg (baden-württemberg, villingen-schwenningen)	MBG004	-750	-500	0	0.289936	quota
+0	germany	5473	germany|singen (baden-württemberg, freiburg, konstanz)	MX277	-2036	-1751	0	0.279213	quota
+0	germany	11930	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU014	-2300	-1950	0	0.561846	quota
+0	germany	146	germany|kleinaitingen-gewerbegebiet-nord (bayern, schwaben, augsburg-landkreis)	AITI_65adult	-1985	-1642	0	0.373185	quota
+0	germany	11969	germany|magdalenenberg (baden-württemberg, villingen-schwenningen)	HOC003	-750	-500	0	0.277567	quota
+0	germany	11940	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU017	-2300	-1700	0	0.561001	quota
+0	germany	149	germany|kleinaitingen-gewerbegebiet-nord (bayern, schwaben, augsburg-landkreis)	AITI_92	-1990	-1700	0	0.327339	quota
+0	germany	11970	germany|magdalenenberg (baden-württemberg, villingen-schwenningen)	MBG004	-750	-500	0	0.275878	quota
+0	germany	11923	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU008	-2240	-1959	0	0.551587	quota
+0	germany	5309	germany|magdalenenberg (baden-württemberg, villingen-schwenningen)	MBG005	-750	-500	0	0.258485	quota
+0	germany	11944	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU014	-2300	-1950	0	0.537023	quota
+0	germany	5142	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU007	-2019	-1751	0	0.535039	quota
+0	germany	11922	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU008	-2288	-1978	0	0.523092	quota
+0	germany	11926	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU014	-2301	-2038	0	0.510512	quota
+0	germany	5144	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU016	-2291	-1984	0	0.505404	quota
+0	germany	11950	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU012	-2291	-1979	0	0.504770	quota
+0	germany	5148	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU038	-2297	-2031	0	0.499282	quota
+0	germany	5151	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU058	-2299	-2033	0	0.460064	quota
+0	germany	11927	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU017	-2300	-1700	0	0.459009	quota
+0	germany	11921	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU008	-2250	-2000	0	0.453352	quota
+0	germany	5143	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU015	-2241	-1980	0	0.438197	quota
+0	germany	11938	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU012	-2300	-1950	0	0.434608	quota
+0	germany	5150	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU057	-2241	-1976	0	0.420930	quota
+0	germany	9589	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU023	-2292	-1983	0	0.407464	quota
+0	germany	5152	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU063	-2300	-1700	0	0.401976	quota
+0	germany	11931	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU012	-2300	-1950	0	0.352415	quota
+0	germany	11935	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU008	-2236	-1956	0	0.350557	quota
+0	germany	11945	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU012	-2300	-1950	0	0.343043	quota
+0	germany	11941	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU008	-2301	-2035	0	0.305260	quota
+0	germany	11943	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU014	-2234	-1924	0	0.282970	quota
+0	germany	11920	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU008	-2300	-2000	0	0.282084	quota
+0	germany	11936	germany|leubingen-1 (thüringen, kyffhäuserkreis)	LEU012	-2300	-1950	0	0.265493	quota
+0	hungary	408	hungary|ludas-varjú-dűlő (heves county, gyöngyös)	BR2	-1087	-833	1	0.999662	selected
+0	hungary	11614	hungary|szigetszentmiklós-üdülősor (pest county, xxi kerület)	I7041	-2238	-1973	1	0.986913	selected
+0	hungary	12597	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	-900	-650	0	0.799814	selected
+0	hungary	1991	hungary|kesznyéten-szérűskert (borsod-abaúj-zemplén county, tiszaújváros)	I11674	-650	-350	0	0.775878	selected
+0	hungary	6422	hungary|erd-4 (pest county, érd)	RISE479	-2100	-1500	1	0.761736	selected
+0	hungary	3682	hungary|kápolnadomb-gór (vas county, sárvár)	I25504	-1150	-800	0	0.718887	selected
+0	hungary	3765	hungary|szigetszentmiklós-felső-ürge-hegyi-dűlő (pest county, szigetszentmiklós)	I2741	-2556	-2150	0	0.656915	selected
+0	hungary	1236	hungary|sándorfalva-eperjes (csongrád-csanád county, szeged)	DA195	-872	-423	1	0.644081	selected
+0	hungary	2885	hungary|füzesabony-kettőshalom (csongrád-csanád county, csongrád)	I18245	-1000	-650	0	0.628040	selected
+0	hungary	8569	hungary|tiszaszolos-czalanyszeg (jász-nagykun-szolnok county, tiszafüred)	DA191	-849	-397	1	0.626182	selected
+0	hungary	9211	hungary|nógrádkövesd-víztározó (nógrád county, balassagyarmat)	I25525	-900	-400	0	0.620821	selected
+0	hungary	2881	hungary|dunaalmás-kavicsbánya (komárom-esztergom county, tata)	I18227	-750	-500	0	0.619301	selected
+0	hungary	2886	hungary|földua`r (heves county, eger)	I18246	-1000	-650	0	0.613602	selected
+0	hungary	2883	hungary|sirok-akasztómály (heves county, pétervására)	I18239	-1000	-650	0	0.608029	selected
+0	hungary	3467	hungary|békásmegyer (pest county, iii kerület)	I2364	-2503	-2153	0	0.576410	selected
+0	hungary	1237	hungary|sándorfalva-eperjes-unknown-site-1 (csongrád-csanád county, szentes)	DA197	-826	-389	1	0.425616	selected
+0	hungary	3991	hungary|budakalász-csajerszke-m0-12 (pest county, szentendre)	I3529	-2600	-2200	0	0.424730	quota
+0	hungary	4495	hungary|szigetszentmiklós-üdülősor (pest county, xxi kerület)	I7045	-2540	-2201	1	0.983240	quota
+0	hungary	12573	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	-900	-650	0	0.766760	component
+0	hungary	9483	hungary|ludas-varjú-dűlő (heves county, gyöngyös)	IR1	-1083	-831	1	0.687690	quota
+0	hungary	1994	hungary|kesznyéten-szérűskert (borsod-abaúj-zemplén county, tiszaújváros)	I11681	-650	-350	0	0.685241	quota
+0	hungary	3684	hungary|kápolnadomb-gór (vas county, sárvár)	I25507	-1078	-831	0	0.616937	quota
+0	hungary	2877	hungary|füzesabony-kettőshalom (csongrád-csanád county, csongrád)	I18211	-1000	-650	0	0.591185	quota
+0	hungary	1238	hungary|sándorfalva-eperjes (csongrád-csanád county, szeged)	DA198	-837	-392	1	0.543651	quota
+0	hungary	3775	hungary|szigetszentmiklós-felső-ürge-hegyi-dűlő (pest county, szigetszentmiklós)	I2787	-2556	-2200	0	0.495441	quota
+0	hungary	12582	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	-900	-650	0	0.760216	component
+0	hungary	1995	hungary|kesznyéten-szérűskert (borsod-abaúj-zemplén county, tiszaújváros)	I11682	-650	-350	0	0.680176	quota
+0	hungary	3683	hungary|kápolnadomb-gór (vas county, sárvár)	I25505	-1146	-900	0	0.371327	quota
+0	hungary	2884	hungary|füzesabony-kettőshalom (csongrád-csanád county, csongrád)	I18241	-1000	-650	0	0.345365	quota
+0	hungary	11613	hungary|szigetszentmiklós-üdülősor (pest county, xxi kerület)	I7041	-2250	-1950	0	0.283646	component
+0	hungary	8761	hungary|kesznyéten-szérűskert (borsod-abaúj-zemplén county, tiszaújváros)	I11670	-650	-350	0	0.672999	quota
+0	hungary	12705	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	-750	-600	0	0.627406	component
+0	hungary	1992	hungary|kesznyéten-szérűskert (borsod-abaúj-zemplén county, tiszaújváros)	I11675	-650	-350	0	0.648303	quota
+0	hungary	6479	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF074	-750	-600	0	0.618752	quota
+0	hungary	1989	hungary|kesznyéten-szérűskert (borsod-abaúj-zemplén county, tiszaújváros)	I11669	-650	-350	0	0.641633	quota
+0	hungary	12720	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF050	-750	-550	0	0.569867	quota
+0	hungary	12593	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	-900	-650	0	0.436001	component
+0	italy	6277	italy|martinisciuro (abruzzo, teramo)	R1_Italy	-1063	-832	1	0.987884	selected
+0	italy	6339	italy|la mattonara (lazio, rome, civitavecchia)	R473	-800	-600	1	0.932160	selected
+0	italy	4729	italy|tarquinia civita (lazio, viterbo)	ITTQ19	-1002	-811	1	0.853259	selected
+0	italy	7390	italy|vetulonia (tuscany, grosseto)	VET003_4	-904	-591	0	0.708122	selected
+0	italy	2255	italy|polizzello (sicily, caltanissetta)	I13383	-910	-765	0	0.691447	selected
+0	italy	648	italy|campiglia dei foci (tuscany, siena)	CAM001	-875	-544	0	0.689590	selected
+0	italy	4202	italy|motya (mozia) (sicily, trapani, marsala, san pantaleo island)	I4799	-823	-404	0	0.659152	selected
+0	italy	5814	italy|herdonia (apulia, foggia, ordona)	ORD009	-850	-406	1	0.651385	selected
+0	italy	6233	italy|sant' imbenia (sardinia, sassari, porto conte)	R11835	-902	-776	1	0.650625	selected
+0	italy	11260	italy|tharros (sardinia, oristano, cabras)	I22117	-867	-519	0	0.642519	selected
+0	italy	3607	italy|birgi (sicily, trapani, marsala)	I24556	-845	-409	0	0.602499	selected
+0	italy	9828	italy|veio grotta gramiccia (lazio, rome)	R1015	-1000	-800	1	0.588948	selected
+0	italy	4516	italy|himera (sicily, palermo, termini imerese)	I7218	-580	-480	0	0.565645	selected
+0	italy	9875	italy|ardea (lazio)	R851	-900	-500	1	0.562690	selected
+0	italy	3626	italy|marsala (sicily, trapani)	I24672	-800	-400	0	0.546353	selected
+0	italy	6118	italy|poggio renzo (tuscany, siena)	PRZ002	-872	-477	0	0.543313	selected
+0	italy	6144	italy|boville ernica (lazio)	R1021	-800	-600	1	0.498396	quota
+0	italy	8557	italy|casenovole (tuscany, grosseto)	CSN006	-639	-391	0	0.474249	quota
+0	italy	9829	italy|monterozzi necropolis (lazio, viterbo, tarquinia)	R10344	-861	-540	1	0.457025	quota
+0	italy	2661	italy|anghelu ruju (sardinia, sassari province)	I16163	-857	-423	0	0.422197	quota
+0	italy	5456	italy|monte sirai (sardinia, south sardinia, carbonia)	MSR003	-900	-300	0	0.344520	quota
+0	italy	7399	italy|villamar (sardinia, south sardinia)	VIL006	-888	-551	0	0.340003	quota
+0	italy	2220	italy|baucina-monte falcone (sicily, palermo)	I13125	-900	-400	0	0.300616	quota
+0	italy	6068	italy|novilara (marche, pesaro e urbino)	PN138	-900	-600	1	0.276807	quota
+0	italy	4730	italy|tarquinia civita (lazio, viterbo)	ITTQ8	-995	-764	1	0.792427	quota
+0	italy	6340	italy|la mattonara (lazio, rome, civitavecchia)	R474	-800	-600	1	0.768575	quota
+0	italy	8842	italy|polizzello (sicily, caltanissetta)	I13385	-871	-541	0	0.686592	quota
+0	italy	4201	italy|motya (mozia) (sicily, trapani, marsala, san pantaleo island)	I4798	-823	-404	0	0.654424	quota
+0	italy	11259	italy|tharros (sardinia, oristano, cabras)	I22117	-861	-479	0	0.632345	component
+0	italy	2138	italy|birgi (sicily, trapani, marsala)	I12666	-837	-401	0	0.597898	quota
+0	italy	7393	italy|vetulonia (tuscany, grosseto)	VET007	-906	-595	0	0.567967	quota
+0	italy	6375	italy|ardea (lazio)	R850	-900	-500	1	0.546099	quota
+0	italy	1891	italy|himera (sicily, palermo, termini imerese)	I10950	-580	-480	0	0.545255	quota
+0	italy	6117	italy|poggio renzo (tuscany, siena)	PRZ001	-891	-544	0	0.531535	quota
+0	italy	7400	italy|villamar (sardinia, south sardinia)	VIL007	-637	-403	0	0.317249	quota
+0	italy	6089	italy|novilara (marche, pesaro e urbino)	PN85	-849	-402	1	0.273598	quota
+0	italy	5455	italy|monte sirai (sardinia, south sardinia, carbonia)	MSR002	-896	-570	0	0.258443	quota
+0	italy	6341	italy|la mattonara (lazio, rome, civitavecchia)	R475	-800	-600	1	0.753251	quota
+0	italy	4728	italy|tarquinia civita (lazio, viterbo)	ITTQ11	-1083	-813	1	0.685537	quota
+0	italy	2250	italy|polizzello (sicily, caltanissetta)	I13376	-950	-550	0	0.675490	quota
+0	italy	3349	italy|motya (mozia) (sicily, trapani, marsala, san pantaleo island)	I22236	-855	-400	0	0.636187	quota
+0	italy	3337	italy|tharros (sardinia, oristano, cabras)	I22115	-896	-551	0	0.617486	quota
+0	italy	2178	italy|birgi (sicily, trapani, marsala)	I12847	-868	-544	0	0.594140	quota
+0	italy	1888	italy|himera (sicily, palermo, termini imerese)	I10947	-580	-480	0	0.542089	quota
+0	italy	7395	italy|vetulonia (tuscany, grosseto)	VET010	-880	-545	0	0.274021	quota
+0	italy	6073	italy|novilara (marche, pesaro e urbino)	PN162	-850	-600	1	0.269672	quota
+0	italy	2253	italy|polizzello (sicily, caltanissetta)	I13381	-950	-550	0	0.672999	quota
+0	italy	4727	italy|tarquinia civita (lazio, viterbo)	ITTQ10	-931	-768	1	0.642984	quota
+0	italy	3339	italy|tharros (sardinia, oristano, cabras)	I22121	-883	-549	0	0.612166	quota
+0	italy	3348	italy|motya (mozia) (sicily, trapani, marsala, san pantaleo island)	I22235	-905	-535	0	0.587091	quota
+0	italy	9125	italy|birgi (sicily, trapani, marsala)	I22095	-868	-544	0	0.585233	quota
+0	italy	8729	italy|himera (sicily, palermo, termini imerese)	I10945	-580	-480	0	0.541033	quota
+0	italy	8844	italy|polizzello (sicily, caltanissetta)	I13391	-950	-550	0	0.669242	quota
+0	italy	9361	italy|motya (mozia) (sicily, trapani, marsala, san pantaleo island)	I4800	-852	-417	0	0.554162	quota
+0	italy	11261	italy|tharros (sardinia, oristano, cabras)	I22117	-641	-402	0	0.550701	component
+0	italy	3629	italy|birgi (sicily, trapani, marsala)	I24678	-876	-545	0	0.526427	quota
+0	italy	1887	italy|himera (sicily, palermo, termini imerese)	I10944	-580	-480	0	0.521868	quota
+0	italy	2260	italy|polizzello (sicily, caltanissetta)	I13392	-950	-550	0	0.664556	quota
+0	italy	9431	italy|himera (sicily, palermo, termini imerese)	I7217	-580	-480	0	0.507303	quota
+0	italy	3628	italy|birgi (sicily, trapani, marsala)	I24676	-875	-544	0	0.499451	quota
+0	italy	9126	italy|motya (mozia) (sicily, trapani, marsala, san pantaleo island)	I22232	-645	-360	0	0.395263	quota
+0	italy	3333	italy|tharros (sardinia, oristano, cabras)	I22096	-861	-479	0	0.342452	quota
+0	italy	2251	italy|polizzello (sicily, caltanissetta)	I13377	-950	-550	0	0.657759	quota
+0	italy	1886	italy|himera (sicily, palermo, termini imerese)	I10943	-580	-480	0	0.501689	quota
+0	italy	3627	italy|birgi (sicily, trapani, marsala)	I24675	-861	-479	0	0.482607	quota
+0	italy	4566	italy|motya (mozia) (sicily, trapani, marsala, san pantaleo island)	I7762	-857	-423	0	0.253124	quota
+0	italy	2252	italy|polizzello (sicily, caltanissetta)	I13380	-950	-550	0	0.651427	quota
+0	italy	1889	italy|himera (sicily, palermo, termini imerese)	I10948	-580	-480	0	0.473278	quota
+0	italy	8841	italy|polizzello (sicily, caltanissetta)	I13378	-950	-550	0	0.639649	quota
+0	italy	1893	italy|himera (sicily, palermo, termini imerese)	I10952	-580	-480	0	0.463399	quota
+0	italy	2257	italy|polizzello (sicily, caltanissetta)	I13386	-950	-550	0	0.638002	quota
+0	italy	8730	italy|himera (sicily, palermo, termini imerese)	I10946	-580	-480	0	0.459515	quota
+0	italy	2259	italy|polizzello (sicily, caltanissetta)	I13389	-950	-550	0	0.631839	quota
+0	italy	1892	italy|himera (sicily, palermo, termini imerese)	I10951	-580	-480	0	0.449637	quota
+0	italy	2258	italy|polizzello (sicily, caltanissetta)	I13387	-950	-550	0	0.620061	quota
+0	italy	1890	italy|himera (sicily, palermo, termini imerese)	I10949	-580	-480	0	0.408772	quota
+0	italy	8843	italy|polizzello (sicily, caltanissetta)	I13390	-950	-550	0	0.618203	quota
+0	italy	2261	italy|polizzello (sicily, caltanissetta)	I13395	-950	-550	0	0.549350	quota
+0	italy	2256	italy|polizzello (sicily, caltanissetta)	I13384	-950	-550	0	0.500591	quota
+0	italy	2254	italy|polizzello (sicily, caltanissetta)	I13382	-950	-550	0	0.296015	quota
+0	poland	8214	poland|łubcze (lublin province, tomaszów county, jarczów)	pcw362	-2565	-2209	1	0.985858	selected
+0	poland	4408	poland|iwiny (lower silesian province, wrocław county, siechnice)	I6579	-2440	-2042	1	0.972264	selected
+0	poland	4409	poland|żerniki-wielkie (lower silesian province, wrocław county, żórawina)	I6583	-2391	-2047	1	0.950101	selected
+0	poland	13127	poland|święte (subcarpathian province, jarosław county, radymno)	pcw040	-2671	-2305	1	0.904340	selected
+0	poland	8229	poland|hrebenne-10 (lublin province, hrubieszów county, horodło)	poz791	-2382	-2028	1	0.857101	selected
+0	poland	10323	poland|pełczyska (świętokrzyskie province, pińczów county, złota)	pcw260	-2555	-2147	1	0.807202	selected
+0	poland	8228	poland|nieledew-1 (lublin province, hrubieszów county, trzeszczany)	poz787	-2035	-1742	1	0.797366	selected
+0	poland	12289	poland|pikutkowo (kuyavian-pomeranian province, wrocław county, brześć kujawski)	N44	-2700	-2250	1	0.774443	selected
+0	poland	5485	poland|gustorzyn (kuyavian-pomeranian province, wrocław county, brześć kujawski)	N17	-2120	-1774	1	0.762200	selected
+0	poland	13134	poland|żerniki górne-1 (świętokrzyskie province, busko county, busko-zdrój)	poz659	-1698	-1416	1	0.691363	selected
+0	poland	11593	poland|kornice (silesian province, racibórz county, pietrowice wielkie)	I6581	-2495	-2051	0	0.612884	selected
+0	poland	6404	poland|przeclawice (lower silesian province, wrocław county, żórawina)	RISE150	-1986	-1691	1	0.610436	selected
+0	poland	4392	poland|dzielnica (opole province, kędzierzyn-koźle county, gmina cisek)	I6531	-2388	-2037	0	0.597855	selected
+0	poland	13129	poland|chłopice (subcarpathian province, jarosław county, chłopice)	pcw211	-2600	-2200	1	0.538374	selected
+0	poland	10328	poland|słonowice -5g (świętokrzyskie province, kazimierza county, kazimierza wielka)	poz833	-1973	-1622	1	0.463399	selected
+0	poland	13133	poland|brodzica-19 (lublin province, hrubieszów county, hrubieszów)	poz552	-1595	-1294	1	0.410165	selected
+0	poland	4394	poland|racibórz-stara wieś (silesian province, racibórz county, racibórz)	I6537	-2393	-2039	0	0.397459	quota
+0	poland	4134	poland|samborzec-1 (świętokrzyskie province, kielce county, chmielnik)	I4253	-2554	-2205	0	0.334726	quota
+0	poland	10324	poland|łubcze (lublin province, tomaszów county, jarczów)	pcw361	-2600	-2200	1	0.938745	quota
+0	poland	12288	poland|pikutkowo (kuyavian-pomeranian province, wrocław county, brześć kujawski)	N44	-2700	-2250	1	0.763636	component
+0	poland	8207	poland|święte (subcarpathian province, jarosław county, radymno)	pcw070	-2569	-2211	1	0.532928	quota
+0	poland	13135	poland|żerniki górne-1 (świętokrzyskie province, busko county, busko-zdrój)	poz659	-1607	-1323	1	0.484549	component
+0	poland	11592	poland|kornice (silesian province, racibórz county, pietrowice wielkie)	I6581	-2554	-2145	0	0.459980	component
+0	poland	8212	poland|pełczyska (świętokrzyskie province, pińczów county, złota)	pcw280	-2600	-2100	1	0.333249	quota
+0	poland	12290	poland|pikutkowo (kuyavian-pomeranian province, wrocław county, brześć kujawski)	N44	-2700	-2250	1	0.726148	component
+0	poland	10321	poland|święte (subcarpathian province, jarosław county, radymno)	pcw061	-2569	-2211	1	0.452170	quota
+0	poland	13137	poland|żerniki górne-1 (świętokrzyskie province, busko county, busko-zdrój)	poz659	-1636	-1416	1	0.434524	component
+0	poland	12287	poland|pikutkowo (kuyavian-pomeranian province, wrocław county, brześć kujawski)	N44	-2671	-2305	1	0.713737	component
+0	poland	8224	poland|żerniki górne-1 (świętokrzyskie province, busko county, busko-zdrój)	poz664	-1708	-1425	1	0.317080	quota
+0	poland	13128	poland|święte (subcarpathian province, jarosław county, radymno)	pcw040	-2671	-2305	1	0.253926	component
+0	ukraine	7292	ukraine|rovantsi (volyns'ka oblast , luts'kyi district, rovantsi village)	UKR167	-1100	-700	1	0.854146	selected
+0	ukraine	8232	ukraine|starosillіa-1 (cherkasy oblast, cherkasy district, mliiv municipality)	scy009	-866	-422	1	0.854019	selected
+0	ukraine	12943	ukraine|medvyn (forest-steppe, right bank of dnipro, kyiv)	MJ-14	-800	-600	1	0.833249	selected
+0	ukraine	7385	ukraine|verteba cave (ternopil oblast, chortkiv district, bilche-zolote municipality)	VERT113	-2058	-1771	1	0.716270	selected
+0	ukraine	10111	ukraine|dykyi sad (left bank of ingul, mykolaiv)	UKR149_Saag	-1300	-1000	1	0.713990	selected
+0	ukraine	7230	ukraine|kartal (lower danube, odesa)	UKR000	-1000	-798	1	0.704534	selected
+0	ukraine	4576	ukraine|liubasha|novohryhoryvka (odesa oblast, mykolaivskyi district, novohryhorivka village, kugran liubasha)	I7925	-2219	-1624	0	0.678571	selected
+0	ukraine	7258	ukraine|bilsk hillfort (forest-steppe, left bank of dnipro, poltava)	UKR078	-855	-408	1	0.582869	selected
+0	ukraine	5417	ukraine|medvyn-1 (kyiv oblast, bila tserkva district, medvyn municipality)	MJ-16	-855	-414	0	0.571766	selected
+0	ukraine	4401	ukraine|оleksandria (donets basin, kharkiv region, kupianskyi district)	I6561	-2234	-1950	0	0.559608	selected
+0	ukraine	7269	ukraine|mala rogozianka (forest-steppe, siversky donets basin, kharkiv)	UKR113_Saag	-750	-550	1	0.539345	selected
+0	ukraine	7266	ukraine|kupievakha (forest-steppe, left bank of dnipro, kharkiv)	UKR105	-898	-552	1	0.488560	selected
+0	ukraine	10108	ukraine|karavan (forest-steppe, siversky donets basin, kharkiv)	UKR116_Saag	-875	-516	1	0.478217	selected
+0	ukraine	7268	ukraine|cheremushna (forest-steppe, siversky donets basin, kharkiv)	UKR111_Saag	-875	-540	1	0.426165	selected
+0	ukraine	7255	ukraine|kumy (kharkiv oblast, krasnohrad district, krasnohrad municipality)	UKR066	-1295	-919	1	0.352837	selected
+0	ukraine	5638	ukraine|igren'-8 (dnieperpetrovsk oblast, dnieper district, dnieper municipality)	NEO518	-642	-392	1	0.311255	selected
+0	ukraine	8222	ukraine|beremiany (tarnopil province, buchach region, site red field)	poz644	-1975	-1620	1	0.288923	quota
+0	ukraine	7270	ukraine|nyzhnia gyivka (forest-steppe, siversky donets basin, kharkiv)	UKR114	-600	-400	1	0.258781	quota
+0	ukraine	7231	ukraine|kartal (lower danube, odesa)	UKR001	-1000	-700	1	0.647543	quota
+0	ukraine	7293	ukraine|rovantsi (volyns'ka oblast , luts'kyi district, rovantsi village)	UKR168	-1100	-700	1	0.595449	quota
+0	ukraine	8951	ukraine|liubasha|novohryhoryvka (odesa oblast, mykolaivskyi district, novohryhorivka village, kugran liubasha)	I16674	-2534	-1943	0	0.567503	quota
+0	ukraine	12944	ukraine|medvyn (forest-steppe, right bank of dnipro, kyiv)	MJ-33	-873	-426	1	0.559608	quota
+0	ukraine	12250	ukraine|medvyn-1 (kyiv oblast, bila tserkva district, medvyn municipality)	MJ-14	-869	-516	0	0.498438	component
+0	ukraine	10330	ukraine|starosillіa-1 (cherkasy oblast, cherkasy district, mliiv municipality)	scy010	-889	-544	1	0.393617	quota
+0	ukraine	7261	ukraine|bilsk hillfort (forest-steppe, left bank of dnipro, poltava)	UKR088	-861	-420	1	0.383739	quota
+0	ukraine	10137	ukraine|verteba cave (ternopil oblast, chortkiv district, bilche-zolote municipality)	VERT114	-1080	-830	1	0.251478	quota
+0	ukraine	12945	ukraine|medvyn (forest-steppe, right bank of dnipro, kyiv)	MJ-14	-800	-600	1	0.375633	component
+0	ukraine	7232	ukraine|kartal (lower danube, odesa)	UKR002	-1000	-700	1	0.375084	quota
+0	ukraine	7260	ukraine|bilsk hillfort (forest-steppe, left bank of dnipro, poltava)	UKR087_Saag	-750	-600	1	0.353639	quota
+0	ukraine	7249	ukraine|medvyn (forest-steppe, right bank of dnipro, kyiv)	UKR043-I	-800	-600	1	0.334389	quota
+0	ukraine	7234	ukraine|kartal (lower danube, odesa)	UKR007	-1096	-831	1	0.284870	quota
+0	united_kingdom	3804	united kingdom|covesea caves (scotland, moray, covesea)	I2861	-1083	-826	1	0.996623	selected
+0	united_kingdom	3762	united kingdom|bottle knap (england, dorset, long bredy)	I27383	-850	-411	0	0.692545	selected
+0	united_kingdom	2497	united kingdom|cliffs end farm (england, kent, ramsgate)	I14862	-1082	-812	0	0.632177	selected
+0	united_kingdom	1906	united kingdom|pocklington (england, east yorkshire)	I11033	-817	-395	0	0.625127	selected
+0	united_kingdom	8778	united kingdom|cadbury castle (england, somerset, south cadbury)	I11995	-842	-399	0	0.624873	selected
+0	united_kingdom	4430	united kingdom|harlyn bay (england, cornwall, padstow, harlyn)	I6769	-854	-416	0	0.619385	selected
+0	united_kingdom	1924	united kingdom|trumpington meadows (england, cambridgeshire)	I11154	-843	-404	0	0.604019	selected
+0	united_kingdom	1920	united kingdom|teversham (england, cambridgeshire)	I11149	-833	-397	0	0.600262	selected
+0	united_kingdom	2299	united kingdom|kingsdown camp (england, somerset, buckland dinham, hatchet hill)	I13682	-893	-544	0	0.559735	selected
+0	united_kingdom	3121	united kingdom|rowbarrow (england, wiltshire, salisbury)	I19867	-880	-541	0	0.554542	selected
+0	united_kingdom	2175	united kingdom|lechlade memorial hall/skate park (england, gloucestershire, lechlade on thames)	I12787	-639	-387	0	0.531113	selected
+0	united_kingdom	2777	united kingdom|new buildings (england, hampshire, stockbridge)	I17258	-642	-396	0	0.527947	selected
+0	united_kingdom	3730	united kingdom|broxmouth (scotland, east lothian)	I2692	-827	-396	0	0.491684	selected
+0	united_kingdom	8949	united kingdom|surrendon road (england, sussex, brighton)	I16618	-887	-544	0	0.354061	selected
+0	united_kingdom	3049	united kingdom|amesbury down (england, wiltshire)	I19287	-861	-422	0	0.343212	selected
+0	united_kingdom	3869	united kingdom|covesea caves (scotland, moray, covesea)	I3130	-1084	-826	1	0.979568	selected
+0	united_kingdom	3761	united kingdom|bottle knap (england, dorset, long bredy)	I27382	-874	-540	0	0.683215	quota
+0	united_kingdom	2413	united kingdom|cliffs end farm (england, kent, ramsgate)	I14377	-1114	-836	0	0.601022	quota
+0	united_kingdom	3119	united kingdom|rowbarrow (england, wiltshire, salisbury)	I19861	-879	-541	0	0.531197	quota
+0	united_kingdom	2779	united kingdom|new buildings (england, hampshire, stockbridge)	I17260	-900	-400	0	0.522332	quota
+0	united_kingdom	2698	united kingdom|broxmouth (scotland, east lothian)	I16498	-850	-404	0	0.432413	quota
+0	united_kingdom	3803	united kingdom|covesea caves (scotland, moray, covesea)	I2859	-1012	-808	1	0.972476	quota
+0	united_kingdom	3760	united kingdom|bottle knap (england, dorset, long bredy)	I27381	-848	-406	0	0.679416	quota
+0	united_kingdom	2499	united kingdom|cliffs end farm (england, kent, ramsgate)	I14864	-1083	-816	0	0.578310	quota
+0	united_kingdom	3120	united kingdom|rowbarrow (england, wiltshire, salisbury)	I19862	-867	-423	0	0.512158	quota
+0	united_kingdom	2778	united kingdom|new buildings (england, hampshire, stockbridge)	I17259	-825	-400	0	0.501224	quota
+0	united_kingdom	9244	united kingdom|covesea caves (scotland, moray, covesea)	I2860	-1069	-812	1	0.968887	quota
+0	united_kingdom	8872	united kingdom|cliffs end farm (england, kent, ramsgate)	I14381	-827	-400	0	0.546648	quota
+0	united_kingdom	2301	united kingdom|rowbarrow (england, wiltshire, salisbury)	I13688	-875	-516	0	0.498649	quota
+0	united_kingdom	8871	united kingdom|cliffs end farm (england, kent, ramsgate)	I14379	-1003	-807	0	0.498902	quota
+0	united_kingdom	8851	united kingdom|rowbarrow (england, wiltshire, salisbury)	I13689	-853	-411	0	0.483283	quota
+0	united_kingdom	3122	united kingdom|rowbarrow (england, wiltshire, salisbury)	I19868	-871	-476	0	0.430302	quota
+0	georgia	10090	georgia|tserovani (mtskheta district)	TSV014	-1511	-1261	0	0.429247	selected
+0	georgia	4928	georgia|kamarakhevi (mtskheta district)	KMR001-NOK002_unresolved_origin	-850	-417	0	0.398852	selected
+0	georgia	5031	georgia|kistauri (kakheti)	KTR001	-1208	-920	0	0.396741	selected
+0	georgia	7174	georgia|tsaghvli (khashuri municipality)	TSG002	-1900	-1500	0	0.395390	selected
+0	georgia	7167	georgia|treli (tbilisi)	TRL005	-1200	-800	0	0.394715	selected
+0	georgia	474	georgia|bazaleti (dusheti municipality)	BZT002	-1149	-912	0	0.386187	selected
+0	georgia	5450	georgia|murakebi (kakheti)	MRA001	-1400	-1100	0	0.383148	selected
+0	georgia	244	georgia|alaverdi (telavi municipality, kakheti)	AVR002	-2050	-1771	0	0.381290	selected
+0	georgia	1318	georgia|didnauri (dedoplistkaro municipality, kakheti)	DDN011	-1362	-1055	0	0.380530	selected
+0	georgia	6537	georgia|rustavi (kvemo kartli)	RTV002	-1700	-1400	0	0.376013	selected
+0	georgia	7124	georgia|telavi (kakheti)	TEL001	-1144	-905	0	0.368963	selected
+0	georgia	13032	georgia|varsimaantkari (dusheti municipality)	VRS002	-849	-411	0	0.365881	selected
+0	georgia	10412	georgia|atskuri (akhaltsikhe municipality)	ATK001	-2100	-1700	0	0.364911	selected
+0	georgia	6675	georgia|skhalta (tetritsqaro municipality, kvemo kartli)	SKH009	-861	-424	0	0.362715	selected
+0	georgia	6567	georgia|saphar-kharaba (tsalka municipality, kvemo kartli)	SAP011	-1600	-1300	0	0.346589	selected
+0	georgia	5502	georgia|nabagrebi (mtskheta district)	NBG002-NBG004	-918	-790	0	0.333291	selected
+0	georgia	7176	georgia|tsaishi (tsatskhvi, zugdidi municipality, samegrelo)	TSH007_contam	-1000	-700	0	0.323455	quota
+0	georgia	12936	georgia|tserovani (mtskheta district)	TSV004	-1600	-1100	0	0.422535	quota
+0	georgia	11776	georgia|kamarakhevi (mtskheta district)	KMR007	-700	-300	0	0.397712	quota
+0	georgia	7165	georgia|treli (tbilisi)	TRL003	-1200	-800	0	0.382768	quota
+0	georgia	1319	georgia|didnauri (dedoplistkaro municipality, kakheti)	DDN012	-1400	-1000	0	0.379939	quota
+0	georgia	10413	georgia|atskuri (akhaltsikhe municipality)	ATK001	-2100	-1700	0	0.348953	component
+0	georgia	7182	georgia|tserovani (mtskheta district)	TSV013	-1600	-1100	0	0.407928	quota
+0	georgia	10082	georgia|treli (tbilisi)	TRL001	-1102	-842	0	0.376604	quota
+0	georgia	4934	georgia|kamarakhevi (mtskheta district)	KMR014	-700	-300	0	0.374367	quota
+0	georgia	7166	georgia|treli (tbilisi)	TRL004	-1147	-910	0	0.370314	quota
+0	georgia	9540	georgia|kamarakhevi (mtskheta district)	KMR027	-700	-300	0	0.360731	quota
+0	georgia	7180	georgia|tserovani (mtskheta district)	TSV007	-1600	-1100	0	0.294073	quota
+0	georgia	4930	georgia|kamarakhevi (mtskheta district)	KMR006	-1486	-1207	0	0.344098	quota
+0	georgia	7164	georgia|treli (tbilisi)	TRL002	-1200	-800	0	0.302052	quota
+0	georgia	7181	georgia|tserovani (mtskheta district)	TSV008	-1600	-1100	0	0.287952	quota
+0	georgia	4929	georgia|kamarakhevi (mtskheta district)	KMR005	-866	-523	0	0.343381	quota
+0	georgia	4936	georgia|kamarakhevi (mtskheta district)	KMR024	-700	-300	0	0.318009	quota
+0	georgia	4935	georgia|kamarakhevi (mtskheta district)	KMR016	-850	-414	0	0.316067	quota
+0	georgia	4932	georgia|kamarakhevi (mtskheta district)	KMR012	-700	-300	0	0.310959	quota
+0	georgia	9539	georgia|kamarakhevi (mtskheta district)	KMR015	-700	-300	0	0.299477	quota
+0	georgia	11778	georgia|kamarakhevi (mtskheta district)	KMR007	-700	-300	0	0.292933	quota
+0	turkey	9328	turkey|gordion (central, ankara)	I4029	-880	-544	1	0.998354	selected
+0	turkey	9615	turkey|kalehöyük (kırşehir, kaman)	MA2200	-1850	-1500	1	0.916878	selected
+0	turkey	11402	turkey|harmanören-göndürle-höyük (isparta, atabey)	I2495	-2660	-2295	0	0.798126	selected
+0	turkey	8888	turkey|oylum höyük (southeast turkey, kilis)	I14762	-1836	-1541	1	0.791920	selected
+0	turkey	8317	turkey|atchana-alalakh (hatay, reyhanlı)	ALA013	-1980	-1690	0	0.718465	selected
+0	turkey	11195	turkey|değirmendere (muğla, yatağan)	I20226	-850	-450	0	0.677347	selected
+0	turkey	2464	turkey|çavuştepe (van, gürpınar)	I14764	-861	-479	0	0.640198	selected
+0	turkey	8889	turkey|muradiye (van, muradiye)	I14767	-1496	-1218	0	0.625422	selected
+0	turkey	2449	turkey|kuriki höyük (southeast turkey, batman)	I14644	-878	-520	0	0.582362	selected
+0	turkey	5712	turkey|nevalıçori (şanlıurfa province)	NEV030	-869	-483	0	0.528495	selected
+0	turkey	171	turkey|tell-atchana (hatay, reyhanlı)	ALA011	-1900	-1550	0	0.511483	selected
+0	turkey	11031	turkey|oylum höyük (southeast turkey, kilis)	I14782	-1976	-1632	1	0.756966	selected
+0	turkey	9322	turkey|gordion (central, ankara)	I3917	-875	-544	0	0.755193	selected
+0	turkey	5290	turkey|kalehöyük (kırşehir, kaman)	MA2203	-1850	-1500	1	0.648092	selected
+0	turkey	3221	turkey|çavuştepe (van, gürpınar)	I20577	-950	-750	0	0.632177	selected
+0	turkey	3166	turkey|değirmendere (muğla, yatağan)	I20224	-850	-450	0	0.632050	selected
+0	turkey	163	turkey|atchana-alalakh (hatay, reyhanlı)	ALA028	-1978	-1636	0	0.630319	quota
+0	turkey	11196	turkey|değirmendere (muğla, yatağan)	I20226	-850	-450	0	0.631248	component
+0	turkey	5291	turkey|kalehöyük (kırşehir, kaman)	MA2205	-2100	-1750	1	0.613349	quota
+0	turkey	8319	turkey|atchana-alalakh (hatay, reyhanlı)	ALA034	-1976	-1635	0	0.598700	quota
+0	turkey	11033	turkey|oylum höyük (southeast turkey, kilis)	I14785	-1786	-1518	0	0.591059	quota
+0	turkey	2465	turkey|çavuştepe (van, gürpınar)	I14765	-950	-750	0	0.587555	quota
+0	turkey	3170	turkey|değirmendere (muğla, yatağan)	I20226	-850	-450	0	0.626773	component
+0	turkey	3097	turkey|çavuştepe (van, gürpınar)	I19613	-950	-750	0	0.575186	quota
+0	turkey	8320	turkey|atchana-alalakh (hatay, reyhanlı)	ALA039	-1591	-1301	0	0.560368	quota
+0	turkey	2470	turkey|oylum höyük (southeast turkey, kilis)	I14792	-2554	-2201	0	0.558215	quota
+0	turkey	5292	turkey|kalehöyük (kırşehir, kaman)	MA2206	-2100	-1750	1	0.389311	quota
+0	turkey	3167	turkey|değirmendere (muğla, yatağan)	I20226	-850	-450	0	0.613222	component
+0	turkey	11030	turkey|oylum höyük (southeast turkey, kilis)	I14782	-1950	-1600	0	0.557877	component
+0	turkey	165	turkey|atchana-alalakh (hatay, reyhanlı)	ALA030	-1710	-1448	0	0.553403	quota
+0	turkey	158	turkey|atchana-alalakh (hatay, reyhanlı)	ALA019	-1716	-1510	0	0.545044	quota
+0	turkey	2461	turkey|oylum höyük (southeast turkey, kilis)	I14759	-2100	-1500	0	0.474629	quota
+0	turkey	3168	turkey|değirmendere (muğla, yatağan)	I20228	-850	-450	0	0.473278	quota
+0	turkey	8316	turkey|atchana-alalakh (hatay, reyhanlı)	ALA001	-1598	-1322	0	0.517815	quota
+0	turkey	3169	turkey|değirmendere (muğla, yatağan)	I20232	-850	-450	0	0.468929	quota
+0	turkey	2463	turkey|oylum höyük (southeast turkey, kilis)	I14761	-2100	-1500	0	0.337217	quota
+0	turkey	162	turkey|atchana-alalakh (hatay, reyhanlı)	ALA025	-1979	-1641	0	0.500380	quota
+0	turkey	11194	turkey|değirmendere (muğla, yatağan)	I20226	-850	-450	0	0.461964	component
+0	turkey	164	turkey|atchana-alalakh (hatay, reyhanlı)	ALA029	-1981	-1693	0	0.492781	quota
+0	turkey	9077	turkey|değirmendere (muğla, yatağan)	I20231	-850	-450	0	0.426545	quota
+0	turkey	159	turkey|atchana-alalakh (hatay, reyhanlı)	ALA020	-1604	-1397	0	0.477668	quota
+0	turkey	157	turkey|atchana-alalakh (hatay, reyhanlı)	ALA014	-1843	-1621	0	0.463990	quota
+0	turkey	8318	turkey|atchana-alalakh (hatay, reyhanlı)	ALA017	-1711	-1456	0	0.379855	quota
+0	turkey	170	turkey|atchana-alalakh (hatay, reyhanlı)	ALA110	-2118	-1778	0	0.366219	quota
+1	france	8491	france|camp_du_château (bourgogne_franche_compt)	CGG_2_023722	505	658	1	0.999282	selected
+1	france	871	france|parançot (bourgogne_franche_compt)	CGG_2_023673	1178	1380	1	0.995567	other_period
+1	france	849	france|bucy_le_long (aisne_haut_de_france)	CGG_2_022460	300	400	1	0.982649	other_period
+1	france	9845	france|pons saravi-marxberg (grand est region, moselle department, sarrebourg arrondissement)	R11550	157	404	1	0.736238	selected
+1	france	2521	france|port-bara (bretagne region, morbihan department, lorient arrondissement, saint-pierre quiberon)	I15027	1128	1285	0	0.636651	selected
+1	france	6276	france|les-marmousets (hauts-de-france region, oise department, clermont arrondissement)	R1874	155	402	1	0.624282	selected
+1	france	6289	france|saint-pierre-aux-nannains (grand est region, moselle department, metz arrondissement)	R2065	1150	1400	1	0.599375	selected
+1	france	6286	france|lunette (grand est region, moselle department, metz arrondissement)	R2055	332	551	1	0.592283	selected
+1	france	6287	france|sablon (grand est region, moselle department, metz arrondissement)	R2057	304	535	1	0.446471	selected
+1	france	5107	france|lariey-puy-saint-pierre (provence-alpes-côte d'azur, hautes-alpes department)	LAR8	1529	1630	1	0.358494	selected
+1	france	856	france|vix_mont_saint_marcel (bourgogne_franche_compt)	CGG_2_023630	410	590	1	0.308257	selected
+1	france	866	france|camp_du_château (bourgogne_franche_compt)	CGG_2_023657	563	774	1	0.998987	selected
+1	france	6214	france|pons saravi-marxberg (grand est region, moselle department, sarrebourg arrondissement)	R11557	161	413	1	0.725431	selected
+1	france	6290	france|saint-pierre-aux-nannains (grand est region, moselle department, metz arrondissement)	R2066	1197	1395	1	0.518490	selected
+1	france	6288	france|sablon (grand est region, moselle department, metz arrondissement)	R2058	300	550	1	0.445880	selected
+1	france	882	france|camp_du_château (bourgogne_franche_compt)	CGG_2_023715	498	656	1	0.997805	selected
+1	france	6215	france|pons saravi-marxberg (grand est region, moselle department, sarrebourg arrondissement)	R11558	157	404	1	0.599080	selected
+1	france	865	france|camp_du_château (bourgogne_franche_compt)	CGG_2_023656	556	774	1	0.995314	selected
+1	france	6217	france|pons saravi-marxberg (grand est region, moselle department, sarrebourg arrondissement)	R11560	159	409	1	0.563788	quota
+1	france	867	france|camp_du_château (bourgogne_franche_compt)	CGG_2_023658	458	638	1	0.796986	quota
+1	germany	255	germany|altheim (bayern, niederbayern, landshut-landkreis)	Alh1	150	650	1	0.976528	selected
+1	germany	11037	germany|erfurt (thuringia, erfurt, ackerhof)	I13862	1150	1349	1	0.972349	selected
+1	germany	7038	germany|schleswig (schleswig-holstein, schleswig-holstein, schleswig-flensburg)	SWG002	1000	1250	0	0.769672	selected
+1	germany	4709	germany|alt-inden (nordrhein-westfalen, köln, düren)	IND002	300	800	0	0.747045	selected
+1	germany	62	germany|anderten (niedersachsen, hannover, hannover region)	ADN008	500	1000	0	0.744132	selected
+1	germany	1374	germany|drantum (niedersachsen, weser-ems, cloppenburg)	DRU006	500	900	0	0.693178	selected
+1	germany	8661	germany|hiddestorf (niedersachsen, hannover, hannover region)	HID004	200	500	0	0.677600	selected
+1	germany	6236	germany|hassleben (thüringen, thüringen, sömmerda)	R11868	100	700	1	0.584684	selected
+1	germany	7022	germany|straubing (bayern, niederbayern, straubing-kreisfreie stadt)	STR310	400	550	1	0.571766	selected
+1	germany	1381	germany|dunum (niedersachsen, weser-ems, wittmund)	DUN007	700	1000	0	0.550110	selected
+1	germany	5717	germany|niederstotzingen (baden-württemberg, stuttgart, heidenheim)	NIEcap3b	450	650	0	0.517435	selected
+1	germany	10520	germany|brücken	BRC003_Brucken	300	600	0	0.433004	selected
+1	germany	9723	germany|obermöllern	OBM038	800	1100	0	0.423252	selected
+1	germany	12403	germany|niederwünsch	NDW004	900	1200	0	0.403833	selected
+1	germany	1350	germany|deersheim	DRH009	300	600	0	0.390282	selected
+1	germany	12830	germany|steuden	SDN016	800	1200	0	0.369850	selected
+1	germany	12802	germany|rathewitz	RTW002	318	538	0	0.367317	quota
+1	germany	11025	germany|erfurt (thuringia, erfurt, ackerhof)	I13862	1150	1349	1	0.971167	component
+1	germany	66	germany|anderten (niedersachsen, hannover, hannover region)	ADN015	500	1000	0	0.744005	quota
+1	germany	4715	germany|alt-inden (nordrhein-westfalen, köln, düren)	IND013	300	800	0	0.710866	quota
+1	germany	7037	germany|schleswig (schleswig-holstein, schleswig-holstein, schleswig-flensburg)	SWG001	1000	1200	0	0.709051	quota
+1	germany	10763	germany|drantum (niedersachsen, weser-ems, cloppenburg)	DRU015	500	900	0	0.690350	quota
+1	germany	1616	germany|hiddestorf (niedersachsen, hannover, hannover region)	HID001	200	500	0	0.639142	quota
+1	germany	6237	germany|hassleben (thüringen, thüringen, sömmerda)	R11875	100	700	1	0.548421	quota
+1	germany	7024	germany|straubing (bayern, niederbayern, straubing-kreisfreie stadt)	STR355c	400	550	1	0.519377	quota
+1	germany	436	germany|brücken	BRC052_Brucken	300	600	0	0.432371	quota
+1	germany	12438	germany|niederstotzingen (baden-württemberg, stuttgart, heidenheim)	NIEcap1	450	650	0	0.414007	quota
+1	germany	12404	germany|niederwünsch	NDW004	900	1200	0	0.401680	component
+1	germany	9721	germany|obermöllern	OBM022	300	600	0	0.401047	quota
+1	germany	1361	germany|deersheim	DRH026	300	600	0	0.389311	quota
+1	germany	12826	germany|steuden	NDW061	800	1200	0	0.367275	quota
+1	germany	6543	germany|rathewitz	RTW015	330	575	0	0.364699	quota
+1	germany	256	germany|altheim (bayern, niederbayern, landshut-landkreis)	Alh3a	305	537	1	0.359127	quota
+1	germany	11026	germany|erfurt (thuringia, erfurt, ackerhof)	I13862	1204	1349	1	0.943516	component
+1	germany	60	germany|anderten (niedersachsen, hannover, hannover region)	ADN006	500	1000	0	0.733916	quota
+1	germany	4712	germany|alt-inden (nordrhein-westfalen, köln, düren)	IND007	300	800	0	0.709811	quota
+1	germany	1379	germany|drantum (niedersachsen, weser-ems, cloppenburg)	DRU017	500	900	0	0.683046	quota
+1	germany	7040	germany|schleswig (schleswig-holstein, schleswig-holstein, schleswig-flensburg)	SWG004	900	1200	0	0.611449	quota
+1	germany	9850	germany|hassleben (thüringen, thüringen, sömmerda)	R11872	100	700	1	0.474713	quota
+1	germany	7010	germany|straubing (bayern, niederbayern, straubing-kreisfreie stadt)	STR220c	350	550	1	0.436255	quota
+1	germany	10521	germany|brücken	BRC007_Brucken	300	600	0	0.428867	quota
+1	germany	12451	germany|obermöllern	OBM023	300	600	0	0.397416	quota
+1	germany	5550	germany|niederwünsch	NDW187	900	1200	0	0.389860	quota
+1	germany	1352	germany|deersheim	DRH013	300	600	0	0.383148	quota
+1	germany	9932	germany|steuden	SDN033	800	1200	0	0.364277	quota
+1	germany	6544	germany|rathewitz	RTW016	300	600	0	0.359465	quota
+1	germany	12440	germany|niederstotzingen (baden-württemberg, stuttgart, heidenheim)	NIEcap1	450	650	0	0.344605	quota
+1	germany	10364	germany|anderten (niedersachsen, hannover, hannover region)	ADN001	500	1000	0	0.727879	quota
+1	germany	4711	germany|alt-inden (nordrhein-westfalen, köln, düren)	IND005	300	800	0	0.695922	quota
+1	germany	10981	germany|erfurt (thuringia, erfurt, ackerhof)	I13862	1150	1349	0	0.652862	component
+1	germany	1377	germany|drantum (niedersachsen, weser-ems, cloppenburg)	DRU013	500	900	0	0.641760	quota
+1	germany	7042	germany|schleswig (schleswig-holstein, schleswig-holstein, schleswig-flensburg)	SWG012	900	1200	0	0.598658	quota
+1	germany	9851	germany|hassleben (thüringen, thüringen, sömmerda)	R11873	100	700	1	0.468170	quota
+1	germany	416	germany|brücken	BRC014_Brucken	300	600	0	0.422450	quota
+1	germany	5780	germany|obermöllern	OBM010	300	600	0	0.393997	quota
+1	germany	12400	germany|niederwünsch	NDW004	900	1200	0	0.386651	component
+1	germany	8592	germany|deersheim	DRH010	300	600	0	0.378335	quota
+1	germany	7021	germany|straubing (bayern, niederbayern, straubing-kreisfreie stadt)	STR300b	400	550	1	0.375042	quota
+1	germany	12837	germany|steuden	SDN029	800	1200	0	0.356932	quota
+1	germany	12803	germany|rathewitz	RTW002	300	600	0	0.341396	quota
+1	germany	65	germany|anderten (niedersachsen, hannover, hannover region)	ADN014	500	1000	0	0.721462	quota
+1	germany	4714	germany|alt-inden (nordrhein-westfalen, köln, düren)	IND012	300	800	0	0.670635	quota
+1	germany	10986	germany|erfurt (thuringia, erfurt, ackerhof)	I13862	1150	1349	0	0.607692	component
+1	germany	1378	germany|drantum (niedersachsen, weser-ems, cloppenburg)	DRU016	500	900	0	0.595787	quota
+1	germany	7041	germany|schleswig (schleswig-holstein, schleswig-holstein, schleswig-flensburg)	SWG005	900	1200	0	0.585444	quota
+1	germany	427	germany|brücken	BRC035_Brucken	300	600	0	0.419453	quota
+1	germany	12457	germany|obermöllern	OBM027	800	1100	0	0.393786	quota
+1	germany	12316	germany|niederwünsch	NDW004	900	1200	0	0.386356	component
+1	germany	1354	germany|deersheim	DRH015	300	600	0	0.376266	quota
+1	germany	12828	germany|steuden	SDN016	800	1200	0	0.355412	component
+1	germany	6235	germany|hassleben (thüringen, thüringen, sömmerda)	R11867	100	700	1	0.349291	quota
+1	germany	7027	germany|straubing (bayern, niederbayern, straubing-kreisfreie stadt)	STR486	350	550	1	0.318769	quota
+1	germany	6542	germany|rathewitz	RTW014	300	600	0	0.303951	quota
+1	germany	61	germany|anderten (niedersachsen, hannover, hannover region)	ADN007	500	1000	0	0.716523	quota
+1	germany	11665	germany|alt-inden (nordrhein-westfalen, köln, düren)	IND001	300	800	0	0.603132	quota
+1	germany	10762	germany|drantum (niedersachsen, weser-ems, cloppenburg)	DRU015	500	900	0	0.593254	quota
+1	germany	7043	germany|schleswig (schleswig-holstein, schleswig-holstein, schleswig-flensburg)	SWG013	1000	1250	0	0.578690	quota
+1	germany	11045	germany|erfurt (thuringia, erfurt, ackerhof)	I13862	1196	1349	0	0.541245	component
+1	germany	10518	germany|brücken	BRC004_Brucken	320	531	0	0.414514	quota
+1	germany	12464	germany|obermöllern	OBM029	800	1100	0	0.389438	quota
+1	germany	12349	germany|niederwünsch	NDW087	900	1200	0	0.385765	quota
+1	germany	10758	germany|deersheim	DRH006	300	600	0	0.370736	quota
+1	germany	12822	germany|steuden	NDW159	800	1200	0	0.352879	quota
+1	germany	6540	germany|rathewitz	RTW008	319	545	0	0.299519	quota
+1	germany	10362	germany|anderten (niedersachsen, hannover, hannover region)	ADN001	500	1000	0	0.690392	quota
+1	germany	9479	germany|alt-inden (nordrhein-westfalen, köln, düren)	IND010	300	800	0	0.590172	quota
+1	germany	1372	germany|drantum (niedersachsen, weser-ems, cloppenburg)	DRU001	500	900	0	0.557497	quota
+1	germany	10983	germany|erfurt (thuringia, erfurt, ackerhof)	I13862	1150	1349	0	0.529677	component
+1	germany	7039	germany|schleswig (schleswig-holstein, schleswig-holstein, schleswig-flensburg)	SWG003	1000	1200	0	0.459600	quota
+1	germany	438	germany|brücken	BRC059_Brucken	300	600	0	0.412234	quota
+1	germany	5786	germany|obermöllern	OBM033	800	1100	0	0.386989	quota
+1	germany	12394	germany|niederwünsch	NDW095	900	1200	0	0.382683	quota
+1	germany	12838	germany|steuden	SDN032	800	1200	0	0.349966	quota
+1	germany	10761	germany|deersheim	DRH018	300	600	0	0.349417	quota
+1	germany	6538	germany|rathewitz	RTW004	317	542	0	0.295762	quota
+1	germany	8287	germany|anderten (niedersachsen, hannover, hannover region)	ADN002	500	1000	0	0.680429	quota
+1	germany	4713	germany|alt-inden (nordrhein-westfalen, köln, düren)	IND009	300	800	0	0.548717	quota
+1	germany	11024	germany|erfurt (thuringia, erfurt, ackerhof)	I13862	1150	1349	0	0.505995	component
+1	germany	8596	germany|drantum (niedersachsen, weser-ems, cloppenburg)	DRU004	500	900	0	0.483198	quota
+1	germany	7045	germany|schleswig (schleswig-holstein, schleswig-holstein, schleswig-flensburg)	SWG015	900	1200	0	0.428740	quota
+1	germany	425	germany|brücken	BRC033_Brucken	337	549	0	0.408772	quota
+1	germany	12454	germany|obermöllern	OBM027	800	1100	0	0.386356	quota
+1	germany	12401	germany|niederwünsch	NDW004	900	1200	0	0.374958	component
+1	germany	1349	germany|deersheim	DRH008	300	600	0	0.348446	quota
+1	germany	12841	germany|steuden	SDN035	800	1200	0	0.347011	quota
+1	germany	6541	germany|rathewitz	RTW011	322	553	0	0.291920	quota
+1	germany	10363	germany|anderten (niedersachsen, hannover, hannover region)	ADN001	500	1000	0	0.678614	quota
+1	germany	4716	germany|alt-inden (nordrhein-westfalen, köln, düren)	IND014	300	800	0	0.542638	quota
+1	germany	10985	germany|erfurt (thuringia, erfurt, ackerhof)	I13862	1150	1349	0	0.495694	component
+1	germany	1375	germany|drantum (niedersachsen, weser-ems, cloppenburg)	DRU007	500	900	0	0.474797	quota
+1	germany	437	germany|brücken	BRC055_Brucken	300	600	0	0.406239	quota
+1	germany	5784	germany|obermöllern	OBM018	300	600	0	0.385934	quota
+1	germany	12380	germany|niederwünsch	NDW003	900	1200	0	0.374747	quota
+1	germany	12831	germany|steuden	SDN016	800	1200	0	0.346927	component
+1	germany	10760	germany|deersheim	DRH018	300	600	0	0.340341	quota
+1	germany	12805	germany|rathewitz	RTW002	324	541	0	0.290569	quota
+1	germany	63	germany|anderten (niedersachsen, hannover, hannover region)	ADN011	500	1000	0	0.669157	quota
+1	germany	4710	germany|alt-inden (nordrhein-westfalen, köln, düren)	IND004	300	800	0	0.502195	quota
+1	germany	10987	germany|erfurt (thuringia, erfurt, ackerhof)	I13862	1150	1349	0	0.467452	component
+1	germany	1373	germany|drantum (niedersachsen, weser-ems, cloppenburg)	DRU002	500	900	0	0.434144	quota
+1	germany	10522	germany|brücken	BRC007_Brucken	305	526	0	0.405395	quota
+1	germany	5778	germany|obermöllern	OBM005	300	600	0	0.378842	quota
+1	germany	12338	germany|niederwünsch	NDW004	900	1200	0	0.374578	component
+1	germany	9931	germany|steuden	SDN015	800	1200	0	0.335824	quota
+1	germany	8593	germany|deersheim	DRH030	300	600	0	0.329492	quota
+1	germany	11664	germany|alt-inden (nordrhein-westfalen, köln, düren)	IND001	300	800	0	0.453563	quota
+1	germany	10988	germany|erfurt (thuringia, erfurt, ackerhof)	I13862	1176	1349	0	0.450903	component
+1	germany	413	germany|brücken	BRC010_Brucken	333	535	0	0.403116	quota
+1	germany	1376	germany|drantum (niedersachsen, weser-ems, cloppenburg)	DRU009	500	900	0	0.375675	quota
+1	germany	12346	germany|niederwünsch	NDW004	900	1200	0	0.374578	component
+1	germany	12453	germany|obermöllern	OBM023	300	600	0	0.367021	quota
+1	germany	6600	germany|steuden	SDN028	800	1200	0	0.329281	quota
+1	germany	1360	germany|deersheim	DRH025	300	600	0	0.322484	quota
+1	germany	11044	germany|erfurt (thuringia, erfurt, ackerhof)	I13862	1150	1349	0	0.449130	component
+1	germany	10515	germany|brücken	BRC003_Brucken	300	600	0	0.402271	component
+1	germany	12339	germany|niederwünsch	NDW004	900	1200	0	0.372974	component
+1	germany	5792	germany|obermöllern	OBM049	800	1100	0	0.366093	quota
+1	germany	12832	germany|steuden	NDW061	800	1200	0	0.328267	quota
+1	germany	1358	germany|deersheim	DRH023	300	600	0	0.320078	quota
+1	germany	10984	germany|erfurt (thuringia, erfurt, ackerhof)	I13862	1150	1349	0	0.421521	component
+1	germany	426	germany|brücken	BRC034_Brucken	336	542	0	0.397163	quota
+1	germany	12405	germany|niederwünsch	NDW004	900	1200	0	0.369554	component
+1	germany	5776	germany|obermöllern	OBM001	300	600	0	0.365628	quota
+1	germany	12824	germany|steuden	NDW159	800	1200	0	0.327888	quota
+1	germany	1357	germany|deersheim	DRH021	300	600	0	0.297239	quota
+1	germany	11038	germany|erfurt (thuringia, erfurt, ackerhof)	I13862	1197	1349	0	0.407295	component
+1	germany	418	germany|brücken	BRC016_Brucken	339	550	0	0.394335	quota
+1	germany	5533	germany|niederwünsch	NDW065	900	1200	0	0.364108	quota
+1	germany	12449	germany|obermöllern	OBM004	300	600	0	0.361238	quota
+1	germany	12836	germany|steuden	SDN029	800	1200	0	0.326410	quota
+1	germany	1348	germany|deersheim	DRH007	300	600	0	0.267604	quota
+1	germany	8387	germany|brücken	BRC031_Brucken	336	545	0	0.393701	quota
+1	germany	11040	germany|erfurt (thuringia, erfurt, ackerhof)	I13862	1188	1349	0	0.376055	component
+1	germany	5537	germany|niederwünsch	NDW080	900	1200	0	0.362293	quota
+1	germany	12452	germany|obermöllern	OBM004	300	600	0	0.361111	quota
+1	germany	6597	germany|steuden	SDN006	800	1200	0	0.324299	quota
+1	germany	1351	germany|deersheim	DRH012	300	600	0	0.262200	quota
+1	germany	419	germany|brücken	BRC019_Brucken	342	566	0	0.392266	quota
+1	germany	12317	germany|niederwünsch	NDW004	900	1200	0	0.361027	component
+1	germany	5782	germany|obermöllern	OBM013	300	600	0	0.354272	quota
+1	germany	12840	germany|steuden	SDN035	800	1200	0	0.318431	quota
+1	germany	11039	germany|erfurt (thuringia, erfurt, ackerhof)	I13862	1201	1349	0	0.315772	component
+1	germany	1362	germany|deersheim	DRH027	300	600	0	0.254433	quota
+1	germany	421	germany|brücken	BRC022_Brucken	300	600	0	0.389944	quota
+1	germany	12350	germany|niederwünsch	NDW004	900	1200	0	0.359211	component
+1	germany	12460	germany|obermöllern	OBM028	800	1100	0	0.334853	quota
+1	germany	12827	germany|steuden	NDW061	800	1200	0	0.316996	quota
+1	germany	2459	germany|erfurt (thuringia, erfurt, ackerhof)	I14737	1196	1394	0	0.281451	quota
+1	germany	10516	germany|brücken	BRC023_Brucken	337	547	0	0.386525	quota
+1	germany	12334	germany|niederwünsch	NDW004	900	1200	0	0.358029	component
+1	germany	12462	germany|obermöllern	OBM044	800	1100	0	0.328943	quota
+1	germany	9933	germany|steuden	SDN037	800	1200	0	0.299223	quota
+1	germany	2339	germany|erfurt (thuringia, erfurt, ackerhof)	I13870	1150	1400	0	0.273767	quota
+1	germany	420	germany|brücken	BRC020_Brucken	300	600	0	0.381628	quota
+1	germany	12398	germany|niederwünsch	NDW004	900	1200	0	0.354314	component
+1	germany	9722	germany|obermöllern	OBM026	800	1100	0	0.324468	quota
+1	germany	12823	germany|steuden	NDW159	800	1200	0	0.295973	quota
+1	germany	10519	germany|brücken	BRC004_Brucken	300	600	0	0.380150	quota
+1	germany	12306	germany|niederwünsch	NDW004	900	1200	0	0.348658	component
+1	germany	12450	germany|obermöllern	OBM004	300	600	0	0.317714	quota
+1	germany	12829	germany|steuden	SDN016	800	1200	0	0.269546	component
+1	germany	429	germany|brücken	BRC037_Brucken	336	545	0	0.363095	quota
+1	germany	5522	germany|niederwünsch	NDW002	900	1200	0	0.347940	quota
+1	germany	5783	germany|obermöllern	OBM017	300	600	0	0.314716	quota
+1	germany	422	germany|brücken	BRC027_Brucken	300	600	0	0.362166	quota
+1	germany	12408	germany|niederwünsch	NDW004	900	1200	0	0.345871	component
+1	germany	12456	germany|obermöllern	OBM029	800	1100	0	0.313788	quota
+1	germany	417	germany|brücken	BRC015_Brucken	336	542	0	0.361533	quota
+1	germany	5526	germany|niederwünsch	NDW024	900	1200	0	0.341185	quota
+1	germany	12463	germany|obermöllern	OBM044	800	1100	0	0.312352	quota
+1	germany	10517	germany|brücken	BRC023_Brucken	321	531	0	0.352668	quota
+1	germany	12392	germany|niederwünsch	NDW004	900	1200	0	0.340341	component
+1	germany	5788	germany|obermöllern	OBM041	800	1100	0	0.289851	quota
+1	germany	410	germany|brücken	BRC002_Brucken	336	543	0	0.351317	quota
+1	germany	5521	germany|niederwünsch	NDW001	900	1200	0	0.339328	quota
+1	germany	5789	germany|obermöllern	OBM042	800	1100	0	0.276638	quota
+1	germany	411	germany|brücken	BRC008_Brucken	300	600	0	0.338568	quota
+1	germany	12348	germany|niederwünsch	NDW004	900	1200	0	0.337597	component
+1	germany	12378	germany|niederwünsch	NDW141	900	1200	0	0.336331	quota
+1	germany	415	germany|brücken	BRC012_Brucken	322	531	0	0.329238	quota
+1	germany	12359	germany|niederwünsch	NDW004	900	1200	0	0.333798	component
+1	germany	428	germany|brücken	BRC036_Brucken	300	600	0	0.328436	quota
+1	germany	12388	germany|niederwünsch	NDW003	900	1200	0	0.333164	quota
+1	germany	10511	germany|brücken	BRC004_Brucken	382	569	0	0.315561	quota
+1	germany	12371	germany|niederwünsch	NDW004	900	1200	0	0.332785	component
+1	germany	8386	germany|brücken	BRC029_Brucken	300	600	0	0.314547	quota
+1	germany	12311	germany|niederwünsch	NDW003	900	1200	0	0.330716	quota
+1	germany	435	germany|brücken	BRC051_Brucken	300	600	0	0.312521	quota
+1	germany	12347	germany|niederwünsch	NDW003	900	1200	0	0.328479	quota
+1	germany	434	germany|brücken	BRC049_Brucken	300	600	0	0.311339	quota
+1	germany	12313	germany|niederwünsch	NDW004	900	1200	0	0.327001	component
+1	germany	8389	germany|brücken	BRC061_Brucken	300	600	0	0.296142	quota
+1	germany	12337	germany|niederwünsch	NDW045	900	1200	0	0.326537	quota
+1	germany	431	germany|brücken	BRC046_Brucken	336	540	0	0.295086	quota
+1	germany	9668	germany|niederwünsch	NDW083	900	1200	0	0.325017	quota
+1	germany	8384	germany|brücken	BRC006_Brucken	335	537	0	0.276174	quota
+1	germany	12393	germany|niederwünsch	NDW004	900	1200	0	0.323624	component
+1	germany	8388	germany|brücken	BRC057_Brucken	300	600	0	0.257388	quota
+1	germany	12344	germany|niederwünsch	NDW004	900	1200	0	0.321217	component
+1	germany	12353	germany|niederwünsch	NDW004	900	1200	0	0.320162	component
+1	germany	12406	germany|niederwünsch	NDW004	900	1200	0	0.319951	component
+1	germany	5529	germany|niederwünsch	NDW041	900	1200	0	0.316025	quota
+1	germany	12390	germany|niederwünsch	NDW045	900	1200	0	0.315898	quota
+1	germany	12358	germany|niederwünsch	NDW004	900	1200	0	0.312437	component
+1	germany	5525	germany|niederwünsch	NDW023	900	1200	0	0.311803	quota
+1	germany	12326	germany|niederwünsch	NDW004	900	1200	0	0.310495	component
+1	germany	12383	germany|niederwünsch	NDW141	900	1200	0	0.310157	quota
+1	germany	12342	germany|niederwünsch	NDW004	900	1200	0	0.309904	component
+1	germany	12314	germany|niederwünsch	NDW003	900	1200	0	0.309862	quota
+1	germany	12331	germany|niederwünsch	NDW004	900	1200	0	0.308595	component
+1	germany	5549	germany|niederwünsch	NDW186	900	1200	0	0.305893	quota
+1	germany	12330	germany|niederwünsch	NDW004	900	1200	0	0.305598	component
+1	germany	5538	germany|niederwünsch	NDW093	900	1200	0	0.305176	quota
+1	germany	12362	germany|niederwünsch	NDW004	900	1200	0	0.303234	component
+1	germany	12323	germany|niederwünsch	NDW004	900	1200	0	0.302094	component
+1	germany	12377	germany|niederwünsch	NDW004	900	1200	0	0.301292	component
+1	germany	12299	germany|niederwünsch	NDW003	900	1200	0	0.298463	quota
+1	germany	12309	germany|niederwünsch	NDW003	900	1200	0	0.298463	quota
+1	germany	12366	germany|niederwünsch	NDW003	900	1200	0	0.298210	quota
+1	germany	12387	germany|niederwünsch	NDW003	900	1200	0	0.294917	quota
+1	germany	12364	germany|niederwünsch	NDW004	900	1200	0	0.294833	component
+1	germany	12369	germany|niederwünsch	NDW004	900	1200	0	0.293355	component
+1	germany	12315	germany|niederwünsch	NDW003	900	1200	0	0.291371	quota
+1	germany	12376	germany|niederwünsch	NDW004	900	1200	0	0.283224	component
+1	germany	12399	germany|niederwünsch	NDW004	900	1200	0	0.280691	component
+1	germany	12322	germany|niederwünsch	NDW004	900	1200	0	0.280606	component
+1	germany	5551	germany|niederwünsch	NDW191	900	1200	0	0.273303	quota
+1	germany	12336	germany|niederwünsch	NDW004	900	1200	0	0.267984	component
+1	germany	12319	germany|niederwünsch	NDW004	900	1200	0	0.264480	component
+1	germany	5527	germany|niederwünsch	NDW034	900	1200	0	0.263636	quota
+1	germany	12307	germany|niederwünsch	NDW003	900	1200	0	0.258528	quota
+1	germany	5541	germany|niederwünsch	NDW111	900	1200	0	0.256670	quota
+1	germany	12328	germany|niederwünsch	NDW004	900	1200	0	0.253462	component
+1	germany	12333	germany|niederwünsch	NDW045	900	1200	0	0.250169	quota
+1	hungary	38	hungary|budapest-csepel-kavicsbánya (pest county, ráckeve)	A1801	500	700	1	0.983705	selected
+1	hungary	9650	hungary|makó-mikócsa-halom (csongrád-csanád county, makó)	MM-83	500	650	1	0.978259	selected
+1	hungary	6129	hungary|pitvaros-víztározó (békés county, mezőkovácsháza)	PV-116	574	877	1	0.973278	selected
+1	hungary	183	hungary|alattyán-tulát (jász-nagykun-szolnok county, jászapáti)	ALT-596	600	900	1	0.962977	selected
+1	hungary	7073	hungary|székkutas-kápolnadűlő (csongrád-csanád county, hódmezővásárhely)	SZKT-89	572	774	1	0.956180	selected
+1	hungary	4831	hungary|kiskundorozsma-daruhalom-dűlő (csongrád-csanád county, szeged)	KDA-188	553	774	1	0.949806	selected
+1	hungary	797	hungary|madaras (madaras-halmok)	CGG_2_021898	0	500	1	0.945415	selected
+1	hungary	7067	hungary|szegvár-szőlőkalja (csongrád-csanád county, szentes)	SZA-44	800	1000	1	0.943558	selected
+1	hungary	5797	hungary|orosháza-bónumtéglagyár (békés county, békéscsaba)	OBT-108	500	800	1	0.940307	selected
+1	hungary	317	hungary|bugyi-kisványpuszta (pest county, vecsés)	BK-2	850	1000	1	0.932371	selected
+1	hungary	212	hungary|árkus-homokbánya (hajdú-bihar county, balmazújváros)	ARK-11	600	900	1	0.930767	selected
+1	hungary	6052	hungary|püspökladány-eperjesvölgy (hajdú-bihar county, püspökladány)	PLE-57	850	1000	1	0.923041	selected
+1	hungary	4825	hungary|orosháza-béketsz-homokbánya (békés county, orosháza)	KD-29	600	800	1	0.910123	selected
+1	hungary	12919	hungary|szarvas-grexatéglagyár (jász-nagykun-szolnok county, mezőtúr)	SZRV-212	600	800	1	0.909406	selected
+1	hungary	6602	hungary|sándorfalva-eperjes-unknown-site-3 (csongrád-csanád county, kistelek)	SE-16	787	987	1	0.904509	selected
+1	hungary	91	hungary|algyő-258-kútkörzet (csongrád-csanád county, hódmezővásárhely)	AGY-49	792	994	1	0.900160	selected
+1	hungary	7070	hungary|szeged-fehértó-a (csongrád-csanád county, szeged)	SZF-181	551	773	1	0.898683	quota
+1	hungary	4904	hungary|kiskundorozsma-kettőshatár-1 (csongrád-csanád county, szeged)	KK1-368	600	750	1	0.895010	quota
+1	hungary	7048	hungary|szólád (somogy county, kaposvár)	SZ15	300	650	1	0.891928	quota
+1	hungary	7731	hungary|vörs-papkert-b (zala county, keszthely)	VPB-561	800	1000	1	0.888762	quota
+1	hungary	6722	hungary|sárrétudvari-poroshalom (hajdú-bihar county, püspökladány)	SP-9	850	1000	1	0.888340	quota
+1	hungary	4984	hungary|kiskőrös-pohibuj-mackódűlő (bács-kiskun county, kecskemét)	KPM-27	500	800	1	0.882937	quota
+1	hungary	1179	hungary|szeged-csongrádiút (csongrád-csanád county, szeged)	CSU-11	800	1000	1	0.875042	quota
+1	hungary	1615	hungary|homokmégy-halom (bács-kiskun county, kalocsa)	HH-102	500	750	1	0.866388	quota
+1	hungary	7072	hungary|szeged-kundomb (csongrád-csanád county, szeged)	SZK-213	500	700	1	0.861238	quota
+1	hungary	7075	hungary|szegvár-oromdűlő (csongrád-csanád county, szentes)	SZOD-426	900	1100	1	0.861069	quota
+1	hungary	1626	hungary|homokmégy-székes (bács-kiskun county, kalocsa)	HMSZ-229	800	1100	1	0.857607	quota
+1	hungary	48	hungary|hajdúnánás-fürj-halom-dűlő-2-m3 / 40a (hajdú-bihar county, hajdúnánás)	A181024	250	450	0	0.854103	quota
+1	hungary	8669	hungary|budapest-vezér-utca (pest county, dunakeszi)	ASZK-1	161	428	1	0.849882	quota
+1	hungary	4859	hungary|kiskundorozsma-hosszúhát (csongrád-csanád county, szeged)	KH-596	850	1000	1	0.848531	quota
+1	hungary	10361	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	A1809	500	700	0	0.845787	quota
+1	hungary	59	hungary|ároktő-csík-gát (borsod-abaúj-zemplén county, mezőcsát)	ACG-19	543	758	1	0.843212	quota
+1	hungary	42	hungary|szarvas-kovács-halom-8 / 1 (békés county, szarvas)	A1807	500	700	0	0.832742	quota
+1	hungary	44	hungary|kecskemét-mindszenti-dűlő-2 (bács-kiskun county, kecskemét)	A181018	300	500	0	0.831898	quota
+1	hungary	8284	hungary|petőfiszállás (bács-kiskun county, kiskunfélegyháza)	A1809	500	700	0	0.829787	quota
+1	hungary	10357	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	650	800	0	0.821386	quota
+1	hungary	9512	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	KBS28	800	1200	1	0.820458	quota
+1	hungary	805	hungary|kiskundorozsma (kiskundorozsma)	CGG_2_021918	570	774	1	0.818305	quota
+1	hungary	7149	hungary|tiszafüred-majoros-halom (borsod-abaúj-zemplén county, mezőkövesd)	TMH-756	500	800	1	0.817714	quota
+1	hungary	12584	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	500	800	0	0.800321	other_period
+1	hungary	1641	hungary|abasár bolt-tető (heves county, gyöngyös district, abasár village)	HUAS84	1000	1200	1	0.793102	quota
+1	hungary	131	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS56	900	1300	1	0.784490	quota
+1	hungary	1603	hungary|hajós-cifrahegy (bács-kiskun county, kalocsa)	HC-168	546	758	1	0.780691	quota
+1	hungary	53	hungary|árpás-dombiföld-szérűskert (győr-moson-sopron county, tét)	A181029	300	500	0	0.779846	quota
+1	hungary	1630	hungary|hajdúnánás (hajdú-bihar county, hajdúnánás)	HNJ002	550	750	0	0.767899	quota
+1	hungary	9937	hungary|sárrétudvari-hízóföld (hajdú-bihar county, püspökladány)	SH-103	800	1000	1	0.747636	quota
+1	hungary	6619	hungary|szeged-öthalom-unknown-site-1 (csongrád-csanád county, hódmezővásárhely)	SEO-4	800	1000	1	0.742697	quota
+1	hungary	5452	hungary|mélykút-sáncdűlő (bács-kiskun county, kiskunhalas)	MS-43	500	700	1	0.737673	quota
+1	hungary	9639	hungary|magyarhomorog-kónyadomb (hajdú-bihar county, berettyóújfalu)	MH1-14	800	1000	1	0.733536	quota
+1	hungary	9534	hungary|kiskundorozsma-kettőshatár-2 (csongrád-csanád county, szeged)	KK2-441	650	800	1	0.731003	quota
+1	hungary	56	hungary|kölked-feketekapu (baranya county, mohács)	A1824	500	650	0	0.725431	quota
+1	hungary	1136	hungary|csongrád-berzsenyiutca (csongrád-csanád county, szentes)	CSB-9	400	700	1	0.719732	quota
+1	hungary	7074	hungary|szilvásvárad-lovaspálya (borsod-abaúj-zemplén county, ózd)	SZLA-646	158	410	1	0.716143	quota
+1	hungary	5742	hungary|nagytarcsa-homokbánya (pest county, aszód)	NTH-2	792	992	1	0.701790	quota
+1	hungary	7122	hungary|tiszanána-csehtanya (heves county, füzesabony)	TCS-2	606	878	1	0.698919	quota
+1	hungary	3263	hungary|karakas dűlő (hajdú-bihar county, derecske)	I20800	500	650	0	0.683215	quota
+1	hungary	3261	hungary|derecske-hosszú-lapos (hajdú-bihar county, derecske)	I20798	600	800	0	0.678360	quota
+1	hungary	4694	hungary|ibrány-esbóhalom (szabolcs-szatmár-bereg county, ibrány)	IBE-106	900	1100	1	0.671521	quota
+1	hungary	6728	hungary|sükösd-ságod (bács-kiskun county, jánoshalma)	SSD-17	500	700	1	0.669242	quota
+1	hungary	9011	hungary|szeged-öthalom (csongrád-csanád county, szeged)	I19071	700	1000	0	0.665569	quota
+1	hungary	3001	hungary|balatonújlak (somogy county, marcali)	I19076	700	1000	0	0.663627	quota
+1	hungary	9013	hungary|harta-freifelt (bács-kiskun county, kalocsa)	I19077	700	1000	0	0.657548	quota
+1	hungary	8285	hungary|kecskemét-sallai-út (bács-kiskun county, kecskemét)	A1823	500	700	0	0.653707	quota
+1	hungary	10391	hungary|bodajk-homoki-dűlő (fejér county, mór)	AHPS207W	600	900	1	0.643195	quota
+1	hungary	5047	hungary|kiskőrös-vágóhídidűlő (bács-kiskun county, kiskőrös)	KV-3450	550	750	1	0.632388	quota
+1	hungary	2749	hungary|derecske-bikás-dűlő (hajdú-bihar county, derecske)	I16812	500	650	0	0.622805	quota
+1	hungary	98	hungary|sárbogárd-tringer-tanya (fejér county, sárbogárd)	AHPS124	800	1000	1	0.620694	quota
+1	hungary	8954	hungary|hajdúböszörmény-homokbánya-4 (hajdú-bihar county, hajdúböszörmény)	I16744	500	650	0	0.620103	quota
+1	hungary	8304	hungary|visegrád-esperesi (pest county, szentendre)	AHPS82	600	1100	1	0.617950	quota
+1	hungary	2746	hungary|visonta-nagycsapás (heves county, gyöngyös)	I16753	600	800	0	0.614193	quota
+1	hungary	2880	hungary|albertirsa-szentmártoni-ut (pest county, cegléd)	I18224	550	750	0	0.606510	quota
+1	hungary	2745	hungary|kövegy-nagyfoldek (hajdú-bihar county, hajdúböszörmény)	I16750	500	650	0	0.605159	quota
+1	hungary	8303	hungary|pákozd-börgöndpuszta (fejér county, gárdony)	AHPS249W	600	800	1	0.579323	quota
+1	hungary	9578	hungary|visegrád-széchenyi-25 (pest county, szentendre)	LAHPS75	950	1100	1	0.563872	quota
+1	hungary	8281	hungary|kunbábony (bács-kiskun county, kunszentmiklós)	A1802	500	700	0	0.562985	quota
+1	hungary	8302	hungary|orondpuszta (fejér county, mór)	AHPS231W	500	700	1	0.558384	quota
+1	hungary	8297	hungary|székesfehérvár-rádiótelep (fejér county, székesfehérvár)	AHPS174W	800	1100	1	0.543102	quota
+1	hungary	113	hungary|előszállás-bajcsihegy (fejér county, dunaújváros)	AHPS220W	500	700	1	0.525287	quota
+1	hungary	109	hungary|bodajk-proletárföldek (fejér county, mór)	AHPS200W	800	1000	1	0.517055	quota
+1	hungary	2747	hungary|alsónyék-elkerülö 2 (tolna county, szekszárd)	I16759	600	750	0	0.500042	quota
+1	hungary	2870	hungary|tiszapüspöki-holt-tisza (jász-nagykun-szolnok county, törökszentmiklós)	I18184	450	650	0	0.499367	quota
+1	hungary	117	hungary|csákberény-arató-szérű (fejér county, mór)	AHPS256W	700	900	1	0.498311	quota
+1	hungary	5707	hungary|budapest xiii, népfürdő st. (budapest)	NEP2	300	450	1	0.459304	quota
+1	hungary	10063	hungary|tiszagyenda-lakhatom (northern great plain)	TGH012	300	600	0	0.457320	quota
+1	hungary	2978	hungary|bicske-galagonyás (fejér county, bicske)	I1892	335	605	0	0.449510	quota
+1	hungary	1239	hungary|arkus-koveshalom (hajdú-bihar county, balmazújváros)	DA199	1116	1280	1	0.434693	quota
+1	hungary	6127	hungary|pusztataskony-ledence-i (jász-nagykun-szolnok county, kunhegyes)	ASZK-1	350	500	0	0.419073	quota
+1	hungary	1138	hungary|kenderföldek	CSK-127	200	460	1	0.416582	quota
+1	hungary	9702	hungary|kis ludas-tó dűlő	AFM-1861	270	490	1	0.413585	quota
+1	hungary	8299	hungary|székesfehérvár-táci-úti-repülőtér (fejér county, székesfehérvár)	AHPS181W	800	1100	1	0.399443	quota
+1	hungary	9727	hungary|ürmös m43 9-10. lh.	OFU-190	320	538	1	0.385047	quota
+1	hungary	106	hungary|székesfehérvár-sárkeresztúri-út (fejér county, székesfehérvár)	AHPS183W	800	1100	1	0.383781	quota
+1	hungary	4808	hungary|kapolcs	KAP-2	270	490	1	0.383485	quota
+1	hungary	1166	hungary|országhatár	CSO-526	150	430	1	0.378335	quota
+1	hungary	8298	hungary|székesfehérvár-sóstó-homokbánya (vízművek) (fejér county, székesfehérvár)	AHPS177W	800	1100	1	0.369807	quota
+1	hungary	402	hungary|budapest (margaret island, dominican monastery)	BPDOM01	1143	1272	0	0.364742	quota
+1	hungary	4805	hungary|karos-3 (borsod-abaúj-zemplén county)	K3-6	850	1000	1	0.362884	quota
+1	hungary	9018	hungary|makó-igási-járandó (csongrád-csanád county, makó)	I19100	800	1000	0	0.362335	quota
+1	hungary	5801	hungary|ürmös ii m43 10. lh.	OFU-26	150	430	1	0.355708	quota
+1	hungary	10074	hungary|tiszavalk	TIV-13	151	405	1	0.355074	quota
+1	hungary	5438	hungary|mikócsa dűlő m43, 31. lh.	AFM-1861	150	430	1	0.340088	quota
+1	hungary	9801	hungary|málom	PM-5	270	490	1	0.337133	quota
+1	hungary	11770	hungary|mindszenti-dűlő i, mercedes rl 11	AFM-1861	161	415	1	0.328183	quota
+1	hungary	7147	hungary|malajdok a	CGG_2_021922	158	410	1	0.323286	quota
+1	hungary	4916	hungary|mercedes rl 15	AFM-1861	142	361	1	0.306822	quota
+1	hungary	5341	hungary|mocsolyás	MEM-2	318	538	1	0.297746	quota
+1	hungary	6724	hungary|pamlényi tábla	SPT-23	155	406	1	0.297619	quota
+1	hungary	3018	hungary|kiszombor (csongrád-csanád county, makó)	I19101	800	1000	0	0.293482	quota
+1	hungary	7069	hungary|boczka tanya	SZB-1	142	363	1	0.289978	quota
+1	hungary	8953	hungary|debrecen-bordás-tanya (hajdú-bihar county, debrecen)	I16743	650	850	0	0.285334	quota
+1	hungary	6395	hungary|bivaly-tó, rokkant-föld ii. 4. lh.	RBR-118	147	377	1	0.282295	quota
+1	hungary	9962	hungary|polya-fok	SPF-1	318	538	1	0.275245	quota
+1	hungary	9802	hungary|malom-dűlő, 9. lh.	PMD-564	270	490	1	0.258190	quota
+1	hungary	2744	hungary|berettyóújfalu-nagybócs-dűlő-unknown-site-2 (hajdú-bihar county, berettyóújfalu)	I16741	650	800	0	0.254222	quota
+1	hungary	7068	hungary|szakony-kavicsbánya-unknown-site-2 (győr-moson-sopron county, sopron)	SZAK-1	800	1000	1	0.252997	quota
+1	hungary	213	hungary|árkus-homokbánya (hajdú-bihar county, balmazújváros)	ARK-16	600	900	1	0.925616	quota
+1	hungary	7065	hungary|szegvár-szőlőkalja (csongrád-csanád county, szentes)	SZA-154	791	989	1	0.910883	quota
+1	hungary	6051	hungary|püspökladány-eperjesvölgy (hajdú-bihar county, püspökladány)	PLE-418	950	1100	1	0.904255	quota
+1	hungary	7062	hungary|szólád (somogy county, kaposvár)	SZ43	338	605	1	0.888002	quota
+1	hungary	12920	hungary|szarvas-grexatéglagyár (jász-nagykun-szolnok county, mezőtúr)	SZRV-212	600	800	1	0.887707	component
+1	hungary	5767	hungary|orosháza-béketsz-homokbánya (békés county, orosháza)	OBH-37	563	775	1	0.882134	quota
+1	hungary	92	hungary|algyő-258-kútkörzet (csongrád-csanád county, hódmezővásárhely)	AGY-87	800	1000	1	0.878419	quota
+1	hungary	46	hungary|hajdúnánás-fürj-halom-dűlő-2-m3 / 40a (hajdú-bihar county, hajdúnánás)	A181021	250	450	0	0.846251	quota
+1	hungary	1627	hungary|homokmégy-székes (bács-kiskun county, kalocsa)	HMSZ-245	800	1100	1	0.843634	quota
+1	hungary	7071	hungary|szeged-fehértó-a (csongrád-csanád county, szeged)	SZF-371	550	700	1	0.840974	quota
+1	hungary	796	hungary|madaras (madaras-halmok)	CGG_2_021897	0	500	1	0.840468	quota
+1	hungary	9514	hungary|kiskundorozsma-daruhalom-dűlő (csongrád-csanád county, szeged)	KDA-520	550	700	1	0.832278	quota
+1	hungary	11707	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	550	850	0	0.821344	quota
+1	hungary	39	hungary|szarvas-kovács-halom-8 / 1 (békés county, szarvas)	A1804	500	700	0	0.820711	quota
+1	hungary	10350	hungary|kecskemét-mindszenti-dűlő-2 (bács-kiskun county, kecskemét)	A181014	300	500	0	0.811761	quota
+1	hungary	7730	hungary|vörs-papkert-b (zala county, keszthely)	VPB-31	600	900	1	0.806147	quota
+1	hungary	4814	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	KBS05	700	900	1	0.805218	quota
+1	hungary	5043	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	KUP016	600	850	0	0.801461	quota
+1	hungary	6461	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC003	603	889	0	0.798252	other_period
+1	hungary	10047	hungary|szegvár-oromdűlő (csongrád-csanád county, szentes)	SZOD1-76	500	650	1	0.797450	quota
+1	hungary	9934	hungary|sándorfalva-eperjes-unknown-site-3 (csongrád-csanád county, kistelek)	SE-64	850	1000	1	0.783519	quota
+1	hungary	121	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS09	800	1000	1	0.778031	quota
+1	hungary	1640	hungary|abasár bolt-tető (heves county, gyöngyös district, abasár village)	HUAS81	1000	1200	1	0.768533	quota
+1	hungary	7148	hungary|tiszafüred-majoros-halom (borsod-abaúj-zemplén county, mezőkövesd)	TMH-1273	550	700	1	0.764016	quota
+1	hungary	10842	hungary|hajdúnánás (hajdú-bihar county, hajdúnánás)	HNJ008	550	750	0	0.750042	quota
+1	hungary	181	hungary|alattyán-tulát (jász-nagykun-szolnok county, jászapáti)	ALT-412	600	900	1	0.733958	quota
+1	hungary	3262	hungary|derecske-hosszú-lapos (hajdú-bihar county, derecske)	I20799	600	800	0	0.666413	quota
+1	hungary	9473	hungary|ibrány-esbóhalom (szabolcs-szatmár-bereg county, ibrány)	IBE-206	800	1000	1	0.663754	quota
+1	hungary	6730	hungary|sükösd-ságod (bács-kiskun county, jánoshalma)	SSD-58	500	700	1	0.657506	quota
+1	hungary	9012	hungary|balatonújlak (somogy county, marcali)	I19075	700	1000	0	0.653411	quota
+1	hungary	5743	hungary|nagytarcsa-homokbánya (pest county, aszód)	NTH-20	850	1000	1	0.653073	quota
+1	hungary	2999	hungary|szeged-öthalom (csongrád-csanád county, szeged)	I19073	700	1000	0	0.648598	quota
+1	hungary	3264	hungary|karakas dűlő (hajdú-bihar county, derecske)	I20801	500	650	0	0.634330	quota
+1	hungary	5437	hungary|makó-mikócsa-halom (csongrád-csanád county, makó)	MM-151	500	650	1	0.607143	quota
+1	hungary	8956	hungary|visonta-nagycsapás (heves county, gyöngyös)	I16752	600	800	0	0.606932	quota
+1	hungary	8987	hungary|albertirsa-szentmártoni-ut (pest county, cegléd)	I18225	600	750	0	0.605412	quota
+1	hungary	5391	hungary|magyarhomorog-kónyadomb (hajdú-bihar county, berettyóújfalu)	MH-106	900	1100	1	0.591439	quota
+1	hungary	9533	hungary|kiskundorozsma-kettőshatár-2 (csongrád-csanád county, szeged)	KK2-429	650	800	1	0.574426	quota
+1	hungary	5048	hungary|kiskőrös-vágóhídidűlő (bács-kiskun county, kiskőrös)	KV-3456	606	883	1	0.549350	quota
+1	hungary	5095	hungary|visegrád-széchenyi-25 (pest county, szentendre)	LAHPS74	950	1100	1	0.526638	quota
+1	hungary	10384	hungary|sárbogárd-tringer-tanya (fejér county, sárbogárd)	AHPS139	800	1000	1	0.515915	quota
+1	hungary	10385	hungary|bodajk-proletárföldek (fejér county, mór)	AHPS190W	800	1000	1	0.484887	quota
+1	hungary	116	hungary|pákozd-börgöndpuszta (fejér county, gárdony)	AHPS245W	600	800	1	0.476402	quota
+1	hungary	115	hungary|orondpuszta (fejér county, mór)	AHPS229W	400	700	1	0.455505	quota
+1	hungary	8294	hungary|visegrád-esperesi (pest county, szentendre)	AHPS100	600	1100	1	0.450608	quota
+1	hungary	105	hungary|székesfehérvár-rádiótelep (fejér county, székesfehérvár)	AHPS173W	800	1100	1	0.449764	quota
+1	hungary	2866	hungary|tiszapüspöki-holt-tisza (jász-nagykun-szolnok county, törökszentmiklós)	I18174	450	650	0	0.449595	quota
+1	hungary	112	hungary|bodajk-homoki-dűlő (fejér county, mór)	AHPS209W	600	900	1	0.441405	quota
+1	hungary	7128	hungary|tiszagyenda-lakhatom (northern great plain)	TGH068	300	600	0	0.436339	quota
+1	hungary	1137	hungary|kenderföldek	AFM-1861	200	460	1	0.410165	quota
+1	hungary	8300	hungary|székesfehérvár-sárkeresztúri-út (fejér county, székesfehérvár)	AHPS185W	800	1100	1	0.371327	quota
+1	hungary	12500	hungary|pusztataskony-ledence-i (jász-nagykun-szolnok county, kunhegyes)	PTL002	350	500	0	0.367190	quota
+1	hungary	114	hungary|előszállás-bajcsihegy (fejér county, dunaújváros)	AHPS221W	600	800	1	0.362335	quota
+1	hungary	5800	hungary|ürmös m43 9-10. lh.	OFU-191	270	490	1	0.351190	quota
+1	hungary	10075	hungary|tiszavalk	TIV-9	150	430	1	0.351022	quota
+1	hungary	5799	hungary|ürmös ii m43 10. lh.	OFU-15	150	430	1	0.346800	quota
+1	hungary	7146	hungary|malajdok a	TMA-8	150	430	1	0.300827	quota
+1	hungary	1165	hungary|országhatár	AFM-1861	150	430	1	0.294157	quota
+1	hungary	9703	hungary|kis ludas-tó dűlő	NKL-899	160	415	1	0.254981	quota
+1	hungary	8333	hungary|árkus-homokbánya (hajdú-bihar county, balmazújváros)	ARK-41	550	775	1	0.917933	quota
+1	hungary	7066	hungary|szegvár-szőlőkalja (csongrád-csanád county, szentes)	SZA-29	800	1000	1	0.891548	quota
+1	hungary	7063	hungary|szólád (somogy county, kaposvár)	SZ45	300	650	1	0.887791	quota
+1	hungary	10048	hungary|szarvas-grexatéglagyár (jász-nagykun-szolnok county, mezőtúr)	SZRV-316	600	800	1	0.864911	quota
+1	hungary	50	hungary|hajdúnánás-fürj-halom-dűlő-2-m3 / 40a (hajdú-bihar county, hajdúnánás)	A181026	250	450	0	0.845914	quota
+1	hungary	798	hungary|madaras (madaras-halmok)	CGG_2_021899	0	500	1	0.838568	quota
+1	hungary	10351	hungary|kecskemét-mindszenti-dűlő-2 (bács-kiskun county, kecskemét)	A181015	300	500	0	0.810115	quota
+1	hungary	11712	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.800068	quota
+1	hungary	4812	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	KBS03	700	900	1	0.794284	quota
+1	hungary	12591	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.793693	other_period
+1	hungary	7729	hungary|vörs-papkert-b (zala county, keszthely)	VPB-307	650	850	1	0.793398	quota
+1	hungary	7076	hungary|szegvár-oromdűlő (csongrád-csanád county, szentes)	SZOD1-127	500	650	1	0.766802	quota
+1	hungary	54	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	A1816	500	700	0	0.764649	quota
+1	hungary	120	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS07	800	1000	1	0.764480	quota
+1	hungary	6618	hungary|sándorfalva-eperjes-unknown-site-3 (csongrád-csanád county, kistelek)	SEI-6	250	500	1	0.763256	quota
+1	hungary	1642	hungary|abasár bolt-tető (heves county, gyöngyös district, abasár village)	HUAS85	1000	1200	1	0.758021	quota
+1	hungary	6050	hungary|püspökladány-eperjesvölgy (hajdú-bihar county, püspökladány)	PLE-327	900	1100	1	0.747636	quota
+1	hungary	10841	hungary|hajdúnánás (hajdú-bihar county, hajdúnánás)	HNJ003	550	750	0	0.746665	quota
+1	hungary	8662	hungary|homokmégy-székes (bács-kiskun county, kalocsa)	HMSZ-5	674	1025	1	0.696597	quota
+1	hungary	41	hungary|szarvas-kovács-halom-8 / 1 (békés county, szarvas)	A1806	500	700	0	0.654804	quota
+1	hungary	182	hungary|alattyán-tulát (jász-nagykun-szolnok county, jászapáti)	ALT-414	600	900	1	0.616515	quota
+1	hungary	2998	hungary|szeged-öthalom (csongrád-csanád county, szeged)	I19072	700	1000	0	0.614995	quota
+1	hungary	11150	hungary|albertirsa-szentmártoni-ut (pest county, cegléd)	I18222	600	750	0	0.605201	quota
+1	hungary	8955	hungary|visonta-nagycsapás (heves county, gyöngyös)	I16751	600	800	0	0.591228	quota
+1	hungary	6729	hungary|sükösd-ságod (bács-kiskun county, jánoshalma)	SSD-35	552	773	1	0.559819	quota
+1	hungary	118	hungary|visegrád-széchenyi-25 (pest county, szentendre)	AHPS77	950	1100	1	0.508570	quota
+1	hungary	97	hungary|sárbogárd-tringer-tanya (fejér county, sárbogárd)	AHPS117	800	1000	1	0.494512	quota
+1	hungary	10388	hungary|bodajk-proletárföldek (fejér county, mór)	AHPS194W	800	1000	1	0.472687	quota
+1	hungary	103	hungary|székesfehérvár-rádiótelep (fejér county, székesfehérvár)	AHPS163W	800	1100	1	0.434650	quota
+1	hungary	8295	hungary|visegrád-esperesi (pest county, szentendre)	AHPS104	600	1100	1	0.430133	quota
+1	hungary	10392	hungary|bodajk-homoki-dűlő (fejér county, mór)	AHPS207W	700	900	1	0.421859	quota
+1	hungary	10065	hungary|tiszagyenda-lakhatom (northern great plain)	TGH019	300	600	0	0.397248	quota
+1	hungary	1141	hungary|kenderföldek	CSK-18	200	460	1	0.382725	quota
+1	hungary	8986	hungary|tiszapüspöki-holt-tisza (jász-nagykun-szolnok county, törökszentmiklós)	I18185	450	650	0	0.355750	quota
+1	hungary	5046	hungary|kiskőrös-vágóhídidűlő (bács-kiskun county, kiskőrös)	KV-3367	550	700	1	0.354610	quota
+1	hungary	7135	hungary|tiszavalk	TIV-17	150	430	1	0.343718	quota
+1	hungary	5802	hungary|ürmös ii m43 10. lh.	OFU-27	150	430	1	0.334515	quota
+1	hungary	108	hungary|székesfehérvár-sárkeresztúri-út (fejér county, székesfehérvár)	AHPS187W	800	1100	1	0.331898	quota
+1	hungary	5392	hungary|magyarhomorog-kónyadomb (hajdú-bihar county, berettyóújfalu)	MH1-23	800	1000	1	0.310284	quota
+1	hungary	12498	hungary|pusztataskony-ledence-i (jász-nagykun-szolnok county, kunhegyes)	PTL002	350	500	0	0.296226	quota
+1	hungary	10078	hungary|malajdok a	AFM-1861	150	430	1	0.292722	quota
+1	hungary	10046	hungary|szólád (somogy county, kaposvár)	SZ3	300	650	1	0.882810	quota
+1	hungary	215	hungary|árkus-homokbánya (hajdú-bihar county, balmazújváros)	ARK-38	557	775	1	0.877491	quota
+1	hungary	49	hungary|hajdúnánás-fürj-halom-dűlő-2-m3 / 40a (hajdú-bihar county, hajdúnánás)	A181025	250	450	0	0.840088	quota
+1	hungary	7078	hungary|szarvas-grexatéglagyár (jász-nagykun-szolnok county, mezőtúr)	SZRV-54	500	700	1	0.830716	quota
+1	hungary	4853	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	450	850	0	0.800025	quota
+1	hungary	12712	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.791751	other_period
+1	hungary	4813	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	KBS04	700	900	1	0.786432	quota
+1	hungary	130	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS54	900	1300	1	0.763509	quota
+1	hungary	7732	hungary|vörs-papkert-b (zala county, keszthely)	VPB-588	800	1100	1	0.759372	quota
+1	hungary	4857	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	A1809	450	700	0	0.755868	quota
+1	hungary	10834	hungary|hajdúnánás (hajdú-bihar county, hajdúnánás)	HNJ008	550	750	0	0.714497	quota
+1	hungary	10354	hungary|kecskemét-mindszenti-dűlő-2 (bács-kiskun county, kecskemét)	A181014	300	500	0	0.611069	quota
+1	hungary	3000	hungary|szeged-öthalom (csongrád-csanád county, szeged)	I19074	700	1000	0	0.602035	quota
+1	hungary	2879	hungary|albertirsa-szentmártoni-ut (pest county, cegléd)	I18223	550	750	0	0.563028	quota
+1	hungary	10387	hungary|bodajk-proletárföldek (fejér county, mór)	AHPS190W	800	1000	1	0.436001	quota
+1	hungary	101	hungary|sárbogárd-tringer-tanya (fejér county, sárbogárd)	AHPS146	800	1000	1	0.435326	quota
+1	hungary	40	hungary|szarvas-kovács-halom-8 / 1 (békés county, szarvas)	A1805	500	700	0	0.427516	quota
+1	hungary	8296	hungary|székesfehérvár-rádiótelep (fejér county, székesfehérvár)	AHPS161W	800	1100	1	0.389733	quota
+1	hungary	10390	hungary|bodajk-homoki-dűlő (fejér county, mór)	AHPS204W	600	900	1	0.385427	quota
+1	hungary	7127	hungary|tiszagyenda-lakhatom (northern great plain)	TGH028	300	600	0	0.372045	quota
+1	hungary	1142	hungary|kenderföldek	CSK-25	200	460	1	0.366093	quota
+1	hungary	7136	hungary|tiszavalk	TIV-13	150	430	1	0.336584	quota
+1	hungary	5803	hungary|ürmös ii m43 10. lh.	OFU-93	150	430	1	0.333164	quota
+1	hungary	795	hungary|madaras (madaras-halmok)	CGG_2_021896	0	500	1	0.298126	quota
+1	hungary	7145	hungary|malajdok a	TMA-36	159	412	1	0.283561	quota
+1	hungary	12499	hungary|pusztataskony-ledence-i (jász-nagykun-szolnok county, kunhegyes)	PTL002	350	500	0	0.253251	quota
+1	hungary	7060	hungary|szólád (somogy county, kaposvár)	SZ4	300	650	1	0.882641	quota
+1	hungary	51	hungary|hajdúnánás-fürj-halom-dűlő-2-m3 / 40a (hajdú-bihar county, hajdúnánás)	A181027	250	450	0	0.820626	quota
+1	hungary	216	hungary|árkus-homokbánya (hajdú-bihar county, balmazújváros)	ARK-43	570	873	1	0.803951	quota
+1	hungary	7077	hungary|szarvas-grexatéglagyár (jász-nagykun-szolnok county, mezőtúr)	SZRV-266	602	878	1	0.800363	quota
+1	hungary	11709	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	550	850	0	0.792215	quota
+1	hungary	6464	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC037	550	900	0	0.790696	other_period
+1	hungary	4821	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	KBS27	800	1200	1	0.766675	quota
+1	hungary	122	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS10	800	1000	1	0.756923	quota
+1	hungary	11817	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	KUP009	600	850	0	0.747552	quota
+1	hungary	10839	hungary|hajdúnánás (hajdú-bihar county, hajdúnánás)	HNJ008	550	750	0	0.707025	quota
+1	hungary	7733	hungary|vörs-papkert-b (zala county, keszthely)	VPB-600	800	1100	1	0.660588	quota
+1	hungary	9007	hungary|albertirsa-szentmártoni-ut (pest county, cegléd)	I18743	500	650	0	0.553656	quota
+1	hungary	45	hungary|kecskemét-mindszenti-dűlő-2 (bács-kiskun county, kecskemét)	A181020	300	500	0	0.409743	quota
+1	hungary	100	hungary|sárbogárd-tringer-tanya (fejér county, sárbogárd)	AHPS134	800	1000	1	0.397796	quota
+1	hungary	8301	hungary|bodajk-proletárföldek (fejér county, mór)	AHPS199W	800	1000	1	0.390789	quota
+1	hungary	104	hungary|székesfehérvár-rádiótelep (fejér county, székesfehérvár)	AHPS164W	800	1100	1	0.388889	quota
+1	hungary	1139	hungary|kenderföldek	CSK-135	200	460	1	0.359760	quota
+1	hungary	111	hungary|bodajk-homoki-dűlő (fejér county, mór)	AHPS203W	650	800	1	0.354483	quota
+1	hungary	10064	hungary|tiszagyenda-lakhatom (northern great plain)	TGB023	300	600	0	0.308975	quota
+1	hungary	804	hungary|madaras (madaras-halmok)	CGG_2_021917	0	500	1	0.250549	quota
+1	hungary	7047	hungary|szólád (somogy county, kaposvár)	SZ11	300	650	1	0.872720	quota
+1	hungary	8282	hungary|hajdúnánás-fürj-halom-dűlő-2-m3 / 40a (hajdú-bihar county, hajdúnánás)	A181023	250	450	0	0.819698	quota
+1	hungary	11715	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.790358	quota
+1	hungary	12600	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	577	771	0	0.788712	other_period
+1	hungary	9511	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	KBS26	800	1200	1	0.762538	quota
+1	hungary	8305	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS05	800	1000	1	0.750591	quota
+1	hungary	5044	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	KUP020	450	850	0	0.744723	quota
+1	hungary	214	hungary|árkus-homokbánya (hajdú-bihar county, balmazújváros)	ARK-21	672	977	1	0.737842	quota
+1	hungary	10831	hungary|hajdúnánás (hajdú-bihar county, hajdúnánás)	HNJ003	550	750	0	0.694276	quota
+1	hungary	7728	hungary|vörs-papkert-b (zala county, keszthely)	VPB-118	800	1100	1	0.542722	quota
+1	hungary	99	hungary|sárbogárd-tringer-tanya (fejér county, sárbogárd)	AHPS128	800	1000	1	0.396277	quota
+1	hungary	11167	hungary|albertirsa-szentmártoni-ut (pest county, cegléd)	I18222	550	750	0	0.377069	quota
+1	hungary	1144	hungary|kenderföldek	CSK-9	164	426	1	0.334093	quota
+1	hungary	110	hungary|bodajk-proletárföldek (fejér county, mór)	AHPS201W	800	1000	1	0.314294	quota
+1	hungary	10353	hungary|kecskemét-mindszenti-dűlő-2 (bács-kiskun county, kecskemét)	A181015	300	500	0	0.277989	quota
+1	hungary	10389	hungary|bodajk-homoki-dűlő (fejér county, mór)	AHPS204W	600	900	1	0.265071	quota
+1	hungary	7057	hungary|szólád (somogy county, kaposvár)	SZ36	300	650	1	0.854146	quota
+1	hungary	52	hungary|hajdúnánás-fürj-halom-dűlő-2-m3 / 40a (hajdú-bihar county, hajdúnánás)	A181028	250	450	0	0.802094	quota
+1	hungary	12581	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	500	800	0	0.787318	other_period
+1	hungary	11714	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.778369	quota
+1	hungary	132	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS58	900	1300	1	0.748987	quota
+1	hungary	4818	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	KBS19	800	1200	1	0.742486	quota
+1	hungary	11812	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	KUP007	600	850	0	0.741346	quota
+1	hungary	217	hungary|árkus-homokbánya (hajdú-bihar county, balmazújváros)	ARK-49	672	958	1	0.661348	quota
+1	hungary	10838	hungary|hajdúnánás (hajdú-bihar county, hajdúnánás)	HNJ008	550	750	0	0.620736	quota
+1	hungary	10381	hungary|sárbogárd-tringer-tanya (fejér county, sárbogárd)	AHPS143	800	1000	1	0.368288	quota
+1	hungary	10386	hungary|bodajk-proletárföldek (fejér county, mór)	AHPS194W	800	1000	1	0.286474	quota
+1	hungary	7051	hungary|szólád (somogy county, kaposvár)	SZ2	300	650	1	0.846505	quota
+1	hungary	12601	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.787318	other_period
+1	hungary	11731	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.774189	quota
+1	hungary	47	hungary|hajdúnánás-fürj-halom-dűlő-2-m3 / 40a (hajdú-bihar county, hajdúnánás)	A181022	250	450	0	0.768955	quota
+1	hungary	119	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS06	800	1000	1	0.748100	quota
+1	hungary	5045	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	KUP021	450	850	0	0.739784	quota
+1	hungary	4815	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	KBS13	700	900	1	0.734845	quota
+1	hungary	10836	hungary|hajdúnánás (hajdú-bihar county, hajdúnánás)	HNJ008	550	750	0	0.602077	quota
+1	hungary	10383	hungary|sárbogárd-tringer-tanya (fejér county, sárbogárd)	AHPS152	800	1000	1	0.338990	quota
+1	hungary	12566	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.786432	other_period
+1	hungary	11703	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.769968	quota
+1	hungary	123	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS15	750	900	1	0.743710	quota
+1	hungary	10359	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	A1809	500	700	0	0.739699	quota
+1	hungary	4816	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	KBS14	700	900	1	0.730412	quota
+1	hungary	12914	hungary|szólád (somogy county, kaposvár)	SZ27	319	543	0	0.682118	quota
+1	hungary	1629	hungary|hajdúnánás-fürj-halom-dűlő-2-m3 / 40a (hajdú-bihar county, hajdúnánás)	HNF075	350	600	0	0.626266	quota
+1	hungary	10835	hungary|hajdúnánás (hajdú-bihar county, hajdúnánás)	HNJ008	562	672	0	0.528242	quota
+1	hungary	10380	hungary|sárbogárd-tringer-tanya (fejér county, sárbogárd)	AHPS143	800	1000	1	0.337724	quota
+1	hungary	12781	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF254	450	850	0	0.785545	other_period
+1	hungary	11718	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.766422	quota
+1	hungary	129	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS41	900	1300	1	0.739784	quota
+1	hungary	55	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	A1818	500	700	0	0.734465	quota
+1	hungary	4819	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	KBS20	800	1200	1	0.722138	quota
+1	hungary	12916	hungary|szólád (somogy county, kaposvár)	SZ27	300	650	0	0.638678	quota
+1	hungary	10829	hungary|hajdúnánás-fürj-halom-dűlő-2-m3 / 40a (hajdú-bihar county, hajdúnánás)	HNF016	350	600	0	0.593043	quota
+1	hungary	10837	hungary|hajdúnánás (hajdú-bihar county, hajdúnánás)	HNJ008	550	750	0	0.413796	quota
+1	hungary	10379	hungary|sárbogárd-tringer-tanya (fejér county, sárbogárd)	AHPS139	800	1000	1	0.311381	quota
+1	hungary	12588	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	581	769	0	0.782295	other_period
+1	hungary	11730	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	550	850	0	0.764902	quota
+1	hungary	8306	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS11	800	1000	1	0.738349	quota
+1	hungary	11823	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	A1809	450	700	0	0.729863	quota
+1	hungary	4820	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	KBS21	800	1200	1	0.673970	quota
+1	hungary	7064	hungary|szólád (somogy county, kaposvár)	SZ9	300	650	0	0.632683	quota
+1	hungary	10828	hungary|hajdúnánás-fürj-halom-dűlő-2-m3 / 40a (hajdú-bihar county, hajdúnánás)	HNF016	350	600	0	0.491304	quota
+1	hungary	10840	hungary|hajdúnánás (hajdú-bihar county, hajdúnánás)	HNJ008	564	711	0	0.400583	quota
+1	hungary	102	hungary|sárbogárd-tringer-tanya (fejér county, sárbogárd)	AHPS158	800	1000	1	0.310537	quota
+1	hungary	12684	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	750	0	0.776891	other_period
+1	hungary	11728	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	550	750	0	0.761398	quota
+1	hungary	11816	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	KUP009	600	850	0	0.728977	quota
+1	hungary	133	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS68	900	1300	1	0.715974	quota
+1	hungary	4817	hungary|himód-káposztásföldek (győr-moson-sopron county, kapuvár)	KBS18	800	1200	1	0.647754	quota
+1	hungary	10416	hungary|szólád (somogy county, kaposvár)	AV1	449	640	0	0.627237	quota
+1	hungary	10830	hungary|hajdúnánás-fürj-halom-dűlő-2-m3 / 40a (hajdú-bihar county, hajdúnánás)	HNF016	350	600	0	0.441785	quota
+1	hungary	8663	hungary|hajdúnánás (hajdú-bihar county, hajdúnánás)	HNJ004	550	750	0	0.279677	quota
+1	hungary	10382	hungary|sárbogárd-tringer-tanya (fejér county, sárbogárd)	AHPS152	800	1000	1	0.279255	quota
+1	hungary	12641	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.776638	other_period
+1	hungary	9518	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	550	850	0	0.756417	quota
+1	hungary	11815	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	KUP007	600	850	0	0.728723	quota
+1	hungary	125	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS19	750	900	1	0.715848	quota
+1	hungary	12910	hungary|szólád (somogy county, kaposvár)	SZ12	324	550	0	0.620652	quota
+1	hungary	12598	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.776554	other_period
+1	hungary	11708	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.754264	quota
+1	hungary	11820	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	KUP007	600	850	0	0.719478	quota
+1	hungary	127	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS29	750	900	1	0.700903	quota
+1	hungary	7056	hungary|szólád (somogy county, kaposvár)	SZ32	300	650	0	0.603301	quota
+1	hungary	12579	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	581	818	0	0.775625	other_period
+1	hungary	11736	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.751140	quota
+1	hungary	5041	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	KUP014	450	850	0	0.700777	quota
+1	hungary	124	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS18	750	900	1	0.698793	quota
+1	hungary	10417	hungary|szólád (somogy county, kaposvár)	AV1	460	645	0	0.601528	quota
+1	hungary	12626	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF026	450	850	0	0.772965	other_period
+1	hungary	10349	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	800	0	0.746454	quota
+1	hungary	8307	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS23	750	900	1	0.691363	quota
+1	hungary	11822	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	A1809	450	700	0	0.654931	quota
+1	hungary	7050	hungary|szólád (somogy county, kaposvár)	SZ19	330	562	0	0.588695	quota
+1	hungary	12777	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF254	450	850	0	0.769841	other_period
+1	hungary	4852	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	550	850	0	0.744765	quota
+1	hungary	8308	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS50	800	1000	1	0.687648	quota
+1	hungary	11818	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	KUP009	600	850	0	0.601739	quota
+1	hungary	7053	hungary|szólád (somogy county, kaposvár)	SZ28	300	650	0	0.588695	quota
+1	hungary	12577	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.767984	other_period
+1	hungary	11735	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.741472	quota
+1	hungary	126	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS22	750	900	1	0.666582	quota
+1	hungary	11819	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	A1809	450	700	0	0.597222	quota
+1	hungary	7059	hungary|szólád (somogy county, kaposvár)	SZ38	300	650	0	0.563576	quota
+1	hungary	12592	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	589	826	0	0.765704	other_period
+1	hungary	4854	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	550	850	0	0.740248	quota
+1	hungary	128	hungary|zalavár-vársziget-hadrianus-templom (zala county, keszthely)	AHS32	750	900	1	0.606341	quota
+1	hungary	11814	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	KUP007	600	850	0	0.589792	quota
+1	hungary	12917	hungary|szólád (somogy county, kaposvár)	SZ12	300	650	0	0.553825	quota
+1	hungary	6483	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF132	464	596	0	0.761778	other_period
+1	hungary	4851	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	KFJ031	450	850	0	0.735436	quota
+1	hungary	5040	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	A1809	450	850	0	0.586499	quota
+1	hungary	7061	hungary|szólád (somogy county, kaposvár)	SZ40	300	650	0	0.547324	quota
+1	hungary	12571	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	676	888	0	0.761187	other_period
+1	hungary	4856	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	KFJ052	600	850	0	0.725937	quota
+1	hungary	12913	hungary|szólád (somogy county, kaposvár)	SZ18	300	650	0	0.536981	quota
+1	hungary	11813	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	KUP009	600	850	0	0.521445	quota
+1	hungary	12603	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.760301	other_period
+1	hungary	4847	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	KFJ004	600	850	0	0.724671	quota
+1	hungary	12912	hungary|szólád (somogy county, kaposvár)	SZ18	300	650	0	0.528495	quota
+1	hungary	5042	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	KUP015	550	850	0	0.469098	quota
+1	hungary	6466	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC049	584	821	0	0.760216	other_period
+1	hungary	11704	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.723615	quota
+1	hungary	7049	hungary|szólád (somogy county, kaposvár)	SZ16	300	650	0	0.474882	quota
+1	hungary	11821	hungary|kunpeszér-felsőpeszéri-út (bács-kiskun county, kunszentmiklós)	A1809	450	700	0	0.416793	quota
+1	hungary	12608	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC051	450	700	0	0.760089	other_period
+1	hungary	11732	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.721631	quota
+1	hungary	12909	hungary|szólád (somogy county, kaposvár)	SZ12	300	650	0	0.370863	quota
+1	hungary	12595	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.755995	other_period
+1	hungary	11720	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	550	850	0	0.718761	quota
+1	hungary	7058	hungary|szólád (somogy county, kaposvár)	SZ37	333	593	0	0.354314	quota
+1	hungary	12575	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.754897	other_period
+1	hungary	10358	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	800	0	0.717916	quota
+1	hungary	7054	hungary|szólád (somogy county, kaposvár)	SZ30	300	650	0	0.314674	quota
+1	hungary	9903	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF051	450	850	0	0.752744	other_period
+1	hungary	10348	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	650	800	0	0.703141	quota
+1	hungary	12911	hungary|szólád (somogy county, kaposvár)	SZ12	300	650	0	0.254939	quota
+1	hungary	12774	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF240	450	850	0	0.752280	other_period
+1	hungary	10355	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	800	0	0.696935	quota
+1	hungary	7052	hungary|szólád (somogy county, kaposvár)	SZ25	300	650	0	0.250507	quota
+1	hungary	12578	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.751689	other_period
+1	hungary	11726	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.694909	quota
+1	hungary	12779	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF254	450	850	0	0.751689	other_period
+1	hungary	11716	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.692798	quota
+1	hungary	12766	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	500	750	0	0.751520	other_period
+1	hungary	10356	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	500	700	0	0.691616	quota
+1	hungary	12604	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.748565	other_period
+1	hungary	8283	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	500	800	0	0.671733	quota
+1	hungary	12738	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.748311	other_period
+1	hungary	11706	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.661727	quota
+1	hungary	6509	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF275	450	850	0	0.747383	other_period
+1	hungary	11702	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.627533	quota
+1	hungary	6489	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF188	450	750	0	0.747129	other_period
+1	hungary	11733	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.622383	quota
+1	hungary	12718	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF165	450	850	0	0.746412	other_period
+1	hungary	9517	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	450	850	0	0.618372	quota
+1	hungary	12568	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	552	759	0	0.746074	other_period
+1	hungary	11734	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.611955	quota
+1	hungary	6465	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC041	605	821	0	0.745525	other_period
+1	hungary	11721	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.601655	quota
+1	hungary	6503	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF262	450	850	0	0.745187	other_period
+1	hungary	11717	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	550	850	0	0.585106	quota
+1	hungary	6494	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF208	450	850	0	0.745019	other_period
+1	hungary	11705	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.549265	quota
+1	hungary	6484	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF134	450	750	0	0.744216	other_period
+1	hungary	11724	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	550	850	0	0.537867	quota
+1	hungary	6501	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF248	450	850	0	0.743288	other_period
+1	hungary	4848	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.522079	quota
+1	hungary	12785	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF240	450	850	0	0.737800	other_period
+1	hungary	11722	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	550	750	0	0.506586	quota
+1	hungary	12699	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.737420	other_period
+1	hungary	11719	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	550	850	0	0.483958	quota
+1	hungary	12706	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.736998	other_period
+1	hungary	4855	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	KFJ046	450	850	0	0.475135	quota
+1	hungary	12719	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	850	0	0.735858	other_period
+1	hungary	11713	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.461711	quota
+1	hungary	12583	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.735393	other_period
+1	hungary	11723	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	600	850	0	0.328352	quota
+1	hungary	6511	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF278	450	850	0	0.735267	other_period
+1	hungary	11727	hungary|kunszállás-fülöpjakab (bács-kiskun county, kecskemét)	A1809	550	850	0	0.275371	quota
+1	hungary	6495	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF222	550	900	0	0.733916	other_period
+1	hungary	12754	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	850	0	0.733789	other_period
+1	hungary	6502	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF260	450	850	0	0.731003	other_period
+1	hungary	6519	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKO014	450	850	0	0.730412	other_period
+1	hungary	12572	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.729863	other_period
+1	hungary	12635	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.729525	other_period
+1	hungary	9906	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF102	450	850	0	0.728808	other_period
+1	hungary	12740	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.728470	other_period
+1	hungary	12701	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.728006	other_period
+1	hungary	12789	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF165	450	850	0	0.727964	other_period
+1	hungary	9912	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKO002	450	850	0	0.725008	other_period
+1	hungary	12606	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.724966	other_period
+1	hungary	12631	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.724713	other_period
+1	hungary	12599	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.724080	other_period
+1	hungary	12605	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	561	771	0	0.723995	other_period
+1	hungary	12730	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF106	450	700	0	0.722940	other_period
+1	hungary	12570	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	579	771	0	0.722729	other_period
+1	hungary	12607	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC051	541	666	0	0.722433	other_period
+1	hungary	12714	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	500	800	0	0.722096	other_period
+1	hungary	12767	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.717452	other_period
+1	hungary	12729	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	470	601	0	0.716861	other_period
+1	hungary	6498	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF241	450	850	0	0.714750	other_period
+1	hungary	12753	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.713273	other_period
+1	hungary	12741	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.712386	other_period
+1	hungary	12618	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	500	750	0	0.712217	other_period
+1	hungary	12700	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.712091	other_period
+1	hungary	6510	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF276	450	850	0	0.710951	other_period
+1	hungary	12695	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	750	0	0.710908	other_period
+1	hungary	12743	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.710782	other_period
+1	hungary	12679	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	750	0	0.710444	other_period
+1	hungary	6486	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF159	550	900	0	0.709473	other_period
+1	hungary	9900	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC026	550	800	0	0.708755	other_period
+1	hungary	12692	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.707067	other_period
+1	hungary	6480	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF091	450	750	0	0.706349	other_period
+1	hungary	12669	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.705463	other_period
+1	hungary	6475	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF054	450	750	0	0.704281	other_period
+1	hungary	6515	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKO007	450	850	0	0.703056	other_period
+1	hungary	12630	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.702592	other_period
+1	hungary	12704	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	500	750	0	0.701959	other_period
+1	hungary	12574	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.701030	other_period
+1	hungary	12691	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	500	800	0	0.700059	other_period
+1	hungary	6524	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKO021	450	850	0	0.698793	other_period
+1	hungary	12782	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF253	450	850	0	0.697400	other_period
+1	hungary	9907	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF138	550	900	0	0.696809	other_period
+1	hungary	12629	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.694233	other_period
+1	hungary	6507	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF272	450	850	0	0.694107	other_period
+1	hungary	12663	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	750	0	0.694022	other_period
+1	hungary	12770	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF240	450	850	0	0.693600	other_period
+1	hungary	12737	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.691363	other_period
+1	hungary	12759	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF063	450	750	0	0.690096	other_period
+1	hungary	12617	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.689547	other_period
+1	hungary	12787	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF240	450	850	0	0.689379	other_period
+1	hungary	12689	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.689125	other_period
+1	hungary	12764	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF060	400	750	0	0.688576	other_period
+1	hungary	12715	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.687141	other_period
+1	hungary	12687	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.687057	other_period
+1	hungary	12710	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.686424	other_period
+1	hungary	6462	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC004	566	772	0	0.684904	other_period
+1	hungary	12760	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	500	750	0	0.684862	other_period
+1	hungary	12742	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.683848	other_period
+1	hungary	12778	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF255	450	850	0	0.683848	other_period
+1	hungary	12642	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.683300	other_period
+1	hungary	9901	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC048	550	900	0	0.681780	other_period
+1	hungary	6508	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF274	450	850	0	0.680598	other_period
+1	hungary	12673	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.680176	other_period
+1	hungary	12650	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF063	550	900	0	0.676376	other_period
+1	hungary	12683	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.676376	other_period
+1	hungary	12735	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	750	0	0.676376	other_period
+1	hungary	12697	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.676123	other_period
+1	hungary	6518	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKO013	450	850	0	0.675954	other_period
+1	hungary	12668	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF025	550	900	0	0.673252	other_period
+1	hungary	12640	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.669368	other_period
+1	hungary	6476	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF066	450	700	0	0.669157	other_period
+1	hungary	12780	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF255	450	850	0	0.668524	other_period
+1	hungary	12678	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.666962	other_period
+1	hungary	12709	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.664049	other_period
+1	hungary	6496	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF224	450	750	0	0.662867	other_period
+1	hungary	12694	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.662825	other_period
+1	hungary	12633	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.662403	other_period
+1	hungary	12750	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.660250	other_period
+1	hungary	6520	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKO015	450	850	0	0.659026	other_period
+1	hungary	9911	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF266	450	850	0	0.658392	other_period
+1	hungary	12621	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.656746	other_period
+1	hungary	12645	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.656451	other_period
+1	hungary	12624	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.656408	other_period
+1	hungary	6472	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	A1809	550	900	0	0.655860	other_period
+1	hungary	12589	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.654424	other_period
+1	hungary	6482	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF101	450	700	0	0.654044	other_period
+1	hungary	12619	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.653875	other_period
+1	hungary	12660	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF060	450	850	0	0.652820	other_period
+1	hungary	6521	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKO018	450	850	0	0.652778	other_period
+1	hungary	12749	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.652651	other_period
+1	hungary	12623	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.650414	other_period
+1	hungary	12685	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.649865	other_period
+1	hungary	9904	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF057	450	750	0	0.646699	other_period
+1	hungary	6517	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKO012	450	850	0	0.640746	other_period
+1	hungary	12639	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	568	772	0	0.639395	other_period
+1	hungary	12744	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	500	800	0	0.639142	other_period
+1	hungary	12707	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.636863	other_period
+1	hungary	6488	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF177	450	700	0	0.635976	other_period
+1	hungary	12585	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.635427	other_period
+1	hungary	12613	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.632303	other_period
+1	hungary	6505	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF265	450	850	0	0.631586	other_period
+1	hungary	6463	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC006	550	800	0	0.629855	other_period
+1	hungary	12696	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	500	800	0	0.627786	other_period
+1	hungary	12761	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF060	450	850	0	0.625718	other_period
+1	hungary	6467	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF003	550	800	0	0.625253	other_period
+1	hungary	12628	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.621032	other_period
+1	hungary	12772	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF240	450	850	0	0.616895	other_period
+1	hungary	12646	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	750	0	0.614953	other_period
+1	hungary	6478	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF072	450	750	0	0.612378	other_period
+1	hungary	6468	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF006	550	900	0	0.610436	other_period
+1	hungary	12728	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.608578	other_period
+1	hungary	12634	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.608029	other_period
+1	hungary	6500	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF247	450	850	0	0.607692	other_period
+1	hungary	9909	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF169	550	900	0	0.606467	other_period
+1	hungary	12755	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.605792	other_period
+1	hungary	12721	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF050	450	700	0	0.605201	other_period
+1	hungary	12726	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.603934	other_period
+1	hungary	12609	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	500	800	0	0.602795	other_period
+1	hungary	12627	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF026	450	850	0	0.601824	other_period
+1	hungary	12703	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.601655	other_period
+1	hungary	12596	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.601106	other_period
+1	hungary	6522	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKO019	450	850	0	0.600346	other_period
+1	hungary	6470	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF021	550	900	0	0.595871	other_period
+1	hungary	12662	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.594478	other_period
+1	hungary	12732	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.593212	other_period
+1	hungary	12644	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF050	450	700	0	0.589539	other_period
+1	hungary	12680	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.589370	other_period
+1	hungary	12610	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.583122	other_period
+1	hungary	12723	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF050	450	700	0	0.580505	other_period
+1	hungary	12686	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.578436	other_period
+1	hungary	12717	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.574637	other_period
+1	hungary	12580	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	758	0	0.570289	other_period
+1	hungary	12786	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF165	450	850	0	0.570078	other_period
+1	hungary	6499	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF245	450	850	0	0.569318	other_period
+1	hungary	6487	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF161	450	850	0	0.566954	other_period
+1	hungary	12724	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.566616	other_period
+1	hungary	12776	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF253	450	850	0	0.566067	other_period
+1	hungary	9913	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKO005	450	850	0	0.563112	other_period
+1	hungary	12590	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.554205	other_period
+1	hungary	12652	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.553867	other_period
+1	hungary	12748	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.549772	other_period
+1	hungary	12682	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF115	450	700	0	0.534363	other_period
+1	hungary	12648	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.533266	other_period
+1	hungary	12698	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.530648	other_period
+1	hungary	9905	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF069	504	641	0	0.529973	other_period
+1	hungary	12576	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.526807	other_period
+1	hungary	12620	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	500	750	0	0.524738	other_period
+1	hungary	12763	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	500	750	0	0.521994	other_period
+1	hungary	12674	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.516548	other_period
+1	hungary	12636	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.514269	other_period
+1	hungary	12616	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	500	750	0	0.512285	other_period
+1	hungary	12670	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	580	770	0	0.511694	other_period
+1	hungary	6471	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	A1809	550	800	0	0.508823	other_period
+1	hungary	6491	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF202	450	750	0	0.506712	other_period
+1	hungary	6460	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC001	450	850	0	0.499958	other_period
+1	hungary	12784	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF240	450	850	0	0.497889	other_period
+1	hungary	12713	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.496834	other_period
+1	hungary	12657	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF060	400	750	0	0.495778	other_period
+1	hungary	12716	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.492570	other_period
+1	hungary	12746	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.491726	other_period
+1	hungary	12653	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF060	507	651	0	0.491050	other_period
+1	hungary	9908	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF154	550	800	0	0.479610	other_period
+1	hungary	12614	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.479019	other_period
+1	hungary	6485	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF137	477	636	0	0.476655	other_period
+1	hungary	12711	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.470365	other_period
+1	hungary	12775	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF240	450	850	0	0.468549	other_period
+1	hungary	12736	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.460740	other_period
+1	hungary	12655	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF060	450	700	0	0.453014	other_period
+1	hungary	12665	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF025	550	900	0	0.450735	other_period
+1	hungary	12658	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.448370	other_period
+1	hungary	12587	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	600	900	0	0.446049	other_period
+1	hungary	6513	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKO003	450	850	0	0.439210	other_period
+1	hungary	12745	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF115	450	700	0	0.434482	other_period
+1	hungary	12769	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF240	450	850	0	0.433975	other_period
+1	hungary	12739	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF060	400	750	0	0.428023	other_period
+1	hungary	6504	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF264	450	850	0	0.426081	other_period
+1	hungary	12612	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.425363	other_period
+1	hungary	12649	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	480	638	0	0.425152	other_period
+1	hungary	12751	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.418904	other_period
+1	hungary	12643	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF050	450	700	0	0.415020	other_period
+1	hungary	12757	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF060	450	850	0	0.412698	other_period
+1	hungary	12773	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF240	450	850	0	0.410419	other_period
+1	hungary	12651	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	572	772	0	0.406662	other_period
+1	hungary	9902	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF049	550	900	0	0.400160	other_period
+1	hungary	12637	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.397585	other_period
+1	hungary	12569	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	800	0	0.391464	other_period
+1	hungary	12675	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF106	450	700	0	0.387116	other_period
+1	hungary	6473	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF045	450	850	0	0.380108	other_period
+1	hungary	9914	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKO006	450	850	0	0.378462	other_period
+1	hungary	12654	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	450	700	0	0.370863	other_period
+1	hungary	12702	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	500	800	0	0.370525	other_period
+1	hungary	6493	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF206	450	700	0	0.356256	other_period
+1	hungary	6516	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKO010	450	850	0	0.347855	other_period
+1	hungary	12659	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF060	550	900	0	0.339581	other_period
+1	hungary	12676	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF103	450	700	0	0.322020	other_period
+1	hungary	12625	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF025	550	900	0	0.306400	other_period
+1	hungary	12756	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.298506	other_period
+1	hungary	12731	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.287487	other_period
+1	hungary	12622	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	553	673	0	0.281704	other_period
+1	hungary	12733	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF060	450	700	0	0.268659	other_period
+1	hungary	12671	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	500	800	0	0.264016	other_period
+1	hungary	6506	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKF269	450	850	0	0.258485	other_period
+1	hungary	12638	hungary|rákóczifalva-bagi-földek (jász-nagykun-szolnok coiunty, szolnok)	RKC002	550	900	0	0.258316	other_period
+1	italy	6379	italy|tivoli palazzo cianti (lazio, rome)	R969	1500	1700	1	0.940856	selected
+1	italy	9870	italy|villa magna (lazio, rome)	R65	950	1150	1	0.908392	selected
+1	italy	9861	italy|mausoleo di augusto (lazio, rome)	R31	161	535	1	0.905353	selected
+1	italy	6263	italy|marcellino & pietro (lazio, rome)	R136	200	500	1	0.895095	selected
+1	italy	6241	italy|palazzo della cancelleria (lazio, rome, campo marzio)	R1219	1321	1469	1	0.843127	selected
+1	italy	6181	italy|crypta balbi (lazio, rome)	R107	300	600	1	0.827930	selected
+1	italy	6242	italy|san ercolano (lazio, rome)	R122	300	600	1	0.810790	selected
+1	italy	6313	italy|celio (lazio, rome)	R36	300	600	1	0.778707	selected
+1	italy	7108	italy|tarquinia (lazio, viterbo)	TAQ009	795	1028	0	0.661770	selected
+1	italy	10662	italy|collegno (piedmont, turin)	CL102	450	650	0	0.661010	selected
+1	italy	7371	italy|venosa (basilicata, potenza)	VEN015	500	800	0	0.650076	selected
+1	italy	10667	italy|corona moltana/ zarau (sardinia, sassari, bonnanaro)	COR001	672	943	0	0.649696	selected
+1	italy	12518	italy|sant' imbenia (sardinia, sassari, porto conte)	R11833	148	378	1	0.648598	other_period
+1	italy	11257	italy|lilybaeum-necropoli monumentale (sicily, trapani, marsala)	I22000	108	404	0	0.639607	selected
+1	italy	6103	italy|poggio pelliccia (tuscany, grosseto)	POP001	672	972	0	0.631248	selected
+1	italy	5815	italy|herdonia (apulia, foggia, ordona)	ORD010	895	1156	1	0.630910	other_period
+1	italy	3610	italy|lilybaeum (sicily, trapani, marsala)	I24560	439	603	0	0.626857	selected
+1	italy	7657	italy|cancarro (apulia, foggia)	VK537	900	1300	1	0.626224	selected
+1	italy	7656	italy|san lorenzo (sud, puglia, foggia)	VK535	1115	1288	1	0.595323	quota
+1	italy	1464	italy|chiusi (tuscany, siena)	ETR010	600	1200	0	0.493541	quota
+1	italy	9792	italy|pesaro (marche, pesaro e urbino)	PF24	155	420	1	0.302347	quota
+1	italy	6719	italy|san nicola necropoli esterna (sardinia, sassari)	SNN003	1340	1611	0	0.293102	quota
+1	italy	5307	italy|marsiliana d'albegna (tuscany, grosseto)	MAS002	145	381	0	0.256459	quota
+1	italy	6353	italy|villa magna (lazio, rome)	R63	870	1010	1	0.907253	quota
+1	italy	6261	italy|marcellino & pietro (lazio, rome)	R133	200	500	1	0.849671	quota
+1	italy	6301	italy|mausoleo di augusto (lazio, rome)	R30	200	700	1	0.821935	quota
+1	italy	6244	italy|palazzo della cancelleria (lazio, rome, campo marzio)	R1221	1350	1500	1	0.781999	quota
+1	italy	6166	italy|crypta balbi (lazio, rome)	R105	300	600	1	0.749451	quota
+1	italy	6381	italy|tivoli palazzo cianti (lazio, rome)	R973	1500	1700	1	0.722349	quota
+1	italy	6224	italy|san ercolano (lazio, rome)	R117	300	600	1	0.685368	quota
+1	italy	1125	italy|collegno (piedmont, turin)	CL94	450	650	0	0.660925	quota
+1	italy	7109	italy|tarquinia (lazio, viterbo)	TAQ011	793	1022	0	0.584473	quota
+1	italy	7658	italy|cancarro (apulia, foggia)	VK538	900	1300	1	0.583713	quota
+1	italy	10666	italy|corona moltana/ zarau (sardinia, sassari, bonnanaro)	COR001	785	992	0	0.579872	component
+1	italy	6308	italy|celio (lazio, rome)	R35	300	600	1	0.532717	quota
+1	italy	1465	italy|chiusi (tuscany, siena)	ETR013	796	1023	0	0.479314	quota
+1	italy	10134	italy|venosa (basilicata, potenza)	VEN010	500	800	0	0.296690	quota
+1	italy	6011	italy|pesaro (marche, pesaro e urbino)	PF28	400	700	1	0.255530	quota
+1	italy	6354	italy|villa magna (lazio, rome)	R64	970	1150	1	0.903960	quota
+1	italy	6258	italy|marcellino & pietro (lazio, rome)	R130	200	500	1	0.809271	quota
+1	italy	6303	italy|mausoleo di augusto (lazio, rome)	R34	200	700	1	0.741261	quota
+1	italy	6253	italy|palazzo della cancelleria (lazio, rome, campo marzio)	R1287	1250	1500	1	0.738602	quota
+1	italy	6185	italy|crypta balbi (lazio, rome)	R108	300	600	1	0.732058	quota
+1	italy	1120	italy|collegno (piedmont, turin)	CL23	450	650	0	0.652524	quota
+1	italy	7105	italy|tarquinia (lazio, viterbo)	TAQ003	671	950	0	0.550068	quota
+1	italy	9849	italy|san ercolano (lazio, rome)	R118	300	600	1	0.542891	quota
+1	italy	10201	italy|cancarro (apulia, foggia)	VK536	900	1300	1	0.528327	quota
+1	italy	6380	italy|tivoli palazzo cianti (lazio, rome)	R970	1500	1700	1	0.520643	quota
+1	italy	1463	italy|chiusi (tuscany, siena)	ETR007	672	957	0	0.396361	quota
+1	italy	9869	italy|villa magna (lazio, rome)	R60	700	1000	1	0.893068	quota
+1	italy	6264	italy|marcellino & pietro (lazio, rome)	R137	200	500	1	0.796310	quota
+1	italy	6254	italy|palazzo della cancelleria (lazio, rome, campo marzio)	R1288	1250	1500	1	0.735225	quota
+1	italy	6171	italy|crypta balbi (lazio, rome)	R106	300	600	1	0.711711	quota
+1	italy	1119	italy|collegno (piedmont, turin)	CL121	450	650	0	0.650709	quota
+1	italy	12524	italy|mausoleo di augusto (lazio, rome)	R32	200	700	1	0.559313	quota
+1	italy	6240	italy|san ercolano (lazio, rome)	R121	300	600	1	0.518068	quota
+1	italy	7115	italy|tarquinia (lazio, viterbo)	TAQ022	923	1156	0	0.434017	quota
+1	italy	1466	italy|chiusi (tuscany, siena)	ETR014	887	1030	0	0.259625	quota
+1	italy	6352	italy|villa magna (lazio, rome)	R62	1000	1300	1	0.866684	quota
+1	italy	6262	italy|marcellino & pietro (lazio, rome)	R134	200	500	1	0.743034	quota
+1	italy	6255	italy|palazzo della cancelleria (lazio, rome, campo marzio)	R1290	1199	1400	1	0.729357	quota
+1	italy	1124	italy|collegno (piedmont, turin)	CL63	450	650	0	0.642984	quota
+1	italy	6155	italy|crypta balbi (lazio, rome)	R104	501	660	1	0.634710	quota
+1	italy	6239	italy|san ercolano (lazio, rome)	R120	300	600	1	0.470027	quota
+1	italy	6346	italy|villa magna (lazio, rome)	R55	1150	1450	1	0.831476	quota
+1	italy	6252	italy|palazzo della cancelleria (lazio, rome, campo marzio)	R1286	1309	1450	1	0.722476	quota
+1	italy	10655	italy|collegno (piedmont, turin)	CL145	450	650	0	0.640620	quota
+1	italy	6188	italy|crypta balbi (lazio, rome)	R110	300	600	1	0.572611	quota
+1	italy	6351	italy|villa magna (lazio, rome)	R61	1150	1450	1	0.826832	quota
+1	italy	9855	italy|palazzo della cancelleria (lazio, rome, campo marzio)	R1283	672	955	1	0.717199	quota
+1	italy	1121	italy|collegno (piedmont, turin)	CL30	450	650	0	0.633992	quota
+1	italy	9842	italy|crypta balbi (lazio, rome)	R109	300	600	1	0.444444	quota
+1	italy	6350	italy|villa magna (lazio, rome)	R59	720	990	1	0.807033	quota
+1	italy	6247	italy|palazzo della cancelleria (lazio, rome, campo marzio)	R1224	1350	1500	1	0.701959	quota
+1	italy	10661	italy|collegno (piedmont, turin)	CL102	450	650	0	0.631628	component
+1	italy	6345	italy|villa magna (lazio, rome)	R53	1150	1450	1	0.787487	quota
+1	italy	6251	italy|palazzo della cancelleria (lazio, rome, campo marzio)	R1285	878	1120	1	0.696977	quota
+1	italy	10654	italy|collegno (piedmont, turin)	CL145	450	650	0	0.623438	quota
+1	italy	6348	italy|villa magna (lazio, rome)	R57	1150	1450	1	0.747889	quota
+1	italy	6243	italy|palazzo della cancelleria (lazio, rome, campo marzio)	R1220	1350	1500	1	0.692840	quota
+1	italy	10657	italy|collegno (piedmont, turin)	CL47	450	650	0	0.593972	quota
+1	italy	6347	italy|villa magna (lazio, rome)	R56	1150	1450	1	0.651891	quota
+1	italy	9856	italy|palazzo della cancelleria (lazio, rome, campo marzio)	R1289	1250	1500	1	0.599249	quota
+1	italy	10664	italy|collegno (piedmont, turin)	CL145	450	650	0	0.588019	quota
+1	italy	10659	italy|collegno (piedmont, turin)	CL47	450	650	0	0.587555	quota
+1	italy	6344	italy|villa magna (lazio, rome)	R52	1150	1450	1	0.566912	quota
+1	italy	9853	italy|palazzo della cancelleria (lazio, rome, campo marzio)	R1225	1350	1500	1	0.545593	quota
+1	italy	1123	italy|collegno (piedmont, turin)	CL38	450	650	0	0.574637	quota
+1	italy	6245	italy|palazzo della cancelleria (lazio, rome, campo marzio)	R1223	1350	1500	1	0.480285	quota
+1	italy	10663	italy|collegno (piedmont, turin)	CL145	450	650	0	0.555471	quota
+1	italy	10656	italy|collegno (piedmont, turin)	CL145	450	650	0	0.534363	quota
+1	italy	10660	italy|collegno (piedmont, turin)	CL102	450	650	0	0.529340	component
+1	italy	1122	italy|collegno (piedmont, turin)	CL36	450	650	0	0.510216	quota
+1	italy	8549	italy|collegno (piedmont, turin)	CL25	450	650	0	0.509330	quota
+1	italy	10653	italy|collegno (piedmont, turin)	CL102	450	650	0	0.304416	component
+1	poland	12985	poland|bodzia (kuyavian-pomeranian province, wrocław county, brześć kujawski)	VK153	800	1100	1	0.819444	selected
+1	poland	5870	poland|niemcza (lower silesian province, dzierżoniów county, niemcza)	PCA0148	800	1000	1	0.537825	selected
+1	poland	5930	poland|dziekanowice-22 (greater poland province, gniezno, łubowo)	PCA0354	900	1200	1	0.517182	selected
+1	poland	9745	poland|ląd (greater poland province, słupca county, lądek)	PCA0194	900	1200	1	0.421901	selected
+1	poland	1544	poland|gródek	GRK011	582	880	0	0.417975	selected
+1	poland	5922	poland|ostrów lednicki (greater poland province, gniezno county, łubowo)	PCA0340	900	1200	1	0.395517	selected
+1	poland	5875	poland|markowice (kuyavian-pomeranian province, mogilno county, strzelno)	PCA0157	900	1200	1	0.395263	selected
+1	poland	5878	poland|łęgowo (greater poland province, wągrowiec)	PCA0167	900	1200	1	0.356383	selected
+1	poland	9755	poland|płońsk (masovian province, płońsk county)	PCA0317	900	1200	1	0.272627	selected
+1	poland	12987	poland|bodzia (kuyavian-pomeranian province, wrocław county, brześć kujawski)	VK153	800	1100	1	0.519841	component
+1	poland	5860	poland|niemcza (lower silesian province, dzierżoniów county, niemcza)	PCA0124	800	1000	1	0.463737	selected
+1	poland	1542	poland|gródek	GRK008	577	877	0	0.404677	selected
+1	poland	5926	poland|ostrów lednicki (greater poland province, gniezno county, łubowo)	PCA0344	900	1200	1	0.367190	selected
+1	poland	12988	poland|bodzia (kuyavian-pomeranian province, wrocław county, brześć kujawski)	VK155	800	1100	1	0.465257	selected
+1	poland	1549	poland|gródek	GRK018	134	381	0	0.402904	selected
+1	poland	9760	poland|ostrów lednicki (greater poland province, gniezno county, łubowo)	PCA0339	900	1200	1	0.354188	selected
+1	poland	5866	poland|niemcza (lower silesian province, dzierżoniów county, niemcza)	PCA0137	800	1000	1	0.320289	selected
+1	poland	10801	poland|gródek	GRK001	932	1159	0	0.401427	quota
+1	poland	5925	poland|ostrów lednicki (greater poland province, gniezno county, łubowo)	PCA0343	900	1200	1	0.281915	quota
+1	poland	5868	poland|niemcza (lower silesian province, dzierżoniów county, niemcza)	PCA0140	800	1000	1	0.272248	quota
+1	poland	10798	poland|gródek	GRK001	936	1164	0	0.399696	quota
+1	poland	5861	poland|niemcza (lower silesian province, dzierżoniów county, niemcza)	PCA0126	800	1000	1	0.253208	quota
+1	poland	1552	poland|gródek	GRK021	125	428	0	0.399316	quota
+1	poland	1548	poland|gródek	GRK016	152	416	0	0.398852	quota
+1	poland	1547	poland|gródek	GRK015	604	884	0	0.397881	quota
+1	poland	1541	poland|gródek	GRK007	895	1154	0	0.389649	quota
+1	poland	1545	poland|gródek	GRK013	576	876	0	0.387411	quota
+1	poland	1546	poland|gródek	GRK014	605	884	0	0.386567	quota
+1	poland	10799	poland|gródek	GRK005	939	1185	0	0.385892	quota
+1	poland	1554	poland|gródek	GRK023	145	402	0	0.384076	quota
+1	poland	1550	poland|gródek	GRK019	156	530	0	0.381797	quota
+1	poland	1551	poland|gródek	GRK020	139	401	0	0.373269	quota
+1	poland	1539	poland|gródek	GRK003	1371	1636	0	0.370990	quota
+1	poland	10800	poland|gródek	GRK005	939	1162	0	0.362082	quota
+1	poland	1540	poland|gródek	GRK004	672	973	0	0.352795	quota
+1	poland	1555	poland|gródek	GRK024	200	500	0	0.338948	quota
+1	poland	8644	poland|gródek	GRK009	924	1157	0	0.307202	quota
+1	poland	1543	poland|gródek	GRK010	570	821	0	0.286896	quota
+1	ukraine	7659	ukraine|lutsk (volyn oblast, lutsk district, lutsk municipality)	VK541	1100	1300	1	0.780480	selected
+1	ukraine	13023	ukraine|shestovytsia (chernihiv oblast, chernihiv district, kyjinka municipality)	VK539	800	1200	1	0.674477	selected
+1	ukraine	7291	ukraine|zvenihorod (lviv)	UKR166	1000	1300	1	0.671057	selected
+1	ukraine	7279	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	UKR134	700	900	1	0.609845	selected
+1	ukraine	7254	ukraine|kumy (kharkiv oblast, krasnohrad district, krasnohrad municipality)	UKR056	891	1149	1	0.593929	other_period
+1	ukraine	10202	ukraine|chernigіv (chernihiv oblast, chernihiv district, chernihiv municipality)	VK542	900	1100	1	0.585824	selected
+1	ukraine	7240	ukraine|mamay-gora (steppe, northern black sea region, zaporizhzhia)	UKR017	1300	1500	1	0.566152	selected
+1	ukraine	7264	ukraine|zolochiv (forest-steppe, siversky donets basin, kharkiv)	UKR102-I	200	400	1	0.565434	selected
+1	ukraine	10104	ukraine|donets hillfort (forest-steppe, siversky donets basin, kharkiv)	UKR068	1100	1400	1	0.562521	selected
+1	ukraine	7273	ukraine|shуshakу (forest-steppe, left bank of dnipro, poltava)	UKR123-I	200	400	1	0.533350	selected
+1	ukraine	7285	ukraine|bochkove (forest-steppe, siversky donets basin, kharkiv)	UKR143	700	900	1	0.443811	selected
+1	ukraine	11803	ukraine|korolivka (korolówka)	KRW006	1100	1300	0	0.413205	selected
+1	ukraine	10113	ukraine|vypovziv (lower desna, left bank of dniprо, chernigiv)	UKR164	1500	1800	1	0.380024	selected
+1	ukraine	5995	ukraine|pidhirtsi (podhorce)	PDH009	900	1300	0	0.361449	selected
+1	ukraine	7247	ukraine|mamay-surka (steppe, northern black sea region, zaporizhzhia)	UKR028-I	1200	1400	1	0.349544	selected
+1	ukraine	7250	ukraine|lehedzyne (cherkasy oblast, zvenyhorodka district, talne municipality)	UKR045	200	400	1	0.333671	selected
+1	ukraine	7257	ukraine|ploske (forest-steppe, siversky donets basin, donetsk)	UKR074-I	1100	1400	1	0.294959	selected
+1	ukraine	7246	ukraine|velyka znamianka (steppe, northern black sea region, zaporizhzhia)	UKR027	1000	1200	1	0.290358	quota
+1	ukraine	13024	ukraine|shestovytsia (chernihiv oblast, chernihiv district, kyjinka municipality)	VK539	800	1200	1	0.495652	component
+1	ukraine	7243	ukraine|mamay-gora (steppe, northern black sea region, zaporizhzhia)	UKR021-I	1300	1500	1	0.490713	quota
+1	ukraine	10105	ukraine|donets hillfort (forest-steppe, siversky donets basin, kharkiv)	UKR069	1100	1400	1	0.456096	quota
+1	ukraine	11805	ukraine|korolivka (korolówka)	KRW006	1100	1300	0	0.411094	component
+1	ukraine	7280	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	UKR135-I	700	900	1	0.383823	quota
+1	ukraine	5996	ukraine|pidhirtsi (podhorce)	PDH010	900	1300	0	0.358578	quota
+1	ukraine	7286	ukraine|bochkove (forest-steppe, siversky donets basin, kharkiv)	UKR144-I	571	874	1	0.338399	quota
+1	ukraine	7271	ukraine|shуshakу (forest-steppe, left bank of dnipro, poltava)	UKR121	200	400	1	0.326241	quota
+1	ukraine	7242	ukraine|mamay-gora (steppe, northern black sea region, zaporizhzhia)	UKR020	1300	1500	1	0.479652	quota
+1	ukraine	5013	ukraine|korolivka (korolówka)	KRW008	1100	1300	0	0.410588	quota
+1	ukraine	7281	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	UKR136	700	900	1	0.373734	quota
+1	ukraine	5997	ukraine|pidhirtsi (podhorce)	PDH012	900	1300	0	0.347264	quota
+1	ukraine	7272	ukraine|shуshakу (forest-steppe, left bank of dnipro, poltava)	UKR122-I	200	400	1	0.315096	quota
+1	ukraine	7245	ukraine|mamay-gora (steppe, northern black sea region, zaporizhzhia)	UKR024	1300	1500	1	0.443094	quota
+1	ukraine	5009	ukraine|korolivka (korolówka)	KRW001	1100	1300	0	0.405902	quota
+1	ukraine	7282	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	UKR137	700	900	1	0.341903	quota
+1	ukraine	9785	ukraine|pidhirtsi (podhorce)	PDH008	900	1300	0	0.326537	quota
+1	ukraine	7274	ukraine|shуshakу (forest-steppe, left bank of dnipro, poltava)	UKR125_Saag	200	400	1	0.300279	quota
+1	ukraine	5017	ukraine|korolivka (korolówka)	KRW014	1100	1300	0	0.367697	quota
+1	ukraine	7244	ukraine|mamay-gora (steppe, northern black sea region, zaporizhzhia)	UKR022	1300	1500	1	0.356130	quota
+1	ukraine	7283	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	UKR138-I	700	900	1	0.328056	quota
+1	ukraine	5993	ukraine|pidhirtsi (podhorce)	PDH006	900	1300	0	0.305007	quota
+1	ukraine	7276	ukraine|shуshakу (forest-steppe, left bank of dnipro, poltava)	UKR129	145	401	1	0.269292	quota
+1	ukraine	5012	ukraine|korolivka (korolówka)	KRW005	1100	1300	0	0.358620	quota
+1	ukraine	7236	ukraine|mamay-gora (steppe, northern black sea region, zaporizhzhia)	UKR012-I	1000	1450	1	0.347180	quota
+1	ukraine	7284	ukraine|verkhnii saltiv (forest-steppe, siversky donets basin, kharkiv)	UKR139	571	874	1	0.309904	quota
+1	ukraine	5994	ukraine|pidhirtsi (podhorce)	PDH007	900	1100	0	0.303487	quota
+1	ukraine	11802	ukraine|korolivka (korolówka)	KRW003	1100	1300	0	0.344943	quota
+1	ukraine	7239	ukraine|mamay-gora (steppe, northern black sea region, zaporizhzhia)	UKR016	1300	1500	1	0.302938	quota
+1	ukraine	5011	ukraine|korolivka (korolówka)	KRW004	1100	1300	0	0.336457	quota
+1	ukraine	7241	ukraine|mamay-gora (steppe, northern black sea region, zaporizhzhia)	UKR018-I	1300	1500	1	0.253082	quota
+1	ukraine	5014	ukraine|korolivka (korolówka)	KRW009	1100	1300	0	0.287445	quota
+1	ukraine	11804	ukraine|korolivka (korolówka)	KRW003	1100	1300	0	0.264395	quota
+1	united_kingdom	268	united kingdom|balintore (scotland)	BAL003_Flink	319	538	1	0.999451	selected
+1	united_kingdom	6122	united kingdom|cambridgeshire (england)	PSN31_J05	1450	1900	1	0.999029	selected
+1	united_kingdom	1750	united kingdom|oakington (england, south cambridgeshire)	I0774	316	545	1	0.985393	selected
+1	united_kingdom	12811	united kingdom|norwich (england, norwich, chapelfield shopping center, well shaft)	I13862	1050	1250	1	0.963948	component
+1	united_kingdom	1691	united kingdom|hinxton quarry (england, south cambridgeshire, east anglia)	I0157	565	775	1	0.944149	selected
+1	united_kingdom	7429	united kingdom|st john's college oxford (england, oxford)	VK166	750	1000	1	0.857734	selected
+1	united_kingdom	7770	united kingdom|winterbourne kingston (england, dorset)	WBK25	165	539	1	0.758063	selected
+1	united_kingdom	3237	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I20644	300	600	0	0.696851	selected
+1	united_kingdom	2785	united kingdom|norton east mill/bishops mill (england, north yorkshire, stockton-on-tees, norton)	I17276	400	600	0	0.678656	selected
+1	united_kingdom	10188	united kingdom|ridgeway hill mass grave (england, dorset, weymouth)	VK449	850	1050	1	0.643533	selected
+1	united_kingdom	7445	united kingdom|buckquoy (scotland, orkney)	VK201	315	571	1	0.640662	selected
+1	united_kingdom	5220	united kingdom|lundin links (scotland)	LUN004	306	543	1	0.609802	selected
+1	united_kingdom	11009	united kingdom|rookery hill (england, sussex, bishopstone)	I14534	400	700	0	0.607987	selected
+1	united_kingdom	2374	united kingdom|hollow banks (england, scorton)	I14095	320	545	0	0.605159	selected
+1	united_kingdom	2702	united kingdom|wolverton (england, buckinghamshire)	I16510	491	661	0	0.601148	selected
+1	united_kingdom	7431	united kingdom|balladoole (isle of man)	VK170	700	1000	1	0.598109	selected
+1	united_kingdom	7448	united kingdom|newark deerness (scotland, orkney)	VK205	750	1000	1	0.593676	selected
+1	united_kingdom	4826	united kingdom|rosemarkie cave (scotland, black isle)	KD001	341	641	1	0.549265	quota
+1	united_kingdom	8971	united kingdom|olive street (england, durham, hartlepool)	I17277	500	900	0	0.490164	quota
+1	united_kingdom	10154	united kingdom|brough road birsay (scotland, orkney)	VK207	780	1160	1	0.416962	quota
+1	united_kingdom	9096	united kingdom|worth matravers (england, dorset)	I11568	400	700	0	0.369639	quota
+1	united_kingdom	1753	united kingdom|linton (england, cambridgeshire)	I0791	500	950	0	0.272965	quota
+1	united_kingdom	1751	united kingdom|oakington (england, south cambridgeshire)	I0777	319	548	1	0.981636	quota
+1	united_kingdom	1692	united kingdom|hinxton quarry (england, south cambridgeshire, east anglia)	I0159	543	821	1	0.933511	quota
+1	united_kingdom	12812	united kingdom|norwich (england, norwich, chapelfield shopping center, well shaft)	I13862	1050	1250	1	0.915738	component
+1	united_kingdom	4755	united kingdom|cambridgeshire (england)	J45	1450	1900	1	0.864277	quota
+1	united_kingdom	9704	united kingdom|norton east mill/bishops mill (england, north yorkshire, stockton-on-tees, norton)	NO3423	500	900	1	0.674097	quota
+1	united_kingdom	11213	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I11588	300	600	0	0.665358	quota
+1	united_kingdom	7771	united kingdom|winterbourne kingston (england, dorset)	WBK26	160	538	1	0.632177	quota
+1	united_kingdom	7473	united kingdom|ridgeway hill mass grave (england, dorset, weymouth)	VK256	850	1050	1	0.631332	quota
+1	united_kingdom	7446	united kingdom|buckquoy (scotland, orkney)	VK202	800	1000	0	0.630530	quota
+1	united_kingdom	8942	united kingdom|wolverton (england, buckinghamshire)	I16509	500	670	0	0.600135	quota
+1	united_kingdom	10148	united kingdom|st john's college oxford (england, oxford)	VK173	750	1000	1	0.588948	quota
+1	united_kingdom	11012	united kingdom|rookery hill (england, sussex, bishopstone)	I14534	400	700	0	0.588188	component
+1	united_kingdom	10153	united kingdom|newark deerness (scotland, orkney)	VK204	800	1000	1	0.543904	quota
+1	united_kingdom	2370	united kingdom|hollow banks (england, scorton)	I14088	335	587	0	0.356763	quota
+1	united_kingdom	12813	united kingdom|norwich (england, norwich, chapelfield shopping center, well shaft)	I13862	1050	1250	1	0.853892	component
+1	united_kingdom	8697	united kingdom|oakington (england, south cambridgeshire)	I0769	326	575	1	0.841988	quota
+1	united_kingdom	4749	united kingdom|cambridgeshire (england)	J27	1450	1900	1	0.838568	quota
+1	united_kingdom	9097	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I20640	300	600	0	0.654255	quota
+1	united_kingdom	7479	united kingdom|ridgeway hill mass grave (england, dorset, weymouth)	VK262	850	1050	1	0.592072	quota
+1	united_kingdom	7432	united kingdom|st john's college oxford (england, oxford)	VK172	750	1000	1	0.588441	quota
+1	united_kingdom	1694	united kingdom|hinxton quarry (england, south cambridgeshire, east anglia)	I0161	586	883	0	0.563788	quota
+1	united_kingdom	7769	united kingdom|winterbourne kingston (england, dorset)	WBK24	158	539	1	0.558722	quota
+1	united_kingdom	8874	united kingdom|rookery hill (england, sussex, bishopstone)	I14542	400	700	0	0.528791	quota
+1	united_kingdom	2783	united kingdom|norton east mill/bishops mill (england, north yorkshire, stockton-on-tees, norton)	I17271	500	900	0	0.527482	quota
+1	united_kingdom	2701	united kingdom|wolverton (england, buckinghamshire)	I16508	507	774	0	0.522670	quota
+1	united_kingdom	2371	united kingdom|hollow banks (england, scorton)	I14089	441	604	0	0.345914	quota
+1	united_kingdom	13100	united kingdom|cambridgeshire (england)	cambridgeshire911	900	1500	1	0.838019	quota
+1	united_kingdom	1749	united kingdom|oakington (england, south cambridgeshire)	I0773	306	543	0	0.675954	quota
+1	united_kingdom	3242	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I20668	300	600	0	0.639522	quota
+1	united_kingdom	7476	united kingdom|ridgeway hill mass grave (england, dorset, weymouth)	VK259	850	1050	1	0.590257	quota
+1	united_kingdom	12990	united kingdom|st john's college oxford (england, oxford)	VK167	750	1000	1	0.587555	quota
+1	united_kingdom	2418	united kingdom|rookery hill (england, sussex, bishopstone)	I14538	400	700	0	0.523092	quota
+1	united_kingdom	2784	united kingdom|norton east mill/bishops mill (england, north yorkshire, stockton-on-tees, norton)	I17274	400	600	0	0.494892	quota
+1	united_kingdom	4754	united kingdom|cambridgeshire (england)	J44	1450	1900	1	0.729821	quota
+1	united_kingdom	9099	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I20658	300	600	0	0.638256	quota
+1	united_kingdom	5760	united kingdom|oakington (england, south cambridgeshire)	OAI016	300	700	0	0.575650	quota
+1	united_kingdom	10144	united kingdom|st john's college oxford (england, oxford)	VK146	750	1000	1	0.573835	quota
+1	united_kingdom	7478	united kingdom|ridgeway hill mass grave (england, dorset, weymouth)	VK261	850	1050	1	0.539725	quota
+1	united_kingdom	11011	united kingdom|rookery hill (england, sussex, bishopstone)	I14535	400	700	0	0.510427	quota
+1	united_kingdom	2782	united kingdom|norton east mill/bishops mill (england, north yorkshire, stockton-on-tees, norton)	I17270	500	900	0	0.485562	quota
+1	united_kingdom	8034	united kingdom|cambridgeshire (england)	cambridgeshire751	900	1500	1	0.715468	quota
+1	united_kingdom	11214	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I11588	300	600	0	0.631163	quota
+1	united_kingdom	7424	united kingdom|st john's college oxford (england, oxford)	VK151	750	1000	1	0.572146	quota
+1	united_kingdom	7475	united kingdom|ridgeway hill mass grave (england, dorset, weymouth)	VK258	850	1050	1	0.539598	quota
+1	united_kingdom	8970	united kingdom|norton east mill/bishops mill (england, north yorkshire, stockton-on-tees, norton)	I17275	400	600	0	0.484676	quota
+1	united_kingdom	11010	united kingdom|rookery hill (england, sussex, bishopstone)	I14535	400	700	0	0.478470	quota
+1	united_kingdom	9712	united kingdom|oakington (england, south cambridgeshire)	OAI004	300	600	1	0.434988	quota
+1	united_kingdom	7981	united kingdom|cambridgeshire (england)	cambridgeshire1155	900	1500	1	0.713357	quota
+1	united_kingdom	3240	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I20659	300	600	0	0.622340	quota
+1	united_kingdom	7428	united kingdom|st john's college oxford (england, oxford)	VK165	750	1000	1	0.560157	quota
+1	united_kingdom	7474	united kingdom|ridgeway hill mass grave (england, dorset, weymouth)	VK257	850	1050	1	0.528664	quota
+1	united_kingdom	5756	united kingdom|oakington (england, south cambridgeshire)	OAI007	300	600	1	0.398007	quota
+1	united_kingdom	2419	united kingdom|rookery hill (england, sussex, bishopstone)	I14539	400	700	0	0.294157	quota
+1	united_kingdom	4739	united kingdom|cambridgeshire (england)	J02	1450	1900	1	0.711162	quota
+1	united_kingdom	9100	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I20660	300	600	0	0.610056	quota
+1	united_kingdom	7420	united kingdom|st john's college oxford (england, oxford)	VK145	750	1000	1	0.556147	quota
+1	united_kingdom	7477	united kingdom|ridgeway hill mass grave (england, dorset, weymouth)	VK260	850	1050	1	0.495145	quota
+1	united_kingdom	5753	united kingdom|oakington (england, south cambridgeshire)	OAI003	300	600	1	0.260089	quota
+1	united_kingdom	4750	united kingdom|cambridgeshire (england)	J32_Hui	1450	1900	1	0.706223	quota
+1	united_kingdom	3244	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I20670	300	600	0	0.604441	quota
+1	united_kingdom	7423	united kingdom|st john's college oxford (england, oxford)	VK150	750	1000	1	0.545086	quota
+1	united_kingdom	10279	united kingdom|cambridgeshire (england)	cambridgeshire68	900	1500	1	0.664218	quota
+1	united_kingdom	3248	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I20678	300	600	0	0.548928	quota
+1	united_kingdom	7435	united kingdom|st john's college oxford (england, oxford)	VK177	750	1000	1	0.539767	quota
+1	united_kingdom	8017	united kingdom|cambridgeshire (england)	cambridgeshire62	900	1500	1	0.593170	quota
+1	united_kingdom	3235	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I20641	300	600	0	0.545930	quota
+1	united_kingdom	7419	united kingdom|st john's college oxford (england, oxford)	VK143	750	1000	1	0.536601	quota
+1	united_kingdom	8002	united kingdom|cambridgeshire (england)	cambridgeshire495	900	1500	1	0.574004	quota
+1	united_kingdom	1983	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I11589	300	600	0	0.534954	quota
+1	united_kingdom	7433	united kingdom|st john's college oxford (england, oxford)	VK174	750	1000	1	0.516000	quota
+1	united_kingdom	10274	united kingdom|cambridgeshire (england)	cambridgeshire47	900	1500	1	0.547915	quota
+1	united_kingdom	7436	united kingdom|st john's college oxford (england, oxford)	VK178	750	1000	1	0.499282	quota
+1	united_kingdom	1982	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I11587	300	600	0	0.459220	quota
+1	united_kingdom	10273	united kingdom|cambridgeshire (england)	cambridgeshire416	900	1500	1	0.545171	quota
+1	united_kingdom	12989	united kingdom|st john's college oxford (england, oxford)	VK167	750	1000	1	0.498607	quota
+1	united_kingdom	8760	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I11590	300	600	0	0.454238	quota
+1	united_kingdom	4743	united kingdom|cambridgeshire (england)	J12	1450	1900	1	0.541836	quota
+1	united_kingdom	7434	united kingdom|st john's college oxford (england, oxford)	VK175	750	1000	1	0.484296	quota
+1	united_kingdom	3245	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I20673	300	600	0	0.439083	quota
+1	united_kingdom	7992	united kingdom|cambridgeshire (england)	cambridgeshire259	900	1500	1	0.537234	quota
+1	united_kingdom	7421	united kingdom|st john's college oxford (england, oxford)	VK147	750	1000	1	0.475726	quota
+1	united_kingdom	1980	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I11585	300	600	0	0.392857	quota
+1	united_kingdom	4748	united kingdom|cambridgeshire (england)	J23	1450	1900	1	0.526342	quota
+1	united_kingdom	3234	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I20639	300	600	0	0.369681	quota
+1	united_kingdom	4753	united kingdom|cambridgeshire (england)	J42	1450	1900	1	0.525076	quota
+1	united_kingdom	11212	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I11588	300	600	0	0.360605	quota
+1	united_kingdom	8010	united kingdom|cambridgeshire (england)	cambridgeshire514	900	1500	1	0.507008	quota
+1	united_kingdom	1981	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I11586	300	600	0	0.353512	quota
+1	united_kingdom	4766	united kingdom|cambridgeshire (england)	J89	1450	1900	1	0.505361	quota
+1	united_kingdom	8758	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I11583	300	600	0	0.323286	quota
+1	united_kingdom	10289	united kingdom|cambridgeshire (england)	cambridgeshire90	900	1500	1	0.504559	quota
+1	united_kingdom	3246	united kingdom|west heslerton (england, north yorkshire, vale of pickering)	I20675	300	600	0	0.290442	quota
+1	united_kingdom	9495	united kingdom|cambridgeshire (england)	J63	1450	1900	1	0.503884	quota
+1	united_kingdom	9491	united kingdom|cambridgeshire (england)	J48	1450	1900	1	0.502575	quota
+1	united_kingdom	8052	united kingdom|cambridgeshire (england)	cambridgeshire916	900	1500	1	0.490079	quota
+1	united_kingdom	13107	united kingdom|cambridgeshire (england)	cambridgeshire905	900	1500	1	0.482438	quota
+1	united_kingdom	8049	united kingdom|cambridgeshire (england)	cambridgeshire931	900	1500	1	0.480243	quota
+1	united_kingdom	8050	united kingdom|cambridgeshire (england)	cambridgeshire937	900	1500	1	0.479399	quota
+1	united_kingdom	8054	united kingdom|cambridgeshire (england)	cambridgeshire946	900	1500	1	0.478048	quota
+1	united_kingdom	13102	united kingdom|cambridgeshire (england)	cambridgeshire911	900	1500	1	0.471631	quota
+1	united_kingdom	8025	united kingdom|cambridgeshire (england)	cambridgeshire730	900	1500	1	0.470745	quota
+1	united_kingdom	13099	united kingdom|cambridgeshire (england)	cambridgeshire905	900	1500	1	0.469943	quota
+1	united_kingdom	7984	united kingdom|cambridgeshire (england)	cambridgeshire1217	900	1500	1	0.469732	quota
+1	united_kingdom	4758	united kingdom|cambridgeshire (england)	J60	1450	1900	1	0.469267	quota
+1	united_kingdom	4747	united kingdom|cambridgeshire (england)	J22	1450	1900	1	0.467156	quota
+1	united_kingdom	10293	united kingdom|cambridgeshire (england)	cambridgeshire969	900	1500	1	0.466945	quota
+1	united_kingdom	8032	united kingdom|cambridgeshire (england)	cambridgeshire75	900	1500	1	0.461795	quota
+1	united_kingdom	8043	united kingdom|cambridgeshire (england)	cambridgeshire912	900	1500	1	0.461668	quota
+1	united_kingdom	8057	united kingdom|cambridgeshire (england)	cambridgeshire957	900	1500	1	0.460613	quota
+1	united_kingdom	4764	united kingdom|cambridgeshire (england)	J77	1450	1900	1	0.456814	quota
+1	united_kingdom	10280	united kingdom|cambridgeshire (england)	cambridgeshire700	900	1500	1	0.453690	quota
+1	united_kingdom	7983	united kingdom|cambridgeshire (england)	cambridgeshire120	900	1500	1	0.441278	quota
+1	united_kingdom	13108	united kingdom|cambridgeshire (england)	cambridgeshire934	900	1500	1	0.438365	quota
+1	united_kingdom	9498	united kingdom|cambridgeshire (england)	J80	1450	1900	1	0.436339	quota
+1	united_kingdom	4765	united kingdom|cambridgeshire (england)	J83	1450	1900	1	0.435537	quota
+1	united_kingdom	8024	united kingdom|cambridgeshire (england)	cambridgeshire727	900	1500	1	0.435495	quota
+1	united_kingdom	10285	united kingdom|cambridgeshire (england)	cambridgeshire732	900	1500	1	0.434439	quota
+1	united_kingdom	13104	united kingdom|cambridgeshire (england)	cambridgeshire934	900	1500	1	0.431780	quota
+1	united_kingdom	7985	united kingdom|cambridgeshire (england)	cambridgeshire1268	900	1500	1	0.429880	quota
+1	united_kingdom	7999	united kingdom|cambridgeshire (england)	cambridgeshire412	900	1500	1	0.428783	quota
+1	united_kingdom	8031	united kingdom|cambridgeshire (england)	cambridgeshire748	900	1500	1	0.427727	quota
+1	united_kingdom	4771	united kingdom|cambridgeshire (england)	JDS132	1450	1900	1	0.422155	quota
+1	united_kingdom	8021	united kingdom|cambridgeshire (england)	cambridgeshire719	900	1500	1	0.416413	quota
+1	united_kingdom	8001	united kingdom|cambridgeshire (england)	cambridgeshire417	900	1500	1	0.407042	quota
+1	united_kingdom	7986	united kingdom|cambridgeshire (england)	cambridgeshire1271	900	1500	1	0.402693	quota
+1	united_kingdom	4757	united kingdom|cambridgeshire (england)	J51	1450	1900	1	0.401807	quota
+1	united_kingdom	13096	united kingdom|cambridgeshire (england)	cambridgeshire702	900	1500	1	0.391844	quota
+1	united_kingdom	8023	united kingdom|cambridgeshire (england)	cambridgeshire725	900	1500	1	0.383274	quota
+1	united_kingdom	8013	united kingdom|cambridgeshire (england)	cambridgeshire520	900	1500	1	0.375211	quota
+1	united_kingdom	4741	united kingdom|cambridgeshire (england)	J10	1450	1900	1	0.368414	quota
+1	united_kingdom	10290	united kingdom|cambridgeshire (england)	cambridgeshire909	900	1500	1	0.368077	quota
+1	united_kingdom	8007	united kingdom|cambridgeshire (england)	cambridgeshire510	900	1500	1	0.367992	quota
+1	united_kingdom	8434	united kingdom|cambridgeshire (england)	CAM009	1450	1900	1	0.366304	quota
+1	united_kingdom	4763	united kingdom|cambridgeshire (england)	J73	1450	1900	1	0.362251	quota
+1	united_kingdom	651	united kingdom|cambridgeshire (england)	CAM010	1450	1900	1	0.351697	quota
+1	united_kingdom	4773	united kingdom|cambridgeshire (england)	JDS155	1450	1900	1	0.344816	quota
+1	united_kingdom	650	united kingdom|cambridgeshire (england)	CAM008	1450	1900	1	0.331434	quota
+1	united_kingdom	8015	united kingdom|cambridgeshire (england)	cambridgeshire527	900	1500	1	0.330927	quota
+1	united_kingdom	8008	united kingdom|cambridgeshire (england)	cambridgeshire511	900	1500	1	0.329998	quota
+1	united_kingdom	7997	united kingdom|cambridgeshire (england)	cambridgeshire409	900	1500	1	0.313070	quota
+1	united_kingdom	8009	united kingdom|cambridgeshire (england)	cambridgeshire512	900	1500	1	0.308722	quota
+1	united_kingdom	649	united kingdom|cambridgeshire (england)	CAM003_Hui	1450	1900	1	0.300152	quota
+1	united_kingdom	7996	united kingdom|cambridgeshire (england)	cambridgeshire407	900	1500	1	0.295213	quota
+1	united_kingdom	7990	united kingdom|cambridgeshire (england)	cambridgeshire190	900	1500	1	0.294200	quota
+1	united_kingdom	7993	united kingdom|cambridgeshire (england)	cambridgeshire28	900	1500	1	0.290865	quota
+1	united_kingdom	8003	united kingdom|cambridgeshire (england)	cambridgeshire496	900	1500	1	0.287234	quota
+1	united_kingdom	6123	united kingdom|cambridgeshire (england)	PSN509	1450	1900	1	0.268068	quota
+1	united_kingdom	8000	united kingdom|cambridgeshire (england)	cambridgeshire414	900	1500	1	0.256248	quota
+1	united_kingdom	8047	united kingdom|cambridgeshire (england)	cambridgeshire920	900	1500	1	0.251140	quota
+1	georgia	1491	georgia|fiqris gora (tbilisi)	FQR006	200	450	0	0.411727	selected
+1	georgia	12409	georgia|nedzikhi (dusheti municipality)	DZN004	150	400	0	0.408139	selected
+1	georgia	11765	georgia|klde (akhaltsikhe municipality)	KLD007	200	600	0	0.398134	selected
+1	georgia	4899	georgia|khimshiaant (dusheti municipality)	KIM002	100	400	0	0.395432	selected
+1	georgia	1390	georgia|dzinvali (dusheti municipality)	DZN012	400	800	0	0.391169	selected
+1	georgia	8599	georgia|zhinvali (dusheti municipality)	DZN008	250	600	0	0.386018	selected
+1	georgia	6690	georgia|samtavro (mtskheta district)	SMT019	314	537	0	0.383570	selected
+1	georgia	5461	georgia|manavi (sagarejo municipality)	MVI002	322	542	0	0.377322	selected
+1	georgia	7036	georgia|samshvilde (tetritsqaro municipality, kvemo kartli)	SVL016	300	900	0	0.377069	selected
+1	georgia	4876	georgia|khuntsi (martvili municipality)	KHT001	676	975	0	0.364362	selected
+1	georgia	8626	georgia|fiqris gora (tbilisi)	FQR004	300	600	0	0.405733	selected
+1	georgia	9671	georgia|nedzikhi (dusheti municipality)	DZN004	159	415	0	0.404086	component
+1	georgia	4908	georgia|klde (akhaltsikhe municipality)	KLD002	335	578	0	0.388340	selected
+1	georgia	6684	georgia|samtavro (mtskheta district)	SMT003	145	374	0	0.373480	selected
+1	georgia	4900	georgia|khimshiaant (dusheti municipality)	KIM004	100	400	0	0.368288	selected
+1	georgia	1386	georgia|zhinvali (dusheti municipality)	DZN002	300	500	0	0.363771	selected
+1	georgia	10042	georgia|samshvilde (tetritsqaro municipality, kvemo kartli)	SVL007	300	900	0	0.341692	selected
+1	georgia	11759	georgia|khuntsi (martvili municipality)	KHT001	578	877	0	0.318896	component
+1	georgia	12410	georgia|nedzikhi (dusheti municipality)	DZN004	150	400	0	0.392351	component
+1	georgia	4909	georgia|klde (akhaltsikhe municipality)	KLD003	200	600	0	0.387200	quota
+1	georgia	9954	georgia|samtavro (mtskheta district)	SMT021	300	900	0	0.364066	quota
+1	georgia	8602	georgia|zhinvali (dusheti municipality)	DZN011	384	635	0	0.362589	quota
+1	georgia	7034	georgia|samshvilde (tetritsqaro municipality, kvemo kartli)	SVL012	300	900	0	0.319318	quota
+1	georgia	1490	georgia|fiqris gora (tbilisi)	FQR002	333	552	0	0.298970	quota
+1	georgia	5555	georgia|nedzikhi (dusheti municipality)	DZN004	320	539	0	0.380784	component
+1	georgia	4913	georgia|klde (akhaltsikhe municipality)	KLD013	450	638	0	0.368794	quota
+1	georgia	6694	georgia|samtavro (mtskheta district)	SMT024	300	900	0	0.341270	quota
+1	georgia	10044	georgia|samshvilde (tetritsqaro municipality, kvemo kartli)	SVL009	300	900	0	0.287994	quota
+1	georgia	5554	georgia|nedzikhi (dusheti municipality)	NDZ003	150	400	0	0.374916	quota
+1	georgia	11768	georgia|klde (akhaltsikhe municipality)	KLD011	345	602	0	0.354483	quota
+1	georgia	6695	georgia|samtavro (mtskheta district)	SMT025	282	536	0	0.339877	quota
+1	georgia	10041	georgia|samshvilde (tetritsqaro municipality, kvemo kartli)	SVL005_cont_o	155	412	0	0.274443	quota
+1	georgia	5557	georgia|nedzikhi (dusheti municipality)	NDZ007	145	401	0	0.339792	quota
+1	georgia	11767	georgia|klde (akhaltsikhe municipality)	KLD011	321	540	0	0.329323	quota
+1	georgia	6689	georgia|samtavro (mtskheta district)	SMT018	300	900	0	0.300659	quota
+1	georgia	10043	georgia|samshvilde (tetritsqaro municipality, kvemo kartli)	SVL008	300	900	0	0.259245	quota
+1	georgia	4912	georgia|klde (akhaltsikhe municipality)	KLD009	200	600	0	0.311466	quota
+1	georgia	5556	georgia|nedzikhi (dusheti municipality)	NDZ006	150	400	0	0.303529	quota
+1	georgia	9953	georgia|samtavro (mtskheta district)	SMT008	144	379	0	0.264818	quota
+1	georgia	4911	georgia|klde (akhaltsikhe municipality)	KLD007	200	600	0	0.282548	component
+1	turkey	9351	turkey|dara (mardin, artuklu)	I4532	572	820	1	0.997425	selected
+1	turkey	3157	turkey|stratonikeia-west-church (muğla, yatağan)	I20146	1100	1400	0	0.727541	selected
+1	turkey	3218	turkey|çapalıbağ (aegean, muğla, yatağan )	I20571	1344	1618	0	0.689252	selected
+1	turkey	3171	turkey|samantaş (aegean, muğla, yatağan)	I20259	350	750	0	0.682877	selected
+1	turkey	9464	turkey|i̇znik-basilica (marmara, bursa, i̇znik)	I8372	162	425	0	0.681273	selected
+1	turkey	2482	turkey|zeytinliada (balikesir, erdek)	I14823	1415	1652	0	0.657675	selected
+1	turkey	2494	turkey|i̇znik-yenişehirkapı (bursa, i̇znik)	I14844	1390	1639	0	0.655733	selected
+1	turkey	4180	turkey|aktaş-mevki (mardin, midyat)	I4540	1357	1631	0	0.632514	selected
+1	turkey	5286	turkey|kalehöyük (kırşehir, kaman)	MA2195	1300	1600	1	0.619554	other_period
+1	turkey	9349	turkey|cedit (samsun, i̇lkadım)	I4530	141	362	0	0.608452	selected
+1	turkey	1849	turkey|ilıpınar (bursa, orhangazi)	I10430	579	823	0	0.603681	selected
+1	turkey	2452	turkey|tilbeşar höyük (southeast turkey, gaziantep, oğuzeli)	I14648	931	1158	0	0.595365	selected
+1	turkey	3154	turkey|stratonikeia-and-lagina (muğla, yatağan)	I20140	931	1158	0	0.522036	selected
+1	turkey	11035	turkey|oylum höyük (southeast turkey, kilis)	I14790	892	1025	0	0.457742	other_period
+1	turkey	9352	turkey|dara (mardin, artuklu)	I4533	674	884	1	0.948370	selected
+1	turkey	3220	turkey|stratonikeia-west-church (muğla, yatağan)	I20574	1100	1400	0	0.689801	selected
+1	turkey	3185	turkey|çapalıbağ (aegean, muğla, yatağan )	I20324	1200	1650	0	0.683257	selected
+1	turkey	3173	turkey|samantaş (aegean, muğla, yatağan)	I20260	350	750	0	0.678656	selected
+1	turkey	2489	turkey|i̇znik-yenişehirkapı (bursa, i̇znik)	I14839	326	541	0	0.654509	quota
+1	turkey	2487	turkey|zeytinliada (balikesir, erdek)	I14832	500	1000	0	0.651047	quota
+1	turkey	9355	turkey|aktaş-mevki (mardin, midyat)	I4613	400	700	0	0.623100	quota
+1	turkey	4642	turkey|i̇znik-basilica (marmara, bursa, i̇znik)	I8371	400	700	0	0.620990	quota
+1	turkey	2450	turkey|tilbeşar höyük (southeast turkey, gaziantep, oğuzeli)	I14645	1000	1300	0	0.509541	quota
+1	turkey	8723	turkey|ilıpınar (bursa, orhangazi)	I10546	500	800	0	0.364446	quota
+1	turkey	11034	turkey|oylum höyük (southeast turkey, kilis)	I14790	850	1050	0	0.309397	other_period
+1	turkey	5287	turkey|kalehöyük (kırşehir, kaman)	MA2196	1300	1600	1	0.253082	other_period
+1	turkey	3219	turkey|çapalıbağ (aegean, muğla, yatağan )	I20572	1225	1425	0	0.680091	quota
+1	turkey	3163	turkey|stratonikeia-west-church (muğla, yatağan)	I20187	1171	1378	0	0.671859	quota
+1	turkey	3174	turkey|samantaş (aegean, muğla, yatağan)	I20264	350	750	0	0.658519	quota
+1	turkey	4178	turkey|dara (mardin, artuklu)	I4534	500	900	0	0.651596	quota
+1	turkey	2479	turkey|zeytinliada (balikesir, erdek)	I14820	1379	1635	0	0.646825	quota
+1	turkey	4179	turkey|aktaş-mevki (mardin, midyat)	I4539	1353	1620	0	0.595956	quota
+1	turkey	2493	turkey|i̇znik-yenişehirkapı (bursa, i̇znik)	I14843	300	700	0	0.587724	quota
+1	turkey	4643	turkey|i̇znik-basilica (marmara, bursa, i̇znik)	I8373	400	700	0	0.486533	quota
+1	turkey	11023	turkey|tilbeşar höyük (southeast turkey, gaziantep, oğuzeli)	I14650	1000	1300	0	0.452085	quota
+1	turkey	11200	turkey|çapalıbağ (aegean, muğla, yatağan )	I20327	1350	1650	0	0.679838	quota
+1	turkey	3156	turkey|stratonikeia-west-church (muğla, yatağan)	I20145	1100	1400	0	0.649865	quota
+1	turkey	4172	turkey|dara (mardin, artuklu)	I4475	575	774	0	0.648978	quota
+1	turkey	2486	turkey|zeytinliada (balikesir, erdek)	I14831	500	1000	0	0.638382	quota
+1	turkey	2492	turkey|i̇znik-yenişehirkapı (bursa, i̇znik)	I14842	300	700	0	0.576030	quota
+1	turkey	2472	turkey|i̇znik-basilica (marmara, bursa, i̇znik)	I14799	250	400	0	0.444444	quota
+1	turkey	2451	turkey|tilbeşar höyük (southeast turkey, gaziantep, oğuzeli)	I14647	1000	1300	0	0.285419	quota
+1	turkey	11208	turkey|çapalıbağ (aegean, muğla, yatağan )	I20327	1365	1633	0	0.678740	quota
+1	turkey	2481	turkey|zeytinliada (balikesir, erdek)	I14822	500	1000	0	0.628546	quota
+1	turkey	3090	turkey|stratonikeia-west-church (muğla, yatağan)	I19539	1100	1400	0	0.416836	quota
+1	turkey	4641	turkey|i̇znik-basilica (marmara, bursa, i̇znik)	I8370	400	700	0	0.406662	quota
+1	turkey	8891	turkey|i̇znik-yenişehirkapı (bursa, i̇znik)	I14833	300	700	0	0.348784	quota
+1	turkey	11199	turkey|çapalıbağ (aegean, muğla, yatağan )	I20327	1350	1650	0	0.678445	quota
+1	turkey	2483	turkey|zeytinliada (balikesir, erdek)	I14824	332	561	0	0.622720	quota
+1	turkey	11190	turkey|stratonikeia-west-church (muğla, yatağan)	I20142	1100	1400	0	0.394588	quota
+1	turkey	11635	turkey|i̇znik-basilica (marmara, bursa, i̇znik)	I8366	400	700	0	0.373438	quota
+1	turkey	2491	turkey|i̇znik-yenişehirkapı (bursa, i̇znik)	I14840	311	538	0	0.340426	quota
+1	turkey	9091	turkey|çapalıbağ (aegean, muğla, yatağan )	I20573	1304	1440	0	0.675659	quota
+1	turkey	2480	turkey|zeytinliada (balikesir, erdek)	I14821	500	1000	0	0.620441	quota
+1	turkey	11191	turkey|stratonikeia-west-church (muğla, yatağan)	I20142	1100	1400	0	0.390198	quota
+1	turkey	3184	turkey|çapalıbağ (aegean, muğla, yatağan )	I20323	1200	1650	0	0.674519	quota
+1	turkey	3155	turkey|stratonikeia-west-church (muğla, yatağan)	I20144	1100	1400	0	0.255530	quota
+1	turkey	3186	turkey|çapalıbağ (aegean, muğla, yatağan )	I20326	1200	1650	0	0.670508	quota
+1	turkey	3187	turkey|çapalıbağ (aegean, muğla, yatağan )	I20328	1372	1632	0	0.657886	quota

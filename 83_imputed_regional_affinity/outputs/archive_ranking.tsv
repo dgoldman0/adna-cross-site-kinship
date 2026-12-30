@@ -1,0 +1,15 @@
+measure	criterion	agree	comparisons	europe_agree	europe_comparisons
+available	all	16.0	21	5.0	7
+include_freq	all	14.0	21	6.0	7
+include_ld	all	10.0	21	4.0	7
+include_un	all	12.0	21	5.0	7
+omit_freq	all	14.0	21	6.0	7
+omit_ld	all	12.0	21	5.0	7
+omit_un	all	12.0	21	5.0	7
+odd	even	18.0	21	5.0	7
+include_fitted	all	14.0	21	6.0	7
+include_linked	all	10.0	21	4.0	7
+include_unphased	all	12.0	21	5.0	7
+omit_fitted	all	14.0	21	6.0	7
+omit_linked	all	14.0	21	5.0	7
+omit_unphased	all	14.0	21	6.0	7

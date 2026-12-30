@@ -1,6 +1,6 @@
 # Chronological Study Log and Planned Studies
 
-This file records Studies `01`–`67` and `70`–`82` in the `adna-cross-site-kinship` repository. Studies `68`–`69` remain deferred. The [study queue](#proposed--queued-studies) follows the results. For the current-state overview, architecture, and thematic guide, see [`README.md`](README.md). For the cross-study synthesis and late-2026 literature audit, see [`paper2/README.md`](paper2/README.md) and [`paper2/HISTORICAL_FINDS.md`](paper2/HISTORICAL_FINDS.md).
+This file records Studies `01`–`67` and `70`–`83` in the `adna-cross-site-kinship` repository. Studies `68`–`69` remain deferred. The [study queue](#proposed--queued-studies) follows the results. For the current-state overview, architecture, and thematic guide, see [`README.md`](README.md). For the cross-study synthesis and late-2026 literature audit, see [`paper2/README.md`](paper2/README.md) and [`paper2/HISTORICAL_FINDS.md`](paper2/HISTORICAL_FINDS.md).
 
 ---
 
@@ -190,6 +190,8 @@ The [ancestry studies](PATTERN_ANCESTRY.md) examine what the internal organizati
 - [Study 81. Regional ancestry across changing families](81_mesoscale_pattern_affinity/README.md) tested regional connections across 40, 100 and 200 generations. Given a middle community with two connections across 100 generations, a model including changing groups of chromosomes identified both partners in 93.1% of comparisons. The same measurements without the associations reached 93.0%. A blind search accepted 131 of 1,536 real corridors and one false corridor. The same data without cross-chromosome associations recovered 139 real corridors and one false one. [Compare the simulated networks](81_mesoscale_pattern_affinity/figures/affinity.html).
 
 - [Study 82. Linked markers and regional affinity](82_linked_pattern_affinity/README.md) compared the same sites across three genetic distances. In the sparse 100-generation simulation, linked patterns recovered 188 of 1,536 true corridors and individual markers recovered 193. In two 200-generation experiments with complete phase, linked patterns increased recovery by 15.4 and 17.2 percentage points. Short fixed pairs accounted for most of the gain. [Compare phase, coverage and marker separation](82_linked_pattern_affinity/figures/phase.html).
+
+- [Study 83. Imputation and regional affinity](83_imputed_regional_affinity/README.md) used ancient allele observations from 288 people. At the same 4,155 markers, imputed frequencies reproduced 109 or 112 of 147 regional comparisons on other chromosomes, up from 91 using recorded alleles. Short pairs gave no consistent further improvement. [Changing the reference donors](83_imputed_regional_affinity/figures/regions.html) reversed five same-site choices and 35 choices based on pairs alone. Separate rare-marker weights helped in the full test but lost their advantage when chromosome 20 was removed.
 
 ## Proposed / Queued Studies
 
