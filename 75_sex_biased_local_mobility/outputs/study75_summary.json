@@ -1,0 +1,51 @@
+{
+  "controls": {
+    "c1_negative_ctrl_common_lc_centered": false,
+    "c1_negative_ctrl_ooa_centered": true,
+    "c2_all_17_prereg_controls_present": true,
+    "c3_patrilocal_lc_all_positive": true,
+    "c3_patrilocal_lc_lfokin_positive": true,
+    "c3_patrilocal_lc_onecomp_positive": true
+  },
+  "counts": {
+    "n_bilateral_controls": 5,
+    "n_catalog_people": 13152,
+    "n_eligible_people_5M5F": 4647,
+    "n_eligible_sites_5M5F": 164,
+    "n_heldout_sites_5M5F": 45,
+    "n_highpower_sites_8M8F": 86,
+    "n_local_combinations": 919,
+    "n_matrilocal_controls": 2,
+    "n_patrilocal_controls": 10,
+    "n_rare_haplotypes": 3204,
+    "n_sex_typed": 11671
+  },
+  "output_sha256": {
+    "benchmark_correlations.tsv": "d173a58da998d776ac73f18f2dc56d2afb99dbb239ceaec39649138bf9ca1735",
+    "control_cemeteries.tsv": "e1b5812a18615115c3b19ea34409ca8f79f42d54af7c47adce37ac0f08dcaffa",
+    "group_meta_summary.tsv": "1ff931413cf98f59f34c0e91cefca830bb33554992c25cbccef5ee707880fde8",
+    "heldout_site_sex_mobility.tsv": "d5541a41d787d81083a41b2d4bae3540052ab0557b40789a67aa6cb7c133eea2",
+    "inputs.tsv": "9dd2b0da659fe8971e59da9dd11fc252dc2a041bb0aba43428903cbfc6d4111a",
+    "site_sex_mobility.tsv": "116c35a1b7c29de408ab52076c576b42d0372e5ea8850d23d92909051e360f50"
+  },
+  "pins": {
+    "atlas_catalog_manifest": "91f503e7c065c42034514d6a3eda50969a461399954da146eb641d9b5f7dca41",
+    "bundle_markers.snp": "8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0",
+    "bundle_merge_manifest.tsv": "8baa81f0ea69c0d42334b4ea3313f770f698499d59fae51043329f8eec9d2c33",
+    "bundle_panel.tsv": "2ef43b5927511c870bd68a6b56a82037a7723942233d4c96e307359027ee9302",
+    "genetic_networks_collection": "5b5f6c49e43a5d416ecfbb9a874afc4afc3c019d36966f75db30f7582571552b",
+    "genetic_pattern_atlas_commit": "bbc951afdfa756861258fd918d681be1f94588ba",
+    "study73_all_rare_haplotypes": "66fc51eb0dd8132f3e15233e789d3fc1d1ca7335d76172a4f6d9986ac30d2c58"
+  },
+  "study": "75_sex_biased_local_mobility",
+  "versions": {
+    "atlas_commit": "bbc951afdfa756861258fd918d681be1f94588ba",
+    "numpy": "2.5.5",
+    "python": "3.13.18",
+    "toolkit": {
+      "adaptive_kinship": "0.5.0",
+      "genetic_kinship": "0.2.6",
+      "genetic_network": "0.9.0"
+    }
+  }
+}
