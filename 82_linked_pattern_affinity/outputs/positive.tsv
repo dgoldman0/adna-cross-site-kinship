@@ -1,0 +1,10 @@
+view	measurement	replicates	comparisons	credit	win
+ideal16	short_pair	128	1024	258.0	0.251953125
+ideal16	short_higher	128	1024	267.0	0.2607421875
+ideal16	short_swap	128	1024	1024.0	1.0
+single8	short_pair	128	1024	253.0	0.2470703125
+single8	short_higher	128	1024	246.0	0.240234375
+single8	short_swap	128	1024	663.0	0.6474609375
+sparse8	short_pair	128	1024	257.0	0.2509765625
+sparse8	short_higher	128	1024	236.0	0.23046875
+sparse8	short_swap	128	1024	264.0	0.2578125

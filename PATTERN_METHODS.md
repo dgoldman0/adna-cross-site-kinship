@@ -4,6 +4,8 @@
 
 The [regional network experiment in Study 81](81_mesoscale_pattern_affinity/METHODS.md) reuses the European donor arrays and definitions prepared here. It has separate simulation, calibration and reproduction instructions.
 
+The [linked-marker comparison in Study 82](82_linked_pattern_affinity/METHODS.md) uses the wider Phase 3 preparation from Study 76 and the coverage masks prepared here. It retains the Study 81 network layouts. Separate simulations test the consequences of incomplete coverage and incorrect assignment of alleles to chromosome copies.
+
 ## Inputs and execution
 
 The [original study designs](https://github.com/dgoldman0/adna-cross-site-kinship/tree/ae0a8fbb40ad3d2c03a71b3636007a9c7ff9d032) precede the data checks. Each local design retains the proposed tests and identifies changes made after inspecting coverage. In Study 77 we adopted the favorable power model after counting the available samples and before examining any reserved affinities. Study 78 also identifies a separate diagnostic proposed after inspecting the first simulations. The historical coverage work ran alongside the simulator preparation. No estimates of historical routes entered any model.

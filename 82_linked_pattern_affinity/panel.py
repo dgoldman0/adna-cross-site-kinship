@@ -42,7 +42,8 @@ def validate(prep, modern, store, out):
     assert digest(PRIOR / "regions.cpp") == "307fd74c856ca0fc6971b3d5803a55b69d30b31e4b785184080e2cc0d0c646d5"
     assert digest(PRIOR / "outputs/donors.tsv") == "b7c953a12270475c398365b221c06dbc9c783a83c9771302a3e4ca9a6ddaa86c"
     files = [ledger, PRIOR / "outputs/donors.tsv", PRIOR / "regions.cpp", PRIOR / "evidence.py",
-             PRIOR / "generate.py", study(73) / "outputs/all_rare_haplotypes.tsv", HERE / "DESIGN.md"]
+             PRIOR / "generate.py", study(73) / "outputs/all_rare_haplotypes.tsv", HERE / "DESIGN.md",
+             HERE / "PHASE_DESIGN.md"]
     own = [(str(p.relative_to(HERE.parent)), "Repository", digest(p)) for p in files]
     save(out / "inputs.tsv", "input source sha256",
          [(r["input"], r["source"], r["sha256"]) for r in rows] + own)
@@ -93,7 +94,7 @@ def inventory(store, z, freq, out):
         pairs = list(itertools.combinations(good, 2))
         selected.extend(pairs)
         rows.append((key, ",".join(haps), c.chrom, c.n_markers, len(aligned), len(good),
-                     len(pairs), ",".join(str(z["cols"][i]) for i in good)))
+                     len(pairs), ",".join(str(z["cols"][i]) for i in good) or "NA"))
     assert len(rows) == 449 and sum(len(v) for v in regions.values()) == 452
     assert sum(r[6] > 0 for r in rows) == 54
     save(out / "atlas.tsv", "cluster haplotypes chr total aligned variable pairs variable_columns", rows)

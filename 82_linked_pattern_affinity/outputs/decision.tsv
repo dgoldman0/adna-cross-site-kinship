@@ -1,0 +1,3 @@
+model	baseline	gain	low	high	errors_ok	repeated	above_shuffle	useful	changing_contribution
+changing	sites	-0.00325521	-0.02278646	0.02148438	1	0	0	0	0
+regional_pairs	regional_sites	-0.00455729	-0.00846354	0.00651042	1	0	0	0	NA
