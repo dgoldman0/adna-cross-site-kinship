@@ -146,8 +146,8 @@ def similarities(prefix, x, y, province, records):
                                       rate(p.mean()), *intervals(weights @ p/TEST)])
 
 
-def evaluate(k):
-    gap, view = SETTINGS[k]
+def evaluate(k, settings=SETTINGS, contrasts=COMPARE):
+    gap, view = settings[k]
     records = defaultdict(list)
     x = data["main"][0][:, k]
     y, prov = data["main"][2:]
@@ -168,7 +168,7 @@ def evaluate(k):
         similarities(prefix, x[sl], y[sl], prov[sl], records)
     values = defaultdict(dict)
     for method, keys in MODELS.items():
-        if method == "phase_control" and view != "phase8":
+        if method == "phase_control" and view not in ("phase8", "masked2"):
             continue
         score, beta, ncols = fit(x, y, keys)
         records["scores"].append([gap, view, method, ncols, digest(beta), digest(score)])
@@ -188,7 +188,7 @@ def evaluate(k):
                 if method != "mask":
                     values[name, level][method] = uncertainty(s[sl], labels[sl], cuts, hit, rank)
     for (name, level), models in values.items():
-        for a, b in COMPARE:
+        for a, b in contrasts:
             if b not in models:
                 continue
             hits, rank, boot, fixed, rank_boot = [u-v for u, v in zip(models[a], models[b])]
@@ -221,9 +221,9 @@ def decisions(root):
          "model baseline gain low high errors_ok repeated above_shuffle useful changing_contribution", result)
 
 
-def load(root, name, positions):
+def load(root, name, positions, plan=None):
     from generate import array_digest
-    first, last, drift = SETS[name]
+    first, last, drift = plan or SETS[name]
     rows = read(root / "out" / f"{name}_hashes.tsv")
     assert [int(r["seed"]) for r in rows] == list(range(first, last))
     arrays = []
@@ -234,7 +234,7 @@ def load(root, name, positions):
             assert np.isfinite(z["features"]).all()
             arrays.append([z[k] for k in ("features", "counts", "truth", "province")])
     a = [np.stack(v) for v in zip(*arrays)]
-    positions0 = a[2][FIRST if name == "main" else 0:].sum(0)
+    positions0 = a[2][FIRST if name in ("main", "phase") else 0:].sum(0)
     for side, i, j in np.ndindex(2, 4, 4):
         positions.append([name, side, i, j, positions0[0, side, i, j], positions0[2, side, i, j]])
     return a

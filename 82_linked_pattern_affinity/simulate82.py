@@ -58,12 +58,12 @@ class Panel:
 
     def project(self, observations):
         x = observations[..., self.p["bg"]]
-        dosage = np.where(x < 0, 3, 2*x) if x.ndim == 2 else x.sum(1)
+        dosage = np.where(x < 0, 3, 2*x) if x.ndim == 2 else np.where(x[:, 0] < 0, 3, x.sum(1))
         return project_pca_ridge(community.pack(dosage.astype("u1")), np.arange(len(x)), self.pc)[0]
 
-    def genomes(self, seed, drift):
+    def genomes(self, seed, drift, evaluation_start=FIRST):
         rng = np.random.default_rng([SEED, seed, drift, 1])
-        role = int(seed >= FIRST)
+        role = int(seed >= evaluation_start)
         p = self.p
         init = np.zeros((4, 80, 2, self.words*64), np.uint8)
         for part in self.part:
@@ -89,7 +89,7 @@ class Panel:
             assert len(set(map(bytes, keys))) == len(keys)
         return dest, count
 
-    def observe(self, packed, seed, drift, gap, left, right):
+    def observe(self, packed, seed, drift, gap, left, right, add_single=False):
         rng = np.random.default_rng([SEED, seed, drift, gap, 2])
         slots = np.arange(28)
         slots[8:12] -= 4
@@ -109,7 +109,7 @@ class Panel:
 
         single = None
         sparse = masked(rng.integers(2, size=valid.shape, dtype="i1")[order])
-        if gap == 50:
+        if gap == 50 or add_single:
             single = masked(rng.integers(2, size=(len(x), 22), dtype="i1")[order][:, self.p["chrom"]-1])
             assert np.array_equal(single < 0, sparse < 0)
         return (sparse, sparse, x, single)

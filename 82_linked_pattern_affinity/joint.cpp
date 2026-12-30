@@ -46,7 +46,7 @@ Field field(const int8_t *data, int n, int mode, std::mt19937 &rng) {
             left ^= bit;
         }
     } else if (mode == 2) {
-        assert(n % 2 == 0 && count(valid) == n);
+        assert(n % 2 == 0 && ((valid ^ (valid >> 1)) & 0x55555555u) == 0);
         Word exchange = (bits ^ (bits >> 1)) & rng() & 0x55555555u;
         bits ^= exchange | (exchange << 1);
         assert(((orig ^ bits) & 0x55555555u) == (((orig ^ bits) >> 1) & 0x55555555u));
