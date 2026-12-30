@@ -54,7 +54,9 @@ Empirical calibration across Studies `01`–`75` documents six recurring constra
 
 In the [community simulations](76_community_pattern_persistence/README.md), more children could carry all four parts of a genetic pattern even as the association among those parts weakened. Across isolated sites, differences in the local frequencies of the parts accounted for nearly all the excess joint carriage in the wider founder comparison. In sparse samples, genome-wide ancestry detected the opening of those communities earlier and more often.
 
-The [studies of ancestry and changing patterns](PATTERN_ANCESTRY.md) found that different families can account for two successive contacts. In simulations, overlapping patterns peaked in the expected order in 62 of 512 continuous histories and 74 of 512 histories in which the first population contributed no DNA to the last. Grouping the markers gave no demonstrated gain for ancestry prediction or family identification. No historical route qualified for scoring.
+The [studies of ancestry and changing patterns](PATTERN_ANCESTRY.md) show how multilocus patterns help recover population information. Imputation uses associations among nearby markers to estimate missing alleles. In ancient samples, imputed frequencies improved agreement between chromosomes about which regional groups were genetically closer. Scoring linked pairs separately gave little consistent further benefit. In simulations where we knew which alleles occurred together on each chromosome copy, linked pairs substantially improved recovery of regional connections over 200 generations.
+
+Different families can account for two successive contacts. In simulations, overlapping patterns peaked in the expected order in 62 of 512 continuous histories and 74 of 512 histories in which the first population contributed no DNA to the last. Grouping the markers gave no demonstrated gain for ancestry prediction or family identification. No historical route qualified for scoring.
 
 ## Thematic Map of Studies
 
