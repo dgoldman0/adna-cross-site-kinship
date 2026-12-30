@@ -1,0 +1,8 @@
+stage	worker_processes	wall_seconds	notes
+pilot_chr22_24runs	12	1.27	10 Mb chr22 window, 4 M1 + 2 M2 samples
+prepare_chr19_22	1	31.10	ref BCFs, M1 200-gen painting, M2 nested thinning
+impute_7256runs	14	1015.13	0.1399 s/run wall, 2.3 GB total disk
+evaluate_m1_m2	1	26.67	16 BLAS threads, Module 1 + Module 2 metrics
+transfer82_1920nets	14	266.00	21 views x 1,920 networks, 4,096 bootstraps
+replay_chr22_1814runs	8	337.72	byte-identical across all 8 chr22 outputs
+replay_transfer82_1920nets	8	448.90	byte-identical across all 6 transfer outputs
