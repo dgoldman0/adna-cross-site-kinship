@@ -1,0 +1,6 @@
+control	method	value	detail	pass
+POS_T1_Mendelian_order	MiniY_All	162.67	t0=0.00136<u=0.1086<t1=0.2208<t2=1.0000	1
+POS_T1_Mendelian_order	RegRareSNP_Matched	51.74	t0=0.00447<u=0.1317<t1=0.2314<t2=0.6000	1
+POS_T2_IBD_horizon	Standard_IBD12	1.0	rate_0_500=0.000296;rate_ge2k=0.0000000	1
+NULL_T1_shuf_parents	MiniY_All	21.71	t1=0.07710;t0=0.00355	0
+NULL_T2_diff_chrom	MiniY_All	0.00229	z=2.21	1

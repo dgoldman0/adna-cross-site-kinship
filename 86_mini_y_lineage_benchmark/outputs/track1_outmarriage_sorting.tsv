@@ -1,0 +1,15 @@
+noise	method	n_couples	couple_assort_r	auc_discordant_couples	auc_leobersdorf_vs_modling	leo_mean	mod_mean	patrilocal_mat_gt_pat	patrilocal_pat_gt_mat
+clean	PCA_PC1_10	86	0.8895	1.0	0.9941	34.553	1.462	28	39
+clean	IBD_12cM	86	0.0	0.5	NA	NA	NA	0	0
+clean	MiniY_All	86	0.5651	0.5305	0.8442	2.989	0.275	30	24
+clean	MiniY_Tier1	86	0.5103	0.456	0.8192	1.703	0.13	23	20
+clean	MiniY_Post	86	0.5773	0.5437	0.8724	3.451	0.324	32	22
+clean	RegRareSNP_Matched	86	0.588	0.5561	0.9023	5.077	0.539	22	28
+clean	RegRareSNP_All	86	0.7261	0.658	0.9632	72.692	7.454	37	29
+clean	MatchedRareSNP	86	0.0	0.5	0.5	0.0	0.0	0	0
+err_1.0%	MiniY_All	86	0.5549	0.5646	NA	NA	NA	29	23
+err_1.0%	MiniY_Tier1	86	0.5141	0.4407	NA	NA	NA	25	21
+err_1.0%	MiniY_Post	86	0.5521	0.544	NA	NA	NA	28	22
+err_1.0%	RegRareSNP_Matched	86	0.4188	0.5554	NA	NA	NA	31	32
+err_1.0%	RegRareSNP_All	86	0.6173	0.614	NA	NA	NA	34	33
+err_1.0%	MatchedRareSNP	86	0.0	0.5	NA	NA	NA	0	0

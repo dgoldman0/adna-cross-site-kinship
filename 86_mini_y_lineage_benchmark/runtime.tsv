@@ -1,0 +1,4 @@
+stage	worker_processes	wall_seconds	max_rss_kb	notes
+unit_tests_4	1	0.004	-	test_mini_y.py synthetic Mendelian counts, flanking IBS, regional SNP matching, and noise tests
+primary_22chroms	12	48.55	7055016	all 22 autosomes, 13,152 archive members, Track 1 pedigrees (621 PC / 146 trios) + Track 2 fit_only (1,853 reps) x 4 noise modes
+replay_22chroms	8	56.95	7055528	determinism replay; all 11 output TSVs verified byte-identical (cmp exit 0)

@@ -1,0 +1,61 @@
+hap_id	chrom	peak_region	older_id	older_country	older_ce	younger_id	younger_country	younger_ce	dt_yr	ibd12	pc_dist	near_ibs_excess	mid_ibs_excess	eur_noneur
+rcl_866a8aaf8abb1bb5:h1	6	SubSaharan_Nubia_Swahili	I33808	Croatia	400.0	I21475	Kenya	1526.0	1126.0	0	37.08	0.8	-0.1528	1
+rcl_2c7924caccace6ca:h1	7	Europe_and_PonticSteppe	pcw040	Poland	-2450.0	R11713	Armenia	50.0	2500.0	0	16.3	0.7391	0.0833	1
+rcl_9a58e70b1d66e711:h1	7	CentralAsia_Steppe_Xinjiang	LJM3	China	-2529.0	LEO026	Austria	725.0	3254.0	0	20.48	0.6528	0.0668	1
+rcl_b4f74f0e58e8b594:h1	6	East_SE_Asia	I2135	Russia	-2672.0	KFJ005	Hungary	775.0	3447.0	0	16.26	0.6	-0.1023	1
+rcl_bae0d5ee67cc3f09:h1	20	SubSaharan_Nubia_Swahili	pcw040	Poland	-2450.0	I13872	Kenya	1800.0	4250.0	0	50.94	0.5556	0.0	1
+rcl_07a48c7115e4ab13:h1	11	Europe_and_PonticSteppe	HGC018	Greece	-2100.0	ST0027	Belgium	1022.0	3122.0	0	15.22	0.5341	0.1413	1
+rcl_169de307a0632dd6:h1	11	CentralAsia_Steppe_Xinjiang	A1815	Hungary	750.0	I24260	Guam_Latte	1475.0	725.0	0	44.71	0.5325	0.2049	1
+rcl_af2045247c8e9b41:h1	16	Europe_and_PonticSteppe	I12987	Pakistan	-900.0	LAK002	United Kingdom	750.0	1650.0	0	18.47	0.5167	0.0397	1
+rcl_871816beea5b15d2:h1	17	East_SE_Asia	BQ4613	China	-3350.0	RKF062	Hungary	609.0	3959.0	0	27.3	0.5	0.1333	1
+rcl_bff60277ddef08c1:h1	11	SubSaharan_Nubia_Swahili	HGC033	Greece	-2100.0	R10625	Poland	75.0	2175.0	0	19.03	0.4825	-0.0722	1
+rcl_32bbf759d51bacfa:h1	1	East_SE_Asia	I23651	Russia	-5325.0	C4783_C202	China	-3032.0	2293.0	0	52.61	0.4794	-0.1376	1
+rcl_25978aeb469536e4:h1	2	Europe_and_PonticSteppe	DA111	Czechia	-802.0	XingyiM5	China	205.0	1007.0	0	49.51	0.4714	-0.1761	1
+rcl_72deaca9323d6adc:h1	10	East_SE_Asia	TUH001	Mongolia	150.0	RKC022	Hungary	725.0	575.0	0	35.32	0.4669	-0.1923	1
+rcl_4a9a829da60fd698:h1	8	SubSaharan_Nubia_Swahili	I13698	Mongolia	-5554.0	CSK080	Austria	700.0	6254.0	0	51.63	0.4667	-0.2773	1
+rcl_07a48c7115e4ab13:h1	11	Europe_and_PonticSteppe	I20679	United Kingdom	500.0	I20705	Yemen	1025.0	525.0	0	16.82	0.4662	0.0867	1
+rcl_0e3c81ae8e86a7e8:h1	6	Europe_and_PonticSteppe	I4880	Serbia	-5863.0	I5279	Russia	-2941.0	2922.0	0	34.72	0.4615	-0.0743	1
+rcl_f73ec7d2042495ed:h1	11	SubSaharan_Nubia_Swahili	I2133	Russia	-2522.0	I25545	Russia	1300.0	3822.0	0	27.48	0.4583	0.0347	1
+rcl_cb384b433e7258cd:h1	6	Oceania_Pacific_ISEA	A1811	Hungary	750.0	I24527	Guam_Latte	1419.0	669.0	0	40.64	0.4571	0.1512	1
+rcl_c32b0d3c4547fa22:h1	2	SubSaharan_Nubia_Swahili	I10873	Cameroon	-1147.0	wes056	Sweden	1085.0	2232.0	0	60.71	0.4485	0.0625	1
+rcl_028192cb1b7f1ab0:h1	20	East_SE_Asia	LEO004	Austria	725.0	I20327	Turkey	1550.0	825.0	0	28.97	0.4455	-0.2577	1
+rcl_448766def486da7a:h1	6	SubSaharan_Nubia_Swahili	I22000	Italy	292.0	I20329	Turkey	1550.0	1258.0	0	14.49	0.4444	0.1327	1
+rcl_67fdf5968c4bcd0c:h1	8	Americas	I11557	USA	-5680.0	KUP022	Hungary	625.0	6305.0	0	44.68	0.4421	0.1347	1
+rcl_9b6e8fa664bb9c2b:h1	4	East_SE_Asia	JAA001	Mongolia	-101.0	RKC046	Hungary	775.0	876.0	0	37.57	0.4333	-0.0385	1
+rcl_0e0444253ba911e0:h1	4	North_Africa_Canaries	I36196	Spain	450.0	BOU004	Fiji	1760.0	1310.0	0	48.84	0.4313	0.0223	1
+rcl_9c6384685b916ceb:h1	22	Europe_and_PonticSteppe	tev003_France	France	-5452.0	C833	China	-198.0	5254.0	0	41.29	0.4286	-0.1011	1
+rcl_b9e498a23b8dad26:h2	3	SubSaharan_Nubia_Swahili	JBT021	Brazil	-291.0	AHPS190W	Hungary	950.0	1241.0	0	58.97	0.4286	-0.1215	1
+rcl_aeb8528a9f476694:h1	5	Oceania_Pacific_ISEA	RKF004	Hungary	725.0	I24580	Guam_Latte	1250.0	525.0	0	55.4	0.4286	-0.0158	1
+rcl_f42b61c96c288c6d:h1	20	Americas	I36196	Spain	450.0	I13189	Dominican Republic	1197.0	747.0	0	60.85	0.4205	0.0466	1
+rcl_f333deba90017875:h2	1	SubSaharan_Nubia_Swahili	I14618	Armenia	-1036.0	A1811	Hungary	750.0	1786.0	0	45.14	0.4202	-0.1601	1
+rcl_4ebb11a5f7aaf7eb:h1	3	Oceania_Pacific_ISEA	M10	China	-2350.0	RKF189	Hungary	650.0	3000.0	0	30.32	0.4176	-0.0724	1
+rcl_4a9a829da60fd698:h1	8	SubSaharan_Nubia_Swahili	CSK080	Austria	700.0	I5319	USA	1225.0	525.0	0	49.59	0.4048	-0.2778	1
+rcl_8dd2fe897187fce2:h1	14	Siberia_FarEast	I11747	Russia	-3900.0	RKC022	Hungary	725.0	4625.0	0	29.91	0.4	-0.2333	1
+rcl_a321e9e00b980774:h1	11	South_Caucasus	I10873	Cameroon	-1147.0	ldo040	Spain	750.0	1897.0	0	59.24	0.4	-0.0429	1
+rcl_241e3b7d3c9509e6:h1	10	SubSaharan_Nubia_Swahili	I14599	Slovakia	-5150.0	HGC011	Greece	-2100.0	3050.0	0	6.69	0.3916	-0.1966	1
+rcl_71ac86071bf91058:h2	5	Europe_and_PonticSteppe	I1657	Armenia	-3173.0	ldo044	Spain	750.0	3923.0	0	13.56	0.3874	0.1052	1
+rcl_0eec0a2a526cd34b:h1	11	South_Asia_Himalayas	BOK017	Russia	-2799.0	I6232	Mongolia	-289.0	2510.0	0	21.96	0.3864	-0.0658	1
+rcl_2b031e0ba015ba26:h1	4	East_SE_Asia	CSP002	Kazakhstan	-789.0	I19117	Russia	850.0	1639.0	0	6.27	0.3778	-0.0492	1
+rcl_d464c821096e2688:h1	7	SubSaharan_Nubia_Swahili	WBK12	United Kingdom	-5.0	I24346	USA_NorthernMariana_Latte_Chamoru	1575.0	1580.0	0	64.28	0.375	-0.1333	1
+rcl_48b00a6095b15108:h1	1	SubSaharan_Nubia_Swahili	I35949	Spain	450.0	I21475	Kenya	1526.0	1076.0	0	30.14	0.375	-0.0736	1
+rcl_c4271c08cd11ec65:h1	1	Oceania_Pacific_ISEA	A1811	Hungary	750.0	I24237	Guam_Latte	1500.0	750.0	0	42.14	0.375	0.0469	1
+rcl_241e3b7d3c9509e6:h1	10	SubSaharan_Nubia_Swahili	JiangxifenM437	China	100.0	DRU015	Germany	750.0	650.0	0	47.98	0.375	-0.0861	1
+rcl_32bbf759d51bacfa:h1	1	East_SE_Asia	I8290	Russia	-5257.0	C4783_C202	China	-3032.0	2225.0	0	51.63	0.3715	-0.0842	1
+rcl_2c75e95a62157170:h1	16	East_SE_Asia	I10963	Russia	-5625.0	KFJ029	Hungary	750.0	6375.0	0	25.42	0.3692	0.0256	1
+rcl_0eec0a2a526cd34b:h1	11	South_Asia_Himalayas	KSH001	Kazakhstan	-653.0	KUP017	Hungary	775.0	1428.0	0	23.41	0.369	-0.0437	1
+rcl_28e14f66220900bf:h1	2	Americas	I2139	Russia	-6827.0	RKF135	Hungary	650.0	7477.0	0	23.4	0.3667	-0.0257	1
+rcl_5117dd8713a7c591:h1	11	North_Africa_Canaries	NEO236	Russia	-5700.0	ROQ13	Spain	1348.0	7048.0	0	50.69	0.3667	0.0198	1
+rcl_448766def486da7a:h1	6	SubSaharan_Nubia_Swahili	I10874	Cameroon	-1185.0	BRC043_Brucken	Germany	500.0	1685.0	0	55.11	0.3667	0.0437	1
+rcl_642c8a95d0887202:h1	7	Anatolia_Aegean	I21768	Hungary	-5125.0	I16191	Armenia	-658.0	4467.0	0	16.43	0.3636	0.45	1
+rcl_d785ff6a41cc1f5e:h1	5	South_Caucasus	I3718	Ukraine	-5267.0	I1053	Russia	-1835.0	3432.0	0	17.7	0.3636	-0.1827	1
+rcl_72deaca9323d6adc:h1	10	East_SE_Asia	RKC022	Hungary	725.0	I24582	Guam_Latte	1475.0	750.0	0	56.89	0.3636	-0.0667	1
+rcl_bc57594ab4b80867:h1	11	Americas	I2139	Russia	-6827.0	NEO166	Russia	-3960.0	2867.0	0	30.55	0.3632	-0.0833	1
+rcl_51153c623cbdd199:h1	3	North_Africa_Canaries	I17892	Venezuela	-387.0	ELY005	United Kingdom	750.0	1137.0	0	60.03	0.3625	0.1562	1
+rcl_4bc3c3b8cf74b152:h1	6	SubSaharan_Nubia_Swahili	I37250	Spain	450.0	I21475	Kenya	1526.0	1076.0	0	28.26	0.3615	-0.0509	1
+rcl_8e5b6ecca1212014:h1	18	Americas	LEU025	Germany	-2075.0	I22802	Colombia	1275.0	3350.0	0	57.11	0.3571	0.0852	1
+rcl_899e1367add3fb47:h1	12	SubSaharan_Nubia_Swahili	KUK005	Greece	-1175.0	CSK002	Austria	700.0	1875.0	0	9.24	0.3571	0.0165	1
+rcl_46465b22066b1fb5:h1	4	East_SE_Asia	CHN016	Mongolia	-336.0	LEO141	Austria	725.0	1061.0	0	21.02	0.3571	-0.013	1
+rcl_4f07a34ff53094cc:h1	18	East_SE_Asia	LEO029	Austria	725.0	I24573	Guam_Latte	1425.0	700.0	0	44.95	0.3524	-0.0359	1
+rcl_ed271413f33c9c96:h1	11	SubSaharan_Nubia_Swahili	I19329	Armenia	-1267.0	CGG_2_106732	Denmark	186.0	1453.0	0	14.21	0.35	0.0118	1
+rcl_e3b30dbaf93f4cf0:h1	1	East_SE_Asia	RKF220	Hungary	600.0	I24583	Guam_Latte	1475.0	875.0	0	54.26	0.35	-0.06	1
+rcl_a321e9e00b980774:h1	11	South_Caucasus	I6068	Russia	-5280.0	I10873	Cameroon	-1147.0	4133.0	0	64.9	0.3455	-0.0828	1

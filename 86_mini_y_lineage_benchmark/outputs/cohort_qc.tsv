@@ -1,0 +1,15 @@
+metric	value	note
+AllRare_TVs	65451	reference <3% MAF
+MiniY_All_cat_only	969	overlap Study73 452=366/452
+MiniY_Tier1_m>=3	274	catalog-only non-structural non-OOA >=5x
+RegRareSNP_All_cat_only	22562	identical catalog-only >=5x single-SNP filter
+RegRareSNP_Matched	969	1-to-1 within (chrom, peak_region) cat-freq matched
+MatchedRareSNP	969	1-to-1 within-chrom MAF matched unfiltered
+directed_pc_pairs	621	0 catalog
+nuclear_trios_all	146	sex_resolved_MF=140
+independent_couples	86	sex-resolved M+F
+full_siblings	445	0 catalog
+chains_3gen	153	directed G0->G1->G2
+chains_4gen	38	directed G0->G1->G2->G3
+unrel_same_site_pairs	9735	non-catalog pedigree-site controls
+fit_only_reps	1853	IBD>=12cM pairs=1094

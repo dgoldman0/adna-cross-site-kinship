@@ -1,0 +1,7 @@
+noise	method	n_eur_linked	n_eur_unlinked	eur_linked_ea_pc	eur_unlinked_ea_pc	ea_pc_lift	n_eur_noneur_pairs	median_pc_dist	n_flank_pairs	near_ibs_excess	near_z	diff_chrom_null
+clean	MiniY_All	480	718	5.819	1.169	4.651	7876	39.369	2836	0.011277	3.161	0.003393
+clean	MiniY_Tier1	361	837	6.99	1.325	5.665	5605	39.719	1544	0.02232	4.407	0.003366
+clean	RegRareSNP_Matched	670	528	4.805	0.782	4.023	16884	38.804	4010	0.010176	3.117	0.003776
+err_1.0%	MiniY_All	502	696	5.59	1.187	4.402	8900	41.021	3111	0.006118	1.797	0.002693
+err_1.0%	MiniY_Tier1	385	813	6.716	1.287	5.429	6487	41.636	1646	0.01616	3.306	0.003094
+err_1.0%	RegRareSNP_Matched	1090	108	3.173	1.608	1.565	70547	48.065	8801	-0.001021	-0.504	0.00349
