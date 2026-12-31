@@ -1,0 +1,4 @@
+panel	status	control	upper_tail	eligible	pairs	donors	sites	pooled	best	random_one	variants	gain	min_omission	accuracy_low	accuracy_high	gain_low	gain_high	variants_low	variants_high
+regional	insufficient_support	0.69375349033568	0.001	8	0	0	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+period	descriptive	0.69375349033568	0.001	3	0	0	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+all_clusters	descriptive	0.69375349033568	0.001	284	9	274	191	0.59695214915803	0.56453949101008	0.55245856145969	0.57878309281496	0.032412658147952	0.014031204702161	0.53404260567864	0.6589822439271	-0.032866294018255	0.099653106289136	0.51525964821308	0.6413440223765

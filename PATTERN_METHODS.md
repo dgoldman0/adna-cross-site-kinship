@@ -12,6 +12,8 @@ The [mini-Y time comparison in Study 87](87_mini_y_time_depth/README.md#reproduc
 
 The [person-level comparison in Study 89](89_mini_y_demographic_profiles/REPRODUCE.md) uses 93 regional mini-Ys qualified without the evaluation sample. Sites used to estimate histories, calibrate models and evaluate predictions are separate. The [offline check](89_mini_y_demographic_profiles/verify.py) reconstructs the orderings and site omissions from the archived tables. Full replay requires the Atlas mini-Y census and the same registered bundle as Study 87.
 
+The [known-fragment comparison in Study 90](90_minor_ancestry_fragments/REPRODUCE.md) keeps Study 89's public roster and site exclusions. It places known fragments on all 22 autosomes, measures the availability of weak clues and compares their sum with the strongest clue alone. The [recount](90_minor_ancestry_fragments/verify.py) can reconstruct all donor-only placements from the compact tables. The [separate sensitivity check](90_minor_ancestry_fragments/checks/DESIGN.md) excludes whole placements containing any strong clue.
+
 ## Inputs and execution
 
 The [original study designs](https://github.com/dgoldman0/adna-cross-site-kinship/tree/ae0a8fbb40ad3d2c03a71b3636007a9c7ff9d032) precede the data checks. Each local design retains the proposed tests and identifies changes made after inspecting coverage. In Study 77 we adopted the favorable power model after counting the available samples and before examining any reserved affinities. Study 78 also identifies a separate diagnostic proposed after inspecting the first simulations. The historical coverage work ran alongside the simulator preparation. No estimates of historical routes entered any model.

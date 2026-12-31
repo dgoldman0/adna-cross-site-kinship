@@ -44,6 +44,12 @@ The [ten mini-Ys of one person buried in Liaoning](89_mini_y_demographic_profile
 
 The evidence for finer distinctions remains limited. When all three people came from the same broad region, only 22 later people qualified and the full profiles alone gave 52.67% accuracy. In the main sample, adding profiles to genome-wide ancestry, individual variants, counts and regional labels raised accuracy from 87.49% to 87.52%. The gain changed sign when we reversed the chromosome sets used to predict and measure similarity.
 
+## Can a small ancestry contribution identify its own source?
+
+Overall genetic resemblance can say little about where a small part of someone's genome came from. In [Study 90](90_minor_ancestry_fragments/README.md), we gave the scorer exact locations of simulated contributions from 403 ancient donors. It had to choose between two sampling groups. At a 2% contribution, only ten of 51,584 placements yielded weak regional mini-Y evidence on two chromosomes. None yielded three. Even selecting the most favorable fragments anywhere in each donor's recorded genome left just eight donors with three weak chromosomes. That was too few for a balanced test.
+
+Common variants inside the specified fragments supplied more evidence. At 2%, [pooling weak chromosome scores](90_minor_ancestry_fragments/figures/fragments.pdf) raised accuracy from 55.60% for the strongest weak score to 58.07%. Using every measured common variant in the comparison gave 66.45%. The weak-score comparison set aside stronger scores. When we excluded entire placements with any strong score, too few well-sampled source pairs remained to establish an advantage. These comparisons assume that the fragment locations are already known.
+
 ## Evidence by study
 
 | Question | Result | Limit on interpretation |
@@ -57,6 +63,7 @@ The evidence for finer distinctions remains limited. When all three people came 
 | [83 · How much does the imputation panel matter?](83_imputed_regional_affinity/README.md) | At shared sites, imputed frequencies reproduced 109 or 112 of 147 regional comparisons, up from 91. Five choices changed with the reference donors. | The groups share ancestry and the same people appear in multiple comparisons. The 18 other chromosomes supply a reproducibility check. |
 | [87 · How far back can we follow a mini-Y?](87_mini_y_time_depth/README.md) | Of 957 candidates, 207 had enough observations for 463 individual tests. None passed the correction for multiple tests. | The other 750 were too sparse to test individually. The data leave the age and continuity of the patterns unresolved. |
 | [89 · Can different mini-Ys connect people across time?](89_mini_y_demographic_profiles/README.md) | Their histories added 0.029 percentage points to the full genetic baseline. Of 999 shuffles within peak regions, 210 gave at least as large a gain. | The profiles preserve broad population information. An advantage for choosing among genetically similar candidates remains unestablished. |
+| [90 · Can several ambiguous fragments identify a minor source?](90_minor_ancestry_fragments/README.md) | The 93 regional mini-Ys were too sparse. In a separate test with 3,131 rare clusters, pooling deliberately selected weak observations raised accuracy from 56.45% to 59.70%. | The 95% interval for the gain included zero. Deliberate selection makes these combinations more available than they would be in small random contributions. |
 
 [Methods, design changes and reproduction instructions](PATTERN_METHODS.md)
 
