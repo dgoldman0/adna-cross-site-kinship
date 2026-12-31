@@ -28,6 +28,8 @@ The public Genetic Networks collection uses the complete 45-panel GRCh37 matrix 
 
 The project compute host took 28.97 and 33.19 seconds for [extraction and placement](extract.py), followed by 1.03 and 0.85 seconds for [aggregation](analyze.py), excluding registry verification and transfers. Both runs reproduced all 22 chromosome arrays and 13 primary tables byte for byte. The two [additional all-weak tables](all_weak.py) also matched across runs. Exact numerical comparisons can depend on the numerical libraries. The archive retains compact tables and checksums. Replay rebuilds the chromosome arrays from the verified external inputs.
 
+The current design differs from the original registration at `d8f22e4` only by the removal of six spaces on two blank lines. Repeating both runs after this edit reproduced every chromosome array, primary measurement and supplementary result. Only the design and code hashes in the input ledger and the checksum of that ledger changed.
+
 ## Interpreting the records
 
 * [Donors](outputs/donors.tsv) and [source references](outputs/sources.tsv) use the zero-based row numbers of the [Study 89 roster](../89_mini_y_demographic_profiles/outputs/roster.tsv). Each donor is from a distinct recorded relationship component. The 2,367 people in the 20 comparison groups are a subset of the 3,801 used for pooled frequencies. A positive score favors side 1, a negative score favors side −1. Only after scoring do we use the known donor side to calculate accuracy. The same-period check uses the five Atlas bins with boundaries at astronomical years −3000, −1000, 0 and 1000.

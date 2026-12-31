@@ -7,7 +7,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent
 PRIOR = ROOT.parent / "89_mini_y_demographic_profiles"
-DESIGN = "66da3f9e1a9627afa121da1d650d2b6b4817384d56a57f025ebfe6c3d9c9ceed"
+DESIGN = "228825643dad350f119bd40919440a8846ebe9cd5f3732fea9d81956bf10af3a"
 FRACTIONS = (.02, .05, .10)
 REPEATS = 128
 LOW, HIGH, EPS = np.log(1.1), np.log(3.), 1e-10
