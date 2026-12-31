@@ -14,6 +14,10 @@ The [person-level comparison in Study 89](89_mini_y_demographic_profiles/REPRODU
 
 The [known-fragment comparison in Study 90](90_minor_ancestry_fragments/REPRODUCE.md) keeps Study 89's public roster and site exclusions. It places known fragments on all 22 autosomes, measures the availability of weak clues and compares their sum with the strongest clue alone. The [recount](90_minor_ancestry_fragments/verify.py) can reconstruct all donor-only placements from the compact tables. The [separate sensitivity check](90_minor_ancestry_fragments/checks/DESIGN.md) excludes whole placements containing any strong clue.
 
+The [predictive-core triage and late-period feasibility audit in Study 91](91_mini_y_population_triage/DESIGN.md) runs [reproduce.sh](91_mini_y_population_triage/reproduce.sh) over the pinned 45-panel bundle, frozen `atlas-catalog` store, `Genetic Pattern Atlas` diploid audit files, and public `AADR v66.p1` annotation metadata (`python3 -BS 91_mini_y_population_triage/verify.py` verifies all `9` output TSV hashes, `14` input pins, and `10/10` controls offline).
+
+The [deep-core population probes in Study 92](92_deep_core_population_probes/DESIGN.md) reuse Study 91's triage, Study 73's regional catalog, Study 74's held-out pedigree graph, and `SWEEPS.md`'s `88` loci via [reproduce.sh](92_deep_core_population_probes/reproduce.sh) (`python3 -BS 92_deep_core_population_probes/verify.py` verifies all `10` output TSV hashes, `9` input pins, and all hard and Fisher controls offline).
+
 ## Inputs and execution
 
 The [original study designs](https://github.com/dgoldman0/adna-cross-site-kinship/tree/ae0a8fbb40ad3d2c03a71b3636007a9c7ff9d032) precede the data checks. Each local design retains the proposed tests and identifies changes made after inspecting coverage. In Study 77 we adopted the favorable power model after counting the available samples and before examining any reserved affinities. Study 78 also identifies a separate diagnostic proposed after inspecting the first simulations. The historical coverage work ran alongside the simulator preparation. No estimates of historical routes entered any model.
