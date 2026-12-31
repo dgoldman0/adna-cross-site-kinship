@@ -1,0 +1,5 @@
+role	chromosomes	people	possible	carriers	carrier_pairs	dated_sites	cross_site	separated	disjoint	assessable
+calibration	2	1646	1353835	151	11325	11325	11292	6858	5939	5938
+evaluation	2	587	171991	80	3160	2628	2621	1866	1603	1603
+calibration	1	1646	1353835	428	91378	91378	91199	60175	58027	57848
+evaluation	1	587	171991	208	21528	19701	19647	13893	13311	13311

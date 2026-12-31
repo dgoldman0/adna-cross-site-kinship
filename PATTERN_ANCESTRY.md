@@ -36,6 +36,14 @@ Two people can share rare alleles across thousands of years. To ask whether a lo
 
 For an individual pattern, the distinction between a carrier assignment and evidence of continuity is consequential. The earliest possible carrier of the [strongest chromosome 2 candidate](87_mini_y_time_depth/figures/chromosome_2.pdf) came from Ranis in Germany more than 40,000 years ago. There was no suitable comparison person for that burial. The strongest evidence came from other carriers with minimum gaps of 2,000–4,999 years and remained inconclusive after adjustment for the number of tests.
 
+## Can people resemble each other when they carry different mini-Ys?
+
+A mini-Y is a local combination of alleles on an autosome. [Study 89](89_mini_y_demographic_profiles/README.md) compared people separated by at least 500 years who had no detected mini-Y in common. For 64 later people, we asked which of two earlier people was genetically closer elsewhere in the genome. Using each mini-Y's peak region gave 63.34% accuracy. Keeping its distribution across places and periods raised accuracy to 71.51%. Even when both earlier candidates lacked any peak region in common with the later person, the profiles gave 65.61% accuracy.
+
+The [ten mini-Ys of one person buried in Liaoning](89_mini_y_demographic_profiles/figures/liaoning.pdf) illustrate why a peak region can mislead. A pattern labeled Americas and another labeled Oceania, Pacific and island Southeast Asia both gave their greatest weight to a group of 36 people sampled in China before year −3000. A pattern's distribution also includes later observations, so agreement cannot establish a person's place of origin.
+
+The evidence for finer distinctions remains limited. When all three people came from the same broad region, only 22 later people qualified and the full profiles alone gave 52.67% accuracy. In the main sample, adding profiles to genome-wide ancestry, individual variants, counts and regional labels raised accuracy from 87.49% to 87.52%. The gain changed sign when we reversed the chromosome sets used to predict and measure similarity.
+
 ## Evidence by study
 
 | Question | Result | Limit on interpretation |
@@ -48,6 +56,7 @@ For an individual pattern, the distinction between a carrier assignment and evid
 | [82 · Do linked sites distinguish regional partners?](82_linked_pattern_affinity/README.md) | In the fresh 200-generation test with complete phase, short separations between blocks gave 1,377 correct corridors and long separations gave 1,226, using the same markers. | Only 54 of 449 regional Atlas clusters had at least two usable variable sites. The advantage in the larger matched panel does not establish the value of those specific haplotypes. |
 | [83 · How much does the imputation panel matter?](83_imputed_regional_affinity/README.md) | At shared sites, imputed frequencies reproduced 109 or 112 of 147 regional comparisons, up from 91. Five choices changed with the reference donors. | The groups share ancestry and the same people appear in multiple comparisons. The 18 other chromosomes supply a reproducibility check. |
 | [87 · How far back can we follow a mini-Y?](87_mini_y_time_depth/README.md) | Of 957 candidates, 207 had enough observations for 463 individual tests. None passed the correction for multiple tests. | The other 750 were too sparse to test individually. The data leave the age and continuity of the patterns unresolved. |
+| [89 · Can different mini-Ys connect people across time?](89_mini_y_demographic_profiles/README.md) | Their histories added 0.029 percentage points to the full genetic baseline. Of 999 shuffles within peak regions, 210 gave at least as large a gain. | The profiles preserve broad population information. An advantage for choosing among genetically similar candidates remains unestablished. |
 
 [Methods, design changes and reproduction instructions](PATTERN_METHODS.md)
 
