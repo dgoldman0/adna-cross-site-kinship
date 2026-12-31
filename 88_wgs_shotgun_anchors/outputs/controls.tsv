@@ -1,0 +1,7 @@
+control	metric	value	threshold	pass	note
+CTRL_POS_SELF_THIN_0.25x	self_block_recall_m12_and_calib	0.527473	within 8pp of analytical Poisson & fpr<=1%	1	rec_m4=0.1838(exp=0.1801,n=827);rec_m12=0.5275(exp=0.6018,n=91);fpr=0.00060
+CTRL_POS_SELF_THIN_0.5x	self_block_recall_m12_and_calib	0.835165	within 8pp of analytical Poisson & fpr<=1%	1	rec_m4=0.4123(exp=0.3940,n=827);rec_m12=0.8352(exp=0.8821,n=91);fpr=0.00156
+CTRL_POS_LONG_TRACTS	R3_Bot_g10_modern_2cM_TVTS_auprc	0.921760	>=0.85 (2cM TV+TS) & rec_wgs > rec_1240k on both	1	2cM_TVTS_rec=0.9192(1240k=0.1324);0.5cM_TV_auprc=0.3742;0.5cM_TV_rec=0.3301(1240k=0.0027)
+CTRL_NEG_PERM	permuted_auroc_and_locus_rec	0.451437	auc in [0.42,0.58] & rec<=0.02	1	perm_locus_rec_fdr05=0.00006
+CTRL_NEG_SISTER_SPILLOVER	CHB_fpr_EUR_AFR_vs_EUR_AFR_EAS	1.000000	diagnostic_logged	1	chb_fpr_EUR_AFR=1.0000;chb_fpr_with_EAS=0.1200;clm_pur_tpr=0.8788->0.5657
+CTRL_NEG_TRANSITION_DAMAGE	tv_deam_delta_fpr	0.000000	<=0.005 & ts_deam >= 2x ts_clean	1	tv_clean=0.00077;tv_deam=0.00077;ts_clean=0.00335;ts_deam=0.02201

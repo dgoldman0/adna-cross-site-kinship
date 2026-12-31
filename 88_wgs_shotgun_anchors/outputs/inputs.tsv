@@ -1,0 +1,15 @@
+input	source	sha256	notes
+88_wgs_shotgun_anchors/DESIGN.md	Repository	ac995f717bbd2f47fc9a873b4e6aa4043b2e35891a4fbf562b250dd6fbee43ba	Pre-registered Phase-0 design and Phase-1 gate
+ALL.chr19.biallelic_snps.bcf	1000 Genomes Phase 3 GRCh37 doi:10.1038/nature15393	629917ff43db87e7b162fe8333b251946d46ba1b177d68bd961556d7f788b5bd	1,751,878 biallelic SNPs, 2,504 genomes
+ALL.chr20.biallelic_snps.bcf	1000 Genomes Phase 3 GRCh37 doi:10.1038/nature15393	f0c458531f5c7394f6e1002cbc0d800597df61c973c38cbd449b9d04ed947363	1,739,315 biallelic SNPs, 2,504 genomes
+ALL.chr21.biallelic_snps.bcf	1000 Genomes Phase 3 GRCh37 doi:10.1038/nature15393	1c9564f5f78d435022140cabacceed9b9bad498655c51cef807b1aa84785d556	1,054,447 biallelic SNPs, 2,504 genomes
+ALL.chr22.biallelic_snps.bcf	1000 Genomes Phase 3 GRCh37 doi:10.1038/nature15393	23f83a9b69f292a670dc1241b71a69b02281a8c8f877cd6822fd6b817909fafc	1,055,454 biallelic SNPs, 2,504 genomes
+chr19.b37.gmap.gz	1000 Genomes GRCh37 genetic map	0b65ee0a458192a3040ef834613171cc8ab108f56ad4e79b0f938c915975b790	107.73 cM
+chr20.b37.gmap.gz	1000 Genomes GRCh37 genetic map	b2b682dfc71f41bf0434267588839b896913ac398de776c0dc0edc581f7e1589	108.27 cM
+chr21.b37.gmap.gz	1000 Genomes GRCh37 genetic map	dd01b70d5b58404ae5e7cec1f14229bd9d2c33503f32262c6a9b7dc88d287998	62.79 cM
+chr22.b37.gmap.gz	1000 Genomes GRCh37 genetic map	75b0026033139f7c2515eda80c330d93d1eb728374a31e0a713589c0d413b24f	74.11 cM
+sites_1240k_chr19.tsv	AADR 1240K GRCh37 capture targets	cf85a0f388cc99f92fc33bc1086bf13aaa3f92a24da6f115e6aa3b1e6219d047	18,459 capture sites
+sites_1240k_chr20.tsv	AADR 1240K GRCh37 capture targets	2dc3e452558f81b02dba570fa2a63d3721dfbc407748c228d3d76a4f7cc976bd	29,078 capture sites
+sites_1240k_chr21.tsv	AADR 1240K GRCh37 capture targets	806e43e9edd9fbd05cca999ad8d79386b4c043aefef977e744d3566df2c49245	16,038 capture sites
+sites_1240k_chr22.tsv	AADR 1240K GRCh37 capture targets	3130ea97ee75722f25a3cdec1f2eb4064ab7a16d6c1168478f1d16acd5bfb88e	15,801 capture sites
+g1k_3202_ped.txt	1000 Genomes Phase 3 pedigree/population manifest	4e164b717433fc9bfc16e29b20e5b4659b4216185b3275322d421fe3d323c132	2,504 matched unrelated samples

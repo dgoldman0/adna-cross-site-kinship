@@ -1,0 +1,5 @@
+stage	worker_processes	wall_seconds	extract_seconds	max_rss_kb	exit_code	identical_outputs	notes
+unit_tests_6	1	0.03	NA	-	0	NA	test_wgs_anchors.py synthetic masks, multi-marker error immunity, per-anchor isolation, C/Python phased IBD parity, 3-way HMM painter, transition deamination isolation
+pilot_chr22	4	15.72	6.12	214136	0	NA	chr22 scaling pilot on geekom (74.11 cM, 1,055,454 SNPs) before full chr19-22 run
+primary_chr19_22	8	122.07	10.09	2804000	0	9/9	full Phase-0 chr19-22 on geekom (352.90 cM, 5,601,094 SNPs, 698 valid 0.50 cM blocks, 3 regimes, 6 controls, sensitivity & spillover sweeps)
+replay_chr19_22	4	132.68	10.07	2806888	0	9/9	independent determinism replay on geekom (--workers 4, fresh work/out dirs); all 9 output TSVs byte-identical (cmp exit 0)
