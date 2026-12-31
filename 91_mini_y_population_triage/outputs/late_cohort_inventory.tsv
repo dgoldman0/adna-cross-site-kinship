@@ -1,0 +1,7 @@
+pool	n_individuals	n_components	n_catalog	n_reference	n_fit	n_in_bundle_undated	n_outside_bundle	udg_repaired	udg_minus	udg_mixed_or_unknown
+B1_late_shotgun_ge4x_all_aadr	126	126	83	15	13	13	2	42	50	34
+B1_late_shotgun_ge4x_in_bundle	124	124	83	15	13	13	0	42	49	33
+B1_late_shotgun_ge8x_in_bundle	44	44	31	7	5	1	0	14	13	17
+B2_late_capture_ge4x_all_aadr	707	608	304	83	273	46	1	619	58	30
+B2_late_capture_ge4x_in_bundle	706	607	304	83	273	46	0	618	58	30
+B2_late_capture_ge8x_in_bundle	80	74	39	13	18	10	0	67	3	10

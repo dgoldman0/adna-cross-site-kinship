@@ -1,0 +1,8 @@
+scenario	n_added_cores	n_people	n_ge1_chrom	pct_ge1	n_ge2_chrom	pct_ge2	n_ge3_chrom	pct_ge3	mean_chroms
+eval587_study89_93_regional_baseline	0	587	208	35.43	80	13.63	43	7.33	0.6167
+eval587_new_admitted_regional_only	1	587	18	3.07	0	0.0	0	0.0	0.0307
+eval587_study89_plus_new_admitted_regional	1	587	211	35.95	83	14.14	45	7.67	0.6405
+eval587_new_admitted_tier1_only	1	587	18	3.07	0	0.0	0	0.0	0.0307
+eval587_all_47_admitted_cores	47	587	338	57.58	151	25.72	71	12.1	1.0051
+fit1853_new_admitted_regional_only	1	1853	67	3.62	0	0.0	0	0.0	0.0362
+fit1853_all_47_admitted_cores	47	1853	1047	56.5	440	23.75	161	8.69	0.9169

@@ -1,0 +1,238 @@
+{
+  "controls": {
+    "ctrl_all_114_transversions": true,
+    "ctrl_all_50_branch_tags_transversions": true,
+    "ctrl_component_ids_not_panel_ids": true,
+    "ctrl_karasuk3_family_recovered": true,
+    "ctrl_polarity_chr2_firstallele111": true,
+    "ctrl_polarity_chr2_latvia_serbia": true,
+    "ctrl_s73_ooa_prelgm_chr10": true,
+    "ctrl_s73_regional_africa_private": true,
+    "ctrl_s73_regional_americas": true,
+    "ctrl_s73_structural_chr16": true
+  },
+  "elapsed_sec": 24.05,
+  "module_a": {
+    "admitted_class_counts": {
+      "deep_ooa_or_pre_lgm": 43,
+      "pan_continental_diffuse": 3,
+      "regional_lineage_marker": 1
+    },
+    "admitted_overlaps_s73_regional": 1,
+    "admitted_peak_regions_regional": {
+      "Oceania_Pacific_ISEA": 1
+    },
+    "admitted_tier_counts": {
+      "tier1_mini_y": 1
+    },
+    "admitted_with_3to5_allele": 46,
+    "extension_class_counts": {
+      "deep_ooa_or_pre_lgm": 5,
+      "pan_continental_diffuse": 4,
+      "regional_lineage_marker": 58
+    },
+    "extension_tier_counts": {
+      "tier1_mini_y": 57,
+      "tier2_regional": 1
+    },
+    "n_admitted_cores": 47,
+    "n_pair_extensions": 67,
+    "n_pair_parent_components": 33,
+    "resolved10_class_counts": {
+      "deep_ooa_or_pre_lgm": 9,
+      "pan_continental_diffuse": 1
+    },
+    "sparsity_comparison": [
+      {
+        "mean_chroms": 0.6167,
+        "n_added_cores": 0,
+        "n_ge1_chrom": 208,
+        "n_ge2_chrom": 80,
+        "n_ge3_chrom": 43,
+        "n_people": 587,
+        "pct_ge1": 35.43,
+        "pct_ge2": 13.63,
+        "pct_ge3": 7.33,
+        "scenario": "eval587_study89_93_regional_baseline"
+      },
+      {
+        "mean_chroms": 0.0307,
+        "n_added_cores": 1,
+        "n_ge1_chrom": 18,
+        "n_ge2_chrom": 0,
+        "n_ge3_chrom": 0,
+        "n_people": 587,
+        "pct_ge1": 3.07,
+        "pct_ge2": 0.0,
+        "pct_ge3": 0.0,
+        "scenario": "eval587_new_admitted_regional_only"
+      },
+      {
+        "mean_chroms": 0.6405,
+        "n_added_cores": 1,
+        "n_ge1_chrom": 211,
+        "n_ge2_chrom": 83,
+        "n_ge3_chrom": 45,
+        "n_people": 587,
+        "pct_ge1": 35.95,
+        "pct_ge2": 14.14,
+        "pct_ge3": 7.67,
+        "scenario": "eval587_study89_plus_new_admitted_regional"
+      },
+      {
+        "mean_chroms": 0.0307,
+        "n_added_cores": 1,
+        "n_ge1_chrom": 18,
+        "n_ge2_chrom": 0,
+        "n_ge3_chrom": 0,
+        "n_people": 587,
+        "pct_ge1": 3.07,
+        "pct_ge2": 0.0,
+        "pct_ge3": 0.0,
+        "scenario": "eval587_new_admitted_tier1_only"
+      },
+      {
+        "mean_chroms": 1.0051,
+        "n_added_cores": 47,
+        "n_ge1_chrom": 338,
+        "n_ge2_chrom": 151,
+        "n_ge3_chrom": 71,
+        "n_people": 587,
+        "pct_ge1": 57.58,
+        "pct_ge2": 25.72,
+        "pct_ge3": 12.1,
+        "scenario": "eval587_all_47_admitted_cores"
+      },
+      {
+        "mean_chroms": 0.0362,
+        "n_added_cores": 1,
+        "n_ge1_chrom": 67,
+        "n_ge2_chrom": 0,
+        "n_ge3_chrom": 0,
+        "n_people": 1853,
+        "pct_ge1": 3.62,
+        "pct_ge2": 0.0,
+        "pct_ge3": 0.0,
+        "scenario": "fit1853_new_admitted_regional_only"
+      },
+      {
+        "mean_chroms": 0.9169,
+        "n_added_cores": 47,
+        "n_ge1_chrom": 1047,
+        "n_ge2_chrom": 440,
+        "n_ge3_chrom": 161,
+        "n_people": 1853,
+        "pct_ge1": 56.5,
+        "pct_ge2": 23.75,
+        "pct_ge3": 8.69,
+        "scenario": "fit1853_all_47_admitted_cores"
+      }
+    ]
+  },
+  "module_b": {
+    "branch_15_admitted_viable": 0,
+    "branch_15_admitted_viable_if_miss": 2,
+    "branch_35_modern_viable": 1,
+    "branch_35_modern_viable_if_miss": 2,
+    "branch_50_status_counts": {
+      "modern=0|missing_tags_need_bam": 2,
+      "modern=0|one_state_only_00": 3,
+      "modern=0|underpowered_late_counts": 5,
+      "modern=0|zero_late_carriers": 5,
+      "modern=1|missing_tags_need_bam": 1,
+      "modern=1|one_state_only_11": 23,
+      "modern=1|underpowered_late_counts": 10,
+      "modern=1|viable_internal_re_measurement": 1
+    },
+    "families_by_tier": {
+      "low_depth_or_unmatched": 68,
+      "post1000bce_min1.5x": 8,
+      "post1000bce_min2.0x": 14,
+      "pre1000bce_min1.5x": 1,
+      "pre1000bce_min2.0x": 4
+    },
+    "families_post1000bce_trio_candidates": 13,
+    "families_pre1000bce_trio_candidates": 4,
+    "families_total": 95,
+    "karasuk3_hit_cores": [
+      "core_12c5e0995fb5a02f04aa",
+      "core_beb0956566395803a0f3",
+      "core_f4cef619e449c083c9a2"
+    ],
+    "late_core_hits_by_cat": {
+      "admitted_core|compatible_partial_m2": 10,
+      "admitted_core|confident_em_only": 1,
+      "admitted_core|exact_all_minor": 112,
+      "pair_extension|compatible_partial_m2": 22,
+      "pair_extension|confident_em_only": 11,
+      "pair_extension|exact_all_minor": 73
+    },
+    "late_core_hits_total": 229,
+    "pool_b1_shotgun_4x_aadr": 126,
+    "pool_b1_shotgun_4x_in_bundle": 124,
+    "pool_b1_shotgun_8x_in_bundle": 44,
+    "pool_b2_capture_4x_aadr": 707,
+    "pool_b2_capture_4x_in_bundle": 706,
+    "pool_b2_capture_8x_in_bundle": 80,
+    "pool_hit_summary": {
+      "late_capture_8x|admitted_core": {
+        "compatible_partial_m2": 6,
+        "confident_em_only": 1,
+        "exact_all_minor": 44,
+        "excluded_major_seen": 3708,
+        "unmeasured": 1
+      },
+      "late_capture_8x|pair_extension": {
+        "compatible_partial_m2": 10,
+        "confident_em_only": 7,
+        "exact_all_minor": 14,
+        "excluded_major_seen": 5207,
+        "single_minor_only": 34,
+        "unmeasured": 88
+      },
+      "late_shotgun_4to8x|admitted_core": {
+        "compatible_partial_m2": 4,
+        "exact_all_minor": 40,
+        "excluded_major_seen": 3705,
+        "unmeasured": 11
+      },
+      "late_shotgun_4to8x|pair_extension": {
+        "compatible_partial_m2": 12,
+        "confident_em_only": 2,
+        "exact_all_minor": 32,
+        "excluded_major_seen": 5238,
+        "single_minor_only": 18,
+        "unmeasured": 58
+      },
+      "late_shotgun_8x|admitted_core": {
+        "exact_all_minor": 28,
+        "excluded_major_seen": 2040
+      },
+      "late_shotgun_8x|pair_extension": {
+        "confident_em_only": 2,
+        "exact_all_minor": 27,
+        "excluded_major_seen": 2903,
+        "single_minor_only": 3,
+        "unmeasured": 13
+      }
+    }
+  },
+  "output_hashes": {
+    "case_dossiers.tsv": "02912e9fab5fd195f13f6cecaeefc31d1a8f3fd286d0f4adccaa63f32d4f4d7a",
+    "core_triage.tsv": "7656b95b6c05a65ea3c198ac1844fb1edd58894d4db951a5f1917f5ed0dae0eb",
+    "family_core_hits.tsv": "e212760f2e48f7de6d0452039aec0caecc6c307000c743b29433a13086aa8364",
+    "family_phasing_feasibility.tsv": "d741ea89d475f03d5a0e91ebb03c3a014b3629ec13cbc6e2e3ae952d7a545667",
+    "inputs.tsv": "6826d8471e374346f16d6b4605570b0d15c6e92c4c49df64006224afa93891bf",
+    "late_branch_feasibility.tsv": "c339dcc3d13a959ac676ba66c96067f7e44d4dfb9684f5bc9fa63fa006740360",
+    "late_cohort_inventory.tsv": "c5f08d4100503f88b0f06020766d10c0f681f70d28c259d5718d82f829525644",
+    "late_core_hits.tsv": "c84d2399f17732420f9089eabbde390f5dc3f2438a0673f7f2311d1ff2f9c5b2",
+    "sparsity_comparison.tsv": "b2e0efa9123f09833ad900a43a303ecca21e2a7116f473c15eb1d03bc1a495cd"
+  },
+  "versions": {
+    "adaptive_kinship": "0.5.0",
+    "genetic_kinship": "0.2.6",
+    "genetic_network": "0.9.0",
+    "numpy": "2.3.3",
+    "pattern_atlas": "0.1.0"
+  }
+}
