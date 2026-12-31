@@ -1,0 +1,3 @@
+test	n_loci	obs_median_cluster_cm_per_mb	null_median_cluster_cm_per_mb	p_median_coldspot	obs_mean_cluster_cm_per_mb	null_mean_cluster_cm_per_mb	p_mean_coldspot	obs_frac_lt05	null_frac_lt05	p_frac_lt05	obs_median_span_cm	null_median_span_cm	p_median_span_cm	self_null_p
+coldspot_deep43_independent	31	0.3682	1.1723	0.001	0.7872	2.2089	0.001	0.6452	0.2525	0.001	0.0105	0.0261	0.01199	0.495
+coldspot_reg58_independent	29	0.7678	1.0833	0.01898	0.9549	1.5446	0.001	0.3448	0.1823	0.01898	0.2857	0.36775	0.08492	0.317

@@ -1,0 +1,7 @@
+contrast	shell	dist_lo_cm	dist_hi_cm	n_loci	mean_excess_pp	se_pp	median_excess_pp	n_positive	wilcoxon_p_greater
+SSA_x_Europe_heldout	0.005_0.05cM	0.005	0.05	17	-0.531	0.63	-0.53	6	0.78466
+SSA_x_Europe_heldout	0.05_0.25cM	0.05	0.25	30	0.602	0.519	-0.019	15	0.23227
+SSA_x_Europe_heldout	0.25_1.0cM	0.25	1.0	30	-0.385	0.324	-0.277	11	0.88968
+Europe_x_Europe_heldout	0.005_0.05cM	0.005	0.05	24	1.344	0.727	1.788	16	0.02632
+Europe_x_Europe_heldout	0.05_0.25cM	0.05	0.25	31	0.176	0.422	-0.016	15	0.36034
+Europe_x_Europe_heldout	0.25_1.0cM	0.25	1.0	31	0.175	0.238	0.041	16	0.17848

@@ -1,0 +1,5 @@
+set_label	n_exact_parent_pc_pairs	child_all_minor	child_mixed_minor_major	child_all_major	obs_mixed_given_any_minor	exp_unbroken_mixed_given_any_minor	p_excess_fragmentation	upper_bound_95_excess_frag
+deep43_all	85	11	19	55	0.6333	0.8089	0.99345	0.0
+deep43_independent_loci	65	9	17	39	0.6538	0.8161	0.98683	0.0
+reg58_all	3	0	1	2	1.0	0.6667	0.66667	0.3333
+s73_tier1_123	23	6	5	12	0.4545	0.7948	0.9977	0.0

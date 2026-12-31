@@ -1,0 +1,11 @@
+marker_set	error_rate	n_loci	n_trios	child_carried_loci	labeled_total	labeled_per_locus	labeled_share_of_carried	both_parents_share	dropout_share	children_ge1_labeled	pct_children_ge1	children_ge2_labeled	pct_children_ge2	T0_false_child_rate	T0_num_avg	T0_den_avg
+deep43_all	0.0	43	140	110.0	57.0	1.326	0.5182	0.0364	0.1182	36.0	25.71	2.0	1.43	0.00535	13.0	2431.0
+deep43_independent_loci	0.0	31	140	77.0	40.0	1.29	0.5195	0.039	0.0779	36.0	25.71	2.0	1.43	0.00338	6.0	1774.0
+reg58_all	0.0	58	140	13.0	6.0	0.103	0.4615	0.0	0.0	4.0	2.86	1.0	0.71	0.0	0.0	1617.0
+reg58_independent_loci	0.0	29	140	7.0	2.0	0.069	0.2857	0.0	0.0	1.0	0.71	1.0	0.71	0.0	0.0	812.0
+s73_tier1_123	0.0	123	140	68.0	28.0	0.228	0.4118	0.0294	0.2206	20.0	14.29	5.0	3.57	0.00252	15.0	5946.0
+best_single_snp_indep	0.0	31	140	77.0	45.0	1.452	0.5844	0.026	0.3896	37.0	26.43	6.0	4.29	0.01933	30.0	1552.0
+deep43_independent_loci	0.01	31	140	78.45	39.05	1.26	0.4978	0.0389	0.0886	35.05	25.04	2.25	1.61	0.00415	6.95	1672.8
+best_single_snp_indep	0.01	31	140	92.5	45.5	1.468	0.4919	0.0276	0.4805	37.2	26.57	6.2	4.43	0.02918	44.45	1523.3
+deep43_independent_loci	0.02	31	140	80.25	37.2	1.2	0.4636	0.0386	0.1028	32.9	23.5	2.55	1.82	0.00522	8.25	1582.2
+best_single_snp_indep	0.02	31	140	106.75	46.45	1.498	0.4351	0.0281	0.5368	38.25	27.32	6.2	4.43	0.0383	57.3	1496.2
