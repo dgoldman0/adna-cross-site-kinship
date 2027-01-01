@@ -4,7 +4,7 @@
 
 The reference sample affects which variants look rare. Europe supplies 60.2% of that sample. Within Europe, 139 of 142 European markers also fall below 5% frequency. In their own regions, 289 of 310 non-European markers reach at least 5% despite passing the global rarity threshold. The stricter held-out comparison still found at least twofold enrichment for 403 of 452 markers and 115 of 123 in the first tier.
 
-[Revisiting the time spans](../71_west_eurasian_ancient_roots/calendar_review/RESULTS.md) changed 16–18 histories, including three or four regional markers depending on the dates chosen. The classes, tiers and carrier estimates in the original tables are unchanged.
+For the dates of the earliest and latest observations, use the [calendar comparison](../71_west_eurasian_ancient_roots/calendar_review/RESULTS.md#how-much-time-separates-observations-of-the-same-pattern).
 
 All criteria, genomic masks, positive controls, and negative-evidence definitions were pre-registered in [`DESIGN.md`](DESIGN.md) before scoring. Primary (`12`-worker, `135.7 s`) and repeat (`8`-worker, `169.5 s`) builds produced byte-identical outputs across all five tracked files in [`outputs/`](outputs/).
 

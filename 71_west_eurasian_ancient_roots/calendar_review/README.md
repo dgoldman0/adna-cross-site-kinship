@@ -2,7 +2,7 @@
 
 The [Study 71 profiles](../outputs/unified_historical_profiles.tsv) preserve the dates used by the earlier studies. This [supplement](outputs/calendar.tsv) supplies four corrected conversions, a direct date and one conditional comparison. Use the release-bound rows produced by Genetic Networks for replay. The publication ranges support interval tests. They supply no revised means. Preserve unresolved dates and avoid inferring a burial date from the family relationship under test.
 
-[Replaying the pattern studies](RESULTS.md) changed individual histories, the leading chromosome in the time-depth comparison and the coverage roster. The scientific decisions survived. The [reproduction guide](REPLAY.md) separates this date-only comparison from any change to the collection.
+For comparisons of elapsed time, see the [effects of the revised ranges](RESULTS.md) and the [reproduction guide](REPLAY.md).
 
 ## Xingyi
 

@@ -10,9 +10,7 @@ The reconstruction unlocks de novo multi-generation family trees in Poseidon, St
 
 ---
 
-### When can we place these families in time?
-
-At Xingyi, M11 and M14 retain first-degree evidence. The [published burial ranges](https://doi.org/10.1126/science.adq9792) leave at least 550 years between them. Withhold the date-based direction in the export. Correcting the four separate conversions at Xingyi resolves the issue for siblings M18 and M19. At Qulongsazha a direct date for QLSZ2 makes one parent comparison feasible and the other infeasible. Use the [calendar review](../71_west_eurasian_ancient_roots/calendar_review/README.md) before assigning a historical generation to those families.
+Consult the [burial dates and unresolved family chronologies](../71_west_eurasian_ancient_roots/calendar_review/README.md) before using the exported parent directions. Keep the date-based direction for Xingyi M11–M14 on hold.
 
 ## 1. Pipeline Calibration & First-Degree Classification
 

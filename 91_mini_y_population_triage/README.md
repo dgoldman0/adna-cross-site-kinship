@@ -2,7 +2,7 @@
 
 **The route by which a pattern was found matters for its historical interpretation.** Of 47 cores found by prediction without a geographic criterion, 43 had early or widespread observations under Study 73's classification. In contrast, 58 of 67 extensions of selected pairs met the regional criterion. The two searches sampled different kinds of patterns. Neither the age of the first sampled carrier nor a broad distribution dates a pattern's origin.
 
-The [date comparison](../71_west_eurasian_ancient_roots/calendar_review/RESULTS.md#who-enters-the-later-comparison) revises the latest regional observation of one core to 570 BCE and reduces the count of exact late observations of another by one. QLSZ2 enters the late capture screen at 9.7658×, raising its in-bundle count at 8× from 80 to 81. The additional person contributes no qualifying match. The original 50 branch assessments and all family decisions stand. The figure and tables below use the original dates.
+The figure and tables use the original dates. See [late sample eligibility](../71_west_eurasian_ancient_roots/calendar_review/RESULTS.md#who-enters-the-later-comparison) for the comparison under revised dates.
 
 ![Study 91 summary showing Study 73 population triage of admitted cores vs. diploid pair extensions, post-1 CE branch continuity feasibility across 50 branch comparisons, and nuclear-family coverage depth versus per-site DP >= 6 callability.](figures/triage_and_feasibility.png)
 

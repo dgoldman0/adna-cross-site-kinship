@@ -1,8 +1,6 @@
 # Study 71 — West Eurasian Ancient Roots (`anatolia_levant_early_neolithic` & `europe_paleo_meso`)
 
-For chronology-sensitive comparisons, see the [calendar supplement](calendar_review/README.md). It traces four Xingyi conversions, a direct date at Qulongsazha and an alternative calibration at Yasynuvatka through the original profiles.
-
-See [the four downstream reanalyses](calendar_review/RESULTS.md) for the effect on elapsed time, before using any historical date rank.
+Use the [calendar supplement](calendar_review/README.md) to check the dates in the historical profiles and [the sensitivity analysis](calendar_review/RESULTS.md) to interpret time spans in the pattern studies.
 
 ## Summary
 

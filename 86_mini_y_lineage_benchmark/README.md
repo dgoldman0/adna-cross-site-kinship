@@ -48,7 +48,7 @@ Across the `140` sex-resolved M+F trios (`41` discordant East-Eurasian couples w
 
 ## Track 2: Deep cross-site lineage tracing past the `>= 12 cM` IBD horizon
 
-**Date correction.** The [calendar comparison](../71_west_eurasian_ancient_roots/calendar_review/RESULTS.md#how-much-time-separates-observations-of-the-same-pattern) reverses the order of Xingyi M5 and DA111 on chromosome 2. M5 was buried at least 715 years earlier. Two entries in the list of 60 comparisons also change. All eight regional test decisions stand. The estimates below describe the original calendar.
+The tables use the original dates. For the order of the Xingyi and Czechia observations, use the [corrected ranges](../71_west_eurasian_ancient_roots/calendar_review/RESULTS.md#how-much-time-separates-observations-of-the-same-pattern).
 
 ### Module 2A: Time-depth horizon and regional purity (`1,853` held-out `fit_only` reps)
 
