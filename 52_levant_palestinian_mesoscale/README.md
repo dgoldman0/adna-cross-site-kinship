@@ -112,18 +112,14 @@ Phasing and imputing `10` post-0 CE Levantine, Arabian, and Nubian burials (`GLI
 
 ## Chromosome 15
 
-Three ancient individuals and one living participant have [five overlapping segment calls](outputs/stage2_ancibd_tracts_ge4cm.tsv) of at least 4 cM at a density of at least 220 markers per cM. All five span GRCh37 positions 42,765,624–47,119,751. The two Syrian burials are `syr013.SG` at Tell Qarassa (665–766 CE) and `R3359.SG` at Tell Masaikh (680–827 CE). The later Tell Masaikh burial `R3361.SG` (1176–1264 CE) enters other comparisons in Table 4. The [historical profiles](../71_west_eurasian_ancient_roots/outputs/unified_historical_profiles.tsv) preserve the date strings. [Srigyan and colleagues, Figure 1](https://www.nature.com/articles/s42003-022-03508-4), locate Tell Qarassa in southern Syria. Withhold distances while the archive coordinates remain in question.
+Three ancient burials and one living participant share [five overlapping `ancIBD` calls](outputs/stage2_ancibd_tracts_ge4cm.tsv) (`>= 4 cM`, density `>= 220` markers/cM) spanning `GRCh37 42,765,624–47,119,751`: early Islamic Tell Qarassa (`syr013.SG`, `665–766 CE`, located in southern Syria in [Srigyan et al., Figure 1](https://www.nature.com/articles/s42003-022-03508-4), with archive distances withheld while coordinates remain under review) and Tell Masaikh (`R3359.SG`, `680–827 CE`, distinct from the later `1176–1264 CE` `R3361.SG` burial appearing elsewhere in Table 4; date strings preserved in [unified_historical_profiles.tsv](../71_west_eurasian_ancient_roots/outputs/unified_historical_profiles.tsv)):
 
-| Pair with the third ancient person or living participant | Length with syr013 | Length with R3359 |
+| Pair with the third ancient person or living participant | Length with `syr013.SG` | Length with `R3359.SG` |
 |---|---:|---:|
-| Tell el-Hesi, `I11095.AG` (1400–1700 CE) | 5.38 cM | 7.62 cM |
-| `HGDP00649.DG` (modern `Mod_BedouinB` panel) | 4.26 cM | 6.80 cM |
+| Tell el-Hesi, `I11095.AG` (`1400–1700 CE`) | `5.38 cM` | `7.62 cM` |
+| `HGDP00649.DG` (modern `Mod_BedouinB` panel) | `4.26 cM` | `6.80 cM` |
 
-The two Syrian individuals share the fifth segment, 6.90 cM. The Tell el-Hesi and modern participants have no qualifying call together here. The Palestinian comparisons in Table 4 concern other participants and intervals.
-
-The phased genotypes let us ask a different question. Could a single choice of one copy from each person minimize the number of mismatches for all six pairs? The previously selected interval of 42.2–47.1 Mb differs slightly from the intersection above. Across 1,423 completely imputed sites, one of 16 assignments does so. In the order `syr013, R3359, I11095, HGDP00649` the zero-based indices are `1, 0, 0, 1`. Even the best comparisons differ at 106–180 sites (7.45–12.65%). This ranking on the same inputs leaves inheritance of a continuous copy across all four people unresolved.
-
-From the repository root, run `python3 -B verify_findings.py --chromosome15 "$CH15"` with NumPy and h5py. Set `CH15` to the Stage 2 `ancibd_h5/ch15.h5` file. The [recount](../verify_findings.py) checks its SHA-256 digest and tests all assignments.
+The fifth segment links `syr013.SG` and `R3359.SG` (`6.90 cM`), whereas `I11095.AG` and `HGDP00649.DG` have no qualifying call together at this locus (the settled Palestinian comparisons in Table 4 involve other participants and intervals). Testing all `16` haplotype-copy choices across `1,423` completely imputed sites on the previously bounded `42.2–47.1 Mb` window finds a single assignment—zero-based indices `1, 0, 0, 1` for `syr013.SG`, `R3359.SG`, `I11095.AG`, and `HGDP00649.DG`—that minimizes pairwise mismatches across all six comparisons; because even those best pairings still differ at `106–180` sites (`7.45%–12.65%`) on the same imputed inputs, continuous four-way single-copy inheritance remains unresolved. To reproduce this check from the repository root with NumPy and `h5py`, point `CH15` to the Stage 2 `ancibd_h5/ch15.h5` file and run `python3 -B verify_findings.py --chromosome15 "$CH15"` ([verify_findings.py](../verify_findings.py) verifies the SHA-256 digest and evaluates all `16` copy assignments).
 
 ## Reproducibility & Outputs
 

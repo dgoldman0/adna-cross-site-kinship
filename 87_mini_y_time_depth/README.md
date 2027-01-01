@@ -14,7 +14,7 @@ people contributed to many comparisons. Once we accounted for that
 repetition, the uncertainty in every band included zero. We also found
 no reliable advantage over a single rare variant.
 
-The figure, tables and worked example use the original calendar. The [matched comparison with revised dates](../71_west_eurasian_ancient_roots/calendar_review/RESULTS.md#why-did-the-leading-candidate-change) gives the corresponding test set and rankings.
+The figure, tables, and worked example below use the original archive calendar; see the [revised-date comparison](../71_west_eurasian_ancient_roots/calendar_review/RESULTS.md#study-87-leading-candidate-shift) for the updated test set and candidate rankings.
 
 ![Mean excess agreement is positive in all three time bands, with lower bounds below zero. Of 957 patterns, 189, 191 and 83 were individually testable.](figures/time_depth.png)
 

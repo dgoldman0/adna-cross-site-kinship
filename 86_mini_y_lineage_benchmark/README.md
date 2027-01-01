@@ -48,7 +48,7 @@ Across the `140` sex-resolved M+F trios (`41` discordant East-Eurasian couples w
 
 ## Track 2: Deep cross-site lineage tracing past the `>= 12 cM` IBD horizon
 
-The tables use the original dates. For the order of the Xingyi and Czechia observations, use the [corrected ranges](../71_west_eurasian_ancient_roots/calendar_review/RESULTS.md#how-much-time-separates-observations-of-the-same-pattern).
+The tables below use the original archive dates; for the chronological order of the Xingyi and Czechia observations, see the [corrected burial ranges](../71_west_eurasian_ancient_roots/calendar_review/RESULTS.md#pattern-observation-time-spans).
 
 ### Module 2A: Time-depth horizon and regional purity (`1,853` held-out `fit_only` reps)
 

@@ -18,7 +18,7 @@ The [predictive-core triage and late-period feasibility audit in Study 91](91_mi
 
 The [deep-core population probes in Study 92](92_deep_core_population_probes/DESIGN.md) reuse Study 91's triage, Study 73's regional catalog, Study 74's held-out pedigree graph, and `SWEEPS.md`'s `88` loci via [reproduce.sh](92_deep_core_population_probes/reproduce.sh) (`python3 -BS 92_deep_core_population_probes/verify.py` verifies all `10` output TSV hashes, `9` input pins, and all hard and Fisher controls offline).
 
-For the [coverage comparison](92_deep_core_population_probes/README.md#imputation-coverage), first distinguish definitions, merged representatives and person–locus observations. The [cross-study recount](verify_findings.py) checks the inventory and optionally reads the diploid evidence to recover the denominators. It also tests the pooled family observations in Study 74 using individual pattern rows only. The Study 92 single-variant comparison maximizes fitted enrichment. Its last regional rule reuses prior classifications.
+When auditing the [imputation coverage comparison](92_deep_core_population_probes/README.md#imputation-coverage), distinguish pattern definitions, merged representatives, and person–locus observations: the root [cross-study recount](verify_findings.py) checks the archived inventory, recovers measurable denominators when given access to the diploid evidence, and re-tests Study 74's pooled family observations from individual pattern rows alone, while keeping explicit that Study 92's single-variant baseline selects by fitted enrichment and its final regional rule reuses prior classifications.
 
 ## Inputs and execution
 

@@ -26,7 +26,7 @@ All published panels and cross-panel evidence layers are registered in `genetic-
 
 ## Analysis Workflow
 
-The study designs describe how coverage affects the choice of methods. The cross-site kinship screens use three stages.
+Every study follows a pre-registered (`DESIGN.md`) pipeline tailored to its coverage tier; cross-site kinship screens run in three stages:
 
 1. **Ingestion & Identity Hygiene:** Harmonizes `AADR v66.p1` (`2M` autosomal grid) with `GRCh37` `1240K` Poseidon packages (`trident` / `pack_panel.py`), runs bidirectional `22`-autosome duplicate-skeleton guards (`p0 / baseline <= 0.65`) within and across studies, audits cross-consortium `.DG` replicates and `UDG = minus` damage balance, and reconciles calendar dates, coordinates, and uniparental calls.
 2. **Stage 1–2 — Imputation-Free Screening & Pedigree Orientation:** Runs structure-adjusted regional screens (`Adaptive Kinship 0.5.0`) and kin-free reference-basis out-of-fold SVD prescreens (`prescreen_global.py`), followed by `20`-seed marker stability, transversion-gated `4`-way pHMM consensus, `6`-class substitution balance, `22`-chromosome LOCO jackknifes, ancestry-matched `30`-peer null calibration (`stage2_validate.py`), multi-person pseudo-haploid likelihood models (`Genetic Kinship`), and `hapROH --roh` masking for parent–child vs. sibling separation.
@@ -44,20 +44,16 @@ Interpretation across the repository is governed by five empirical boundaries do
 
 ## Repository Layout & Verification
 
-Start with the [study index](STUDIES.md). Most completed studies keep these files together in the numbered directory or a subdirectory for the population under study.
+Start with the [study index](STUDIES.md) for the complete thematic catalog, population subdirectories (such as Studies 14, 16, and 17), and deferred studies. Each completed study directory (`NN_<slug>/` or population subdirectory) is self-contained:
 
-- `DESIGN.md` — cohort rules, controls and decision thresholds.
+- `DESIGN.md` — pre-registered cohort rules, controls, and decision thresholds.
 - `README.md` — takeaway-first results summary and limits.
 - `outputs/` — tracked TSVs, `inputs.tsv` SHA-256 provenance manifests, and exported `panel.jsonl` / `evidence_layer.jsonl` artifacts.
 - `figures/` — summary PNG/PDF (and interactive HTML where applicable) figures.
 - `verify.py` — standalone offline regression suite checking output hashes, input pins, invariants, and absence of private paths (`python3 -BS <study>/verify.py`).
 - `reproduce.sh` — environment-parameterized end-to-end reproduction script (in newer studies).
 
-
-Study 14 has separate records for [Armenia](14_south_caucasus/armenia/DESIGN.md) ([tables](14_south_caucasus/armenia/outputs/), [check](14_south_caucasus/armenia/verify.py)) and [Lake Sevan](14_south_caucasus/lake_sevan/DESIGN.md) ([tables](14_south_caucasus/lake_sevan/outputs/), [check](14_south_caucasus/lake_sevan/verify.py)). For Study 17 use the [Swahili Coast design](17_east_africa/swahili_coast/DESIGN.md), [tables](17_east_africa/swahili_coast/outputs/) and [check](17_east_africa/swahili_coast/verify.py). Study 16 contains a [proposed Swat Valley comparison](16_south_asia/swat_valley/README.md). Studies 68 and 69 remain deferred.
-
-Run `python3 -BS verify_findings.py` from the repository root to [recount the cross-study comparisons](verify_findings.py) in Studies 37, 52, 57, 63, 70, 73–76, 88 and 91–92. This supplements the individual study checks. The [chromosome 15 rankings](52_levant_palestinian_mesoscale/README.md#chromosome-15) and [imputation denominators](92_deep_core_population_probes/README.md#imputation-coverage) require separate archives.
-Large genotype archives, BAMs, and temporary caches remain outside Git in `work/` directories.
+Supplementing the per-study verifiers, `python3 -BS verify_findings.py` runs from the repository root to [recount cross-study comparisons](verify_findings.py) across Studies 37, 52, 57, 63, 70, 73–76, 88, and 91–92 (with external archives required for the [chromosome 15 rankings](52_levant_palestinian_mesoscale/README.md#chromosome-15) and [imputation denominators](92_deep_core_population_probes/README.md#imputation-coverage)). Large genotype archives, BAMs, and temporary caches remain outside Git in `work/` directories.
 
 ## Data Policy & License
 
