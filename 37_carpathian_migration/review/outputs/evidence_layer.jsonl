@@ -1,0 +1,119 @@
+{"build": "GRCh37", "collection": "5b5f6c49e43a5d416ecfbb9a874afc4afc3c019d36966f75db30f7582571552b", "dates_sha256": "2758033dfb0f3999872d929a9655057568750e90e48d86bb4617b477ca71b401", "kind": "evidence_layer", "map_id": "grch37_1240k_std", "min_cm": "4", "name": "Study 37 calendar review, single-allele screen", "replay_sha256": "2f910577b318bb8729dbc6f75690e311cf05d0366a1398607adc93c35716795e", "schema": 1, "windows_sha256": "1d1ea1bff04f488b19efaf898ebc4eea94b5a575ca73da5a68d0b26570383071"}
+{"assay": "1240k", "id": "RKC002.AG", "kind": "person_check", "master_id": "RKC002"}
+{"assay": "1240k", "id": "RKC005.AG", "kind": "person_check", "master_id": "RKC005"}
+{"assay": "1240k", "id": "RKC008.AG", "kind": "person_check", "master_id": "RKC008"}
+{"assay": "1240k", "id": "RKC009.AG", "kind": "person_check", "master_id": "RKC009"}
+{"assay": "1240k", "id": "RKC011.AG", "kind": "person_check", "master_id": "RKC011"}
+{"assay": "1240k", "id": "RKC012.AG", "kind": "person_check", "master_id": "RKC012"}
+{"assay": "1240k", "id": "RKC018.AG", "kind": "person_check", "master_id": "RKC018"}
+{"assay": "1240k", "id": "RKC021.AG", "kind": "person_check", "master_id": "RKC021"}
+{"assay": "1240k", "id": "RKC024.AG", "kind": "person_check", "master_id": "RKC024"}
+{"assay": "1240k", "id": "RKC025.AG", "kind": "person_check", "master_id": "RKC025"}
+{"assay": "1240k", "id": "RKC028.AG", "kind": "person_check", "master_id": "RKC028"}
+{"assay": "1240k", "id": "RKC029.AG", "kind": "person_check", "master_id": "RKC029"}
+{"assay": "1240k", "id": "RKC030.AG", "kind": "person_check", "master_id": "RKC030"}
+{"assay": "1240k", "id": "RKC031.AG", "kind": "person_check", "master_id": "RKC031"}
+{"assay": "1240k", "id": "RKC033.AG", "kind": "person_check", "master_id": "RKC033"}
+{"assay": "1240k", "id": "RKC035.AG", "kind": "person_check", "master_id": "RKC035"}
+{"assay": "1240k", "id": "RKC036.AG", "kind": "person_check", "master_id": "RKC036"}
+{"assay": "1240k", "id": "RKC038.AG", "kind": "person_check", "master_id": "RKC038"}
+{"assay": "1240k", "id": "RKC039.AG", "kind": "person_check", "master_id": "RKC039"}
+{"assay": "1240k", "id": "RKC042.AG", "kind": "person_check", "master_id": "RKC042"}
+{"assay": "1240k", "id": "RKC043.AG", "kind": "person_check", "master_id": "RKC043"}
+{"assay": "1240k", "id": "RKC045.AG", "kind": "person_check", "master_id": "RKC045"}
+{"assay": "1240k", "id": "RKC046.AG", "kind": "person_check", "master_id": "RKC046"}
+{"assay": "1240k", "id": "RKC047.AG", "kind": "person_check", "master_id": "RKC047"}
+{"assay": "1240k", "id": "RKF014.AG", "kind": "person_check", "master_id": "RKF014"}
+{"assay": "1240k", "id": "RKF038.AG", "kind": "person_check", "master_id": "RKF038"}
+{"assay": "1240k", "id": "RKF042.AG", "kind": "person_check", "master_id": "RKF042"}
+{"assay": "1240k", "id": "RKF050.AG", "kind": "person_check", "master_id": "RKF050"}
+{"assay": "1240k", "id": "RKF052.AG", "kind": "person_check", "master_id": "RKF052"}
+{"assay": "1240k", "id": "RKF074.AG", "kind": "person_check", "master_id": "RKF074"}
+{"assay": "1240k", "id": "RKF079.AG", "kind": "person_check", "master_id": "RKF079"}
+{"assay": "1240k", "id": "RKF087.AG", "kind": "person_check", "master_id": "RKF087"}
+{"assay": "1240k", "id": "RKF088.AG", "kind": "person_check", "master_id": "RKF088"}
+{"assay": "1240k", "id": "RKF099.AG", "kind": "person_check", "master_id": "RKF099"}
+{"assay": "1240k", "id": "RKF118.AG", "kind": "person_check", "master_id": "RKF118"}
+{"assay": "1240k", "id": "RKF136.AG", "kind": "person_check", "master_id": "RKF136"}
+{"assay": "1240k", "id": "RKF145.AG", "kind": "person_check", "master_id": "RKF145"}
+{"assay": "1240k", "id": "RKF147.AG", "kind": "person_check", "master_id": "RKF147"}
+{"assay": "1240k", "id": "RKF148.AG", "kind": "person_check", "master_id": "RKF148"}
+{"assay": "1240k", "id": "RKF152.AG", "kind": "person_check", "master_id": "RKF152"}
+{"assay": "1240k", "id": "RKF156.AG", "kind": "person_check", "master_id": "RKF156"}
+{"assay": "1240k", "id": "RKF162.AG", "kind": "person_check", "master_id": "RKF162"}
+{"assay": "1240k", "id": "RKF163.AG", "kind": "person_check", "master_id": "RKF163"}
+{"assay": "1240k", "id": "RKF164.AG", "kind": "person_check", "master_id": "RKF164"}
+{"assay": "1240k", "id": "RKF172.AG", "kind": "person_check", "master_id": "RKF172"}
+{"assay": "1240k", "id": "RKF173.AG", "kind": "person_check", "master_id": "RKF173"}
+{"assay": "1240k", "id": "RKF175.AG", "kind": "person_check", "master_id": "RKF175"}
+{"assay": "1240k", "id": "RKF181.AG", "kind": "person_check", "master_id": "RKF181"}
+{"assay": "1240k", "id": "RKF182.AG", "kind": "person_check", "master_id": "RKF182"}
+{"assay": "1240k", "id": "RKF185.AG", "kind": "person_check", "master_id": "RKF185"}
+{"assay": "1240k", "id": "RKF191.AG", "kind": "person_check", "master_id": "RKF191"}
+{"assay": "1240k", "id": "RKF226.AG", "kind": "person_check", "master_id": "RKF226"}
+{"assay": "1240k", "id": "RKF227.AG", "kind": "person_check", "master_id": "RKF227"}
+{"assay": "1240k", "id": "RKF237.AG", "kind": "person_check", "master_id": "RKF237"}
+{"assay": "1240k", "id": "RKF238.AG", "kind": "person_check", "master_id": "RKF238"}
+{"a": "RKC002.AG", "b": "RKC033.AG", "kind": "link", "ref": "main_windows.tsv/RKC002/RKC033", "span": [1, 15166453, 20583322, "29.62", "41.62"]}
+{"a": "RKC002.AG", "b": "RKC038.AG", "kind": "link", "ref": "main_windows.tsv/RKC002/RKC038", "span": [6, 19611375, 24997462, "37.89", "49.89"]}
+{"a": "RKC005.AG", "b": "RKC012.AG", "kind": "link", "ref": "main_windows.tsv/RKC005/RKC012", "span": [2, 174728081, 191953864, "184.55", "196.55"]}
+{"a": "RKC008.AG", "b": "RKC021.AG", "kind": "link", "ref": "main_windows.tsv/RKC008/RKC021", "span": [2, 88310990, 109610036, "111.38", "123.38"]}
+{"a": "RKC009.AG", "b": "RKC021.AG", "kind": "link", "ref": "main_windows.tsv/RKC009/RKC021", "span": [2, 134680278, 149838132, "148.94", "160.94"]}
+{"a": "RKC011.AG", "b": "RKC012.AG", "kind": "link", "ref": "main_windows.tsv/RKC011/RKC012", "span": [1, 30761304, 39108549, "53.01", "65.01"]}
+{"a": "RKC011.AG", "b": "RKC038.AG", "kind": "link", "ref": "main_windows.tsv/RKC011/RKC038", "span": [1, 164884624, 175647518, "172.39", "184.39"]}
+{"a": "RKC012.AG", "b": "RKC024.AG", "kind": "link", "ref": "main_windows.tsv/RKC012/RKC024", "span": [1, 96305433, 109795608, "123.08", "135.08"]}
+{"a": "RKC012.AG", "b": "RKC028.AG", "kind": "link", "ref": "main_windows.tsv/RKC012/RKC028", "span": [1, 55117879, 62898142, "78.07", "90.07"]}
+{"a": "RKC012.AG", "b": "RKC039.AG", "kind": "link", "ref": "main_windows.tsv/RKC012/RKC039", "span": [7, 93704209, 106245172, "107.47", "119.47"]}
+{"a": "RKC012.AG", "b": "RKC047.AG", "kind": "link", "ref": "main_windows.tsv/RKC012/RKC047", "span": [5, 115371528, 125801394, "119.02", "131.02"]}
+{"a": "RKC012.AG", "b": "RKF014.AG", "kind": "link", "ref": "main_windows.tsv/RKC012/RKF014", "span": [1, 53254456, 61662871, "75.12", "87.12"]}
+{"a": "RKC018.AG", "b": "RKC021.AG", "kind": "link", "ref": "main_windows.tsv/RKC018/RKC021", "span": [1, 40199854, 55139741, "66.13", "78.13"]}
+{"a": "RKC021.AG", "b": "RKC039.AG", "kind": "link", "ref": "main_windows.tsv/RKC021/RKC039", "span": [3, 116935323, 128741642, "128.83", "140.83"]}
+{"a": "RKC021.AG", "b": "RKF088.AG", "kind": "link", "ref": "main_windows.tsv/RKC021/RKF088", "span": [1, 54854984, 62680953, "77.48", "89.48"]}
+{"a": "RKC021.AG", "b": "RKF145.AG", "kind": "link", "ref": "main_windows.tsv/RKC021/RKF145", "span": [7, 13801806, 21064608, "23.79", "35.79"]}
+{"a": "RKC025.AG", "b": "RKC038.AG", "kind": "link", "ref": "main_windows.tsv/RKC025/RKC038", "span": [5, 106896617, 119507243, "111.52", "123.52"]}
+{"a": "RKC028.AG", "b": "RKC033.AG", "kind": "link", "ref": "main_windows.tsv/RKC028/RKC033", "span": [4, 61415481, 76752494, "75.81", "87.81"]}
+{"a": "RKC028.AG", "b": "RKC038.AG", "kind": "link", "ref": "main_windows.tsv/RKC028/RKC038", "span": [1, 95001951, 108241166, "121.44", "133.44"]}
+{"a": "RKC029.AG", "b": "RKC038.AG", "kind": "link", "ref": "main_windows.tsv/RKC029/RKC038", "span": [15, 55822328, 63254687, "55.24", "67.24"]}
+{"a": "RKC030.AG", "b": "RKC033.AG", "kind": "link", "ref": "main_windows.tsv/RKC030/RKC033", "span": [1, 145460000, 157930021, "149.43", "161.43"]}
+{"a": "RKC030.AG", "b": "RKC038.AG", "kind": "link", "ref": "main_windows.tsv/RKC030/RKC038", "span": [1, 156700651, 164620786, "159.63", "171.63"]}
+{"a": "RKC031.AG", "b": "RKC033.AG", "kind": "link", "ref": "main_windows.tsv/RKC031/RKC033", "span": [1, 44045919, 57647100, "70.07", "82.07"]}
+{"a": "RKC031.AG", "b": "RKC038.AG", "kind": "link", "ref": "main_windows.tsv/RKC031/RKC038", "span": [1, 163506280, 171649555, "169.70", "181.70"]}
+{"a": "RKC033.AG", "b": "RKC036.AG", "kind": "link", "ref": "main_windows.tsv/RKC033/RKC036", "span": [2, 4948736, 9924223, "9.18", "21.18"]}
+{"a": "RKC033.AG", "b": "RKC039.AG", "kind": "link", "ref": "main_windows.tsv/RKC033/RKC039", "span": [2, 31022484, 40781997, "50.08", "62.08"]}
+{"a": "RKC033.AG", "b": "RKC042.AG", "kind": "link", "ref": "main_windows.tsv/RKC033/RKC042", "span": [1, 20355218, 30740542, "40.89", "52.89"]}
+{"a": "RKC033.AG", "b": "RKC043.AG", "kind": "link", "ref": "main_windows.tsv/RKC033/RKC043", "span": [5, 141391787, 149658196, "142.95", "154.95"]}
+{"a": "RKC033.AG", "b": "RKC045.AG", "kind": "link", "ref": "main_windows.tsv/RKC033/RKC045", "span": [2, 228638562, 235795528, "236.82", "248.82"]}
+{"a": "RKC033.AG", "b": "RKC046.AG", "kind": "link", "ref": "main_windows.tsv/RKC033/RKC046", "span": [2, 125312883, 135750794, "138.17", "150.17"]}
+{"a": "RKC033.AG", "b": "RKC047.AG", "kind": "link", "ref": "main_windows.tsv/RKC033/RKC047", "span": [1, 24876380, 35118335, "46.93", "58.93"]}
+{"a": "RKC033.AG", "b": "RKF238.AG", "kind": "link", "ref": "main_windows.tsv/RKC033/RKF238", "span": [1, 25460648, 35706015, "47.87", "59.87"]}
+{"a": "RKC035.AG", "b": "RKC038.AG", "kind": "link", "ref": "main_windows.tsv/RKC035/RKC038", "span": [5, 110829078, 123242975, "115.04", "127.04"]}
+{"a": "RKC036.AG", "b": "RKC038.AG", "kind": "link", "ref": "main_windows.tsv/RKC036/RKC038", "span": [1, 66218167, 81154515, "94.66", "106.66"]}
+{"a": "RKC038.AG", "b": "RKC039.AG", "kind": "link", "ref": "main_windows.tsv/RKC038/RKC039", "span": [15, 37817473, 50233450, "38.68", "50.68"]}
+{"a": "RKC038.AG", "b": "RKC042.AG", "kind": "link", "ref": "main_windows.tsv/RKC038/RKC042", "span": [1, 112584207, 147387781, "139.84", "151.84"]}
+{"a": "RKC038.AG", "b": "RKC043.AG", "kind": "link", "ref": "main_windows.tsv/RKC038/RKC043", "span": [2, 218883186, 228056259, "223.34", "235.34"]}
+{"a": "RKC038.AG", "b": "RKC045.AG", "kind": "link", "ref": "main_windows.tsv/RKC038/RKC045", "span": [9, 38626309, 78165213, "64.14", "76.14"]}
+{"a": "RKC038.AG", "b": "RKC047.AG", "kind": "link", "ref": "main_windows.tsv/RKC038/RKC047", "span": [19, 6961182, 13519966, "22.05", "34.05"]}
+{"a": "RKC038.AG", "b": "RKF014.AG", "kind": "link", "ref": "main_windows.tsv/RKC038/RKF014", "span": [3, 72701660, 97800433, "99.17", "111.17"]}
+{"a": "RKF038.AG", "b": "RKF152.AG", "kind": "link", "ref": "main_windows.tsv/RKF038/RKF152", "span": [9, 83874230, 92247260, "85.28", "97.28"]}
+{"a": "RKF042.AG", "b": "RKF152.AG", "kind": "link", "ref": "main_windows.tsv/RKF042/RKF152", "span": [1, 93470714, 107551429, "120.13", "132.13"]}
+{"a": "RKF050.AG", "b": "RKF172.AG", "kind": "link", "ref": "main_windows.tsv/RKF050/RKF172", "span": [1, 167585884, 180226900, "176.44", "188.44"]}
+{"a": "RKF052.AG", "b": "RKF172.AG", "kind": "link", "ref": "main_windows.tsv/RKF052/RKF172", "span": [1, 86011057, 98290685, "112.40", "124.40"]}
+{"a": "RKF074.AG", "b": "RKF227.AG", "kind": "link", "ref": "main_windows.tsv/RKF074/RKF227", "span": [1, 58848710, 67222966, "83.63", "95.63"]}
+{"a": "RKF079.AG", "b": "RKF148.AG", "kind": "link", "ref": "main_windows.tsv/RKF079/RKF148", "span": [5, 81188142, 97098290, "93.63", "105.63"]}
+{"a": "RKF087.AG", "b": "RKF172.AG", "kind": "link", "ref": "main_windows.tsv/RKF087/RKF172", "span": [1, 87818407, 100063136, "114.27", "126.27"]}
+{"a": "RKF099.AG", "b": "RKF152.AG", "kind": "link", "ref": "main_windows.tsv/RKF099/RKF152", "span": [5, 66920061, 76835928, "75.89", "87.89"]}
+{"a": "RKF118.AG", "b": "RKF152.AG", "kind": "link", "ref": "main_windows.tsv/RKF118/RKF152", "span": [3, 59529264, 65787249, "76.30", "88.30"]}
+{"a": "RKF136.AG", "b": "RKF148.AG", "kind": "link", "ref": "main_windows.tsv/RKF136/RKF148", "span": [5, 78017768, 91269846, "89.32", "101.32"]}
+{"a": "RKF147.AG", "b": "RKF148.AG", "kind": "link", "ref": "main_windows.tsv/RKF147/RKF148", "span": [1, 47226398, 58911040, "71.84", "83.84"]}
+{"a": "RKF148.AG", "b": "RKF163.AG", "kind": "link", "ref": "main_windows.tsv/RKF148/RKF163", "span": [9, 90658749, 102016542, "95.21", "107.21"]}
+{"a": "RKF148.AG", "b": "RKF164.AG", "kind": "link", "ref": "main_windows.tsv/RKF148/RKF164", "span": [2, 71688249, 81162347, "94.24", "106.24"]}
+{"a": "RKF148.AG", "b": "RKF181.AG", "kind": "link", "ref": "main_windows.tsv/RKF148/RKF181", "span": [13, 62068246, 75014794, "59.94", "71.94"]}
+{"a": "RKF148.AG", "b": "RKF182.AG", "kind": "link", "ref": "main_windows.tsv/RKF148/RKF182", "span": [1, 3574419, 9237185, "5.70", "17.70"]}
+{"a": "RKF148.AG", "b": "RKF185.AG", "kind": "link", "ref": "main_windows.tsv/RKF148/RKF185", "span": [1, 7518513, 14156671, "15.13", "27.13"]}
+{"a": "RKF148.AG", "b": "RKF226.AG", "kind": "link", "ref": "main_windows.tsv/RKF148/RKF226", "span": [1, 59891290, 68568921, "85.26", "97.26"]}
+{"a": "RKF148.AG", "b": "RKF237.AG", "kind": "link", "ref": "main_windows.tsv/RKF148/RKF237", "span": [1, 53762189, 61847082, "75.60", "87.60"]}
+{"a": "RKF152.AG", "b": "RKF156.AG", "kind": "link", "ref": "main_windows.tsv/RKF152/RKF156", "span": [11, 4060283, 11130517, "9.23", "21.23"]}
+{"a": "RKF152.AG", "b": "RKF162.AG", "kind": "link", "ref": "main_windows.tsv/RKF152/RKF162", "span": [12, 83417655, 95801752, "97.90", "109.90"]}
+{"a": "RKF152.AG", "b": "RKF191.AG", "kind": "link", "ref": "main_windows.tsv/RKF152/RKF191", "span": [18, 4072948, 7897816, "12.53", "24.53"]}
+{"a": "RKF172.AG", "b": "RKF173.AG", "kind": "link", "ref": "main_windows.tsv/RKF172/RKF173", "span": [1, 183566100, 200185109, "191.97", "203.97"]}
+{"a": "RKF172.AG", "b": "RKF175.AG", "kind": "link", "ref": "main_windows.tsv/RKF172/RKF175", "span": [1, 86898557, 98925555, "113.07", "125.07"]}

@@ -1,0 +1,7 @@
+person	kind	early	late	age_min	age_max	source
+XingyiM2.SG	burial	-1879	-1632	0	100	Wang et al. 2025 Table 1, 10.1126/science.adq9792, archive BCE endpoints
+XingyiM3.AG	burial	-1862	-1624	0	100	Wang et al. 2025 Table 1, 10.1126/science.adq9792, archive BCE endpoints
+XingyiM5.AG	burial	-1862	-1624	0	100	Wang et al. 2025 Table 1, 10.1126/science.adq9792, archive BCE endpoints
+XingyiM19.SG	burial	-1873	-1622	0	100	Wang et al. 2025 Table 1, 10.1126/science.adq9792, archive BCE endpoints
+QLSZ2.AG	burial	257	530	30	35	Bai et al. 2024 Table S1 row 38, 10.1016/j.cub.2024.04.068, QLSZ2 direct 1670+/-30 BP
+ukr161.TW	burial	-5209	-5005	0	100	Sensitivity only, Mattila et al. 2023 Data 1 row 57, 10.1038/s42003-023-05131-3, Beta-445802, assumed 500 yr reservoir correction, retain profile age convention

@@ -1,5 +1,7 @@
 # Study 71 — West Eurasian Ancient Roots (`anatolia_levant_early_neolithic` & `europe_paleo_meso`)
 
+For chronology-sensitive comparisons, see the [calendar supplement](calendar_review/README.md). It traces four Xingyi conversions, a direct date at Qulongsazha and an alternative calibration at Yasynuvatka through the original profiles.
+
 ## Summary
 
 Study 71 closes the remaining modern-human deep-time ("ancient roots") coverage gap in the `43`-panel `genetic-networks` baseline (`81238c08...`, `13,955` profiles)—bringing global `AADR v66.p1` (`Pass >= 20k` SNPs) representation to `36/36` (`100.0%`) at `30–50 ka`, `26/27` (`96.3%`) at `15–30 ka`, `118/120` (`98.3%`) at `10–15 ka`, and `581/586` (`99.1%`) at `7.5–10 ka`—via **two disjoint `canonical-registry-v1` `main` panels** (`+520` unique historical profiles, `+16` strict within-site `>= 12 cM` surface links, and `+25` monotonic `YFull 14` / `PhyloTree RSRS 17.2` tree nodes from `7,006 -> 7,031`) alongside one ancestry-matched local-peer Stage-2 `role: evidence` layer (`west_eurasian_roots_evidence`: `13` validated pairs, `99` zero-null `>= 12 cM` segments across `23` individuals). Archaic hominins remain strictly excluded (`8` Neanderthal/Denisovan rows filtered in `europe_paleo_meso`), while controlled `_d` (damage-restricted) fallbacks with strict `tv_only` gating bring in `26` iconic deep roots (`Kostenki 14`, `Oase 1`, `Goyet Q-2`, `Vestonice 15`, `Ranchot88`, `Belt Cave`) that lack non-`_d` libraries in `AADR v66.p1`.

@@ -4,6 +4,8 @@ This study evaluates cross-site and cross-publication kinship discovery across `
 
 ![Study 37 Stage 2 summary](figures/carpathian_migration_summary.png)
 
+The [burial date review](review/README.md) recovers 63 additional single-allele screening windows at Rákóczifalva. The replay retains the original panel and all its control results.
+
 ## Key Findings
 
 1. **Cross-Border, Cross-Laboratory Discovery (`94.69 km`, Slovakia ↔ Austria — `McColl et al. bioRxiv 2025` × `Wang et al. Nature 2025`):**
