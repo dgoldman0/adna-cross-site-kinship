@@ -117,3 +117,30 @@ the previous global intervals where available. Keep genome-wide leads,
 interval support, model choices and the source review separate.
 No relationship degree, direction, novelty or registry change follows
 from these tests alone.
+
+## Exploratory check prompted by the Nubian comparison
+
+The original population tests also favored the Kulubnarti sample from
+Nubia over Iberia. Could a shift along that comparison alone account
+for the excess sharing with both western references? This question
+arose after the primary results. Keep it separate from their decision rule.
+
+On transversions, divide the Nubian and Iberian references into alternating
+halves in descending order of coverage, breaking ties by identifier.
+Let A and B denote the two disjoint estimates of the Nubia minus Iberia
+allele frequency difference. Let D be the southwest group difference and
+W the difference between a western reference and the Iberian half in A.
+On sites observed for every term, calculate the residual
+`mean(D W) − mean(D A) × mean(B W) / mean(B A)`. Each product uses
+disjoint people. Reverse the halves and repeat for Sitifis and the
+Canaries, then repeat without the island record of unknown locality
+(`CAN.005.SG`). Keep the original coverage floors, require a positive
+denominator in each chromosome omission and recompute the entire
+residual in each jackknife replicate. Check a synthetic proportional
+shift and an added independent signal.
+
+A positive residual above three jackknife errors in both orientations
+would suggest additional sharing with that western reference. Smaller
+residuals leave the explanation open. Kulubnarti represents one community.
+Even a poor fit cannot establish which other populations contributed
+or identify where the southwest individuals lived.
