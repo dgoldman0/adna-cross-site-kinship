@@ -1,0 +1,63 @@
+run	table	hap_id	original_row	revised_row	scope	original_first	revised_first	original_last	revised_last	original_span_yr	revised_span_yr
+early73	all_rare_haplotypes	rcl_d21faef6cfb53c93:h1	6	6	peak_region	LJZ4600|China|-1253.0	XingyiM5|China|-1862.0	XingyiM5|China|205.0	JinlianshanM75_2_1|China|-578.0	1458.0	1284.0
+early73	all_rare_haplotypes	rcl_9ba6bd5a3ae4e592:h1	8	8	peak_region	XingyiM4|China|-1564.0	XingyiM2|China|-1879.0	XingyiM2|China|70.0	XueshanM28|China|-1000.0	1634.0	879.0
+early73	all_rare_haplotypes	rcl_97c7a7d96d6d315c:h1	27	27	peak_region	BQ4618|China|-3350.0	BQ4618|China|-3350.0	XingyiM5|China|205.0	XingyiM5|China|-1862.0	3555.0	1488.0
+early73	all_rare_haplotypes	rcl_d8b2f3b2eb33b125:h1	373	373	peak_region	QLSZ8|China|-325.0	XingyiM2|China|-1879.0	C5171|China|1237.0	C5171|China|1237.0	1562.0	3116.0
+early73	all_rare_haplotypes	rcl_a10037912ad6d42a:h1	522	522	peak_region	GaozhaiM1_2_5|China|-350.0	XingyiM5|China|-1862.0	C5164|China|1050.0	C5164|China|1050.0	1400.0	2912.0
+early73	all_rare_haplotypes	rcl_351e81bafdb63f62:h1	681	681	peak_region	BQ4589|China|-3350.0	BQ4589|China|-3350.0	XingyiM2|China|70.0	XingyiM2|China|-1879.0	3420.0	1471.0
+early73	all_rare_haplotypes	rcl_86f454e8fff54344:h1	813	813	all	flo014|South Africa|-383.0	XingyiM2|China|-1879.0	VK342|Sweden|950.0	VK342|Sweden|950.0	1333.0	2829.0
+early73	all_rare_haplotypes	rcl_64f942381d4a71b4:h1	1060	1060	all	I10874|Cameroon|-1185.0	XingyiM5|China|-1862.0	I30478|Federated States of Micronesia|1704.0	I30478|Federated States of Micronesia|1704.0	2889.0	3566.0
+early73	all_rare_haplotypes	rcl_c7e0b7de693b1c44:h1	1085	1085	all	XingyiM5|China|205.0	XingyiM5|China|-1862.0	YPN020|Thailand|325.0	YPN020|Thailand|325.0	120.0	2187.0
+early73	all_rare_haplotypes	rcl_35b07ad99955df8f:h1	1108	1108	all	AID001|Greece|-1350.0	XingyiM5|China|-1862.0	STM3|Sint Maarten|1650.0	STM3|Sint Maarten|1650.0	3000.0	3512.0
+early73	all_rare_haplotypes	rcl_a4aecf117dc25f0f:h1	1579	1579	peak_region	XingyiM5|China|205.0	XingyiM5|China|-1862.0	CSP147|China|1823.0	CSP147|China|1823.0	1618.0	3685.0
+early73	all_rare_haplotypes	rcl_134d5374315569b3:h1	2015	2015	all	I19335|Armenia|-1150.0	XingyiM5|China|-1862.0	I14847|Germany_Medieval_Jewish-highEastEU|1325.0	I14847|Germany_Medieval_Jewish-highEastEU|1325.0	2475.0	3187.0
+early73	all_rare_haplotypes	rcl_544a8d43890d17c8:h1	2407	2407	peak_region	XingyiM11|China|-3303.0	XingyiM11|China|-3303.0	XingyiM5|China|205.0	XingyiM5|China|-1862.0	3508.0	1441.0
+early73	all_rare_haplotypes	rcl_8473ad3319a0b995:h1	2624	2624	peak_region	JichaM35|China|-630.0	XingyiM5|China|-1862.0	LadaKH01|China|550.0	LadaKH01|China|550.0	1180.0	2412.0
+early73	all_rare_haplotypes	rcl_c48982a6bef72445:h1	2644	2644	peak_region	JCKM1-1|China|-2346.0	JCKM1-1|China|-2346.0	XingyiM2|China|70.0	XingyiM2|China|-1879.0	2416.0	467.0
+early73	all_rare_haplotypes	rcl_3ec1effd584cc9b0:h1	2693	2693	all	XingyiM17|China|-1642.0	XingyiM5|China|-1862.0	CSP147|China|1823.0	CSP147|China|1823.0	3465.0	3685.0
+early73	all_rare_haplotypes	rcl_014ffdc493b849ab:h1	2747	2747	all	I12975|Mongolia|-1160.0	XingyiM2|China|-1879.0	I24506|USA_NorthernMariana_Latte_Chamoru|1550.0	I24506|USA_NorthernMariana_Latte_Chamoru|1550.0	2710.0	3429.0
+early73	all_rare_haplotypes	rcl_b458d45a4e4b7efb:h1	3149	3149	peak_region	XingyiM18|China|-1788.0	XingyiM5|China|-1862.0	XFLDM682|China|1100.0	XFLDM682|China|1100.0	2888.0	2962.0
+mid73	all_rare_haplotypes	rcl_d21faef6cfb53c93:h1	6	6	peak_region	LJZ4600|China|-1253.0	XingyiM5|China|-1743.0	XingyiM5|China|205.0	JinlianshanM75_2_1|China|-578.0	1458.0	1165.0
+mid73	all_rare_haplotypes	rcl_9ba6bd5a3ae4e592:h1	8	8	peak_region	XingyiM4|China|-1564.0	XingyiM2|China|-1755.5	XingyiM2|China|70.0	XueshanM28|China|-1000.0	1634.0	755.5
+mid73	all_rare_haplotypes	rcl_97c7a7d96d6d315c:h1	27	27	peak_region	BQ4618|China|-3350.0	BQ4618|China|-3350.0	XingyiM5|China|205.0	XingyiM5|China|-1743.0	3555.0	1607.0
+mid73	all_rare_haplotypes	rcl_d8b2f3b2eb33b125:h1	373	373	peak_region	QLSZ8|China|-325.0	XingyiM2|China|-1755.5	C5171|China|1237.0	C5171|China|1237.0	1562.0	2992.5
+mid73	all_rare_haplotypes	rcl_a10037912ad6d42a:h1	522	522	peak_region	GaozhaiM1_2_5|China|-350.0	XingyiM5|China|-1743.0	C5164|China|1050.0	C5164|China|1050.0	1400.0	2793.0
+mid73	all_rare_haplotypes	rcl_351e81bafdb63f62:h1	681	681	peak_region	BQ4589|China|-3350.0	BQ4589|China|-3350.0	XingyiM2|China|70.0	XingyiM2|China|-1755.5	3420.0	1594.5
+mid73	all_rare_haplotypes	rcl_86f454e8fff54344:h1	813	813	all	flo014|South Africa|-383.0	XingyiM2|China|-1755.5	VK342|Sweden|950.0	VK342|Sweden|950.0	1333.0	2705.5
+mid73	all_rare_haplotypes	rcl_64f942381d4a71b4:h1	1060	1060	all	I10874|Cameroon|-1185.0	XingyiM5|China|-1743.0	I30478|Federated States of Micronesia|1704.0	I30478|Federated States of Micronesia|1704.0	2889.0	3447.0
+mid73	all_rare_haplotypes	rcl_c7e0b7de693b1c44:h1	1085	1085	all	XingyiM5|China|205.0	XingyiM5|China|-1743.0	YPN020|Thailand|325.0	YPN020|Thailand|325.0	120.0	2068.0
+mid73	all_rare_haplotypes	rcl_35b07ad99955df8f:h1	1108	1108	all	AID001|Greece|-1350.0	XingyiM5|China|-1743.0	STM3|Sint Maarten|1650.0	STM3|Sint Maarten|1650.0	3000.0	3393.0
+mid73	all_rare_haplotypes	rcl_a4aecf117dc25f0f:h1	1579	1579	peak_region	XingyiM5|China|205.0	XingyiM5|China|-1743.0	CSP147|China|1823.0	CSP147|China|1823.0	1618.0	3566.0
+mid73	all_rare_haplotypes	rcl_134d5374315569b3:h1	2015	2015	all	I19335|Armenia|-1150.0	XingyiM5|China|-1743.0	I14847|Germany_Medieval_Jewish-highEastEU|1325.0	I14847|Germany_Medieval_Jewish-highEastEU|1325.0	2475.0	3068.0
+mid73	all_rare_haplotypes	rcl_544a8d43890d17c8:h1	2407	2407	peak_region	XingyiM11|China|-3303.0	XingyiM11|China|-3303.0	XingyiM5|China|205.0	XingyiM5|China|-1743.0	3508.0	1560.0
+mid73	all_rare_haplotypes	rcl_8473ad3319a0b995:h1	2624	2624	peak_region	JichaM35|China|-630.0	XingyiM5|China|-1743.0	LadaKH01|China|550.0	LadaKH01|China|550.0	1180.0	2293.0
+mid73	all_rare_haplotypes	rcl_c48982a6bef72445:h1	2644	2644	peak_region	JCKM1-1|China|-2346.0	JCKM1-1|China|-2346.0	XingyiM2|China|70.0	XingyiM2|China|-1755.5	2416.0	590.5
+mid73	all_rare_haplotypes	rcl_3ec1effd584cc9b0:h1	2693	2693	all	XingyiM17|China|-1642.0	XingyiM5|China|-1743.0	CSP147|China|1823.0	CSP147|China|1823.0	3465.0	3566.0
+mid73	all_rare_haplotypes	rcl_014ffdc493b849ab:h1	2747	2747	all	I12975|Mongolia|-1160.0	XingyiM2|China|-1755.5	I24506|USA_NorthernMariana_Latte_Chamoru|1550.0	I24506|USA_NorthernMariana_Latte_Chamoru|1550.0	2710.0	3305.5
+late73	all_rare_haplotypes	rcl_d21faef6cfb53c93:h1	6	6	peak_region	LJZ4600|China|-1253.0	XingyiM5|China|-1624.0	XingyiM5|China|205.0	JinlianshanM75_2_1|China|-578.0	1458.0	1046.0
+late73	all_rare_haplotypes	rcl_9ba6bd5a3ae4e592:h1	8	8	peak_region	XingyiM4|China|-1564.0	XingyiM2|China|-1632.0	XingyiM2|China|70.0	XueshanM28|China|-1000.0	1634.0	632.0
+late73	all_rare_haplotypes	rcl_97c7a7d96d6d315c:h1	27	27	peak_region	BQ4618|China|-3350.0	BQ4618|China|-3350.0	XingyiM5|China|205.0	XingyiM5|China|-1624.0	3555.0	1726.0
+late73	all_rare_haplotypes	rcl_d8b2f3b2eb33b125:h1	373	373	peak_region	QLSZ8|China|-325.0	XingyiM2|China|-1632.0	C5171|China|1237.0	C5171|China|1237.0	1562.0	2869.0
+late73	all_rare_haplotypes	rcl_a10037912ad6d42a:h1	522	522	peak_region	GaozhaiM1_2_5|China|-350.0	XingyiM5|China|-1624.0	C5164|China|1050.0	C5164|China|1050.0	1400.0	2674.0
+late73	all_rare_haplotypes	rcl_351e81bafdb63f62:h1	681	681	peak_region	BQ4589|China|-3350.0	BQ4589|China|-3350.0	XingyiM2|China|70.0	XingyiM2|China|-1632.0	3420.0	1718.0
+late73	all_rare_haplotypes	rcl_86f454e8fff54344:h1	813	813	all	flo014|South Africa|-383.0	XingyiM2|China|-1632.0	VK342|Sweden|950.0	VK342|Sweden|950.0	1333.0	2582.0
+late73	all_rare_haplotypes	rcl_64f942381d4a71b4:h1	1060	1060	all	I10874|Cameroon|-1185.0	XingyiM5|China|-1624.0	I30478|Federated States of Micronesia|1704.0	I30478|Federated States of Micronesia|1704.0	2889.0	3328.0
+late73	all_rare_haplotypes	rcl_c7e0b7de693b1c44:h1	1085	1085	all	XingyiM5|China|205.0	XingyiM5|China|-1624.0	YPN020|Thailand|325.0	YPN020|Thailand|325.0	120.0	1949.0
+late73	all_rare_haplotypes	rcl_35b07ad99955df8f:h1	1108	1108	all	AID001|Greece|-1350.0	XingyiM5|China|-1624.0	STM3|Sint Maarten|1650.0	STM3|Sint Maarten|1650.0	3000.0	3274.0
+late73	all_rare_haplotypes	rcl_a4aecf117dc25f0f:h1	1579	1579	peak_region	XingyiM5|China|205.0	XingyiM5|China|-1624.0	CSP147|China|1823.0	CSP147|China|1823.0	1618.0	3447.0
+late73	all_rare_haplotypes	rcl_134d5374315569b3:h1	2015	2015	all	I19335|Armenia|-1150.0	XingyiM5|China|-1624.0	I14847|Germany_Medieval_Jewish-highEastEU|1325.0	I14847|Germany_Medieval_Jewish-highEastEU|1325.0	2475.0	2949.0
+late73	all_rare_haplotypes	rcl_544a8d43890d17c8:h1	2407	2407	peak_region	XingyiM11|China|-3303.0	XingyiM11|China|-3303.0	XingyiM5|China|205.0	XingyiM5|China|-1624.0	3508.0	1679.0
+late73	all_rare_haplotypes	rcl_8473ad3319a0b995:h1	2624	2624	peak_region	JichaM35|China|-630.0	XingyiM5|China|-1624.0	LadaKH01|China|550.0	LadaKH01|China|550.0	1180.0	2174.0
+late73	all_rare_haplotypes	rcl_c48982a6bef72445:h1	2644	2644	peak_region	JCKM1-1|China|-2346.0	JCKM1-1|China|-2346.0	XingyiM2|China|70.0	XingyiM2|China|-1632.0	2416.0	714.0
+late73	all_rare_haplotypes	rcl_014ffdc493b849ab:h1	2747	2747	all	I12975|Mongolia|-1160.0	XingyiM2|China|-1632.0	I24506|USA_NorthernMariana_Latte_Chamoru|1550.0	I24506|USA_NorthernMariana_Latte_Chamoru|1550.0	2710.0	3182.0
+early73	regional_mini_y_catalog	rcl_8473ad3319a0b995:h1	243	243	peak_region	JichaM35|China|-630.0	XingyiM5|China|-1862.0	LadaKH01|China|550.0	LadaKH01|China|550.0	1180.0	2412.0
+early73	regional_mini_y_catalog	rcl_a10037912ad6d42a:h1	246	246	peak_region	GaozhaiM1_2_5|China|-350.0	XingyiM5|China|-1862.0	C5164|China|1050.0	C5164|China|1050.0	1400.0	2912.0
+early73	regional_mini_y_catalog	rcl_a4aecf117dc25f0f:h1	255	253	peak_region	XingyiM5|China|205.0	XingyiM5|China|-1862.0	CSP147|China|1823.0	CSP147|China|1823.0	1618.0	3685.0
+early73	regional_mini_y_catalog	rcl_3ec1effd584cc9b0:h1	363	363	all	XingyiM17|China|-1642.0	XingyiM5|China|-1862.0	CSP147|China|1823.0	CSP147|China|1823.0	3465.0	3685.0
+mid73	regional_mini_y_catalog	rcl_8473ad3319a0b995:h1	243	243	peak_region	JichaM35|China|-630.0	XingyiM5|China|-1743.0	LadaKH01|China|550.0	LadaKH01|China|550.0	1180.0	2293.0
+mid73	regional_mini_y_catalog	rcl_a10037912ad6d42a:h1	246	246	peak_region	GaozhaiM1_2_5|China|-350.0	XingyiM5|China|-1743.0	C5164|China|1050.0	C5164|China|1050.0	1400.0	2793.0
+mid73	regional_mini_y_catalog	rcl_a4aecf117dc25f0f:h1	255	253	peak_region	XingyiM5|China|205.0	XingyiM5|China|-1743.0	CSP147|China|1823.0	CSP147|China|1823.0	1618.0	3566.0
+mid73	regional_mini_y_catalog	rcl_3ec1effd584cc9b0:h1	363	363	all	XingyiM17|China|-1642.0	XingyiM5|China|-1743.0	CSP147|China|1823.0	CSP147|China|1823.0	3465.0	3566.0
+late73	regional_mini_y_catalog	rcl_8473ad3319a0b995:h1	243	243	peak_region	JichaM35|China|-630.0	XingyiM5|China|-1624.0	LadaKH01|China|550.0	LadaKH01|China|550.0	1180.0	2174.0
+late73	regional_mini_y_catalog	rcl_a10037912ad6d42a:h1	246	246	peak_region	GaozhaiM1_2_5|China|-350.0	XingyiM5|China|-1624.0	C5164|China|1050.0	C5164|China|1050.0	1400.0	2674.0
+late73	regional_mini_y_catalog	rcl_a4aecf117dc25f0f:h1	255	253	peak_region	XingyiM5|China|205.0	XingyiM5|China|-1624.0	CSP147|China|1823.0	CSP147|China|1823.0	1618.0	3447.0

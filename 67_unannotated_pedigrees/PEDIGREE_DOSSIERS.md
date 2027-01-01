@@ -11,6 +11,8 @@ Structured dossiers for the leading newly oriented cemeteries outside Study 66's
 
 ## 2. Qulongsazha & Gebusailu (Western Tibet, Ngari Prefecture — `east_asia_tibet_sw`, *Wang et al. 2023/2025*)
 
+The following roles describe the genetic reconstruction. [Bai and colleagues](https://www.sciencedirect.com/science/article/pii/S0960982224005815) give QLSZ2 a direct burial date of 257–530 CE. The archive dates for both parents cannot accommodate the trio together. The sibling comparisons involving QLSZ10 also require review. Keep the [chronological uncertainty](../71_west_eurasian_ancient_roots/calendar_review/README.md) with these assignments.
+
 - **Reconstructed footprint:** At *Qulongsazha*, **`5` strict Tier-1 directed `parent_child` edges** (`+3` verified full-sibling pairs across `7` individuals) resolve two adjacent families: patriarch `QLSZ3.AG` (`Y = O-CTS5308`, `mt = A6`) → three offspring (`QLSZ7.AG` [son], `QLSZ10.AG` [daughter], `QLSZ13.AG` [daughter]), alongside complete nuclear trio `QLSZ1.AG` (mother) + `QLSZ12.AG` (father, `Y = O-M1706`) → `QLSZ2.AG` (son). At neighboring *Gebusailu*, `GBSL18.AG` orients as parent to two children (`2` directed edges). In Yunnan, *Jinlianshan* adds `3` directed edges (`JinlianshanM15_4_4 -> M15_4_3`, `M15_4_6 -> M15_5`, `M29_2 -> M29_4_4`) and *Gaozhai* resolves a complete two-parent trio (`GaozhaiM4_6` + `GaozhaiM4_20` → child), bringing `east_asia_tibet_sw` from `1` to `14` strict directed edges.
 
 ## 3. BeiQian & Sitaimengguying (Shandong & Hebei, China — `east_asia_plains_ne_jp_kr`)

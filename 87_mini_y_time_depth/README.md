@@ -14,6 +14,8 @@ people contributed to many comparisons. Once we accounted for that
 repetition, the uncertainty in every band included zero. We also found
 no reliable advantage over a single rare variant.
 
+**Revised dates, 1 January 2027.** The [complete rematch](../71_west_eurasian_ancient_roots/calendar_review/RESULTS.md#why-did-the-leading-candidate-change) replaced 328 assignments. Two patterns lost their oldest test. The strongest comparison moved from chromosome 2 to chromosome 3. Neither cleared the threshold, and all nine pooled tests remained inconclusive. The figure, tables and worked example below preserve the original 463 tests.
+
 ![Mean excess agreement is positive in all three time bands, with lower bounds below zero. Of 957 patterns, 189, 191 and 83 were individually testable.](figures/time_depth.png)
 
 [Download the figure](figures/time_depth.pdf) · [Read the registered design](DESIGN.md) · [Browse all 957 histories](outputs/inventory.tsv)

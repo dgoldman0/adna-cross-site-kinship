@@ -112,7 +112,7 @@ Phasing and imputing `10` post-0 CE Levantine, Arabian, and Nubian burials (`GLI
 
 ## Chromosome 15
 
-Three ancient individuals and one living participant have [five overlapping segment calls](outputs/stage2_ancibd_tracts_ge4cm.tsv) of at least 4 cM at a density of at least 220 markers per cM. All five span GRCh37 positions 42,765,624–47,119,751. The two Syrian burials are `syr013.SG` at Tell Qarassa (665–766 CE) and `R3359.SG` at Tell Masaikh (680–827 CE). The later Tell Masaikh burial `R3361.SG` (1176–1264 CE) enters other comparisons in Table 4. The [historical profiles](../71_west_eurasian_ancient_roots/outputs/unified_historical_profiles.tsv) preserve the date strings. The precise location of Tell Qarassa requires review before estimating distances.
+Three ancient individuals and one living participant have [five overlapping segment calls](outputs/stage2_ancibd_tracts_ge4cm.tsv) of at least 4 cM at a density of at least 220 markers per cM. All five span GRCh37 positions 42,765,624–47,119,751. The two Syrian burials are `syr013.SG` at Tell Qarassa (665–766 CE) and `R3359.SG` at Tell Masaikh (680–827 CE). The later Tell Masaikh burial `R3361.SG` (1176–1264 CE) enters other comparisons in Table 4. The [historical profiles](../71_west_eurasian_ancient_roots/outputs/unified_historical_profiles.tsv) preserve the date strings. [Srigyan and colleagues, Figure 1](https://www.nature.com/articles/s42003-022-03508-4), locate Tell Qarassa in southern Syria. Withhold distances while the archive coordinates remain in question.
 
 | Pair with the third ancient person or living participant | Length with syr013 | Length with R3359 |
 |---|---:|---:|
@@ -122,6 +122,8 @@ Three ancient individuals and one living participant have [five overlapping segm
 The two Syrian individuals share the fifth segment, 6.90 cM. The Tell el-Hesi and modern participants have no qualifying call together here. The Palestinian comparisons in Table 4 concern other participants and intervals.
 
 The phased genotypes let us ask a different question. Could a single choice of one copy from each person minimize the number of mismatches for all six pairs? The previously selected interval of 42.2–47.1 Mb differs slightly from the intersection above. Across 1,423 completely imputed sites, one of 16 assignments does so. In the order `syr013, R3359, I11095, HGDP00649` the zero-based indices are `1, 0, 0, 1`. Even the best comparisons differ at 106–180 sites (7.45–12.65%). This ranking on the same inputs leaves inheritance of a continuous copy across all four people unresolved.
+
+The published Arabian affinities of the Tell Qarassa burials raise a question about the families behind them. These matches identify a particular stretch to examine across three periods. Two burials also enter comparisons with medieval Jewish samples at other loci. R3359 enters a conditional chromosome 6 reconstruction with a Tàrrega burial and two modern Ashkenazi participants. On chromosome 1, I11095 agrees unusually closely at directly covered sites with **R3361**, the later Tell Masaikh burial. Neither comparison tests the chromosome 15 interval. The five segment calls do not establish which way people moved or which of the later populations inherited a particular copy.
 
 From the repository root, run `python3 -B verify_findings.py --chromosome15 "$CH15"` with NumPy and h5py. Set `CH15` to the Stage 2 `ancibd_h5/ch15.h5` file. The [recount](../verify_findings.py) checks its SHA-256 digest and tests all assignments.
 

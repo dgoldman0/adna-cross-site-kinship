@@ -1,0 +1,6 @@
+pattern	band	field	original	revised
+01_5334_5345_1	-	first_by_midpoint	XingyiM4 (-1715..-1513, China)	XingyiM2 (-1979..-1632, China)
+03_227000_227074_1	-	max_tested_band	5000+	2000-4999
+09_704979_705091_1	-	max_tested_band	5000+	2000-4999
+10_781387_781460_1	-	first_by_midpoint	I12459 (-1100..-800, Pakistan)	XingyiM5 (-1962..-1624, China)
+14_993793_993799_1	-	last_by_midpoint	XingyiM5 (-12..326, China)	GBSL18 (-900..-400, China)

@@ -2,6 +2,8 @@
 
 The [Study 71 profiles](../outputs/unified_historical_profiles.tsv) preserve the dates used by the earlier studies. This [supplement](outputs/calendar.tsv) supplies four corrected conversions, a direct date and one conditional comparison. Use the release-bound rows produced by Genetic Networks for replay. The publication ranges support interval tests. They supply no revised means. Preserve unresolved dates and avoid inferring a burial date from the family relationship under test.
 
+[Replaying the pattern studies](RESULTS.md) changed individual histories, the leading chromosome in the time-depth comparison and the coverage roster. The scientific decisions survived. The [reproduction guide](REPLAY.md) separates this date-only comparison from any change to the collection.
+
 ## Xingyi
 
 [Wang et al., Table 1](https://doi.org/10.1126/science.adq9792) place M2, M3, M5 and M19 in the Bronze Age. Their calibrated years before 1950 agree within one year with the BCE text in the [Study 64 roster](../../64_global_coverage_expansion/05_east_asia_tibet_sw/outputs/people.tsv). The [cohort parser](../../64_global_coverage_expansion/common/prepare_aadr_cohort.py) interpreted those BCE labels as years before 1950 when the numeric means disagreed. Retain the explicit BCE labels. For M19 this places burial in 1873–1622 BCE and possible birth in 1973–1622 BCE. Its accepted sibling relationship with M18 then fits the calendar.
