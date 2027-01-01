@@ -68,6 +68,9 @@ The import makes no registry changes or kinship assignments.
 
 The [kinship screen](screen/README.md) compares those 9,371 assays with
 historical profiles and separately tests every pair among all 9,426 captures.
+The [North Africa follow-up](north_africa/README.md) examines possible
+relatives of people buried at Carthage and distinguishes kinship within
+the southwest group from wider genetic affinity with the Maghreb.
 
 ## Reproduction
 
