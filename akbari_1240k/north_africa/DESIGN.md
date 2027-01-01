@@ -144,3 +144,26 @@ would suggest additional sharing with that western reference. Smaller
 residuals leave the explanation open. Kulubnarti represents one community.
 Even a poor fit cannot establish which other populations contributed
 or identify where the southwest individuals lived.
+
+## Exploratory kinship within the southwest group
+
+Do close relatives occur within the group even where the only evidence
+connecting it to prehistoric North Africa is population affinity?
+The original nominations and the rankings from both chromosome halves
+are known. The internal interval tests described here are pending.
+
+Take the 19 nominees and anyone among the top 17 in both rankings.
+The latter criterion adds `I39667.TW`. Include every group connected
+to these people in the strict three-screen intersection and test all
+pairs within each group. This gives six strict leads and one additional
+pair, `I39661.TW` with `I39680.TW`, who both match `I45658.TW`. Their
+own comparison met the primary threshold in all three screens.
+Keep this seventh comparison separate when reporting recovery.
+
+Use the same overlap, identity, peer, interval and chromosome omission
+rules as above. Remove all members of the selected groups from the
+southwest peer pool and repeat the Lucena positive control. Interpret
+the result only if that control passes. Check the mitochondrial labels
+and the authors’ unrelated subset separately. These comparisons can
+support kinship within a group even if its members' locations remain
+unknown. They cannot establish a pedigree or locate an African ancestor.
