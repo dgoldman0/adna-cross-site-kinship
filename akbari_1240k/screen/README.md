@@ -91,12 +91,21 @@ Of the [32 stronger historical leads](outputs/historical.tsv), 28 passed
 the numerical follow-up, including four with a damage flag. Two pairs failed
 the chromosome omission test and two lacked a qualifying interval. Eight
 captures have a strong lead into a [previously connected group](outputs/family_context.tsv).
-For example, `I23941.AG` reached the primary threshold with all three members
-of a Lake Sevan family. The two stronger matches, `I14065.AG` and `I14619.AG`,
-are recorded as brothers. Both comparisons passed the numerical follow-up,
-with all 30 comparison profiles drawn from Armenia. The dates of both
+For example, `I23941.AG` reached the primary threshold with three members
+of a [family buried at Bagheri-Tchala](../../24_beniamin_noratus/STANDARDS.md)
+in Armenia’s Lori Province. The label `lake_sevan` identifies the comparison
+panel. The two stronger matches, `I14065.AG` and `I14619.AG`, are recorded
+as brothers. The third, `I14617.AG`, was the son of `I14619.AG`. Both
+comparisons with the brothers passed the numerical follow-up, with all
+30 comparison profiles drawn from Armenia. The dates of both
 brothers depend on relatives. These results justify reviewing the family
 together. They leave the new individual’s place in it open.
+
+The match between `I18471.AG` and `I18478.AG` also passed the numerical
+checks. The published tables associate `I18478.AG` with two burial codes
+at [Noratus on Lake Sevan](../../14_south_caucasus/lake_sevan/README.md).
+The [proposed follow-up](../../STUDIES.md#proposed--queued-studies) treats
+this comparison separately from the Bagheri-Tchala family.
 
 The prespecified southeastern group comprises 27 assays with mean dates
 of 2,075 or 2,026 years before 1950. No pair within the group or with any
