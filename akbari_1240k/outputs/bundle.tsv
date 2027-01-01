@@ -1,0 +1,4 @@
+name	source	bytes	sha256
+panel.tsv	capture_panel	1496906	60c5ceb2dea47d657fed38949fcafadca5e1ef9d20943be19aab10f186118b33
+markers.snp	capture_panel	78342453	8ded7425997160914c2f9b6e31350a6c1d9a6b9467daaca06fb66043f9a406d0
+panel.npz	capture_panel	2931666248	d35ef7d405838b30cd1a3db4b3fdf7dc20de0e7e0f639f547f066baabbd96d16

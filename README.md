@@ -57,6 +57,6 @@ Supplementing the per-study verifiers, `python3 -BS verify_findings.py` runs fro
 
 ## Data Policy & License
 
-All analyses rely exclusively on public ancient and modern genomic archives (`AADR v66.p1`, Poseidon `community-archive`, public ENA/SRA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 checksums in each study's `outputs/inputs.tsv`. No personal or private genomic data are stored or referenced in this repository.
+All analyses rely exclusively on public ancient and modern genomic archives (`AADR v66.p1`, Poseidon `community-archive`, [Akbari 1240K data](akbari_1240k/README.md), public ENA/SRA accessions, `1000 Genomes Phase 3`, UCSC `hg19ToHg38`) recorded with SHA-256 checksums in each study's `outputs/inputs.tsv`. No personal or private genomic data are stored or referenced in this repository.
 
 Code is licensed under the [MIT License](LICENSE). Derived tables, portable panels, figures, manuscripts, and documentation are licensed under [CC BY 4.0](LICENSE-DATA). Upstream public archives remain subject to their original terms and citations.

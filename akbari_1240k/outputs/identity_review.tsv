@@ -1,0 +1,56 @@
+capture	other	other_panel	identifier_match	joint	mismatches	capture_sex	other_sex	capture_mt	other_mt	shared_mt_labels	other_y	status
+akbari4:I15387.AG	BIR001	kazakh_elite_nomads		192641	21274	F	F	R2+13500	R2+13500	R2+13500		hold
+akbari4:I25485.AG	BK10.SG	central_europe_steppe_ba		51277	5535	M	M	T2b				hold
+akbari4:I25486.AG	BK11.SG	central_europe_steppe_ba		35548	3748	F	F	J2b1				hold
+akbari4:I25487.AG	BK6.SG	central_europe_steppe_ba		51277	5591	F	F	V				hold
+akbari4:I25488.AG	BK9.SG	central_europe_steppe_ba		66107	7318	M	?	K1a4a1g				hold
+akbari4:I43600.TW	I18830.AG	punic_greek_med		370666	41198	M	M	H7	H7	H7	J-PH1602	hold
+akbari4:I19659.AG	I19659.AG	roman_iberia	exact	451689	0	M	M	U5a1c	U5a1c	U5a1c	R-FGC65158	hold
+akbari4:I19661.AG	I19661.AG	roman_iberia	exact	527125	0	F	F	H1t	H1t	H1t		hold
+akbari4:I19663.AG	I19663.AG	roman_iberia	exact	458348	0	F	F	J2a2b1a	J2a2b1a	J2a2b1a		hold
+akbari4:I19665.AG	I19665.AG	roman_iberia	exact	481375	0	F	F	H16	H16	H16		hold
+akbari4:I19666.AG	I19666.AG	roman_iberia	exact	479252	0	F	F	U3a2a1	U3a			hold
+akbari4:I19667.AG	I19667.AG	roman_iberia	exact	382493	0	F	F	H+152	H+152	H+152		hold
+akbari4:I19670.AG	I19670.AG	roman_iberia	exact	405922	0	M	M	H7	H7	H7	R-S4363	hold
+akbari4:I19673.AG	I19673.AG	roman_iberia	exact	501046	0	F	F	HV0+195	HV0+195	HV0+195		hold
+akbari4:I19675.AG	I19675.AG	roman_iberia	exact	473898	0	F	F	HV0+195	HV0+195	HV0+195		hold
+akbari4:I19796.AG	I19796.AG	roman_iberia	exact	379509	0	F	F	K1a1a	K1a1a	K1a1a		hold
+akbari4:I20271.AG	I20271.AG	roman_iberia	exact	355929	0	M	M	H55b	H55b	H55b	R-Y6237	hold
+akbari4:I20278.AG.TW	I20278.AG	roman_iberia	master_only	131663	4430	M	M	H1	H1	H1	J-Z2317	hold
+akbari4:I20388_preQC.AG.TW	I20388.AGTW	roman_iberia	master_only	162220	8315	F	F	K1a3a1	K1a3a1	K1a3a1		hold
+akbari4:I20389_preQC.AG.TW	I20389.AGTW	roman_iberia	master_only	109900	4993	F	F	K1a3a	K1a3a	K1a3a		hold
+akbari4:I20394.AG	I20394.AG	roman_iberia	exact	362300	0	M	M	H1e1a	H1e1a	H1e1a	R-Y143402	hold
+akbari4:I22103.AG.TW	I22103.AGTW	roman_iberia	master_only	409301	0	F	F	J1b1,J1b1a1	J1b1a1	J1b1a1		hold
+akbari4:I23156.AG	I23156.AG	roman_iberia	exact	342051	0	F	F	K1a+195	K1a+195	K1a+195		hold
+akbari4:I23273.AG.TW	I23273.AG	roman_iberia	master_only	89842	3494	M	M	J1b1a,J1b1a1	J1b1a1	J1b1a1	I1	hold
+akbari4:I23280.AG.TW	I23280.AGTW	roman_iberia	master_only	369912	0	M	M	K1a24a	K1a24a	K1a24a	I1	hold
+akbari4:I23495_preQC.AG.TW	I23495.TW	europe_paleo_meso	master_only	145925	7394	M	M	U4a			I-Z161	hold
+akbari4:I23762.AG	I23762.AG	roman_iberia	exact	506157	0	F	F	U6a6b2	U6a6b2	U6a6b2		hold
+akbari4:I23763.AG	I23763.AG	roman_iberia	exact	479360	0	M	M	U5b1+16189+@16192	U5b1+16189+@16192	U5b1+16189+@16192	R-Z251	hold
+akbari4:I23764.AG	I23764.AG	roman_iberia	exact	331515	0	M	M	U5b1+16189+@16192	U5b1+16189+@16192	U5b1+16189+@16192	R-BY33008	hold
+akbari4:I23768.AG	I23768.AG	roman_iberia	exact	439639	0	M	M	H1bj	H1bj	H1bj	R-Z2551	hold
+akbari4:I23772.AG	I23772.AG	roman_iberia	exact	477099	0	F	F	H27	H27	H27		hold
+akbari4:I24953.AG	I24953.AG	roman_iberia	exact	514690	0	M	M	H	H	H	G-L645	hold
+akbari4:I27078.AG	I27078.AG	roman_iberia	exact	483938	0	F	F	U2e2a1a	U2e2a1a	U2e2a1a		hold
+akbari4:I28354.AG	I28354.AG	roman_iberia	exact	425130	0	F	F	L1b1a	L1b1a	L1b1a		hold
+akbari4:I29525.TW	I29525.TW	roman_iberia	exact	387100	0	M	M	J2b1a	J2b1a	J2b1a	R-Z202	hold
+akbari4:I29575.TW	I29575.TW	roman_iberia	exact	635687	0	M	M	U2e1a1	U2e1a1	U2e1a1	R-S1221	hold
+akbari4:I30586.TW	I30586.TW	roman_iberia	exact	662346	0	F	F	U5b1b1g1a	U5b1b1g1a	U5b1b1g1a		hold
+akbari4:I30587.TW	I30587.TW	roman_iberia	exact	648683	0	F	F	M1a3b	M1a3b	M1a3b		hold
+akbari4:I30589.TW	I30589.TW	roman_iberia	exact	645318	0	M	M	U2e1c1	U2e1c1	U2e1c1		hold
+akbari4:I30590.TW	I30590.TW	roman_iberia	exact	646313	0	M	M	U5a2c	U5a2c	U5a2c		hold
+akbari4:I30591.TW	I30591.TW	roman_iberia	exact	653685	0	M	M	H3b5	H3b5	H3b5		hold
+akbari4:I30592.TW	I30592.TW	roman_iberia	exact	643208	0	M	M	J2	J2	J2		hold
+akbari4:I30597.TW	I30597.TW	roman_iberia	exact	643784	0	M	M	HV0+195	HV0+195	HV0+195		hold
+akbari4:I30598.TW	I30598.TW	roman_iberia	exact	647716	0	F	F	HV0+195	HV0+195	HV0+195		hold
+akbari4:I30599.TW	I30599.TW	roman_iberia	exact	649401	0	F	F	H14a2a	H14a2a	H14a2a		hold
+akbari4:I30930.TW	I30930.TW	roman_iberia	exact	523361	0	M	M	T1a1	T1a1	T1a1		hold
+akbari4:I30932.TW	I30932.TW	roman_iberia	exact	436285	0	M	M	H1u	H1u	H1u		hold
+akbari4:I32157.TW	I32157.TW	roman_iberia	exact	518358	0	F	F	U5b1	U5b1	U5b1		hold
+akbari4:I25484.AG	KBS31.SG	central_europe_neolithic_ca		28125	2961	M	M	K1a4a1				hold
+akbari4:I8482.AG	NIK002.SG	pontic_volga_steppe_ba		68960	7353	M	M	U5a1a1	U5a1a1	U5a1a1	R-M198	hold
+akbari4:I20959.TW	RISE407.SG	lake_sevan		68647	7592	F	F	H8a1	H8a			hold
+akbari4:I20961_preQC.TW	RISE408.SG	lake_sevan		63430	7375	M	M	I,I5c	I5c	I5c	J-L283	hold
+akbari4:I25499.AG	RISE480.SG	central_europe_steppe_ba		78254	8512	F	F	U5a2a	U5a2a	U5a2a		hold
+akbari4:I23963.TW	TSG002_ss	south_caucasus		325377	35212	M	M	U2e1,U2e1b	U2e1b	U2e1b	I2a2b~	hold
+akbari4:I8440.AG	VOR003.SG	pontic_volga_steppe_ba		56226	5982	M	M	H6a1a	H6a1a	H6a1a	R-M459	hold
