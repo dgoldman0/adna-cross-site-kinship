@@ -1,0 +1,34 @@
+capture	historical	capture_mean_bp	historical_mean_bp	mean_gap_years	historical_date	historical_method	method_scope	registry_direct_c14	historical_publication	historical_doi	numerical_pass
+akbari4:I11525.AG	DA227.SG	2150	2150.0	0.0	300-100 BCE	Context: Archaeological	context	no	DamgaardWillerslevNature2018	https://doi.org/10.1038/s41586-018-0094-2	1
+akbari4:I13164.TW	I13162.AG	8044	7962.0	82.0	6081-5912 calBCE (7145±45 BP, OxA-19209; corrected from 7245±39 BP)	Direct: IntCal20, correction applied	individual	yes	GelabertReichNatHumBehav2024	https://doi.org/10.1038/s41562-024-02034-z	1
+akbari4:I14120.AG	I23495.TW	7550	7550.0	0.0	6250-4950 BCE	Context: Date(s) of other individuals from same site	context	no	AkbariReichNature2026	..	0
+akbari4:I15866.AG.TW	syr013.SG	2075	1235.0	840.0	665-766 calCE (1302±15cal BP, Wk-46475)	Direct: IntCal13(WARNING: Uncalibrateddatenotreported)	individual	yes	SrigyanValdioseraCommunBiol2022	https://doi.org/10.1038/s42003-022-03508-4	0
+akbari4:I17142.AG	I14988.AG	2270	2250.0	20.0	350-250 BCE	Context: Archaeological	context	no	PattersonReichNature2021	https://doi.org/10.1038/s41586-021-04287-4	1
+akbari4:I18209.AG	BR2.SG	3104	2858.0	246.0	987-833 calBCE (2769±24 BP, OxA-27859)	Direct: IntCal20	individual	yes	GambaPinhasiNatComm2014	https://doi.org/10.1038/ncomms6257	1
+akbari4:I18471.AG	I18478.AG	2750	2750.0	0.0	1000-600 BCE	Context: Archaeological	context	no	LazaridisReichScience2022	https://doi.org/10.1126/science.abm4247	1
+akbari4:I21260.AG	I13759.AG	2175	2175.0	0.0	400-50 BCE	Context: Archaeological	context	no	PattersonReichNature2021	https://doi.org/10.1038/s41586-021-04287-4	1
+akbari4:I21558.AG	I13758.AG	2175	2225.0	50.0	400-150 BCE	Method: Radiocarbon dated close genetic relatives	relative	no	PattersonReichNature2021	https://doi.org/10.1038/s41586-021-04287-4	1
+akbari4:I21695.AG	I14108.AG	2175	2025.0	150.0	200 BCE - 50 CE	Context: Date from same context of 176 calBCE - 6 calCE (2082±29 BP, SUERC-78041)	context	no	PattersonReichNature2021	https://doi.org/10.1038/s41586-021-04287-4	1
+akbari4:I21698.AG	I14107.AG	2175	2175.0	0.0	400-50 BCE	Context: Archaeological	context	no	PattersonReichNature2021	https://doi.org/10.1038/s41586-021-04287-4	1
+akbari4:I21861.AG	I14105.AG	2077	2175.0	98.0	400-50 BCE	Context: Archaeological	context	no	PattersonReichNature2021	https://doi.org/10.1038/s41586-021-04287-4	1
+akbari4:I22904.AG	I16376.AG	2750	2675.0	75.0	800-650 BCE	Context: Archaeological	context	no	LazaridisReichScience2022	https://doi.org/10.1126/science.abm4247	0
+akbari4:I22907.AG	ARM002.AG	5250	5179.0	71.0	3356-3102 calBCE (4517±20 BP) [R_Combine: (4475±30 BP, KIA-44692), (4545±25 BP, KIA-44693)]	Direct: IntCal20; R_Combine	individual	yes	WangHaakNatComm2019	https://doi.org/10.1038/s41467-018-08220-8	1
+akbari4:I23941.AG	I14065.AG	2832	2875.0	43.0	1050-800 BCE	Context: Date(s) on relative I14617	relative	no	LazaridisReichScience2022	https://doi.org/10.1126/science.abm4247	1
+akbari4:I23941.AG	I14619.AG	2832	2875.0	43.0	1000-850 BCE	Method: Radiocarbon dated close genetic relatives	relative	no	LazaridisReichScience2022	https://doi.org/10.1126/science.abm4247	1
+akbari4:I24055.AG	I18247.AG	1850	168.0	1682.0	1665-1950 calCE (175±15 BP, PSUAMS-14621)	Direct: IntCal20	individual	yes	LazaridisReichScience2022	https://doi.org/10.1126/science.abm4247	1
+akbari4:I25381.AG	ATK003_ss	3774	3800.0	26.0	2000-1700 BCE	contextual	context	no	SkourtaniotiJiaCell2025	10.1016/j.cell.2025.07.013	1
+akbari4:I25381.AG	ATK004_ss	3774	3800.0	26.0	2000-1700 BCE	contextual	context	no	SkourtaniotiJiaCell2025	10.1016/j.cell.2025.07.013	1
+akbari4:I25381.AG	ATK006_ss	3774	3800.0	26.0	2000-1700 BCE	contextual	context	no	SkourtaniotiJiaCell2025	10.1016/j.cell.2025.07.013	1
+akbari4:I25498.AG	RISE480.SG	3700	3550.0	150.0	1700-1500 BCE	Context: Archaeological	context	no	AllentoftWillerslevNature2015	https://doi.org/10.1038/nature14507	0
+akbari4:I26216.AG	I26638.AG	4726	4731.0	5.0	2889-2672 calBCE (4190±25 BP, PSUAMS-10746)	Direct: IntCal34	individual	yes	LazaridisReichNature2025	https://doi.org/10.1038/s41586-024-08531-5	1
+akbari4:I26216.AG	I26780.AG	4726	4785.0	59.0	2906-2702 calBCE (4230±25 BP, PSUAMS-10747)	Direct: IntCal35	individual	yes	LazaridisReichNature2025	https://doi.org/10.1038/s41586-024-08531-5	1
+akbari4:I26297.AG	I11541.AG	3250	3684.0	434.0	1872-1636 calBCE (3430±20 BP, PSUAMS-5724)	Direct: IntCal20	individual	yes	NarasimhanReichScience2019	https://doi.org/10.1126/science.aat7487	1
+akbari4:I26639.AG	I26782.AG	4800	4644.0	156.0	2862-2573 calBCE (4105±25 BP, PSUAMS-10821)	Direct: IntCal20	individual	yes	LazaridisReichNature2025	https://doi.org/10.1038/s41586-024-08531-5	1
+akbari4:I35171.TW	I26745.AG	1250	1226.0	24.0	670-775 calCE (1275±20 BP, PSUAMS-12035)	Direct: IntCal20	individual	yes	OlaldeReichCell2023	https://doi.org/10.1016/j.cell.2023.10.018	1
+akbari4:I35818.TW	R7.SG	9950	10706.0	756.0	9107-8634 calBCE (9465±25 BP, UCIAMS-198579)	Direct: IntCal20	individual	yes	AntonioPritchardScience2019	https://doi.org/10.1126/science.aay6826	1
+akbari4:I38467_repull.TW	I13513.AG	1050	3175.0	2125.0	1400-1050 BCE	Context: Archaeological	context	no	LazaridisReichScience2022	https://doi.org/10.1126/science.abm4247	0
+akbari4:I38710.TW	I18174.AG	1250	1350.0	100.0	550-650 CE	Context: Archaeological	context	no	Gnecchi-RusconeKrauseCell2022	https://doi.org/10.1016/j.cell.2022.03.007	1
+akbari4:I4172.AG	GEN96.SG	3624	4900.0	1276.0	3100-2800 BCE	Context: Archaeological	context	no	GerberSzécsényi-NagyMolBiolEvol2023	https://doi.org/10.1093/molbev/msad182	1
+akbari4:I44081.TW	I43046.TW	850	1550.0	700.0	250-550 CE	Context: Three direct dates at the site	context	yes	LiuReichCell2026	https://doi.org/10.1016/j.cell.2026.02.011	1
+akbari4:I45947.TW	I35286.TW	2500	2275.0	225.0	450-200 BCE	Context: Date(s) of other individual from same site (I13525, I35336, I35327, I28503)	context	no	AkbariReichNature2026	..	1
+akbari4:I46660.TW	I35285.TW	2500	2275.0	225.0	450-200 BCE	Context: Date(s) of other individual from same site (I13525, I35336, I35327, I28503)	context	no	AkbariReichNature2026	..	1

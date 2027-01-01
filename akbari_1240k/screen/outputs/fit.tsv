@@ -1,0 +1,4 @@
+screen	backend	profiles	queries	reference	basis_mode	basis	het_profiles	markers	transversions	seed	rank	folds
+joint	rocm	23770	9371	14399	reference_projection	7918	0	704968	137825	42	25	3
+common	rocm	9426	9426	0	reference_projection	7965	0	704968	137825	42	25	3
+native	rocm	9426	9426	0	reference_projection	7965	0	1139235	226222	42	25	3

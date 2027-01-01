@@ -66,6 +66,9 @@ For a joint screen, set aside the 55 entries in the review table’s
 above. The source panel preserves all rows under the prefix `akbari4:`.
 The import makes no registry changes or kinship assignments.
 
+The [kinship screen](screen/README.md) compares those 9,371 assays with
+historical profiles and separately tests every pair among all 9,426 captures.
+
 ## Reproduction
 
 From this directory, run `python3 -BS verify.py` to check the tracked

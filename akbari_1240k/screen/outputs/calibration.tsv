@@ -1,0 +1,7 @@
+screen	mode	rank	bg_pairs	med_z	mad_scale
+joint	all	25	40679	-0.0038	0.9122
+joint	tv	25	40470	-0.0014	0.8055
+common	all	25	285872	-0.0109	1.0515
+common	tv	25	285872	-0.0057	0.789
+native	all	25	285872	-0.008	1.3916
+native	tv	25	285872	-0.0021	0.9179
