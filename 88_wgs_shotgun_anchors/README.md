@@ -31,6 +31,14 @@ Evaluated on the locked `0.50 cM` transversion-only (`TV_only`), `AF_bg <= 0.5%`
 
 Because `G1` and `G2` failed on the locked `0.50 cM` transversion-only gate, no multi-GB ancient BAM downloads were initiated.
 
+### How the recall threshold affects the decision
+
+The [design](DESIGN.md) allows an improvement of at least 20 percentage points or, below 10% baseline recall, at least threefold recall. Both alternatives require a positive lower confidence bound. For the relative test, [the implementation](run_phase0.py) uses `A ≥ 3 × max(B, 0.01)`, where `A` is whole-genome recall and `B` is capture recall. Thus even a very small baseline requires at least 3% recall.
+
+Two [decision rows](outputs/decision.tsv) have positive baselines and change under the written threefold comparison. `R2_CLM_PUR` improves from 0.0022% to 1.7938%, and `R3_Diff_g50` from 0.0129% to 0.8786%. Both clear threefold and miss the implemented floor. The second is an additional scenario outside the three primary rows. For `R3_Bot_g50` (3.2710%) and `R1_FIN` (0%) the baseline is zero. A fold change is undefined there. The implemented 3% minimum admits the first and excludes the second. Any future use of the design needs an explicit zero-baseline rule.
+
+The [recount](../verify_findings.py) preserves the original G1 decision and tests these alternatives separately. All six G2 comparisons with dense single transversions failed. The decision to stop before Phase 1 therefore holds even under a more permissive interpretation of G1.
+
 ## Why Narrow Transversion-Only Blocks Stall: The Molecular-Clock Density Ceiling
 
 Full whole-genome sequencing removes the `1240K` ascertainment pinhole across the cohort as a whole, expanding the catalog of outgroup-rare (`AF_bg <= 0.5%`) transversions across `K = 16` anchors on `chr19–22` by **`126×–177×`** (`10,411` vs. `60` in `FIN`, `11,126` vs. `63` in `PEL`, `25,185` vs. `200` in `EAS`; [`outputs/density_census.tsv`](outputs/density_census.tsv)). Yet that cohort-wide gain does not populate an individual `0.50 cM` chromosome copy with dozens of linked rare transversions.

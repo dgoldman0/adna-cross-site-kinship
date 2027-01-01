@@ -18,6 +18,8 @@ The [predictive-core triage and late-period feasibility audit in Study 91](91_mi
 
 The [deep-core population probes in Study 92](92_deep_core_population_probes/DESIGN.md) reuse Study 91's triage, Study 73's regional catalog, Study 74's held-out pedigree graph, and `SWEEPS.md`'s `88` loci via [reproduce.sh](92_deep_core_population_probes/reproduce.sh) (`python3 -BS 92_deep_core_population_probes/verify.py` verifies all `10` output TSV hashes, `9` input pins, and all hard and Fisher controls offline).
 
+For the [coverage comparison](92_deep_core_population_probes/README.md#imputation-coverage), first distinguish definitions, merged representatives and person–locus observations. The [cross-study recount](verify_findings.py) checks the inventory and optionally reads the diploid evidence to recover the denominators. It also tests the pooled family observations in Study 74 using individual pattern rows only. The Study 92 single-variant comparison maximizes fitted enrichment. Its last regional rule reuses prior classifications.
+
 ## Inputs and execution
 
 The [original study designs](https://github.com/dgoldman0/adna-cross-site-kinship/tree/ae0a8fbb40ad3d2c03a71b3636007a9c7ff9d032) precede the data checks. Each local design retains the proposed tests and identifies changes made after inspecting coverage. In Study 77 we adopted the favorable power model after counting the available samples and before examining any reserved affinities. Study 78 also identifies a separate diagnostic proposed after inspecting the first simulations. The historical coverage work ran alongside the simulator preparation. No estimates of historical routes entered any model.
