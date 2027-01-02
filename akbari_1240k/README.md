@@ -71,6 +71,9 @@ historical profiles and separately tests every pair among all 9,426 captures.
 The [North Africa follow-up](north_africa/README.md) examines possible
 relatives of people buried at Carthage and distinguishes kinship within
 the southwest group from wider genetic affinity with the Maghreb.
+The [study of I34375](i34375/README.md) asks whether his genetic matches
+in medieval Jewish communities point to a particular family. It also
+traces the strongest leads from Norwich and Erfurt in public modern samples.
 
 ## Reproduction
 
