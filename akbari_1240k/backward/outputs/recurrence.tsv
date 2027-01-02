@@ -1,0 +1,3 @@
+subset	direct_people	direct_person_targets	start_targets	person_targets	added_person_targets	participants_with_additions	outside_panel	outside_ids	windows	pair_windows	repeated	common_participant	disjoint	multiple_grids
+new	9370	489593	160473	302490	278889	2048	1	S48191_Pickle.29_SQ.TW	806	168721	7222	5591	1434	688
+priority	9370	489593	68284	130764	120586	1955	0	-	803	68554	2774	2162	531	264

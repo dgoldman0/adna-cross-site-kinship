@@ -74,6 +74,9 @@ the southwest group from wider genetic affinity with the Maghreb.
 The [study of I34375](https://github.com/dgoldman0/jewish-genetics/tree/b93c56acee0441bc04b86715c764a56eead0c2e6/se_2075bp_cohort/i34375) asks whether his genetic matches
 in medieval Jewish communities point to a particular family. It also
 traces the strongest leads from Norwich and Erfurt in public modern samples.
+The [unrestricted backward search](backward/README.md) follows stretches
+shared by modern participants through the Akbari captures across all
+regions and periods.
 
 ## Reproduction
 
